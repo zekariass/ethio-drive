@@ -255,6 +255,7 @@
   isFree: false
   icon: droplets
   licenceCategories: [LIQUID1, LIQUID2]
+  sections: ["7.1", "7.1.1", "7.1.2", "7.1.3", "7.2", "7.2.1", "7.2.2", "7.2.3", "7.2.4", "7.2.5", "7.2.6", "7.3", "7.4", "7.5", "7.5.1", "7.5.2", "7.5.3", "7.5.4", "7.5.5", "7.6", "7.6.1", "7.6.2"]
   children: []
 
 - code: passenger
@@ -264,6 +265,7 @@
   isFree: false
   icon: bus
   licenceCategories: [TAXI1, TAXI2, PUBLIC1, PUBLIC2]
+  sections: ["8.0", "8.1", "8.1.1", "8.1.2", "8.1.3", "8.1.4", "8.1.5", "8.2", "8.2.1", "8.2.2", "8.3", "8.4"]
   children: []
 
 - code: motorcycle
@@ -273,6 +275,7 @@
   isFree: false
   icon: bike
   licenceCategories: [MOTO]
+  sections: ["9.1", "9.1.1", "9.1.2", "9.2", "9.2.1", "9.2.2", "9.2.3", "9.2.4", "9.2.5", "9.2.6", "9.2.7", "9.2.8", "9.2.9", "9.3", "9.4"]
   children: []
 
 - code: trailers
@@ -282,4 +285,5 @@
   isFree: false
   icon: truck
   licenceCategories: [DRY1, DRY2, LIQUID1, LIQUID2]
+  sections: ["10.1", "10.1.1", "10.1.2", "10.1.3", "10.2", "10.2.1", "10.2.2", "10.2.3", "10.2.4", "10.2.5", "10.2.6", "10.2.7", "10.3", "10.3.1", "10.3.2", "10.3.3", "10.3.4", "10.3.5", "10.4", "10.5", "10.6", "10.7"]
   children: []

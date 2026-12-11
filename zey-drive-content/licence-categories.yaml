@@ -1,4 +1,12 @@
-# Licence categories. Must match the V2 seed codes. Upserted by code.
+# Licence categories. Upserted by code. The first ten match the V2 seed; ALL (ሁሉም) is a
+# virtual "show everything" category created by the importer. The apps treat ALL as no
+# licence filter, so every chapter, topic and question is shown. Exactly one category
+# is the default (the importer demotes the previous default).
+- code: ALL
+  name: { am: "ሁሉም (ሁ)", en: "All" }
+  description: { am: "ሁሉንም ምዕራፎች፣ ርዕሶችና ጥያቄዎች ያሳያል" }
+  sort: 5
+  isDefault: true
 - code: MOTO
   name: { am: "ሞተር ሳይክል (ሞ)", en: "Motorcycle" }
   description: { am: "ሞተር ሳይክል፣ ባለሁለት ወይም ባለሶስት እግር ተሽከርካሪ" }
@@ -8,7 +16,7 @@
   name: { am: "አውቶሞቢል (አ)", en: "Automobile" }
   description: { am: "እስከ 12 መቀመጫ ያለው ሞተር ተሽከርካሪ፣ ሞተር ከቀላል ተሳቢ ጋር ወይም ባለሶስት እግር ተሽከርካሪ" }
   sort: 20
-  isDefault: true
+  isDefault: false
 - code: TAXI1
   name: { am: "ታክሲ 1 (ታ1)", en: "Taxi 1" }
   description: { am: "በታክሲ አገልግሎት የተመዘገበ ባለሶስት እግር ሞተር ተሽከርካሪ" }

@@ -121,17 +121,21 @@ export class MockUnavailableError extends Error {
  * session. `premium` false consumes one free test.
  */
 export async function startMock(input: {
+  /** content filter; null = no filter (the "All" licence) */
   lcId: number | null;
+  /** the selected category itself, recorded on the session ("All" has an id too) */
+  categoryId?: number | null;
   premium: boolean;
   freeMockTestsLeft: number;
 }): Promise<user.MockSession> {
   if (!input.premium && input.freeMockTestsLeft <= 0) throw new MockUnavailableError("noFreeTests");
   const config = await content.getMockConfig(input.lcId);
   if (!config) throw new MockUnavailableError("noConfig");
-  const lcForBank = input.lcId ?? config.licenceCategoryId;
-  const bank = await content.getQuestionBank(lcForBank);
+  // Filter by the selected licence; null ("All") draws from the whole bank.
+  const bank = await content.getQuestionBank(input.lcId);
   if (bank.length === 0) throw new MockUnavailableError("noQuestions");
-  const topics = (await content.listTopics(null, lcForBank)).map((t) => ({ id: t.id, sort: t.sort }));
+  const topics = (await content.listTopics(null, input.lcId)).map((t) => ({ id: t.id, sort: t.sort }));
+  const recordedLc = input.categoryId ?? input.lcId ?? config.licenceCategoryId;
   const recentIds = await user.recentMockQuestionIds(config.avoidRecentSessions);
   const draw = drawMockTest(
     {
@@ -149,7 +153,7 @@ export async function startMock(input: {
       : config.passMark;
   return user.createMockSession({
     configId: config.id,
-    licenceCategoryId: lcForBank,
+    licenceCategoryId: recordedLc,
     questionIds: draw.questionIds,
     optionOrder: draw.optionOrder,
     durationSec: config.durationMinutes * 60,

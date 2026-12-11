@@ -3,9 +3,19 @@ import { useLicenceCategoryStore } from "@/store/licenceCategory/licenceCategory
 import { listLicenceCategories, type LicenceCategoryRow } from "./repos/contentRepo";
 import { useLocalQuery } from "./useLocalQuery";
 
+/** Code of the virtual "All" category: selecting it turns the licence filter off. */
+export const ALL_LICENCES_CODE = "ALL";
+
 export interface ActiveLicence {
-  /** pack id of the selected licence category (null until the pack is ready) */
+  /**
+   * Licence filter for content queries: the pack id of the selected category,
+   * or null when no filter applies (the "All" category, or the pack is not ready).
+   */
   lcId: number | null;
+  /** pack id of the selected category itself ("All" included); use it to record things. */
+  categoryId: number | null;
+  /** true when the "All" category is selected */
+  isAll: boolean;
   category: LicenceCategoryRow | null;
   categories: LicenceCategoryRow[];
   select: (c: LicenceCategoryRow) => Promise<void>;
@@ -45,8 +55,11 @@ export function useActiveLicenceCategory(): ActiveLicence {
     }
   }, [category, storedId, storedCode, selectInStore]);
 
+  const isAll = category?.code === ALL_LICENCES_CODE;
   return {
-    lcId: category?.id ?? null,
+    lcId: isAll ? null : (category?.id ?? null),
+    categoryId: category?.id ?? null,
+    isAll,
     category,
     categories,
     select: (c) => selectInStore(c.id, c.code),

@@ -2,5 +2,5 @@ code: ch06
 number: "6"
 title: { am: "የደረቅ ጭነት አጫጫንና አወራረድ ስልት" }
 sort: 60
-isFree: false
+isFree: true   # TEMP (testing): all chapters free. Revert to false before release; only ch01 should be free.
 licenceCategories: [DRY1, DRY2]

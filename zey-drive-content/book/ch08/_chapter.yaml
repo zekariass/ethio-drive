@@ -2,5 +2,5 @@ code: ch08
 number: "8"
 title: { am: "የተሳፋሪዎች ንብረት አያያዝ እና መልካም የስራ ግንኙነት" }
 sort: 80
-isFree: false
+isFree: true   # TEMP (testing): all chapters free. Revert to false before release; only ch01 should be free.
 licenceCategories: [TAXI1, TAXI2, PUBLIC1, PUBLIC2]

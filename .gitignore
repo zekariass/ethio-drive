@@ -22,9 +22,8 @@ build/
 .expo/
 *.log
 
-# Scanned source books: kept locally only (large). The transcriptions are kept.
-/materials/*
-!/materials/transcribed/
+# Scanned source books and OCR: kept locally only (large). User decision 2026-12-11: materials/ is not in git.
+/materials/
 
 # OS / editor
 .DS_Store

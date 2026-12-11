@@ -52,14 +52,14 @@ export function MockStartScreen() {
   const { t } = useTranslation();
   const navigation = useNavigation<AppNavigation>();
   const { colors } = useResolvedTheme();
-  const { lcId, category } = useActiveLicenceCategory();
+  const { lcId, categoryId, category } = useActiveLicenceCategory();
   const ent = useEntitlement();
   const [starting, setStarting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [confirmNew, setConfirmNew] = useState(false);
 
   const config = useLocalQuery(() => contentRepo.getMockConfig(lcId), [lcId], ["content"], {
-    enabled: lcId != null,
+    enabled: categoryId != null,
   });
   const active = useLocalQuery(() => userRepo.getActiveMockSession(), [], ["mock"]);
   const recent = useLocalQuery(() => userRepo.listMockSessions(3), [], ["mock"]);
@@ -82,7 +82,7 @@ export function MockStartScreen() {
     setError(null);
     setStarting(true);
     try {
-      const s = await startMock({ lcId, premium: ent.premium, freeMockTestsLeft: ent.freeMockTestsLeft });
+      const s = await startMock({ lcId, categoryId, premium: ent.premium, freeMockTestsLeft: ent.freeMockTestsLeft });
       haptics.light();
       navigation.navigate("MockTest", { sessionId: s.id });
     } catch (e) {

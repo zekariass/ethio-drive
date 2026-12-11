@@ -2,5 +2,5 @@ code: ch09
 number: "9"
 title: { am: "ሞተር ሳይክል የማሽከርከር ስልት" }
 sort: 90
-isFree: false
+isFree: true   # TEMP (testing): all chapters free. Revert to false before release; only ch01 should be free.
 licenceCategories: [MOTO]

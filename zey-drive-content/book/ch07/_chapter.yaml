@@ -2,5 +2,5 @@ code: ch07
 number: "7"
 title: { am: "የፈሳሽ ጭነት አጫጫንና አወራረድ ሂደት" }
 sort: 70
-isFree: false
+isFree: true   # TEMP (testing): all chapters free. Revert to false before release; only ch01 should be free.
 licenceCategories: [LIQUID1, LIQUID2]

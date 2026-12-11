@@ -2,5 +2,5 @@ code: ch05
 number: "5"
 title: { am: "የጉዞ መረጃዎችን ማሰባሰብ እና እቅድ ማዘጋጀት" }
 sort: 50
-isFree: false
+isFree: true   # TEMP (testing): all chapters free. Revert to false before release; only ch01 should be free.
 licenceCategories: []

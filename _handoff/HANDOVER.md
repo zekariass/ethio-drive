@@ -5,12 +5,12 @@ Read this first, then `WORKLOG.md` (last entries), `ISSUES.md` (backlog) and `CO
 ## Where we are
 
 - The book reading material is being rewritten in our own Amharic. Same facts, different wording, gender-neutral voice, spelling normalised. Evident misprints are written as their intended meaning and logged.
-- **Done: chapters 1–6** (142 sections), in `zey-drive-content/book/ch01` … `ch06`.
-  - Only **ch01 is free**; ch02–ch10 have `isFree: false` in `_chapter.yaml`.
+- **Done: all 10 chapters** (213 sections), in `zey-drive-content/book/ch01` … `ch10`. Every chapter has a review list in `_handoff/content-chNN-review.md` for the user.
+  - **Intended rule: only ch01 is free.** For now, by the user's request (2026-12-11), **all chapters are free for testing**: `isFree: true` with a `# TEMP (testing)` comment in ch02–ch10 `_chapter.yaml`. Revert to `false` before any release (it is in `ISSUES.md`). New chapters 8–10: keep `isFree: true` until the user says to lock them.
   - Each chapter has a review list for the user in `_handoff/content-ch0N-review.md`. The user has not reviewed any yet.
-- **Next: chapter 7**, then 8, 9 and 10. Each of `book/ch07`…`ch10` has only a `_chapter.yaml` so far. Chapters 6–10 are licence-specific (`licenceCategories` in `_chapter.yaml`), so they are hidden on the phone while its selected licence is the car one. Check them via the DB, or switch the licence in the profile.
-- Published content on the dev DB is **release v6**. The phone (Galaxy A34) has pack v6 with 142 sections.
-- Nothing is committed. The user has not asked for a commit, so don't commit.
+- **Next (the user decides):** user review of the chapter lists, revert the TEMP all-free flags before release, figures (9 placeholders + chapter 1 figures to link), and writing questions (only 12 exist). Chapters 6–10 are licence-specific (`licenceCategories` in `_chapter.yaml`). The new default licence "ሁሉም" (code `ALL`, no filter) shows them all. A phone that already chose another licence keeps it: switch it with the pill on the Home screen.
+- Published content on the dev DB is **release v12** (all chapters free for testing; "All" licence is the default). The phone (Galaxy A34) has pack v12 with 213 sections.
+- **Git:** one monorepo at the project root (`main`, remote `origin` = https://github.com/zekariass/ethio-drive.git). It was committed and pushed on 2026-12-11 (21:35). Commit and push only when the user asks. `.env`, `.devdb/`, `ngrok*.yml`, `dist/`, `node_modules`, `materials/` (all of it, by the user's decision) and `_backup/` are ignored. The old per-repo histories are in `_backup/old-git/`.
 
 ## Remaining chapters (sources in `materials/transcribed/`)
 
@@ -25,7 +25,7 @@ Read this first, then `WORKLOG.md` (last entries), `ISSUES.md` (backlog) and `CO
 The full source-issue lists are in the transcriptions' "Transcriber notes" and in the `WORKLOG.md` transcription entries.
 
 - **Chapter titles:** check each `_chapter.yaml` title against the print. Ch05's title was wrong ("አደጋዎችን"), and the others may be too. The print uses "እና" where the YAML has "ና", which is acceptable.
-- **Topics:** `zey-drive-content/topics.yaml` has no section links for chapters 7–10 yet (dry-cargo is done for 6). Add each chapter's section numbers to the matching topic.
+- **Topics:** `zey-drive-content/topics.yaml` links every chapter's sections (ch6 dry-cargo, ch7 liquid-cargo, ch8 passenger, ch9 motorcycle, ch10 trailers). Add each chapter's section numbers to the matching topic.
 
 ## Recipe for one chapter (what was done for 2–5)
 
@@ -49,7 +49,7 @@ The full source-issue lists are in the transcriptions' "Transcriber notes" and i
    Expect `DRY RUN OK`, then `created: {sections=N}`. The importer upserts and never deletes.
 6. **Publish a release.**
    - Log in: `POST http://localhost:8085/api/v1/auth/login` with `{"email":"admin@zeydrive.com","password":"Admin@123"}`. The token is in `data.accessToken`.
-   - Publish: `POST /api/v1/admin/content/releases` with `{"notes":"Chapter N"}`. The next release is v7.
+   - Publish: `POST /api/v1/admin/content/releases` with `{"notes":"Chapter N"}`. The next release is v13.
 7. **Export:** `java -jar … --server.port=0 --content.export-pack=../zey-drive-content/dist`.
 8. **Bundle into the app**, from `zey-drive-mobile`:
    ```
@@ -67,7 +67,7 @@ The full source-issue lists are in the transcriptions' "Transcriber notes" and i
       adb shell am force-stop com.ethiodrive.app
       adb shell am start -a android.intent.action.VIEW -d "exp+ethio-drive://expo-development-client/?url=http%3A%2F%2Flocalhost%3A8090"
       ```
-    - Wait about 45 s, then check the installed pack. Copy `files/SQLite/content.db` and its `-wal` off the phone with `run-as com.ethiodrive.app cat …`, then read `pack_meta` version and `count(*) from sections`.
+    - Wait about 45–90 s (the swap can be slow), then check the installed pack. Copy `files/SQLite/content.db` and its `-wal` off the phone with `run-as com.ethiodrive.app cat …`, then read `pack_meta` version and `count(*) from sections`.
     - The Learn tab is at (324, 2110).
     - If the phone is locked, wait for the user. Don't bypass the lock.
     - The user sometimes has a picture-in-picture video open. Leave it alone.
