@@ -1,0 +1,322 @@
+{
+  "am": {
+    "homeOffline": {
+      "leaseEndsToday": "ከመስመር ውጭ መዳረሻዎ ዛሬ ያበቃል",
+      "leaseEndsIn": "ከመስመር ውጭ መዳረሻዎ በ{{count}} ቀናት ውስጥ ያበቃል",
+      "leaseRenewHint": "ለማደስ አንድ ጊዜ ከኢንተርኔት ጋር ይገናኙ።",
+      "renewNow": "አሁን አድስ",
+      "revokedTitle": "ይህ መሣሪያ ተቋርጧል",
+      "revokedMessage": "መለያዎ በሌሎች መሣሪያዎች ላይ እየተጠቀመ ነው። ፕሪሚየምን እዚህ ለመመለስ እንደገና ይግቡ።",
+      "revokedCta": "እንደገና ይግቡ"
+    },
+    "paywallOffline": {
+      "worksOfflineUntil": "እስከ {{date}} ድረስ ከመስመር ውጭ ይሰራል",
+      "phoneLabel": "የቴሌብር ስልክ ቁጥር",
+      "phoneHint": "የክፍያ ማረጋገጫ ጥያቄ ወደዚህ ቁጥር ይላካል።",
+      "phoneInvalid": "ትክክለኛ የስልክ ቁጥር ያስገቡ (09… ወይም 07…)።",
+      "method": {
+        "telebirrTitle": "ቴሌብር",
+        "telebirrDesc": "ወደ ስልክዎ ጥያቄ እንልካለን፤ በቴሌብር ፒንዎ ያጽድቁት",
+        "checkoutTitle": "ሌሎች የክፍያ አማራጮች",
+        "checkoutDesc": "ሲቢኢ ብር፣ ኤም-ፔሳ፣ ካርድ እና ሌሎችም በአሪፍፔይ ገጽ ላይ"
+      },
+      "status": {
+        "sendingTitle": "ጥያቄውን ወደ ስልክዎ በመላክ ላይ…",
+        "approveTitle": "ክፍያውን በስልክዎ ላይ ያጽድቁ",
+        "approveMessage": "በስልክዎ ላይ የቴሌብር ጥያቄውን ይመልከቱ እና ፒንዎን ያስገቡ። ክፍያው እንደተረጋገጠ ሙሉ መዳረሻ ይከፈታል።",
+        "waiting": "ማረጋገጫ በመጠበቅ ላይ…",
+        "otherMethod": "ሌላ የክፍያ ዘዴ ይጠቀሙ"
+      }
+    },
+    "downloads": {
+      "title": "ከመስመር ውጭ ይዘት",
+      "homeDesc": "ዝማኔዎችን ያረጋግጡ እና ማውረዶችን ያስተዳድሩ",
+      "intro": "ሁሉም ምዕራፎች፣ ጥያቄዎች እና ምልክቶች በስልክዎ ላይ ተቀምጠዋል፤ ያለ ኢንተርኔት ይሰራሉ።",
+      "installed": "የተጫነ ይዘት",
+      "version": "ስሪት",
+      "language": "ቋንቋ",
+      "size": "መጠን",
+      "bundled": "ከመተግበሪያው ጋር የመጣ",
+      "lastChecked": "መጨረሻ የተረጋገጠው",
+      "never": "በጭራሽ",
+      "notChecked": "ዝማኔዎችን ለማየት ያረጋግጡ",
+      "upToDate": "ይዘትዎ የቅርብ ጊዜው ነው",
+      "available": "አዲስ ይዘት አለ (ስሪት {{version}})",
+      "availableSize": "የማውረድ መጠን፦ {{size}}",
+      "updateNow": "አሁን አዘምን",
+      "checkNow": "ዝማኔዎችን አረጋግጥ",
+      "downloading": "በማዘመን ላይ…",
+      "keepOpen": "እስኪጨርስ ድረስ መተግበሪያውን ክፍት ያድርጉት።",
+      "updated": "ይዘቱ ወደ ስሪት {{version}} ተዘምኗል",
+      "cellularTitle": "በሞባይል ዳታ ይውረድ?",
+      "cellularMessage": "ከWi-Fi ጋር አልተገናኙም። ዝማኔው የሞባይል ዳታዎን ይጠቀማል።",
+      "cellularMessageSize": "ከWi-Fi ጋር አልተገናኙም። ዝማኔው {{size}} የሞባይል ዳታ ይጠቀማል።",
+      "downloadAnyway": "ቢሆንም አውርድ",
+      "preferences": "የማውረድ ምርጫዎች",
+      "wifiOnly": "በWi-Fi ብቻ አውርድ",
+      "wifiOnlyDesc": "ራስ-ሰር የይዘት ዝማኔዎች ከWi-Fi ጋር ሲገናኙ ብቻ ይወርዳሉ።",
+      "errors": {
+        "wifiOnly": "ማውረድ በWi-Fi ብቻ ተወስኗል። ከWi-Fi ጋር ይገናኙ ወይም በሞባይል ዳታ ያውርዱ።",
+        "appTooOld": "ይህ ዝማኔ አዲስ የመተግበሪያ ስሪት ይፈልጋል። እባክዎ መተግበሪያውን ያዘምኑ።",
+        "offline": "ከኢንተርኔት ጋር አልተገናኙም። ሲገናኙ እንደገና ይሞክሩ።",
+        "checkFailed": "ዝማኔዎችን ማረጋገጥ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+        "installFailed": "ዝማኔው አልተጠናቀቀም። ያለው ይዘትዎ አልተነካም፤ እንደገና ይሞክሩ።"
+      }
+    },
+    "diagnostics": {
+      "title": "ከመስመር ውጭ ምርመራ",
+      "devOnly": "ለገንቢዎች ብቻ",
+      "content": "ይዘት",
+      "lease": "መሣሪያ እና ፈቃድ",
+      "sync": "ማመሳሰል",
+      "actions": "ድርጊቶች",
+      "syncNow": "አሁን አመሳስል",
+      "fetchLease": "ፈቃድ አምጣ",
+      "checkUpdate": "ዝማኔ አረጋግጥ",
+      "clearLease": "ፈቃድ አጥፋ",
+      "clearLeaseConfirm": "የተቀመጠው ፈቃድ ይጠፋል፤ መተግበሪያው እስከሚቀጥለው ማደስ ድረስ እንደ ነጻ ይሰራል።",
+      "outboxEmpty": "ወጪ ሳጥኑ ባዶ ነው",
+      "lastResult": "የመጨረሻ ውጤት"
+    }
+  },
+  "en": {
+    "homeOffline": {
+      "leaseEndsToday": "Your offline access ends today",
+      "leaseEndsIn": "Your offline access ends in {{count}} days",
+      "leaseRenewHint": "Connect to the internet once to renew it.",
+      "renewNow": "Renew now",
+      "revokedTitle": "This device was signed out",
+      "revokedMessage": "Your account is in use on other devices. Sign in again to bring Premium back here.",
+      "revokedCta": "Sign in again"
+    },
+    "paywallOffline": {
+      "worksOfflineUntil": "Works offline until {{date}}",
+      "phoneLabel": "Telebirr phone number",
+      "phoneHint": "We'll send the payment prompt to this number.",
+      "phoneInvalid": "Enter a valid phone number (09… or 07…).",
+      "method": {
+        "telebirrTitle": "Telebirr",
+        "telebirrDesc": "We send a prompt to your phone; approve it with your Telebirr PIN",
+        "checkoutTitle": "Other payment options",
+        "checkoutDesc": "CBE Birr, M-Pesa, cards and more on the ArifPay page"
+      },
+      "status": {
+        "sendingTitle": "Sending the prompt to your phone…",
+        "approveTitle": "Approve the payment on your phone",
+        "approveMessage": "Look for the Telebirr prompt on your phone and enter your PIN. Full access unlocks as soon as the payment is confirmed.",
+        "waiting": "Waiting for confirmation…",
+        "otherMethod": "Use a different method"
+      }
+    },
+    "downloads": {
+      "title": "Offline content",
+      "homeDesc": "Check for updates and manage downloads",
+      "intro": "Every chapter, question and sign is stored on your phone and works without internet.",
+      "installed": "Installed content",
+      "version": "Version",
+      "language": "Language",
+      "size": "Size",
+      "bundled": "Included with the app",
+      "lastChecked": "Last checked",
+      "never": "Never",
+      "notChecked": "Check to see if new content is available",
+      "upToDate": "Your content is up to date",
+      "available": "New content available (version {{version}})",
+      "availableSize": "Download size: {{size}}",
+      "updateNow": "Update now",
+      "checkNow": "Check for updates",
+      "downloading": "Updating…",
+      "keepOpen": "Keep the app open until it finishes.",
+      "updated": "Content updated to version {{version}}",
+      "cellularTitle": "Download over mobile data?",
+      "cellularMessage": "You're not on Wi-Fi. The update will use your mobile data.",
+      "cellularMessageSize": "You're not on Wi-Fi. The update will use {{size}} of mobile data.",
+      "downloadAnyway": "Download anyway",
+      "preferences": "Download preferences",
+      "wifiOnly": "Download on Wi-Fi only",
+      "wifiOnlyDesc": "Automatic content updates download only when you're on Wi-Fi.",
+      "errors": {
+        "wifiOnly": "Downloads are set to Wi-Fi only. Connect to Wi-Fi or download over mobile data.",
+        "appTooOld": "This update needs a newer version of the app. Please update the app first.",
+        "offline": "You're offline. Try again when you're connected.",
+        "checkFailed": "We couldn't check for updates. Please try again.",
+        "installFailed": "The update didn't finish. Your current content is unchanged; please try again."
+      }
+    },
+    "diagnostics": {
+      "title": "Offline diagnostics",
+      "devOnly": "Developers only",
+      "content": "Content",
+      "lease": "Device and lease",
+      "sync": "Sync",
+      "actions": "Actions",
+      "syncNow": "Sync now",
+      "fetchLease": "Fetch lease",
+      "checkUpdate": "Check for update",
+      "clearLease": "Clear lease",
+      "clearLeaseConfirm": "The stored lease is deleted and the app runs as free tier until the next renewal.",
+      "outboxEmpty": "Outbox is empty",
+      "lastResult": "Last result"
+    }
+  },
+  "om": {
+    "homeOffline": {
+      "leaseEndsToday": "Fayyadamni toora alaa keessan har'a xumurama",
+      "leaseEndsIn": "Fayyadamni toora alaa keessan guyyaa {{count}} keessatti xumurama",
+      "leaseRenewHint": "Haaromsuuf yeroo tokko interneetii wajjin wal qunnamaa.",
+      "renewNow": "Amma haaromsi",
+      "revokedTitle": "Meeshaan kun ala ba'eera",
+      "revokedMessage": "Herreegni keessan meeshaalee biroo irratti hojjechaa jira. Premium as deebisuuf irra deebi'aa seenaa.",
+      "revokedCta": "Irra deebi'ii seeni"
+    },
+    "paywallOffline": {
+      "worksOfflineUntil": "Hanga {{date}}tti toora ala hojjeta",
+      "phoneLabel": "Lakkoofsa bilbilaa Telebirr",
+      "phoneHint": "Gaaffiin kaffaltii lakkoofsa kanatti ni ergama.",
+      "phoneInvalid": "Lakkoofsa bilbilaa sirrii galchaa (09… ykn 07…).",
+      "method": {
+        "telebirrTitle": "Telebirr",
+        "telebirrDesc": "Bilbila keessanitti gaaffii ni ergina; PIN Telebirr keessaniin mirkaneessaa",
+        "checkoutTitle": "Filannoowwan kaffaltii biroo",
+        "checkoutDesc": "CBE Birr, M-Pesa, kaardii fi kan biroo fuula ArifPay irratti"
+      },
+      "status": {
+        "sendingTitle": "Gaaffiin bilbila keessanitti ergamaa jira…",
+        "approveTitle": "Kaffaltii bilbila keessan irratti mirkaneessaa",
+        "approveMessage": "Gaaffii Telebirr bilbila keessan irratti ilaalaatii PIN keessan galchaa. Akkuma kaffaltiin mirkanaa'een fayyadamni guutuun ni banama.",
+        "waiting": "Mirkaneessa eegaa jira…",
+        "otherMethod": "Mala biraa fayyadami"
+      }
+    },
+    "downloads": {
+      "title": "Qabiyyee toora alaa",
+      "homeDesc": "Haaromsa ilaalaa fi buufannaa to'adhaa",
+      "intro": "Boqonnaan, gaaffiin fi mallattoon hundi bilbila keessan irratti kuufamee interneetii malee hojjeta.",
+      "installed": "Qabiyyee fe'ame",
+      "version": "Fooyya'iinsa",
+      "language": "Afaan",
+      "size": "Hamma",
+      "bundled": "Appii wajjin dhufe",
+      "lastChecked": "Yeroo dhumaa kan ilaalame",
+      "never": "Gonkumaa",
+      "notChecked": "Qabiyyeen haaraan jiraachuu isaa ilaalaa",
+      "upToDate": "Qabiyyeen keessan kan yeroo ammaati",
+      "available": "Qabiyyeen haaraan jira (fooyya'iinsa {{version}})",
+      "availableSize": "Hamma buufannaa: {{size}}",
+      "updateNow": "Amma haaromsi",
+      "checkNow": "Haaromsa ilaali",
+      "downloading": "Haaromsaa jira…",
+      "keepOpen": "Hanga xumuramutti appii banaa dhiisaa.",
+      "updated": "Qabiyyeen gara fooyya'iinsa {{version}}tti haaromfameera",
+      "cellularTitle": "Daataa mobaayilaatiin buufamuu?",
+      "cellularMessage": "Wi-Fi irra hin jirtan. Haaromsi kun daataa mobaayilaa keessan fayyadama.",
+      "cellularMessageSize": "Wi-Fi irra hin jirtan. Haaromsi kun daataa mobaayilaa {{size}} fayyadama.",
+      "downloadAnyway": "Haa ta'u malee buusi",
+      "preferences": "Filannoo buufannaa",
+      "wifiOnly": "Wi-Fi qofaan buusi",
+      "wifiOnlyDesc": "Haaromsi qabiyyee ofumaan kan buufamu yeroo Wi-Fi irra jirtan qofa.",
+      "errors": {
+        "wifiOnly": "Buufannaan Wi-Fi qofaaf qindaa'eera. Wi-Fi wajjin wal qunnamaa ykn daataa mobaayilaatiin buusaa.",
+        "appTooOld": "Haaromsi kun fooyya'iinsa appii haaraa barbaada. Maaloo dura appii haaromsaa.",
+        "offline": "Toora ala jirtu. Yeroo wal qunnamtan irra deebi'aa yaalaa.",
+        "checkFailed": "Haaromsa ilaaluu hin dandeenye. Maaloo irra deebi'aa yaalaa.",
+        "installFailed": "Haaromsi hin xumuramne. Qabiyyeen keessan amma jiru hin jijjiiramne; irra deebi'aa yaalaa."
+      }
+    },
+    "diagnostics": {
+      "title": "Qorannoo toora alaa",
+      "devOnly": "Misoomsitoota qofaaf",
+      "content": "Qabiyyee",
+      "lease": "Meeshaa fi hayyama",
+      "sync": "Walsimsiisuu",
+      "actions": "Gochaalee",
+      "syncNow": "Amma walsimsiisi",
+      "fetchLease": "Hayyama fidi",
+      "checkUpdate": "Haaromsa ilaali",
+      "clearLease": "Hayyama haqi",
+      "clearLeaseConfirm": "Hayyamni kuufame ni haqama; appiin hanga haaromsa itti aanutti akka bilisaatti hojjeta.",
+      "outboxEmpty": "Saanduqni ergaa duwwaa dha",
+      "lastResult": "Bu'aa dhumaa"
+    }
+  },
+  "ti": {
+    "homeOffline": {
+      "leaseEndsToday": "ካብ መስመር ወጻኢ ተጠቃምነትኩም ሎሚ ይውዳእ",
+      "leaseEndsIn": "ካብ መስመር ወጻኢ ተጠቃምነትኩም ኣብ {{count}} መዓልታት ይውዳእ",
+      "leaseRenewHint": "ንምሕዳሱ ሓንሳእ ምስ ኢንተርነት ተራኸቡ።",
+      "renewNow": "ሕጂ ሐድስ",
+      "revokedTitle": "እዚ መሳርሒ ተቋሪጹ",
+      "revokedMessage": "ሕሳብኩም ኣብ ካልኦት መሳርሒታት ይጥቀም ኣሎ። ፕሪሚየም ኣብዚ ንምምላስ እንደገና እተዉ።",
+      "revokedCta": "እንደገና እቶ"
+    },
+    "paywallOffline": {
+      "worksOfflineUntil": "ክሳብ {{date}} ካብ መስመር ወጻኢ ይሰርሕ",
+      "phoneLabel": "ቁጽሪ ተሌፎን ቴሌብር",
+      "phoneHint": "ናይ ክፍሊት ሕቶ ናብዚ ቁጽሪ ክለኣኽ እዩ።",
+      "phoneInvalid": "ቅኑዕ ቁጽሪ ተሌፎን የእትዉ (09… ወይ 07…)።",
+      "method": {
+        "telebirrTitle": "ቴሌብር",
+        "telebirrDesc": "ናብ ተሌፎንኩም ሕቶ ንልእኽ፤ ብናይ ቴሌብር ፒንኩም ኣረጋግጹ",
+        "checkoutTitle": "ካልኦት ኣማራጺታት ክፍሊት",
+        "checkoutDesc": "ሲቢኢ ብር፣ ኤም-ፔሳ፣ ካርድን ካልኦትን ኣብ ገጽ ኣሪፍፔይ"
+      },
+      "status": {
+        "sendingTitle": "ሕቶ ናብ ተሌፎንኩም ይለኣኽ ኣሎ…",
+        "approveTitle": "ክፍሊት ኣብ ተሌፎንኩም ኣረጋግጹ",
+        "approveMessage": "ኣብ ተሌፎንኩም ናይ ቴሌብር ሕቶ ርኣዩ እሞ ፒንኩም የእትዉ። ክፍሊት ምስ ተረጋገጸ ምሉእ ተጠቃምነት ይኽፈት።",
+        "waiting": "ምርግጋጽ ይጽበ ኣሎ…",
+        "otherMethod": "ካልእ ኣገባብ ተጠቐሙ"
+      }
+    },
+    "downloads": {
+      "title": "ካብ መስመር ወጻኢ ትሕዝቶ",
+      "homeDesc": "ምሕዳሳት ርኣዩን ምውራዳት ኣመሓድሩን",
+      "intro": "ኩሎም ምዕራፋት፣ ሕቶታትን ምልክታትን ኣብ ተሌፎንኩም ተዓቂቦም ብዘይ ኢንተርነት ይሰርሑ።",
+      "installed": "ዝተጻዕነ ትሕዝቶ",
+      "version": "ሕታም",
+      "language": "ቋንቋ",
+      "size": "መጠን",
+      "bundled": "ምስ ኣፕ ዝመጸ",
+      "lastChecked": "ናይ መወዳእታ ዝተረጋገጸ",
+      "never": "ፈጺሙ",
+      "notChecked": "ሓድሽ ትሕዝቶ እንተሎ ንምፍላጥ ኣረጋግጹ",
+      "upToDate": "ትሕዝቶኹም ናይ ቀረባ እዩ",
+      "available": "ሓድሽ ትሕዝቶ ኣሎ (ሕታም {{version}})",
+      "availableSize": "መጠን ምውራድ፦ {{size}}",
+      "updateNow": "ሕጂ ኣሐድስ",
+      "checkNow": "ምሕዳሳት ኣረጋግጽ",
+      "downloading": "ይሕደስ ኣሎ…",
+      "keepOpen": "ክሳብ ዝውዳእ ኣፕ ክፉት ግደፉዎ።",
+      "updated": "ትሕዝቶ ናብ ሕታም {{version}} ተሓዲሱ",
+      "cellularTitle": "ብሞባይል ዳታ ይውረድ?",
+      "cellularMessage": "ኣብ Wi-Fi የለኹምን። እቲ ምሕዳስ ሞባይል ዳታኹም ክጥቀም እዩ።",
+      "cellularMessageSize": "ኣብ Wi-Fi የለኹምን። እቲ ምሕዳስ {{size}} ሞባይል ዳታ ክጥቀም እዩ።",
+      "downloadAnyway": "ብዝኾነ ኣውርድ",
+      "preferences": "ምርጫታት ምውራድ",
+      "wifiOnly": "ብWi-Fi ጥራይ ኣውርድ",
+      "wifiOnlyDesc": "ኣውቶማቲክ ምሕዳሳት ትሕዝቶ ኣብ Wi-Fi ክትህልዉ ጥራይ ይወርዱ።",
+      "errors": {
+        "wifiOnly": "ምውራድ ንWi-Fi ጥራይ ተወሲኑ ኣሎ። ምስ Wi-Fi ተራኸቡ ወይ ብሞባይል ዳታ ኣውርዱ።",
+        "appTooOld": "እዚ ምሕዳስ ሓድሽ ሕታም ኣፕ የድልዮ። በጃኹም መጀመርታ ኣፕ ኣሐድሱ።",
+        "offline": "ካብ መስመር ወጻኢ ኢኹም። ምስ ተራኸብኩም እንደገና ፈትኑ።",
+        "checkFailed": "ምሕዳሳት ከነረጋግጽ ኣይከኣልናን። በጃኹም እንደገና ፈትኑ።",
+        "installFailed": "እቲ ምሕዳስ ኣይተዛዘመን። ዘሎ ትሕዝቶኹም ኣይተቐየረን፤ እንደገና ፈትኑ።"
+      }
+    },
+    "diagnostics": {
+      "title": "ካብ መስመር ወጻኢ መርመራ",
+      "devOnly": "ንሰራሕተኛታት ሶፍትዌር ጥራይ",
+      "content": "ትሕዝቶ",
+      "lease": "መሳርሒን ፍቓድን",
+      "sync": "ምምስሳል",
+      "actions": "ተግባራት",
+      "syncNow": "ሕጂ ኣመሳስል",
+      "fetchLease": "ፍቓድ ኣምጽእ",
+      "checkUpdate": "ምሕዳስ ኣረጋግጽ",
+      "clearLease": "ፍቓድ ደምስስ",
+      "clearLeaseConfirm": "እቲ ዝተዓቀበ ፍቓድ ክድምሰስ እዩ፤ ኣፕ ክሳብ ዝቕጽል ምሕዳስ ከም ነጻ ክሰርሕ እዩ።",
+      "outboxEmpty": "ሳጹን ወጻኢ ባዶ እዩ",
+      "lastResult": "ናይ መወዳእታ ውጽኢት"
+    }
+  }
+}

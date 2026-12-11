@@ -1,0 +1,199 @@
+# Questions whose primary book section is 1.1.1 (warning signs).
+# Written in our own words from the facts in section 1.1.1. Upserted by code.
+
+- code: q-1.1.1-001
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/1.png
+  status: published
+  sourceRef: "book:1.1.1 sign 1"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንደሚያጋጥምህ ያሳውቃል?" }
+  options:
+    - { text: { am: "ጠባብ ድልድይ" }, correct: true }
+    - { text: { am: "እየጠበበ የሚሄድ መንገድ" } }
+    - { text: { am: "ተነሺ ድልድይ" } }
+    - { text: { am: "የተከፈለ መንገድ መጨረሻ" } }
+  explanation: { am: "በምልክቱ ውስጥ የሚታዩት ሁለት ቀጥ ያሉ መስመሮች የድልድይ ግድግዳዎችን ይወክላሉ። ወደፊት ጠባብ ድልድይ ስላለ ፍጥነትህን ቀንሰህ በጥንቃቄ እለፍ። (📖 1.1.1)" }
+
+- code: q-1.1.1-002
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/22.png
+  status: published
+  sourceRef: "book:1.1.1 sign 22"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የሚያንሸራትት መንገድ" }, correct: true }
+    - { text: { am: "አደገኛ ጠመዝማዛ መንገድ" } }
+    - { text: { am: "የተበላሸ መንገድ" } }
+    - { text: { am: "ኃይለኛ ንፋስ የሚነፍስበት አካባቢ" } }
+  explanation: { am: "ከመኪናው ኋላ የሚታዩት ጠማማ የጎማ ዱካዎች መንገዱ ተሽከርካሪን ሊያንሸራትት እንደሚችል ያሳያሉ። ፍጥነትህን ቀንሰህ ድንገተኛ ፍሬን እና ድንገተኛ መሪ መጠምዘዝን አስወግድ። (📖 1.1.1)" }
+
+- code: q-1.1.1-003
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/14.png
+  status: published
+  sourceRef: "book:1.1.1 sign 14"
+  text: { am: "ይህን ምልክት ካየህ በኋላ ማድረግ ያለብህ ትክክለኛ ተግባር የቱ ነው?" }
+  options:
+    - { text: { am: "ቆመህ ባቡር እየመጣ አለመሆኑን ካረጋገጥክ በኋላ በጥንቃቄ ማቋረጥ" }, correct: true }
+    - { text: { am: "መዝጊያው እስኪከፈት ድረስ ብቻ መጠበቅ" } }
+    - { text: { am: "ፍጥነት ጨምረህ ማቋረጫውን በፍጥነት ማለፍ" } }
+    - { text: { am: "ሳትቆም ጡሩምባ እያሰማህ ማለፍ" } }
+  explanation: { am: "በምልክቱ ላይ የሚታየው የእንፋሎት ባቡር መዝጊያ የሌለው የባቡር ሐዲድ ማቋረጫ እንዳለ ያሳያል። መዝጊያ ስለሌለ ባቡር የሚመጣ መሆኑን የምታረጋግጠው አንተው ነህ፤ ቆመህ ግራና ቀኝ ተመልክተህ ብቻ እለፍ። (📖 1.1.1)" }
+
+- code: q-1.1.1-004
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/20.png
+  status: published
+  sourceRef: "book:1.1.1 sign 20"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ተማሪዎች የሚበዙበት አካባቢ" }, correct: true }
+    - { text: { am: "ብዙ እግረኞች የሚተላለፉበት አካባቢ" } }
+    - { text: { am: "የህጻናት መጫወቻ ቦታ" } }
+    - { text: { am: "የአካል ጉዳተኞች መተላለፊያ" } }
+  explanation: { am: "ቦርሳ የያዙ ሁለት ልጆች የሚታዩበት ይህ ምልክት በአቅራቢያው ትምህርት ቤት ስላለ ተማሪዎች በብዛት እንደሚገኙ ያስጠነቅቃል። ልጆች ድንገት መንገድ ሊያቋርጡ ስለሚችሉ በዝግታ እና በንቃት አሽከርክር። (📖 1.1.1)" }
+
+- code: q-1.1.1-005
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/15.png
+  status: published
+  sourceRef: "book:1.1.1 sign 15"
+  text: { am: "ይህ ምልክት ሲያጋጥምህ እንዴት ማሽከርከር ይገባሃል?" }
+  options:
+    - { text: { am: "ዝቅተኛ (ከባድ) ማርሽ አስገብተህ በጥንቃቄ መውረድ" }, correct: true }
+    - { text: { am: "ማርሹን ነጻ አድርገህ መውረድ" } }
+    - { text: { am: "ቁልቁለቱን ቶሎ ለመጨረስ ፍጥነት መጨመር" } }
+    - { text: { am: "ሞተሩን አጥፍተህ መውረድ" } }
+  explanation: { am: "ይህ ምልክት ወደፊት አደገኛ ቁልቁለት እንዳለ ያሳያል፤ ቁጥሩ የቁልቁለቱን መጠን ያመለክታል። ከባድ ማርሽ ማስገባት የሞተሩ ኃይል ተሽከርካሪውን እንዲቆጣጠር ይረዳል፤ በፍሬን ብቻ መተማመን ፍሬኑን ያግላል። (📖 1.1.1)" }
+
+- code: q-1.1.1-006
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/27.png
+  status: published
+  sourceRef: "book:1.1.1 sign 27"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "ክብ አደባባይ" }, correct: true }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ" } }
+    - { text: { am: "የትራፊክ መብራት" } }
+    - { text: { am: "Y ቅርፅ ያለው መገናኛ" } }
+  explanation: { am: "በቀስቶች የተከፋፈለው ክብ ቅርፅ ወደፊት ክብ አደባባይ እንዳለ ያሳያል። ወደ አደባባዩ ስትቃረብ ፍጥነትህን ቀንሰህ ተጠንቅቀህ ግባ። (📖 1.1.1)" }
+
+- code: q-1.1.1-007
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "book:1.1.1 sign 16"
+  text: { am: "የባቡር ሐዲድ ማቋረጫ መቃረቡን ከሚያሳዩት ተደጋጋሚ ምልክቶች መካከል ሦስት ሠረዝ ያለው ምልክት ማቋረጫው በምን ያህል ርቀት ላይ እንዳለ ያሳያል?" }
+  options:
+    - { text: { am: "በ250 ሜትር" }, correct: true }
+    - { text: { am: "በ170 ሜትር" } }
+    - { text: { am: "በ100 ሜትር" } }
+    - { text: { am: "በ50 ሜትር" } }
+  explanation: { am: "ሠረዞቹ ወደ ማቋረጫው ስትቃረብ ይቀንሳሉ፤ ሦስት ሠረዝ በ250 ሜትር፣ ሁለት ሠረዝ በ170 ሜትር፣ አንድ ሠረዝ ደግሞ በ100 ሜትር ርቀት ላይ ማቋረጫ እንዳለ ያመለክታሉ። (📖 1.1.1)" }
+
+- code: q-1.1.1-008
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "book:1.1.1 intro"
+  text: { am: "የሚያስጠነቅቁ የመንገድ ዳር ምልክቶች ቅርጽ ምንድን ነው?" }
+  options:
+    - { text: { am: "ሦስት ማዕዘን" }, correct: true }
+    - { text: { am: "ክብ" } }
+    - { text: { am: "አራት ማዕዘን" } }
+    - { text: { am: "ስምንት ጎን" } }
+  explanation: { am: "የሚያስጠነቅቁ ምልክቶች በሦስት ማዕዘን ቅርጽ ይሰራሉ። ቅርጹን ብቻ አይተህ ወደፊት አደጋ ሊኖር እንደሚችል ቀድመህ ማወቅ ትችላለህ። (📖 1.1.1)" }
+
+- code: q-1.1.1-009
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "book:1.1.1 intro"
+  text: { am: "የሚያስጠነቅቅ ምልክት ቀለም አቀማመጥ የትኛው ነው?" }
+  options:
+    - { text: { am: "ቀይ ክፈፍ፣ ነጭ መደብ እና ጥቁር ምስል" }, correct: true }
+    - { text: { am: "ሰማያዊ መደብ እና ነጭ ምስል" } }
+    - { text: { am: "ቢጫ መደብ እና ጥቁር ምስል" } }
+    - { text: { am: "አረንጓዴ መደብ እና ነጭ ጽሑፍ" } }
+  explanation: { am: "የሚያስጠነቅቁ ምልክቶች ዙሪያቸው በቀይ ቀለም የተከበበ ሲሆን መልዕክታቸው በነጭ መደብ ላይ በጥቁር ቀለም በምስል፣ በቀስት፣ በቁጥር ወይም በምልክት ይገለጻል። (📖 1.1.1)" }
+
+- code: q-1.1.1-010
+  type: TRUE_FALSE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "book:1.1.1 intro"
+  text: { am: "የሚያስጠነቅቁ ምልክቶች ዋና ዓላማ አሽከርካሪው ወደፊት ስለሚያጋጥመው አደገኛ ሁኔታ አስቀድሞ እንዲያውቅ ማድረግ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። እነዚህ ምልክቶች የሚተከሉት አሽከርካሪው አደጋውን ከመድረሱ በፊት እንዲያውቅና ፍጥነቱን ቀንሶ ጥንቃቄ እንዲያደርግ ነው። (📖 1.1.1)" }
+
+- code: q-1.1.1-011
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 3
+  shuffleOptions: false
+  status: published
+  sourceRef: "book:1.1.1 signs 13, 14, 17"
+  text: { am: "ከሚከተሉት ውስጥ ወደፊት የባቡር ሐዲድ ማቋረጫ እንዳለ የሚያስጠነቅቀው የትኛው ምልክት ነው?" }
+  options:
+    - { text: { am: "መዝጊያ ያለው የባቡር ሐዲድ ማቋረጫ ምልክት" } }
+    - { text: { am: "መዝጊያ የሌለው የባቡር ሐዲድ ማቋረጫ ምልክት" } }
+    - { text: { am: "ባለሁለት ሐዲድ ማቋረጫ ምልክት" } }
+    - { text: { am: "ሁሉም መልስ ናቸው" }, correct: true }
+  explanation: { am: "ሦስቱም ምልክቶች የባቡር ሐዲድ ማቋረጫ መቃረቡን ያስጠነቅቃሉ፤ የሚለያዩት ማቋረጫው መዝጊያ ያለው መሆኑን ወይም የሐዲዶቹን ብዛት በማሳየት ነው። ስለዚህ 'ሁሉም መልስ ናቸው' ትክክል ነው። (📖 1.1.1)" }
+
+- code: q-1.1.1-012
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/12.png
+  status: published
+  sourceRef: "book:1.1.1 sign 12"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "እየጠበበ የሚሄድ መንገድ" }, correct: true }
+    - { text: { am: "ጠባብ ድልድይ" } }
+    - { text: { am: "የተከፈለ መንገድ መጀመሪያ" } }
+    - { text: { am: "የአስፋልት መንገድ መጨረሻ" } }
+  explanation: { am: "የመንገዱ ሁለት ጠርዞች ወደ ውስጥ መጥበባቸው ወደፊት መንገዱ እንደሚጠብ ያሳያል። በግራና በቀኝ ያሉ ተሽከርካሪዎችን ተመልክተህ ቦታ ተሰጣጥተህ እለፍ። (📖 1.1.1)" }

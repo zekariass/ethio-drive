@@ -1,0 +1,1477 @@
+{
+  "common": {
+    "appName": "ዜይ ድራይቭ",
+    "tagline": "የመንጃ ፈቃድ ፈተናዎን በልበ ሙሉነት ይለፉ",
+    "getStarted": "አሁን ይጀምሩ",
+    "signIn": "ወደ አካውንትዎ ይግቡ",
+    "signUp": "አካውንት ይፍጠሩ/ይመዝገቡ",
+    "signOut": "ይውጡ",
+    "back": "ወደ ኋላ ይመለሱ",
+    "continue": "ይቀጥሉ",
+    "submit": "ይላኩ",
+    "cancel": "ይሰርዙ",
+    "save": "የመዝግቡ",
+    "delete": "ያጥፉ",
+    "edit": "ያስተካክሉ",
+    "loading": "በመክፈት ላይ ነው...",
+    "error": "ስህተት",
+    "success": "ተሳክቷል",
+    "changeLanguage": "ቋንቋ ይቀይሩ",
+    "theme": "ገጽታ",
+    "themeLight": "ብሩህ",
+    "themeDark": "ጨለማ",
+    "themeSystem": "እንደ መሣሪያው",
+    "retry": "እንደገና ይሞክሩ",
+    "close": "ዝጋ",
+    "offline": "ከኢንተርኔት ጋር አልተገናኙም። ግንኙነትዎን ያረጋግጡ።",
+    "somethingWrong": "የሆነ ችግር ተፈጥሯል",
+    "free": "ነጻ",
+    "premium": "ፕሪሚየም",
+    "locked": "የተቆለፈ",
+    "unlock": "ክፈት",
+    "next": "ቀጣይ",
+    "previous": "ቀዳሚ",
+    "finish": "ጨርስ",
+    "optionLetters": "ሀ,ለ,ሐ,መ,ሠ"
+  },
+  "mockTest": {
+    "officialPractice": "ፈተና ልምምድ ማድረጊያ",
+    "testInfo": "የፈተና ኢንፎርሜሽን",
+    "questions": "ጥያቄዎች",
+    "minutes": "ደቂቃዎች",
+    "pass": "አልፈዋል",
+    "noHelpAvailable": "እርዳታ አልተገኘም",
+    "rules": "ህጎች",
+    "timed": "በጊዜ የተገደበ",
+    "canReviewFlagged": "ጥያቄዎችን ምልክት አድርገው በኋላ መገምገም ይችላሉ",
+    "canChangeAnswers": "መልሶችን መቀየር ይችላሉ",
+    "noExplanations": "በፈተናው ወቅት ማብራሪያ አይታይም",
+    "cannotPause": "ሰዓቱን ለአፍታ ማቆም አይቻልም",
+    "beginMockTest": "የሙከራ ፈተና ይጀምሩ",
+    "reviewAnswers": "መልሶችን እንደገና ይገምግሙ",
+    "submitTest": "ፈተናውን ይላኩ",
+    "passed": "አልፈዋል!",
+    "failed": "አላለፉም",
+    "required": "አስፈላጊ ነው",
+    "performance": "አፈጻጸም",
+    "right": "ትክክል",
+    "wrong": "የተሳሳተ",
+    "time": "ሰዓት",
+    "categoryBreakdown": "ምድቦች",
+    "weakAreas": "ደካማ አካባቢዎች",
+    "review": "እንደገና ይዩ",
+    "retake": "እንደገና ይውሰዱ"
+  },
+  "leaderboard": {
+    "title": "የመሪዎች ሰሌዳ",
+    "daily": "ዕለታዊ",
+    "weekly": "ሳምንታዊ",
+    "monthly": "ወርሃዊ",
+    "topPlayers": "ምርጥ ተማሪዎች",
+    "yourRank": "የእርስዎ ደረጃ",
+    "subtitle": "ደረጃዎን ለማሻሻል የበለጠ ይለማመዱ",
+    "points": "ነጥብ",
+    "you": "እርስዎ",
+    "accuracyValue": "{value}%",
+    "secondsValue": "{value} ሰከንድ",
+    "rankSummary": "ደረጃ {rank} · {accuracy}% ትክክል · በጥያቄ {seconds} ሰከንድ",
+    "emptyTitle": "እስካሁን ደረጃ የለም",
+    "emptyBody": "በመሪዎች ሰሌዳው ላይ ለመታየት መለማመድ ይጀምሩ።",
+    "howItWorksTitle": "እንዴት ይሠራል",
+    "howItWorksBody": "ለትክክለኛ መልሶች ነጥብ ያገኛሉ። ትክክለኛነትም ፍጥነትም ይቆጠራሉ።",
+    "climbTitle": "ደረጃዎን ያሳድጉ",
+    "climbBody": "በመደበኛነት በመለማመድ ወደ ላይ ይውጡ፣ ቀዳሚነትዎንም ይጠብቁ።",
+    "top3Title": "ምርጥ 3",
+    "top3Body": "በየጊዜው ምርጥ የሆኑት ሦስት ተማሪዎች ጎልተው ይታያሉ።"
+  },
+  "profile": {
+    "settingsPage": {
+      "backToProfile": "ወደ መገለጫ ይመለሱ",
+      "title": "ቅንብሮች",
+      "subtitle": "መተግበሪያውን እርስዎ በሚማሩበት መንገድ ያስተካክሉ",
+      "accountTitle": "አካውንት",
+      "accountHint": "የመግቢያ መረጃዎ",
+      "fullName": "ሙሉ ስም",
+      "email": "ኢሜይል",
+      "verified": "ተረጋግጧል",
+      "needHelp": "የሚቀየር ነገር አለ?",
+      "contactSupport": "ድጋፍ ሰጪን ያግኙ",
+      "languageTitle": "ቋንቋ",
+      "appLanguage": "የመተግበሪያ ቋንቋ",
+      "appLanguageHint": "የምናሌዎች፣ የቁልፎች እና የመልዕክቶች ቋንቋ",
+      "contentLanguage": "የጥያቄዎች ቋንቋ",
+      "contentLanguageHint": "ለጥያቄዎች፣ ለማብራሪያዎች እና ለጠቃሚ ምክሮች የሚውል ቋንቋ",
+      "manageStudyLanguages": "የጥናት ቋንቋዎችን ያስተዳድሩ",
+      "appearanceTitle": "ገጽታ",
+      "themeHint": "ብሩህ ወይም ጨለማ ገጽታ ይምረጡ፣ ወይም የመሣሪያዎን ይከተሉ",
+      "notificationsTitle": "ማሳወቂያዎች",
+      "emailNotifications": "የኢሜይል መረጃዎች",
+      "emailNotificationsHint": "ዜናዎች እና የአካውንት መረጃዎች በኢሜይል",
+      "dailyReminders": "ዕለታዊ ማስታወሻ",
+      "dailyRemindersHint": "በየቀኑ እንዲለማመዱ የሚያስታውስ",
+      "learningTitle": "ትምህርት",
+      "showExplanations": "ማብራሪያዎችን አሳይ",
+      "showExplanationsHint": "ከመለሱ በኋላ የመልሱን ማብራሪያ ያሳያል",
+      "showTips": "ጠቃሚ ምክሮችን አሳይ",
+      "showTipsHint": "ከጥያቄዎች ጋር አጋዥ ምክሮችን ያሳያል"
+    },
+    "jurisdictionsPage": {
+      "backToProfile": "ወደ መገለጫ ይመለሱ",
+      "title": "ክልሎች",
+      "subtitle": "የመንጃ ፈቃድ ፈተናውን የሚዘጋጁበትን ክልል ይምረጡ",
+      "add": "ክልል ጨምር",
+      "active": "ንቁ",
+      "activate": "ንቁ አድርግ",
+      "remove": "አስወግድ",
+      "removeLabel": "{name}ን አስወግድ",
+      "removeTitle": "ይህን ክልል ያስወግዱ?",
+      "removeBody": "{name} ከዝርዝርዎ ይወገዳል። በኋላ እንደገና መጨመር ይችላሉ።",
+      "emptyTitle": "እስካሁን ምንም ክልል የለም",
+      "emptyBody": "መማር ለመጀመር ክልል ይጨምሩ።",
+      "selectCountry": "አገር ይምረጡ",
+      "whichCountry": "ለየትኛው አገር ነው የሚዘጋጁት?",
+      "selectJurisdiction": "ክልል ይምረጡ",
+      "chooseIn": "በ{country} ያሉ ክልሎች",
+      "backToCountries": "ወደ አገሮች ይመለሱ",
+      "allAdded": "በ{country} ያሉትን ክልሎች በሙሉ ጨምረዋል"
+    }
+  },
+  "revisionStartPage": {
+    "title": "መማር ጀምር",
+    "subtitle": "የመማሪያ ክፍለ ጊዜዎን ለመጀመር ምድብ ይምረጡ።",
+    "subcategorySubtitle": "በ{category} ውስጥ ንዑስ ምድብ ይምረጡ",
+    "backToCategories": "ወደ ምድቦች ተመለስ",
+    "noCategoriesTitle": "ምንም ምድቦች አልተገኙም",
+    "noCategoriesDescription": "ምድቦች ለእርስዎ ክልል ሲጨመሩ እዚህ ይታያሉ።",
+    "subcategories": "ንዑስ ምድቦች",
+    "subcategoriesCount": "{count} ንዑስ ምድቦች",
+    "progress": "እድገት",
+    "questionsCount": "{attempted}/{total} ጥያቄዎች",
+    "accuracy": "{value}% ትክክለኛነት",
+    "missingLicenceCategory": "መማር ከመጀመርዎ በፊት ከጎን ሜኑ የፍቃድ ምድብ ይምረጡ።",
+    "sessionChoiceTitle": "ልትቀጥሉ ወይስ ዳግም ልትጀምሩ?",
+    "sessionChoiceDescription": "በ{category} ውስጥ እንዴት መቀጠል እንደምትፈልጉ ይምረጡ።",
+    "continueSession": "ክፍለ ጊዜን ቀጥል",
+    "restartSession": "ክፍለ ጊዜን ዳግም ጀምር",
+    "completedSessionTitle": "ክፍለ ጊዜው ተጠናቋል",
+    "completedSessionDescription": "ለ{category} ይህን ክፍለ ጊዜ ጨርሰዋል። አዲስ ክፍለ ጊዜ ይጀምሩ ወይም ሙከራዎችዎን ይመልከቱ።",
+    "reviewAttempts": "ሙከራዎችን ይመልከቱ",
+    "startNewSession": "አዲስ ክፍለ ጊዜ ጀምር",
+    "questionCountTitle": "ስንት ጥያቄዎች?",
+    "questionCountDescription": "ለ{category} ልምምድ የሚፈልጉትን የጥያቄ ብዛት ይምረጡ።",
+    "count10": "10 ጥያቄዎች",
+    "count20": "20 ጥያቄዎች",
+    "count50": "50 ጥያቄዎች",
+    "countAll": "ሁሉም ጥያቄዎች",
+    "startSession": "ክፍለ ጊዜ ጀምር",
+    "cancel": "ሰርዝ",
+    "allDoneTitle": "ሁሉም ተጠናቋል",
+    "allDoneDescription": "በ{category} ውስጥ ሁሉንም ጥያቄዎች ጨርሰዋል። እንደገና ለመሞከር ዳግም ያስጀምሩ።",
+    "restart": "ዳግም አስጀምር",
+    "restartingSession": "እንደገና በማስጀመር ላይ...",
+    "startingSession": "የመማሪያ ክፍለ ጊዜዎን በመጀመር ላይ...",
+    "preparingQuestions": "ለእርስዎ {count} ጥያቄዎች በማዘጋጀት ላይ",
+    "completedSummary": "ከ{total} ርዕሶች {completed} ተጠናቀዋል",
+    "remainingSummary": "ለመጨረስ {count} ርዕሶች ቀርተዋል",
+    "history": "ታሪክ"
+  },
+  "revisionPracticePage": {
+    "title": "ልምምድ",
+    "reviewTitle": "ሙከራዎችን ይመልከቱ",
+    "backToCategories": "ወደ ምድቦች ተመለስ",
+    "questionNumber": "ጥያቄ {index}",
+    "noQuestionsFound": "ምንም ጥያቄ አልተገኘም",
+    "openSettings": "የጥያቄ ብዛት ቅንብር ክፈት",
+    "showExplanation": "ማብራሪያ አሳይ",
+    "hideExplanation": "ማብራሪያ ደብቅ",
+    "showTip": "ቲፕ አሳይ",
+    "hideTip": "ቲፕ ደብቅ",
+    "explanation": "ማብራሪያ",
+    "tips": "ምክሮች",
+    "tipNumber": "ቲፕ {index}",
+    "flag": "ምልክት አድርግ",
+    "unflag": "ምልክት አስወግድ",
+    "submitting": "መልስዎን በማስገባት ላይ...",
+    "previous": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "finish": "ጨርስ",
+    "questionCountTitle": "የጥያቄ ብዛት ምርጫ",
+    "questionCountSettingsDescription": "ለዚህ ምድብ የጥያቄ ብዛት ምርጫዎን ይቀይሩ። ማስቀመጥ ሲደረግ ክፍለ ጊዜው እንደገና ይጀመራል።",
+    "count10": "10 ጥያቄዎች",
+    "count20": "20 ጥያቄዎች",
+    "count50": "50 ጥያቄዎች",
+    "countAll": "ሁሉም ጥያቄዎች",
+    "cancel": "ሰርዝ",
+    "saveAndRestart": "አስቀምጥ እና ዳግም አስጀምር",
+    "questionsReviewed": "{count} ጥያቄዎች ተገምግመዋል",
+    "questionOf": "ጥያቄ {current} ከ {total}",
+    "startAgain": "ዳግም ጀምር"
+  },
+  "loginPage": {
+    "welcomeBack": "እንኳን ደህና ተመለሱ!",
+    "subtitle": "ካቆሙበት ለመቀጠል ወደ አካውንትዎ ይግቡ።",
+    "emailLabel": "ኢሜይል",
+    "passwordLabel": "የይለፍ ቃል",
+    "forgotPassword": "የይለፍ ቃል ረሱ?",
+    "signingIn": "እየገቡ ነው…",
+    "signIn": "ይግቡ",
+    "noAccount": "ዜይ ድራይቭን ገና አልተጠቀሙም?",
+    "createOne": "ነጻ አካውንት ይክፈቱ",
+    "emailRequired": "እባክዎ ኢሜይልዎን ያስገቡ።",
+    "invalidEmail": "ኢሜይሉ ትክክል አይመስልም። እባክዎ ያረጋግጡ።",
+    "passwordRequired": "እባክዎ የይለፍ ቃልዎን ያስገቡ።",
+    "invalidCredentials": "ኢሜይል ወይም የይለፍ ቃል ትክክል አይደለም። እባክዎ እንደገና ይሞክሩ።",
+    "emailPlaceholder": "name@example.com",
+    "googleFailed": "በGoogle መግባት አልተሳካም። እባክዎ እንደገና ይሞክሩ።"
+  },
+  "registerPage": {
+    "createAccount": "አካውንትዎን ይፍጠሩ",
+    "selectCountry": "ሀገርዎን ይምረጡ",
+    "selectJurisdiction": "ክልልዎን ይምረጡ",
+    "back": "ተመለስ",
+    "loadingCountries": "ሀገሮች በመጫን ላይ…",
+    "loadingRegions": "ክልሎች በመጫን ላይ…",
+    "noJurisdictions": "ለዚህ ሀገር እስካሁን የሚገኝ ክልል የለም።",
+    "fullNameLabel": "ሙሉ ስም",
+    "emailLabel": "ኢሜይል",
+    "passwordLabel": "የይለፍ ቃል",
+    "confirmPasswordLabel": "የይለፍ ቃሉን ያረጋግጡ",
+    "creatingAccount": "አካውንትዎ እየተፈጠረ ነው…",
+    "createAccountBtn": "አካውንት ይፍጠሩ",
+    "alreadyHaveAccount": "አካውንት አለዎት?",
+    "signIn": "ይግቡ",
+    "fullNameRequired": "እባክዎ ሙሉ ስምዎን ያስገቡ።",
+    "emailRequired": "እባክዎ ኢሜይልዎን ያስገቡ።",
+    "invalidEmail": "ኢሜይሉ ትክክል አይመስልም። እባክዎ ያረጋግጡ።",
+    "passwordRequired": "እባክዎ የይለፍ ቃል ይምረጡ።",
+    "passwordMinLength": "የይለፍ ቃሉ ቢያንስ 8 ቁምፊዎች ሊኖሩት ይገባል።",
+    "passwordsNoMatch": "የይለፍ ቃሎቹ አይመሳሰሉም።",
+    "registrationFailed": "አካውንትዎን መፍጠር አልቻልንም። እባክዎ እንደገና ይሞክሩ።",
+    "countryStepHint": "የመንጃ ፈቃድ ፈተናዎን የት ይወስዳሉ?",
+    "jurisdictionStepHint": "ትክክለኛዎቹን ጥያቄዎች እንድናሳይዎ ክልልዎን ይምረጡ።",
+    "formStepHint": "ሊጨርሱ ነው! ጥቂት መረጃ ብቻ ይቀራል።",
+    "stepOf": "ደረጃ {current} ከ{total}",
+    "change": "ቀይር",
+    "loadFailed": "ዝርዝሩን መጫን አልቻልንም። ግንኙነትዎን አረጋግጠው እንደገና ይሞክሩ።",
+    "retry": "እንደገና ይሞክሩ",
+    "noCountries": "ለጊዜው የሚገኝ ሀገር የለም።",
+    "fullNamePlaceholder": "ለምሳሌ፦ አበበ ከበደ",
+    "emailPlaceholder": "name@example.com",
+    "termsNote": "አካውንት በመፍጠርዎ <terms>የአገልግሎት ውሉን</terms> እና <privacy>የግላዊነት ፖሊሲውን</privacy> ተቀብለዋል።",
+    "googleFailed": "በGoogle መግባት አልተሳካም። እባክዎ እንደገና ይሞክሩ።"
+  },
+  "mockTestStartPage": {
+    "noConfigTitle": "የሙከራ ፈተና አልተገኘም",
+    "noConfigDescription": "ለእርስዎ ክልል የሙከራ ፈተና አልተገኘም።",
+    "totalQuestions": "ሁሉም ጥያቄዎች",
+    "duration": "የጊዜ ገደብ",
+    "passMark": "ማለፊያ ነጥብ",
+    "practiceExam": "የልምምድ ፈተና",
+    "mockTest": "የሙከራ ፈተና",
+    "subtitle": "እውነተኛውን ፈተና በሚመስል የሙከራ ፈተና ይዘጋጁ፣ ዝግጁነትዎንም ይለኩ",
+    "licenceCategoryRequired": "የመንጃ ፍቃድ አይነት ያስፈልጋል",
+    "licenceCategoryRequiredDesc": "ከመጀመርዎ በፊት በግራ ጎን በኩል የመንጃ ፍቃድ አይነት ይምረጡ።",
+    "beforeYouBegin": "ከመጀመርዎ በፊት",
+    "instruction1": "ጥያቄዎች ከሁሉም ምድቦች ይመረጣሉ",
+    "instruction2": "ፈተናውን በ{minutes} ደቂቃ ውስጥ ያጠናቅቁ",
+    "instruction3": "ለማለፍ {passMark} በትክክል መመለስ አለብዎት፡ ({passPercentage}%)",
+    "instruction4": "ጊዜው ሲያልቅ ፈተናው በራሱ ጊዜ ይላክና ያበቃል",
+    "instruction5": "ጊዜው ከማለቁ በፊት ቀድመው መጨረስ ይችላሉ",
+    "instruction6": "ገጹን እንደገና ቢከፍቱትም እስካሁን የሰሩት አይጠፋም",
+    "startMockTest": "የሙከራ ፈተና ይጀምሩ",
+    "viewTestHistory": "የከዚህ በፊት የፈተና ታሪኮችን ይመልከቱ",
+    "loadingConfig": "የፈተናው ዝርዝር በመጫን ላይ…",
+    "minutesValue": "{count} ደቂቃ",
+    "passMarkValue": "{passMark}/{total}",
+    "passPercentageValue": "({percent}%)",
+    "premiumTitle": "ፕሪሚየም፦ ያልተገደበ የሙከራ ፈተና",
+    "premiumBody": "ከእውነተኛው ፈተና በፊት የሚፈልጉትን ያህል የሙከራ ፈተና ይውሰዱ።",
+    "freeTitle": "ነጻ ዕቅድ፦ የተወሰነ የሙከራ ፈተና",
+    "freeBody": "ነጻ አካውንት የተወሰኑ የሙከራ ፈተናዎችን ብቻ ያካትታል። ያልተገደበ ፈተናና ሁሉንም ጥያቄዎች ለማግኘት ወደ ፕሪሚየም ያሳድጉ።",
+    "upgrade": "ወደ ፕሪሚየም ያሳድጉ"
+  },
+  "mockTestResultsPage": {
+    "loadingResults": "ውጤቶች በመክፈት ላይ ነው…",
+    "noResultsFound": "ውጤቶች አልተገኙም",
+    "noTestResultsFound": "የፈተና ውጤቶች አልተገኙም",
+    "failedToLoadResults": "ውጤቶችን መክፈት አልተቻለም",
+    "backToHistory": "ወደ ፈተና ታሪክ ይመለሱ",
+    "youPassed": "እንኳን ደስ አለዎት፤ አልፈዋል!",
+    "notPassed": "በዚህ ጊዜ አላለፉም",
+    "score": "ውጤት",
+    "timeTaken": "የወሰደው ጊዜ",
+    "passMark": "የማለፊያ ነጥብ",
+    "performanceByCategory": "አፈጻጸም በምድብ",
+    "questionReview": "የጥያቄዎች ግምገማ",
+    "incorrectOnly": "የተሳሳቱ ብቻ",
+    "showAll": "ሁሉንም አሳይ",
+    "allCorrect": "ሁሉም ጥያቄዎች በትክክል ተመልሰዋል!",
+    "questionOf": "ጥያቄ {current} ከ {total}",
+    "correct": "ትክክል",
+    "incorrect": "የተሳሳተ",
+    "yourAnswer": "የእርስዎ መልስ",
+    "correctAnswer": "ትክክለኛው መልስ",
+    "explanation": "ማብራሪያ",
+    "takeAnotherTest": "ፈተናውን እንደገና ይውሰዱ",
+    "backToDashboard": "ወደ መነሻ ገጽ",
+    "notAnswered": "አልተመለሰም",
+    "passedBadge": "አልፈዋል",
+    "failedBadge": "አላለፉም",
+    "scoreSummary": "ከ{total} ጥያቄዎች ውስጥ {correct} በትክክል መልሰዋል።",
+    "passedBody": "በጣም ጥሩ! ለእውነተኛው ፈተና ዝግጁ እየሆኑ ነው።",
+    "failedBody": "ከታች የተሳሳቱትን ጥያቄዎች ይገምግሙና እንደገና ይሞክሩ።",
+    "categoriesCount": "{count} ምድቦች",
+    "viewHistory": "የፈተና ታሪክ"
+  },
+  "mockTestHistoryPage": {
+    "title": "የሙከራ ፈተና ታሪክ",
+    "subtitle": "ያለፉ የሙከራ ፈተና ሙከራዎችዎን ይገምግሙ",
+    "newTest": "አዲስ ፈተና",
+    "noHistoryYet": "የፈተና ታሪክ አልተገኘም",
+    "takeFirstTest": "የመጀመሪያ ሙከራ ፈተናዎን ይውሰዱ",
+    "passed": "አልፈዋል",
+    "failed": "አላለፉም",
+    "score": "ውጤት",
+    "time": "ጊዜ",
+    "details": "ዝርዝሮች",
+    "prev": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "loading": "የፈተና ታሪክዎ በመጫን ላይ…",
+    "noHistoryBody": "ውጤቶችዎንና እድገትዎን እዚህ ለማየት በጊዜ የተገደበ የሙከራ ፈተና ይውሰዱ።",
+    "pagination": "ገጾች",
+    "pageOf": "ገጽ {page} ከ{total}"
+  },
+  "mockTestTestPage": {
+    "invalidParams": "ትክክል ያልሆነ የፈተና መለኪያዎች። እባክዎ ከሙከራ ፈተና ገጽ ላይ ይጀምሩ።",
+    "failedToLoadTest": "ፈተናውን መክፈት አልተቻለም",
+    "failedToSubmitTest": "ፈተናውን መላክ አልተቻለም",
+    "error": "ስህተት",
+    "timesUp": "ጊዜው አልቋል!",
+    "timesUpDesc": "የፈተና ጊዜዎ አልቋል። መልሶችዎ አሁን እየተላኩ ነው...",
+    "submitTestTitle": "ፈተናውን ይላኩ?",
+    "questionsRemain": "{count} ጥያቄዎች ገና አልተመለሱም።",
+    "continue": "ፈተናውን ይቀጥሉ",
+    "submitting": "በመላክ ላይ…",
+    "submit": "ይላኩ",
+    "mockTest": "የሙከራ ፈተና",
+    "answered": "የተመለሱ",
+    "previous": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "backToStart": "ወደ ሙከራ ፈተና ገጽ ይመለሱ",
+    "loadingTest": "ፈተናዎ በመጫን ላይ…",
+    "enlargeImage": "ምስሉን ያስፉ",
+    "imagePreview": "የምስል ቅድመ እይታ",
+    "notAnswered": "ያልተመለሰ",
+    "flagged": "ምልክት የተደረገበት",
+    "current": "አሁን ያሉበት",
+    "goToQuestion": "ወደ ጥያቄ {number} ይሂዱ",
+    "questionCounter": "ጥያቄ {current} ከ{total}",
+    "timeRemaining": "የቀረው ጊዜ",
+    "openNavigator": "ሁሉንም ጥያቄዎች አሳይ",
+    "answeredOf": "ከ{total} ውስጥ {answered} ተመልሰዋል",
+    "questionNumber": "ጥያቄ {number}",
+    "flag": "ለግምገማ ምልክት ያድርጉ",
+    "unflag": "ምልክቱን ያንሱ",
+    "navigator": "ጥያቄዎች",
+    "submitTest": "ፈተናውን ያስረክቡ",
+    "submitTestDesc": "ከ{total} ጥያቄዎች ውስጥ {answered} መልሰዋል። ካስረከቡ በኋላ መልሶችዎን መቀየር አይችሉም።",
+    "flaggedRemain": "{count} ጥያቄዎች ለግምገማ ምልክት ተደርጎባቸዋል።",
+    "pleaseWait": "እባክዎ ይጠብቁ…"
+  },
+  "revisionHistoryPage": {
+    "backToCategories": "ወደ ምድቦች ይመለሱ",
+    "sessionHistory": "የሙከራ ታሪክ",
+    "startAgain": "እንደገና ይጀምሩ",
+    "starting": "በመጀመር ላይ ነው…",
+    "noCompletedSessions": "ለዚህ ምድብ ያለቀ ሙከራ አልተገኘም።",
+    "latest": "የቅርብ ጊዜ",
+    "attempt": "ሙከራ {number}",
+    "correct": "ትክክል",
+    "incorrect": "የተሳሳተ",
+    "previous": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "noCompletedSessionsHint": "ውጤትዎን እዚህ ለማየት በዚህ ርዕስ አንድ ክፍለ ጊዜ ያጠናቅቁ።",
+    "summaryTitle": "የክፍለ ጊዜው ማጠቃለያ",
+    "total": "ጠቅላላ",
+    "questionsTitle": "ጥያቄዎች",
+    "pageOf": "ገጽ {current} ከ{total}",
+    "pagination": "ገጾች",
+    "noData": "እስካሁን መልስ የለም",
+    "accuracyLabel": "ትክክል",
+    "gradeExcellent": "እጅግ በጣም ጥሩ",
+    "gradeGood": "ጥሩ",
+    "gradeFair": "መካከለኛ",
+    "gradeNeedsWork": "ተጨማሪ ልምምድ ያስፈልጋል",
+    "ofTotal": "ከ{total} {value}",
+    "enlargeImage": "ምስሉን አስፋ",
+    "imagePreview": "የምስል ቅድመ እይታ"
+  },
+  "profilePage": {
+    "title": "መገለጫ",
+    "emailVerified": "ኢሜይል ተረጋግጧል",
+    "memberSince": "ከ{date} ጀምሮ አባል",
+    "progress": "የእርስዎ እድገት",
+    "questionsProgress": "{completed}/{total} ጥያቄዎች",
+    "yourJurisdictions": "የእርስዎ ክልሎች",
+    "noJurisdictions": "እስካሁን ምንም ክልል አልተጨመረም",
+    "primary": "ንቁ",
+    "manageJurisdictions": "ክልሎችን ያስተዳድሩ",
+    "logout": "ይውጡ",
+    "defaultName": "ተማሪ",
+    "activeJurisdiction": "ክልል",
+    "licenceCategory": "የመንጃ ፈቃድ ደረጃ",
+    "notSet": "አልተመረጠም",
+    "progressHint": "በሁሉም ርዕሶች የተለማመዷቸው ጥያቄዎች",
+    "continuePracticing": "መለማመድዎን ይቀጥሉ",
+    "noProgressTitle": "እስካሁን ምንም እድገት የለም",
+    "noProgressBody": "የመጀመሪያ ጥያቄዎችዎን ሲመልሱ እድገትዎ እዚህ ይታያል።",
+    "startPracticing": "መለማመድ ይጀምሩ",
+    "jurisdictionCount": "{count, plural, =1 {1 ክልል} other {# ክልሎች}}",
+    "studyLanguages": "የጥናት ቋንቋዎች",
+    "studyLanguagesHint": "ጥያቄዎችን የሚያነቡባቸው ቋንቋዎች",
+    "addLanguage": "ጨምር",
+    "noLanguages": "እስካሁን የጥናት ቋንቋ የለም",
+    "noLanguagesHint": "ጥያቄዎችን በዚያ ቋንቋ ለማንበብ ቋንቋ ይጨምሩ።",
+    "removeLanguage": "{language}ን ያስወግዱ",
+    "addLanguagesTitle": "የጥናት ቋንቋዎችን ይጨምሩ",
+    "addLanguagesHint": "አንድ ወይም ከዚያ በላይ ቋንቋ ይምረጡ።",
+    "selectedCount": "{count, plural, =1 {1 ቋንቋ ተመርጧል} other {# ቋንቋዎች ተመርጠዋል}}",
+    "allLanguagesAdded": "ያሉትን ቋንቋዎች በሙሉ ጨምረዋል",
+    "adding": "በመጨመር ላይ…",
+    "addSelected": "{count, plural, =0 {ጨምር} =1 {1 ቋንቋ ጨምር} other {# ቋንቋዎች ጨምር}}",
+    "languageAddFailed": "ቋንቋዎቹን መጨመር አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "languageRemoveFailed": "ቋንቋውን ማስወገድ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "quickLinks": "የአካውንት አገናኞች",
+    "settingsLink": "ቅንብሮች",
+    "settingsLinkHint": "ቋንቋ፣ ገጽታ እና ማሳወቂያዎች",
+    "jurisdictionsLinkHint": "የሚዘጋጁበትን ክልል ይምረጡ",
+    "flaggedLink": "የተቀመጡ ጥያቄዎች",
+    "flaggedLinkHint": "ለመከለስ ምልክት ያደረጉባቸው ጥያቄዎች",
+    "leaderboardLink": "የመሪዎች ሰሌዳ",
+    "leaderboardLinkHint": "ከሌሎች ተማሪዎች ጋር ያለዎትን ደረጃ ይመልከቱ",
+    "contactLink": "እገዛ እና ግንኙነት",
+    "contactLinkHint": "ስለ አካውንትዎ ወይም ክፍያ ጥያቄዎች",
+    "logoutTitle": "መውጣት ይፈልጋሉ?",
+    "logoutBody": "እድገትዎ ተቀምጧል። በማንኛውም ጊዜ ተመልሰው መግባት ይችላሉ።"
+  },
+  "flagsPage": {
+    "title": "የተቀመጡ ጥያቄዎች",
+    "subtitle": "በኋላ ለመከለስ ምልክት ያደረጉባቸው ጥያቄዎች",
+    "previous": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "page": "ገጽ",
+    "pageNumber": "ገጽ {page}",
+    "pagination": "ገጾች",
+    "emptyTitle": "የተቀመጠ ጥያቄ የለም",
+    "emptyBody": "በልምምድ ወቅት ጥያቄ ላይ ምልክት ሲያደርጉ ለመከለስ እዚህ ይታያል።",
+    "startPracticing": "መለማመድ ይጀምሩ",
+    "answeredCorrectly": "በትክክል ተመልሷል",
+    "answeredIncorrectly": "በስህተት ተመልሷል",
+    "notAnswered": "ገና አልተመለሰም",
+    "showExplanation": "ማብራሪያ",
+    "hideExplanation": "ማብራሪያውን ደብቅ",
+    "showTips": "ጠቃሚ ምክሮች",
+    "hideTips": "ምክሮቹን ደብቅ",
+    "unflag": "ከተቀመጡት አስወግድ",
+    "removing": "በማስወገድ ላይ…",
+    "close": "ዝጋ",
+    "explanation": "ማብራሪያ",
+    "loadingExplanation": "ማብራሪያው በመጫን ላይ ነው…",
+    "tips": "ጠቃሚ ምክሮች",
+    "tipNumber": "ምክር {index}",
+    "loadingTips": "ምክሮቹ በመጫን ላይ ናቸው…",
+    "noTips": "ለዚህ ጥያቄ ምንም ምክር የለም።"
+  },
+  "trafficSignsCategoryPage": {
+    "additionalTab": "ተጨማሪ",
+    "realLifeTab": "የእውነተኛ ህይወት",
+    "backToCategories": "ሁሉም ምድቦች",
+    "subtitle": "ትርጉሙን ለማየት ምልክቱን ይንኩ።",
+    "signsCount": "{count} ምልክቶች",
+    "loadError": "ምልክቶቹን መጫን አልተቻለም",
+    "emptyTitle": "በዚህ ምድብ ውስጥ እስካሁን ምልክት የለም",
+    "signNumber": "ምልክት {number}",
+    "signPosition": "{current} / {total}",
+    "meaning": "ትርጉም",
+    "noMeaning": "እስካሁን ማብራሪያ አልተጨመረም።",
+    "loadMore": "ተጨማሪ ምልክቶችን ይጫኑ",
+    "loadingMore": "በመጫን ላይ…",
+    "previousSign": "ያለፈው ምልክት",
+    "nextSign": "ቀጣዩ ምልክት",
+    "swipeHint": "በምልክቶች መካከል ለመሄድ ያንሸራትቱ ወይም የቀስት ቁልፎችን ይጠቀሙ።",
+    "galleryLabel": "ተጨማሪ ምስሎች",
+    "enlargeImage": "ምስሉን ያስፉ",
+    "enlargedTitle": "የምስል ቅድመ እይታ",
+    "exampleImageAlt": "የምልክቱ የምሳሌ ፎቶ",
+    "video": "ቪዲዮ"
+  },
+  "pwa": {
+    "installTitle": "ዜይ ድራይቭን ይጫኑ",
+    "installDescription": "በአንድ ንክኪ ለመክፈት ዜይ ድራይቭን ወደ መነሻ ገጽዎ ያክሉ።",
+    "benefit1": "ከመነሻ ገጽዎ ቀጥተኛ ተደራሽነት",
+    "benefit2": "በዝግተኛ ኢንተርኔትም በፍጥነት ይከፈታል",
+    "benefit3": "አነስተኛ ዳታ እና ማከማቻ ይጠቀማል",
+    "installNow": "አሁን ይጫኑ",
+    "gotIt": "ገባኝ!",
+    "iosStep1Prefix": "የ",
+    "iosStep1Suffix": "ማጋራት ቁልፍን ይጫኑ",
+    "iosStep2": "ከዛ \"ወደ መነሻ ገጽ ይጨምሩ\" ይጫኑ",
+    "androidManual": "ብራውዘር ላይ (⋮) የሚለውን ክፈቱና \"ወደ መነሻ ገጽ ይጨምሩ\" ወይም \"አፕ ይጫኑ\" የሚለውን ይንኩ",
+    "alreadyInstalled": "ዜይ ድራይቭ በስልክዎ ላይ አስቀድሞ ተጭኗል። ከመነሻ ገጽዎ ይክፈቱት!",
+    "dismiss": "አሁን አይደለም"
+  },
+  "meta": {
+    "appName": "ዜይ ድራይቭ",
+    "title": "ዜይ ድራይቭ፡ የመንጃ ፈቃድ ንድፈ ሐሳብ ፈተናዎን ይለፉ",
+    "description": "የኢትዮጵያን የአሽከርካሪ ማሰልጠኛ መጽሐፍ ይማሩ፣ በፈተና መሰል ጥያቄዎች ይለማመዱ፣ በጊዜ የተገደበ የሙከራ ፈተና ይውሰዱ። በአማርኛ፣ በአፋን ኦሮሞ፣ በትግርኛ እና በእንግሊዝኛ።"
+  },
+  "nav": {
+    "main": "ዋና ማውጫ",
+    "home": "መነሻ",
+    "practice": "ልምምድ",
+    "mockTest": "የሙከራ ፈተና",
+    "trafficSigns": "ምልክቶች",
+    "flags": "የተቀመጡ",
+    "profile": "መገለጫ",
+    "settings": "ቅንብሮች",
+    "pricing": "ዕቅዶች እና ዋጋ",
+    "contact": "እገዛ እና ግንኙነት",
+    "backOffice": "የአስተዳደር ገጽ",
+    "logout": "ውጣ",
+    "login": "ግባ",
+    "account": "መለያ",
+    "learner": "ተማሪ",
+    "menu": "ማውጫ",
+    "openMenu": "ማውጫ ክፈት",
+    "premium": "ፕሪሚየም",
+    "upgradeTitle": "ሁሉንም ይክፈቱ",
+    "upgradeBody": "ሁሉም ርዕሶች፣ ሙሉ የጥያቄ ባንክ እና ያልተገደበ የሙከራ ፈተና።",
+    "seePlans": "ዕቅዶችን ይመልከቱ",
+    "licenceCategory": "የመንጃ ፈቃድ ደረጃ",
+    "loading": "በመጫን ላይ…",
+    "noLicenceCategories": "ምንም የፈቃድ ደረጃ የለም",
+    "book": "መጽሐፍ"
+  },
+  "publicNav": {
+    "howItWorks": "እንዴት ይሠራል",
+    "features": "ባህሪያት",
+    "pricing": "ዋጋ",
+    "faq": "ተደጋጋሚ ጥያቄዎች",
+    "signIn": "ግባ",
+    "startFree": "በነጻ ይጀምሩ",
+    "openApp": "መተግበሪያውን ክፈት",
+    "footerTagline": "ዘመናዊ የኢትዮጵያ የመንጃ ፈቃድ ንድፈ ሐሳብ አሰልጣኝ። ይፋዊውን መጽሐፍ ይማሩ፣ ይለማመዱ፣ ፈተናውን በመጀመሪያ ሙከራ ይለፉ።",
+    "product": "ምርት",
+    "legal": "ሕጋዊ",
+    "contact": "ያግኙን",
+    "terms": "የአገልግሎት ውል",
+    "privacy": "የግላዊነት ፖሊሲ",
+    "cookies": "የኩኪ ፖሊሲ",
+    "accountDeletion": "መለያ ሰርዝ",
+    "rights": "መብቱ በሕግ የተጠበቀ ነው።",
+    "madeIn": "በአዲስ አበባ፣ ኢትዮጵያ የተሠራ"
+  },
+  "store": {
+    "getItOn": "ያውርዱ ከ",
+    "downloadOn": "ያውርዱ ከ"
+  },
+  "pricing": {
+    "eyebrow": "ዕቅዶች",
+    "title": "አንድ ጊዜ ይክፈሉ። ሁሉንም ይክፈቱ።",
+    "subtitle": "ወርሃዊ ምዝገባ ወይም ራስ-ሰር እድሳት የለም። በቴሌብር ወይም በማንኛውም የአሪፍፔይ መንገድ አንድ ጊዜ ከፍለው እስከ ፈተናዎ ድረስ ያጥኑ።",
+    "periodLifetime": "አንድ ጊዜ ክፍያ፣ የዕድሜ ልክ መዳረሻ",
+    "periodMonths": "{count, plural, =1 {ለ1 ወር} other {ለ# ወራት}}",
+    "perMonth": "በወር {price} ብቻ",
+    "sale": "ቅናሽ",
+    "saleEnds": "ቅናሹ የሚያበቃው {date}",
+    "featureAllTopics": "ሁሉም ርዕሶች እና ሁሉም የመጽሐፉ ምዕራፎች",
+    "featureQuestionBank": "ሙሉ የፈተና መሰል ጥያቄዎች ከማብራሪያ ጋር",
+    "featureMockTests": "ያልተገደበ በጊዜ የተወሰነ የሙከራ ፈተና",
+    "featureLanguages": "አማርኛ፣ አፋን ኦሮሞ፣ ትግርኛ እና እንግሊዝኛ",
+    "featureDevices": "{count, plural, =1 {በ1 መሣሪያ} other {በ# መሣሪያዎች}} ላይ ያለ ኢንተርኔት በሞባይል መተግበሪያው",
+    "featureOffline": "በሞባይል መተግበሪያው ያለ ኢንተርኔት ያጥኑ",
+    "choose": "ይህን ዕቅድ ምረጥ",
+    "extend": "መዳረሻ አራዝም",
+    "retry": "እንደገና ሞክር",
+    "loadErrorTitle": "ዕቅዶቹን መጫን አልተቻለም",
+    "loadErrorBody": "የኢንተርኔት ግንኙነትዎን አረጋግጠው እንደገና ይሞክሩ።",
+    "emptyTitle": "አሁን ምንም ዕቅድ የለም",
+    "emptyBody": "እባክዎ በቅርቡ ይመለሱ ወይም ያግኙን።",
+    "reasonFreeUsedTitle": "ነጻ የሙከራ ፈተናዎን ተጠቅመዋል",
+    "reasonFreeUsedBody": "ባልተገደበ የሙከራ ፈተና ልምምድዎን ለመቀጠል ዕቅድ ይምረጡ።",
+    "reasonPremiumTitle": "ይህ ይዘት የፕሪሚየም አካል ነው",
+    "reasonPremiumBody": "ሁሉንም ርዕሶች እና ምዕራፎች ለመክፈት ዕቅድ ይምረጡ።",
+    "activeTitle": "የፕሪሚየም መዳረሻዎ ንቁ ነው",
+    "activeUntil": "እስከ {date} ድረስ ሙሉ መዳረሻ አለዎት።",
+    "activeLifetime": "የዕድሜ ልክ መዳረሻ አለዎት።",
+    "extendHint": "እንደገና ቢገዙ ጊዜው አሁን ባለው ዕቅድ ላይ ይጨመራል።",
+    "trustSecureTitle": "ደህንነቱ የተጠበቀ ክፍያ",
+    "trustSecureBody": "ክፍያዎች በአሪፍፔይ ይስተናገዳሉ። የእርስዎን ፒን ወይም የካርድ ቁጥር አናይም።",
+    "trustTelebirrTitle": "ቴሌብር በሰከንዶች",
+    "trustTelebirrBody": "በስልክዎ ላይ በሚመጣ መልዕክት ክፍያውን ያጽድቁ፤ ኢንተርኔቱ ቀርፋፋ ቢሆንም ይሠራል።",
+    "trustNoRenewTitle": "ያልተጠበቀ ክፍያ የለም",
+    "trustNoRenewBody": "ዕቅዶች በራሳቸው አይታደሱም። መዳረሻዎ ከማብቃቱ በፊት እናስታውስዎታለን።",
+    "faqTitle": "ስለ ክፍያ የሚነሱ ጥያቄዎች",
+    "faq": {
+      "renew": {
+        "q": "በራሱ እንደገና ይቆረጥብኛል?",
+        "a": "አይ። እያንዳንዱ ዕቅድ ለተወሰነ ጊዜ (ወይም ለዕድሜ ልክ) የሚከፈል የአንድ ጊዜ ክፍያ ነው። ሲያበቃ አሁንም ካስፈለገዎት እንደገና መግዛት ይችላሉ።"
+      },
+      "devices": {
+        "q": "በስልኬም በድረ-ገጹም መጠቀም እችላለሁ?",
+        "a": "አዎ። በድረ-ገጹም በሞባይል መተግበሪያውም በአንድ መለያ ይግቡ። የሞባይል መተግበሪያው በተወሰኑ መሣሪያዎች ላይ ያለ ኢንተርኔትም ይሠራል።"
+      },
+      "languages": {
+        "q": "ለሌሎች ቋንቋዎች ተጨማሪ እከፍላለሁ?",
+        "a": "አይ። እያንዳንዱ ዕቅድ ሁሉንም ያሉትን ቋንቋዎች ያካትታል፤ አማርኛ፣ አፋን ኦሮሞ፣ ትግርኛ እና እንግሊዝኛ።"
+      },
+      "refund": {
+        "q": "ክፍያዬ ካልተሳካ ወይም ሁለት ጊዜ ከተቆረጠብኝስ?",
+        "a": "ገንዘቡ ከሂሳብዎ ወጥቶ መዳረሻዎ በጥቂት ደቂቃዎች ውስጥ ካልተከፈተ፣ የክፍያ ማጣቀሻ ቁጥሩን ይዘው ያግኙን፤ ችግሩን እንፈታለን።"
+      }
+    },
+    "badgePopular": "በጣም ተመራጭ",
+    "badgeBestValue": "ምርጥ ዋጋ",
+    "featureLifetime": "አንድ ጊዜ ይክፈሉ — መዳረሻው አያበቃም"
+  },
+  "checkout": {
+    "title": "ክፍያዎን ያጠናቅቁ",
+    "summary": "{plan} · {price}",
+    "methodLabel": "በምን መንገድ መክፈል ይፈልጋሉ?",
+    "telebirrTitle": "ቴሌብር",
+    "telebirrBody": "ወደ ስልክዎ የክፍያ መልዕክት እንልካለን። ለማጽደቅ የቴሌብር ፒንዎን ያስገቡ።",
+    "checkoutTitle": "ሌሎች መንገዶች በአሪፍፔይ",
+    "checkoutBody": "ሲቢኢ ብር፣ ኤም-ፔሳ፣ የባንክ ካርዶች እና ሌሎችም። በአሪፍፔይ ደህንነቱ በተጠበቀ ገጽ ይቀጥላሉ።",
+    "recommended": "የሚመከር",
+    "phoneLabel": "የቴሌብር ስልክ ቁጥር",
+    "phoneHint": "በቴሌብር የተመዘገበው ቁጥር፣ ለምሳሌ 0911 234 567።",
+    "payTelebirr": "መልዕክት ላክ · {price}",
+    "payCheckout": "ወደ ክፍያ ቀጥል · {price}",
+    "secure": "በአሪፍፔይ የተጠበቀ",
+    "signInFirst": "ዕቅዱን ከመለያዎ ጋር ለማያያዝ መጀመሪያ ይግቡ ወይም ነጻ መለያ ይክፈቱ።",
+    "signIn": "ግባ",
+    "createAccount": "መለያ ክፈት",
+    "errorPhone": "ትክክለኛ የኢትዮጵያ የሞባይል ቁጥር ያስገቡ (09… ወይም 07…)።",
+    "errorNetwork": "ግንኙነት የለም። ኢንተርኔትዎን አረጋግጠው እንደገና ይሞክሩ።",
+    "errorAuth": "ክፍለ-ጊዜዎ አብቅቷል። እባክዎ እንደገና ይግቡ።",
+    "errorUnavailable": "የኦንላይን ክፍያ አሁን አይገኝም። እባክዎ ቆይተው ይሞክሩ ወይም ያግኙን።",
+    "errorGeneric": "ክፍያውን መጀመር አልተቻለም። እባክዎ እንደገና ይሞክሩ።"
+  },
+  "paymentReturn": {
+    "pendingTitle": "ክፍያዎን በማረጋገጥ ላይ…",
+    "pendingBody": "ይህ ብዙውን ጊዜ ጥቂት ሰከንዶች ይወስዳል። እባክዎ ይህን ገጽ አይዝጉ።",
+    "pendingTelebirr": "ስልክዎን ይመልከቱ፤ የቴሌብር መልዕክት እየመጣ ነው። ክፍያውን ለማጽደቅ ፒንዎን ያስገቡ።",
+    "autoCheck": "በየጥቂት ሰከንዶቹ በራሳችን እናረጋግጣለን።",
+    "succeededTitle": "አሁን ፕሪሚየም ነዎት!",
+    "succeededBody": "ክፍያው ደርሷል። ሁሉም ነገር ተከፍቷል።",
+    "succeededUntil": "ክፍያው ደርሷል። ሁሉም ነገር እስከ {date} ድረስ ተከፍቷል።",
+    "failedTitle": "ክፍያው አልተሳካም",
+    "failedBody": "ምንም ገንዘብ አልተቆረጠም፣ ወይም አቅራቢዎ ይመልሰዋል። እንደገና መሞከር ይችላሉ።",
+    "reviewTitle": "ክፍያዎን እየገመገምን ነው",
+    "reviewBody": "ቡድናችን ይህን ክፍያ እያጣራ ነው። እንደተረጋገጠ መዳረሻዎ ይከፈታል።",
+    "timeoutTitle": "ማረጋገጫ እየጠበቅን ነው",
+    "timeoutBody": "ክፍያው እንደደረሰ አረጋግጠን መዳረሻዎን በራሱ እንከፍታለን። ይህን ገጽ መዝጋት ይችላሉ።",
+    "signedOutTitle": "ክፍያው በአሪፍፔይ ደርሷል",
+    "signedOutBody": "ለመጨረስ ወደ ዜይ ድራይቭ መተግበሪያ ይመለሱ። ክፍያው ሲረጋገጥ መዳረሻዎ በራሱ ይከፈታል።",
+    "missingTitle": "የሚታይ ክፍያ የለም",
+    "missingBody": "የክፍያ ማጣቀሻ ቁጥር አልተገኘም። ከፍለው ከሆነ መዳረሻዎ በራሱ ይከፈታል።",
+    "reference": "ማጣቀሻ",
+    "amount": "መጠን",
+    "method": "የክፍያ መንገድ",
+    "startPractising": "ልምምድ ጀምር",
+    "tryAgain": "እንደገና ሞክር",
+    "checkAgain": "እንደገና አረጋግጥ",
+    "signInToCheck": "ሁኔታውን ለማየት ይግቡ",
+    "openApp": "የዜይ ድራይቭ መተግበሪያን ክፈት",
+    "needHelp": "እገዛ ይፈልጋሉ?"
+  },
+  "landing": {
+    "eyebrow": "ለኢትዮጵያ ተማሪ አሽከርካሪዎች የተዘጋጀ",
+    "heroTitle": "የመንጃ ፈቃድ ንድፈ ሐሳብ ፈተናዎን በመጀመሪያ ሙከራ ይለፉ",
+    "heroSubtitle": "ይፋዊውን የኢትዮጵያ የአሽከርካሪ ማሰልጠኛ መጽሐፍ ይማሩ፣ በፈተና መሰል ጥያቄዎችና ግልጽ ማብራሪያዎች ይለማመዱ፣ ከዚያም በጊዜ በተወሰነ የሙከራ ፈተና ዝግጁነትዎን ያረጋግጡ።",
+    "ctaPrimary": "በነጻ ይጀምሩ",
+    "ctaSecondary": "መለያ አለኝ",
+    "trust1": "ለመጀመር ነጻ",
+    "trust2": "በቴሌብር ይክፈሉ",
+    "trust3": "በመተግበሪያው ያለ ኢንተርኔት ይሠራል",
+    "preview": {
+      "topic": "የትራፊክ ምልክቶች",
+      "counter": "ጥያቄ 3 ከ20",
+      "question": "ይህ ምልክት ምን ያመለክታል?",
+      "a": "ለማንኛውም ተሽከርካሪ መግባት ክልክል ነው",
+      "b": "ከፊት ለፊት የመንገድ ሥራ አለ",
+      "c": "የፍጥነት ገደብ መጨረሻ",
+      "explanation": "ትክክል! ቀይ ጠርዝ ያለው ሦስት ማዕዘን ከፊት ስላለ አደጋ ያስጠነቅቃል። ፍጥነትዎን ቀንሰው ለመቆም ይዘጋጁ።",
+      "streak": "የ5 ቀን ተከታታይ ጥናት",
+      "offline": "ያለ ኢንተርኔት ዝግጁ"
+    },
+    "howEyebrow": "እንዴት ይሠራል",
+    "howTitle": "ከመጀመሪያው ገጽ እስከ መንጃ ፈቃድ በሦስት ደረጃዎች",
+    "howSubtitle": "መልሶችን በቃል ከመያዝ ይልቅ እውነተኛ ግንዛቤ የሚገነባ ግልጽ መንገድ።",
+    "step1Title": "ይማሩ",
+    "step1Body": "የአሽከርካሪ ማሰልጠኛ መጽሐፉን በምዕራፍ በምዕራፍ ከምልክቶችና ሥዕሎች ጋር በቋንቋዎ ያንብቡ።",
+    "step2Title": "ይለማመዱ",
+    "step2Body": "ጥያቄዎችን በርዕስ ይመልሱ። እያንዳንዱ መልስ ማብራሪያ ስላለው ስህተቶች ወደ እውቀት ይለወጣሉ።",
+    "step3Title": "ራስዎን ይፈትኑ",
+    "step3Body": "እንደ እውነተኛው ፈተና የተዘጋጁ በጊዜ የተወሰኑ የሙከራ ፈተናዎችን ይውሰዱ። ዝግጁነትዎ ሲጨምር ፈተናዎን ያስይዙ።",
+    "featuresEyebrow": "የሚያስፈልግዎ ሁሉ",
+    "featuresTitle": "ኢትዮጵያውያን በትክክል መንዳት በሚማሩበት መንገድ የተገነባ",
+    "featuresSubtitle": "በቅድሚያ ግልጽ አማርኛ፣ ዋና ዋና ቋንቋዎች ሁሉ፣ እና ያለ ዳታ መሥራቱን የሚቀጥል መተግበሪያ።",
+    "featureReadingTitle": "በቀላሉ የሚነበብ መጽሐፍ",
+    "featureReadingBody": "የአሽከርካሪ ማሰልጠኛ መጽሐፉ እያንዳንዱ ምዕራፍ ከምልክቶችና ሥዕሎች ጋር በግልጽ ተቀምጧል።",
+    "featureBankTitle": "ማብራሪያ ያላቸው ጥያቄዎች",
+    "featureBankBody": "በርዕስ የተደራጁ የፈተና መሰል ጥያቄዎች፤ እያንዳንዳቸው አጭርና ግልጽ ማብራሪያ አላቸው።",
+    "featureMockTitle": "እውነተኛ የሚመስሉ የሙከራ ፈተናዎች",
+    "featureMockBody": "እንደ እውነተኛው ፈተና ከሁሉም ርዕሶች የሚወጡ በጊዜ የተወሰኑ ፈተናዎች፣ በመጨረሻ ውጤትና ግምገማ።",
+    "featureOfflineTitle": "ያለ ኢንተርኔት የሚሠራ መተግበሪያ",
+    "featureOfflineBody": "አንድ ጊዜ አውርደው በአውቶቡስ ወይም በገጠር ያጥኑ። ኢንተርኔት ሲያገኙ እድገትዎ ይመሳሰላል።",
+    "featureSignsTitle": "ሁሉም የትራፊክ ምልክቶች",
+    "featureSignsBody": "የማስጠንቀቂያ፣ የቁጥጥርና የመረጃ ምልክቶች ከትርጉማቸው ጋር፣ በቡድን የተደራጁ።",
+    "featureLanguagesTitle": "አራት ቋንቋዎች",
+    "featureLanguagesBody": "አማርኛ፣ አፋን ኦሮሞ፣ ትግርኛ እና እንግሊዝኛ። ያለ ተጨማሪ ክፍያ በማንኛውም ጊዜ ይቀይሩ።",
+    "pricingEyebrow": "ቀላል ዋጋ",
+    "pricingTitle": "በነጻ ይጀምሩ። ሲዘጋጁ ያሻሽሉ።",
+    "pricingSubtitle": "የትራፊክ ምልክት ጥያቄዎች፣ አንድ ሙሉ ምዕራፍ እና አንድ የሙከራ ፈተና ነጻ ናቸው። ዕቅዶች ራስ-ሰር እድሳት የሌላቸው የአንድ ጊዜ ክፍያዎች ናቸው።",
+    "pricingCta": "ሁሉንም ዕቅዶች ያወዳድሩ",
+    "faqEyebrow": "ተደጋጋሚ ጥያቄዎች",
+    "faqTitle": "ተማሪዎች የሚጠይቋቸው ጥያቄዎች",
+    "faq": {
+      "free": {
+        "q": "በነጻ ምን ማድረግ እችላለሁ?",
+        "a": "ሁሉንም የትራፊክ ምልክት ጥያቄዎች መለማመድ፣ ስለ አነዳድ ባህሪ ያለውን ምዕራፍ ሙሉ በሙሉ (እና የሌሎቹን ክፍሎች የመጀመሪያ አንቀጽ) ማንበብ እና አንድ ሙሉ የሙከራ ፈተና መውሰድ ይችላሉ።"
+      },
+      "manual": {
+        "q": "ይዘቱ በይፋዊው ጽሑፍ ላይ የተመሠረተ ነው?",
+        "a": "አዎ። ትምህርቶቹና ጥያቄዎቹ ለንድፈ ሐሳብ ፈተና ዝግጅት የሚያገለግለውን የኢትዮጵያ የአሽከርካሪ ማሰልጠኛ መጽሐፍ ይከተላሉ። የቅርብ ጊዜውን ደንብ ሁልጊዜ ከማሰልጠኛ ተቋምዎና ከትራንስፖርት ባለሥልጣን ያረጋግጡ።"
+      },
+      "languages": {
+        "q": "የትኞቹ ቋንቋዎች አሉ?",
+        "a": "አማርኛ፣ አፋን ኦሮሞ፣ ትግርኛ እና እንግሊዝኛ። ቋንቋውን በማንኛውም ጊዜ መቀየር ይችላሉ።"
+      },
+      "offline": {
+        "q": "ያለ ኢንተርኔት ይሠራል?",
+        "a": "የአንድሮይድ መተግበሪያው ከመጀመሪያው ማውረድ በኋላ ያለ ኢንተርኔት ይሠራል፤ ሲገናኙም እድገትዎን ያመሳስላል። ድረ-ገጹ ግን ኢንተርኔት ይፈልጋል።"
+      },
+      "payment": {
+        "q": "እንዴት እከፍላለሁ?",
+        "a": "በቀጥታ በቴሌብር፣ ወይም በአሪፍፔይ በኩል በሲቢኢ ብር፣ በኤም-ፔሳ፣ በባንክ ካርድና በሌሎችም። እያንዳንዱ ዕቅድ የአንድ ጊዜ ክፍያ ነው።"
+      },
+      "devices": {
+        "q": "አንድ መለያ በበርካታ መሣሪያዎች መጠቀም እችላለሁ?",
+        "a": "አዎ። በድረ-ገጹም በስልክዎም ተመሳሳይ መለያ ይጠቀሙ። ያለ ኢንተርኔት መጠቀም ለእያንዳንዱ ዕቅድ በጥቂት መሣሪያዎች የተወሰነ ነው።"
+      }
+    },
+    "appEyebrow": "የሞባይል መተግበሪያ",
+    "appTitle": "ዜይ ድራይቭን ይዘው ይንቀሳቀሱ፤ ያለ ኢንተርኔትም",
+    "appBody": "በአንድሮይድ መተግበሪያው በጉዞ ላይ ያጥኑ። ትምህርቶች፣ ጥያቄዎችና የሙከራ ፈተናዎች ያለ ሞባይል ዳታ ይሠራሉ።"
+  },
+  "home": {
+    "greetingMorning": "እንደምን አደሩ",
+    "greetingAfternoon": "እንደምን ዋሉ",
+    "greetingEvening": "እንደምን አመሹ",
+    "welcome": "ለመለማመድ ዝግጁ ነዎት?",
+    "welcomeName": "እንኳን ደህና መጡ፣ {name}",
+    "studyingFor": "እየተዘጋጁ ያሉት ለ፡",
+    "upgradeTitle": "ሁሉንም ርዕሶችና ያልተገደበ የሙከራ ፈተና ይክፈቱ",
+    "upgradeBody": "አንድ ጊዜ ክፍያ፣ ራስ-ሰር እድሳት የለም። በቴሌብር በሰከንዶች ይክፈሉ።",
+    "upgradeCta": "ዕቅዶችን ይመልከቱ",
+    "premiumUntil": "ፕሪሚየም እስከ {date} ድረስ ንቁ ነው።",
+    "premiumLifetime": "የዕድሜ ልክ ፕሪሚየም መዳረሻ አለዎት።",
+    "practiceTitle": "በርዕስ ይለማመዱ",
+    "practiceBody": "ጥያቄዎችን በርዕስ በርዕስ ከማብራሪያ ጋር ይመልሱ።",
+    "mockTitle": "የሙከራ ፈተና",
+    "mockBody": "እንደ እውነተኛው ፈተና የተዘጋጀ በጊዜ የተወሰነ ፈተና።",
+    "signsTitle": "የትራፊክ ምልክቶች",
+    "signsBody": "እያንዳንዱን ምልክትና ትርጉሙን ይማሩ።",
+    "savedTitle": "የተቀመጡ ጥያቄዎች",
+    "savedBody": "ምልክት ያደረጉባቸውን ጥያቄዎች ይከልሱ።",
+    "appTitle": "በሞባይል መተግበሪያው ያለ ኢንተርኔት ያጥኑ",
+    "appBody": "ትምህርቶችና ጥያቄዎች ያለ ሞባይል ዳታ መሥራታቸውን ይቀጥላሉ።",
+    "help": "እገዛ ይፈልጋሉ? ያግኙን",
+    "bookTitle": "የመንጃ መማሪያ መጽሐፍ",
+    "bookBody": "ይፋዊውን የመማሪያ ይዘት በምዕራፍ በምዕራፍ ያንብቡ።"
+  },
+  "planCard": {
+    "label": "የእርስዎ ዕቅድ",
+    "premium": "ፕሪሚየም",
+    "free": "ነጻ",
+    "active": "ንቁ",
+    "endingSoon": "በቅርቡ ያበቃል",
+    "until": "እስከ {date} ድረስ ሙሉ መዳረሻ ({days, plural, =1 {1 ቀን ቀርቷል} other {# ቀናት ቀርተዋል}})",
+    "lifetime": "የዕድሜ ልክ መዳረሻ",
+    "freeBody": "የትራፊክ ምልክት ጥያቄዎች፣ አንድ ምዕራፍ እና አንድ የሙከራ ፈተና ነጻ ናቸው። ሁሉንም ለመክፈት ያሻሽሉ።",
+    "upgrade": "ወደ ፕሪሚየም ያሻሽሉ",
+    "extend": "መዳረሻ አራዝም",
+    "noRenew": "ዕቅድዎ በራሱ አይታደስም። እንደገና ቢገዙ ጊዜ ይጨመራል።"
+  },
+  "authCommon": {
+    "brandName": "ዜይ ድራይቭ",
+    "brandNameAlt": "Zey Drive",
+    "panelTitle": "የመንጃ ፈቃድ ፈተናዎን በልበ ሙሉነት ይለፉ",
+    "panelSubtitle": "በቋንቋዎ ያጥኑ፣ እንደ ፈተናው በተዘጋጁ ጥያቄዎች ይለማመዱ፣ እድገትዎንም ይከታተሉ።",
+    "panelPoint1": "እንደ እውነተኛው ፈተና የተዘጋጁ የልምምድ ጥያቄዎች",
+    "panelPoint2": "ውጤቱ ወዲያውኑ የሚታይ ሙሉ የሙከራ ፈተና",
+    "panelPoint3": "የመንገድ ምልክቶችና ግልጽ ማብራሪያዎች በቋንቋዎ",
+    "showPassword": "የይለፍ ቃሉን አሳይ",
+    "hidePassword": "የይለፍ ቃሉን ደብቅ",
+    "orContinueWithEmail": "ወይም በኢሜይል ይቀጥሉ",
+    "strengthLabel": "የይለፍ ቃል ጥንካሬ፦ {level}",
+    "strengthWeak": "ደካማ",
+    "strengthFair": "መካከለኛ",
+    "strengthGood": "ጥሩ",
+    "strengthStrong": "ጠንካራ",
+    "reqLength": "ቢያንስ 8 ቁምፊዎች",
+    "reqUppercase": "አንድ ትልቅ የእንግሊዝኛ ፊደል (A–Z)",
+    "reqNumber": "አንድ ቁጥር",
+    "reqSymbol": "አንድ ምልክት (ለምሳሌ ! @ #)"
+  },
+  "forgotPasswordPage": {
+    "title": "የይለፍ ቃልዎን ረሱ?",
+    "subtitle": "አይጨነቁ። ኢሜይልዎን ያስገቡ፤ የይለፍ ቃል መቀየሪያ ሊንክ እንልክልዎታለን።",
+    "emailLabel": "ኢሜይል",
+    "emailPlaceholder": "name@example.com",
+    "emailRequired": "እባክዎ ኢሜይልዎን ያስገቡ።",
+    "invalidEmail": "ኢሜይሉ ትክክል አይመስልም። እባክዎ ያረጋግጡ።",
+    "sendFailed": "ሊንኩን መላክ አልቻልንም። እባክዎ እንደገና ይሞክሩ።",
+    "sending": "በመላክ ላይ…",
+    "sendLink": "የመቀየሪያ ሊንክ ይላኩልኝ",
+    "rememberPassword": "አስታወሱት?",
+    "signIn": "ይግቡ",
+    "successTitle": "ኢሜይልዎን ይመልከቱ",
+    "successSubtitle": "የመቀየሪያ ሊንኩ ተልኳል።",
+    "successBody": "ወደ <strong>{email}</strong> ሊንክ ልከናል። አዲስ የይለፍ ቃል ለመምረጥ ሊንኩን ይክፈቱ።",
+    "spamHint": "ካላገኙት የspam ማህደርዎን ይመልከቱ ወይም ከጥቂት ደቂቃዎች በኋላ እንደገና ይሞክሩ።",
+    "tryDifferentEmail": "ሌላ ኢሜይል ይጠቀሙ"
+  },
+  "resetPasswordPage": {
+    "title": "አዲስ የይለፍ ቃል ያዘጋጁ",
+    "subtitle": "የሚያስታውሱትን ጠንካራ የይለፍ ቃል ይምረጡ።",
+    "newPasswordLabel": "አዲስ የይለፍ ቃል",
+    "confirmPasswordLabel": "አዲሱን የይለፍ ቃል ያረጋግጡ",
+    "passwordRequired": "እባክዎ አዲስ የይለፍ ቃል ያስገቡ።",
+    "passwordMinLength": "የይለፍ ቃሉ ቢያንስ 8 ቁምፊዎች ሊኖሩት ይገባል።",
+    "confirmRequired": "እባክዎ የይለፍ ቃሉን በድጋሚ ያስገቡ።",
+    "passwordsNoMatch": "የይለፍ ቃሎቹ አይመሳሰሉም።",
+    "passwordsMatch": "የይለፍ ቃሎቹ ተመሳስለዋል",
+    "passwordsNotYet": "የይለፍ ቃሎቹ ገና አልተመሳሰሉም",
+    "resetFailed": "የይለፍ ቃልዎን መቀየር አልቻልንም። እባክዎ እንደገና ይሞክሩ።",
+    "resetting": "በማስቀመጥ ላይ…",
+    "resetButton": "አዲሱን የይለፍ ቃል ያስቀምጡ",
+    "rememberPassword": "አስታወሱት?",
+    "signIn": "ይግቡ",
+    "invalidTokenTitle": "ይህ ሊንክ አያገለግልም",
+    "invalidTokenBody": "የመቀየሪያ ሊንኩ የለም ወይም ጊዜው አልፎበታል።",
+    "requestNewLink": "አዲስ ሊንክ ይጠይቁ",
+    "successTitle": "የይለፍ ቃልዎ ተቀይሯል!",
+    "successSubtitle": "ሁሉም ዝግጁ ነው።",
+    "successBody": "የይለፍ ቃልዎ በተሳካ ሁኔታ ተቀይሯል። አሁን በአዲሱ የይለፍ ቃል መግባት ይችላሉ።",
+    "goToSignIn": "ወደ መግቢያ ይሂዱ",
+    "redirecting": "በጥቂት ሰከንዶች ውስጥ ወደ መግቢያ ገጽ ይወሰዳሉ…"
+  },
+  "accountDeletionPage": {
+    "title": "የዜይ ድራይቭ አካውንትዎን ማጥፋት",
+    "intro": "የዜይ ድራይቭ አካውንትዎን እና ከእሱ ጋር የተያያዘውን መረጃ እንዴት ማጥፋት እንደሚችሉ።",
+    "registeredTitle": "የተመዘገቡ ተጠቃሚዎች",
+    "registeredBody": "አካውንትዎን በዜይ ድራይቭ መተግበሪያ ውስጥ ካለው የፕሮፋይል ገጽ ወይም በድረ-ገጹ ላይ ካለው የፕሮፋይል ገጽ ራስዎ ማጥፋት ይችላሉ።",
+    "step1": "የዜይ ድራይቭ መተግበሪያን ወይም ድረ-ገጹን ይክፈቱና ይግቡ።",
+    "step2": "ወደ ፕሮፋይልዎ ይሂዱ።",
+    "step3": "አካውንት የማጥፊያ አማራጩን ይምረጡ።",
+    "step4": "አካውንትዎን ማጥፋት እንደሚፈልጉ ያረጋግጡ።",
+    "openProfile": "ወደ ፕሮፋይልዎ ይሂዱ",
+    "whatDeletedTitle": "ምን ምን ይጠፋል?",
+    "deletedAccount": "እንደ ስምዎ እና የኢሜይል አድራሻዎ ያሉ የአካውንት መረጃዎች",
+    "deletedProgress": "የትምህርት እድገትዎ፣ የልምምድ ታሪክዎ እና የሙከራ ፈተና ውጤቶችዎ",
+    "deletedPreferences": "እንደ ቋንቋ እና የመንጃ ፈቃድ ምድብ ያሉ ያስቀመጧቸው ምርጫዎች",
+    "retentionNote": "አካውንትን ማጥፋት መልሶ አይቀለበስም። በሕግ መያዝ ያለብን መረጃዎች (ለምሳሌ የክፍያ መዝገቦች) ሕጉ እስከሚጠይቀው ጊዜ ድረስ ብቻ ይቀመጣሉ።",
+    "guestTitle": "እንግዳ ተጠቃሚዎች (በሞባይል መተግበሪያ ብቻ)",
+    "guestBody1": "የእንግዳ አገልግሎት የሚገኘው በዜይ ድራይቭ ሞባይል መተግበሪያ ብቻ ነው። በድረ-ገጹ ላይ የእንግዳ አካውንት የለም።",
+    "guestBody2": "እንግዶች በመተግበሪያው ውስጥ ታሪካቸውን ዳግም ማስጀመር ይችላሉ። ይህም ያለውን የእንግዳ ታሪክ መረጃ ያጠፋል፤ አዲስ ባዶ የእንግዳ አካውንትም በራሱ ይፈጠራል።",
+    "helpTitle": "እገዛ ይፈልጋሉ?",
+    "helpBody": "ችግር ካጋጠመዎት ወይም መተግበሪያውን ወይም ድረ-ገጹን መክፈት ካልቻሉ፣ ከአካውንትዎ ጋር በተገናኘው ኢሜይል ይጻፉልን፤ አካውንትዎን እንዲያጠፉ እንረዳዎታለን።",
+    "contactForm": "የመገናኛ ቅጹን ይጠቀሙ",
+    "emailSubject": "የአካውንት ማጥፋት ጥያቄ",
+    "privacyNote": "መረጃዎን እንዴት እንደምንይዝ ለማወቅ <link>የግላዊነት ፖሊሲያችንን</link> ያንብቡ።"
+  },
+  "revisionResultsPage": {
+    "title": "ክፍለ ጊዜው ተጠናቋል",
+    "subtitle": "ከ{total} ጥያቄዎች {correct}ን በትክክል መልሰዋል",
+    "accuracy": "ትክክል",
+    "verdictGreat": "እጅግ በጣም ጥሩ ሥራ",
+    "verdictGood": "ጥሩ እድገት",
+    "verdictKeepGoing": "መለማመድዎን ይቀጥሉ",
+    "correct": "ትክክል",
+    "incorrect": "የተሳሳተ",
+    "points": "ነጥቦች",
+    "nextActions": "ቀጥሎ ምን?",
+    "startNewSession": "አዲስ ክፍለ ጊዜ ይጀምሩ",
+    "reviewFlagged": "የተቀመጡ ጥያቄዎችን ይከልሱ",
+    "backToPractice": "ወደ ልምምድ ይመለሱ",
+    "viewLeaderboard": "የመሪዎች ሰሌዳውን ይመልከቱ",
+    "breakdown": "የጥያቄዎች ዝርዝር",
+    "questionNumber": "ጥያቄ {index}",
+    "pointsShort": "+{count} ነጥብ",
+    "noQuestions": "በዚህ ክፍለ ጊዜ ምንም ጥያቄ የለም"
+  },
+  "trafficSignsPage": {
+    "title": "የትራፊክ ምልክቶች",
+    "subtitle": "እያንዳንዱን የመንገድ ምልክትና ትርጉሙን ይማሩ።",
+    "categoriesCount": "{count} ምድቦች",
+    "viewSigns": "ምልክቶቹን ይመልከቱ",
+    "loadError": "የምልክት ምድቦችን መጫን አልተቻለም",
+    "emptyTitle": "እስካሁን ምንም ምልክት የለም",
+    "emptyBody": "የትራፊክ ምልክቶች ሲጨመሩ እዚህ ይታያሉ።",
+    "premiumTitle": "የፕሪሚየም ይዘት",
+    "premiumBody": "ሁሉንም የትራፊክ ምልክቶች ለመክፈት ወደ ፕሪሚየም ያሻሽሉ።",
+    "premiumCta": "ዕቅዶችን ይመልከቱ"
+  },
+  "contactPage": {
+    "title": "እገዛና ድጋፍ",
+    "subtitle": "የሚፈልጉትን ይንገሩን፤ ቡድናችን በቅርቡ ምላሽ ይሰጥዎታል።",
+    "formTitle": "መልዕክት ይላኩልን",
+    "formDescription": "እያንዳንዱን መልዕክት እናነባለን፤ በተቻለ ፍጥነት ምላሽ እንሰጣለን።",
+    "sendingAs": "በ{name} ስም ይላካል",
+    "nameLabel": "ስምዎ",
+    "namePlaceholder": "ሙሉ ስም",
+    "emailLabel": "የኢሜይል አድራሻ",
+    "emailPlaceholder": "you@example.com",
+    "topicLabel": "ርዕስ",
+    "topicPlaceholder": "ርዕስ ይምረጡ",
+    "topics": {
+      "account": "አካውንትና መግቢያ",
+      "payment": "ክፍያና የደንበኝነት ምዝገባ",
+      "content": "ጥያቄዎችና የጥናት ይዘት",
+      "technical": "ቴክኒካዊ ችግር",
+      "feedback": "አስተያየት ወይም ጥቆማ",
+      "other": "ሌላ ጉዳይ"
+    },
+    "messageLabel": "መልዕክት",
+    "messagePlaceholder": "ጥያቄዎን ወይም ያጋጠመዎትን ችግር ይግለጹ…",
+    "charCount": "{count} / {max}",
+    "submit": "መልዕክቱን ይላኩ",
+    "sending": "በመላክ ላይ…",
+    "errors": {
+      "nameRequired": "እባክዎ ስምዎን ያስገቡ።",
+      "nameTooLong": "ስምዎ ከ{max} ፊደላት ማነስ አለበት።",
+      "emailRequired": "እባክዎ የኢሜይል አድራሻዎን ያስገቡ።",
+      "emailInvalid": "ትክክለኛ የኢሜይል አድራሻ ያስገቡ።",
+      "emailTooLong": "ኢሜይልዎ ከ{max} ፊደላት ማነስ አለበት።",
+      "topicRequired": "እባክዎ ርዕስ ይምረጡ።",
+      "messageRequired": "እባክዎ መልዕክት ይጻፉ።",
+      "messageTooLong": "መልዕክትዎ ከ{max} ፊደላት ማነስ አለበት።"
+    },
+    "sendFailedTitle": "መልዕክትዎ አልተላከም",
+    "sendFailed": "እባክዎ የኢንተርኔት ግንኙነትዎን አረጋግጠው እንደገና ይሞክሩ።",
+    "successTitle": "መልዕክትዎ ተልኳል",
+    "successBody": "ስላገኙን እናመሰግናለን። በተቻለ ፍጥነት ምላሽ እንሰጥዎታለን።",
+    "referenceLabel": "የመልዕክትዎ መለያ ቁጥር",
+    "copyReference": "መለያ ቁጥሩን ይቅዱ",
+    "copied": "ተቀድቷል",
+    "guestHint": "ይህንን መለያ ቁጥር ያስቀምጡ። ምላሾችን ለመከታተል ከኢሜይልዎ ጋር ያስፈልግዎታል።",
+    "userHint": "ይህንን ውይይት ከመገለጫዎ ገጽ መከታተል ይችላሉ።",
+    "trackCta": "ይህንን መልዕክት ይከታተሉ",
+    "viewMessages": "መልዕክቶቼን ይመልከቱ",
+    "redirecting": "ወደ መልዕክቶችዎ በመውሰድ ላይ…",
+    "sendAnother": "ሌላ መልዕክት ይላኩ",
+    "side": {
+      "title": "ሌሎች የእገዛ መንገዶች",
+      "emailTitle": "በኢሜይል ያግኙን",
+      "emailBody": "ኢሜይል ይመርጣሉ? በቀጥታ ይጻፉልን።",
+      "faqTitle": "ተደጋግመው የሚጠየቁ ጥያቄዎች",
+      "faqBody": "ብዙዎቹ መልሶች በተደጋጋሚ ጥያቄዎች ክፍላችን ውስጥ ይገኛሉ።",
+      "faqCta": "ጥያቄዎቹን ያንብቡ",
+      "trackTitle": "ቀደም ብለው መልዕክት ልከዋል?",
+      "trackBody": "ምላሽ መኖሩን ለማየት መለያ ቁጥርዎንና ኢሜይልዎን ይጠቀሙ።",
+      "trackCta": "መልዕክት ይከታተሉ"
+    }
+  },
+  "contactTrackPage": {
+    "title": "መልዕክትዎን ይከታተሉ",
+    "subtitle": "የቡድናችንን ምላሽ ለማየት የመልዕክት መለያ ቁጥርዎንና ኢሜይልዎን ያስገቡ።",
+    "lookupTitle": "መልዕክትዎን ያግኙ",
+    "lookupDescription": "መለያ ቁጥሩ መልዕክትዎን ሲልኩ ተሰጥቶዎታል።",
+    "referenceLabel": "የመልዕክት መለያ ቁጥር",
+    "referencePlaceholder": "ለምሳሌ 10000001",
+    "emailLabel": "የኢሜይል አድራሻ",
+    "emailPlaceholder": "you@example.com",
+    "submit": "መልዕክቱን ይፈልጉ",
+    "searching": "በመፈለግ ላይ…",
+    "errors": {
+      "missingFields": "መለያ ቁጥርዎንና ኢሜይልዎን ሁለቱንም ያስገቡ።",
+      "emailInvalid": "ትክክለኛ የኢሜይል አድራሻ ያስገቡ።",
+      "notFound": "ያንን መልዕክት ማግኘት አልቻልንም። መለያ ቁጥሩንና ኢሜይሉን ያረጋግጡ።",
+      "replyFailed": "ምላሽዎ አልተላከም። እባክዎ እንደገና ይሞክሩ።"
+    },
+    "newSearch": "አዲስ ፍለጋ",
+    "createdAt": "የተከፈተበት ቀን፦ {date}",
+    "status": {
+      "NEW": "አዲስ",
+      "READ": "ታይቷል",
+      "REPLIED": "ምላሽ ተሰጥቷል",
+      "CLOSED": "ተዘግቷል"
+    },
+    "conversation": "ውይይት",
+    "you": "እርስዎ",
+    "support": "የዜይ ድራይቭ ድጋፍ",
+    "replyLabel": "ምላሽ ይጨምሩ",
+    "replyPlaceholder": "ምላሽዎን ይጻፉ…",
+    "sendReply": "ምላሹን ይላኩ",
+    "replySent": "ምላሽዎ ተልኳል።",
+    "closedNotice": "ይህ መልዕክት ተዘግቷል፤ ተጨማሪ ምላሽ መጨመር አይቻልም።",
+    "newMessagePrompt": "አዲስ መልዕክት መላክ ይፈልጋሉ?",
+    "contactUs": "ድጋፍ ያግኙ"
+  },
+  "legal": {
+    "eyebrow": "ሕጋዊ",
+    "lastUpdated": "ለመጨረሻ ጊዜ የተሻሻለው፦ {date}",
+    "updatedDate": "ታኅሣሥ 2 ቀን 2019 ዓ.ም. (ዲሴምበር 11 ቀን 2026 እ.ኤ.አ.)",
+    "contents": "ማውጫ",
+    "questionsTitle": "ስለዚህ ሰነድ ጥያቄ አለዎት?",
+    "questionsBody": "በ{email} ይጻፉልን፤ ቡድናችን በተቻለ ፍጥነት ምላሽ ይሰጣል። እንዲሁም [የመገናኛ ገጻችንን](/contact) መጠቀም ይችላሉ።",
+    "otherDocuments": "ሌሎች ሕጋዊ ሰነዶች"
+  },
+  "termsPage": {
+    "title": "የአገልግሎት ውል",
+    "metaDescription": "ለኢትዮጵያ የተዘጋጀውን የመንጃ ፈቃድ ንድፈ ሐሳብ መለማመጃ ዜይ ድራይቭን ሲጠቀሙ ተፈጻሚ የሚሆኑ ውሎችና ሁኔታዎች።",
+    "intro": "ይህ የአገልግሎት ውል ዜይ ድራይቭን ለመጠቀም የሚያስፈልጉትን ደንቦች ይገልጻል፤ ይህም መለያን፣ የፕሪሚየም መዳረሻ ዕቅዶችን፣ ክፍያን፣ ተመላሽ ገንዘብን እና የሞባይል መተግበሪያውን ያለ ኢንተርኔት መጠቀምን ይጨምራል። መለያ ከመክፈትዎ ወይም ክፍያ ከመፈጸምዎ በፊት እባክዎ በጥንቃቄ ያንብቡት።",
+    "sections": [
+      {
+        "id": "about",
+        "title": "ስለ ዜይ ድራይቭ እና ስለዚህ ውል",
+        "paragraphs": [
+          "ዜይ ድራይቭ («ዜይ ድራይቭ»፣ «እኛ» ወይም «የእኛ») በኢትዮጵያ ለሚገኙ የመንጃ ፈቃድ ተማሪዎች የተዘጋጀ የንድፈ ሐሳብ ፈተና መለማመጃ አገልግሎት ነው። አገልግሎቱ በድረ-ገጽ መተግበሪያ እንዲሁም ለአንድሮይድ እና ለአይኦኤስ በተዘጋጁ የሞባይል መተግበሪያዎች ይቀርባል (በጋራ «አገልግሎቱ» ተብለው ይጠራሉ)።",
+          "ይህ የአገልግሎት ውል («ውሉ») በእርስዎ እና በዜይ ድራይቭ መካከል አስገዳጅ ስምምነት ነው። መለያ በመክፈት፣ የመዳረሻ ዕቅድ በመግዛት ወይም አገልግሎቱን በማንኛውም መንገድ በመጠቀም ይህን ውል ማንበብዎን፣ መረዳትዎን እና መቀበልዎን ያረጋግጣሉ። በውሉ ካልተስማሙ እባክዎ አገልግሎቱን አይጠቀሙ።"
+        ]
+      },
+      {
+        "id": "independence",
+        "title": "የይዘቱ ምንጮች እና ገለልተኝነት",
+        "paragraphs": [
+          "ትምህርቶቻችንና የመለማመጃ ጥያቄዎቻችን በኢትዮጵያ የአሽከርካሪ ማሰልጠኛ መጽሐፍ ላይ የተመሠረቱ ሲሆኑ፣ የክልል ትራንስፖርት ቢሮዎች የሚጠቀሙበትን ይፋዊ የጥያቄ አቀራረብ ይከተላሉ።",
+          "ዜይ ድራይቭ ገለልተኛ የግል አገልግሎት ነው። ከማንኛውም የፌዴራል ወይም የክልል መንግሥት ባለሥልጣን፣ የትራንስፖርት ቢሮ፣ የመንጃ ፈቃድ ሰጪ ተቋም ወይም የአሽከርካሪ ማሰልጠኛ ትምህርት ቤት ጋር ግንኙነት የለውም፤ በእነርሱ አልተፈቀደም፤ እነርሱንም ወክሎ አይሠራም።",
+          "ይዘቱ ትክክለኛና ወቅታዊ እንዲሆን በትጋት እንሠራለን፤ ሆኖም ሕጎች፣ የማሰልጠኛ መጽሐፉ እና የፈተና አቀራረቦች ሊለወጡ ይችላሉ። ዜይ ድራይቭ የጥናት ማገዣ ብቻ ነው። ይፋዊውን መጽሐፍ፣ መደበኛ የአሽከርካሪ ሥልጠናን ወይም ይፋዊውን ፈተና አይተካም፤ አገልግሎቱን መጠቀምም ማንኛውንም ፈተና እንደሚያልፉ ወይም መንጃ ፈቃድ እንደሚያገኙ ዋስትና አይሰጥም።"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "አገልግሎቱን ማን መጠቀም ይችላል",
+        "paragraphs": [
+          "አገልግሎቱን ለመጠቀም፦"
+        ],
+        "items": [
+          "በኢትዮጵያ ሕግ መሠረት አስገዳጅ ስምምነት የመግባት ሕጋዊ ችሎታ ሊኖርዎት ይገባል፤ አለዚያም አገልግሎቱን በወላጅ ወይም በሕጋዊ ሞግዚት ፈቃድና ክትትል መጠቀም አለብዎት፤",
+          "በምዝገባ ወቅት ትክክለኛና የተሟላ መረጃ መስጠትና መረጃውን ወቅታዊ ማድረግ አለብዎት፤ እንዲሁም",
+          "ይህን ውል በመጣስ ምክንያት ቀደም ሲል አገልግሎቱን ከመጠቀም ታግደው መሆን የለበትም።"
+        ]
+      },
+      {
+        "id": "account",
+        "title": "የእርስዎ መለያ",
+        "paragraphs": [
+          "በኢሜይል አድራሻ ወይም በስልክ ቁጥር መመዝገብ ይችላሉ። በድረ-ገጹም ሆነ በሞባይል መተግበሪያዎቹ ጥናትዎን እንዲቀጥሉ፣ መለያዎ የመለማመጃ እድገትዎን፣ የሙከራ ፈተና ውጤቶችዎን እና ምልክት ያደረጉባቸውን ጥያቄዎች ያስቀምጣል።"
+        ],
+        "items": [
+          "የይለፍ ቃልዎንና የማረጋገጫ ኮዶችዎን በሚስጥር የመጠበቅ እንዲሁም በመለያዎ ለሚፈጸሙ ተግባራት ሁሉ ኃላፊነቱ የእርስዎ ነው።",
+          "መለያዎ የግልዎ ነው። ለሌላ ሰው ማጋራት፣ መሸጥ፣ ማዋስ ወይም ማስተላለፍ አይፈቀድም።",
+          "ሌላ ሰው መለያዎን እንደተጠቀመ ከጠረጠሩ የይለፍ ቃልዎን ይቀይሩ፤ ወዲያውኑም በ{email} ያሳውቁን።"
+        ]
+      },
+      {
+        "id": "languages",
+        "title": "ቋንቋዎች",
+        "paragraphs": [
+          "አገልግሎቱና ይህ ውል በአማርኛ፣ በአፋን ኦሮሞ፣ በትግርኛ እና በእንግሊዝኛ ይገኛሉ። ቋንቋውን በማንኛውም ጊዜ መቀየር ይችላሉ። በዚህ ውል የቋንቋ ቅጂዎች መካከል ልዩነት ቢፈጠር የአማርኛው ቅጂ ተፈጻሚነት ይኖረዋል።"
+        ]
+      },
+      {
+        "id": "premium",
+        "title": "የፕሪሚየም መዳረሻ ዕቅዶች እና ክፍያ",
+        "paragraphs": [
+          "የአገልግሎቱ የተወሰነ ክፍል በነጻ ይቀርባል። የፕሪሚየም ይዘቶችና ባህሪያት የሚከፈቱት የመዳረሻ ዕቅድ በመግዛት ነው። ዕቅዱ ለተወሰነ ጊዜ (ለምሳሌ ለ1 ወር፣ ለ6 ወራት ወይም ለ1 ዓመት) ወይም በአንድ ጊዜ ክፍያ የማያበቃ (የዕድሜ ልክ) ሊሆን ይችላል። የእያንዳንዱ ዕቅድ ዋጋ፣ የአገልግሎት ጊዜ እና የሚያካትታቸው ባህሪያት ከመክፈልዎ በፊት በግልጽ ይታያሉ። ሁሉም ዋጋዎች በኢትዮጵያ ብር (ETB) ናቸው።"
+        ],
+        "items": [
+          "የኦንላይን ክፍያዎች የሚስተናገዱት ቴሌብርን፣ ሲቢኢ ብርን፣ የባንክ ካርዶችንና ሌሎች የክፍያ መንገዶችን በሚደግፈው የክፍያ አጋራችን አሪፍፔይ ነው። ክፍያዎ ለአሪፍፔይ እና ለመረጡት የክፍያ መንገድ ውሎችም ተገዢ ነው።",
+          "የኦንላይን ክፍያ ማድረግ ካልቻሉ በባንክ ማስተላለፍ ከፍለው ደረሰኝዎን በመተግበሪያው ማቅረብ ይችላሉ። ዕቅድዎ የሚነቃው ደረሰኙን ካረጋገጥን በኋላ ሲሆን፣ ማረጋገጫው የተወሰነ ጊዜ ሊወስድ ይችላል።",
+          "ዜይ ድራይቭ ሙሉ የካርድ ቁጥርዎን፣ የሞባይል ቦርሳ (ዋሌት) ፒንዎን ወይም የባንክ የይለፍ ቃልዎን በፍጹም አይቀበልም፤ አያስቀምጥምም።",
+          "ዕቅዶች በራስ-ሰር አይታደሱም፤ ያለ እርስዎ ፈቃድም በፍጹም ክፍያ አይቆረጥም። የዕቅድዎ ጊዜ ሲያበቃ መለያዎ ወደ ነጻው ዕቅድ ይመለሳል፤ እድገትዎም ተጠብቆ ይቆያል። እንደገና የሚከፍሉት አዲስ ዕቅድ ለመግዛት ሲመርጡ ብቻ ነው።"
+        ]
+      },
+      {
+        "id": "refunds",
+        "title": "ተመላሽ ገንዘብ",
+        "items": [
+          "የፕሪሚየም ይዘቱን በከፍተኛ ደረጃ ካልተጠቀሙበት፣ ክፍያ በፈጸሙ በ7 ቀናት ውስጥ ተመላሽ ገንዘብ መጠየቅ ይችላሉ። ጥያቄዎን ለማቅረብ የመለያዎን ኢሜይል ወይም ስልክ ቁጥር እና የክፍያ መለያ ቁጥርዎን በመጥቀስ ወደ {email} ይጻፉ።",
+          "ከ7 ቀናት በኋላ ወይም የፕሪሚየም ይዘቱ በከፍተኛ ደረጃ ጥቅም ላይ ከዋለ በኋላ፣ ተፈጻሚነት ያለው ሕግ ተመላሽ እንዲደረግ ካላስገደደ በስተቀር ክፍያዎች ተመላሽ አይደረጉም።",
+          "የጸደቀ ተመላሽ ገንዘብ በተቻለ መጠን ክፍያው በተፈጸመበት መንገድ፣ ይህ ካልተቻለ ደግሞ በባንክ ማስተላለፍ ይመለሳል። ተመላሽ ሲደረግ ተያያዥነት ያለው ዕቅድ ያበቃል።"
+        ]
+      },
+      {
+        "id": "devices",
+        "title": "የሞባይል መተግበሪያ፣ ያለ ኢንተርኔት አጠቃቀም እና መሣሪያዎች",
+        "paragraphs": [
+          "ያለ ኢንተርኔት ግንኙነት ማጥናት እንዲችሉ የሞባይል መተግበሪያው የትምህርት ይዘቶችን በመሣሪያዎ ላይ ማስቀመጥ ይችላል። ይህን ይዘት ለመጠበቅ ለእያንዳንዱ መሣሪያ ከመለያዎ ጋር የተያያዘ፣ ለተወሰነ ጊዜ የሚያገለግል የመሣሪያ ፈቃድ ይሰጣል፤ በአንድ መለያ በተመሳሳይ ጊዜ ንቁ ሆነው መሥራት የሚችሉት ጥቂት መሣሪያዎች ብቻ ናቸው።"
+        ],
+        "items": [
+          "የመሣሪያ ፈቃዱን ለማደስና እድገትዎን ለማመሳሰል መተግበሪያው ከጊዜ ወደ ጊዜ ከኢንተርኔት ጋር መገናኘት ይኖርበታል።",
+          "ሌላ መሣሪያ ለመጠቀም አንድን መሣሪያ ከመለያዎ ማስወገድ ይችላሉ። አላግባብ መጠቀምን ለመከላከል ተደጋጋሚ የመሣሪያ ለውጥ ሊገደብ ይችላል።",
+          "ያለ ኢንተርኔት የሚገኘው ይዘት የተፈቀደው ለግል ጥናትዎ ብቻ ነው። ይዘቱን ማውጣት፣ መቅዳት፣ ወደ ሌላ ቦታ ማዛወር ወይም ማጋራት አይፈቀድም።"
+        ]
+      },
+      {
+        "id": "acceptable-use",
+        "title": "ተቀባይነት ያለው አጠቃቀም",
+        "paragraphs": [
+          "አገልግሎቱን በሚጠቀሙበት ጊዜ የሚከተሉትን ላለማድረግ ይስማማሉ፦"
+        ],
+        "items": [
+          "ከአገልግሎቱ የተገኙ ጥያቄዎችን፣ ማብራሪያዎችን፣ ምስሎችን ወይም ሌሎች ይዘቶችን መቅዳት፣ እንደገና መሸጥ፣ ማሳተም ወይም ማሰራጨት፤",
+          "ይዘትን ለማግኘት ወይም ለመሰብሰብ ቦቶችን፣ ስክሬፐሮችን ወይም ሌሎች ራስ-ሰር ዘዴዎችን መጠቀም፤",
+          "የመሣሪያ ገደቦችን፣ የመዳረሻ ቁጥጥሮችን፣ የፈቃድ ማረጋገጫዎችን ወይም ክፍያን ለማለፍ መሞከር፤",
+          "የአገልግሎቱን ደህንነት፣ ታማኝነት ወይም አሠራር ማስተጓጎል፤ ወይም",
+          "አገልግሎቱን ሕገ-ወጥ ለሆነ ዓላማ ወይም ሌሎችን በሚጎዳ መንገድ መጠቀም።"
+        ]
+      },
+      {
+        "id": "intellectual-property",
+        "title": "የአእምሯዊ ንብረት",
+        "paragraphs": [
+          "ሶፍትዌሩን፣ ዲዛይኑን፣ የጥያቄዎቹን አጻጻፍ፣ ማብራሪያዎቹን፣ ሥዕላዊ መግለጫዎቹን እንዲሁም የዜይ ድራይቭ ስምና አርማን ጨምሮ አገልግሎቱ የዜይ ድራይቭ ወይም የፈቃድ ሰጪዎቹ ንብረት ሲሆን በሕግ የተጠበቀ ነው።",
+          "ይህ ውል ጸንቶ በሚቆይበት ጊዜ አገልግሎቱን ለራስዎ ትምህርት ብቻ እንዲጠቀሙበት የግል፣ የተወሰነ፣ ብቸኛ ያልሆነ እና ለሌላ የማይተላለፍ ፈቃድ እንሰጥዎታለን። የመንግሥት ባለሥልጣናት ይፋዊ ኅትመቶች የየባለቤቶቻቸው ንብረት ሆነው ይቀጥላሉ።"
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "የአገልግሎቱ ተደራሽነት እና ለውጦች",
+        "paragraphs": [
+          "ለምሳሌ በማሰልጠኛ መጽሐፉ ወይም በፈተና አቀራረቡ ላይ የሚደረጉ ለውጦችን ለማንጸባረቅ፣ የአገልግሎቱን ክፍሎች ከጊዜ ወደ ጊዜ ልናሻሽል፣ ልናሳድግ፣ ለጊዜው ልናቋርጥ ወይም ልናስወግድ እንችላለን። አገልግሎቱ ሁልጊዜ እንዲገኝ ጥረት እናደርጋለን፤ ሆኖም ያለ መቋረጥ ወይም ያለ ስህተት እንደሚሠራ ዋስትና መስጠት አንችልም። አንድ ለውጥ ንቁ የሆነ የተከፈለበት ዕቅድን በከፍተኛ ደረጃ የሚነካ ከሆነ አስቀድመን ለማሳወቅ ተገቢውን ጥረት እናደርጋለን።"
+        ]
+      },
+      {
+        "id": "termination",
+        "title": "ማገድ እና ማቋረጥ",
+        "paragraphs": [
+          "አገልግሎቱን መጠቀም በማንኛውም ጊዜ ማቆም እና መለያዎ እንዲሰረዝ በ[የመለያ ስረዛ ገጻችን](/account-deletion) መጠየቅ ይችላሉ።",
+          "ይህን ውል በከባድ ሁኔታ ወይም በተደጋጋሚ የሚጥስ መለያን፣ አግባብ በሆነበት ሁኔታ ማሳወቂያ ከሰጠን በኋላ፣ ልናግድ ወይም ልንዘጋ እንችላለን። መለያ በዚህ ዓይነት ጥሰት ምክንያት ከተዘጋ፣ ሕግ ካላስገደደ በስተቀር የዕቅዱ ቀሪ ጊዜ ገንዘብ ተመላሽ አይደረግም።"
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "የኃላፊነት ማስተባበያ እና ገደብ",
+        "paragraphs": [
+          "አገልግሎቱ የሚቀርበው «ባለበት ሁኔታ» እና «በሚገኝበት ሁኔታ» ነው። የኢትዮጵያ ሕግ በሚፈቅደው መጠን፣ ዜይ ድራይቭ ፈተና አለማለፍን፣ መንጃ ፈቃድ ለማግኘት መዘግየትን ወይም ከቁጥጥራችን ውጪ በሆኑ ምክንያቶች የሚደርስ የመረጃ መጥፋትን ጨምሮ ለማንኛውም ቀጥተኛ ያልሆነ ወይም ተከታይ ጉዳት ኃላፊነት አይወስድም።",
+          "ሕግ በሚፈቅደው መጠን፣ ከአገልግሎቱ ጋር በተያያዘ ለሚቀርብ ማንኛውም የይገባኛል ጥያቄ ያለብን አጠቃላይ ኃላፊነት የይገባኛል ጥያቄው ከመነሣቱ በፊት ባሉት 12 ወራት ውስጥ ለእኛ በከፈሉት የገንዘብ መጠን የተወሰነ ነው። በዚህ ውል ውስጥ ያለ ማንኛውም ድንጋጌ ተፈጻሚነት ባለው ሕግ ሊገደብ ወይም ሊቀር የማይችልን ኃላፊነት አያስቀርም ወይም አይገድብም።"
+        ]
+      },
+      {
+        "id": "privacy",
+        "title": "ግላዊነት እና ኩኪዎች",
+        "paragraphs": [
+          "የግል መረጃዎን እንዴት እንደምንሰበስብና እንደምንጠብቅ [የግላዊነት ፖሊሲያችን](/privacy) ያብራራል፤ ኩኪዎችንና ተመሳሳይ ማከማቻዎችን እንዴት እንደምንጠቀም ደግሞ [የኩኪ ፖሊሲያችን](/cookies) ያብራራል። ሁለቱም የዚህ ውል አካል ናቸው።"
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "በዚህ ውል ላይ የሚደረጉ ለውጦች",
+        "paragraphs": [
+          "ይህን ውል ከጊዜ ወደ ጊዜ ልናሻሽለው እንችላለን። አዲሱን ቅጂ በአዲስ «ለመጨረሻ ጊዜ የተሻሻለው» ቀን በዚህ ገጽ ላይ እናወጣለን፤ ጉልህ ለውጦች ሲኖሩም በመተግበሪያው፣ በኢሜይል ወይም በኤስኤምኤስ እናሳውቅዎታለን። ለውጦቹ ተፈጻሚ ከሆኑ በኋላ አገልግሎቱን መጠቀም ከቀጠሉ የተሻሻለውን ውል እንደተቀበሉ ይቆጠራል።"
+        ]
+      },
+      {
+        "id": "governing-law",
+        "title": "ተፈጻሚ ሕግ እና አለመግባባቶች",
+        "paragraphs": [
+          "ይህ ውል የሚገዛው በኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕጎች ነው። ቅሬታ ካለዎት በስምምነት ለመፍታት እንድንችል እባክዎ በመጀመሪያ ያነጋግሩን። በዚህ መንገድ ሊፈታ ያልቻለ ማንኛውም አለመግባባት ሥልጣን ባላቸው የኢትዮጵያ ፍርድ ቤቶች ይወሰናል።"
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "ያግኙን",
+        "paragraphs": [
+          "ስለዚህ ውል ማንኛውም ጥያቄ ካለዎት እባክዎ በ{email} ያግኙን።"
+        ]
+      }
+    ]
+  },
+  "privacyPage": {
+    "title": "የግላዊነት ፖሊሲ",
+    "metaDescription": "ዜይ ድራይቭ የግል መረጃዎን እንዴት እንደሚሰበስብ፣ እንደሚጠቀም፣ እንደሚያስቀምጥ እና እንደሚጠብቅ።",
+    "intro": "የእርስዎ ግላዊነት ለእኛ ትልቅ ቦታ አለው። ይህ የግላዊነት ፖሊሲ የድረ-ገጽ መተግበሪያችንን እና የአንድሮይድና የአይኦኤስ መተግበሪያዎቻችንን ሲጠቀሙ ዜይ ድራይቭ ምን ዓይነት የግል መረጃ እንደሚሰበስብ፣ ለምን እንደሚሰበስብ፣ ለምን ያህል ጊዜ እንደሚያስቀምጥ እንዲሁም ያሉዎትን ምርጫዎችና መብቶች ያብራራል።",
+    "sections": [
+      {
+        "id": "who-we-are",
+        "title": "እኛ ማን ነን",
+        "paragraphs": [
+          "ዜይ ድራይቭ («እኛ» ወይም «የእኛ») በኢትዮጵያ ለሚገኙ የመንጃ ፈቃድ ተማሪዎች የንድፈ ሐሳብ ፈተና መለማመጃ አገልግሎት ይሰጣል። በዚህ ፖሊሲ ለተገለጸው የግል መረጃ ኃላፊነቱን የምንወስደው እኛ ነን።",
+          "የግል መረጃን የምናስተናግደው ተፈጻሚነት ባለው የኢትዮጵያ የግል መረጃ ጥበቃ ሕግ መሠረት ነው። ዜይ ድራይቭ ገለልተኛ አገልግሎት ሲሆን ከማንኛውም የመንግሥት ባለሥልጣን ጋር ግንኙነት የለውም።"
+        ]
+      },
+      {
+        "id": "data-we-collect",
+        "title": "የምንሰበስባቸው መረጃዎች",
+        "items": [
+          "የመለያ መረጃ፦ ከሰጡን ስምዎ፣ የኢሜይል አድራሻዎ ወይም ስልክ ቁጥርዎ፣ የይለፍ ቃልዎ (በተመሰጠረ እና ሊመለስ በማይችል ቅርጽ ብቻ የሚቀመጥ) እና የመረጡት ቋንቋ።",
+          "የትምህርት መረጃ፦ የመለማመጃ እድገትዎ፣ የሙከራ ፈተና ውጤቶችዎና ነጥቦችዎ፣ ምልክት ያደረጉባቸው ጥያቄዎች እና ተያያዥ የጥናት እንቅስቃሴዎች።",
+          "የክፍያ መረጃ፦ የገዙት ዕቅድ፣ የክፍያው መጠን፣ ቀን፣ የግብይት መለያ ቁጥር እና ከአሪፍፔይ የምንቀበለው የክፍያ ሁኔታ፤ በባንክ ማስተላለፍ ሲከፍሉ ደግሞ የሚያቀርቡት ደረሰኝ። ሙሉ የካርድ ቁጥርዎን ወይም የሞባይል ቦርሳ (ዋሌት) የመግቢያ መረጃዎን በፍጹም አናይም።",
+          "የመሣሪያ መረጃ፦ ያለ ኢንተርኔት አጠቃቀም ፈቃዶችንና የመሣሪያ ገደቦችን ለማስተዳደር የሚያገለግሉ የመሣሪያ መለያ፣ የመሣሪያው ሞዴል፣ የኦፕሬቲንግ ሲስተም እና የመተግበሪያ ሥሪት።",
+          "ቴክኒካዊ እና የምርመራ መረጃ፦ የአይፒ አድራሻ፣ የአሳሽ ዓይነት፣ የሚጠቀሙባቸው ገጾች፣ የብልሽት ሪፖርቶች እና የስህተት መዝገቦች።",
+          "ግንኙነቶች፦ ለድጋፍ ቡድናችን የሚልኳቸው መልዕክቶች እና የእኛ ምላሾች።"
+        ]
+      },
+      {
+        "id": "how-we-use",
+        "title": "መረጃዎን እንዴት እንጠቀማለን",
+        "paragraphs": [
+          "መረጃዎን የምንጠቀመው፦"
+        ],
+        "items": [
+          "መለያዎን ለመክፈትና ለማስተዳደር እንዲሁም እድገትዎን በድረ-ገጹና በሞባይል መተግበሪያዎቹ መካከል ለማመሳሰል፤",
+          "እድገትዎንና የፈተና ውጤቶችዎን ለማሳየት እና ይበልጥ መለማመድ በሚያስፈልግዎ ርዕሶች ላይ እንዲያተኩሩ ለማገዝ፤",
+          "ክፍያዎችን ለማስተናገድ፣ ዕቅዶችን ለማንቃት እና የባንክ ማስተላለፍ ደረሰኞችን ለማረጋገጥ፤",
+          "ያለ ኢንተርኔት አጠቃቀም ፈቃዶችን ለማስተዳደር እና የመሣሪያ ገደቦችን ለማስፈጸም፤",
+          "የአገልግሎት መልዕክቶችን እና፣ ከፈቀዱልን፣ የመተግበሪያ ማሳወቂያዎችን ለመላክ፤",
+          "ብልሽቶችን ለመመርመር፣ ስህተቶችን ለማስተካከል እና ይዘቶቻችንንና ባህሪያቶቻችንን ለማሻሻል፤",
+          "ማጭበርበርንና አላግባብ መጠቀምን ለመከላከል እና የአገልግሎቱን ደህንነት ለመጠበቅ፤ እንዲሁም",
+          "የታክስ መዝገቦችን መያዝን ጨምሮ ሕጋዊ ግዴታዎቻችንን ለመወጣት ነው።"
+        ]
+      },
+      {
+        "id": "legal-basis",
+        "title": "መረጃዎን ለመጠቀም ያለን ሕጋዊ መሠረት",
+        "paragraphs": [
+          "የግል መረጃዎን የምናስተናግደው ሕጋዊ ምክንያት ሲኖረን ብቻ ነው፤ ይኸውም በ[የአገልግሎት ውላችን](/terms) መሠረት ከእርስዎ ጋር ያደረግነውን ስምምነት ለመፈጸም፣ ሕጋዊ ግዴታዎችን ለመወጣት፣ አገልግሎቱን በማስኬድ፣ ደህንነቱን በመጠበቅና በማሻሻል ረገድ ላለን ሕጋዊ ጥቅም ወይም በእርስዎ ፈቃድ ነው። ለምሳሌ ለመተግበሪያ ማሳወቂያዎች እንደሚደረገው በፈቃድዎ ላይ ተመሥርተን በምናስተናግድበት ጊዜ ፈቃድዎን በማንኛውም ጊዜ ማንሣት ይችላሉ።"
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "መረጃን እንዴት እናጋራለን",
+        "paragraphs": [
+          "የግል መረጃዎን አንሸጥም፤ ለማስታወቂያ ዓላማም አናጋራም። መረጃዎን የምናጋራው ለሚከተሉት ብቻ ነው፦"
+        ],
+        "items": [
+          "አገልግሎቱን በእኛ ስም ለሚያስቀምጡና ለሚያስኬዱ የክላውድ ማስተናገጃ አገልግሎት ሰጪዎች፤",
+          "ክፍያዎችዎን ለማስተናገድ ለአሪፍፔይ እና ከእሱ ጋር ለተገናኙ እንደ ቴሌብር፣ ሲቢኢ ብር፣ ባንኮችና የካርድ አውታሮች ላሉ የክፍያ አገልግሎት ሰጪዎች፤",
+          "የብልሽት ምርመራ መረጃዎችንና ቴክኒካዊ መረጃዎችን ለሚቀበሉ፣ ሴንትሪን (Sentry) ጨምሮ ለትንታኔ እና ለስህተት ክትትል አገልግሎቶች፤",
+          "የመተግበሪያ ማሳወቂያዎችን ለማድረስ እንደ ጉግል እና አፕል ያሉ የሞባይል መድረኮች ለሚሰጧቸው የማሳወቂያ አገልግሎቶች፤ እንዲሁም",
+          "በሕግ ስንገደድ ወይም የተጠቃሚዎቻችንን ወይም የዜይ ድራይቭን መብትና ደህንነት ለመጠበቅ አስፈላጊ ሲሆን ለሚመለከታቸው የመንግሥት አካላት።"
+        ],
+        "closing": [
+          "አገልግሎት ሰጪዎቻችን መረጃዎን መጠቀም የሚችሉት ለእኛ አገልግሎት ለመስጠት ብቻ ሲሆን፣ መረጃውን በሚስጥርና ደህንነቱ ተጠብቆ የመያዝ ግዴታ አለባቸው።"
+        ]
+      },
+      {
+        "id": "storage-location",
+        "title": "መረጃዎ የሚቀመጥበት ቦታ",
+        "paragraphs": [
+          "መረጃዎ የሚቀመጠው በክላውድ ሰርቨሮች ላይ ሲሆን፣ እነዚህ ሰርቨሮች ከኢትዮጵያ ውጭ ሊገኙ ይችላሉ። መረጃ ከኢትዮጵያ ውጭ በሚተላለፍበት ጊዜ ተፈጻሚነት ባለው የኢትዮጵያ የግል መረጃ ጥበቃ ሕግ መሠረት ጥበቃው እንዳይጓደል አስፈላጊውን እርምጃ እንወስዳለን።"
+        ]
+      },
+      {
+        "id": "notifications",
+        "title": "የመተግበሪያ ማሳወቂያዎች",
+        "paragraphs": [
+          "በእርስዎ ፈቃድ የጥናት ማስታወሻዎችን፣ የዕቅድዎ ጊዜ ሊያበቃ መሆኑን የሚገልጹ ማሳወቂያዎችን እና ስለ አገልግሎቱ አስፈላጊ መረጃዎችን ልንልክልዎ እንችላለን። ማሳወቂያዎችን በመተግበሪያው ቅንብሮች ወይም በመሣሪያዎ ቅንብሮች በማንኛውም ጊዜ ማጥፋት ይችላሉ። ስለ መለያዎ ወይም ስለ ክፍያዎ አስፈላጊ የሆኑ መልዕክቶች ግን በኢሜይል ወይም በኤስኤምኤስ ሊላኩ ይችላሉ።"
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "መረጃዎን ለምን ያህል ጊዜ እናስቀምጣለን",
+        "items": [
+          "የመለያና የትምህርት መረጃዎች መለያዎ ንቁ ሆኖ እስከቆየ ድረስ ይቀመጣሉ።",
+          "መለያዎ እንዲሰረዝ ሲጠይቁ፣ ከዚህ በታች ከተገለጸው በስተቀር፣ የግል መረጃዎ ጥያቄው በቀረበ በ30 ቀናት ውስጥ ይሰረዛል።",
+          "የክፍያ መዝገቦች የኢትዮጵያ የታክስ ሕግ ለሚጠይቀው ጊዜ ይቀመጣሉ።",
+          "የምርመራ መረጃዎችና የስህተት መዝገቦች ለተወሰነ ጊዜ ብቻ ተቀምጠው ከዚያ በኋላ ይሰረዛሉ ወይም ማንነትን በማይገልጹበት ሁኔታ ይቀየራሉ።"
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "የእርስዎ መብቶች",
+        "paragraphs": [
+          "ተፈጻሚነት ባለው ሕግ መሠረት የሚከተሉት መብቶች አሉዎት፦"
+        ],
+        "items": [
+          "ስለ እርስዎ የያዝነውን የግል መረጃ ለማየት መጠየቅና ቅጂውን መቀበል፤",
+          "ትክክል ያልሆነ ወይም ያልተሟላ መረጃ እንዲስተካከል መጠየቅ፤",
+          "በ[የመለያ ስረዛ ገጻችን](/account-deletion) በኩል ጨምሮ መረጃዎ እንዲሰረዝ መጠየቅ፤",
+          "የተወሰኑ የመረጃ አያያዝ ተግባራትን መቃወም ወይም እንዲገደቡ መጠየቅ፤",
+          "በፈቃድዎ ላይ ተመሥርተን በምናስተናግድበት ጊዜ ፈቃድዎን በማንኛውም ጊዜ ማንሣት፤ እንዲሁም",
+          "በኢትዮጵያ ውስጥ ለሚመለከተው የግል መረጃ ጥበቃ ባለሥልጣን አቤቱታ ማቅረብ።"
+        ],
+        "closing": [
+          "ከእነዚህ መብቶች ማንኛውንም ለመጠቀም በ{email} ያግኙን። ጥያቄዎን ከማስፈጸማችን በፊት ማንነትዎን ማረጋገጥ ሊያስፈልገን ይችላል፤ በተገቢው ጊዜ ውስጥም ምላሽ እንሰጣለን።"
+        ]
+      },
+      {
+        "id": "account-deletion",
+        "title": "መለያዎን መሰረዝ",
+        "paragraphs": [
+          "መለያዎ እንዲሰረዝ በማንኛውም ጊዜ በ[የመለያ ስረዛ ገጻችን](/account-deletion) ወይም ወደ {email} በመጻፍ መጠየቅ ይችላሉ። ስረዛው መገለጫዎን፣ እድገትዎን፣ የፈተና ውጤቶችዎን እና ምልክት ያደረጉባቸውን ጥያቄዎች ያስወግዳል፤ የማንኛውም ንቁ ዕቅድ መዳረሻም ያበቃል። ስረዛው ሊቀለበስ አይችልም። የክፍያ መዝገቦች የሚቀመጡት የኢትዮጵያ የታክስ ሕግ በሚጠይቀው መጠን ብቻ ነው።"
+        ]
+      },
+      {
+        "id": "security",
+        "title": "ደህንነት",
+        "paragraphs": [
+          "መረጃዎን እንደ የተመሰጠሩ ግንኙነቶች (HTTPS)፣ ሊመለሱ በማይችሉ ቅርጾች የተቀመጡ የይለፍ ቃሎች፣ የመዳረሻ ቁጥጥሮች እና ክትትል ባሉ እርምጃዎች እንጠብቃለን። ሙሉ በሙሉ ደህንነቱ የተጠበቀ ሥርዓት ስለሌለ እባክዎ ጠንካራ የይለፍ ቃል ይምረጡ፣ በሚስጥር ይያዙት፤ ያልተፈቀደ መዳረሻ እንዳለ ከጠረጠሩም ወዲያውኑ ያሳውቁን።"
+        ]
+      },
+      {
+        "id": "children",
+        "title": "ለአካለ መጠን ያልደረሱ ተጠቃሚዎች",
+        "paragraphs": [
+          "አገልግሎቱ የተዘጋጀው ለመንጃ ፈቃድ ፈተና ለሚዘጋጁ ሰዎች ነው። በኢትዮጵያ ሕግ መሠረት ለአካለ መጠን ያልደረሱ ከሆነ እባክዎ አገልግሎቱን የሚጠቀሙት በወላጅ ወይም በሕጋዊ ሞግዚት ፈቃድ ብቻ ይሁን። ያለ እንዲህ ዓይነት ፈቃድ ለአካለ መጠን ያልደረሰ ሰውን የግል መረጃ መያዛችንን ካወቅን መረጃውን እንሰርዛለን።"
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "በዚህ ፖሊሲ ላይ የሚደረጉ ለውጦች",
+        "paragraphs": [
+          "ይህን የግላዊነት ፖሊሲ ከጊዜ ወደ ጊዜ ልናሻሽለው እንችላለን። አዲሱን ቅጂ በአዲስ «ለመጨረሻ ጊዜ የተሻሻለው» ቀን በዚህ ገጽ ላይ እናወጣለን፤ ጉልህ ለውጦች ሲኖሩም በመተግበሪያው፣ በኢሜይል ወይም በኤስኤምኤስ እናሳውቅዎታለን።"
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "ያግኙን",
+        "paragraphs": [
+          "ስለዚህ ፖሊሲ ወይም የግል መረጃዎን ስለምንይዝበት መንገድ ማንኛውም ጥያቄ ካለዎት እባክዎ በ{email} ያግኙን።"
+        ]
+      }
+    ]
+  },
+  "cookiesPage": {
+    "title": "የኩኪ ፖሊሲ",
+    "metaDescription": "ዜይ ድራይቭ ኩኪዎችን፣ የአካባቢ ማከማቻን እና ያለ ኢንተርኔት መጠቀሚያ ማከማቻን እንዴት እንደሚጠቀም።",
+    "intro": "ይህ የኩኪ ፖሊሲ ዜይ ድራይቭ በድረ-ገጽ መተግበሪያው ኩኪዎችንና እንደ የአካባቢ ማከማቻ (local storage) እና የሰርቪስ ወርከር ማከማቻ (service-worker cache) ያሉ ተመሳሳይ ቴክኖሎጂዎችን እንዴት እንደሚጠቀም እና እርስዎ እንዴት መቆጣጠር እንደሚችሉ ያብራራል። እነዚህን የምንጠቀመው አገልግሎቱን ለማስኬድ ብቻ ነው፤ ለማስታወቂያ በፍጹም አንጠቀምባቸውም።",
+    "sections": [
+      {
+        "id": "what-are-cookies",
+        "title": "ኩኪዎች እና የአካባቢ ማከማቻ ምንድን ናቸው",
+        "paragraphs": [
+          "ኩኪዎች አንድ ድረ-ገጽ በአሳሽዎ ውስጥ የሚያስቀምጣቸው አነስተኛ የጽሑፍ ፋይሎች ናቸው። የአካባቢ ማከማቻ እና የሰርቪስ ወርከር ማከማቻ የድረ-ገጽ መተግበሪያ መረጃዎችንና ፋይሎችን በመሣሪያዎ ላይ እንዲያስቀምጥ የሚያስችሉ ተመሳሳይ ቴክኖሎጂዎች ናቸው።",
+          "የሞባይል መተግበሪያዎቻችንም በመለያዎ እንደገቡ እንዲቆዩ፣ ቅንብሮችዎን ለማስታወስ እና ያለ ኢንተርኔት ለማጥናት ይዘቶችን ለማስቀመጥ በመሣሪያዎ ላይ ተመሳሳይ ማከማቻ ይጠቀማሉ።"
+        ]
+      },
+      {
+        "id": "what-we-use",
+        "title": "የምንጠቀማቸው እና ዓላማቸው",
+        "items": [
+          "የመግቢያ እና የማረጋገጫ ቶክን፦ በመለያዎ እንደገቡ እንዲቆዩ ያደርጋል፤ መለያዎንም ይጠብቃል። ይህ ለአገልግሎቱ መሥራት በጥብቅ አስፈላጊ ነው።",
+          "የቋንቋ ምርጫ፦ አማርኛ፣ አፋን ኦሮሞ፣ ትግርኛ ወይም እንግሊዝኛ የትኛውን እንደሚጠቀሙ ያስታውሳል።",
+          "የገጽታ ምርጫ፦ ብሩህ ወይም ጨለማ ገጽታ መምረጥዎን ያስታውሳል።",
+          "የሰርቪስ ወርከር ማከማቻ፦ የድረ-ገጽ መተግበሪያው በፍጥነት እንዲከፈትና ያለ ኢንተርኔት እንዲሠራ የመተግበሪያ ፋይሎችንና የትምህርት ይዘቶችን በመሣሪያዎ ላይ ያስቀምጣል።"
+        ],
+        "closing": [
+          "የትንታኔ እና የስህተት ክትትል መሣሪያዎቻችን ቴክኒካዊ መረጃዎችንና የብልሽት መረጃዎችን የሚሰበስቡት በ[የግላዊነት ፖሊሲያችን](/privacy) በተገለጸው መሠረት ነው።"
+        ]
+      },
+      {
+        "id": "no-advertising",
+        "title": "የማስታወቂያ ኩኪዎችን አንጠቀምም",
+        "paragraphs": [
+          "የማስታወቂያ ኩኪዎችን ወይም ድረ-ገጾችን አቋርጦ የሚደረግ ክትትልን አንጠቀምም፤ የማስታወቂያ አውታሮችም በዜይ ድራይቭ በኩል እንዲከታተሉዎት አንፈቅድም። የግል መረጃዎንም አንሸጥም።"
+        ]
+      },
+      {
+        "id": "payment-pages",
+        "title": "የክፍያ ገጾች",
+        "paragraphs": [
+          "በኦንላይን ሲከፍሉ ወደ አሪፍፔይ ወይም ወደ መረጡት የክፍያ አገልግሎት ሰጪ ደህንነቱ የተጠበቀ ገጽ ይወሰዳሉ። እነዚህ ገጾች የራሳቸውን ኩኪዎች ሊያስቀምጡ ይችላሉ፤ እነዚህም በአገልግሎት ሰጪው የራሱ ፖሊሲዎች የሚገዙ ናቸው።"
+        ]
+      },
+      {
+        "id": "managing",
+        "title": "ኩኪዎችንና ማከማቻን መቆጣጠር",
+        "paragraphs": [
+          "በአሳሽዎ ቅንብሮች ውስጥ ኩኪዎችንና የድረ-ገጽ መረጃዎችን በማንኛውም ጊዜ ማየት፣ ማገድ ወይም መሰረዝ ይችላሉ። እባክዎ የሚከተሉትን ልብ ይበሉ፦"
+        ],
+        "items": [
+          "የድረ-ገጽ መረጃዎችን መሰረዝ ከመለያዎ ያስወጣዎታል፤ የቋንቋና የገጽታ ምርጫዎችዎንም ወደ መጀመሪያው ይመልሳል፤",
+          "የሰርቪስ ወርከር ማከማቻን ማጽዳት ያለ ኢንተርኔት ለመጠቀም የተቀመጡ ይዘቶችን ያስወግዳል፤ እነዚህም በሚቀጥለው ጊዜ ከኢንተርኔት ጋር ሲገናኙ እንደገና ይወርዳሉ፤ እንዲሁም",
+          "በጥብቅ አስፈላጊ የሆኑ ኩኪዎችን ካገዱ ወደ አገልግሎቱ መግባት አይችሉም።"
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "በዚህ ፖሊሲ ላይ የሚደረጉ ለውጦች",
+        "paragraphs": [
+          "ይህን የኩኪ ፖሊሲ ከጊዜ ወደ ጊዜ ልናሻሽለው እንችላለን። አዲሱን ቅጂ በአዲስ «ለመጨረሻ ጊዜ የተሻሻለው» ቀን በዚህ ገጽ ላይ እናወጣለን።"
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "ያግኙን",
+        "paragraphs": [
+          "ኩኪዎችን ወይም የአካባቢ ማከማቻን እንዴት እንደምንጠቀም ማንኛውም ጥያቄ ካለዎት እባክዎ በ{email} ያግኙን።"
+        ]
+      }
+    ]
+  },
+  "book": {
+    "title": "የመንጃ መማሪያ መጽሐፍ",
+    "subtitle": "ይፋዊውን የመማሪያ ይዘት በምዕራፍ በምዕራፍ ያንብቡ።",
+    "freeNotice": "በነጻ የእያንዳንዱን ክፍል መግቢያ ማንበብ ይችላሉ። ሁሉንም ለማንበብ ፕሪሚየም ይክፈቱ።",
+    "emptyTitle": "እስካሁን ምዕራፎች የሉም",
+    "emptyBody": "ለዚህ የመንጃ ፈቃድ ምድብ መጽሐፉ ገና አልቀረበም።",
+    "sectionsCount": "{count, plural, =1 {# ክፍል} other {# ክፍሎች}}",
+    "previewOnly": "ቅድመ እይታ",
+    "allChapters": "ሁሉም ምዕራፎች",
+    "chapter": "ምዕራፍ {number}",
+    "noSections": "ይህ ምዕራፍ እስካሁን ክፍሎች የሉትም።",
+    "contents": "ማውጫ",
+    "shownInAmharic": "በቋንቋዎ ገና ስላልቀረበ በአማርኛ ይታያል።",
+    "lockedTitle": "በፕሪሚየም ማንበብዎን ይቀጥሉ",
+    "lockedBody": "ሙሉውን መጽሐፍ፣ ሁሉንም የልምምድ ጥያቄዎች እና ያልተገደበ የሙከራ ፈተናዎችን ይክፈቱ።",
+    "practiceHint": "በዚህ ክፍል ላይ ራስዎን ይፈትኑ",
+    "practiceTopic": "ይህን ርዕስ ይለማመዱ",
+    "sectionNav": "የክፍሎች መቃኛ",
+    "imagePreview": "የምስል ቅድመ እይታ"
+  },
+  "learn": {
+    "topicsTitle": "በርዕስ ይለማመዱ",
+    "topicsSubtitle": "ጥያቄዎችን በርዕስ በርዕስ ይመልሱ፤ ከእያንዳንዱ መልስ በኋላ ማብራሪያውን ወዲያውኑ ይመልከቱ።",
+    "topicsCompleted": "ከ{total} ርዕሶች {completed} ተጠናቀዋል",
+    "topicsHint": "ልምምድ ለመጀመር ርዕስ ይምረጡ።",
+    "noTopicsTitle": "እስካሁን ርዕሶች የሉም",
+    "noTopicsBody": "ለዚህ የመንጃ ፈቃድ ምድብ የልምምድ ርዕሶች ገና አልቀረቡም።",
+    "answeredOf": "ከ{total} {answered} ተመልሰዋል",
+    "accuracy": "{value}% ትክክል",
+    "savedHint": "በልምምድ ወቅት ያስቀመጧቸውን ጥያቄዎች እዚህ ያገኛሉ፦",
+    "savedLink": "የተቀመጡ ጥያቄዎች",
+    "noTopicChosen": "ልምምድ ለመጀመር ርዕስ ይምረጡ",
+    "backToTopics": "ወደ ርዕሶች ተመለስ",
+    "loadingQuestions": "ጥያቄዎች በመጫን ላይ…",
+    "noQuestionsTitle": "በዚህ ርዕስ ጥያቄዎች የሉም",
+    "noQuestionsBody": "ይህ ርዕስ እስካሁን የልምምድ ጥያቄዎች የሉትም። ሌላ ርዕስ ይሞክሩ።",
+    "sessionDone": "ርዕሱን ጨርሰዋል!",
+    "sessionScore": "ከ{total} ጥያቄዎች {correct} በትክክል መልሰዋል።",
+    "reviewMistakes": "{count, plural, =1 {# ስህተት ይከልሱ} other {# ስህተቶችን ይከልሱ}}",
+    "practiseAgain": "እንደገና ይለማመዱ",
+    "reviewingMistakes": "ስህተቶችን በመከለስ ላይ",
+    "questionOf": "ጥያቄ {current} ከ{total}",
+    "enlargeImage": "ምስሉን አስፋ",
+    "flag": "ለበኋላ አስቀምጥ",
+    "unflag": "ከተቀመጡት አስወግድ",
+    "correct": "ትክክል",
+    "incorrect": "ትክክል አይደለም",
+    "keyboardHint": "ለመመለስ 1–5 · ለቀጣይ Enter",
+    "explanation": "ማብራሪያ",
+    "noExplanation": "ለዚህ ጥያቄ ማብራሪያ የለም።",
+    "readInBook": "በመጽሐፉ ተጨማሪ ያንብቡ፦",
+    "readSection": "ክፍል {number} ያንብቡ",
+    "practiseTopic": "ይህን ርዕስ ይለማመዱ",
+    "otherTopic": "ሌላ",
+    "passMarkNeeded": "ለማለፍ ከ{total} {passMark} ያስፈልግ ነበር።",
+    "byTopic": "ውጤት በርዕስ",
+    "startFailed": "የሙከራ ፈተናውን መጀመር አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "mockInstructionDraw": "ጥያቄዎቹ ለመንጃ ፈቃድ ምድብዎ ከሙሉ የጥያቄ ባንክ በዘፈቀደ ይመረጣሉ።",
+    "mockInstructionReview": "እርግጠኛ ያልሆኑባቸውን ጥያቄዎች ምልክት ያድርጉ፤ ከማስገባትዎ በፊት በመከለሻ ገጹ ላይ ይመልከቷቸው።",
+    "resumeTitle": "ያልጨረሱት የሙከራ ፈተና አለ",
+    "resumeBody": "ጊዜው ከማለቁ በፊት ካቆሙበት ይቀጥሉ።",
+    "resume": "ቀጥል",
+    "freeMocksLeft": "{count, plural, =1 {# ነጻ የሙከራ ፈተና ቀርቶዎታል።} other {# ነጻ የሙከራ ፈተናዎች ቀርተውዎታል።}}",
+    "freeMocksUsed": "ነጻ የሙከራ ፈተናዎችዎን ተጠቅመው ጨርሰዋል።",
+    "startNew": "አዲስ ፈተና ጀምር",
+    "reviewTitle": "መልሶችዎን ይከልሱ",
+    "reviewAndSubmit": "ከልስ እና አስገባ",
+    "reviewBody": "ከማስገባትዎ በፊት ያልተመለሱና ምልክት የተደረገባቸውን ጥያቄዎች ይመልከቱ።",
+    "mockKeyboardHint": "ለመመለስ 1–5 · ምልክት ለማድረግ F · ለመንቀሳቀስ ← →"
+  }
+}

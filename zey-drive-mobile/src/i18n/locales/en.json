@@ -1,0 +1,1401 @@
+{
+  "common": {
+    "appName": "Zey Drive",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "noInternet": "No Internet Connection",
+    "noInternetMessage": "Please check your connection and try again.",
+    "errorTitle": "Oops!",
+    "errorMessage": "Something went wrong. Please try again.",
+    "emptyTitle": "Nothing Here",
+    "emptyMessage": "No data available at the moment.",
+    "networkErrorTitle": "Connection Lost",
+    "networkErrorMessage": "Unable to reach the server. Please check your internet connection and try again.",
+    "genericErrorTitle": "Something Went Wrong",
+    "genericErrorMessage": "An unexpected error occurred. Please try again later.",
+    "back": "Back",
+    "close": "Close",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "seeAll": "See all",
+    "done": "Done",
+    "comingSoon": "Coming soon",
+    "version": "Version {{version}}",
+    "free": "Free",
+    "premium": "Premium"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "tabs": {
+    "home": "Home",
+    "profile": "Profile",
+    "learn": "Learn",
+    "practice": "Practice",
+    "mock": "Mock test"
+  },
+  "splash": {
+    "tagline": "Learn. Practise. Pass."
+  },
+  "jurisdiction": {
+    "empty": "Zey Drive is not available right now. Please try again later.",
+    "fetchError": "Failed to load. Please try again.",
+    "unavailableTitle": "Service unavailable"
+  },
+  "home": {
+    "flaggedQuestions": "Flagged questions",
+    "guestGreeting": "Learner",
+    "startPractice": "Start Practice",
+    "categoriesError": "Failed to load categories",
+    "categoriesEmpty": "No categories available",
+    "verifyPayment": "Verify a payment",
+    "greetingMorning": "Good morning",
+    "greetingAfternoon": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "subtitle": "Let's get you ready for your driving theory exam.",
+    "readinessTitle": "Exam readiness",
+    "readinessHint": "Based on your practice and mock test results.",
+    "readinessEmpty": "Answer a few questions to see how ready you are.",
+    "readinessLabel": "ready",
+    "continueTitle": "Continue where you left off",
+    "continueMock": "Mock test in progress",
+    "continueMockMeta": "{{answered}} of {{total}} answered",
+    "continuePractice": "Practice: {{name}}",
+    "continuePracticeMeta": "Question {{current}} of {{total}}",
+    "continueReading": "Start with the handbook",
+    "continueReadingMeta": "Free chapters cost nothing to read",
+    "resume": "Resume",
+    "quickActions": "Quick start",
+    "actionRead": "Read the book",
+    "actionPractice": "Practise questions",
+    "actionMock": "Take a mock test",
+    "actionSigns": "Traffic signs",
+    "dailyGoal": "Daily goal",
+    "dailyGoalValue": "{{done}} / {{goal}} questions",
+    "streak": "Day streak",
+    "streakValue": "{{count}} d",
+    "statsPending": "Your progress appears here as you practise.",
+    "licenceCategory": "Licence category",
+    "licenceCategorySheetTitle": "Choose your licence category",
+    "licenceCategorySheetSubtitle": "Questions and mock tests follow this category.",
+    "upgradeTitle": "Unlock the full course",
+    "upgradeMessage": "Every chapter, every question and unlimited mock tests. Works offline.",
+    "upgradeCta": "See plans",
+    "premiumActive": "Premium active",
+    "more": "More",
+    "flaggedDesc": "Review the questions you marked",
+    "verifyPaymentDesc": "Paid by bank or Telebirr transfer? Confirm it here."
+  },
+  "readingMaterial": {
+    "title": "Reading Material",
+    "intro": "Read the official Ethiopian driving theory material, section by section. Track your progress and jump to any chapter from the contents.",
+    "startReading": "Start Reading",
+    "sectionsCount": "{{count}} sections",
+    "readingTime": "~{{minutes}} min read",
+    "empty": "No reading material available yet.",
+    "bookNotFound": "This reading material could not be found.",
+    "comingSoon": "Coming Soon",
+    "contentComingSoon": "Content for this section is being prepared and will be available soon.",
+    "backToList": "Library",
+    "contents": "Contents",
+    "section": "Section",
+    "sectionOf": "Section {{current}} of {{total}}",
+    "previous": "Previous",
+    "next": "Next",
+    "imagePending": "Illustration coming soon",
+    "smallerText": "Smaller text",
+    "largerText": "Larger text",
+    "bookmark": "Bookmark",
+    "finish": "Finish"
+  },
+  "guest": {
+    "preparingApp": "Preparing your app...",
+    "sessionFailed": "Failed to create guest session. Please try again.",
+    "sessionFailedTitle": "Session Error",
+    "noLanguagesAvailable": "No languages available for this region.",
+    "networkError": "Network error. Please check your connection."
+  },
+  "session": {
+    "restoring": "Restoring session...",
+    "creatingGuest": "Creating guest session...",
+    "expiredTitle": "Session Expired",
+    "recoveryTitle": "Failed to Restore Session",
+    "recoveryMessage": "We could not restore your session. Please try again.",
+    "signInAgain": "Your session has expired. Please sign in again.",
+    "signedOutTitle": "Welcome Back",
+    "signedOutSubtitle": "Sign in to continue where you left off.",
+    "networkError": "Network error. Please check your connection.",
+    "retry": "Retry"
+  },
+  "auth": {
+    "signIn": {
+      "title": "Sign In",
+      "subtitle": "Welcome back! Sign in to your account.",
+      "signInButton": "Sign In",
+      "signingIn": "Signing In...",
+      "forgotPassword": "Forgot Password?",
+      "orContinueWith": "OR",
+      "noAccount": "Don't have an account?",
+      "signUpLink": "Sign Up",
+      "createNewAccount": "Create New Account",
+      "signUpWith": "Sign Up",
+      "continueAsGuest": "Continue as Guest",
+      "backToHome": "Back to Home"
+    },
+    "signUp": {
+      "title": "Create Account",
+      "subtitle": "Sign up to save your progress and access all features.",
+      "createWithEmail": "Create with Email",
+      "signUpButton": "Create Account",
+      "creatingAccount": "Creating Account...",
+      "hasAccount": "Already have an account?",
+      "signInLink": "Sign In"
+    },
+    "upgrade": {
+      "title": "Upgrade Account",
+      "heading": "Unlock Your Account",
+      "description": "Create a full account to save your progress, sync across devices, and access all features.",
+      "cardTitle": "Upgrade Your Account",
+      "cardSubtitle": "Sync across devices",
+      "upgradeButton": "Upgrade Now",
+      "withEmail": "Continue with Email",
+      "hasAccount": "Already have an account?",
+      "signInLink": "Sign In",
+      "maybeLater": "Maybe Later",
+      "emailTitle": "Email Upgrade",
+      "emailHeading": "Complete Your Account",
+      "emailDescription": "Add your email and password to secure your account.",
+      "createAccountButton": "Create Account",
+      "upgrading": "Upgrading...",
+      "benefit_syncData": "Sync your progress across all your devices",
+      "benefit_accessAll": "Access all features and premium content",
+      "benefit_customProfile": "Customize your profile and preferences"
+    },
+    "forgotPassword": {
+      "title": "Reset Password",
+      "heading": "Forgot Password?",
+      "description": "Enter your email and we'll send you a link to reset your password.",
+      "sendLink": "Send Reset Link",
+      "sending": "Sending...",
+      "successTitle": "Email Sent",
+      "successMessage": "If an account exists with that email, a password reset link has been sent.",
+      "backToSignIn": "Back to Sign In",
+      "error": "Failed to send reset link. Please try again."
+    },
+    "fields": {
+      "email": "Email",
+      "emailPlaceholder": "Enter your email",
+      "password": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "confirmPassword": "Confirm Password",
+      "confirmPasswordPlaceholder": "Confirm your password",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Enter your full name",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "passwordHint": "At least 8 characters, with upper- and lower-case letters, a number and a symbol (@$!%*?&)."
+    },
+    "validation": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "passwordRequired": "Password is required",
+      "passwordTooShort": "Password must be at least 8 characters",
+      "passwordMissingUpper": "Password must include an uppercase letter",
+      "passwordMissingLower": "Password must include a lowercase letter",
+      "passwordMissingDigit": "Password must include a number",
+      "passwordMissingSpecial": "Password must include a special character (@$!%*?&)",
+      "passwordMismatch": "Passwords do not match",
+      "passwordTooLong": "Password must be at most 128 characters"
+    },
+    "errors": {
+      "loginFailed": "Invalid email or password. Please try again.",
+      "registrationFailed": "Registration failed. Please try again.",
+      "upgradeFailed": "Account upgrade failed. Please try again.",
+      "missingJurisdiction": "No jurisdiction selected. Please go back and select one.",
+      "googleNotConfigured": "Google Sign-In is not yet available.",
+      "googleFailed": "Google Sign-In failed. Please try again.",
+      "appleNotAvailable": "Apple Sign-In is not available on this device.",
+      "appleFailed": "Apple Sign-In failed. Please try again.",
+      "providerConflict": "An account already exists with this email using another sign-in method. Please sign in with your existing method."
+    },
+    "social": {
+      "google": "Continue with Google",
+      "apple": "Continue with Apple"
+    },
+    "legal": {
+      "prefix": "By creating an account, you agree to our",
+      "terms": "Terms & Conditions",
+      "and": "and",
+      "acknowledge": "acknowledge that you have read our",
+      "privacy": "Privacy Policy"
+    },
+    "phoneOtp": {
+      "continueWithPhone": "Continue with phone",
+      "useEmailInstead": "Use email instead",
+      "signInWithEmail": "Sign in with email",
+      "phoneScreen": {
+        "headerTitle": "Phone Sign In",
+        "title": "Enter Your Phone Number",
+        "subtitle": "We'll send you a verification code via SMS.",
+        "label": "Phone Number",
+        "placeholder": "0912345678",
+        "hint": "Ethiopian numbers: 09..., 07..., 251..., +251...",
+        "sendOtpButton": "Send Code",
+        "hintLocal": "Mobile numbers start with 9 or 7. Typing the leading 0 is fine."
+      },
+      "otpScreen": {
+        "headerTitle": "Verify Code",
+        "title": "Enter Verification Code",
+        "subtitle": "Enter the 6-digit code sent to {{phone}}",
+        "verifyButton": "Verify",
+        "resendButton": "Resend Code",
+        "resendIn": "Resend in {{seconds}}s",
+        "changeNumber": "Change phone number",
+        "mustResend": "Too many attempts. Please request a new code.",
+        "digitLabel": "Digit {{index}} of {{total}}"
+      },
+      "validation": {
+        "phoneRequired": "Phone number is required",
+        "phoneInvalid": "Please enter a valid Ethiopian phone number (09..., 07..., +2519..., +2517...)",
+        "otpRequired": "Please enter the 6-digit code",
+        "otpInvalid": "Code must be 6 digits"
+      },
+      "errors": {
+        "requestFailed": "Failed to send code. Please try again.",
+        "verifyFailed": "Verification failed. Please try again.",
+        "invalidOtp": "Invalid or expired code. Please try again.",
+        "validationError": "Invalid input. Please check your details.",
+        "rateLimited": "Too many requests. Please wait and try again.",
+        "tooManyAttempts": "Too many attempts. Please request a new code.",
+        "networkError": "Network error. Please check your connection."
+      }
+    },
+    "common": {
+      "or": "or"
+    }
+  },
+  "categories": {
+    "title": "Question Bank Categories",
+    "locked": "Locked",
+    "completed": "Completed",
+    "subcategories": "subcategories",
+    "progressBar": "Progress",
+    "accuracyBar": "Accuracy",
+    "overallProgress": "Overall Progress",
+    "completedCount": "{{completed}} of {{total}} completed",
+    "remainingCount": "{{count}} remaining",
+    "fetchError": "Failed to load categories",
+    "emptyTitle": "No Categories",
+    "emptyMessage": "No categories available for this licence type.",
+    "sessionError": "Failed to start revision session. Please try again.",
+    "startingSession": "Starting revision session...",
+    "missingJurisdictionTitle": "Missing Jurisdiction",
+    "missingJurisdictionMessage": "Please select a jurisdiction to view categories.",
+    "missingLicenceCategoryTitle": "Missing Licence Category",
+    "missingLicenceCategoryMessage": "No licence category selected. Please go back and choose one.",
+    "upgradeTitle": "Unlock Full Access",
+    "upgradeMessage": "Subscribe to access all categories and unlock the full question bank.",
+    "upgradeCta": "View Plans",
+    "maybeLater": "Maybe Later",
+    "tapToViewSubcategories": "Tap to view subcategories",
+    "tapToUpgrade": "Tap to view upgrade options",
+    "tapToStartRevision": "Tap to start revision",
+    "viewHistory": "View practice history",
+    "questionCount": "{{total}} questions",
+    "answeredOf": "{{done}} of {{total}} answered",
+    "accuracyValue": "Accuracy {{value}}%"
+  },
+  "question": {
+    "previous": "Previous",
+    "prev": "Prev",
+    "next": "Next",
+    "finish": "Finish",
+    "restart": "Restart",
+    "explanation": "Explanation",
+    "tips": "Tips",
+    "tipNumber": "Tip {{number}}",
+    "flag": "Flag",
+    "flagged": "Flagged",
+    "noQuestions": "No questions available for this category.",
+    "failedToSubmit": "Failed to submit answer. Please try again.",
+    "failedToComplete": "Failed to complete session. Please try again.",
+    "failedToRestart": "Failed to restart session. Please try again.",
+    "counter": "Question {{current}} / {{total}}",
+    "restartTitle": "Restart this practice?",
+    "restartMessage": "Your answers in this round will be cleared and you start again from the first question.",
+    "readInBook": "Read in book §{{section}}",
+    "zoomImage": "Tap to enlarge the image"
+  },
+  "history": {
+    "title": "Practice History",
+    "sessionHistory": "Session History",
+    "startAgain": "Start Again",
+    "latest": "Latest",
+    "attempt": "Attempt",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "total": "Total",
+    "loadMore": "Load More",
+    "noCompletedSessions": "No Completed Sessions",
+    "noCompletedSessionsMessage": "Complete a revision session to see your results here.",
+    "failedToStart": "Failed to start session. Please try again.",
+    "accuracy": "Accuracy",
+    "noData": "No data available",
+    "previous": "Previous",
+    "next": "Next",
+    "failedToLoad": "Failed to load session data. Please try again.",
+    "needsWork": "Needs Work",
+    "fair": "Fair",
+    "good": "Good",
+    "excellent": "Excellent",
+    "backToCategories": "Back",
+    "questionsTitle": "Questions",
+    "questionNumber": "Question {{number}}"
+  },
+  "mockTest": {
+    "start": {
+      "badge": "Practice Exam",
+      "title": "Mock Test",
+      "subtitle": "Test your knowledge with exam conditions that are similar to the main exam. Make sure you have enough time before starting.",
+      "loading": "Loading test configuration...",
+      "unavailable": "Mock test is not available for your current jurisdiction and licence category.",
+      "startButton": "Start mock test",
+      "historyButton": "View test history",
+      "totalQuestions": "Total Questions",
+      "duration": "Duration",
+      "passMark": "Pass Mark",
+      "passPercentage": "Pass Percentage",
+      "instructionsTitle": "Before You Begin",
+      "instruction1": "Answer all questions before time runs out.",
+      "instruction2": "You have {{minutes}} minutes to complete the test.",
+      "instruction3": "You need {{passMark}} correct answers ({{passPercentage}}%) to pass.",
+      "instruction4": "You can navigate between questions freely.",
+      "instruction5": "Your test will auto-submit when time expires.",
+      "categoryWarning": "Please select a licence category first.",
+      "subscriptionRequired": "An active subscription is required to access Mock Tests.",
+      "upgradeNow": "Upgrade Now",
+      "freeTestsExhausted": "You've used all your free mock tests. Subscribe to continue practicing.",
+      "minutes": "Minutes",
+      "freeTestsLeft": "Free tests left: {{count}}",
+      "chooseCategory": "Choose licence category",
+      "resumeTitle": "Test in progress",
+      "resumeMessage": "{{answered}} of {{total}} answered · {{time}} left",
+      "resumeButton": "Resume test"
+    },
+    "screen": {
+      "title": "Mock Test",
+      "question": "Q {{number}}",
+      "submit": "Submit",
+      "submitTest": "Submit Test",
+      "submitCount": "Submit Test ({{answered}}/{{total}})",
+      "next": "Next",
+      "previous": "Previous",
+      "timeUp": "Time's Up!",
+      "timeUpMessage": "Submitting your answers now...",
+      "submitConfirmTitle": "Ready to submit?",
+      "submitConfirmMessage": "You've answered {{answered}} of {{total}} questions.",
+      "answered": "answered",
+      "remaining": "remaining",
+      "unansweredWarning": "{{count}} questions will be left unanswered.",
+      "continueTest": "Continue test",
+      "submitNow": "Submit test",
+      "invalidParams": "Invalid test parameters.",
+      "loadError": "Failed to load test questions. Please try again.",
+      "submitError": "Failed to submit test. Please try again.",
+      "submitting": "Submitting...",
+      "submittingMessage": "Please wait while we process your answers.",
+      "testExpired": "Your test has expired.",
+      "questionOfTotal": "Question {{number}} / {{total}}",
+      "questions": "Questions",
+      "navigatorSubtitle": "{{answered}} of {{total}} answered",
+      "legendAnswered": "Answered",
+      "legendCurrent": "Current",
+      "legendUnanswered": "Not answered",
+      "reviewSubmit": "Review & submit",
+      "leaveTitle": "Leave the test?",
+      "leaveMessage": "Your answers are saved and the timer keeps running. You can resume from the Mock test tab.",
+      "leave": "Leave for now",
+      "timeLeft": "Time left"
+    },
+    "result": {
+      "title": "Test Results",
+      "passed": "You passed!",
+      "failed": "Not passed",
+      "scoreLabel": "You scored {{correct}} / {{total}} questions",
+      "score": "Score",
+      "accuracy": "Accuracy",
+      "timeTaken": "Time Taken",
+      "passMark": "Pass Mark",
+      "categoryBreakdown": "Performance by Category",
+      "questionReview": "Question Review",
+      "showAll": "Show All",
+      "incorrectOnly": "Incorrect Only",
+      "allCorrect": "All questions answered correctly!",
+      "questionOf": "Question {{current}} of {{total}}",
+      "yourAnswer": "Your Answer",
+      "correctAnswer": "Correct Answer",
+      "explanation": "Explanation",
+      "takeAnotherTest": "Take another test",
+      "backToDashboard": "Back to home",
+      "backToHistory": "History",
+      "back": "Back",
+      "loadError": "Failed to load test results.",
+      "noResults": "No results found.",
+      "notAnswered": "Not answered"
+    },
+    "history": {
+      "title": "Test History",
+      "subtitle": "View your past mock test attempts",
+      "newTest": "New Test",
+      "noHistory": "No history yet",
+      "noHistoryMessage": "Complete a mock test to see your results here.",
+      "takeFirstTest": "Take your first test",
+      "details": "Details",
+      "passed": "Passed",
+      "failed": "Failed",
+      "score": "Score",
+      "accuracy": "Acc",
+      "time": "Time",
+      "prev": "Prev",
+      "next": "Next",
+      "loadError": "Failed to load test history.",
+      "back": "Back",
+      "correctCount": "{{score}} / {{total}} correct"
+    },
+    "common": {
+      "correct": "Correct",
+      "incorrect": "Incorrect",
+      "retry": "Retry",
+      "loading": "Loading...",
+      "error": "Something went wrong",
+      "min": "min"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your preferences",
+    "appearance": {
+      "title": "Appearance",
+      "system": "System default",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "Control how you receive notifications",
+      "push": "Push notifications",
+      "reminders": "Reminders",
+      "marketing": "Marketing"
+    }
+  },
+  "trafficSigns": {
+    "categories": {
+      "title": "Traffic Signs",
+      "subtitle": "Learn signs and their meanings for your jurisdiction",
+      "loading": "Loading categories…",
+      "emptyTitle": "No signs available yet",
+      "emptyDescription": "Traffic signs for your jurisdiction will appear here once they're added.",
+      "failedToLoad": "Couldn't load categories",
+      "retry": "Retry",
+      "viewAll": "View All Signs"
+    },
+    "detail": {
+      "loading": "Loading signs…",
+      "failedToLoad": "Failed to load signs",
+      "noSignsTitle": "No Signs Available",
+      "noSignsDescription": "There are no signs in this category yet.",
+      "backToCategories": "Categories",
+      "cardMode": "Card",
+      "immersiveMode": "Immersive",
+      "explanation": "Explanation",
+      "additional": "Additional",
+      "realLife": "Real Life",
+      "previous": "Prev",
+      "next": "Next",
+      "loadingMore": "Loading…",
+      "video": "VIDEO",
+      "enlarge": "Enlarge",
+      "close": "Close",
+      "signLabel": "SIGN #{{number}}",
+      "signNumber": "Sign {{number}}"
+    }
+  },
+  "flagged": {
+    "title": "Flagged Questions",
+    "subtitle": "Review questions you flagged during revision practice",
+    "emptyTitle": "No Flagged Questions",
+    "emptyDescription": "You haven't flagged any questions yet. Flag questions during practice to review them later.",
+    "previous": "Prev",
+    "next": "Next",
+    "page": "Page",
+    "pageLabel": "Page {{page}}",
+    "explanation": "Explanation",
+    "hideExplanation": "Hide Explanation",
+    "tips": "Tips",
+    "hideTips": "Hide Tips",
+    "unflag": "Unflag",
+    "removing": "Removing...",
+    "close": "Close",
+    "loadingTips": "Loading tips...",
+    "loadingExplanation": "Loading explanation...",
+    "noTips": "No tips available for this question.",
+    "failedToLoad": "Failed to load flagged questions.",
+    "failedToUnflag": "Failed to remove flag. Please try again.",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "unknown": "Not attempted",
+    "selectAnswer": "Select an answer",
+    "tipNumber": "Tip {{number}}",
+    "assets": "Assets",
+    "back": "Back",
+    "questionNumber": "Q{{id}}."
+  },
+  "info": {
+    "title": "About",
+    "legal": "Legal",
+    "termsAndConditions": "Terms and Conditions",
+    "privacyPolicy": "Privacy Policy",
+    "accountDeletion": "Account Deletion",
+    "acknowledgements": "Acknowledgements",
+    "faqTitle": "Frequently Asked Questions",
+    "faq": {
+      "q1": "What is Zey Drive?",
+      "a1": "Zey Drive is an app that helps you prepare for the Ethiopian driving licence theory exam with the handbook, practice questions, traffic signs and mock tests.",
+      "q2": "How do I start practising?",
+      "a2": "Open the Practice tab, choose a topic and answer questions at your own pace. You see the correct answer and an explanation straight away.",
+      "q3": "What is a mock test?",
+      "a3": "A mock test is a timed test with randomly drawn questions and a pass mark, like the official exam. Every mock test draws a new set of questions.",
+      "q4": "Can I use the app offline?",
+      "a4": "Yes. After the first download, the book, questions and mock tests work without internet. Your progress syncs when you are back online.",
+      "q5": "How do I contact support?",
+      "a5": "Email us at support@zeydrive.com or use the contact form under Profile → Help & contact."
+    },
+    "companyTagline": "Learn. Practise. Pass.",
+    "about": "Zey Drive helps you prepare for the Ethiopian driving licence theory exam with the driver-training handbook, practice questions, traffic signs and timed mock tests, in Amharic, Afaan Oromoo, Tigrinya and English.",
+    "contact": "Contact",
+    "contactEmail": "Email us",
+    "website": "Website",
+    "madeIn": "Made in Ethiopia"
+  },
+  "profile": {
+    "title": "Profile",
+    "identity": {
+      "verified": "Verified",
+      "memberSince": "Since {{date}}"
+    },
+    "subscription": {
+      "title": "Your Subscription",
+      "viewPricing": "View Plans",
+      "noSubscription": "No Active Subscription",
+      "subscribeMessage": "Subscribe to unlock all features and premium content.",
+      "currentPlan": "Current Plan",
+      "renewsOn": "Renews on",
+      "accessEndsOn": "Access ends on",
+      "expired": "Expired on",
+      "expiredMessage": "Your subscription has expired. Subscribe again to continue accessing premium features.",
+      "subscribeAgain": "Subscribe Again",
+      "planPremium": "Premium",
+      "refresh": "Refresh status",
+      "refreshed": "Your subscription status is up to date."
+    },
+    "logout": {
+      "title": "Sign Out",
+      "confirmTitle": "Sign out?",
+      "confirmBody": "Your progress is saved. You can sign back in anytime.",
+      "cancel": "Cancel",
+      "signOut": "Sign Out"
+    },
+    "deleteAccount": {
+      "title": "Delete Account",
+      "button": "Delete Account",
+      "buttonGuest": "Refresh Guest Data",
+      "confirmTitle": "Delete Account?",
+      "confirmTitleGuest": "Refresh Guest Data?",
+      "confirmBody": "This action cannot be undone. All your data will be permanently deleted, including your profile, progress, and subscription history.",
+      "confirmBody2": "Are you sure you want to delete your account?",
+      "confirmBodyGuest": "A new guest session will be created. Your history and progress will be preserved.",
+      "confirmBody2Guest": "Are you sure you want to refresh your guest data?",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "deleteGuest": "Refresh",
+      "deleting": "Deleting...",
+      "deletingGuest": "Refreshing...",
+      "successTitle": "Account Deleted",
+      "successTitleGuest": "Guest Data Refreshed",
+      "successMessage": "Your account has been successfully deleted.",
+      "successMessageGuest": "Your guest data has been refreshed. Your history has been preserved.",
+      "error": "Failed to delete account. Please try again."
+    },
+    "changePassword": {
+      "title": "Change Password",
+      "actionTitle": "Change",
+      "description": "Update your account password.",
+      "currentPassword": "Current Password",
+      "currentPasswordPlaceholder": "Enter your current password",
+      "newPassword": "New Password",
+      "newPasswordPlaceholder": "Enter your new password",
+      "confirmNewPassword": "Confirm New Password",
+      "confirmNewPasswordPlaceholder": "Re-enter your new password",
+      "submit": "Change Password",
+      "submitting": "Changing...",
+      "successTitle": "Password Changed",
+      "successMessage": "Your password has been changed successfully.",
+      "backToProfile": "Back to Profile",
+      "error": "Failed to change password. Please try again.",
+      "currentPasswordRequired": "Current password is required",
+      "newPasswordRequired": "New password is required",
+      "confirmPasswordRequired": "Please confirm your new password",
+      "passwordsMismatch": "New passwords do not match",
+      "sameAsCurrentPassword": "New password must be different from your current password",
+      "notAvailable": "Password change is not available for social-only accounts"
+    },
+    "common": {
+      "loading": "Loading...",
+      "retry": "Retry",
+      "error": "Error"
+    },
+    "guestName": "Guest learner",
+    "guestBadge": "Guest",
+    "freePlan": "Free plan",
+    "sectionPreferences": "Preferences",
+    "sectionSupport": "Help & info",
+    "sectionLegal": "Legal",
+    "sectionAccount": "Account",
+    "language": "Language",
+    "appearance": "Appearance",
+    "help": "Help & contact",
+    "share": "Share Zey Drive",
+    "about": "About Zey Drive"
+  },
+  "share": {
+    "message": "Check out {{appName}} — the best app to prepare for your driving theory exam!",
+    "dialogTitle": "Share {{appName}}"
+  },
+  "help": {
+    "title": "Contact Us",
+    "subtitleUser": "Send us a message and we'll get back to you soon.",
+    "subtitleGuest": "Fill out the form and we'll get back to you soon.",
+    "sendingAs": "Sending as",
+    "sendingAsRegisteredUser": "Sending as registered user",
+    "guestReplyByEmail": "We will reply to your email address.",
+    "name": "Your Name",
+    "namePlaceholder": "John Doe",
+    "email": "Your Email",
+    "emailPlaceholder": "you@example.com",
+    "subject": "Subject",
+    "subjectPlaceholder": "How can we help you?",
+    "message": "Message",
+    "messagePlaceholder": "Please describe your question or issue…",
+    "sendMessage": "Send Message",
+    "sending": "Sending…",
+    "cancel": "Cancel",
+    "messageSentTitle": "Message Sent!",
+    "messageSentBody": "Thank you. We have received your message and will reply by email.",
+    "backToHome": "Back to Home",
+    "sendAnother": "Send Another Message",
+    "errorTitle": "Something went wrong",
+    "errorSubtitle": "We couldn't send your message. Please try again.",
+    "tryAgain": "Try Again",
+    "validation": {
+      "nameRequired": "Name is required",
+      "nameTooLong": "Name must be less than 255 characters",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email format",
+      "emailTooLong": "Email must be less than 255 characters",
+      "subjectRequired": "Subject is required",
+      "subjectTooLong": "Subject must be less than 255 characters",
+      "messageRequired": "Message is required",
+      "messageTooLong": "Message must be less than 5,000 characters"
+    },
+    "heroTitle": "How can we help?",
+    "emailUs": "Email us",
+    "formTitle": "Send us a message"
+  },
+  "subscriptions": {
+    "title": "Full Access",
+    "loading": "Loading plans...",
+    "noOfferings": "No subscription plans are available at the moment.",
+    "purchase": "Subscribe",
+    "restore": "Refresh status",
+    "restoreTitle": "Purchases",
+    "restoring": "Restoring...",
+    "success": "Subscription activated!",
+    "error": "Something went wrong. Please try again.",
+    "saveYourSubscriptionTitle": "Save Your Subscription",
+    "saveYourSubscriptionMessage": "Create an account or log in to access your subscription on another device. You can also continue as guest.",
+    "createAccountOrLogin": "Create Account / Log In",
+    "continueAsGuest": "Continue as Guest",
+    "cancel": "Cancel",
+    "guestPurchaseSuccess": "Subscription active. Create an account to protect your purchase and access it on another device.",
+    "premiumActive": "Full Access Active",
+    "signInRequiredTitle": "Sign In Required",
+    "signInRequiredMessage": "Please sign in to your account to manage purchases.",
+    "signInToContinue": "Sign In",
+    "paymentFailed": "Payment failed. Please try again.",
+    "continueToDashboard": "Continue",
+    "selectPackage": "Choose a subscription plan",
+    "verifyPaymentTitle": "Verify Payment",
+    "verifyPaymentSubtitle": "Select the package you paid for",
+    "selectPaymentMethod": "Select Payment Method",
+    "onlinePaymentDesc": "Pay via hosted checkout",
+    "manualTransferDesc": "Send money and submit reference",
+    "selectMethod": "Select Payment Method",
+    "paymentInstructions": "Payment Instructions",
+    "verificationDetails": "Verification Details",
+    "verificationHint": "After completing your payment, enter the details from the confirmation SMS you received. Your subscription will be activated automatically once verified.",
+    "referenceNumber": "Reference / Transaction Number",
+    "submitVerification": "Submit Verification",
+    "processingPayment": "Processing payment...",
+    "submittingVerification": "Submitting verification...",
+    "verifyingPayment": "Verifying your payment...",
+    "verificationPendingMessage": "This may take a moment.",
+    "reviewRequiredTitle": "Under Review",
+    "reviewRequiredMessage": "Your payment has been flagged for manual review. An admin will verify it shortly. Please check back in a little while.",
+    "paymentExpired": "This payment has expired. Please try again.",
+    "verificationFailedTitle": "Verification Failed",
+    "verificationFailed": "Payment verification failed. Please check your details and try again.",
+    "backToHome": "Back",
+    "noVerificationParams": "No verification fields required"
+  },
+  "sync": {
+    "online": "Online",
+    "offline": "Offline",
+    "syncing": "Syncing…",
+    "justNow": "synced just now",
+    "minutesAgo": "synced {{count}} min ago",
+    "hoursAgo": "synced {{count}} h ago",
+    "daysAgo": "synced {{count}} d ago"
+  },
+  "lock": {
+    "title": "Premium content",
+    "message": "Unlock every chapter and question. Works offline after you subscribe.",
+    "unlock": "Unlock"
+  },
+  "language": {
+    "title": "Language",
+    "subtitle": "The app and its content will use this language."
+  },
+  "learn": {
+    "title": "Learn",
+    "subtitle": "The driver-training handbook, chapter by chapter.",
+    "chapters": "Chapters"
+  },
+  "practice": {
+    "title": "Practice",
+    "subtitle": "Choose a topic and answer at your own pace.",
+    "myMistakes": "My mistakes",
+    "topicsTitle": "Topics"
+  },
+  "legal": {
+    "updated": "Last updated: December 2026",
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "This policy explains what information Zey Drive collects, why we collect it, and the choices you have. Zey Drive is operated in Ethiopia.",
+      "sections": [
+        {
+          "title": "Information we collect",
+          "bullets": [
+            "Account details you give us: name, phone number, and email address if you sign in with email, Google or Apple.",
+            "Learning data: your answers, practice and mock test results, reading progress, flagged questions and bookmarks.",
+            "Device data: a device identifier, model, app version and language. We use it to keep offline access secure and to limit how many devices share one subscription.",
+            "Payment records: the package, amount, payment reference and status. Your card, Telebirr or bank details are handled by ArifPay; we never see or store your PIN or card number."
+          ]
+        },
+        {
+          "title": "How we use it",
+          "bullets": [
+            "To run your account and sync your progress between devices.",
+            "To give you access to paid content, including offline access.",
+            "To send one-time verification codes by SMS.",
+            "To answer your support requests.",
+            "To improve questions and fix mistakes, using combined statistics."
+          ]
+        },
+        {
+          "title": "Payments",
+          "body": "Online payments are processed by ArifPay, including Telebirr and the other channels it supports. Manual bank transfers are checked using the transaction reference you submit. ArifPay's own privacy terms apply to the information you enter on its pages."
+        },
+        {
+          "title": "Sharing",
+          "body": "We do not sell your data. We share it only with service providers that help us run Zey Drive (SMS providers for verification codes, ArifPay for payments, cloud hosting, and crash reporting) and only as much as each service needs, or when Ethiopian law requires it."
+        },
+        {
+          "title": "Offline use and storage",
+          "body": "Course content and your progress are stored on your device so the app works without internet. Your progress is uploaded when you are back online."
+        },
+        {
+          "title": "How long we keep data",
+          "body": "We keep your account data while your account is active. Payment records are kept as long as Ethiopian tax and accounting law requires. When you delete your account, your learning data is deleted."
+        },
+        {
+          "title": "Your choices",
+          "bullets": [
+            "View and correct your profile in the app.",
+            "Delete your account under Profile → Delete account.",
+            "Contact us to ask for a copy of your data."
+          ]
+        },
+        {
+          "title": "Young learners",
+          "body": "Zey Drive is meant for people preparing for a driving licence. If you are under 18, please use it with the permission of a parent or guardian."
+        },
+        {
+          "title": "Changes and contact",
+          "body": "We will announce important changes to this policy in the app. If you have questions, email support@zeydrive.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms and Conditions",
+      "intro": "By using Zey Drive you agree to these terms. Please read them carefully.",
+      "sections": [
+        {
+          "title": "The service",
+          "body": "Zey Drive is a study aid for the Ethiopian driving licence theory exam. It includes reading material based on the Ethiopian driver-training manual, practice questions, traffic signs and mock tests. It is not the official exam, and passing a mock test does not guarantee that you will pass the official exam."
+        },
+        {
+          "title": "Your account",
+          "bullets": [
+            "You can use the app as a guest, or create an account with your phone number, Google, Apple or email.",
+            "Keep your verification codes and password private.",
+            "You are responsible for activity on your account."
+          ]
+        },
+        {
+          "title": "Free and paid content",
+          "body": "Part of the content is free. A paid package unlocks the rest for the period you bought. Prices are shown in Ethiopian birr (ETB) in the app before you pay."
+        },
+        {
+          "title": "Payments and refunds",
+          "bullets": [
+            "Payments are processed by ArifPay, including Telebirr. Manual bank transfers are activated after we verify the reference.",
+            "Packages do not renew automatically; you decide when to buy again.",
+            "If you paid but did not get access, contact us with your payment reference and we will fix it or refund you.",
+            "Other refund requests are handled under Ethiopian consumer protection law."
+          ]
+        },
+        {
+          "title": "Devices and offline access",
+          "body": "A subscription can be used on a limited number of devices. The app checks your access when it is online and keeps working offline for a set number of days. Signing in on a new device may sign out the device you used least recently."
+        },
+        {
+          "title": "Fair use",
+          "bullets": [
+            "Do not copy, resell or publish the questions or the book content.",
+            "Do not try to get around payments or device limits.",
+            "Do not misuse the app or disturb other users."
+          ]
+        },
+        {
+          "title": "Accuracy of content",
+          "body": "We work to keep the content correct and in line with the Ethiopian driver-training manual and traffic rules. If you find a mistake, please tell us. Official rules from the transport authority always take precedence."
+        },
+        {
+          "title": "Liability",
+          "body": "Zey Drive is provided as it is. As far as the law allows, we are not responsible for indirect losses or for the result of your official exam."
+        },
+        {
+          "title": "Changes and applicable law",
+          "body": "We may update these terms and will announce important changes in the app. These terms are governed by the laws of the Federal Democratic Republic of Ethiopia."
+        },
+        {
+          "title": "Contact",
+          "body": "support@zeydrive.com"
+        }
+      ]
+    },
+    "acknowledgements": {
+      "title": "Acknowledgements",
+      "intro": "Zey Drive is built with the help of the sources and open-source software below.",
+      "sections": [
+        {
+          "title": "Course content",
+          "body": "The reading material, questions and traffic sign explanations are based on the Ethiopian driver-training manual and the traffic rules and signs used in Ethiopia. Zey Drive is an independent study aid and is not affiliated with any government authority."
+        },
+        {
+          "title": "Fonts",
+          "body": "Noto Sans Ethiopic by Google, licensed under the SIL Open Font License 1.1."
+        },
+        {
+          "title": "Icons",
+          "body": "Lucide icons, licensed under the ISC License."
+        },
+        {
+          "title": "Open-source software",
+          "body": "React Native, Expo and other open-source libraries. Their licences are included with each package."
+        }
+      ]
+    },
+    "deletion": {
+      "title": "Account deletion",
+      "intro": "You can delete your Zey Drive account at any time.",
+      "sections": [
+        {
+          "title": "Registered users",
+          "body": "Delete your account in the app:",
+          "bullets": [
+            "Open the Profile tab.",
+            "Tap “Delete account”.",
+            "Confirm."
+          ],
+          "after": "Your profile, progress, flagged questions and devices are deleted. Payment records are kept only as long as Ethiopian law requires."
+        },
+        {
+          "title": "Guest users",
+          "body": "A guest account exists only on this device. “Refresh guest data” clears your guest history and starts a new, empty guest account."
+        },
+        {
+          "title": "Need help?",
+          "body": "If you cannot open the app, email support@zeydrive.com from the phone number or email address on your account, or use the contact form under Profile → Help & contact."
+        }
+      ]
+    }
+  },
+  "paywall": {
+    "currency": "ETB",
+    "hero": {
+      "title": "Unlock the full course",
+      "subtitle": "Everything you need to pass the theory test, in one place."
+    },
+    "benefits": {
+      "chapters": "Every chapter of the handbook",
+      "questions": "All practice questions, with explanations",
+      "mockTests": "Unlimited mock tests",
+      "offline": "Works offline, no internet needed"
+    },
+    "plansTitle": "Choose your plan",
+    "period": {
+      "oneMonth": "1 month",
+      "threeMonths": "3 months",
+      "sixMonths": "6 months",
+      "oneYear": "1 year",
+      "lifetime": "Lifetime"
+    },
+    "badges": {
+      "bestValue": "Best value",
+      "popular": "Most popular",
+      "recommended": "Recommended"
+    },
+    "sale": "Sale",
+    "saleEnds": "Offer ends {{date}}",
+    "offlineDays": "Works offline for {{days}} days",
+    "payWith": "Pay with",
+    "secureNote": "Payments are processed securely by ArifPay.",
+    "method": {
+      "telebirrDesc": "Pay with Telebirr through ArifPay",
+      "onlineDesc": "Telebirr and other options through ArifPay",
+      "bankDesc": "Transfer to our bank account, then enter the transaction reference"
+    },
+    "cta": {
+      "pay": "Pay {{amount}}",
+      "continueToPayment": "Continue to payment"
+    },
+    "manual": {
+      "headerTitle": "Bank transfer",
+      "subtitle": "Choose the account you sent the money to, then enter the reference from your receipt SMS."
+    },
+    "status": {
+      "checkoutTitle": "Complete your payment",
+      "checkoutMessage": "Finish paying on the ArifPay page. We're confirming your payment… this can take a minute.",
+      "confirmingTitle": "We're confirming your payment…",
+      "confirmingMessage": "This can take a minute. Please keep this screen open.",
+      "delayedTitle": "We'll confirm when the payment arrives",
+      "delayedMessage": "This is taking longer than usual. You can close this screen: full access unlocks as soon as your payment is confirmed.",
+      "checkAgain": "Check again"
+    },
+    "success": {
+      "message": "Every chapter, question and mock test is now unlocked."
+    },
+    "backToPlans": "Back to plans",
+    "errors": {
+      "unavailableTitle": "Plans unavailable",
+      "paymentTitle": "Payment didn't go through",
+      "checkoutOpen": "We couldn't open the payment page. Please try again."
+    },
+    "validation": {
+      "required": "{{field}} is required",
+      "minLength": "{{field}} must be at least {{min}} characters",
+      "maxLength": "{{field}} must be at most {{max}} characters",
+      "invalid": "{{field}} format is invalid",
+      "noParams": "This payment method has no verification fields. Please choose another one."
+    },
+    "fieldHint": {
+      "range": "{{min}}–{{max}} characters",
+      "min": "At least {{min}} characters",
+      "max": "Up to {{max}} characters"
+    }
+  },
+  "offline": {
+    "gate": {
+      "title": "Preparing your study library",
+      "message": "This happens only once. After that you can learn without internet.",
+      "opening": "Opening…",
+      "errorTitle": "Couldn't open the content",
+      "errorMessage": "Please try again. If it keeps failing, close and reopen the app."
+    }
+  },
+  "media": {
+    "unavailable": "Image unavailable",
+    "tapToZoom": "Tap to zoom"
+  },
+  "homeOffline": {
+    "leaseEndsToday": "Your offline access ends today",
+    "leaseEndsIn": "Your offline access ends in {{count}} days",
+    "leaseRenewHint": "Connect to the internet once to renew it.",
+    "renewNow": "Renew now",
+    "revokedTitle": "This device was signed out",
+    "revokedMessage": "Your account is in use on other devices. Sign in again to bring Premium back here.",
+    "revokedCta": "Sign in again"
+  },
+  "paywallOffline": {
+    "worksOfflineUntil": "Works offline until {{date}}",
+    "phoneLabel": "Telebirr phone number",
+    "phoneHint": "We'll send the payment prompt to this number.",
+    "phoneInvalid": "Enter a valid phone number (09… or 07…).",
+    "method": {
+      "telebirrTitle": "Telebirr",
+      "telebirrDesc": "We send a prompt to your phone; approve it with your Telebirr PIN",
+      "checkoutTitle": "Other payment options",
+      "checkoutDesc": "CBE Birr, M-Pesa, cards and more on the ArifPay page"
+    },
+    "status": {
+      "sendingTitle": "Sending the prompt to your phone…",
+      "approveTitle": "Approve the payment on your phone",
+      "approveMessage": "Look for the Telebirr prompt on your phone and enter your PIN. Full access unlocks as soon as the payment is confirmed.",
+      "waiting": "Waiting for confirmation…",
+      "otherMethod": "Use a different method"
+    }
+  },
+  "downloads": {
+    "title": "Offline content",
+    "homeDesc": "Check for updates and manage downloads",
+    "intro": "Every chapter, question and sign is stored on your phone and works without internet.",
+    "installed": "Installed content",
+    "version": "Version",
+    "language": "Language",
+    "size": "Size",
+    "bundled": "Included with the app",
+    "lastChecked": "Last checked",
+    "never": "Never",
+    "notChecked": "Check to see if new content is available",
+    "upToDate": "Your content is up to date",
+    "available": "New content available (version {{version}})",
+    "availableSize": "Download size: {{size}}",
+    "updateNow": "Update now",
+    "checkNow": "Check for updates",
+    "downloading": "Updating…",
+    "keepOpen": "Keep the app open until it finishes.",
+    "updated": "Content updated to version {{version}}",
+    "cellularTitle": "Download over mobile data?",
+    "cellularMessage": "You're not on Wi-Fi. The update will use your mobile data.",
+    "cellularMessageSize": "You're not on Wi-Fi. The update will use {{size}} of mobile data.",
+    "downloadAnyway": "Download anyway",
+    "preferences": "Download preferences",
+    "wifiOnly": "Download on Wi-Fi only",
+    "wifiOnlyDesc": "Automatic content updates download only when you're on Wi-Fi.",
+    "errors": {
+      "wifiOnly": "Downloads are set to Wi-Fi only. Connect to Wi-Fi or download over mobile data.",
+      "appTooOld": "This update needs a newer version of the app. Please update the app first.",
+      "offline": "You're offline. Try again when you're connected.",
+      "checkFailed": "We couldn't check for updates. Please try again.",
+      "installFailed": "The update didn't finish. Your current content is unchanged; please try again."
+    }
+  },
+  "diagnostics": {
+    "title": "Offline diagnostics",
+    "devOnly": "Developers only",
+    "content": "Content",
+    "lease": "Device and lease",
+    "sync": "Sync",
+    "actions": "Actions",
+    "syncNow": "Sync now",
+    "fetchLease": "Fetch lease",
+    "checkUpdate": "Check for update",
+    "clearLease": "Clear lease",
+    "clearLeaseConfirm": "The stored lease is deleted and the app runs as free tier until the next renewal.",
+    "outboxEmpty": "Outbox is empty",
+    "lastResult": "Last result"
+  },
+  "learnOffline": {
+    "title": "Learn",
+    "subtitle": "Driver's handbook — works offline",
+    "search": "Search",
+    "searchPlaceholder": "Search sections, signs or questions…",
+    "clearSearch": "Clear search",
+    "searchHintTitle": "Search the handbook",
+    "searchHint": "Type at least 2 letters. Search works offline.",
+    "searchSections": "Handbook sections",
+    "searchSigns": "Traffic signs",
+    "searchQuestions": "Questions",
+    "noResultsTitle": "No results",
+    "noResults": "Nothing matches “{{query}}”. Try another word.",
+    "bookmarks": "Bookmarks",
+    "addBookmark": "Add bookmark",
+    "removeBookmark": "Remove bookmark",
+    "noBookmarksTitle": "No bookmarks yet",
+    "noBookmarks": "Tap the bookmark icon while reading to save a section here.",
+    "loadError": "Couldn't load the handbook.",
+    "chapters": "Chapters",
+    "chaptersHint": "Chapters marked Free are open to everyone",
+    "emptyTitle": "No content yet",
+    "emptyMessage": "The handbook downloads the next time you're online.",
+    "continueReading": "Continue reading",
+    "chapterN": "Chapter {{number}}",
+    "sectionsProgress": "Sections: {{done}} / {{total}}",
+    "premium": "Premium",
+    "lockedChapterHint": "This chapter unlocks with Premium. You can still read each section's opening.",
+    "chapterEmpty": "Sections for this chapter are coming soon.",
+    "fontSize": "Text size",
+    "fontSmaller": "Smaller text",
+    "fontLarger": "Larger text",
+    "fontGlyph": "A",
+    "sectionMissingTitle": "Section not found",
+    "sectionMissing": "This section isn't on this device. Try again after the content updates.",
+    "lockedTitle": "Read the rest with Premium",
+    "lockedMessage": "Unlock the full handbook, every question and the mock exams.",
+    "practiceSection": "Practice this section",
+    "practiceSectionCount": "Related questions: {{count}}",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "signsOffline": {
+    "title": "Traffic signs",
+    "subtitle": "Browse signs by category — all free.",
+    "entrySubtitle": "Every sign and what it means",
+    "loadError": "Couldn't load the signs.",
+    "emptyTitle": "No signs yet",
+    "empty": "Signs download the next time you're online.",
+    "emptyCategory": "This category has no signs.",
+    "signCount": "Signs: {{count}}",
+    "position": "{{index}} of {{total}}",
+    "tapToZoom": "Tap to zoom",
+    "meaning": "Meaning",
+    "readInBook": "Read in the handbook §{{number}}",
+    "readInBookPlain": "Read in the handbook",
+    "missingTitle": "Sign not found",
+    "missing": "This sign isn't on this device."
+  },
+  "mockOffline": {
+    "common": {
+      "seconds": "{{count}} s",
+      "minutes": "{{count}} min",
+      "minutesSeconds": "{{m}} min {{s}} s",
+      "questionN": "Question {{n}}",
+      "questionOf": "{{n}} of {{total}}",
+      "questionImage": "Question picture"
+    },
+    "grid": {
+      "answered": "Answered",
+      "unanswered": "Not answered",
+      "marked": "Marked",
+      "current": "Current"
+    },
+    "run": {
+      "answeredOf": "Answered: {{answered}} of {{total}}",
+      "finish": "Finish",
+      "fiveMinutes": "5 minutes left. Check your marked questions.",
+      "oneMinute": "1 minute left! The test will be submitted automatically.",
+      "keepGoing": "Continue test",
+      "leave": "Leave",
+      "leaveTitle": "Leave the test?",
+      "leaveMessage": "The timer keeps running. You can resume from the Mock tab before time is up.",
+      "loadErrorTitle": "Couldn't open the test",
+      "loadError": "Please try again.",
+      "mark": "Mark",
+      "unmark": "Unmark",
+      "navigator": "Questions",
+      "next": "Next",
+      "previous": "Previous",
+      "reviewAndSubmit": "Review and submit",
+      "submitting": "Submitting your test…",
+      "timeLeftA11y": "Time left: {{time}}"
+    },
+    "review": {
+      "title": "Review answers",
+      "subtitle": "Check before you submit",
+      "submit": "Submit test",
+      "backToTest": "Back to test",
+      "unansweredTitle": "Not answered: {{count}}",
+      "unansweredHint": "Unanswered questions count as wrong.",
+      "goFirst": "Go",
+      "allQuestions": "All questions",
+      "tapToOpen": "Tap a number to open that question.",
+      "confirmTitle": "Submit the test?",
+      "confirmUnanswered": "Not answered: {{count}}. These count as wrong. You can't change answers after submitting.",
+      "confirmAll": "All questions are answered. You can't change answers after submitting.",
+      "confirmSubmit": "Submit",
+      "keepAnswering": "Keep answering"
+    },
+    "result": {
+      "title": "Result",
+      "passed": "Passed",
+      "failed": "Not passed",
+      "passTitle": "Congratulations, you passed!",
+      "failTitle": "Not yet — keep practising",
+      "passMessage": "Pass mark: {{passMark}} of {{total}}.",
+      "failMessage": "Pass mark: {{passMark}} of {{total}}. Correct answers still needed: {{missing}}.",
+      "percent": "{{pct}}%",
+      "correct": "Correct",
+      "wrong": "Wrong",
+      "timeUsed": "Time used",
+      "byTopic": "By topic",
+      "byTopicHint": "Weakest topics first",
+      "otherTopic": "Other",
+      "readInBook": "Read in book",
+      "reviewAnswers": "Review answers",
+      "newTest": "New test",
+      "home": "Home",
+      "notFoundTitle": "Result not found",
+      "notFound": "This test is no longer on this device."
+    },
+    "answers": {
+      "title": "Answers",
+      "filterAll": "All ({{count}})",
+      "filterWrong": "Wrong ({{count}})",
+      "correct": "Correct",
+      "wrong": "Wrong",
+      "notAnswered": "Not answered",
+      "yourAnswerHint": "Red is your answer; green is the correct answer.",
+      "explanation": "Explanation",
+      "readInBook": "Read in book §{{section}}",
+      "noWrongTitle": "No wrong answers",
+      "noWrong": "You answered every question correctly.",
+      "unavailableTitle": "Answers not available",
+      "unavailable": "This test was taken on another device, so its questions are not stored here."
+    },
+    "history": {
+      "title": "Mock test history",
+      "empty": "Your finished mock tests will appear here.",
+      "emptyTitle": "No tests yet",
+      "otherDevice": "Other device",
+      "otherDeviceHint": "Taken on another device — only the score is available here.",
+      "taken": "Taken",
+      "passedCount": "Passed",
+      "best": "Best"
+    },
+    "start": {
+      "title": "Mock test",
+      "noConfigTitle": "Mock test not available",
+      "noConfig": "No mock test is set up for this licence category yet.",
+      "heroTitle": "Exam simulation",
+      "heroSubtitle": "Same format as the real theory exam.",
+      "questions": "Questions",
+      "minutes": "Minutes",
+      "toPass": "To pass",
+      "worksOffline": "Works without internet",
+      "fallbackNote": "Using the standard exam format for this category.",
+      "resumeTitle": "Test in progress",
+      "resumeMessage": "Answered {{answered}} of {{total}} · {{time}} left",
+      "resume": "Resume",
+      "unlimited": "Unlimited tests",
+      "freeLeft": "Free tests left: {{left}} of {{total}}",
+      "startNew": "Start new test",
+      "start": "Start test",
+      "lockedTitle": "Free tests used up",
+      "lockedMessage": "Unlock unlimited mock tests with Premium.",
+      "unlock": "Unlock Premium",
+      "rulesTitle": "Exam rules",
+      "rule1": "You have {{minutes}} minutes. The test is submitted automatically when time runs out.",
+      "rule2": "Pass mark: {{passMark}} of {{total}} correct ({{pct}}%).",
+      "rule3": "Correct answers are not shown during the test.",
+      "rule4": "Mark questions to come back to them before submitting.",
+      "rule5": "If you close the app, you can resume while time remains.",
+      "recentTitle": "Recent results",
+      "seeAll": "See all",
+      "history": "Test history",
+      "discardTitle": "Start a new test?",
+      "discardMessage": "Your unfinished test will be discarded.",
+      "discardConfirm": "Discard and start"
+    },
+    "errors": {
+      "noFreeTests": "You've used all your free mock tests. Upgrade to Premium for unlimited tests.",
+      "noConfig": "No mock test is set up for this licence category.",
+      "noQuestions": "Not enough questions are downloaded yet. Update your content and try again.",
+      "generic": "The test could not be started. Please try again."
+    }
+  },
+  "practiceOffline": {
+    "home": {
+      "title": "Practice",
+      "subtitle": "{{category}}",
+      "overall": "Overall progress",
+      "answeredOf": "{{answered}} / {{total}} questions answered",
+      "accuracy": "Accuracy",
+      "topics": "Topics",
+      "modes": "Ways to practise",
+      "continueTitle": "Continue practice",
+      "continueSubtitle": "{{answered}} / {{total}} answered",
+      "freeBannerTitle": "Unlock every topic",
+      "freeBannerMessage": "You can practise the free topics now. Go Premium for the full question bank.",
+      "unlock": "Unlock",
+      "noTopicsTitle": "No topics yet",
+      "noTopicsMessage": "Practice questions for this licence category haven't been downloaded yet. Try again when you're online."
+    },
+    "modes": {
+      "topic": "By topic",
+      "mistakes": "My mistakes",
+      "mistakesHint": "Retry questions you got wrong",
+      "flagged": "Flagged",
+      "flaggedHint": "Questions you saved",
+      "random": "Random",
+      "randomHint": "A mix from every topic"
+    },
+    "topic": {
+      "questions": "Questions: {{count}}",
+      "subtopics": "Subtopics: {{count}}",
+      "accuracy": "{{value}}%",
+      "notStarted": "Not started",
+      "locked": "Locked",
+      "allOf": "All of {{name}}"
+    },
+    "empty": {
+      "title": "Nothing to practise",
+      "topic": "There are no questions to practise in this topic.",
+      "mistakes": "No mistakes so far. Nice work!",
+      "flagged": "You haven't flagged any questions. Tap the flag during practice to save one.",
+      "random": "No questions were found to practise.",
+      "ok": "OK"
+    },
+    "errors": {
+      "loadTitle": "Couldn't load",
+      "loadMessage": "We couldn't load your practice data. Please try again.",
+      "startFailed": "We couldn't start this practice. Please try again."
+    },
+    "session": {
+      "counter": "Question {{current}} / {{total}}",
+      "answeredCount": "Answered: {{count}} / {{total}}",
+      "correct": "Correct!",
+      "wrong": "Not quite",
+      "explanation": "Explanation",
+      "readInBook": "Read in book §{{number}}",
+      "flag": "Flag question",
+      "unflag": "Remove flag",
+      "flagged": "Flagged",
+      "trueFalse": "True / False",
+      "imageAlt": "Question image",
+      "previous": "Previous",
+      "next": "Next",
+      "finish": "Finish",
+      "notFound": "This practice session wasn't found"
+    },
+    "summary": {
+      "title": "Practice results",
+      "accuracy": "Accuracy",
+      "answered": "Answered",
+      "correct": "Correct",
+      "wrong": "Wrong",
+      "great": "Great result!",
+      "keepGoing": "Keep practising!",
+      "reviewMistakes": "Review your mistakes",
+      "noMistakes": "No mistakes. You answered everything correctly!",
+      "yourAnswer": "Your answer",
+      "correctAnswer": "Correct answer",
+      "practiseMistakes": "Practise my mistakes",
+      "practiseAgain": "Practise again",
+      "backToPractice": "Back to practice"
+    }
+  }
+}

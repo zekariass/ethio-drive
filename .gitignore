@@ -1,0 +1,31 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!.env.local.example
+*.env
+.devdb/
+.claude/
+ngrok*.yml
+
+# Local backups and scratch
+_backup/
+
+# Build output and dependencies
+node_modules/
+target/
+.next/
+dist/
+build/
+/zey-drive-mobile/android/
+/zey-drive-mobile/ios/
+.expo/
+*.log
+
+# Scanned source books: kept locally only (large). The transcriptions are kept.
+/materials/*
+!/materials/transcribed/
+
+# OS / editor
+.DS_Store
+Thumbs.db

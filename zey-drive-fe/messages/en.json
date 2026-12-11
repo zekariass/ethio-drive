@@ -1,0 +1,1477 @@
+{
+  "common": {
+    "appName": "Zey Drive",
+    "tagline": "Pass your driving theory exam with confidence",
+    "getStarted": "Get Started",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "back": "Back",
+    "continue": "Continue",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "changeLanguage": "Change language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "retry": "Try again",
+    "close": "Close",
+    "offline": "You're offline. Check your connection.",
+    "somethingWrong": "Something went wrong",
+    "free": "Free",
+    "premium": "Premium",
+    "locked": "Locked",
+    "unlock": "Unlock",
+    "next": "Next",
+    "previous": "Previous",
+    "finish": "Finish",
+    "optionLetters": "A,B,C,D,E"
+  },
+  "mockTest": {
+    "officialPractice": "Practice With Mock Test",
+    "testInfo": "Test Info",
+    "questions": "questions",
+    "minutes": "minutes",
+    "pass": "Pass",
+    "noHelpAvailable": "No help available",
+    "rules": "Rules",
+    "timed": "Timed countdown",
+    "canReviewFlagged": "Flag questions to review later",
+    "canChangeAnswers": "You can change answers",
+    "noExplanations": "No explanations during the test",
+    "cannotPause": "The timer can't be paused",
+    "beginMockTest": "Begin Mock Test",
+    "reviewAnswers": "Review Answers",
+    "submitTest": "Submit Test",
+    "passed": "PASSED!",
+    "failed": "FAILED",
+    "required": "Required",
+    "performance": "Performance",
+    "right": "Right",
+    "wrong": "Wrong",
+    "time": "Time",
+    "categoryBreakdown": "Category Breakdown",
+    "weakAreas": "Weak Areas",
+    "review": "Review",
+    "retake": "Retake"
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "topPlayers": "Top learners",
+    "yourRank": "Your Rank",
+    "subtitle": "Practise more to climb the ranks",
+    "points": "points",
+    "you": "You",
+    "accuracyValue": "{value}%",
+    "secondsValue": "{value}s",
+    "rankSummary": "Rank #{rank} · {accuracy}% correct · {seconds}s per question",
+    "emptyTitle": "No rankings yet",
+    "emptyBody": "Start practising to appear on the leaderboard.",
+    "howItWorksTitle": "How it works",
+    "howItWorksBody": "Earn points for correct answers. Accuracy and speed both count.",
+    "climbTitle": "Climb the ranks",
+    "climbBody": "Practise regularly to move up and stay ahead.",
+    "top3Title": "Top 3",
+    "top3Body": "The three best learners of each period are highlighted."
+  },
+  "profile": {
+    "settingsPage": {
+      "backToProfile": "Back to profile",
+      "title": "Settings",
+      "subtitle": "Adjust the app to the way you learn",
+      "accountTitle": "Account",
+      "accountHint": "Your sign-in details",
+      "fullName": "Full name",
+      "email": "Email",
+      "verified": "Verified",
+      "needHelp": "Need to change something?",
+      "contactSupport": "Contact support",
+      "languageTitle": "Language",
+      "appLanguage": "App language",
+      "appLanguageHint": "Language of menus, buttons and messages",
+      "contentLanguage": "Question language",
+      "contentLanguageHint": "Language used for questions, explanations and tips",
+      "manageStudyLanguages": "Manage study languages",
+      "appearanceTitle": "Appearance",
+      "themeHint": "Choose a light or dark look, or follow your device",
+      "notificationsTitle": "Notifications",
+      "emailNotifications": "Email updates",
+      "emailNotificationsHint": "News and account updates by email",
+      "dailyReminders": "Daily reminder",
+      "dailyRemindersHint": "A reminder to practise every day",
+      "learningTitle": "Learning",
+      "showExplanations": "Show explanations",
+      "showExplanationsHint": "Explain the answer after you respond",
+      "showTips": "Show tips",
+      "showTipsHint": "Helpful tips alongside questions"
+    },
+    "jurisdictionsPage": {
+      "backToProfile": "Back to profile",
+      "title": "Regions",
+      "subtitle": "Choose the region whose licence exam you are preparing for",
+      "add": "Add region",
+      "active": "Active",
+      "activate": "Make active",
+      "remove": "Remove",
+      "removeLabel": "Remove {name}",
+      "removeTitle": "Remove this region?",
+      "removeBody": "{name} will be removed from your list. You can add it again later.",
+      "emptyTitle": "No regions yet",
+      "emptyBody": "Add a region to start learning.",
+      "selectCountry": "Choose a country",
+      "whichCountry": "Which country are you studying for?",
+      "selectJurisdiction": "Choose a region",
+      "chooseIn": "Regions in {country}",
+      "backToCountries": "Back to countries",
+      "allAdded": "You have added every region in {country}"
+    }
+  },
+  "revisionStartPage": {
+    "title": "Start Revision",
+    "subtitle": "Choose a category to begin your revision session.",
+    "subcategorySubtitle": "Choose a subcategory in {category}",
+    "backToCategories": "Back to categories",
+    "noCategoriesTitle": "No Categories Available",
+    "noCategoriesDescription": "Categories will appear here once they are added for your jurisdiction.",
+    "subcategories": "Subcategories",
+    "subcategoriesCount": "{count} subcategories",
+    "progress": "Progress",
+    "questionsCount": "{attempted}/{total} questions",
+    "accuracy": "{value}% accuracy",
+    "missingLicenceCategory": "Choose a licence category from the side menu before starting revision.",
+    "sessionChoiceTitle": "Resume or Restart?",
+    "sessionChoiceDescription": "Choose how you want to continue in {category}.",
+    "continueSession": "Continue Session",
+    "restartSession": "Restart Session",
+    "completedSessionTitle": "Session Completed",
+    "completedSessionDescription": "You have completed this session for {category}. Start a new session or review your attempts.",
+    "reviewAttempts": "Review Attempts",
+    "startNewSession": "Start New Session",
+    "questionCountTitle": "How many questions?",
+    "questionCountDescription": "Choose how many questions to practice for {category}.",
+    "count10": "10 Questions",
+    "count20": "20 Questions",
+    "count50": "50 Questions",
+    "countAll": "All Questions",
+    "startSession": "Start Session",
+    "cancel": "Cancel",
+    "allDoneTitle": "All Done",
+    "allDoneDescription": "You've completed all questions in {category}. Restart to try again.",
+    "restart": "Restart",
+    "restartingSession": "Restarting...",
+    "startingSession": "Starting your revision session...",
+    "preparingQuestions": "Preparing {count} questions for you",
+    "completedSummary": "{completed} of {total} topics complete",
+    "remainingSummary": "{count} topics left to master",
+    "history": "History"
+  },
+  "revisionPracticePage": {
+    "title": "Practice",
+    "reviewTitle": "Review Attempts",
+    "backToCategories": "Back to Categories",
+    "questionNumber": "Question {index}",
+    "noQuestionsFound": "No question found",
+    "openSettings": "Open question count settings",
+    "showExplanation": "Show Explanation",
+    "hideExplanation": "Hide Explanation",
+    "showTip": "Show Tip",
+    "hideTip": "Hide Tip",
+    "explanation": "Explanation",
+    "tips": "Tips",
+    "tipNumber": "Tip {index}",
+    "flag": "Flag",
+    "unflag": "Unflag",
+    "submitting": "Submitting your answer...",
+    "previous": "Previous",
+    "next": "Next",
+    "finish": "Finish",
+    "questionCountTitle": "Question Count Preference",
+    "questionCountSettingsDescription": "Change your question count preference for this category. Saving will restart from category selection.",
+    "count10": "10 Questions",
+    "count20": "20 Questions",
+    "count50": "50 Questions",
+    "countAll": "All Questions",
+    "cancel": "Cancel",
+    "saveAndRestart": "Save & Restart",
+    "questionsReviewed": "{count} questions reviewed",
+    "questionOf": "Question {current} of {total}",
+    "startAgain": "Start again"
+  },
+  "loginPage": {
+    "welcomeBack": "Welcome back!",
+    "subtitle": "Sign in to pick up where you left off.",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "forgotPassword": "Forgot password?",
+    "signingIn": "Signing you in…",
+    "signIn": "Sign in",
+    "noAccount": "New to Zey Drive?",
+    "createOne": "Create a free account",
+    "emailRequired": "Please enter your email.",
+    "invalidEmail": "That email doesn't look right. Please check it.",
+    "passwordRequired": "Please enter your password.",
+    "invalidCredentials": "Email or password is incorrect. Please try again.",
+    "emailPlaceholder": "name@example.com",
+    "googleFailed": "Google sign-in didn't work. Please try again."
+  },
+  "registerPage": {
+    "createAccount": "Create your account",
+    "selectCountry": "Choose your country",
+    "selectJurisdiction": "Choose your region",
+    "back": "Back",
+    "loadingCountries": "Loading countries…",
+    "loadingRegions": "Loading regions…",
+    "noJurisdictions": "No regions are available for this country yet.",
+    "fullNameLabel": "Full name",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "confirmPasswordLabel": "Confirm password",
+    "creatingAccount": "Creating your account…",
+    "createAccountBtn": "Create account",
+    "alreadyHaveAccount": "Already have an account?",
+    "signIn": "Sign in",
+    "fullNameRequired": "Please enter your full name.",
+    "emailRequired": "Please enter your email.",
+    "invalidEmail": "That email doesn't look right. Please check it.",
+    "passwordRequired": "Please choose a password.",
+    "passwordMinLength": "Use at least 8 characters.",
+    "passwordsNoMatch": "The passwords don't match.",
+    "registrationFailed": "We couldn't create your account. Please try again.",
+    "countryStepHint": "Where will you take your driving test?",
+    "jurisdictionStepHint": "Pick your region so we show you the right questions.",
+    "formStepHint": "Almost there! Just a few details.",
+    "stepOf": "Step {current} of {total}",
+    "change": "Change",
+    "loadFailed": "We couldn't load the list. Check your connection and try again.",
+    "retry": "Try again",
+    "noCountries": "No countries are available right now.",
+    "fullNamePlaceholder": "e.g. Abebe Kebede",
+    "emailPlaceholder": "name@example.com",
+    "termsNote": "By creating an account, you agree to our <terms>Terms</terms> and <privacy>Privacy Policy</privacy>.",
+    "googleFailed": "Google sign-in didn't work. Please try again."
+  },
+  "mockTestStartPage": {
+    "noConfigTitle": "No Configuration Available",
+    "noConfigDescription": "Mock test configuration is not available for your jurisdiction yet. Please contact your administrator.",
+    "totalQuestions": "Total Questions",
+    "duration": "Time limit",
+    "passMark": "Pass Mark",
+    "practiceExam": "Practice Exam",
+    "mockTest": "Mock Test",
+    "subtitle": "Simulate the real exam and check how ready you are",
+    "licenceCategoryRequired": "Licence Category Required",
+    "licenceCategoryRequiredDesc": "Please select a licence category from the sidebar before starting.",
+    "beforeYouBegin": "Before you begin",
+    "instruction1": "Questions are uniformly sampled from all categories",
+    "instruction2": "Complete the test within {minutes} minutes",
+    "instruction3": "You need {passMark} correct answers to pass ({passPercentage}%)",
+    "instruction4": "The test auto-submits when time expires",
+    "instruction5": "You can submit early if finished",
+    "instruction6": "Your progress is saved if you refresh the page",
+    "startMockTest": "Start Mock Test",
+    "viewTestHistory": "View Test History",
+    "loadingConfig": "Loading test details…",
+    "minutesValue": "{count} min",
+    "passMarkValue": "{passMark}/{total}",
+    "passPercentageValue": "({percent}%)",
+    "premiumTitle": "Premium: unlimited mock tests",
+    "premiumBody": "Take as many practice exams as you need before the real test.",
+    "freeTitle": "Free plan: limited mock tests",
+    "freeBody": "Free accounts include a limited number of mock tests. Upgrade to Premium for unlimited exams and every question.",
+    "upgrade": "Upgrade"
+  },
+  "mockTestResultsPage": {
+    "loadingResults": "Loading results…",
+    "noResultsFound": "No results found",
+    "noTestResultsFound": "No test results found",
+    "failedToLoadResults": "Failed to load test results",
+    "backToHistory": "Back to history",
+    "youPassed": "You passed!",
+    "notPassed": "Not passed this time",
+    "score": "Score",
+    "timeTaken": "Time taken",
+    "passMark": "Pass mark",
+    "performanceByCategory": "Performance by category",
+    "questionReview": "Question review",
+    "incorrectOnly": "Incorrect only",
+    "showAll": "Show all",
+    "allCorrect": "All questions answered correctly!",
+    "questionOf": "Question {current} of {total}",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "yourAnswer": "Your answer",
+    "correctAnswer": "Correct answer",
+    "explanation": "Explanation",
+    "takeAnotherTest": "Retake test",
+    "backToDashboard": "Back to home",
+    "notAnswered": "Not answered",
+    "passedBadge": "Passed",
+    "failedBadge": "Not passed",
+    "scoreSummary": "You answered {correct} of {total} questions correctly.",
+    "passedBody": "Great work. You're on track for the real exam.",
+    "failedBody": "Review the questions you missed below, then try again.",
+    "categoriesCount": "{count, plural, one {# category} other {# categories}}",
+    "viewHistory": "Test history"
+  },
+  "mockTestHistoryPage": {
+    "title": "Mock Test History",
+    "subtitle": "Review your past mock test attempts",
+    "newTest": "New Test",
+    "noHistoryYet": "No test history yet",
+    "takeFirstTest": "Take Your First Mock Test",
+    "passed": "Passed",
+    "failed": "Failed",
+    "score": "Score",
+    "time": "Time",
+    "details": "Details",
+    "prev": "Previous",
+    "next": "Next",
+    "loading": "Loading your test history…",
+    "noHistoryBody": "Take a timed mock test to see your scores and progress here.",
+    "pagination": "Pages",
+    "pageOf": "Page {page} of {total}"
+  },
+  "mockTestTestPage": {
+    "invalidParams": "Invalid test parameters. Please start from the mock test page.",
+    "failedToLoadTest": "Failed to load test",
+    "failedToSubmitTest": "Failed to submit test",
+    "error": "Error",
+    "timesUp": "Time's Up!",
+    "timesUpDesc": "Your test time has expired. Submitting your answers now…",
+    "submitTestTitle": "Submit test?",
+    "questionsRemain": "{count, plural, one {# question is} other {# questions are}} still unanswered.",
+    "continue": "Keep going",
+    "submitting": "Submitting…",
+    "submit": "Submit",
+    "mockTest": "Mock Test",
+    "answered": "Answered",
+    "previous": "Previous",
+    "next": "Next",
+    "backToStart": "Back to mock test",
+    "loadingTest": "Loading your test…",
+    "enlargeImage": "Enlarge image",
+    "imagePreview": "Image preview",
+    "notAnswered": "Not answered",
+    "flagged": "Flagged",
+    "current": "Current",
+    "goToQuestion": "Go to question {number}",
+    "questionCounter": "Question {current} of {total}",
+    "timeRemaining": "Time remaining",
+    "openNavigator": "Show all questions",
+    "answeredOf": "{answered} of {total} answered",
+    "questionNumber": "Question {number}",
+    "flag": "Flag for review",
+    "unflag": "Remove flag",
+    "navigator": "Questions",
+    "submitTest": "Submit test",
+    "submitTestDesc": "You have answered {answered} of {total} questions. You can't change your answers after submitting.",
+    "flaggedRemain": "{count, plural, one {# question is} other {# questions are}} flagged for review.",
+    "pleaseWait": "Please wait…"
+  },
+  "revisionHistoryPage": {
+    "backToCategories": "Back to Categories",
+    "sessionHistory": "Session History",
+    "startAgain": "Start Again",
+    "starting": "Starting…",
+    "noCompletedSessions": "No completed sessions found for this category.",
+    "latest": "Latest",
+    "attempt": "Attempt {number}",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "previous": "Previous",
+    "next": "Next",
+    "noCompletedSessionsHint": "Finish a session on this topic to see your results here.",
+    "summaryTitle": "Session summary",
+    "total": "Total",
+    "questionsTitle": "Questions",
+    "pageOf": "Page {current} of {total}",
+    "pagination": "Pages",
+    "noData": "No answers yet",
+    "accuracyLabel": "correct",
+    "gradeExcellent": "Excellent",
+    "gradeGood": "Good",
+    "gradeFair": "Fair",
+    "gradeNeedsWork": "Needs practice",
+    "ofTotal": "{value} of {total}",
+    "enlargeImage": "Enlarge image",
+    "imagePreview": "Image preview"
+  },
+  "profilePage": {
+    "title": "Profile",
+    "emailVerified": "Email verified",
+    "memberSince": "Member since {date}",
+    "progress": "Your progress",
+    "questionsProgress": "{completed}/{total} questions",
+    "yourJurisdictions": "Your regions",
+    "noJurisdictions": "No regions added yet",
+    "primary": "Active",
+    "manageJurisdictions": "Manage regions",
+    "logout": "Sign out",
+    "defaultName": "Learner",
+    "activeJurisdiction": "Region",
+    "licenceCategory": "Licence category",
+    "notSet": "Not set",
+    "progressHint": "Questions practised across all topics",
+    "continuePracticing": "Continue practising",
+    "noProgressTitle": "No progress yet",
+    "noProgressBody": "Answer your first questions and your progress will show here.",
+    "startPracticing": "Start practising",
+    "jurisdictionCount": "{count, plural, =1 {1 region} other {# regions}}",
+    "studyLanguages": "Study languages",
+    "studyLanguagesHint": "Languages you can read questions in",
+    "addLanguage": "Add",
+    "noLanguages": "No study languages yet",
+    "noLanguagesHint": "Add a language to read questions in it.",
+    "removeLanguage": "Remove {language}",
+    "addLanguagesTitle": "Add study languages",
+    "addLanguagesHint": "Choose one or more languages.",
+    "selectedCount": "{count, plural, =1 {1 language selected} other {# languages selected}}",
+    "allLanguagesAdded": "You have added every available language",
+    "adding": "Adding…",
+    "addSelected": "{count, plural, =0 {Add} =1 {Add 1 language} other {Add # languages}}",
+    "languageAddFailed": "Could not add the languages. Please try again.",
+    "languageRemoveFailed": "Could not remove the language. Please try again.",
+    "quickLinks": "Account links",
+    "settingsLink": "Settings",
+    "settingsLinkHint": "Language, theme and notifications",
+    "jurisdictionsLinkHint": "Choose the region you are studying for",
+    "flaggedLink": "Saved questions",
+    "flaggedLinkHint": "Questions you flagged to review",
+    "leaderboardLink": "Leaderboard",
+    "leaderboardLinkHint": "See how you rank against other learners",
+    "contactLink": "Help & contact",
+    "contactLinkHint": "Questions about your account or payment",
+    "logoutTitle": "Sign out?",
+    "logoutBody": "Your progress is saved. You can sign back in at any time."
+  },
+  "flagsPage": {
+    "title": "Saved questions",
+    "subtitle": "Questions you flagged to review later",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "pageNumber": "Page {page}",
+    "pagination": "Pages",
+    "emptyTitle": "No saved questions",
+    "emptyBody": "Flag a question while practising and it will appear here for review.",
+    "startPracticing": "Start practising",
+    "answeredCorrectly": "Answered correctly",
+    "answeredIncorrectly": "Answered incorrectly",
+    "notAnswered": "Not answered yet",
+    "showExplanation": "Explanation",
+    "hideExplanation": "Hide explanation",
+    "showTips": "Tips",
+    "hideTips": "Hide tips",
+    "unflag": "Remove from saved",
+    "removing": "Removing…",
+    "close": "Close",
+    "explanation": "Explanation",
+    "loadingExplanation": "Loading explanation…",
+    "tips": "Tips",
+    "tipNumber": "Tip {index}",
+    "loadingTips": "Loading tips…",
+    "noTips": "No tips for this question."
+  },
+  "trafficSignsCategoryPage": {
+    "additionalTab": "Related",
+    "realLifeTab": "Photos",
+    "backToCategories": "All categories",
+    "subtitle": "Tap a sign to see what it means.",
+    "signsCount": "{count, plural, one {# sign} other {# signs}}",
+    "loadError": "Couldn't load signs",
+    "emptyTitle": "No signs in this category yet",
+    "signNumber": "Sign {number}",
+    "signPosition": "{current} / {total}",
+    "meaning": "Meaning",
+    "noMeaning": "No explanation available yet.",
+    "loadMore": "Load more signs",
+    "loadingMore": "Loading…",
+    "previousSign": "Previous sign",
+    "nextSign": "Next sign",
+    "swipeHint": "Swipe or use the arrow keys to move between signs.",
+    "galleryLabel": "More images",
+    "enlargeImage": "Enlarge image",
+    "enlargedTitle": "Image preview",
+    "exampleImageAlt": "Example photo of the sign",
+    "video": "Video"
+  },
+  "pwa": {
+    "installTitle": "Install Zey Drive",
+    "installDescription": "Add Zey Drive to your home screen for one-tap access and an app-like experience.",
+    "benefit1": "Instant access from your phone",
+    "benefit2": "Opens fast, even on slow connections",
+    "benefit3": "Light on data and storage",
+    "installNow": "Install Now",
+    "gotIt": "Got it!",
+    "iosStep1Prefix": "Tap the",
+    "iosStep1Suffix": "Share button in Safari",
+    "iosStep2": "Then tap \"Add to Home Screen\"",
+    "androidManual": "Open your browser menu (⋮) and tap \"Add to Home Screen\" or \"Install App\".",
+    "alreadyInstalled": "Zey Drive is already installed on your device. Open it from your home screen!",
+    "dismiss": "Not now"
+  },
+  "meta": {
+    "appName": "Zey Drive",
+    "title": "Zey Drive: pass your Ethiopian driving theory exam",
+    "description": "Learn the Ethiopian driver-training manual, practise with real exam-style questions and take timed mock tests. In Amharic, Afaan Oromoo, Tigrinya and English."
+  },
+  "nav": {
+    "main": "Main navigation",
+    "home": "Home",
+    "practice": "Practice",
+    "mockTest": "Mock test",
+    "trafficSigns": "Signs",
+    "flags": "Saved",
+    "profile": "Profile",
+    "settings": "Settings",
+    "pricing": "Plans & pricing",
+    "contact": "Help & contact",
+    "backOffice": "Back office",
+    "logout": "Sign out",
+    "login": "Sign in",
+    "account": "Account",
+    "learner": "Learner",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "premium": "Premium",
+    "upgradeTitle": "Unlock everything",
+    "upgradeBody": "All topics, the full question bank and unlimited mock tests.",
+    "seePlans": "See plans",
+    "licenceCategory": "Licence category",
+    "loading": "Loading…",
+    "noLicenceCategories": "No licence categories",
+    "book": "Handbook"
+  },
+  "publicNav": {
+    "howItWorks": "How it works",
+    "features": "Features",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "signIn": "Sign in",
+    "startFree": "Start free",
+    "openApp": "Open app",
+    "footerTagline": "Ethiopia's modern driving theory coach. Learn the official manual, practise, and pass your exam the first time.",
+    "product": "Product",
+    "legal": "Legal",
+    "contact": "Contact",
+    "terms": "Terms of service",
+    "privacy": "Privacy policy",
+    "cookies": "Cookie policy",
+    "accountDeletion": "Delete account",
+    "rights": "All rights reserved.",
+    "madeIn": "Made in Addis Ababa, Ethiopia"
+  },
+  "store": {
+    "getItOn": "Get it on",
+    "downloadOn": "Download on the"
+  },
+  "pricing": {
+    "eyebrow": "Plans",
+    "title": "One payment. Everything unlocked.",
+    "subtitle": "No subscriptions and no auto-renewal. Pay once with Telebirr or any ArifPay method and study until your exam.",
+    "periodLifetime": "One-time payment, lifetime access",
+    "periodMonths": "{count, plural, =1 {for 1 month} other {for # months}}",
+    "perMonth": "Only {price} a month",
+    "sale": "Sale",
+    "saleEnds": "Offer ends {date}",
+    "featureAllTopics": "Every topic and every chapter of the manual",
+    "featureQuestionBank": "The full exam-style question bank with explanations",
+    "featureMockTests": "Unlimited timed mock tests",
+    "featureLanguages": "Amharic, Afaan Oromoo, Tigrinya and English",
+    "featureDevices": "{count, plural, =1 {Offline on 1 device} other {Offline on # devices}} in the mobile app",
+    "featureOffline": "Study offline in the mobile app",
+    "choose": "Choose plan",
+    "extend": "Extend access",
+    "retry": "Try again",
+    "loadErrorTitle": "We couldn't load the plans",
+    "loadErrorBody": "Check your internet connection and try again.",
+    "emptyTitle": "No plans available right now",
+    "emptyBody": "Please check back soon or contact us.",
+    "reasonFreeUsedTitle": "You've used your free mock test",
+    "reasonFreeUsedBody": "Choose a plan to keep practising with unlimited mock tests.",
+    "reasonPremiumTitle": "This content is part of Premium",
+    "reasonPremiumBody": "Choose a plan to unlock every topic and chapter.",
+    "activeTitle": "Your Premium access is active",
+    "activeUntil": "You have full access until {date}.",
+    "activeLifetime": "You have lifetime access.",
+    "extendHint": "Buying again adds time to your current plan.",
+    "trustSecureTitle": "Secure payment",
+    "trustSecureBody": "Payments are processed by ArifPay. We never see your PIN or card number.",
+    "trustTelebirrTitle": "Telebirr in seconds",
+    "trustTelebirrBody": "Approve the payment from a prompt on your phone, even on a slow connection.",
+    "trustNoRenewTitle": "No surprise charges",
+    "trustNoRenewBody": "Plans never renew automatically. We remind you before access ends.",
+    "faqTitle": "Questions about payment",
+    "faq": {
+      "renew": {
+        "q": "Will I be charged again automatically?",
+        "a": "No. Every plan is a one-time payment for a fixed period (or for life). When it ends you can buy again if you still need it."
+      },
+      "devices": {
+        "q": "Can I use it on my phone and on the web?",
+        "a": "Yes. Sign in with the same account on the web and in the mobile app. The mobile app also works offline on a limited number of devices."
+      },
+      "languages": {
+        "q": "Do I pay extra for other languages?",
+        "a": "No. Every plan includes every available language: Amharic, Afaan Oromoo, Tigrinya and English."
+      },
+      "refund": {
+        "q": "What if my payment fails or I'm charged twice?",
+        "a": "If the money left your account but access isn't active within a few minutes, contact us with the payment reference and we'll sort it out."
+      }
+    },
+    "badgePopular": "Most popular",
+    "badgeBestValue": "Best value",
+    "featureLifetime": "Pay once — access never expires"
+  },
+  "checkout": {
+    "title": "Complete your payment",
+    "summary": "{plan} · {price}",
+    "methodLabel": "How would you like to pay?",
+    "telebirrTitle": "Telebirr",
+    "telebirrBody": "We'll send a payment prompt to your phone. Enter your Telebirr PIN to approve.",
+    "checkoutTitle": "Other methods via ArifPay",
+    "checkoutBody": "CBE Birr, M-Pesa, bank cards and more. You'll continue on ArifPay's secure page.",
+    "recommended": "Recommended",
+    "phoneLabel": "Telebirr phone number",
+    "phoneHint": "The number registered with Telebirr, e.g. 0911 234 567.",
+    "payTelebirr": "Send prompt · {price}",
+    "payCheckout": "Continue to payment · {price}",
+    "secure": "Secured by ArifPay",
+    "signInFirst": "Sign in or create a free account first, so we can attach the plan to your account.",
+    "signIn": "Sign in",
+    "createAccount": "Create account",
+    "errorPhone": "Enter a valid Ethiopian mobile number (09… or 07…).",
+    "errorNetwork": "No connection. Check your internet and try again.",
+    "errorAuth": "Your session has expired. Please sign in again.",
+    "errorUnavailable": "Online payment is not available right now. Please try again later or contact us.",
+    "errorGeneric": "We couldn't start the payment. Please try again."
+  },
+  "paymentReturn": {
+    "pendingTitle": "Confirming your payment…",
+    "pendingBody": "This usually takes a few seconds. Please keep this page open.",
+    "pendingTelebirr": "Check your phone: a Telebirr prompt is on its way. Enter your PIN to approve the payment.",
+    "autoCheck": "We check automatically every few seconds.",
+    "succeededTitle": "You're Premium!",
+    "succeededBody": "Payment received. Everything is unlocked.",
+    "succeededUntil": "Payment received. Everything is unlocked until {date}.",
+    "failedTitle": "The payment didn't go through",
+    "failedBody": "No money was taken, or it will be returned by your provider. You can try again.",
+    "reviewTitle": "We're reviewing your payment",
+    "reviewBody": "Our team is checking this payment. Access will activate as soon as it's confirmed.",
+    "timeoutTitle": "Still waiting for confirmation",
+    "timeoutBody": "We'll confirm as soon as the payment arrives and unlock your access automatically. You can close this page.",
+    "signedOutTitle": "Payment received by ArifPay",
+    "signedOutBody": "Return to the Zey Drive app to finish. Your access activates automatically once the payment is confirmed.",
+    "missingTitle": "No payment to show",
+    "missingBody": "We couldn't find a payment reference. If you paid, your access will activate automatically.",
+    "reference": "Reference",
+    "amount": "Amount",
+    "method": "Method",
+    "startPractising": "Start practising",
+    "tryAgain": "Try again",
+    "checkAgain": "Check again",
+    "signInToCheck": "Sign in to check status",
+    "openApp": "Open the Zey Drive app",
+    "needHelp": "Need help?"
+  },
+  "landing": {
+    "eyebrow": "Made for Ethiopian learner drivers",
+    "heroTitle": "Pass your driving theory exam on the first try",
+    "heroSubtitle": "Learn the official Ethiopian driver-training manual, practise with exam-style questions and clear explanations, then prove you're ready with timed mock tests.",
+    "ctaPrimary": "Start free",
+    "ctaSecondary": "I have an account",
+    "trust1": "Free to start",
+    "trust2": "Pay with Telebirr",
+    "trust3": "Works offline in the app",
+    "preview": {
+      "topic": "Traffic signs",
+      "counter": "Question 3 of 20",
+      "question": "What does this sign tell you?",
+      "a": "No entry for all vehicles",
+      "b": "Road works ahead",
+      "c": "End of speed limit",
+      "explanation": "Correct! A red triangle warns of a hazard ahead. Slow down and be ready to stop.",
+      "streak": "5-day streak",
+      "offline": "Offline ready"
+    },
+    "howEyebrow": "How it works",
+    "howTitle": "From first page to licence in three steps",
+    "howSubtitle": "A clear path that builds real understanding, not just memorised answers.",
+    "step1Title": "Learn",
+    "step1Body": "Read the driver-training manual chapter by chapter, with signs and diagrams, in your language.",
+    "step2Title": "Practise",
+    "step2Body": "Answer questions by topic. Every answer comes with an explanation so mistakes turn into knowledge.",
+    "step3Title": "Test yourself",
+    "step3Body": "Take timed mock exams drawn like the real one. When your readiness is high, book your exam.",
+    "featuresEyebrow": "Everything you need",
+    "featuresTitle": "Built for how Ethiopians really learn to drive",
+    "featuresSubtitle": "Clear Amharic first, every major language, and an app that keeps working without data.",
+    "featureReadingTitle": "The manual, made readable",
+    "featureReadingBody": "Every chapter of the driver-training manual, clearly laid out with signs and pictures.",
+    "featureBankTitle": "Question bank with explanations",
+    "featureBankBody": "Exam-style questions organised by topic, each with a short, clear explanation.",
+    "featureMockTitle": "Realistic mock tests",
+    "featureMockBody": "Timed tests drawn across topics like the real exam, with a score and review at the end.",
+    "featureOfflineTitle": "Offline mobile app",
+    "featureOfflineBody": "Download once and study on the bus or in the countryside. Progress syncs when you're back online.",
+    "featureSignsTitle": "Every traffic sign",
+    "featureSignsBody": "Warning, regulatory and information signs with their meanings, grouped and searchable.",
+    "featureLanguagesTitle": "Four languages",
+    "featureLanguagesBody": "Amharic, Afaan Oromoo, Tigrinya and English. Switch at any time at no extra cost.",
+    "pricingEyebrow": "Simple pricing",
+    "pricingTitle": "Start free. Upgrade when you're ready.",
+    "pricingSubtitle": "Traffic-sign questions, a full chapter and one mock test are free. Plans are a single payment with no auto-renewal.",
+    "pricingCta": "Compare all plans",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Questions learners ask",
+    "faq": {
+      "free": {
+        "q": "What can I do for free?",
+        "a": "You can practise all traffic-sign questions, read the full chapter on driving behaviour (and the first paragraph of every other section) and take one complete mock test."
+      },
+      "manual": {
+        "q": "Is the content based on the official material?",
+        "a": "Yes. Lessons and questions follow the Ethiopian driver-training manual used to prepare for the theory exam. Always check the latest rules with your driving school and the transport authority."
+      },
+      "languages": {
+        "q": "Which languages are available?",
+        "a": "Amharic, Afaan Oromoo, Tigrinya and English. You can switch the language at any time."
+      },
+      "offline": {
+        "q": "Does it work without internet?",
+        "a": "The Android app works offline after the first download and syncs your progress when you reconnect. The website needs a connection."
+      },
+      "payment": {
+        "q": "How do I pay?",
+        "a": "With Telebirr directly, or with CBE Birr, M-Pesa, bank cards and more through ArifPay. Each plan is a one-time payment."
+      },
+      "devices": {
+        "q": "Can I use one account on several devices?",
+        "a": "Yes. Use the same account on the web and on your phone. Offline access is limited to a small number of devices per plan."
+      }
+    },
+    "appEyebrow": "Mobile app",
+    "appTitle": "Take Zey Drive with you, even offline",
+    "appBody": "Study on the go with the Android app. Lessons, questions and mock tests keep working without mobile data."
+  },
+  "home": {
+    "greetingMorning": "Good morning",
+    "greetingAfternoon": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "welcome": "Ready to practise?",
+    "welcomeName": "Welcome back, {name}",
+    "studyingFor": "Studying for:",
+    "upgradeTitle": "Unlock every topic and unlimited mock tests",
+    "upgradeBody": "One payment, no auto-renewal. Pay with Telebirr in seconds.",
+    "upgradeCta": "See plans",
+    "premiumUntil": "Premium is active until {date}.",
+    "premiumLifetime": "You have lifetime Premium access.",
+    "practiceTitle": "Practice by topic",
+    "practiceBody": "Answer questions topic by topic with explanations.",
+    "mockTitle": "Mock test",
+    "mockBody": "A timed exam drawn like the real one.",
+    "signsTitle": "Traffic signs",
+    "signsBody": "Learn every sign and what it means.",
+    "savedTitle": "Saved questions",
+    "savedBody": "Review the questions you flagged.",
+    "appTitle": "Study offline with the mobile app",
+    "appBody": "Lessons and questions keep working without mobile data.",
+    "help": "Need help? Contact us",
+    "bookTitle": "Driving handbook",
+    "bookBody": "Read the official study material chapter by chapter."
+  },
+  "planCard": {
+    "label": "Your plan",
+    "premium": "Premium",
+    "free": "Free",
+    "active": "Active",
+    "endingSoon": "Ending soon",
+    "until": "Full access until {date} ({days, plural, =1 {1 day left} other {# days left}})",
+    "lifetime": "Lifetime access",
+    "freeBody": "Traffic-sign questions, one chapter and one mock test are free. Upgrade to unlock everything.",
+    "upgrade": "Upgrade to Premium",
+    "extend": "Extend access",
+    "noRenew": "Your plan does not renew automatically. Buying again adds time."
+  },
+  "authCommon": {
+    "brandName": "Zey Drive",
+    "brandNameAlt": "ዜይ ድራይቭ",
+    "panelTitle": "Pass your driving theory test with confidence",
+    "panelSubtitle": "Study in your language, practise with exam-style questions and watch your progress grow.",
+    "panelPoint1": "Practice questions in the style of the real exam",
+    "panelPoint2": "Full mock tests with instant results",
+    "panelPoint3": "Road signs and clear explanations in your language",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "orContinueWithEmail": "or continue with email",
+    "strengthLabel": "Password strength: {level}",
+    "strengthWeak": "Weak",
+    "strengthFair": "Fair",
+    "strengthGood": "Good",
+    "strengthStrong": "Strong",
+    "reqLength": "At least 8 characters",
+    "reqUppercase": "One capital letter (A–Z)",
+    "reqNumber": "One number",
+    "reqSymbol": "One symbol (e.g. ! @ #)"
+  },
+  "forgotPasswordPage": {
+    "title": "Forgot your password?",
+    "subtitle": "No worries. Enter your email and we'll send you a reset link.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "name@example.com",
+    "emailRequired": "Please enter your email.",
+    "invalidEmail": "That email doesn't look right. Please check it.",
+    "sendFailed": "We couldn't send the link. Please try again.",
+    "sending": "Sending…",
+    "sendLink": "Send reset link",
+    "rememberPassword": "Remembered it?",
+    "signIn": "Sign in",
+    "successTitle": "Check your email",
+    "successSubtitle": "Your reset link is on its way.",
+    "successBody": "We sent a link to <strong>{email}</strong>. Open it to choose a new password.",
+    "spamHint": "Can't find it? Check your spam folder, or try again in a few minutes.",
+    "tryDifferentEmail": "Use a different email"
+  },
+  "resetPasswordPage": {
+    "title": "Set a new password",
+    "subtitle": "Choose a strong password you'll remember.",
+    "newPasswordLabel": "New password",
+    "confirmPasswordLabel": "Confirm new password",
+    "passwordRequired": "Please enter a new password.",
+    "passwordMinLength": "Use at least 8 characters.",
+    "confirmRequired": "Please type your password again.",
+    "passwordsNoMatch": "The passwords don't match.",
+    "passwordsMatch": "Passwords match",
+    "passwordsNotYet": "Passwords don't match yet",
+    "resetFailed": "We couldn't reset your password. Please try again.",
+    "resetting": "Saving…",
+    "resetButton": "Save new password",
+    "rememberPassword": "Remembered it?",
+    "signIn": "Sign in",
+    "invalidTokenTitle": "This link isn't valid",
+    "invalidTokenBody": "The reset link is missing or has expired.",
+    "requestNewLink": "Request a new link",
+    "successTitle": "Password updated!",
+    "successSubtitle": "You're all set.",
+    "successBody": "Your password was changed. You can now sign in with your new password.",
+    "goToSignIn": "Go to sign in",
+    "redirecting": "Taking you to sign in in a few seconds…"
+  },
+  "accountDeletionPage": {
+    "title": "Delete your Zey Drive account",
+    "intro": "How to delete your Zey Drive account and the data linked to it.",
+    "registeredTitle": "Registered users",
+    "registeredBody": "You can delete your account yourself from the Profile screen in the Zey Drive app or the Profile page on the website.",
+    "step1": "Open the Zey Drive app or website and sign in.",
+    "step2": "Go to your Profile.",
+    "step3": "Select the account deletion option.",
+    "step4": "Confirm that you want to delete your account.",
+    "openProfile": "Go to my profile",
+    "whatDeletedTitle": "What gets deleted",
+    "deletedAccount": "Your account details, such as your name and email address",
+    "deletedProgress": "Your learning progress, practice history and mock test results",
+    "deletedPreferences": "Your saved settings, such as language and licence category",
+    "retentionNote": "Deleting your account can't be undone. Records we must keep by law, such as payment records, are kept only as long as the law requires.",
+    "guestTitle": "Guest users (mobile app only)",
+    "guestBody1": "Guest mode is only available in the Zey Drive mobile app. There are no guest accounts on the website.",
+    "guestBody2": "Guests can reset their history in the app. This clears the existing guest history data and automatically creates a new, empty guest account.",
+    "helpTitle": "Need help?",
+    "helpBody": "If you run into a problem, or can't open the app or website, email us from the address linked to your account and we'll help you delete it.",
+    "contactForm": "Use the contact form",
+    "emailSubject": "Account deletion request",
+    "privacyNote": "To learn how we handle your data, read our <link>Privacy Policy</link>."
+  },
+  "revisionResultsPage": {
+    "title": "Session complete",
+    "subtitle": "You answered {correct} of {total} questions correctly",
+    "accuracy": "correct",
+    "verdictGreat": "Excellent work",
+    "verdictGood": "Good progress",
+    "verdictKeepGoing": "Keep practising",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "points": "Points",
+    "nextActions": "What next?",
+    "startNewSession": "Start a new session",
+    "reviewFlagged": "Review saved questions",
+    "backToPractice": "Back to practice",
+    "viewLeaderboard": "View leaderboard",
+    "breakdown": "Question breakdown",
+    "questionNumber": "Question {index}",
+    "pointsShort": "+{count} pts",
+    "noQuestions": "No questions in this session"
+  },
+  "trafficSignsPage": {
+    "title": "Traffic signs",
+    "subtitle": "Learn every road sign and what it means.",
+    "categoriesCount": "{count, plural, one {# category} other {# categories}}",
+    "viewSigns": "View signs",
+    "loadError": "Couldn't load sign categories",
+    "emptyTitle": "No signs yet",
+    "emptyBody": "Traffic signs will appear here once they're added.",
+    "premiumTitle": "Premium content",
+    "premiumBody": "Upgrade to Premium to unlock every traffic sign.",
+    "premiumCta": "See plans"
+  },
+  "contactPage": {
+    "title": "Help and support",
+    "subtitle": "Tell us what you need and our team will get back to you.",
+    "formTitle": "Send us a message",
+    "formDescription": "We read every message and reply as soon as we can.",
+    "sendingAs": "Sending as {name}",
+    "nameLabel": "Your name",
+    "namePlaceholder": "Full name",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "topicLabel": "Topic",
+    "topicPlaceholder": "Choose a topic",
+    "topics": {
+      "account": "Account and sign-in",
+      "payment": "Payment and subscription",
+      "content": "Questions and study content",
+      "technical": "Technical problem",
+      "feedback": "Feedback or suggestion",
+      "other": "Something else"
+    },
+    "messageLabel": "Message",
+    "messagePlaceholder": "Describe your question or problem…",
+    "charCount": "{count} / {max}",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "nameTooLong": "Your name must be under {max} characters.",
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Enter a valid email address.",
+      "emailTooLong": "Your email must be under {max} characters.",
+      "topicRequired": "Please choose a topic.",
+      "messageRequired": "Please write a message.",
+      "messageTooLong": "Your message must be under {max} characters."
+    },
+    "sendFailedTitle": "Your message wasn't sent",
+    "sendFailed": "Please check your connection and try again.",
+    "successTitle": "Message sent",
+    "successBody": "Thanks for reaching out. We'll get back to you as soon as we can.",
+    "referenceLabel": "Your ticket reference",
+    "copyReference": "Copy reference",
+    "copied": "Copied",
+    "guestHint": "Save this reference. You'll need it with your email to track replies.",
+    "userHint": "You can follow this conversation from your profile.",
+    "trackCta": "Track this ticket",
+    "viewMessages": "View my messages",
+    "redirecting": "Taking you to your messages…",
+    "sendAnother": "Send another message",
+    "side": {
+      "title": "Other ways to get help",
+      "emailTitle": "Email us",
+      "emailBody": "Prefer email? Write to us directly.",
+      "faqTitle": "Common questions",
+      "faqBody": "Many answers are already in our FAQ.",
+      "faqCta": "Read the FAQ",
+      "trackTitle": "Already sent a message?",
+      "trackBody": "Use your reference and email to check for replies.",
+      "trackCta": "Track a message"
+    }
+  },
+  "contactTrackPage": {
+    "title": "Track your message",
+    "subtitle": "Enter your ticket reference and email to see replies from our team.",
+    "lookupTitle": "Find your ticket",
+    "lookupDescription": "You received the reference when you sent your message.",
+    "referenceLabel": "Ticket reference",
+    "referencePlaceholder": "e.g. 10000001",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "submit": "Find ticket",
+    "searching": "Searching…",
+    "errors": {
+      "missingFields": "Enter both your reference and your email.",
+      "emailInvalid": "Enter a valid email address.",
+      "notFound": "We couldn't find that ticket. Check the reference and email.",
+      "replyFailed": "Your reply wasn't sent. Please try again."
+    },
+    "newSearch": "New search",
+    "createdAt": "Opened {date}",
+    "status": {
+      "NEW": "New",
+      "READ": "Seen",
+      "REPLIED": "Replied",
+      "CLOSED": "Closed"
+    },
+    "conversation": "Conversation",
+    "you": "You",
+    "support": "Zey Drive support",
+    "replyLabel": "Add a reply",
+    "replyPlaceholder": "Type your reply…",
+    "sendReply": "Send reply",
+    "replySent": "Your reply was sent.",
+    "closedNotice": "This ticket is closed, so no more replies can be added.",
+    "newMessagePrompt": "Need to send a new message?",
+    "contactUs": "Contact support"
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "lastUpdated": "Last updated: {date}",
+    "updatedDate": "11 December 2026",
+    "contents": "Contents",
+    "questionsTitle": "Questions about this document?",
+    "questionsBody": "Write to us at {email} and our team will reply as soon as possible. You can also use our [contact page](/contact).",
+    "otherDocuments": "Other legal documents"
+  },
+  "termsPage": {
+    "title": "Terms of Service",
+    "metaDescription": "The terms that apply when you use Zey Drive, the driving-licence theory practice app for Ethiopia.",
+    "intro": "These Terms of Service explain the rules for using Zey Drive, including accounts, premium access passes, payments, refunds and offline use of the mobile app. Please read them carefully before you create an account or make a payment.",
+    "sections": [
+      {
+        "id": "about",
+        "title": "About Zey Drive and these Terms",
+        "paragraphs": [
+          "Zey Drive (“Zey Drive”, “we”, “our” or “us”) is a driving-licence theory practice service for learner drivers in Ethiopia. It is available as a web app and as mobile apps for Android and iOS (together, the “Service”).",
+          "These Terms of Service (“Terms”) form a binding agreement between you and Zey Drive. By creating an account, buying an access pass or otherwise using the Service, you confirm that you have read, understood and accepted these Terms. If you do not agree, please do not use the Service."
+        ]
+      },
+      {
+        "id": "independence",
+        "title": "Content sources and independence",
+        "paragraphs": [
+          "Our lessons and practice questions are based on the Ethiopian driver-training manual and follow the official question format used by the regional transport bureaus.",
+          "Zey Drive is an independent, private service. It is not affiliated with, endorsed by or acting on behalf of any federal or regional government authority, transport bureau, licensing office or driving school.",
+          "We work hard to keep the content accurate and up to date, but laws, the manual and examination formats may change. Zey Drive is a study aid only. It does not replace the official manual, formal driver training or the official examination, and using it does not guarantee that you will pass any test or obtain a licence."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "Who may use the Service",
+        "paragraphs": [
+          "To use the Service, you must:"
+        ],
+        "items": [
+          "be legally able to enter into a binding agreement under Ethiopian law, or use the Service with the consent and supervision of a parent or legal guardian;",
+          "provide accurate and complete information when you register and keep it up to date; and",
+          "not have been previously barred from using the Service for breaching these Terms."
+        ]
+      },
+      {
+        "id": "account",
+        "title": "Your account",
+        "paragraphs": [
+          "You can register with an email address or a phone number. Your account stores your practice progress, mock-test results and flagged questions so that you can continue studying on the web and in the mobile apps."
+        ],
+        "items": [
+          "You are responsible for keeping your password and verification codes confidential and for all activity carried out through your account.",
+          "Your account is personal. You must not share, sell, lend or transfer it to another person.",
+          "If you suspect that someone else has accessed your account, change your password and contact us immediately at {email}."
+        ]
+      },
+      {
+        "id": "languages",
+        "title": "Languages",
+        "paragraphs": [
+          "The Service and these Terms are available in Amharic, Afaan Oromoo, Tigrinya and English. You can change the language at any time. If there is any inconsistency between the language versions of these Terms, the Amharic version prevails."
+        ]
+      },
+      {
+        "id": "premium",
+        "title": "Premium access passes and payments",
+        "paragraphs": [
+          "Part of the Service is free. Premium content and features are unlocked by buying an access pass. A pass is valid either for a fixed period (for example 1 month, 6 months or 1 year) or, for a one-time payment, with no expiry date (lifetime access). The price, duration and included features of each pass are shown clearly before you pay. All prices are in Ethiopian birr (ETB)."
+        ],
+        "items": [
+          "Online payments are processed by our payment partner ArifPay, which supports Telebirr, CBE Birr, bank cards and other payment methods. Your payment is also subject to the terms of ArifPay and of the payment method you choose.",
+          "If online payment is not available to you, you may pay by bank transfer and submit your receipt in the app. Your pass is activated after we have verified the receipt, which may take some time.",
+          "Zey Drive never receives or stores your full card number, your mobile-wallet PIN or your banking password.",
+          "Passes do not renew automatically and you will never be charged without your action. When a pass expires, your account returns to the free plan and your progress is kept. You are charged again only if you choose to buy a new pass."
+        ]
+      },
+      {
+        "id": "refunds",
+        "title": "Refunds",
+        "items": [
+          "You may request a refund within 7 days of your payment, provided you have not substantially used the premium content. To make a request, write to {email} with your account email or phone number and your payment reference.",
+          "After 7 days, or once the premium content has been substantially used, payments are not refundable, except where a refund is required by applicable law.",
+          "Approved refunds are returned through the original payment method where possible, or otherwise by bank transfer. When a refund is made, the related pass ends."
+        ]
+      },
+      {
+        "id": "devices",
+        "title": "Mobile app, offline use and devices",
+        "paragraphs": [
+          "The mobile app can store learning content on your device so that you can study without an internet connection. To protect this content, each device receives a time-limited licence lease linked to your account, and only a small number of devices can be active on one account at the same time."
+        ],
+        "items": [
+          "The app needs to connect to the internet from time to time to renew the device licence and to synchronise your progress.",
+          "You can remove a device from your account in order to use another one. Frequent device changes may be limited to prevent misuse.",
+          "Offline content is licensed for your personal study only. You must not extract, copy, export or share it."
+        ]
+      },
+      {
+        "id": "acceptable-use",
+        "title": "Acceptable use",
+        "paragraphs": [
+          "When using the Service, you agree not to:"
+        ],
+        "items": [
+          "copy, resell, publish or distribute questions, explanations, images or other content from the Service;",
+          "use bots, scrapers or other automated means to access or collect content;",
+          "try to bypass device limits, access controls, licence checks or payments;",
+          "interfere with the security, integrity or performance of the Service; or",
+          "use the Service for any unlawful purpose or in a way that harms other people."
+        ]
+      },
+      {
+        "id": "intellectual-property",
+        "title": "Intellectual property",
+        "paragraphs": [
+          "The Service, including its software, design, question wording, explanations, illustrations and the Zey Drive name and logo, belongs to Zey Drive or its licensors and is protected by law.",
+          "We grant you a personal, limited, non-exclusive and non-transferable licence to use the Service for your own learning while these Terms remain in force. Official publications of government authorities remain the property of their respective owners."
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "Availability and changes to the Service",
+        "paragraphs": [
+          "We may update, improve, suspend or withdraw parts of the Service from time to time, for example to reflect changes in the manual or examination format. We aim to keep the Service available at all times, but we cannot guarantee that it will be uninterrupted or free of errors. Where a change significantly affects an active paid pass, we will make reasonable efforts to inform you in advance."
+        ]
+      },
+      {
+        "id": "termination",
+        "title": "Suspension and termination",
+        "paragraphs": [
+          "You may stop using the Service at any time and request deletion of your account on our [account deletion page](/account-deletion).",
+          "We may suspend or close an account that seriously or repeatedly breaches these Terms, after giving notice where reasonable. If an account is closed because of such a breach, the remaining time on any pass is not refunded, except where required by law."
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "Disclaimers and limitation of liability",
+        "paragraphs": [
+          "The Service is provided “as is” and “as available”. To the extent permitted by Ethiopian law, Zey Drive is not liable for any indirect or consequential loss, including failing an examination, delays in obtaining a licence or loss of data caused by events beyond our reasonable control.",
+          "To the extent permitted by law, our total liability to you for any claim relating to the Service is limited to the amount you paid us in the 12 months before the claim arose. Nothing in these Terms excludes or limits any liability that cannot be excluded or limited under applicable law."
+        ]
+      },
+      {
+        "id": "privacy",
+        "title": "Privacy and cookies",
+        "paragraphs": [
+          "Our [Privacy Policy](/privacy) explains how we collect and protect your personal data, and our [Cookie Policy](/cookies) explains how we use cookies and similar storage. Both form part of these Terms."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Changes to these Terms",
+        "paragraphs": [
+          "We may update these Terms from time to time. We will publish the new version on this page with a new “Last updated” date and, for significant changes, notify you in the app, by email or by SMS. If you continue to use the Service after the changes take effect, you accept the updated Terms."
+        ]
+      },
+      {
+        "id": "governing-law",
+        "title": "Governing law and disputes",
+        "paragraphs": [
+          "These Terms are governed by the laws of the Federal Democratic Republic of Ethiopia. If you have a complaint, please contact us first so that we can try to resolve it amicably. Any dispute that cannot be resolved in this way will be settled by the competent courts of Ethiopia."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contact us",
+        "paragraphs": [
+          "If you have any questions about these Terms, please contact us at {email}."
+        ]
+      }
+    ]
+  },
+  "privacyPage": {
+    "title": "Privacy Policy",
+    "metaDescription": "How Zey Drive collects, uses, stores and protects your personal data.",
+    "intro": "Your privacy matters to us. This Privacy Policy explains what personal data Zey Drive collects when you use our web app and our Android and iOS apps, why we collect it, how long we keep it and the choices and rights you have.",
+    "sections": [
+      {
+        "id": "who-we-are",
+        "title": "Who we are",
+        "paragraphs": [
+          "Zey Drive (“we”, “our” or “us”) provides a driving-licence theory practice service for learner drivers in Ethiopia. We are responsible for the personal data described in this policy.",
+          "We process personal data in accordance with applicable Ethiopian data-protection law. Zey Drive is an independent service and is not affiliated with any government authority."
+        ]
+      },
+      {
+        "id": "data-we-collect",
+        "title": "Information we collect",
+        "items": [
+          "Account information: your name if you provide it, your email address or phone number, your password (stored only in encrypted, hashed form) and your preferred language.",
+          "Learning data: your practice progress, mock-test results and scores, flagged questions and related study activity.",
+          "Payment information: the pass you bought, the amount, date, transaction reference and payment status we receive from ArifPay, and, for bank transfers, the receipt you upload. We never see your full card number or your mobile-wallet credentials.",
+          "Device information: device identifier and model, operating system and app version, used to manage offline licence leases and device limits.",
+          "Technical and diagnostic data: IP address, browser type, the screens you use, crash reports and error logs.",
+          "Communications: messages you send to our support team and our replies."
+        ]
+      },
+      {
+        "id": "how-we-use",
+        "title": "How we use your information",
+        "paragraphs": [
+          "We use your information to:"
+        ],
+        "items": [
+          "create and manage your account and synchronise your progress across the web and mobile apps;",
+          "show your progress and test results and help you focus on the topics you need to practise;",
+          "process payments, activate passes and verify bank-transfer receipts;",
+          "manage offline licences and enforce device limits;",
+          "send you service messages and, if you allow it, push notifications;",
+          "diagnose crashes, fix errors and improve our content and features;",
+          "prevent fraud and misuse and keep the Service secure; and",
+          "comply with our legal obligations, including keeping tax records."
+        ]
+      },
+      {
+        "id": "legal-basis",
+        "title": "Why we are allowed to use your data",
+        "paragraphs": [
+          "We process your personal data only where we have a lawful reason to do so: to perform our agreement with you under our [Terms of Service](/terms), to comply with legal obligations, for our legitimate interest in running, securing and improving the Service, or with your consent. Where we rely on your consent, for example for push notifications, you may withdraw it at any time."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "How we share information",
+        "paragraphs": [
+          "We do not sell your personal data, and we do not share it for advertising. We share it only with:"
+        ],
+        "items": [
+          "cloud hosting providers that store and run the Service on our behalf;",
+          "ArifPay and the payment providers connected to it, such as Telebirr, CBE Birr, banks and card networks, to process your payments;",
+          "analytics and error-monitoring services, including Sentry, which receive crash diagnostics and technical data;",
+          "notification services provided by mobile platforms, such as Google and Apple, to deliver push notifications; and",
+          "public authorities, where we are required to do so by law or need to protect the rights and safety of our users or of Zey Drive."
+        ],
+        "closing": [
+          "Our service providers may use your data only to provide services to us and must keep it confidential and secure."
+        ]
+      },
+      {
+        "id": "storage-location",
+        "title": "Where your data is stored",
+        "paragraphs": [
+          "Your data is stored on cloud servers, which may be located outside Ethiopia. Where data is transferred outside Ethiopia, we take steps to ensure that it remains protected in line with applicable Ethiopian data-protection law."
+        ]
+      },
+      {
+        "id": "notifications",
+        "title": "Push notifications",
+        "paragraphs": [
+          "With your permission, we may send study reminders, notices that your pass is about to expire and important updates about the Service. You can turn notifications off at any time in the app settings or in your device settings. Essential messages about your account or payments may still be sent by email or SMS."
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "How long we keep your data",
+        "items": [
+          "Account and learning data are kept for as long as your account is active.",
+          "When you request deletion of your account, your personal data is deleted within 30 days of the request, except as described below.",
+          "Payment records are kept for the period required by Ethiopian tax law.",
+          "Diagnostic data and error logs are kept only for a limited period and are then deleted or anonymised."
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "Your rights",
+        "paragraphs": [
+          "Subject to applicable law, you have the right to:"
+        ],
+        "items": [
+          "ask for access to the personal data we hold about you and receive a copy of it;",
+          "ask us to correct inaccurate or incomplete data;",
+          "ask us to delete your data, including through our [account deletion page](/account-deletion);",
+          "object to or ask us to restrict certain processing;",
+          "withdraw your consent at any time, where we rely on consent; and",
+          "lodge a complaint with the competent data-protection authority in Ethiopia."
+        ],
+        "closing": [
+          "To exercise any of these rights, contact us at {email}. We may need to verify your identity before acting on your request, and we will respond within a reasonable time."
+        ]
+      },
+      {
+        "id": "account-deletion",
+        "title": "Deleting your account",
+        "paragraphs": [
+          "You can request deletion of your account at any time on our [account deletion page](/account-deletion) or by writing to {email}. Deletion removes your profile, progress, test results and flagged questions, and ends access to any active pass. It cannot be undone. Payment records are kept only as required by Ethiopian tax law."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "Security",
+        "paragraphs": [
+          "We protect your data with measures such as encrypted connections (HTTPS), hashed passwords, access controls and monitoring. No system is completely secure, so please choose a strong password, keep it private and tell us immediately if you suspect any unauthorised access."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "Young users",
+        "paragraphs": [
+          "The Service is intended for people preparing for a driving-licence examination. If you are under the age of majority under Ethiopian law, please use the Service only with the consent of a parent or legal guardian. If we learn that we hold a minor’s personal data without such consent, we will delete it."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Changes to this policy",
+        "paragraphs": [
+          "We may update this Privacy Policy from time to time. We will publish the new version on this page with a new “Last updated” date and, for significant changes, notify you in the app, by email or by SMS."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contact us",
+        "paragraphs": [
+          "If you have any questions about this policy or about how we handle your personal data, please contact us at {email}."
+        ]
+      }
+    ]
+  },
+  "cookiesPage": {
+    "title": "Cookie Policy",
+    "metaDescription": "How Zey Drive uses cookies, local storage and offline caching.",
+    "intro": "This Cookie Policy explains how Zey Drive uses cookies and similar technologies, such as local storage and a service-worker cache, in our web app, and how you can control them. We use them only to run the Service, never for advertising.",
+    "sections": [
+      {
+        "id": "what-are-cookies",
+        "title": "What cookies and local storage are",
+        "paragraphs": [
+          "Cookies are small text files that a website saves in your browser. Local storage and the service-worker cache are similar technologies that let a web app keep information and files on your device.",
+          "Our mobile apps use comparable storage on your device to keep you signed in, remember your settings and store content for offline study."
+        ]
+      },
+      {
+        "id": "what-we-use",
+        "title": "What we use and why",
+        "items": [
+          "Session and authentication token: keeps you signed in and protects your account. This is strictly necessary for the Service to work.",
+          "Language preference: remembers whether you use Amharic, Afaan Oromoo, Tigrinya or English.",
+          "Theme preference: remembers whether you chose the light or dark appearance.",
+          "Service-worker cache: stores app files and learning content on your device so that the web app loads quickly and can work offline."
+        ],
+        "closing": [
+          "Our analytics and error-monitoring tools collect technical and crash information as described in our [Privacy Policy](/privacy)."
+        ]
+      },
+      {
+        "id": "no-advertising",
+        "title": "No advertising cookies",
+        "paragraphs": [
+          "We do not use advertising cookies or cross-site tracking, and we do not allow advertising networks to track you through Zey Drive. We do not sell your personal data."
+        ]
+      },
+      {
+        "id": "payment-pages",
+        "title": "Payment pages",
+        "paragraphs": [
+          "When you pay online, you are taken to the secure page of ArifPay or of your chosen payment provider. Those pages may set their own cookies, which are governed by the provider’s own policies."
+        ]
+      },
+      {
+        "id": "managing",
+        "title": "Managing cookies and storage",
+        "paragraphs": [
+          "You can view, block or delete cookies and site data in your browser settings at any time. Please note that:"
+        ],
+        "items": [
+          "deleting site data signs you out and resets your language and theme preferences;",
+          "clearing the service-worker cache removes content saved for offline use, which will be downloaded again the next time you are online; and",
+          "if you block strictly necessary cookies, you will not be able to sign in to the Service."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Changes to this policy",
+        "paragraphs": [
+          "We may update this Cookie Policy from time to time. We will publish the new version on this page with a new “Last updated” date."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contact us",
+        "paragraphs": [
+          "If you have any questions about how we use cookies or local storage, please contact us at {email}."
+        ]
+      }
+    ]
+  },
+  "book": {
+    "title": "Driving handbook",
+    "subtitle": "Read the official study material chapter by chapter.",
+    "freeNotice": "Free users can read the opening of each section. Unlock Premium to read everything.",
+    "emptyTitle": "No chapters yet",
+    "emptyBody": "The handbook for this licence category is not available yet.",
+    "sectionsCount": "{count, plural, =1 {# section} other {# sections}}",
+    "previewOnly": "Preview",
+    "allChapters": "All chapters",
+    "chapter": "Chapter {number}",
+    "noSections": "This chapter has no sections yet.",
+    "contents": "Contents",
+    "shownInAmharic": "Not yet available in your language — shown in Amharic.",
+    "lockedTitle": "Keep reading with Premium",
+    "lockedBody": "Unlock the full handbook, every practice question and unlimited mock tests.",
+    "practiceHint": "Test yourself on this section",
+    "practiceTopic": "Practise this topic",
+    "sectionNav": "Section navigation",
+    "imagePreview": "Image preview"
+  },
+  "learn": {
+    "topicsTitle": "Practice by topic",
+    "topicsSubtitle": "Answer questions topic by topic and see the explanation right after each answer.",
+    "topicsCompleted": "{completed} of {total} topics completed",
+    "topicsHint": "Choose a topic to start practising.",
+    "noTopicsTitle": "No topics yet",
+    "noTopicsBody": "Practice topics for this licence category are not available yet.",
+    "answeredOf": "{answered} of {total} answered",
+    "accuracy": "{value}% correct",
+    "savedHint": "Questions you save while practising are kept in",
+    "savedLink": "Saved questions",
+    "noTopicChosen": "Choose a topic to start practising",
+    "backToTopics": "Back to topics",
+    "loadingQuestions": "Loading questions…",
+    "noQuestionsTitle": "No questions in this topic",
+    "noQuestionsBody": "This topic has no practice questions yet. Try another topic.",
+    "sessionDone": "Topic finished!",
+    "sessionScore": "You answered {correct} of {total} correctly.",
+    "reviewMistakes": "{count, plural, =1 {Review # mistake} other {Review # mistakes}}",
+    "practiseAgain": "Practise again",
+    "reviewingMistakes": "Reviewing mistakes",
+    "questionOf": "Question {current} of {total}",
+    "enlargeImage": "Enlarge image",
+    "flag": "Save for later",
+    "unflag": "Remove from saved",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "keyboardHint": "Keys 1–5 to answer · Enter for next",
+    "explanation": "Explanation",
+    "noExplanation": "No explanation is available for this question.",
+    "readInBook": "Read more in the handbook:",
+    "readSection": "Read section {number}",
+    "practiseTopic": "Practise this topic",
+    "otherTopic": "Other",
+    "passMarkNeeded": "You needed {passMark} of {total} to pass.",
+    "byTopic": "Results by topic",
+    "startFailed": "Could not start the mock test. Please try again.",
+    "mockInstructionDraw": "Questions are drawn at random from the whole question bank for your licence category.",
+    "mockInstructionReview": "Flag questions you are unsure about and check them on the review screen before you submit.",
+    "resumeTitle": "You have a mock test in progress",
+    "resumeBody": "Continue where you left off before the time runs out.",
+    "resume": "Resume",
+    "freeMocksLeft": "{count, plural, =1 {You have # free mock test left.} other {You have # free mock tests left.}}",
+    "freeMocksUsed": "You have used all your free mock tests.",
+    "startNew": "Start a new test",
+    "reviewTitle": "Review your answers",
+    "reviewAndSubmit": "Review & submit",
+    "reviewBody": "Check unanswered and flagged questions before you submit.",
+    "mockKeyboardHint": "Keys 1–5 to answer · F to flag · ← → to move"
+  }
+}

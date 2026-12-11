@@ -1,0 +1,283 @@
+import { currentLocale, localizedPath } from '@/lib/i18n/locale-path';
+import axios, { AxiosInstance, InternalAxiosRequestConfig, AxiosResponse, AxiosError } from 'axios';
+
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:8085';
+const REFRESH_ENDPOINT = '/api/v1/auth/refresh';
+
+class ApiClient {
+  private client: AxiosInstance;
+  private refreshPromise: Promise<string | null> | null = null;
+  private isRedirectingToPricing = false;
+
+  constructor() {
+    this.client = axios.create({
+      baseURL: API_BASE_URL,
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      timeout: 30000,
+    });
+
+    this.setupInterceptors();
+  }
+
+  private setupInterceptors() {
+    this.client.interceptors.request.use(
+      async (config: InternalAxiosRequestConfig) => {
+        if (this.isRefreshRequest(config)) {
+          return config;
+        }
+
+        const token = await this.ensureValidAccessToken();
+        if (token && config.headers) {
+          config.headers.Authorization = `Bearer ${token}`;
+        }
+
+        // Content language resolution on the server (CONTRACT §1): ?lang= > Accept-Language > user > am
+        if (config.headers && !config.headers['Accept-Language'] && typeof window !== 'undefined') {
+          config.headers['Accept-Language'] = currentLocale();
+        }
+
+        // If the request data is FormData and Content-Type is multipart/form-data,
+        // remove it so axios can automatically set it with the correct boundary
+        if (config.data instanceof FormData && config.headers) {
+          const contentType = config.headers['Content-Type'];
+          if (contentType === 'multipart/form-data' || contentType === 'application/json') {
+            delete config.headers['Content-Type'];
+          }
+          // Use a much longer timeout for file uploads (5 minutes)
+          if (!config.timeout || config.timeout <= 30000) {
+            config.timeout = 5 * 60 * 1000;
+          }
+        }
+
+        return config;
+      },
+      (error: AxiosError) => {
+        return Promise.reject(error);
+      }
+    );
+
+    this.client.interceptors.response.use(
+      (response: AxiosResponse) => {
+        return response;
+      },
+      async (error: AxiosError) => {
+        // Debug: Log all errors in development
+
+        // Handle subscription errors first - if handled, don't propagate the error
+        const isSubscriptionErrorHandled = this.handleSubscriptionErrors(error);
+        if (isSubscriptionErrorHandled) {
+          // Return a never-resolving promise to prevent component error handlers from executing
+          // The page will redirect before this matters
+          return new Promise(() => {});
+        }
+
+        const originalRequest = error.config as InternalAxiosRequestConfig & { _retry?: boolean; _rateRetries?: number };
+
+        // 429 RATE_LIMIT_EXCEEDED (backend: 100 API requests/min per IP, refilled each minute).
+        // Retry idempotent GETs with backoff so busy back-office screens recover on their own.
+        if (error.response?.status === 429 && originalRequest && (originalRequest.method ?? 'get').toLowerCase() === 'get') {
+          const n = originalRequest._rateRetries ?? 0;
+          if (n < 3) {
+            originalRequest._rateRetries = n + 1;
+            await new Promise((r) => setTimeout(r, [4000, 12000, 30000][n]));
+            return this.client(originalRequest);
+          }
+        }
+
+        if (
+          error.response?.status === 401 &&
+          !originalRequest._retry &&
+          !this.isRefreshRequest(originalRequest)
+        ) {
+          originalRequest._retry = true;
+
+          const accessToken = await this.refreshAccessToken();
+          if (accessToken) {
+            if (originalRequest.headers) {
+              originalRequest.headers.Authorization = `Bearer ${accessToken}`;
+            }
+
+            return this.client(originalRequest);
+          }
+
+          return Promise.reject(error);
+        }
+
+        return Promise.reject(error);
+      }
+    );
+  }
+
+  private decodeJwtPayload(token: string): { exp?: number } | null {
+    try {
+      const base64Url = token.split('.')[1];
+      if (!base64Url) {
+        return null;
+      }
+
+      const base64 = base64Url.replace(/-/g, '+').replace(/_/g, '/');
+      const padded = base64.padEnd(Math.ceil(base64.length / 4) * 4, '=');
+      const json = atob(padded);
+      return JSON.parse(json);
+    } catch {
+      return null;
+    }
+  }
+
+  private isTokenExpired(token: string): boolean {
+    const payload = this.decodeJwtPayload(token);
+    if (!payload?.exp) {
+      return true;
+    }
+
+    const now = Math.floor(Date.now() / 1000);
+    return payload.exp <= now;
+  }
+
+  private async ensureValidAccessToken(): Promise<string | null> {
+    const accessToken = this.getAccessToken();
+    if (!accessToken) {
+      return null;
+    }
+
+    if (!this.isTokenExpired(accessToken)) {
+      return accessToken;
+    }
+
+    return this.refreshAccessToken();
+  }
+
+  private async refreshAccessToken(): Promise<string | null> {
+    if (this.refreshPromise) {
+      return this.refreshPromise;
+    }
+
+    this.refreshPromise = (async () => {
+      const refreshToken = this.getRefreshToken();
+      if (!refreshToken || this.isTokenExpired(refreshToken)) {
+        this.handleAuthFailure();
+        return null;
+      }
+
+      try {
+        const response = await axios.post(`${API_BASE_URL}${REFRESH_ENDPOINT}`, {
+          refreshToken,
+        });
+
+        const { accessToken, refreshToken: newRefreshToken } = response.data.data;
+        this.setTokens(accessToken, newRefreshToken ?? refreshToken);
+
+        return accessToken;
+      } catch {
+        this.handleAuthFailure();
+        return null;
+      } finally {
+        this.refreshPromise = null;
+      }
+    })();
+
+    return this.refreshPromise;
+  }
+
+  private getAccessToken(): string | null {
+    if (typeof window === 'undefined') return null;
+    return localStorage.getItem('accessToken');
+  }
+
+  private getRefreshToken(): string | null {
+    if (typeof window === 'undefined') return null;
+    return localStorage.getItem('refreshToken');
+  }
+
+  private isRefreshRequest(config?: InternalAxiosRequestConfig): boolean {
+    return config?.url?.includes(REFRESH_ENDPOINT) ?? false;
+  }
+
+  /**
+   * Paywall errors (FREE_USAGE_EXCEEDED, SUBSCRIPTION_REQUIRED, ...) send the user to the
+   * pricing page of the current locale. Returns true when the error was handled.
+   */
+  private handleSubscriptionErrors(error: AxiosError): boolean {
+    if (typeof window === 'undefined' || this.isRedirectingToPricing) {
+      return false;
+    }
+
+    const errorData = error.response?.data as {
+      errorCode?: string;
+      code?: string;
+      exception?: string;
+      message?: string;
+      error?: { code?: string; message?: string };
+    } | undefined;
+
+    // Premium gates answer 403 with error.code SUBSCRIPTION_REQUIRED | FREE_USAGE_EXCEEDED (CONTRACT §8, BE-3).
+    // 402 is still accepted from older servers. Admin calls never redirect.
+    const status = error.response?.status;
+    if (status !== 403 && status !== 402) {
+      return false;
+    }
+    if (error.config?.url?.includes('/api/v1/admin/')) {
+      return false;
+    }
+
+    const errorCode = errorData?.error?.code || errorData?.errorCode || errorData?.code;
+    const isSubscriptionError = errorCode === 'FREE_USAGE_EXCEEDED' || errorCode === 'SUBSCRIPTION_REQUIRED' ||
+      (status === 402 && errorCode === 'PREMIUM_REQUIRED');
+
+    if (!isSubscriptionError) {
+      return false;
+    }
+
+    this.isRedirectingToPricing = true;
+    const reason = errorCode === 'FREE_USAGE_EXCEEDED' ? 'free_usage_exceeded' : 'subscription_required';
+
+    // Replace-style navigation (no back navigation), keeping the current locale
+    window.location.replace(localizedPath(`/pricing?reason=${reason}`));
+    return true;
+  }
+
+  private handleAuthFailure(): void {
+    this.clearTokens();
+    if (typeof window !== 'undefined') {
+      window.location.href = localizedPath('/login');
+    }
+  }
+
+  private clearTokens(): void {
+    if (typeof window !== 'undefined') {
+      localStorage.removeItem('accessToken');
+      localStorage.removeItem('refreshToken');
+      localStorage.removeItem('auth-storage');
+    }
+  }
+
+  public getClient(): AxiosInstance {
+    return this.client;
+  }
+
+  public setTokens(accessToken: string, refreshToken: string): void {
+    if (typeof window !== 'undefined') {
+      localStorage.setItem('accessToken', accessToken);
+      localStorage.setItem('refreshToken', refreshToken);
+    }
+  }
+
+  public async ensureSession(): Promise<boolean> {
+    const accessToken = this.getAccessToken();
+    if (accessToken && !this.isTokenExpired(accessToken)) {
+      return true;
+    }
+
+    const refreshedToken = await this.refreshAccessToken();
+    return !!refreshedToken;
+  }
+
+  public logout(): void {
+    this.clearTokens();
+  }
+}
+
+export const apiClient = new ApiClient();
+export default apiClient.getClient();

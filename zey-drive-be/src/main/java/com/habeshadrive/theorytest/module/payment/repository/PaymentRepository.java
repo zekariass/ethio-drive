@@ -1,0 +1,69 @@
+package com.habeshadrive.theorytest.module.payment.repository;
+
+import com.habeshadrive.theorytest.module.payment.domain.Payment;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import jakarta.persistence.LockModeType;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Lock;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
+import org.springframework.stereotype.Repository;
+
+import java.util.List;
+import java.util.Optional;
+import java.util.UUID;
+
+@Repository
+public interface PaymentRepository extends JpaRepository<Payment, Long> {
+
+    Page<Payment> findByUserId(UUID userId, Pageable pageable);
+
+    Page<Payment> findByUserIdAndJurisdiction_Id(UUID userId, Long jurisdictionId, Pageable pageable);
+
+    Page<Payment> findByUserIdAndStatus(UUID userId, String status, Pageable pageable);
+
+    Page<Payment> findByUserIdAndJurisdiction_IdAndStatus(UUID userId, Long jurisdictionId, String status, Pageable pageable);
+
+    Page<Payment> findByEntitlement_Id(Long entitlementId, Pageable pageable);
+
+    Optional<Payment> findByPaymentReference(String paymentReference);
+
+    Optional<Payment> findByUserIdAndIdempotencyKey(UUID userId, String idempotencyKey);
+
+    Optional<Payment> findByGatewayReference(String gatewayReference);
+
+    @Lock(LockModeType.PESSIMISTIC_WRITE)
+    @Query("SELECT p FROM Payment p WHERE p.id = :id")
+    Optional<Payment> lockById(@Param("id") Long id);
+
+    Optional<Payment> findByProviderTransactionId(String providerTransactionId);
+
+    Optional<Payment> findByProviderTransactionIdAndPaymentMethodRef_Id(
+            String providerTransactionId, Long paymentMethodId);
+
+    List<Payment> findByProviderTransactionIdAndUserId(String providerTransactionId, UUID userId);
+
+    @Query("SELECT p FROM Payment p WHERE p.status = :status ORDER BY p.createdAt DESC")
+    Page<Payment> findByStatus(@Param("status") String status, Pageable pageable);
+
+    @Query("SELECT p FROM Payment p WHERE p.status = :status AND " +
+           "(:userId IS NULL OR p.userId = :userId) AND " +
+           "(:paymentMethodId IS NULL OR p.paymentMethodRef.id = :paymentMethodId) " +
+           "ORDER BY p.createdAt DESC")
+    Page<Payment> findForAdminReview(
+            @Param("status") String status,
+            @Param("userId") UUID userId,
+            @Param("paymentMethodId") Long paymentMethodId,
+            Pageable pageable);
+
+    /** Open ArifPay payments for reconciliation, oldest first. */
+    @Query("SELECT p FROM Payment p WHERE p.paymentChannel = 'ONLINE_PAYMENT' AND p.status IN ('initiated', 'pending') " +
+           "AND p.checkoutMethod LIKE 'ARIFPAY%' ORDER BY p.createdAt ASC")
+    List<Payment> findOpenArifPayPayments(Pageable pageable);
+
+    @org.springframework.data.jpa.repository.Modifying
+    @org.springframework.data.jpa.repository.Query("UPDATE Payment p SET p.userId = :newUserId WHERE p.userId = :oldUserId")
+    int updateUserIdByUserId(@org.springframework.data.repository.query.Param("oldUserId") UUID oldUserId,
+                             @org.springframework.data.repository.query.Param("newUserId") UUID newUserId);
+}

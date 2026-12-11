@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Your Email Address</title>
+</head>
+<body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; background-color: #f4f4f4;">
+    <div style="background-color: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+        <div style="text-align: center; margin-bottom: 30px;">
+            <h1 style="color: #2c3e50; margin: 0; font-size: 24px;">Verify Your Email Address</h1>
+        </div>
+        
+        <p style="margin-bottom: 20px;">Hello,</p>
+        
+        <p style="margin-bottom: 20px;">Thank you for registering with Zey Drive. Please verify your email address to activate your account.</p>
+        
+        <p style="margin-bottom: 20px;">Click the button below to verify your email:</p>
+        
+        <div style="text-align: center; margin: 30px 0;">
+            <a th:href="${verificationLink}" 
+               href="#" 
+               style="display: inline-block; background-color: #3498db; color: #ffffff; text-decoration: none; padding: 14px 30px; border-radius: 5px; font-weight: bold; font-size: 16px;">
+                Verify Email Address
+            </a>
+        </div>
+        
+        <p style="margin-bottom: 20px; font-size: 14px; color: #7f8c8d;">
+            Or copy and paste this link into your browser:<br>
+            <a th:href="${verificationLink}" href="#" style="color: #3498db; word-break: break-all;" th:text="${verificationLink}">
+                https://zeydrive.com/verify-email?token=example
+            </a>
+        </p>
+        
+        <div style="background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 25px 0; border-radius: 4px;">
+            <p style="margin: 0; color: #856404; font-weight: bold;">
+                ⚠️ This link will expire in 24 hours for security reasons.
+            </p>
+        </div>
+        
+        <p style="margin-bottom: 20px;">If you did not create an account, please ignore this email.</p>
+        
+        <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #e0e0e0;">
+            <p style="margin-bottom: 5px;">Kind regards,</p>
+            <p style="margin: 0; font-weight: bold; color: #2c3e50;">The Zey Drive Team</p>
+        </div>
+    </div>
+    
+    <div style="margin-top: 20px; padding: 15px; text-align: center; font-size: 12px; color: #7f8c8d;">
+        <p style="margin: 0;">This is an automated message. Please do not reply to this email.</p>
+        <p style="margin: 10px 0 0 0;">© <span th:text="${currentYear}">2026</span> Zey Drive. All rights reserved.</p>
+    </div>
+</body>
+</html>

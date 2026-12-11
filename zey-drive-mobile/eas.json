@@ -1,0 +1,103 @@
+{
+  "cli": {
+    "version": ">= 18.11.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "SENTRY_DISABLE_AUTO_UPLOAD": "true",
+        "EXPO_PUBLIC_API_BASE_URL": "https://api.ethiodrive.com/api",
+        "EXPO_PUBLIC_ASSETS_BASE_URL": "https://ethiodrive.com",
+        "EXPO_PUBLIC_APP_ENV": "production",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "1059817063826-c4vms2k27bl3vipjbsl4k7bd22gite4e.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "1059817063826-b9i26mvqgavklvp0eoka3hfse67o52ms.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "1059817063826-3lc2805usc4bdfvn0o1bcr3smv5htje0.apps.googleusercontent.com",
+        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.ethiodrive.app.signin",
+        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITH_TRANSLATION": "full_access_with_translation",
+        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITHOUT_TRANSLATION": "full_access_without_translation",
+        "EXPO_PUBLIC_REVENUECAT_OFFERING_ID": "default",
+        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITH_TRANSLATION": "with_translation_1_month,with_translation_2_month,with_translation_3_month",
+        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITHOUT_TRANSLATION": "without_translation_1_month,without_translation_2_month,without_translation_3_month"
+      }
+    },
+    "ios-simulator": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      },
+      "env": {
+        "SENTRY_DISABLE_AUTO_UPLOAD": "true",
+        "EXPO_PUBLIC_API_BASE_URL": "https://api.ethiodrive.com/api",
+        "EXPO_PUBLIC_ASSETS_BASE_URL": "https://ethiodrive.com",
+        "EXPO_PUBLIC_APP_ENV": "production",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "1059817063826-c4vms2k27bl3vipjbsl4k7bd22gite4e.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "1059817063826-b9i26mvqgavklvp0eoka3hfse67o52ms.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "1059817063826-3lc2805usc4bdfvn0o1bcr3smv5htje0.apps.googleusercontent.com",
+        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.ethiodrive.app.signin",
+        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITH_TRANSLATION": "full_access_with_translation",
+        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITHOUT_TRANSLATION": "full_access_without_translation",
+        "EXPO_PUBLIC_REVENUECAT_OFFERING_ID": "default",
+        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITH_TRANSLATION": "with_translation_1_month,with_translation_2_month,with_translation_3_month",
+        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITHOUT_TRANSLATION": "without_translation_1_month,without_translation_2_month,without_translation_3_month"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "SENTRY_DISABLE_AUTO_UPLOAD": "true",
+        "EXPO_PUBLIC_API_BASE_URL": "https://api.ethiodrive.com/api",
+        "EXPO_PUBLIC_ASSETS_BASE_URL": "https://ethiodrive.com",
+        "EXPO_PUBLIC_APP_ENV": "production",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "1059817063826-c4vms2k27bl3vipjbsl4k7bd22gite4e.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "1059817063826-b9i26mvqgavklvp0eoka3hfse67o52ms.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "1059817063826-3lc2805usc4bdfvn0o1bcr3smv5htje0.apps.googleusercontent.com",
+        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.ethiodrive.app.signin",
+        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITH_TRANSLATION": "full_access_with_translation",
+        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITHOUT_TRANSLATION": "full_access_without_translation",
+        "EXPO_PUBLIC_REVENUECAT_OFFERING_ID": "default",
+        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITH_TRANSLATION": "with_translation_1_month,with_translation_2_month,with_translation_3_month",
+        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITHOUT_TRANSLATION": "without_translation_1_month,without_translation_2_month,without_translation_3_month"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "ios": {
+        "distribution": "store"
+      },
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "SENTRY_DISABLE_AUTO_UPLOAD": "false",
+        "EXPO_PUBLIC_API_BASE_URL": "https://api.ethiodrive.com/api",
+        "EXPO_PUBLIC_ASSETS_BASE_URL": "https://ethiodrive.com",
+        "EXPO_PUBLIC_APP_ENV": "production",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "1059817063826-c4vms2k27bl3vipjbsl4k7bd22gite4e.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "1059817063826-b9i26mvqgavklvp0eoka3hfse67o52ms.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "1059817063826-3lc2805usc4bdfvn0o1bcr3smv5htje0.apps.googleusercontent.com",
+        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.ethiodrive.app.signin",
+        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITH_TRANSLATION": "full_access_with_translation",
+        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITHOUT_TRANSLATION": "full_access_without_translation",
+        "EXPO_PUBLIC_REVENUECAT_OFFERING_ID": "default",
+        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITH_TRANSLATION": "with_translation_1_month,with_translation_2_month,with_translation_3_month",
+        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITHOUT_TRANSLATION": "without_translation_1_month,without_translation_2_month,without_translation_3_month"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6770119178",
+        "appleTeamId": "C7C9GQU44G"
+      },
+      "android": {
+        "track": "internal",
+        "releaseStatus": "completed"
+      }
+    }
+  }
+}

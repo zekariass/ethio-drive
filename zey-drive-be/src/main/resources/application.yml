@@ -1,0 +1,235 @@
+spring:
+  application:
+    name: zeydrive-theory-test
+  
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+  
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        #        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+        use_sql_comments: false
+        jdbc:
+          batch_size: 20
+        order_inserts: true
+        order_updates: true
+    open-in-view: false
+  
+  flyway:
+    enabled: true
+    baseline-on-migrate: false
+    locations: classpath:db/migration
+    validate-on-migrate: true
+  
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+
+server:
+  port: ${PORT:8085}
+  error:
+    include-message: always
+    include-binding-errors: always
+    include-stacktrace: on_param
+    include-exception: false
+  compression:
+    enabled: true
+    mime-types: application/json,application/xml,text/html,text/xml,text/plain
+
+# Application Configuration
+app:
+  backend-base-url: ${BACKEND_BASE_URL:http://localhost:8085}
+  jwt:
+    secret: ${JWT_SECRET}
+    access-token-expiration: 900000 # 15 minutes in milliseconds
+    refresh-token-expiration: 604800000 # 7 days in milliseconds
+  
+  security:
+    max-login-attempts: 5
+    account-lockout-duration: 900000 # 15 minutes in milliseconds
+    bcrypt-strength: 12
+  
+  rate-limit:
+    auth-requests-per-minute: 5
+    api-requests-per-minute: 100
+  
+  cloudflare:
+    r2:
+      endpoint: ${R2_ENDPOINT}
+      access-key: ${R2_ACCESS_KEY}
+      secret-key: ${R2_SECRET_KEY}
+      bucket-name: ${R2_BUCKET_NAME:zeydrive}
+      token-value: ${R2_TOKEN_VALUE} # For authenticating against R2
+      region: auto
+  
+  billing:
+    max-transfer-age-hours: ${BILLING_MAX_TRANSFER_AGE_HOURS:24000}
+    chapa:
+      base-url: ${CHAPA_BASE_URL:https://api.chapa.co/v1}
+      secret-key: ${CHAPA_SECRET_KEY}
+      webhook-secret: ${CHAPA_WEBHOOK_SECRET}
+      title: ${CHAPA_TITLE:Zey Drive}
+    verify-leul-et:
+      base-url: ${VERIFY_LEUL_ET_BASE_URL:}
+      api-key: ${VERIFY_LEUL_ET_API_KEY}
+    allowedRedirectHosts: ${PAYMENT_ALLOWED_REDIRECT_HOSTS:localhost,zeydrive.com,www.zeydrive.com}
+    # ArifPay (BE-3; see _handoff/BE-3.md for the assumptions still to confirm with ArifPay)
+    arifpay:
+      base-url: ${ARIFPAY_BASE_URL:}                  # empty = sandbox ? gateway.arifpay.org : gateway.arifpay.net
+      api-key: ${ARIFPAY_API_KEY}                     # x-arifpay-key; no default
+      sandbox: ${ARIFPAY_SANDBOX:true}
+      sandbox-sim-mode: ${ARIFPAY_SANDBOX_SIM_MODE:}  # SUCCESS | FAIL (sandbox only)
+      notify-url: ${ARIFPAY_NOTIFY_URL:}              # empty = {BACKEND_BASE_URL}/api/v1/webhooks/billing/arifpay
+      public-web-url: ${PUBLIC_WEB_URL:${FRONTEND_BASE_URL:http://localhost:3000}}
+      lang: ${ARIFPAY_LANG:EN}
+      session-expiry-minutes: ${ARIFPAY_SESSION_EXPIRY_MINUTES:180}
+      expiry-grace-minutes: ${ARIFPAY_EXPIRY_GRACE_MINUTES:240}
+      expire-zone: ${ARIFPAY_EXPIRE_ZONE:Africa/Addis_Ababa}
+      telebirr-mode: ${ARIFPAY_TELEBIRR_MODE:direct}  # direct | two-step
+      payment-methods: ${ARIFPAY_PAYMENT_METHODS:}    # optional comma list; empty = omitted
+      beneficiary-account: ${ARIFPAY_BENEFICIARY_ACCOUNT:}
+      beneficiary-bank: ${ARIFPAY_BENEFICIARY_BANK:}
+      reconcile-interval-ms: ${ARIFPAY_RECONCILE_INTERVAL_MS:120000}
+
+  # Offline licence lease signing (BE-3, CONTRACT §6). Ed25519, base64 PKCS#8; no default.
+  # Unset outside the prod profile = a dev key is generated into ./.dev-license-key.
+  license:
+    signing-private-key: ${LICENSE_SIGNING_PRIVATE_KEY}
+    signing-key-id: ${LICENSE_SIGNING_KEY_ID:}
+    # Optional older public keys still accepted by clients during rotation: "kid1:base64url,kid2:base64url"
+    previous-public-keys: ${LICENSE_PREVIOUS_PUBLIC_KEYS:}
+    dev-key-file: ${LICENSE_DEV_KEY_FILE:./.dev-license-key}
+  
+  zeptomail:
+    api-url: ${ZEPTOMAIL_API_URL:https://api.zeptomail.eu/v1.1/email}
+    api-key: ${ZEPTOMAIL_API_KEY}
+    from-email: ${ZEPTOMAIL_FROM_EMAIL:support@zeydrive.com}
+    from-name: ${ZEPTOMAIL_FROM_NAME:Zey Drive}
+    support-to-email: ${ZEPTOMAIL_SUPPORT_TO_EMAIL:${ZEPTOMAIL_FROM_EMAIL:support@zeydrive.com}}
+    domain: ${ZEPTOMAIL_DOMAIN:zeydrive.com}
+    agent-alias: ${ZEPTOMAIL_AGENT_ALIAS}
+  
+  # Fallbacks only; the live values are in free_usage_configs (seeded by V2: 0 days, 0 questions, 1 mock test)
+  free-usage:
+    default-free-days: 0
+    default-free-questions: 0
+    default-free-mock-tests: 1
+  
+  frontend:
+    url: ${FRONTEND_BASE_URL:http://localhost:3000}
+    password-reset-path: ${PASSWORD_RESET_PATH:/password/reset-password}
+  
+  auth:
+    password-reset-token-expiry-minutes: ${PASSWORD_RESET_TOKEN_EXPIRY_MINUTES:30}
+    google:
+      client-id: ${GOOGLE_CLIENT_ID:}
+    apple:
+      client-id: ${APPLE_CLIENT_ID:}
+  
+  sms:
+    provider: ${SMS_PROVIDER:dummy} # dummy, AFROMESSAGE, or SMS_ETHIOPIA (dummy logs the OTP instead of sending it)
+    expose-otp-in-dev: ${SMS_EXPOSE_OTP_IN_DEV:false}
+    otp-expiry-minutes: ${SMS_OTP_EXPIRY_MINUTES:10}
+    otp-resend-cooldown-seconds: ${SMS_OTP_RESEND_COOLDOWN_SECONDS:60}
+    otp-max-attempts: ${SMS_OTP_MAX_ATTEMPTS:5}
+    otp-rate-limit-per-phone-per-hour: ${SMS_OTP_RATE_LIMIT_PER_PHONE:5}
+    otp-rate-limit-per-ip-per-hour: ${SMS_OTP_RATE_LIMIT_PER_IP:20}
+    otp-message-template: "${SMS_OTP_MESSAGE_TEMPLATE:Your Zey Drive verification code is: {otp}}"
+    afromessage:
+      base-url: ${AFROMESSAGE_BASE_URL:https://api.afromessage.com/api/send}
+      token: ${AFROMESSAGE_TOKEN}
+      sender-id: ${AFROMESSAGE_SENDER_ID:ZeyDrive}
+      identifier-id: ${AFROMESSAGE_IDENTIFIER_ID:}
+    sms-ethiopia:
+      base-url: ${SMS_ETHIOPIA_BASE_URL:https://smsethiopia.et/api/sms/send}
+      api-key: ${SMS_ETHIOPIA_API_KEY}
+  
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173,https://www.zeydrive.com}
+    allowed-methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+    allowed-headers: "*"
+    allow-credentials: true
+    max-age: 3600
+
+# Content media + packs (BE-2). local = files under storage.local.dir served at /media/**; r2 = Cloudflare R2 bucket.
+storage:
+  provider: ${STORAGE_PROVIDER:local}
+  public-base-url: ${STORAGE_PUBLIC_BASE_URL:}
+  local:
+    dir: ${STORAGE_LOCAL_DIR:./storage}
+
+content:
+  min-app-version: ${CONTENT_MIN_APP_VERSION:2.0.0}
+
+verify-et:
+  base-url: ${VERIFY_ET_BASE_URL:https://verify.et}
+  api-key: ${VERIFY_ET_API_KEY}
+  webhook-path: /api/v1/webhooks/billing/verify-et
+  wait-ms: ${VERIFY_ET_WAIT_MS:5000}
+  webhook-signing-secret: ${VERIFY_ET_WEBHOOK_SECRET}
+  require-webhook-signature: ${VERIFY_ET_REQUIRE_WEBHOOK_SIGNATURE:false}
+  stale-after-minutes: ${VERIFY_ET_STALE_AFTER_MINUTES:10}
+  max-age-hours: ${VERIFY_ET_MAX_AGE_HOURS:48}
+  reconciliation-interval-ms: ${VERIFY_ET_RECONCILIATION_INTERVAL_MS:120000}
+  active-poll-initial-delay-ms: ${VERIFY_ET_ACTIVE_POLL_INITIAL_DELAY_MS:5000}
+  active-poll-backoff-multiplier: ${VERIFY_ET_ACTIVE_POLL_BACKOFF_MULTIPLIER:2.0}
+  active-poll-max-duration-minutes: ${VERIFY_ET_ACTIVE_POLL_MAX_DURATION_MINUTES:15}
+  active-poll-max-delay-ms: ${VERIFY_ET_ACTIVE_POLL_MAX_DELAY_MS:300000}
+
+# Logging Configuration
+logging:
+  level:
+    root: INFO
+    com.habeshadrive.theorytest: INFO
+    org.springframework.web: INFO
+    org.springframework.security: INFO
+    org.springframework.transaction: INFO
+    org.springframework.orm.jpa: INFO
+    org.hibernate.SQL: INFO
+    org.hibernate.type.descriptor.sql.BasicBinder: INFO
+    org.hibernate.engine.transaction: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+# SpringDoc OpenAPI Configuration
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+    operations-sorter: method
+    tags-sorter: alpha
+  show-actuator: false
+
+# Actuator Configuration
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+      base-path: /actuator
+  endpoint:
+    health:
+      show-details: when-authorized
+  metrics:
+    export:
+      prometheus:
+        enabled: true

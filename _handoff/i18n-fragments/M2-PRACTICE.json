@@ -1,0 +1,334 @@
+{
+  "am": {
+    "practiceOffline": {
+      "home": {
+        "title": "ልምምድ",
+        "subtitle": "{{category}}",
+        "overall": "አጠቃላይ ሂደት",
+        "answeredOf": "{{answered}} / {{total}} ጥያቄዎች ተመልሰዋል",
+        "accuracy": "ትክክለኛነት",
+        "topics": "ርዕሶች",
+        "modes": "የልምምድ አይነቶች",
+        "continueTitle": "ልምምድዎን ይቀጥሉ",
+        "continueSubtitle": "{{answered}} / {{total}} ተመልሰዋል",
+        "freeBannerTitle": "ሁሉንም ርዕሶች ይክፈቱ",
+        "freeBannerMessage": "ነፃ ርዕሶችን አሁን መለማመድ ይችላሉ። ለሁሉም ጥያቄዎች ፕሪሚየም ያግኙ።",
+        "unlock": "ክፈት",
+        "noTopicsTitle": "ገና ርዕሶች የሉም",
+        "noTopicsMessage": "ለዚህ የመንጃ ፈቃድ ምድብ የልምምድ ጥያቄዎች ገና አልወረዱም። ከበይነመረብ ጋር ሲገናኙ ይሞክሩ።"
+      },
+      "modes": {
+        "topic": "በርዕስ",
+        "mistakes": "ስህተቶቼ",
+        "mistakesHint": "የተሳሳቱትን ጥያቄዎች ይድገሙ",
+        "flagged": "ምልክት የተደረገባቸው",
+        "flaggedHint": "ያስቀመጧቸው ጥያቄዎች",
+        "random": "በዘፈቀደ",
+        "randomHint": "ከሁሉም ርዕሶች የተደባለቁ ጥያቄዎች"
+      },
+      "topic": {
+        "questions": "ጥያቄዎች፦ {{count}}",
+        "subtopics": "ንዑስ ርዕሶች፦ {{count}}",
+        "accuracy": "{{value}}%",
+        "notStarted": "ገና አልተጀመረም",
+        "locked": "ተቆልፏል",
+        "allOf": "ሁሉም፦ {{name}}"
+      },
+      "empty": {
+        "title": "ምንም ጥያቄ የለም",
+        "topic": "በዚህ ርዕስ ውስጥ ለመለማመድ ጥያቄዎች የሉም።",
+        "mistakes": "እስካሁን የተሳሳቱት ጥያቄ የለም። በጣም ጥሩ!",
+        "flagged": "ምልክት ያደረጉበት ጥያቄ የለም። በልምምድ ጊዜ የባንዲራ ምልክቱን ይጫኑ።",
+        "random": "ለመለማመድ ጥያቄዎች አልተገኙም።",
+        "ok": "እሺ"
+      },
+      "errors": {
+        "loadTitle": "መጫን አልተቻለም",
+        "loadMessage": "የልምምድ መረጃን መጫን አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+        "startFailed": "ልምምዱን መጀመር አልተቻለም። እባክዎ እንደገና ይሞክሩ።"
+      },
+      "session": {
+        "counter": "ጥያቄ {{current}} / {{total}}",
+        "answeredCount": "ተመልሰዋል፦ {{count}} / {{total}}",
+        "correct": "ትክክል!",
+        "wrong": "ትክክል አይደለም",
+        "explanation": "ማብራሪያ",
+        "readInBook": "በመጽሐፉ ያንብቡ §{{number}}",
+        "flag": "ጥያቄውን ምልክት አድርግ",
+        "unflag": "ምልክቱን አንሳ",
+        "flagged": "ምልክት ተደርጓል",
+        "trueFalse": "እውነት / ሐሰት",
+        "imageAlt": "የጥያቄው ምስል",
+        "previous": "ያለፈው",
+        "next": "ቀጣይ",
+        "finish": "ጨርስ",
+        "notFound": "ይህ ልምምድ አልተገኘም"
+      },
+      "summary": {
+        "title": "የልምምድ ውጤት",
+        "accuracy": "ትክክለኛነት",
+        "answered": "የተመለሱ",
+        "correct": "ትክክል",
+        "wrong": "የተሳሳቱ",
+        "great": "በጣም ጥሩ ውጤት!",
+        "keepGoing": "መለማመድዎን ይቀጥሉ!",
+        "reviewMistakes": "ስህተቶችን ይከልሱ",
+        "noMistakes": "ምንም ስህተት የለም። ሁሉንም በትክክል መልሰዋል!",
+        "yourAnswer": "የእርስዎ መልስ",
+        "correctAnswer": "ትክክለኛው መልስ",
+        "practiseMistakes": "ስህተቶቼን እንደገና ተለማመድ",
+        "practiseAgain": "እንደገና ተለማመድ",
+        "backToPractice": "ወደ ልምምድ ተመለስ"
+      }
+    }
+  },
+  "en": {
+    "practiceOffline": {
+      "home": {
+        "title": "Practice",
+        "subtitle": "{{category}}",
+        "overall": "Overall progress",
+        "answeredOf": "{{answered}} / {{total}} questions answered",
+        "accuracy": "Accuracy",
+        "topics": "Topics",
+        "modes": "Ways to practise",
+        "continueTitle": "Continue practice",
+        "continueSubtitle": "{{answered}} / {{total}} answered",
+        "freeBannerTitle": "Unlock every topic",
+        "freeBannerMessage": "You can practise the free topics now. Go Premium for the full question bank.",
+        "unlock": "Unlock",
+        "noTopicsTitle": "No topics yet",
+        "noTopicsMessage": "Practice questions for this licence category haven't been downloaded yet. Try again when you're online."
+      },
+      "modes": {
+        "topic": "By topic",
+        "mistakes": "My mistakes",
+        "mistakesHint": "Retry questions you got wrong",
+        "flagged": "Flagged",
+        "flaggedHint": "Questions you saved",
+        "random": "Random",
+        "randomHint": "A mix from every topic"
+      },
+      "topic": {
+        "questions": "Questions: {{count}}",
+        "subtopics": "Subtopics: {{count}}",
+        "accuracy": "{{value}}%",
+        "notStarted": "Not started",
+        "locked": "Locked",
+        "allOf": "All of {{name}}"
+      },
+      "empty": {
+        "title": "Nothing to practise",
+        "topic": "There are no questions to practise in this topic.",
+        "mistakes": "No mistakes so far. Nice work!",
+        "flagged": "You haven't flagged any questions. Tap the flag during practice to save one.",
+        "random": "No questions were found to practise.",
+        "ok": "OK"
+      },
+      "errors": {
+        "loadTitle": "Couldn't load",
+        "loadMessage": "We couldn't load your practice data. Please try again.",
+        "startFailed": "We couldn't start this practice. Please try again."
+      },
+      "session": {
+        "counter": "Question {{current}} / {{total}}",
+        "answeredCount": "Answered: {{count}} / {{total}}",
+        "correct": "Correct!",
+        "wrong": "Not quite",
+        "explanation": "Explanation",
+        "readInBook": "Read in book §{{number}}",
+        "flag": "Flag question",
+        "unflag": "Remove flag",
+        "flagged": "Flagged",
+        "trueFalse": "True / False",
+        "imageAlt": "Question image",
+        "previous": "Previous",
+        "next": "Next",
+        "finish": "Finish",
+        "notFound": "This practice session wasn't found"
+      },
+      "summary": {
+        "title": "Practice results",
+        "accuracy": "Accuracy",
+        "answered": "Answered",
+        "correct": "Correct",
+        "wrong": "Wrong",
+        "great": "Great result!",
+        "keepGoing": "Keep practising!",
+        "reviewMistakes": "Review your mistakes",
+        "noMistakes": "No mistakes. You answered everything correctly!",
+        "yourAnswer": "Your answer",
+        "correctAnswer": "Correct answer",
+        "practiseMistakes": "Practise my mistakes",
+        "practiseAgain": "Practise again",
+        "backToPractice": "Back to practice"
+      }
+    }
+  },
+  "om": {
+    "practiceOffline": {
+      "home": {
+        "title": "Shaakala",
+        "subtitle": "{{category}}",
+        "overall": "Adeemsa waliigalaa",
+        "answeredOf": "Gaaffilee {{answered}} / {{total}} deebi'aniiru",
+        "accuracy": "Sirrummaa",
+        "topics": "Mata dureewwan",
+        "modes": "Akkaataa shaakalaa",
+        "continueTitle": "Shaakala itti fufi",
+        "continueSubtitle": "{{answered}} / {{total}} deebi'aniiru",
+        "freeBannerTitle": "Mata duree hunda bani",
+        "freeBannerMessage": "Amma mata dureewwan bilisaa shaakaluu dandeessa. Gaaffilee hundaaf Premium argadhu.",
+        "unlock": "Bani",
+        "noTopicsTitle": "Ammaaf mata dureen hin jiru",
+        "noTopicsMessage": "Gaaffileen shaakalaa ramaddii hayyama konkolaachisaa kanaaf ammallee hin buufamne. Yeroo interneetiin jiru irra deebi'ii yaali."
+      },
+      "modes": {
+        "topic": "Mata dureen",
+        "mistakes": "Dogoggora koo",
+        "mistakesHint": "Gaaffilee dogoggorte irra deebi'ii yaali",
+        "flagged": "Mallattoo kan qaban",
+        "flaggedHint": "Gaaffilee ati olkaa'atte",
+        "random": "Akkaataa kamiinuu",
+        "randomHint": "Mata duree hunda irraa walmakaa"
+      },
+      "topic": {
+        "questions": "Gaaffilee: {{count}}",
+        "subtopics": "Mata duree xixiqqoo: {{count}}",
+        "accuracy": "{{value}}%",
+        "notStarted": "Hin jalqabamne",
+        "locked": "Cufameera",
+        "allOf": "Hunda: {{name}}"
+      },
+      "empty": {
+        "title": "Wanti shaakalamu hin jiru",
+        "topic": "Mata duree kana keessa gaaffiin shaakalamu hin jiru.",
+        "mistakes": "Hanga ammaatti dogoggorri hin jiru. Baay'ee gaarii!",
+        "flagged": "Gaaffii mallatteessite hin qabdu. Yeroo shaakalaa mallattoo alaabaa tuqi.",
+        "random": "Gaaffiin shaakalamu hin argamne.",
+        "ok": "Tole"
+      },
+      "errors": {
+        "loadTitle": "Fe'uun hin danda'amne",
+        "loadMessage": "Odeeffannoo shaakala keetii fe'uu hin dandeenye. Maaloo irra deebi'ii yaali.",
+        "startFailed": "Shaakala kana jalqabuu hin dandeenye. Maaloo irra deebi'ii yaali."
+      },
+      "session": {
+        "counter": "Gaaffii {{current}} / {{total}}",
+        "answeredCount": "Deebi'an: {{count}} / {{total}}",
+        "correct": "Sirrii!",
+        "wrong": "Sirrii miti",
+        "explanation": "Ibsa",
+        "readInBook": "Kitaaba keessatti dubbisi §{{number}}",
+        "flag": "Gaaffii mallatteessi",
+        "unflag": "Mallattoo kaasi",
+        "flagged": "Mallatteeffameera",
+        "trueFalse": "Dhugaa / Soba",
+        "imageAlt": "Suuraa gaaffii",
+        "previous": "Kan duraa",
+        "next": "Itti aanu",
+        "finish": "Xumuri",
+        "notFound": "Shaakalli kun hin argamne"
+      },
+      "summary": {
+        "title": "Bu'aa shaakalaa",
+        "accuracy": "Sirrummaa",
+        "answered": "Deebi'an",
+        "correct": "Sirrii",
+        "wrong": "Dogoggora",
+        "great": "Bu'aa gaarii!",
+        "keepGoing": "Shaakaluu itti fufi!",
+        "reviewMistakes": "Dogoggora kee irra deebi'ii ilaali",
+        "noMistakes": "Dogoggorri hin jiru. Hunda sirriitti deebifteetta!",
+        "yourAnswer": "Deebii kee",
+        "correctAnswer": "Deebii sirrii",
+        "practiseMistakes": "Dogoggora koo shaakali",
+        "practiseAgain": "Irra deebi'ii shaakali",
+        "backToPractice": "Gara shaakalaatti deebi'i"
+      }
+    }
+  },
+  "ti": {
+    "practiceOffline": {
+      "home": {
+        "title": "ልምምድ",
+        "subtitle": "{{category}}",
+        "overall": "ሓፈሻዊ ምዕባለ",
+        "answeredOf": "{{answered}} / {{total}} ሕቶታት ተመሊሶም",
+        "accuracy": "ልክዕነት",
+        "topics": "ኣርእስትታት",
+        "modes": "ኣገባባት ልምምድ",
+        "continueTitle": "ልምምድካ ቀጽል",
+        "continueSubtitle": "{{answered}} / {{total}} ተመሊሶም",
+        "freeBannerTitle": "ኩሉ ኣርእስትታት ክፈት",
+        "freeBannerMessage": "ሕጂ ናጻ ኣርእስትታት ክትለማመድ ትኽእል ኢኻ። ንኹሉ ሕቶታት ፕሪሚየም ውሰድ።",
+        "unlock": "ክፈት",
+        "noTopicsTitle": "ገና ኣርእስትታት የለዉን",
+        "noTopicsMessage": "ሕቶታት ልምምድ ናይዚ ምድብ መንጃ ፍቓድ ገና ኣይወረዱን። ምስ ኢንተርነት ምስ ተራኸብካ ደጊምካ ፈትን።"
+      },
+      "modes": {
+        "topic": "ብኣርእስቲ",
+        "mistakes": "ጌጋታተይ",
+        "mistakesHint": "ዝተጋገኻዮም ሕቶታት ደጊምካ ፈትን",
+        "flagged": "ምልክት ዝተገብረሎም",
+        "flaggedHint": "ዝዓቀብካዮም ሕቶታት",
+        "random": "ብዘይ ስርዓት",
+        "randomHint": "ካብ ኩሉ ኣርእስትታት ዝተሓዋወሱ"
+      },
+      "topic": {
+        "questions": "ሕቶታት፦ {{count}}",
+        "subtopics": "ንኡሳን ኣርእስትታት፦ {{count}}",
+        "accuracy": "{{value}}%",
+        "notStarted": "ገና ኣይተጀመረን",
+        "locked": "ዝተዓጽወ",
+        "allOf": "ኩሉ፦ {{name}}"
+      },
+      "empty": {
+        "title": "ዝልመድ የለን",
+        "topic": "ኣብዚ ኣርእስቲ ዝልመዱ ሕቶታት የለዉን።",
+        "mistakes": "ክሳብ ሕጂ ጌጋ የብልካን። ጽቡቕ ስራሕ!",
+        "flagged": "ምልክት ዝገበርካሉ ሕቶ የለን። ኣብ ልምምድ ምልክት ባንዴራ ጠውቕ።",
+        "random": "ዝልመዱ ሕቶታት ኣይተረኽቡን።",
+        "ok": "ሕራይ"
+      },
+      "errors": {
+        "loadTitle": "ክጽዓን ኣይከኣለን",
+        "loadMessage": "ሓበሬታ ልምምድካ ክጽዓን ኣይከኣለን። በጃኻ ደጊምካ ፈትን።",
+        "startFailed": "ነዚ ልምምድ ክንጅምሮ ኣይከኣልናን። በጃኻ ደጊምካ ፈትን።"
+      },
+      "session": {
+        "counter": "ሕቶ {{current}} / {{total}}",
+        "answeredCount": "ዝተመለሱ፦ {{count}} / {{total}}",
+        "correct": "ቅኑዕ!",
+        "wrong": "ቅኑዕ ኣይኮነን",
+        "explanation": "መብርሂ",
+        "readInBook": "ኣብ መጽሓፍ ኣንብብ §{{number}}",
+        "flag": "ሕቶ ምልክት ግበር",
+        "unflag": "ምልክት ኣልዕል",
+        "flagged": "ምልክት ተገይሩ",
+        "trueFalse": "ሓቂ / ሓሶት",
+        "imageAlt": "ስእሊ ሕቶ",
+        "previous": "ዝሓለፈ",
+        "next": "ቀጻሊ",
+        "finish": "ወድእ",
+        "notFound": "እዚ ልምምድ ኣይተረኽበን"
+      },
+      "summary": {
+        "title": "ውጽኢት ልምምድ",
+        "accuracy": "ልክዕነት",
+        "answered": "ዝተመለሱ",
+        "correct": "ቅኑዕ",
+        "wrong": "ጌጋ",
+        "great": "ጽቡቕ ውጽኢት!",
+        "keepGoing": "ልምምድካ ቀጽል!",
+        "reviewMistakes": "ጌጋታትካ ከልስ",
+        "noMistakes": "ጌጋ የለን። ኩሉ ብቕንዕና መሊስካ!",
+        "yourAnswer": "መልስኻ",
+        "correctAnswer": "ቅኑዕ መልሲ",
+        "practiseMistakes": "ጌጋታተይ ተለማመድ",
+        "practiseAgain": "ደጊምካ ተለማመድ",
+        "backToPractice": "ናብ ልምምድ ተመለስ"
+      }
+    }
+  }
+}

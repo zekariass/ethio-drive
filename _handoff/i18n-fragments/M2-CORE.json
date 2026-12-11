@@ -1,0 +1,62 @@
+{
+  "am": {
+    "offline": {
+      "gate": {
+        "title": "የመማሪያ ይዘትዎን በማዘጋጀት ላይ",
+        "message": "ይህ አንድ ጊዜ ብቻ ይሆናል። ከዚያ በኋላ ያለ ኢንተርኔት መማር ይችላሉ።",
+        "opening": "በመክፈት ላይ…",
+        "errorTitle": "ይዘቱን መክፈት አልተቻለም",
+        "errorMessage": "እባክዎ እንደገና ይሞክሩ። ችግሩ ከቀጠለ መተግበሪያውን ዘግተው ይክፈቱ።"
+      }
+    },
+    "media": {
+      "unavailable": "ምስሉ አልተገኘም",
+      "tapToZoom": "ለማጉላት ይንኩ"
+    }
+  },
+  "en": {
+    "offline": {
+      "gate": {
+        "title": "Preparing your study library",
+        "message": "This happens only once. After that you can learn without internet.",
+        "opening": "Opening…",
+        "errorTitle": "Couldn't open the content",
+        "errorMessage": "Please try again. If it keeps failing, close and reopen the app."
+      }
+    },
+    "media": {
+      "unavailable": "Image unavailable",
+      "tapToZoom": "Tap to zoom"
+    }
+  },
+  "om": {
+    "offline": {
+      "gate": {
+        "title": "Qabiyyee barnootaa kee qopheessaa jira",
+        "message": "Kun yeroo tokko qofa ta'a. Sana booda interneetii malee barachuu dandeessa.",
+        "opening": "Banaa jira…",
+        "errorTitle": "Qabiyyee banuun hin danda'amne",
+        "errorMessage": "Maaloo irra deebi'ii yaali. Yoo itti fufe, appicha cufii irra deebi'ii bani."
+      }
+    },
+    "media": {
+      "unavailable": "Suurri hin argamne",
+      "tapToZoom": "Guddisuuf tuqi"
+    }
+  },
+  "ti": {
+    "offline": {
+      "gate": {
+        "title": "ናይ ትምህርቲ ትሕዝቶኻ ይዳሎ ኣሎ",
+        "message": "እዚ ሓንሳብ ጥራይ እዩ። ድሕሪኡ ብዘይ ኢንተርነት ክትመሃር ትኽእል ኢኻ።",
+        "opening": "ይኽፈት ኣሎ…",
+        "errorTitle": "ትሕዝቶ ክኽፈት ኣይከኣለን",
+        "errorMessage": "በጃኻ ደጊምካ ፈትን። እንተ ቐጺሉ፡ ኣፕሊኬሽን ዕጸዎ እሞ ደጊምካ ክፈቶ።"
+      }
+    },
+    "media": {
+      "unavailable": "ስእሊ ኣይተረኽበን",
+      "tapToZoom": "ንምግዛፍ ጠውቕ"
+    }
+  }
+}

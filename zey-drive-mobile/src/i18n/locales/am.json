@@ -1,0 +1,1401 @@
+{
+  "common": {
+    "appName": "ዜይ ድራይቭ",
+    "loading": "በመክፈት ላይ ነው...",
+    "error": "ችግር ተፈጥሯል",
+    "retry": "እንደገና ይሞክሩ",
+    "noInternet": "ኢንተኔት የለም",
+    "noInternetMessage": "እባክዎ ኢንተኔት መኖሩን ያረጋግጡና እንደገና ይሞክሩ።",
+    "errorTitle": "ውይ!",
+    "errorMessage": "ችግር ተፈጥሯል። እባክዎ እንደገና ይሞክሩ።",
+    "emptyTitle": "ምንም የለም",
+    "emptyMessage": "አሁን ላይ ምንም መረጃ የለም።",
+    "networkErrorTitle": "ኢንተርኔት ተቋርጧል",
+    "networkErrorMessage": "ሰርቨሩን ማግኘት አልተቻለም። እባክዎ የኢንተርኔት ግንኙነትዎን ያረጋግጡና እንደገና ይሞክሩ።",
+    "genericErrorTitle": "ችግር ተፈጥሯል",
+    "genericErrorMessage": "ያልተጠበቀ ችግር ተከስቷል። እባክዎ ቆየት ብለው እንደገና ይሞክሩ።",
+    "back": "ተመለስ",
+    "close": "ዝጋ",
+    "cancel": "ይቅር",
+    "continue": "ቀጥል",
+    "seeAll": "ሁሉንም ይመልከቱ",
+    "done": "ተጠናቋል",
+    "comingSoon": "በቅርቡ ይመጣል",
+    "version": "ስሪት {{version}}",
+    "free": "ነጻ",
+    "premium": "ፕሪሚየም"
+  },
+  "theme": {
+    "light": "ብርሃናማ",
+    "dark": "ጨለማ",
+    "system": "የሲስተሙን"
+  },
+  "tabs": {
+    "home": "መነሻ",
+    "profile": "መገለጫ",
+    "learn": "ትምህርት",
+    "practice": "ልምምድ",
+    "mock": "ሞዴል ፈተና"
+  },
+  "splash": {
+    "tagline": "ይማሩ። ይለማመዱ። ያልፉ።"
+  },
+  "jurisdiction": {
+    "empty": "ዜይ ድራይቭ አሁን አይገኝም። እባክዎ ቆይተው እንደገና ይሞክሩ።",
+    "fetchError": "መጫን አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "unavailableTitle": "አገልግሎቱ አይገኝም"
+  },
+  "home": {
+    "flaggedQuestions": "ምልክት የተደረገባቸው ጥያቄዎች",
+    "guestGreeting": "ተማሪ",
+    "startPractice": "ልምምድ ይጀምሩ",
+    "categoriesError": "ደረጃዎችን መጫን አልተቻለም",
+    "categoriesEmpty": "ምንም ደረጃ አልተገኘም",
+    "verifyPayment": "ክፍያ ያረጋግጡ",
+    "greetingMorning": "እንደምን አደሩ",
+    "greetingAfternoon": "እንደምን ዋሉ",
+    "greetingEvening": "እንደምን አመሹ",
+    "subtitle": "ለመንጃ ፈቃድ የጽሑፍ ፈተናዎ እንዘጋጅ።",
+    "readinessTitle": "ለፈተና ያለዎት ዝግጁነት",
+    "readinessHint": "በልምምድና በሞዴል ፈተና ውጤቶችዎ ላይ የተመሠረተ።",
+    "readinessEmpty": "ምን ያህል ዝግጁ እንደሆኑ ለማየት ጥቂት ጥያቄዎችን ይመልሱ።",
+    "readinessLabel": "ዝግጁ",
+    "continueTitle": "ካቆሙበት ይቀጥሉ",
+    "continueMock": "ያልተጠናቀቀ ሞዴል ፈተና",
+    "continueMockMeta": "ከ{{total}} ጥያቄዎች {{answered}} ተመልሰዋል",
+    "continuePractice": "ልምምድ፦ {{name}}",
+    "continuePracticeMeta": "ጥያቄ {{current}} ከ{{total}}",
+    "continueReading": "በመማሪያ መጽሐፉ ይጀምሩ",
+    "continueReadingMeta": "ነጻ ምዕራፎችን ያለክፍያ ያንብቡ",
+    "resume": "ቀጥል",
+    "quickActions": "ፈጣን ጅማሮ",
+    "actionRead": "መጽሐፉን ያንብቡ",
+    "actionPractice": "ጥያቄዎችን ይለማመዱ",
+    "actionMock": "ሞዴል ፈተና ይውሰዱ",
+    "actionSigns": "የትራፊክ ምልክቶች",
+    "dailyGoal": "የዕለቱ ግብ",
+    "dailyGoalValue": "{{done}} / {{goal}} ጥያቄዎች",
+    "streak": "ተከታታይ ቀናት",
+    "streakValue": "{{count}} ቀን",
+    "statsPending": "ሲለማመዱ እድገትዎ እዚህ ይታያል።",
+    "licenceCategory": "የመንጃ ፈቃድ ደረጃ",
+    "licenceCategorySheetTitle": "የመንጃ ፈቃድ ደረጃዎን ይምረጡ",
+    "licenceCategorySheetSubtitle": "ጥያቄዎችና ሞዴል ፈተናዎች በዚህ ደረጃ መሠረት ይቀርባሉ።",
+    "upgradeTitle": "ሙሉውን ትምህርት ይክፈቱ",
+    "upgradeMessage": "ሁሉም ምዕራፎች፣ ሁሉም ጥያቄዎችና ያልተገደቡ ሞዴል ፈተናዎች። ያለ ኢንተርኔትም ይሠራል።",
+    "upgradeCta": "ዕቅዶችን ይመልከቱ",
+    "premiumActive": "ፕሪሚየም ንቁ ነው",
+    "more": "ተጨማሪ",
+    "flaggedDesc": "ምልክት ያደረጉባቸውን ጥያቄዎች ይከልሱ",
+    "verifyPaymentDesc": "በባንክ ወይም በቴሌብር ዝውውር ከፍለዋል? እዚህ ያረጋግጡ።"
+  },
+  "readingMaterial": {
+    "title": "የንባብ ይዘት",
+    "intro": "የኢትዮጵያ የመንገድ ትራፊክ ቲዎሪን ክፍል በክፍል ያንብቡ። የግል ዕድገትዎን ይከታተሉ እና ከይዘት ምናሌ ወደ ማንኛውም ምዕራፍ ይዝለቁ።",
+    "startReading": "ንባብ ይጀምሩ",
+    "sectionsCount": "{{count}} ክፍሎች",
+    "readingTime": "ወደ {{minutes}} ደቂቃ ንባብ",
+    "empty": "አሁን የንባብ ይዘት የለም።",
+    "bookNotFound": "ይህ የንባብ ይዘት አልተገኘም።",
+    "comingSoon": "በቅርቡ ይመጣል",
+    "contentComingSoon": "የዚህ ክፍል ይዘት በዝግጁነት ላይ ነው፤ በቅርቡ ይገኛል።",
+    "backToList": "ቤተ-መጻሕፍት",
+    "contents": "ይዘት",
+    "section": "ክፍል",
+    "sectionOf": "ክፍል {{current}} ከ{{total}}",
+    "previous": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "imagePending": "ምስሉ በቅርቡ ይጨመራል",
+    "smallerText": "ፊደሉን አሳንስ",
+    "largerText": "ፊደሉን አሳድግ",
+    "bookmark": "ዕልባት",
+    "finish": "ጨርስ"
+  },
+  "guest": {
+    "preparingApp": "መተግበሪያዎን በማዘጋጀት ላይ...",
+    "sessionFailed": "የእንግዳ አካውንት መፍጠር አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "sessionFailedTitle": "ስህተት ተፈጥሯል",
+    "noLanguagesAvailable": "ለዚህ ክልል ቋንቋዎች አልተገኘም።",
+    "networkError": "የኔትዎክ ችግር አለ። እባክዎ ኢንተርኔት መኖሩን ያረጋግጡ።"
+  },
+  "session": {
+    "restoring": "ወደነበረበት በመመለስ ላይ ነው...",
+    "creatingGuest": "እንግዳ አካውንት በመፍጠር ላይ ነው...",
+    "expiredTitle": "ዙሩ ጊዜው አልፎበታል",
+    "recoveryTitle": "ዙሩን ወደነበረበት መመለስ አልተሳካም",
+    "recoveryMessage": "ዙሩን ወደነበረበት መመለስ አልቻልንም። እባክዎ እንደገና ይሞክሩ።",
+    "signInAgain": "ዙሩ አልፎበታል። እባክዎ እንደገና ይግቡ።",
+    "signedOutTitle": "እንኳን ደህና ተመለሱ",
+    "signedOutSubtitle": "ባቆሙበት ለመቀጠል ይግቡ።",
+    "networkError": "የኢንተርኔት ስህተት። እባክዎ ኢንተርኔት መኖሩን ያረጋግጡ።",
+    "retry": "እንደገና ይሞክሩ"
+  },
+  "auth": {
+    "signIn": {
+      "title": "ወደ አካውንትዎ ይግቡ",
+      "subtitle": "እንኳን ደህና ተመለሱ! ወደ አካውንትዎ ይግቡ።",
+      "signInButton": "ይግቡ",
+      "signingIn": "በመግባት ላይ ነዎት...",
+      "forgotPassword": "የይለፍ ቃል ረሱ?",
+      "orContinueWith": "ወይም",
+      "noAccount": "አካውንት የለዎትም?",
+      "signUpLink": "እንደ አዲስ ይመዝገቡ",
+      "createNewAccount": "አዲስ አካውንት ይፍጠሩ",
+      "signUpWith": "ይመዝገቡ",
+      "continueAsGuest": "እንደ እንግዳ ይቀጥሉ",
+      "backToHome": "ወደ ዋና ገጽ ይመለሱ"
+    },
+    "signUp": {
+      "title": "አዲስ አካውንት ይፍጠሩ",
+      "subtitle": "የአፈጻጸም ታሪክዎን ለማስቀመጥ እና ሁሉንም ጥቅሞች ለማግኘት ይመዝገቡ።",
+      "createWithEmail": "በኢሜል ይፍጠሩ",
+      "signUpButton": "አካውንት ይፍጠሩ",
+      "creatingAccount": "አካውንት በመፍጠር ላይ ነው...",
+      "hasAccount": "አካውንት አለዎት?",
+      "signInLink": "ይግቡ"
+    },
+    "upgrade": {
+      "title": "አካውንትዎን ያሻሽሉ",
+      "heading": "አካውንትዎን ይክፈቱ",
+      "description": "የአፈጻጸም ታሪክዎን ለማስቀመጥ፣ እንዲሁም በሌሎች መሳሪያዎች ላይ ለማስተሳሰር ሙሉ መለያ ይፍጠሩ።",
+      "cardTitle": "አካውንትዎን ያሻሽሉ",
+      "cardSubtitle": "በሌሎች ስልኮች ላይ ይጠቀሙ",
+      "upgradeButton": "አሁን ያሻሽሉ",
+      "withEmail": "በኢሜይል ይቀጥሉ",
+      "hasAccount": "አስቀድመው አካውንት አለዎት?",
+      "signInLink": "ይግቡ",
+      "maybeLater": "ምናልባት ሌላ ጊዜ",
+      "emailTitle": "የኢሜይል ማሻሻያ",
+      "emailHeading": "አካውንትዎን ያጠናቅቁ",
+      "emailDescription": "አካውንትዎን ደህንነቱ የተጠበቀ ለማድረግ ኢሜይልዎን እና የይለፍ ቃልዎን ያስገቡ።",
+      "createAccountButton": "አካውንት ይፍጠሩ",
+      "upgrading": "በማሻሻል ላይ ነው...",
+      "benefit_syncData": "በሁሉም ስልኮች ወይም ታብሌቶች ላይ የትምህርት ጉዞዎን ያስተሳስሩ",
+      "benefit_accessAll": "ሁሉንም ጥቅሞች ያግኙ",
+      "benefit_customProfile": "ፕሮፋይልዎን እና ምርጫዎችዎን ያስተካክሉ"
+    },
+    "forgotPassword": {
+      "title": "የይለፍ ቃልዎን ይቀይሩ",
+      "heading": "የይለፍ ቃል ረሱ?",
+      "description": "ኢሜይልዎን ያስገቡ እና የይለፍ ቃልዎን የሚቀይሩበትን ሊንክ በ ኢሜይል እንልክልዎታለን።",
+      "sendLink": "የይለፍ ቃል መቀየሪያ ሊንክ ላክ",
+      "sending": "በመላክ ላይ ነው...",
+      "successTitle": "ኢሜይል ተልኳል",
+      "successMessage": "ይህ ኢሜይል አካውንት ካለዎት፣ የይለፍ ቃል መቀየሪያ ሊንክ ተልኳል።",
+      "backToSignIn": "ወደ አካውንት መግቢያ ይመለሱ",
+      "error": "የይለፍ ቃል መቀየሪያ ሊንክ መላክ አልተሳካም። እባክዎ እንደገና ይሞክሩ።"
+    },
+    "fields": {
+      "email": "ኢሜይል",
+      "emailPlaceholder": "ኢሜይልዎን ያስገቡ",
+      "password": "የይለፍ ቃል",
+      "passwordPlaceholder": "የይለፍ ቃልዎን ያስገቡ",
+      "confirmPassword": "የይለፍ ቃልዎን ያረጋግጡ",
+      "confirmPasswordPlaceholder": "የይለፍ ቃልዎን ያረጋግጡ",
+      "fullName": "ሙሉ ስም",
+      "fullNamePlaceholder": "ሙሉ ስምዎን ያስገቡ",
+      "showPassword": "የይለፍ ቃሉን አሳይ",
+      "hidePassword": "የይለፍ ቃሉን ደብቅ",
+      "passwordHint": "ቢያንስ 8 ቁምፊዎች፤ ትልቅና ትንሽ የእንግሊዝኛ ፊደል፣ ቁጥር እና ምልክት (@$!%*?&) ያካትቱ።"
+    },
+    "validation": {
+      "emailRequired": "ኢሜይል ያስፈልጋል",
+      "emailInvalid": "እባክዎ ትክክለኛ የኢሜይል አድራሻ ያስገቡ",
+      "passwordRequired": "የይለፍ ቃል ያስፈልጋል",
+      "passwordTooShort": "የይለፍ ቃል ቢያንስ 8 ፊደላት/ቁጥሮች ማካተት አለበት",
+      "passwordMissingUpper": "የይለፍ ቃል ካፒታል (A-Z) ፊደል ማካተት አለበት",
+      "passwordMissingLower": "የይለፍ ቃል ስሞል (a-z) ፊደል ማካተት አለበት",
+      "passwordMissingDigit": "የይለፍ ቃል ቁጥር ማካተት አለበት",
+      "passwordMissingSpecial": "የይለፍ ቃል ልዩ ምልክት (@$!%*?&) ማካተት አለበት",
+      "passwordMismatch": "የይለፍ ቃሎች አልተመሳሰሉም",
+      "passwordTooLong": "የይለፍ ቃል ከ128 ቁምፊዎች መብለጥ የለበትም"
+    },
+    "errors": {
+      "loginFailed": "የተሳሳተ ኢሜይል ወይም የይለፍ ቃል አስገብተዋል። እባክዎ እንደገና ይሞክሩ።",
+      "registrationFailed": "ምዝገባው አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+      "upgradeFailed": "አካውንትዎን ማሻሻል አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+      "missingJurisdiction": "ክልል አልተመረጠም። እባክዎ ተመልሰው የሚፈልጉትን ክልል ይምረጡ።",
+      "googleNotConfigured": "በGoogle መግባት ገና አልተጀመረም።",
+      "googleFailed": "በGoogle መግባት አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+      "appleNotAvailable": "በዚህ መጠቀሚያ ላይ Apple መግባት አልተቻለም።",
+      "appleFailed": "በApple መግባት አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+      "providerConflict": "በዚህ ኢሜይል ሌላ አስቀድሞ የተፈጠረ አካውንት አለ። እባክዎ በነበረው አካውንት ይግቡ።"
+    },
+    "social": {
+      "google": "በGoogle ይቀጥሉ",
+      "apple": "በApple ይቀጥሉ"
+    },
+    "legal": {
+      "prefix": "አካውንት በመፍጠር፣ የእኛን",
+      "terms": "ውሎች እና ሁኔታዎች",
+      "and": "እና",
+      "acknowledge": "ማንበብዎን ያረጋግጣሉ",
+      "privacy": "የግላዊነት ፖሊሲ"
+    },
+    "phoneOtp": {
+      "continueWithPhone": "በስልክ ይቀጥሉ",
+      "useEmailInstead": "በምትኩ ኢሜይል ይጠቀሙ",
+      "signInWithEmail": "በኢሜይል ይግቡ",
+      "phoneScreen": {
+        "headerTitle": "በስልክ መግቢያ",
+        "title": "የስልክ ቁጥርዎን ያስገቡ",
+        "subtitle": "የማረጋገጫ ኮድ በ SMS እንልክልዎታለን።",
+        "label": "የስልክ ቁጥር",
+        "placeholder": "0912345678",
+        "hint": "የኢትዮጵያ ቁጥሮች: 09..., 07..., 251..., +251...",
+        "sendOtpButton": "ኮድ ላክ",
+        "hintLocal": "የሞባይል ቁጥር በ9 ወይም በ7 ይጀምራል። መጀመሪያ ላይ 0 ቢያስገቡም ችግር የለውም።"
+      },
+      "otpScreen": {
+        "headerTitle": "ኮድ ያረጋግጡ",
+        "title": "የማረጋገጫ ኮድ ያስገቡ",
+        "subtitle": "ወደ {{phone}} የተላከ 6-አሃዝ ኮድ ያስገቡ",
+        "verifyButton": "ያረጋግጡ",
+        "resendButton": "ኮድ እንደገና ላክ",
+        "resendIn": "በ{{seconds}}ሰ እንደገና ይላክ",
+        "changeNumber": "የስልክ ቁጥር ይቀይሩ",
+        "mustResend": "ብዙ ሙከራዎች። እባክዎ አዲስ ኮድ ይጠይቁ።",
+        "digitLabel": "አሃዝ {{index}} ከ{{total}}"
+      },
+      "validation": {
+        "phoneRequired": "የስልክ ቁጥር ያስፈልጋል",
+        "phoneInvalid": "እባክዎ ትክክለኛ የኢትዮጵያ ስልክ ቁጥር ያስገቡ (09..., 07..., +2519..., +2517...)",
+        "otpRequired": "እባክዎ 6-አሃዝ ኮድ ያስገቡ",
+        "otpInvalid": "ኮዱ 6 አሃዞች መሆን አለበት"
+      },
+      "errors": {
+        "requestFailed": "ኮድ መላክ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+        "verifyFailed": "ማረጋገጥ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+        "invalidOtp": "የተሳሳተ ወይም ጊዜው ያለፈበት ኮድ። እባክዎ እንደገና ይሞክሩ።",
+        "validationError": "የተሳሳተ ግብዓት። እባክዎ መረጃዎን ያረጋግጡ።",
+        "rateLimited": "ብዙ ጥያቄዎች። እባክዎ ይጠብቁ እና እንደገና ይሞክሩ።",
+        "tooManyAttempts": "ብዙ ሙከራዎች። እባክዎ አዲስ ኮድ ይጠይቁ።",
+        "networkError": "የኔትዎርክ ችግር። እባክዎ ግንኙነትዎን ያረጋግጡ።"
+      }
+    },
+    "common": {
+      "or": "ወይም"
+    }
+  },
+  "categories": {
+    "title": "የልምምድ ጥያቄ ምድቦች",
+    "locked": "ተቆልፏል",
+    "completed": "ጨርሰዋል",
+    "subcategories": "ንዑስ ምድቦች",
+    "progressBar": "አፈጻጸም",
+    "accuracyBar": "ትክክለኛ በመቶኛ",
+    "overallProgress": "አጠቃላይ አፈጻጸም",
+    "completedCount": "ከ {{total}} ምድቦች ውስጥ {{completed}} ጨርሰዋል",
+    "remainingCount": "{{count}} ይቀራሉ",
+    "fetchError": "ምድቦችን መክፈት አልተቻለም።",
+    "emptyTitle": "ምድቦች አልተገኙም",
+    "emptyMessage": "ለዚህ የመንጃ ፈቃድ ዓይነት ምድቦች አልተገኙም።",
+    "sessionError": "የክለሳ ዙር መጀመር አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "startingSession": "የክለሳ ዙር በመጀመር ላይ ነው...",
+    "missingJurisdictionTitle": "ክልል አልተገኘም።",
+    "missingJurisdictionMessage": "ምድቦችን ለማየት እባክዎ ክልል ይምረጡ።",
+    "missingLicenceCategoryTitle": "የመንጃ ፈቃድ ምድብ አልተገኘም።",
+    "missingLicenceCategoryMessage": "የመንጃ ፈቃድ ምድብ አልተመረጠም። እባክዎ ተመልሰው ይምረጡ።",
+    "upgradeTitle": "ሙሉ ጥቅም ያግኙ",
+    "upgradeMessage": "ሁሉንም ምድቦች ለማግኘት እና ሁሉንም ጥያቄዎች ለመመልከት ይመዝገቡ።",
+    "upgradeCta": "እቅዶችን ይመልከቱ",
+    "maybeLater": "ምናልባት ሌላ ጊዜ",
+    "tapToViewSubcategories": "ንዑስ ምድቦችን ለመመልከት ይንኩ",
+    "tapToUpgrade": "የማሻሻያ አማራጮችን ለመመልከት ይንኩ",
+    "tapToStartRevision": "ክለሳ ለመጀመር ይንኩ",
+    "viewHistory": "የልምምድ ታሪክዎን ይመልከቱ",
+    "questionCount": "{{total}} ጥያቄዎች",
+    "answeredOf": "ከ{{total}} ጥያቄዎች {{done}} ተመልሰዋል",
+    "accuracyValue": "ትክክለኛነት {{value}}%"
+  },
+  "question": {
+    "previous": "ቀዳሚ",
+    "prev": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "finish": "ጨርስ",
+    "restart": "እንደገና ጀምር",
+    "explanation": "ማብራሪያ",
+    "tips": "ጠቃሚ ቲፖች",
+    "tipNumber": "ቲፕ {{number}}",
+    "flag": "ምልክት አድርግ",
+    "flagged": "ምልክት የተደረገበት",
+    "noQuestions": "ለዚህ ምድብ ጥያቄዎች አልተገኙም።",
+    "failedToSubmit": "መልሱን መላክ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "failedToComplete": "ዙሩን ማጠናቀቅ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "failedToRestart": "ዙሩን እንደገና መጀመር አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "counter": "ጥያቄ {{current}} / {{total}}",
+    "restartTitle": "ይህን ልምምድ እንደገና ይጀምሩ?",
+    "restartMessage": "በዚህ ዙር የሰጧቸው መልሶች ይሰረዛሉ፤ ከመጀመሪያው ጥያቄ እንደገና ይጀምራሉ።",
+    "readInBook": "በመጽሐፉ ውስጥ ያንብቡ §{{section}}",
+    "zoomImage": "ምስሉን ለማስፋት ይንኩ"
+  },
+  "history": {
+    "title": "የልምምድ ታሪክ",
+    "sessionHistory": "የልምምድ ዙሮች ታሪክ",
+    "startAgain": "እንደገና ይጀምሩ",
+    "latest": "የቅርብ ጊዜ",
+    "attempt": "ሙከራ",
+    "correct": "ትክክል",
+    "incorrect": "ስህተት",
+    "total": "አጠቃላይ",
+    "loadMore": "ተጨማሪ ክፈት",
+    "noCompletedSessions": "የተጠናቀቁ ዙሮች አልተገኙም",
+    "noCompletedSessionsMessage": "ውጤቶችዎን እዚህ ለማየት የክለሳ ዙር ያጠናቅቁ።",
+    "failedToStart": "ዙሩን መጀመር አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "accuracy": "ትክክለኛ ከመቶ",
+    "noData": "ምንም መረጃ የለም",
+    "previous": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "failedToLoad": "የዙር መረጃ መክፈት አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "needsWork": "ስራ ይፈልጋል",
+    "fair": "መካከለኛ",
+    "good": "ጥሩ",
+    "excellent": "በጣም ጥሩ",
+    "backToCategories": "ተመለስ",
+    "questionsTitle": "ጥያቄዎች",
+    "questionNumber": "ጥያቄ {{number}}"
+  },
+  "mockTest": {
+    "start": {
+      "badge": "የልምምድ ፈተና",
+      "title": "የሙከራ ፈተና",
+      "subtitle": "ከእውነተኛ የፈተና ጋር ተመሳሳይ በሆኑ ሁኔታዎች እውቀትዎን ይፈትሹ። ከመጀመርዎ በፊት በቂ ጊዜ እንዳለዎት ያረጋግጡ።",
+      "loading": "ፈተና በመክፈት ላይ ነው...",
+      "unavailable": "የሙከራ ፈተና ለአሁኑ ክልልዎ እና የመንጃ ፈቃድ ምድብዎ አልተገኘም።",
+      "startButton": "የሙከራ ፈተና ይጀምሩ",
+      "historyButton": "የፈተና ታሪክዎን ይመልከቱ",
+      "totalQuestions": "ጠቅላላ ጥያቄዎች",
+      "duration": "የሚወስደው ጊዜ",
+      "passMark": "የማለፊያ ነጥብ",
+      "passPercentage": "ማለፊያ በመቶኛ",
+      "instructionsTitle": "ከመጀመርዎ በፊት",
+      "instruction1": "ሰዓቱ ከማለቁ በፊት ሁሉንም ጥያቄዎች ይመልሱ።",
+      "instruction2": "ፈተናውን ለማጠናቀቅ {{minutes}} ደቂቃዎች አሉዎት።",
+      "instruction3": "ለማለፍ {{passMark}} ትክክለኛ መልሶች ({{passPercentage}}%) ያስፈልግዎታል።",
+      "instruction4": "በጥያቄዎች መካከል በነፃነት መንቀሳቀስ ይችላሉ።",
+      "instruction5": "ሰዓቱ ሲያልቅ ፈተናዎ በራሱ ይላካል።",
+      "categoryWarning": "እባክዎ በመጀመሪያ የመንጃ ፈቃድ ምድብ ይምረጡ።",
+      "subscriptionRequired": "የሙከራ ፈተናዎችን ለማግኘት የክፍያ ምዝገባ ያስፈልጋል።",
+      "upgradeNow": "አሁን አሻሽል",
+      "freeTestsExhausted": "ሁሉንም ነጻ የሙከራ ፈተናዎች ተጠቅመዋል። ልምምድዎን ለመቀጠል ይመዝገቡ።",
+      "minutes": "ደቂቃዎች",
+      "freeTestsLeft": "የቀሩ ነጻ ፈተናዎች፦ {{count}}",
+      "chooseCategory": "የመንጃ ፈቃድ ምድብ ይምረጡ",
+      "resumeTitle": "ያልተጠናቀቀ ፈተና አለ",
+      "resumeMessage": "ከ{{total}} ውስጥ {{answered}} ተመልሷል · {{time}} ቀርቷል",
+      "resumeButton": "ፈተናውን ይቀጥሉ"
+    },
+    "screen": {
+      "title": "የሙከራ ፈተና",
+      "question": "ጥያቄ {{number}}",
+      "submit": "ይላኩት",
+      "submitTest": "ፈተናውን ይላኩት",
+      "submitCount": "ፈተናውን ይላኩት ({{answered}}/{{total}})",
+      "next": "ቀጣይ",
+      "previous": "ቀዳሚ",
+      "timeUp": "ሰዓቱ አልቋል!",
+      "timeUpMessage": "መልሶችዎን አሁን በመላክ ላይ ነው...",
+      "submitConfirmTitle": "ለመላክ ዝግጁ ነዎት?",
+      "submitConfirmMessage": "ከ {{total}} ጥያቄዎች ውስጥ {{answered}} መልሰዋል።",
+      "answered": "ተመልሷል",
+      "remaining": "ይቀራል",
+      "unansweredWarning": "{{count}} ጥያቄዎች አልተመልሱም።",
+      "continueTest": "ፈተናውን ይቀጥሉ",
+      "submitNow": "ፈተናውን አሁን ይላኩ",
+      "invalidParams": "የተሳሳቱ የፈተና መለኪያዎች።",
+      "loadError": "የፈተና ጥያቄዎችን መክፈት አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+      "submitError": "ፈተናውን መላክ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+      "submitting": "በመላክ ላይ ነው...",
+      "submittingMessage": "መልሶችዎን እያዘጋጀን ነው። እባክዎ ይጠብቁ።",
+      "testExpired": "ፈተናዎ ጊዜው አልፎበታል።",
+      "questionOfTotal": "ጥያቄ {{number}} / {{total}}",
+      "questions": "ጥያቄዎች",
+      "navigatorSubtitle": "ከ{{total}} ውስጥ {{answered}} ተመልሷል",
+      "legendAnswered": "የተመለሰ",
+      "legendCurrent": "አሁን ያለው",
+      "legendUnanswered": "ያልተመለሰ",
+      "reviewSubmit": "ገምግመው ይላኩ",
+      "leaveTitle": "ፈተናውን ትተው ይወጣሉ?",
+      "leaveMessage": "መልሶችዎ ተቀምጠዋል፤ ሰዓቱ ግን መቁጠሩን ይቀጥላል። ከ«የሙከራ ፈተና» ገጽ መቀጠል ይችላሉ።",
+      "leave": "ለአሁን ይውጡ",
+      "timeLeft": "የቀረው ጊዜ"
+    },
+    "result": {
+      "title": "የፈተና ውጤቶች",
+      "passed": "አልፈዋል!",
+      "failed": "አላለፉም",
+      "scoreLabel": "{{correct}} / {{total}} ጥያቄዎችን በትክክል መልሰዋል።",
+      "score": "ውጤት",
+      "accuracy": "ትክክለኛ ከመቶ",
+      "timeTaken": "የወሰደው ጊዜ",
+      "passMark": "የማለፊያ ነጥብ",
+      "categoryBreakdown": "አፈጻጸም በምድብ",
+      "questionReview": "የጥያቄ ግምገማ",
+      "showAll": "ሁሉንም አሳይ",
+      "incorrectOnly": "የተሳሳቱትን ብቻ",
+      "allCorrect": "ሁሉም ጥያቄዎች በትክክል ተመልሰዋል!",
+      "questionOf": "ጥያቄ {{current}} ከ {{total}}",
+      "yourAnswer": "የእርስዎ መልስ",
+      "correctAnswer": "ትክክለኛው መልስ",
+      "explanation": "ማብራሪያ",
+      "takeAnotherTest": "ሌላ ፈተና ይውሰዱ",
+      "backToDashboard": "ወደ ዋና ገጽ ይመለሱ",
+      "backToHistory": "ወደ ታሪክ ገጽ ይመለሱ",
+      "back": "ይመለሱ",
+      "loadError": "የፈተና ውጤቶችን መክፈት አልተቻለም።",
+      "noResults": "ውጤቶች አልተገኙም።",
+      "notAnswered": "አልተመለሰም"
+    },
+    "history": {
+      "title": "የፈተና ታሪክ",
+      "subtitle": "የቀደሙ የሙከራ ፈተና ሙከራዎችዎን ይመልከቱ",
+      "newTest": "አዲስ ፈተና",
+      "noHistory": "እስካሁን ምንም ፈተና አልተሰራም",
+      "noHistoryMessage": "ውጤቶችዎን እዚህ ለማየት የሙከራ ፈተና ይስሩ።",
+      "takeFirstTest": "የመጀመሪያ ፈተናዎን ይስሩ",
+      "details": "ዝርዝሮች",
+      "passed": "አልፈዋል",
+      "failed": "አላለፉም",
+      "score": "ውጤት",
+      "accuracy": "ትክክለኛ ከመቶ",
+      "time": "ጊዜ",
+      "prev": "ቀዳሚ",
+      "next": "ቀጣይ",
+      "loadError": "የፈተና ታሪክን መክፈት አልተቻለም።",
+      "back": "ይመለሱ",
+      "correctCount": "{{score}} / {{total}} ትክክል"
+    },
+    "common": {
+      "correct": "ትክክል",
+      "incorrect": "ስህተት",
+      "retry": "እንደገና ይምክሩ",
+      "loading": "በመክፈት ላይ ነው...",
+      "error": "ችግር ተፈጥሯል",
+      "min": "ደቂቃ"
+    }
+  },
+  "settings": {
+    "title": "ማስተካከያዎች",
+    "subtitle": "ምርጫዎችዎን ያስተካክሉ",
+    "appearance": {
+      "title": "ገጽታ",
+      "system": "የሲስተሙን",
+      "light": "ብርሃናማ",
+      "dark": "ጨለማ"
+    },
+    "notifications": {
+      "title": "ማሳወቂያዎች",
+      "description": "ማሳወቂያዎችን እንዴት እንደሚቀበሉ ይቆጣጠሩ",
+      "push": "የ Push ማሳወቂያዎች",
+      "reminders": "ማስታወሻዎች",
+      "marketing": "ማርኬቲንግ"
+    }
+  },
+  "trafficSigns": {
+    "categories": {
+      "title": "የትራፊክ ምልክቶች",
+      "subtitle": "ምልክቶችን እና ትርጉማቸውን ይማሩ",
+      "loading": "ምድቦችን በመክፈት ላይ ነው…",
+      "emptyTitle": "አሁን ምልክቶች አልተገኙም",
+      "emptyDescription": "የትራፊክ ምልክቶች ከተጨመሩ በኋላ እዚህ ይታያሉ።",
+      "failedToLoad": "ምድቦችን መክፈት አልተቻለም",
+      "retry": "እንደገና ይምክሩ",
+      "viewAll": "ሁሉንም ምልክቶች ይመልከቱ"
+    },
+    "detail": {
+      "loading": "ምልክቶችን በክፈት ላይ ነው…",
+      "failedToLoad": "ምልክቶችን መክፈት አልተቻለም።",
+      "noSignsTitle": "ምልክቶች አልተገኙም",
+      "noSignsDescription": "አሁን በዚህ ምድብ ውስጥ ምልክቶች አልተገኙም።",
+      "backToCategories": "ምድቦች",
+      "cardMode": "ካርድ",
+      "immersiveMode": "አስማጭ",
+      "explanation": "ማብራሪያ",
+      "additional": "ተጨማሪ",
+      "realLife": "እውነተኛ ህይወት",
+      "previous": "ቀዳሚ",
+      "next": "ቀጣይ",
+      "loadingMore": "በመክፈት ላይ…",
+      "video": "ቪዲዮ",
+      "enlarge": "አሳድግ",
+      "close": "ዝጋ",
+      "signLabel": "ምልክት #{{number}}",
+      "signNumber": "ምልክት {{number}}"
+    }
+  },
+  "flagged": {
+    "title": "ምልክት የተደረገባቸው ጥያቄዎች",
+    "subtitle": "በክለሳ ልምምድ ወቅት ምልክት ያደረጉባቸውን ጥያቄዎች ይገምግሙ",
+    "emptyTitle": "ምልክት የተደረገበት ጥያቄ የለም",
+    "emptyDescription": "እስካሁን ጥያቄዎች ላይ ምልክት አላደረጉም። ቆይተው ለመገምገም በልምምድ ወቅት ጥያቄዎችን ምልክት ያድርጉ።",
+    "previous": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "page": "ገጽ",
+    "pageLabel": "ገጽ {{page}}",
+    "explanation": "ማብራሪያ",
+    "hideExplanation": "ማብራሪያውን ደብቅ",
+    "tips": "ጠቃሚ ቲፖች",
+    "hideTips": "ቲፖችን ደብቅ",
+    "unflag": "ምልክቱን አስወግድ",
+    "removing": "በማስወገድ ላይ ነው...",
+    "close": "ዝጋ",
+    "loadingTips": "ቲፖችን በመክፈት ላይ ነው...",
+    "loadingExplanation": "ማብራሪያ በመክፈት ላይ ነው...",
+    "noTips": "ለዚህ ጥያቄ ምንም ቲፖች የሉም።",
+    "failedToLoad": "ምልክት የተደረገባቸውን ጥያቄዎች መክፈት አልተቻለም።",
+    "failedToUnflag": "ምልክትን ማስወገድ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "correct": "ትክክል",
+    "incorrect": "ስህተት",
+    "unknown": "አልተሞከረም",
+    "selectAnswer": "መልስ ይምረጡ",
+    "tipNumber": "ቲፕ {{number}}",
+    "assets": "Assets",
+    "back": "ይመለሱ",
+    "questionNumber": "ጥያቄ {{id}}."
+  },
+  "info": {
+    "title": "ስለ መተግበሪያው",
+    "legal": "ህጋዊ",
+    "termsAndConditions": "ውሎች እና ሁኔታዎች",
+    "privacyPolicy": "የግላዊነት ፖሊሲ",
+    "faqTitle": "ተደጋግመው የሚነሱ ጥያቄዎች",
+    "faq": {
+      "q1": "ዜይ ድራይቭ ምንድን ነው?",
+      "a1": "ዜይ ድራይቭ ለኢትዮጵያ የመንጃ ፈቃድ የጽሑፍ ፈተና በመማሪያ መጽሐፍ፣ በልምምድ ጥያቄዎች፣ በትራፊክ ምልክቶችና በሞዴል ፈተናዎች እንዲዘጋጁ የሚረዳ መተግበሪያ ነው።",
+      "q2": "ልምምድ እንዴት እጀምራለሁ?",
+      "a2": "የልምምድ ገጹን ይክፈቱ፣ ርዕስ ይምረጡና በራስዎ ፍጥነት ጥያቄዎችን ይመልሱ። ትክክለኛውን መልስና ማብራሪያውን ወዲያውኑ ያያሉ።",
+      "q3": "ሞዴል ፈተና ምንድን ነው?",
+      "a3": "ሞዴል ፈተና ልክ እንደ ይፋዊው ፈተና በዘፈቀደ የተመረጡ ጥያቄዎችና የማለፊያ ነጥብ ያለው በጊዜ የተገደበ ፈተና ነው። እያንዳንዱ ሞዴል ፈተና አዲስ የጥያቄዎች ስብስብ ያወጣል።",
+      "q4": "መተግበሪያውን ያለ ኢንተርኔት መጠቀም እችላለሁ?",
+      "a4": "አዎ። ከመጀመሪያው ማውረድ በኋላ መጽሐፉ፣ ጥያቄዎቹና ሞዴል ፈተናዎቹ ያለ ኢንተርኔት ይሠራሉ። ኢንተርኔት ሲመለስ እድገትዎ ይመሳሰላል።",
+      "q5": "የድጋፍ ቡድኑን እንዴት ማግኘት እችላለሁ?",
+      "a5": "በ support@zeydrive.com ኢሜይል ይላኩልን ወይም በመገለጫ → እገዛና ግንኙነት ያለውን ቅጽ ይጠቀሙ።"
+    },
+    "companyTagline": "ይማሩ። ይለማመዱ። ያልፉ።",
+    "accountDeletion": "አካውንት መሰረዝ",
+    "acknowledgements": "እውነተኛ መስጠት",
+    "about": "ዜይ ድራይቭ ለኢትዮጵያ የመንጃ ፈቃድ የጽሑፍ ፈተና እንዲዘጋጁ ይረዳዎታል፤ የአሽከርካሪ ማሰልጠኛ መጽሐፍ፣ የልምምድ ጥያቄዎች፣ የትራፊክ ምልክቶችና በጊዜ የተገደቡ ሞዴል ፈተናዎችን በአማርኛ፣ በአፋን ኦሮሞ፣ በትግርኛና በእንግሊዝኛ ያቀርባል።",
+    "contact": "ያግኙን",
+    "contactEmail": "ኢሜይል ይላኩልን",
+    "website": "ድረ-ገጽ",
+    "madeIn": "በኢትዮጵያ የተሠራ"
+  },
+  "profile": {
+    "title": "ፕሮፋይል",
+    "identity": {
+      "verified": "የተረጋገጠ",
+      "memberSince": "ከ {{date}} ጀምሮ አባል ነዎት።"
+    },
+    "subscription": {
+      "title": "የእርስዎ ምዝገባ",
+      "viewPricing": "የዋጋ እቅዶችን ይመልከቱ",
+      "noSubscription": "ክፍያዎት አልተገኘም",
+      "subscribeMessage": "ሁሉንም ጥቅሞች ለማግኘት ይክፈሉ።",
+      "currentPlan": "የአሁኑ ዕቅድ",
+      "renewsOn": "የሚታደስበት ቀን",
+      "accessEndsOn": "የሚያበቃበት ቀን",
+      "expired": "ጊዜው ያለፈበት ቀን",
+      "expiredMessage": "የደንበኝነት ምዝገባዎ ጊዜው አልፏል። ሁሉንም ጥቅሞች ለማግኘት እንደገና ይክፈሉ።",
+      "subscribeAgain": "እንደገና ይክፈሉ",
+      "planPremium": "ፕሪሚየም",
+      "refresh": "ሁኔታውን አድስ",
+      "refreshed": "የደንበኝነትዎ ሁኔታ ወቅታዊ ነው።"
+    },
+    "logout": {
+      "title": "ይውጡ",
+      "confirmTitle": "ለመውጣት ዝግጁ ነዎት?",
+      "confirmBody": "አፈጻጸምዎ ተመዝግቧል። በማንኛውም ጊዜ ተመልሰው መግባት ይችላሉ።",
+      "cancel": "ያጥፉ",
+      "signOut": "ይውጡ"
+    },
+    "deleteAccount": {
+      "title": "አካውንትዎን ያጥፉ",
+      "button": "አካውንትዎን ያጥፉ",
+      "buttonGuest": "የእንግዳ መረጃዎን ያድሱ",
+      "confirmTitle": "አካውንትዎን ለማጥፋት ተዘጋጅተዋል?",
+      "confirmTitleGuest": "የእንግዳ መረጃ ያድሱ?",
+      "confirmBody": "ይህ እርምጃ ሊቀለበስ አይችልም። ፕሮፋይልዎን፣ አፈጻጸምዎን እና የምዝገባ ታሪክዎን ጨምሮ ሁሉም መረጃዎችዎ በቋሚነት ይጠፋሉ።",
+      "confirmBody2": "በእርግጥ አካውንትዎን ማጥፋት እና እንደገና መጀመር ይፈልጋሉ?",
+      "confirmBodyGuest": "አዲስ የእንግዳ ክፍለ ጊዜ ይፈጠራል። ታሪክዎ እና አፈጻጸምዎ ተጠብቀው ወደ አዲሱ ክፍለ ጊዜ ይዛወራሉ።",
+      "confirmBody2Guest": "በእርግጥ የእንግዳ መረጃዎን ማደስ ይፈልጋሉ?",
+      "cancel": "ይተውት",
+      "delete": "ያጥፉ",
+      "deleteGuest": "አድስ",
+      "deleting": "በማጥፋት ላይ ነው...",
+      "deletingGuest": "በማደስ ላይ...",
+      "successTitle": "አካውንቱ ጠፍቷል።",
+      "successTitleGuest": "የእንግዳ መረጃ ታድሷል",
+      "successMessage": "አካውንቱ በተሳካ ሁኔታ ጠፍቷል።",
+      "successMessageGuest": "የእንግዳ መረጃዎ ታድሷል። ታሪክዎ ተጠብቋል።",
+      "error": "አካውንቱን ማጥፋት አልተሳካም። እባክዎ እንደገና ይሞክሩ።"
+    },
+    "changePassword": {
+      "title": "የይለፍ ቃል ይቀይሩ",
+      "actionTitle": "ይቀይሩ",
+      "description": "የአካውንትዎን የይለፍ ቃል ይቀይሩ።",
+      "currentPassword": "የአሁኑ የይለፍ ቃል",
+      "currentPasswordPlaceholder": "የአሁኑን የይለፍ ቃልዎን ያስገቡ",
+      "newPassword": "አዲስ የይለፍ ቃል",
+      "newPasswordPlaceholder": "አዲሱን የይለፍ ቃልዎን ያስገቡ",
+      "confirmNewPassword": "አዲሱን የይለፍ ቃል ያረጋግጡ",
+      "confirmNewPasswordPlaceholder": "አዲሱን የይለፍ ቃልዎን በድጋሚ ያስገቡ",
+      "submit": "የይለፍ ቃል ይቀይሩ",
+      "submitting": "እየተቀየረ ነው...",
+      "successTitle": "የይለፍ ቃል ተቀይሯል",
+      "successMessage": "የይለፍ ቃልዎ በተሳካ ሁኔታ ተቀይሯል።",
+      "backToProfile": "ወደ ፕሮፋይል ይመለሱ",
+      "error": "የይለፍ ቃል መቀየር አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+      "currentPasswordRequired": "የአሁኑ የይለፍ ቃል ያስፈልጋል",
+      "newPasswordRequired": "አዲስ የይለፍ ቃል ያስፈልጋል",
+      "confirmPasswordRequired": "እባክዎ አዲሱን የይለፍ ቃልዎን ያረጋግጡ",
+      "passwordsMismatch": "አዲሶቹ የይለፍ ቃሎች አልተመሳሰሉም",
+      "sameAsCurrentPassword": "አዲሱ የይለፍ ቃል ከአሁኑ የይለፍ ቃል የተለየ መሆን አለበት",
+      "notAvailable": "በማኅበራዊ ሚዲያ ብቻ ለተመዘገቡ አካውንቶች የይለፍ ቃል መቀየር አይቻልም"
+    },
+    "common": {
+      "loading": "በመክፈት ላይ ነው...",
+      "retry": "እንደገና ይሞክሩ",
+      "error": "ስህተት"
+    },
+    "guestName": "እንግዳ ተማሪ",
+    "guestBadge": "እንግዳ",
+    "freePlan": "ነጻ ዕቅድ",
+    "sectionPreferences": "ምርጫዎች",
+    "sectionSupport": "እገዛና መረጃ",
+    "sectionLegal": "ሕጋዊ",
+    "sectionAccount": "መለያ",
+    "language": "ቋንቋ",
+    "appearance": "ገጽታ",
+    "help": "እገዛና ግንኙነት",
+    "share": "ዜይ ድራይቭን ያጋሩ",
+    "about": "ስለ ዜይ ድራይቭ"
+  },
+  "share": {
+    "message": "ለጽሁፍ የመንጃ ፈተናዎ ለመዘጋጀት ምርጡን መተግበሪያ {{appName}}ን ይመልከቱ!",
+    "dialogTitle": "{{appName}}ን ያጋሩ"
+  },
+  "help": {
+    "title": "ያግኙን",
+    "subtitleUser": "መልእክት ይላኩልን፣ ቶሎ እንመልስልዎታለን።",
+    "subtitleGuest": "ቅጹን ይሙሉ እና ቶሎ እንመልስልዎታለን።",
+    "sendingAs": "እየላኩ ያሉት እንደ",
+    "sendingAsRegisteredUser": "እንደተመዘገበ ተጠቃሚ በመላክ ላይ ነው",
+    "guestReplyByEmail": "በኢሜይል አድራሻዎ እንመልሳለን።",
+    "name": "ስምዎ",
+    "namePlaceholder": "አበበ ከበደ",
+    "email": "የእርስዎ ኢሜይል",
+    "emailPlaceholder": "you@example.com",
+    "subject": "ጉዳዩ",
+    "subjectPlaceholder": "እንዴት ልንረዳዎ እንችላለን?",
+    "message": "መልእክት",
+    "messagePlaceholder": "እባክዎ ጥያቄዎን ወይም ችግርዎን ያብራሩ…",
+    "sendMessage": "መልእክቱን ላክ",
+    "sending": "በመላክ ላይ ነው…",
+    "cancel": "ይተውት",
+    "messageSentTitle": "መልእክቱ ተልኳል!",
+    "messageSentBody": "እናመሰግናለን። መልእክትዎን ተቀብለናል፣ በኢሜይል እንመልስልዎታለን።",
+    "backToHome": "ወደ ዋና ገጽ ይመለሱ",
+    "sendAnother": "ሌላ መልእክት ይላኩ",
+    "errorTitle": "ችግር ተፈጥሯል",
+    "errorSubtitle": "መልእክትዎን መላክ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    "tryAgain": "እንደገና ይሞክሩ",
+    "validation": {
+      "nameRequired": "ስም ያስፈልጋል",
+      "nameTooLong": "ስም ከ255 ፊደላት ያነሰ መሆን አለበት",
+      "emailRequired": "ኢሜይል ያስፈልጋል",
+      "emailInvalid": "የተሳሳተ የኢሜይል",
+      "emailTooLong": "ኢሜይል ከ255 ፊደላት ያነሰ መሆን አለበት",
+      "subjectRequired": "ጉዳይ ያስፈልጋል",
+      "subjectTooLong": "ጉዳዩ ከ255 ፊደላት ያነሰ መሆን አለበት",
+      "messageRequired": "መልእክት ያስፈልጋል",
+      "messageTooLong": "መልእክት ከ5,000 ፊደላት ያነሰ መሆን አለበት"
+    },
+    "heroTitle": "እንዴት ልንረዳዎ እንችላለን?",
+    "emailUs": "በኢሜይል ያግኙን",
+    "formTitle": "መልእክት ይላኩልን"
+  },
+  "subscriptions": {
+    "title": "ሙሉ ጥቅም",
+    "loading": "እቅዶችን በመክፈት ላይ ነው...",
+    "noOfferings": "ምንም የምዝገባ እቅዶች አልተገኙም",
+    "purchase": "ይመዝገቡ",
+    "restore": "ሁኔታውን አድስ",
+    "restoreTitle": "ግዢዎች",
+    "restoring": "ወደነበረበት በመመለስ ላይ ነው...",
+    "success": "ምዝገባው ተሳክቷል!",
+    "error": "ችግር ተፈጥሯል። እባክዎ እንደገና ይሞክሩ።",
+    "saveYourSubscriptionTitle": "ምዝገባዎን ያስቀምጡ",
+    "saveYourSubscriptionMessage": "የክፍያ ምዝገባዎን በሌላ መጠቀሚያ መሳሪያ ላይ ለማግኘት አካውንት ይፍጠሩ ወይም ወደ አካውንትዎ ይግቡ። ከፈለጉ እንደ እንግዳ መቀጠል ይችላሉ።",
+    "createAccountOrLogin": "አካውንት ይፍጠሩ / ወደ አካውንትዎ ይግቡ",
+    "continueAsGuest": "እንደ እንግዳ ይቀጥሉ",
+    "cancel": "ይተውት",
+    "guestPurchaseSuccess": "ይክፍያ ምዝገባ አለ። ግዢዎን ለመጠበቅ እና በሌላ መጠቀሚያ መሳሪያ ላይ ለማግኘት አካውንት ይፍጠሩ።",
+    "premiumActive": "ሙሉ ጥቅም ማግኘት ይችላሉ።",
+    "signInRequiredTitle": "ወደ አካውንትዎ መግባት አላብዎት።",
+    "signInRequiredMessage": "ግዢዎችን ለማስተዳደር እባክዎ ወደ አካውንትዎ ይግቡ።",
+    "signInToContinue": "ወደ አካውንትዎ ይግቡ",
+    "paymentFailed": "ክፍያው አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+    "continueToDashboard": "ይቀጥሉ",
+    "selectPackage": "የምዝገባ እቅድ ይምረጡ",
+    "verifyPaymentTitle": "ክፍያ ያረጋግጡ",
+    "verifyPaymentSubtitle": "የከፈሉበትን እቅድ ይምረጡ",
+    "selectPaymentMethod": "የክፍያ ዘዴ ይምረጡ",
+    "onlinePaymentDesc": "በመስመር ላይ በመክፈል ይክፈሉ",
+    "manualTransferDesc": "ገንዘብ ይላኩ እና ማረጋገጫ ያስገቡ",
+    "selectMethod": "የክፍያ ዘዴ ይምረጡ",
+    "paymentInstructions": "የክፍያ መመሪያዎች",
+    "verificationDetails": "የማረጋገጫ ዝርዝሮች",
+    "verificationHint": "ክፍያዎን ከፈጸሙ በኋላ፣ ከተቀበሉት የማረጋገጫ ኤስኤምኤስ ዝርዝሮቹን ያስገቡ። ምዝገባዎ ከተረጋገጠ በኋላ ወዲያውኑ ይነቃል።",
+    "referenceNumber": "የማግኛ / የግዢ ቁጥር",
+    "submitVerification": "ማረጋገጫ ያስገቡ",
+    "processingPayment": "ክፍያ በሂደት ላይ ነው...",
+    "submittingVerification": "ማረጋገጫ በማስገባት ላይ ነው...",
+    "verifyingPayment": "ክፍያዎን በማረጋገጥ ላይ ነው...",
+    "verificationPendingMessage": "ይሄ ጥቂት ጊዜ ሊወስድ ይችላል።",
+    "reviewRequiredTitle": "በፍተሻ ላይ ነው",
+    "reviewRequiredMessage": "ክፍያዎ ለእጅ ፍተሻ ምልክት ተደርጎበታል። አስተዳዳሪ ብዙም ሳይቆይ ያረጋግጠዋል። ትንሽ ቆይተው እንደገና ያረጋግጡ።",
+    "paymentExpired": "ይህ ክፍያ ጊዜ አልፎበታል። እባክዎ እንደገና ይሞክሩ።",
+    "verificationFailedTitle": "ማረጋገጫ አልተሳካም",
+    "verificationFailed": "የክፍያ ማረጋገጫ አልተሳካም። ዝርዝሮቹን ያረጋግጡ እና እንደገና ይሞክሩ።",
+    "backToHome": "ወደ ኋላ",
+    "noVerificationParams": "የማረጋገጫ መስኮች አያስፈልጉም"
+  },
+  "sync": {
+    "online": "መስመር ላይ",
+    "offline": "ከመስመር ውጭ",
+    "syncing": "በማመሳሰል ላይ…",
+    "justNow": "አሁን ተመሳስሏል",
+    "minutesAgo": "ከ{{count}} ደቂቃ በፊት ተመሳስሏል",
+    "hoursAgo": "ከ{{count}} ሰዓት በፊት ተመሳስሏል",
+    "daysAgo": "ከ{{count}} ቀን በፊት ተመሳስሏል"
+  },
+  "lock": {
+    "title": "የፕሪሚየም ይዘት",
+    "message": "ሁሉንም ምዕራፎችና ጥያቄዎች ይክፈቱ። ከከፈሉ በኋላ ያለ ኢንተርኔትም ይሠራል።",
+    "unlock": "ክፈት"
+  },
+  "language": {
+    "title": "ቋንቋ",
+    "subtitle": "መተግበሪያውና ይዘቱ በዚህ ቋንቋ ይቀርባሉ።"
+  },
+  "learn": {
+    "title": "ትምህርት",
+    "subtitle": "የአሽከርካሪ ማሰልጠኛ መጽሐፍ በምዕራፍ በምዕራፍ።",
+    "chapters": "ምዕራፎች"
+  },
+  "practice": {
+    "title": "ልምምድ",
+    "subtitle": "ርዕስ ይምረጡና በራስዎ ፍጥነት ይመልሱ።",
+    "myMistakes": "ስህተቶቼ",
+    "topicsTitle": "ርዕሶች"
+  },
+  "legal": {
+    "updated": "ለመጨረሻ ጊዜ የተሻሻለው፦ ታኅሣሥ 2019 ዓ.ም.",
+    "privacy": {
+      "title": "የግላዊነት ፖሊሲ",
+      "intro": "ይህ ፖሊሲ ዜይ ድራይቭ ምን ዓይነት መረጃ እንደሚሰበስብ፣ ለምን እንደሚሰበስብና ያሉዎትን ምርጫዎች ያብራራል። ዜይ ድራይቭ የሚንቀሳቀሰው በኢትዮጵያ ነው።",
+      "sections": [
+        {
+          "title": "የምንሰበስበው መረጃ",
+          "bullets": [
+            "እርስዎ የሚሰጡን የመለያ መረጃ፦ ስም፣ የስልክ ቁጥር፣ እንዲሁም በኢሜይል፣ በGoogle ወይም በApple ከገቡ የኢሜይል አድራሻ።",
+            "የትምህርት መረጃ፦ መልሶችዎ፣ የልምምድና የሞዴል ፈተና ውጤቶች፣ የንባብ እድገት፣ ምልክት ያደረጉባቸው ጥያቄዎችና ዕልባቶች።",
+            "የመሣሪያ መረጃ፦ የመሣሪያ መለያ፣ ሞዴል፣ የመተግበሪያ ስሪትና ቋንቋ። ያለ ኢንተርኔት የሚሰጠውን መዳረሻ ደኅንነት ለመጠበቅና አንድ ደንበኝነት በስንት መሣሪያዎች እንደሚጠቀም ለመገደብ እንጠቀምበታለን።",
+            "የክፍያ መዛግብት፦ ጥቅሉ፣ መጠኑ፣ የክፍያ ማጣቀሻና ሁኔታው። የካርድ፣ የቴሌብር ወይም የባንክ መረጃዎ የሚስተናገደው በአሪፍፔይ ነው፤ የሚስጥር ቁጥርዎን (PIN) ወይም የካርድ ቁጥርዎን አናይም፣ አናስቀምጥም።"
+          ]
+        },
+        {
+          "title": "መረጃውን የምንጠቀምበት መንገድ",
+          "bullets": [
+            "መለያዎን ለማስተዳደርና እድገትዎን በመሣሪያዎች መካከል ለማመሳሰል።",
+            "ያለ ኢንተርኔትም ጭምር የተከፈለበትን ይዘት እንዲያገኙ ለማድረግ።",
+            "የአንድ ጊዜ ማረጋገጫ ኮዶችን በኤስኤምኤስ ለመላክ።",
+            "ለድጋፍ ጥያቄዎችዎ ምላሽ ለመስጠት።",
+            "የተጠቃለለ ስታቲስቲክስ በመጠቀም ጥያቄዎችን ለማሻሻልና ስህተቶችን ለማረም።"
+          ]
+        },
+        {
+          "title": "ክፍያዎች",
+          "body": "የኦንላይን ክፍያዎች የሚስተናገዱት በአሪፍፔይ ሲሆን ቴሌብርንና አሪፍፔይ የሚደግፋቸውን ሌሎች መንገዶች ያካትታል። በባንክ በእጅ የሚደረጉ ዝውውሮች እርስዎ በሚያስገቡት የግብይት ማጣቀሻ ይረጋገጣሉ። በአሪፍፔይ ገጾች ላይ ለሚያስገቡት መረጃ የአሪፍፔይ የግላዊነት ደንቦች ተፈጻሚ ይሆናሉ።"
+        },
+        {
+          "title": "መረጃ ማጋራት",
+          "body": "መረጃዎን አንሸጥም። የምናጋራው ዜይ ድራይቭን ለማስኬድ ከሚረዱን አገልግሎት ሰጪዎች ጋር ብቻ ነው (ለማረጋገጫ ኮድ የኤስኤምኤስ አቅራቢዎች፣ ለክፍያ አሪፍፔይ፣ የደመና ማስተናገጃና የብልሽት ሪፖርት)፤ ይህም እያንዳንዱ አገልግሎት የሚያስፈልገውን ያህል ብቻ ወይም የኢትዮጵያ ሕግ ሲያስገድድ ነው።"
+        },
+        {
+          "title": "ያለ ኢንተርኔት አጠቃቀምና ማከማቻ",
+          "body": "መተግበሪያው ያለ ኢንተርኔት እንዲሠራ የትምህርቱ ይዘትና እድገትዎ በመሣሪያዎ ላይ ይቀመጣሉ። ኢንተርኔት ሲመለስ እድገትዎ ይላካል።"
+        },
+        {
+          "title": "መረጃን የምናቆይበት ጊዜ",
+          "body": "መለያዎ ንቁ እስከሆነ ድረስ የመለያ መረጃዎን እናቆያለን። የክፍያ መዛግብት የኢትዮጵያ የግብርና የሂሳብ ሕግ በሚጠይቀው ጊዜ ልክ ይቀመጣሉ። መለያዎን ሲሰርዙ የትምህርት መረጃዎ ይሰረዛል።"
+        },
+        {
+          "title": "ምርጫዎችዎ",
+          "bullets": [
+            "መገለጫዎን በመተግበሪያው ውስጥ ማየትና ማስተካከል።",
+            "በመገለጫ → መለያ ሰርዝ መለያዎን መሰረዝ።",
+            "የመረጃዎን ቅጂ ለመጠየቅ እኛን ማግኘት።"
+          ]
+        },
+        {
+          "title": "ወጣት ተማሪዎች",
+          "body": "ዜይ ድራይቭ ለመንጃ ፈቃድ ለሚዘጋጁ ሰዎች የታሰበ ነው። ዕድሜዎ ከ18 በታች ከሆነ እባክዎ በወላጅ ወይም በአሳዳጊ ፈቃድ ይጠቀሙ።"
+        },
+        {
+          "title": "ለውጦችና ግንኙነት",
+          "body": "በዚህ ፖሊሲ ላይ የሚደረጉ ጠቃሚ ለውጦችን በመተግበሪያው ውስጥ እናሳውቃለን። ጥያቄ ካለዎት በ support@zeydrive.com ኢሜይል ይላኩ።"
+        }
+      ]
+    },
+    "terms": {
+      "title": "ውሎችና ሁኔታዎች",
+      "intro": "ዜይ ድራይቭን በመጠቀም በእነዚህ ውሎች ይስማማሉ። እባክዎ በጥንቃቄ ያንብቧቸው።",
+      "sections": [
+        {
+          "title": "አገልግሎቱ",
+          "body": "ዜይ ድራይቭ ለኢትዮጵያ የመንጃ ፈቃድ የጽሑፍ ፈተና የሚያገለግል የጥናት መርጃ ነው። በኢትዮጵያ የአሽከርካሪ ማሰልጠኛ መጽሐፍ ላይ የተመሠረተ የንባብ ይዘት፣ የልምምድ ጥያቄዎች፣ የትራፊክ ምልክቶችና ሞዴል ፈተናዎችን ያካትታል። ይፋዊው ፈተና አይደለም፤ ሞዴል ፈተናን ማለፍም ይፋዊውን ፈተና እንደሚያልፉ ዋስትና አይሰጥም።"
+        },
+        {
+          "title": "መለያዎ",
+          "bullets": [
+            "መተግበሪያውን እንደ እንግዳ መጠቀም ወይም በስልክ ቁጥርዎ፣ በGoogle፣ በApple ወይም በኢሜይል መለያ መፍጠር ይችላሉ።",
+            "የማረጋገጫ ኮዶችዎንና የይለፍ ቃልዎን ለማንም አያጋሩ።",
+            "በመለያዎ ለሚፈጸም ማንኛውም እንቅስቃሴ ኃላፊነቱ የእርስዎ ነው።"
+          ]
+        },
+        {
+          "title": "ነጻና የሚከፈልበት ይዘት",
+          "body": "ከይዘቱ የተወሰነው ክፍል ነጻ ነው። የሚከፈልበት ጥቅል ቀሪውን ይዘት ለገዙት ጊዜ ይከፍታል። ዋጋዎች ከመክፈልዎ በፊት በመተግበሪያው ውስጥ በኢትዮጵያ ብር ይታያሉ።"
+        },
+        {
+          "title": "ክፍያዎችና ተመላሽ",
+          "bullets": [
+            "ክፍያዎች የሚስተናገዱት ቴሌብርን ጨምሮ በአሪፍፔይ ነው። በባንክ በእጅ የሚደረጉ ዝውውሮች ማጣቀሻው ከተረጋገጠ በኋላ ይነቃሉ።",
+            "ጥቅሎች በራሳቸው አይታደሱም፤ እንደገና መቼ እንደሚገዙ እርስዎ ይወስናሉ።",
+            "ከፍለው መዳረሻ ካላገኙ የክፍያ ማጣቀሻዎን ይዘው ያግኙን፤ ችግሩን እናስተካክላለን ወይም ገንዘብዎን እንመልሳለን።",
+            "ሌሎች የተመላሽ ጥያቄዎች በኢትዮጵያ የሸማቾች ጥበቃ ሕግ መሠረት ይስተናገዳሉ።"
+          ]
+        },
+        {
+          "title": "መሣሪያዎችና ያለ ኢንተርኔት መዳረሻ",
+          "body": "አንድ ደንበኝነት በተወሰኑ መሣሪያዎች ላይ ብቻ መጠቀም ይቻላል። መተግበሪያው ኢንተርኔት ሲኖር መዳረሻዎን ያረጋግጣል፤ ያለ ኢንተርኔትም ለተወሰኑ ቀናት መሥራቱን ይቀጥላል። በአዲስ መሣሪያ መግባት ለረጅም ጊዜ ያልተጠቀሙበትን መሣሪያ ሊያስወጣ ይችላል።"
+        },
+        {
+          "title": "ተገቢ አጠቃቀም",
+          "bullets": [
+            "ጥያቄዎቹንም ሆነ የመጽሐፉን ይዘት አይቅዱ፣ እንደገና አይሽጡ ወይም አያትሙ።",
+            "ክፍያን ወይም የመሣሪያ ገደብን ለማለፍ አይሞክሩ።",
+            "መተግበሪያውን አላግባብ አይጠቀሙ ወይም ሌሎች ተጠቃሚዎችን አይረብሹ።"
+          ]
+        },
+        {
+          "title": "የይዘቱ ትክክለኛነት",
+          "body": "ይዘቱ ትክክለኛና ከኢትዮጵያ የአሽከርካሪ ማሰልጠኛ መጽሐፍና ከትራፊክ ደንቦች ጋር የሚጣጣም እንዲሆን እንሠራለን። ስህተት ካገኙ እባክዎ ይንገሩን። የትራንስፖርት ባለሥልጣኑ ይፋዊ ደንቦች ሁልጊዜ ቅድሚያ አላቸው።"
+        },
+        {
+          "title": "ተጠያቂነት",
+          "body": "ዜይ ድራይቭ የሚቀርበው ባለበት ሁኔታ ነው። ሕግ በሚፈቅደው መጠን ለተዘዋዋሪ ኪሳራዎችም ሆነ ለይፋዊው ፈተና ውጤትዎ ተጠያቂ አንሆንም።"
+        },
+        {
+          "title": "ለውጦችና ተፈጻሚ ሕግ",
+          "body": "እነዚህን ውሎች ልናሻሽል እንችላለን፤ ጠቃሚ ለውጦችን በመተግበሪያው ውስጥ እናሳውቃለን። እነዚህ ውሎች የሚገዙት በኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕጎች ነው።"
+        },
+        {
+          "title": "ያግኙን",
+          "body": "support@zeydrive.com"
+        }
+      ]
+    },
+    "acknowledgements": {
+      "title": "ምስጋና",
+      "intro": "ዜይ ድራይቭ ከዚህ በታች በተዘረዘሩት ምንጮችና ክፍት ምንጭ ሶፍትዌሮች እገዛ የተገነባ ነው።",
+      "sections": [
+        {
+          "title": "የትምህርቱ ይዘት",
+          "body": "የንባብ ይዘቱ፣ ጥያቄዎቹና የትራፊክ ምልክቶች ማብራሪያዎች በኢትዮጵያ የአሽከርካሪ ማሰልጠኛ መጽሐፍና በኢትዮጵያ ጥቅም ላይ በሚውሉ የትራፊክ ደንቦችና ምልክቶች ላይ የተመሠረቱ ናቸው። ዜይ ድራይቭ ራሱን የቻለ የጥናት መርጃ ሲሆን ከማንኛውም የመንግሥት ተቋም ጋር ግንኙነት የለውም።"
+        },
+        {
+          "title": "ፊደሎች",
+          "body": "Noto Sans Ethiopic በGoogle፣ በSIL Open Font License 1.1 ፈቃድ።"
+        },
+        {
+          "title": "ምልክቶች (አይኮኖች)",
+          "body": "Lucide አይኮኖች፣ በISC ፈቃድ።"
+        },
+        {
+          "title": "ክፍት ምንጭ ሶፍትዌር",
+          "body": "React Native፣ Expo እና ሌሎች ክፍት ምንጭ ቤተ-መጻሕፍት። ፈቃዶቻቸው ከእያንዳንዱ ጥቅል ጋር ተካትተዋል።"
+        }
+      ]
+    },
+    "deletion": {
+      "title": "መለያ መሰረዝ",
+      "intro": "የዜይ ድራይቭ መለያዎን በማንኛውም ጊዜ መሰረዝ ይችላሉ።",
+      "sections": [
+        {
+          "title": "የተመዘገቡ ተጠቃሚዎች",
+          "body": "መለያዎን በመተግበሪያው ውስጥ ይሰርዙ፦",
+          "bullets": [
+            "የመገለጫ ገጹን ይክፈቱ።",
+            "«መለያ ሰርዝ» የሚለውን ይንኩ።",
+            "ያረጋግጡ።"
+          ],
+          "after": "መገለጫዎ፣ እድገትዎ፣ ምልክት ያደረጉባቸው ጥያቄዎችና መሣሪያዎችዎ ይሰረዛሉ። የክፍያ መዛግብት የሚቀመጡት የኢትዮጵያ ሕግ በሚጠይቀው ጊዜ ልክ ብቻ ነው።"
+        },
+        {
+          "title": "እንግዳ ተጠቃሚዎች",
+          "body": "የእንግዳ መለያ የሚኖረው በዚህ መሣሪያ ላይ ብቻ ነው። «የእንግዳ መረጃ አድስ» የእንግዳ ታሪክዎን አጽድቶ አዲስና ባዶ የእንግዳ መለያ ይጀምራል።"
+        },
+        {
+          "title": "እገዛ ይፈልጋሉ?",
+          "body": "መተግበሪያውን መክፈት ካልቻሉ በመለያዎ ላይ ካለው የስልክ ቁጥር ወይም ኢሜይል አድራሻ ወደ support@zeydrive.com ኢሜይል ይላኩ፤ ወይም በመገለጫ → እገዛና ግንኙነት ያለውን ቅጽ ይጠቀሙ።"
+        }
+      ]
+    }
+  },
+  "paywall": {
+    "currency": "ብር",
+    "hero": {
+      "title": "ሙሉውን ኮርስ ይክፈቱ",
+      "subtitle": "የንድፈ ሐሳብ ፈተናውን ለማለፍ የሚያስፈልግዎ ሁሉ በአንድ ቦታ።"
+    },
+    "benefits": {
+      "chapters": "የመማሪያ መጽሐፉ ሁሉም ምዕራፎች",
+      "questions": "ሁሉም የልምምድ ጥያቄዎች ከማብራሪያ ጋር",
+      "mockTests": "ያልተገደበ የሙከራ ፈተና",
+      "offline": "ያለ ኢንተርኔት ይሠራል"
+    },
+    "plansTitle": "እቅድዎን ይምረጡ",
+    "period": {
+      "oneMonth": "1 ወር",
+      "threeMonths": "3 ወር",
+      "sixMonths": "6 ወር",
+      "oneYear": "1 ዓመት",
+      "lifetime": "ዕድሜ ልክ"
+    },
+    "badges": {
+      "bestValue": "ምርጥ ዋጋ",
+      "popular": "በብዛት የተመረጠ",
+      "recommended": "የሚመከር"
+    },
+    "sale": "ቅናሽ",
+    "saleEnds": "ቅናሹ {{date}} ያበቃል",
+    "offlineDays": "ያለ ኢንተርኔት ለ{{days}} ቀናት ይሠራል",
+    "payWith": "የክፍያ ዘዴ",
+    "secureNote": "ክፍያዎ በArifPay በኩል ደህንነቱ ተጠብቆ ይከናወናል።",
+    "method": {
+      "telebirrDesc": "በቴሌብር በArifPay በኩል ይክፈሉ",
+      "onlineDesc": "ቴሌብር እና ሌሎች አማራጮች በArifPay በኩል",
+      "bankDesc": "ወደ ባንክ ሂሳባችን ያስተላልፉ፣ ከዚያ የግብይት ቁጥሩን ያስገቡ"
+    },
+    "cta": {
+      "pay": "{{amount}} ይክፈሉ",
+      "continueToPayment": "ወደ ክፍያ ይቀጥሉ"
+    },
+    "manual": {
+      "headerTitle": "የባንክ ዝውውር",
+      "subtitle": "ገንዘቡን የላኩበትን ሂሳብ ይምረጡ፣ ከዚያ በደረሰኝ ኤስኤምኤስዎ ላይ ያለውን የግብይት ቁጥር ያስገቡ።"
+    },
+    "status": {
+      "checkoutTitle": "ክፍያዎን ያጠናቅቁ",
+      "checkoutMessage": "ክፍያውን በArifPay ገጽ ላይ ያጠናቅቁ። ክፍያዎን እያረጋገጥን ነው… ይህ እስከ አንድ ደቂቃ ሊወስድ ይችላል።",
+      "confirmingTitle": "ክፍያዎን እያረጋገጥን ነው…",
+      "confirmingMessage": "ይህ እስከ አንድ ደቂቃ ሊወስድ ይችላል። እባክዎ ይህን ገጽ አይዝጉት።",
+      "delayedTitle": "ክፍያው ሲደርስ እናረጋግጣለን",
+      "delayedMessage": "ከወትሮው በላይ እየቆየ ነው። ይህን ገጽ መዝጋት ይችላሉ፤ ክፍያዎ እንደተረጋገጠ ሙሉ ጥቅሙ ይከፈታል።",
+      "checkAgain": "እንደገና ያረጋግጡ"
+    },
+    "success": {
+      "message": "ሁሉም ምዕራፎች፣ ጥያቄዎችና የሙከራ ፈተናዎች አሁን ተከፍተዋል።"
+    },
+    "backToPlans": "ወደ እቅዶቹ ይመለሱ",
+    "errors": {
+      "unavailableTitle": "እቅዶች አይገኙም",
+      "paymentTitle": "ክፍያው አልተሳካም",
+      "checkoutOpen": "የክፍያ ገጹን መክፈት አልቻልንም። እባክዎ እንደገና ይሞክሩ።"
+    },
+    "validation": {
+      "required": "{{field}} ያስፈልጋል",
+      "minLength": "{{field}} ቢያንስ {{min}} ቁምፊዎች መሆን አለበት",
+      "maxLength": "{{field}} ከ{{max}} ቁምፊዎች መብለጥ የለበትም",
+      "invalid": "የ{{field}} ቅርጸት ትክክል አይደለም",
+      "noParams": "ይህ የክፍያ ዘዴ የማረጋገጫ መስኮች የሉትም። እባክዎ ሌላ ዘዴ ይምረጡ።"
+    },
+    "fieldHint": {
+      "range": "{{min}}–{{max}} ቁምፊዎች",
+      "min": "ቢያንስ {{min}} ቁምፊዎች",
+      "max": "እስከ {{max}} ቁምፊዎች"
+    }
+  },
+  "offline": {
+    "gate": {
+      "title": "የመማሪያ ይዘትዎን በማዘጋጀት ላይ",
+      "message": "ይህ አንድ ጊዜ ብቻ ይሆናል። ከዚያ በኋላ ያለ ኢንተርኔት መማር ይችላሉ።",
+      "opening": "በመክፈት ላይ…",
+      "errorTitle": "ይዘቱን መክፈት አልተቻለም",
+      "errorMessage": "እባክዎ እንደገና ይሞክሩ። ችግሩ ከቀጠለ መተግበሪያውን ዘግተው ይክፈቱ።"
+    }
+  },
+  "media": {
+    "unavailable": "ምስሉ አልተገኘም",
+    "tapToZoom": "ለማጉላት ይንኩ"
+  },
+  "homeOffline": {
+    "leaseEndsToday": "ከመስመር ውጭ መዳረሻዎ ዛሬ ያበቃል",
+    "leaseEndsIn": "ከመስመር ውጭ መዳረሻዎ በ{{count}} ቀናት ውስጥ ያበቃል",
+    "leaseRenewHint": "ለማደስ አንድ ጊዜ ከኢንተርኔት ጋር ይገናኙ።",
+    "renewNow": "አሁን አድስ",
+    "revokedTitle": "ይህ መሣሪያ ተቋርጧል",
+    "revokedMessage": "መለያዎ በሌሎች መሣሪያዎች ላይ እየተጠቀመ ነው። ፕሪሚየምን እዚህ ለመመለስ እንደገና ይግቡ።",
+    "revokedCta": "እንደገና ይግቡ"
+  },
+  "paywallOffline": {
+    "worksOfflineUntil": "እስከ {{date}} ድረስ ከመስመር ውጭ ይሰራል",
+    "phoneLabel": "የቴሌብር ስልክ ቁጥር",
+    "phoneHint": "የክፍያ ማረጋገጫ ጥያቄ ወደዚህ ቁጥር ይላካል።",
+    "phoneInvalid": "ትክክለኛ የስልክ ቁጥር ያስገቡ (09… ወይም 07…)።",
+    "method": {
+      "telebirrTitle": "ቴሌብር",
+      "telebirrDesc": "ወደ ስልክዎ ጥያቄ እንልካለን፤ በቴሌብር ፒንዎ ያጽድቁት",
+      "checkoutTitle": "ሌሎች የክፍያ አማራጮች",
+      "checkoutDesc": "ሲቢኢ ብር፣ ኤም-ፔሳ፣ ካርድ እና ሌሎችም በአሪፍፔይ ገጽ ላይ"
+    },
+    "status": {
+      "sendingTitle": "ጥያቄውን ወደ ስልክዎ በመላክ ላይ…",
+      "approveTitle": "ክፍያውን በስልክዎ ላይ ያጽድቁ",
+      "approveMessage": "በስልክዎ ላይ የቴሌብር ጥያቄውን ይመልከቱ እና ፒንዎን ያስገቡ። ክፍያው እንደተረጋገጠ ሙሉ መዳረሻ ይከፈታል።",
+      "waiting": "ማረጋገጫ በመጠበቅ ላይ…",
+      "otherMethod": "ሌላ የክፍያ ዘዴ ይጠቀሙ"
+    }
+  },
+  "downloads": {
+    "title": "ከመስመር ውጭ ይዘት",
+    "homeDesc": "ዝማኔዎችን ያረጋግጡ እና ማውረዶችን ያስተዳድሩ",
+    "intro": "ሁሉም ምዕራፎች፣ ጥያቄዎች እና ምልክቶች በስልክዎ ላይ ተቀምጠዋል፤ ያለ ኢንተርኔት ይሰራሉ።",
+    "installed": "የተጫነ ይዘት",
+    "version": "ስሪት",
+    "language": "ቋንቋ",
+    "size": "መጠን",
+    "bundled": "ከመተግበሪያው ጋር የመጣ",
+    "lastChecked": "መጨረሻ የተረጋገጠው",
+    "never": "በጭራሽ",
+    "notChecked": "ዝማኔዎችን ለማየት ያረጋግጡ",
+    "upToDate": "ይዘትዎ የቅርብ ጊዜው ነው",
+    "available": "አዲስ ይዘት አለ (ስሪት {{version}})",
+    "availableSize": "የማውረድ መጠን፦ {{size}}",
+    "updateNow": "አሁን አዘምን",
+    "checkNow": "ዝማኔዎችን አረጋግጥ",
+    "downloading": "በማዘመን ላይ…",
+    "keepOpen": "እስኪጨርስ ድረስ መተግበሪያውን ክፍት ያድርጉት።",
+    "updated": "ይዘቱ ወደ ስሪት {{version}} ተዘምኗል",
+    "cellularTitle": "በሞባይል ዳታ ይውረድ?",
+    "cellularMessage": "ከWi-Fi ጋር አልተገናኙም። ዝማኔው የሞባይል ዳታዎን ይጠቀማል።",
+    "cellularMessageSize": "ከWi-Fi ጋር አልተገናኙም። ዝማኔው {{size}} የሞባይል ዳታ ይጠቀማል።",
+    "downloadAnyway": "ቢሆንም አውርድ",
+    "preferences": "የማውረድ ምርጫዎች",
+    "wifiOnly": "በWi-Fi ብቻ አውርድ",
+    "wifiOnlyDesc": "ራስ-ሰር የይዘት ዝማኔዎች ከWi-Fi ጋር ሲገናኙ ብቻ ይወርዳሉ።",
+    "errors": {
+      "wifiOnly": "ማውረድ በWi-Fi ብቻ ተወስኗል። ከWi-Fi ጋር ይገናኙ ወይም በሞባይል ዳታ ያውርዱ።",
+      "appTooOld": "ይህ ዝማኔ አዲስ የመተግበሪያ ስሪት ይፈልጋል። እባክዎ መተግበሪያውን ያዘምኑ።",
+      "offline": "ከኢንተርኔት ጋር አልተገናኙም። ሲገናኙ እንደገና ይሞክሩ።",
+      "checkFailed": "ዝማኔዎችን ማረጋገጥ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+      "installFailed": "ዝማኔው አልተጠናቀቀም። ያለው ይዘትዎ አልተነካም፤ እንደገና ይሞክሩ።"
+    }
+  },
+  "diagnostics": {
+    "title": "ከመስመር ውጭ ምርመራ",
+    "devOnly": "ለገንቢዎች ብቻ",
+    "content": "ይዘት",
+    "lease": "መሣሪያ እና ፈቃድ",
+    "sync": "ማመሳሰል",
+    "actions": "ድርጊቶች",
+    "syncNow": "አሁን አመሳስል",
+    "fetchLease": "ፈቃድ አምጣ",
+    "checkUpdate": "ዝማኔ አረጋግጥ",
+    "clearLease": "ፈቃድ አጥፋ",
+    "clearLeaseConfirm": "የተቀመጠው ፈቃድ ይጠፋል፤ መተግበሪያው እስከሚቀጥለው ማደስ ድረስ እንደ ነጻ ይሰራል።",
+    "outboxEmpty": "ወጪ ሳጥኑ ባዶ ነው",
+    "lastResult": "የመጨረሻ ውጤት"
+  },
+  "learnOffline": {
+    "title": "ትምህርት",
+    "subtitle": "የመንጃ ፈቃድ መማሪያ መጽሐፍ — ያለ ኢንተርኔት",
+    "search": "ፈልግ",
+    "searchPlaceholder": "ክፍል፣ ምልክት ወይም ጥያቄ ይፈልጉ…",
+    "clearSearch": "ፍለጋውን አጽዳ",
+    "searchHintTitle": "በመጽሐፉ ውስጥ ይፈልጉ",
+    "searchHint": "ቢያንስ 2 ፊደላት ይጻፉ። ፍለጋው ያለ ኢንተርኔት ይሰራል።",
+    "searchSections": "የመጽሐፍ ክፍሎች",
+    "searchSigns": "የትራፊክ ምልክቶች",
+    "searchQuestions": "ጥያቄዎች",
+    "noResultsTitle": "ምንም አልተገኘም",
+    "noResults": "ለ“{{query}}” የሚዛመድ ውጤት የለም። ሌላ ቃል ይሞክሩ።",
+    "bookmarks": "ምልክት የተደረገባቸው",
+    "addBookmark": "ምልክት አድርግ",
+    "removeBookmark": "ምልክቱን አንሳ",
+    "noBookmarksTitle": "እስካሁን ምንም ምልክት የለም",
+    "noBookmarks": "በንባብ ጊዜ የዕልባት ምልክቱን ይንኩ፤ ክፍሉ እዚህ ይቀመጣል።",
+    "loadError": "መጽሐፉን መጫን አልተቻለም።",
+    "chapters": "ምዕራፎች",
+    "chaptersHint": "«ነጻ» የተባሉት ምዕራፎች ለሁሉም ክፍት ናቸው",
+    "emptyTitle": "ይዘት ገና አልወረደም",
+    "emptyMessage": "ከኢንተርኔት ጋር ሲገናኙ የመማሪያው ይዘት ይወርዳል።",
+    "continueReading": "ንባብዎን ይቀጥሉ",
+    "chapterN": "ምዕራፍ {{number}}",
+    "sectionsProgress": "ክፍሎች፦ {{done}} / {{total}}",
+    "premium": "ፕሪሚየም",
+    "lockedChapterHint": "ይህ ምዕራፍ በፕሪሚየም ይከፈታል። የእያንዳንዱን ክፍል መግቢያ ማንበብ ይችላሉ።",
+    "chapterEmpty": "የዚህ ምዕራፍ ክፍሎች በቅርቡ ይታከላሉ።",
+    "fontSize": "የፊደል መጠን",
+    "fontSmaller": "ፊደል አሳንስ",
+    "fontLarger": "ፊደል አተልቅ",
+    "fontGlyph": "ሀ",
+    "sectionMissingTitle": "ክፍሉ አልተገኘም",
+    "sectionMissing": "ይህ ክፍል በዚህ መሣሪያ ላይ የለም። ይዘቱ ሲዘምን እንደገና ይሞክሩ።",
+    "lockedTitle": "ቀሪው ክፍል በፕሪሚየም",
+    "lockedMessage": "ሙሉውን መጽሐፍ፣ ሁሉንም ጥያቄዎችና የሙከራ ፈተናዎች ይክፈቱ።",
+    "practiceSection": "ይህንን ክፍል ተለማመድ",
+    "practiceSectionCount": "ተዛማጅ ጥያቄዎች፦ {{count}}",
+    "previous": "ያለፈው",
+    "next": "ቀጣይ"
+  },
+  "signsOffline": {
+    "title": "የትራፊክ ምልክቶች",
+    "subtitle": "ምልክቶቹን በምድብ ይመልከቱ፤ ሁሉም ነጻ ናቸው።",
+    "entrySubtitle": "ሁሉም ምልክቶችና ትርጉማቸው",
+    "loadError": "ምልክቶቹን መጫን አልተቻለም።",
+    "emptyTitle": "ምልክቶች ገና የሉም",
+    "empty": "ከኢንተርኔት ጋር ሲገናኙ ምልክቶቹ ይወርዳሉ።",
+    "emptyCategory": "በዚህ ምድብ ውስጥ ምልክት የለም።",
+    "signCount": "ምልክቶች፦ {{count}}",
+    "position": "{{index}} ከ{{total}}",
+    "tapToZoom": "ለማጉላት ይንኩ",
+    "meaning": "ትርጉም",
+    "readInBook": "በመጽሐፉ ያንብቡ §{{number}}",
+    "readInBookPlain": "በመጽሐፉ ያንብቡ",
+    "missingTitle": "ምልክቱ አልተገኘም",
+    "missing": "ይህ ምልክት በዚህ መሣሪያ ላይ የለም።"
+  },
+  "mockOffline": {
+    "common": {
+      "seconds": "{{count}} ሰከንድ",
+      "minutes": "{{count}} ደቂቃ",
+      "minutesSeconds": "{{m}} ደቂቃ {{s}} ሰከንድ",
+      "questionN": "ጥያቄ {{n}}",
+      "questionOf": "{{n}} ከ{{total}}",
+      "questionImage": "የጥያቄው ምስል"
+    },
+    "grid": {
+      "answered": "የተመለሱ",
+      "unanswered": "ያልተመለሱ",
+      "marked": "ምልክት የተደረገባቸው",
+      "current": "አሁን ያለው"
+    },
+    "run": {
+      "answeredOf": "የተመለሱ፦ {{answered}} ከ{{total}}",
+      "finish": "ጨርስ",
+      "fiveMinutes": "5 ደቂቃ ቀርቷል። ምልክት ያደረጉባቸውን ጥያቄዎች ይፈትሹ።",
+      "oneMinute": "1 ደቂቃ ብቻ ቀርቷል! ፈተናው በራሱ ይገባል።",
+      "keepGoing": "ፈተናውን ቀጥል",
+      "leave": "ውጣ",
+      "leaveTitle": "ከፈተናው ይውጡ?",
+      "leaveMessage": "ሰዓቱ መቆጠሩን ይቀጥላል። ጊዜው ከማለቁ በፊት ከሞዴል ፈተና ገጽ መቀጠል ይችላሉ።",
+      "loadErrorTitle": "ፈተናውን መክፈት አልተቻለም",
+      "loadError": "እባክዎ እንደገና ይሞክሩ።",
+      "mark": "ምልክት አድርግ",
+      "unmark": "ምልክቱን አንሳ",
+      "navigator": "ጥያቄዎች",
+      "next": "ቀጣይ",
+      "previous": "ቀዳሚ",
+      "reviewAndSubmit": "ገምግምና አስገባ",
+      "submitting": "ፈተናዎ በመግባት ላይ…",
+      "timeLeftA11y": "የቀረው ጊዜ፦ {{time}}"
+    },
+    "review": {
+      "title": "መልሶችን ይገምግሙ",
+      "subtitle": "ከማስገባትዎ በፊት ያረጋግጡ",
+      "submit": "ፈተናውን አስገባ",
+      "backToTest": "ወደ ፈተናው ተመለስ",
+      "unansweredTitle": "ያልተመለሱ፦ {{count}}",
+      "unansweredHint": "ያልተመለሱ ጥያቄዎች እንደ ስህተት ይቆጠራሉ።",
+      "goFirst": "ሂድ",
+      "allQuestions": "ሁሉም ጥያቄዎች",
+      "tapToOpen": "ጥያቄውን ለመክፈት ቁጥሩን ይንኩ።",
+      "confirmTitle": "ፈተናውን ያስገቡ?",
+      "confirmUnanswered": "ያልተመለሱ ጥያቄዎች፦ {{count}}። እነዚህ እንደ ስህተት ይቆጠራሉ። ካስገቡ በኋላ መልሶችን መቀየር አይችሉም።",
+      "confirmAll": "ሁሉንም ጥያቄዎች መልሰዋል። ካስገቡ በኋላ መልሶችን መቀየር አይችሉም።",
+      "confirmSubmit": "አስገባ",
+      "keepAnswering": "መመለስ ቀጥል"
+    },
+    "result": {
+      "title": "ውጤት",
+      "passed": "አልፈዋል",
+      "failed": "አላለፉም",
+      "passTitle": "እንኳን ደስ አለዎት፣ አልፈዋል!",
+      "failTitle": "ገና ነው — ልምምድዎን ይቀጥሉ",
+      "passMessage": "የማለፊያ ነጥብ፦ {{passMark}} ከ{{total}}።",
+      "failMessage": "የማለፊያ ነጥብ፦ {{passMark}} ከ{{total}}። የሚያስፈልጉ ተጨማሪ ትክክለኛ መልሶች፦ {{missing}}።",
+      "percent": "{{pct}}%",
+      "correct": "ትክክል",
+      "wrong": "ስህተት",
+      "timeUsed": "የወሰደው ጊዜ",
+      "byTopic": "በርዕስ",
+      "byTopicHint": "ደካማ ርዕሶች መጀመሪያ",
+      "otherTopic": "ሌላ",
+      "readInBook": "በመጽሐፉ ያንብቡ",
+      "reviewAnswers": "መልሶችን ይመልከቱ",
+      "newTest": "አዲስ ፈተና",
+      "home": "መነሻ",
+      "notFoundTitle": "ውጤቱ አልተገኘም",
+      "notFound": "ይህ ፈተና በዚህ መሣሪያ ላይ የለም።"
+    },
+    "answers": {
+      "title": "መልሶች",
+      "filterAll": "ሁሉም ({{count}})",
+      "filterWrong": "ስህተቶች ({{count}})",
+      "correct": "ትክክል",
+      "wrong": "ስህተት",
+      "notAnswered": "አልተመለሰም",
+      "yourAnswerHint": "ቀዩ የእርስዎ መልስ ነው፤ አረንጓዴው ትክክለኛው መልስ ነው።",
+      "explanation": "ማብራሪያ",
+      "readInBook": "በመጽሐፉ ያንብቡ §{{section}}",
+      "noWrongTitle": "ምንም ስህተት የለም",
+      "noWrong": "ሁሉንም ጥያቄዎች በትክክል መልሰዋል።",
+      "unavailableTitle": "መልሶቹ አይገኙም",
+      "unavailable": "ይህ ፈተና በሌላ መሣሪያ ስለተወሰደ ጥያቄዎቹ እዚህ አልተቀመጡም።"
+    },
+    "history": {
+      "title": "የሞዴል ፈተና ታሪክ",
+      "empty": "የጨረሷቸው የሞዴል ፈተናዎች እዚህ ይታያሉ።",
+      "emptyTitle": "እስካሁን ምንም ፈተና የለም",
+      "otherDevice": "ሌላ መሣሪያ",
+      "otherDeviceHint": "በሌላ መሣሪያ የተወሰደ — እዚህ ውጤቱ ብቻ ይገኛል።",
+      "taken": "የተወሰዱ",
+      "passedCount": "ያለፉ",
+      "best": "ከፍተኛ"
+    },
+    "start": {
+      "title": "ሞዴል ፈተና",
+      "noConfigTitle": "ሞዴል ፈተና አይገኝም",
+      "noConfig": "ለዚህ የመንጃ ፈቃድ ምድብ እስካሁን ሞዴል ፈተና አልተዘጋጀም።",
+      "heroTitle": "የፈተና ልምምድ",
+      "heroSubtitle": "ከእውነተኛው የንድፈ ሐሳብ ፈተና ጋር ተመሳሳይ ቅርጽ።",
+      "questions": "ጥያቄዎች",
+      "minutes": "ደቂቃዎች",
+      "toPass": "ለማለፍ",
+      "worksOffline": "ያለ ኢንተርኔት ይሰራል",
+      "fallbackNote": "ለዚህ ምድብ መደበኛውን የፈተና ቅርጽ በመጠቀም ላይ።",
+      "resumeTitle": "ያልተጠናቀቀ ፈተና",
+      "resumeMessage": "{{answered}} ከ{{total}} ተመልሷል · {{time}} ቀርቷል",
+      "resume": "ቀጥል",
+      "unlimited": "ያልተገደበ ፈተና",
+      "freeLeft": "የቀሩ ነጻ ፈተናዎች፦ {{left}} ከ{{total}}",
+      "startNew": "አዲስ ፈተና ጀምር",
+      "start": "ፈተና ጀምር",
+      "lockedTitle": "ነጻ ፈተናዎች አልቀዋል",
+      "lockedMessage": "ያልተገደበ ሞዴል ፈተና ለማግኘት ፕሪሚየም ይክፈቱ።",
+      "unlock": "ፕሪሚየም ክፈት",
+      "rulesTitle": "የፈተና ደንቦች",
+      "rule1": "{{minutes}} ደቂቃ አለዎት። ጊዜው ሲያልቅ ፈተናው በራሱ ይገባል።",
+      "rule2": "የማለፊያ ነጥብ፦ ከ{{total}} {{passMark}} ትክክል ({{pct}}%)።",
+      "rule3": "በፈተናው ጊዜ ትክክለኛ መልሶች አይታዩም።",
+      "rule4": "ከማስገባትዎ በፊት ለመመለስ ጥያቄዎችን ምልክት ያድርጉ።",
+      "rule5": "መተግበሪያውን ቢዘጉም ጊዜው እስካለ ድረስ መቀጠል ይችላሉ።",
+      "recentTitle": "የቅርብ ውጤቶች",
+      "seeAll": "ሁሉንም እይ",
+      "history": "የፈተና ታሪክ",
+      "discardTitle": "አዲስ ፈተና ይጀምሩ?",
+      "discardMessage": "ያልጨረሱት ፈተና ይሰረዛል።",
+      "discardConfirm": "ሰርዝና ጀምር"
+    },
+    "errors": {
+      "noFreeTests": "ነጻ የሞዴል ፈተናዎችዎን ጨርሰዋል። ላልተገደበ ፈተና ወደ ፕሪሚየም ያሻሽሉ።",
+      "noConfig": "ለዚህ የመንጃ ፈቃድ ምድብ ሞዴል ፈተና አልተዘጋጀም።",
+      "noQuestions": "በቂ ጥያቄዎች ገና አልወረዱም። ይዘቱን አዘምነው እንደገና ይሞክሩ።",
+      "generic": "ፈተናውን መጀመር አልተቻለም። እባክዎ እንደገና ይሞክሩ።"
+    }
+  },
+  "practiceOffline": {
+    "home": {
+      "title": "ልምምድ",
+      "subtitle": "{{category}}",
+      "overall": "አጠቃላይ ሂደት",
+      "answeredOf": "{{answered}} / {{total}} ጥያቄዎች ተመልሰዋል",
+      "accuracy": "ትክክለኛነት",
+      "topics": "ርዕሶች",
+      "modes": "የልምምድ አይነቶች",
+      "continueTitle": "ልምምድዎን ይቀጥሉ",
+      "continueSubtitle": "{{answered}} / {{total}} ተመልሰዋል",
+      "freeBannerTitle": "ሁሉንም ርዕሶች ይክፈቱ",
+      "freeBannerMessage": "ነፃ ርዕሶችን አሁን መለማመድ ይችላሉ። ለሁሉም ጥያቄዎች ፕሪሚየም ያግኙ።",
+      "unlock": "ክፈት",
+      "noTopicsTitle": "ገና ርዕሶች የሉም",
+      "noTopicsMessage": "ለዚህ የመንጃ ፈቃድ ምድብ የልምምድ ጥያቄዎች ገና አልወረዱም። ከበይነመረብ ጋር ሲገናኙ ይሞክሩ።"
+    },
+    "modes": {
+      "topic": "በርዕስ",
+      "mistakes": "ስህተቶቼ",
+      "mistakesHint": "የተሳሳቱትን ጥያቄዎች ይድገሙ",
+      "flagged": "ምልክት የተደረገባቸው",
+      "flaggedHint": "ያስቀመጧቸው ጥያቄዎች",
+      "random": "በዘፈቀደ",
+      "randomHint": "ከሁሉም ርዕሶች የተደባለቁ ጥያቄዎች"
+    },
+    "topic": {
+      "questions": "ጥያቄዎች፦ {{count}}",
+      "subtopics": "ንዑስ ርዕሶች፦ {{count}}",
+      "accuracy": "{{value}}%",
+      "notStarted": "ገና አልተጀመረም",
+      "locked": "ተቆልፏል",
+      "allOf": "ሁሉም፦ {{name}}"
+    },
+    "empty": {
+      "title": "ምንም ጥያቄ የለም",
+      "topic": "በዚህ ርዕስ ውስጥ ለመለማመድ ጥያቄዎች የሉም።",
+      "mistakes": "እስካሁን የተሳሳቱት ጥያቄ የለም። በጣም ጥሩ!",
+      "flagged": "ምልክት ያደረጉበት ጥያቄ የለም። በልምምድ ጊዜ የባንዲራ ምልክቱን ይጫኑ።",
+      "random": "ለመለማመድ ጥያቄዎች አልተገኙም።",
+      "ok": "እሺ"
+    },
+    "errors": {
+      "loadTitle": "መጫን አልተቻለም",
+      "loadMessage": "የልምምድ መረጃን መጫን አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+      "startFailed": "ልምምዱን መጀመር አልተቻለም። እባክዎ እንደገና ይሞክሩ።"
+    },
+    "session": {
+      "counter": "ጥያቄ {{current}} / {{total}}",
+      "answeredCount": "ተመልሰዋል፦ {{count}} / {{total}}",
+      "correct": "ትክክል!",
+      "wrong": "ትክክል አይደለም",
+      "explanation": "ማብራሪያ",
+      "readInBook": "በመጽሐፉ ያንብቡ §{{number}}",
+      "flag": "ጥያቄውን ምልክት አድርግ",
+      "unflag": "ምልክቱን አንሳ",
+      "flagged": "ምልክት ተደርጓል",
+      "trueFalse": "እውነት / ሐሰት",
+      "imageAlt": "የጥያቄው ምስል",
+      "previous": "ያለፈው",
+      "next": "ቀጣይ",
+      "finish": "ጨርስ",
+      "notFound": "ይህ ልምምድ አልተገኘም"
+    },
+    "summary": {
+      "title": "የልምምድ ውጤት",
+      "accuracy": "ትክክለኛነት",
+      "answered": "የተመለሱ",
+      "correct": "ትክክል",
+      "wrong": "የተሳሳቱ",
+      "great": "በጣም ጥሩ ውጤት!",
+      "keepGoing": "መለማመድዎን ይቀጥሉ!",
+      "reviewMistakes": "ስህተቶችን ይከልሱ",
+      "noMistakes": "ምንም ስህተት የለም። ሁሉንም በትክክል መልሰዋል!",
+      "yourAnswer": "የእርስዎ መልስ",
+      "correctAnswer": "ትክክለኛው መልስ",
+      "practiseMistakes": "ስህተቶቼን እንደገና ተለማመድ",
+      "practiseAgain": "እንደገና ተለማመድ",
+      "backToPractice": "ወደ ልምምድ ተመለስ"
+    }
+  }
+}

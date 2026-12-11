@@ -1,0 +1,1477 @@
+{
+  "common": {
+    "appName": "ዜይ ድራይቭ",
+    "tagline": "ፈተና መንጃ ፍቓድኩም ብርግጽነት ሕለፉ",
+    "getStarted": "ሕጂ ጀምሩ",
+    "signIn": "ናብ ኣካውንትኹም እተዉ",
+    "signUp": "ኣካውንት ፍጠሩ/ተመዝገቡ",
+    "signOut": "ውጹ",
+    "back": "ንድሕሪት ተመለሱ",
+    "continue": "ቀጽሉ",
+    "submit": "ስደዱ",
+    "cancel": "ሰርዙ",
+    "save": "ኣቐምጡ",
+    "delete": "ደምስሱ",
+    "edit": "ኣስተኻኽሉ",
+    "loading": "ይጽዕን ኣሎ...",
+    "error": "ጌጋ",
+    "success": "ተዓዊቱ",
+    "changeLanguage": "ቋንቋ ቀይሩ",
+    "theme": "ገጽታ",
+    "themeLight": "ብሩህ",
+    "themeDark": "ጸልማት",
+    "themeSystem": "ከም መሳርሒ",
+    "retry": "እንደገና ፈትኑ",
+    "close": "ዕጾ",
+    "offline": "ምስ ኢንተርነት ኣይተራኸብኩምን። ርክብኩም ኣረጋግጹ።",
+    "somethingWrong": "ገለ ጸገም ኣጋጢሙ",
+    "free": "ናጻ",
+    "premium": "ፕሪሚየም",
+    "locked": "ዝተዓጽወ",
+    "unlock": "ክፈት",
+    "next": "ቀጻሊ",
+    "previous": "ዝሓለፈ",
+    "finish": "ወድእ",
+    "optionLetters": "ሀ,ለ,ሐ,መ,ሠ"
+  },
+  "mockTest": {
+    "officialPractice": "ብሞዴል ፈተና ተለማመዱ",
+    "testInfo": "ሓበሬታ ፈተና",
+    "questions": "ሕቶታት",
+    "minutes": "ደቓይቕ",
+    "pass": "መሕለፊ",
+    "noHelpAvailable": "ሓገዝ የለን",
+    "rules": "ሕግታት",
+    "timed": "ግዜ ዝተወሰነሉ",
+    "canReviewFlagged": "ሕቶታት ምልክት ገይርኩም ጸኒሕኩም ክትከልስዎም ትኽእሉ ኢኹም",
+    "canChangeAnswers": "መልስታት ክትቕይሩ ትኽእሉ ኢኹም",
+    "noExplanations": "ኣብ እዋን ፈተና መብርሂ ኣይርአን",
+    "cannotPause": "ሰዓት ፈተና ግዝያዊ ደው ከተብልዎ ኣይከኣልን",
+    "beginMockTest": "ሞዴል ፈተና ጀምሩ",
+    "reviewAnswers": "መልስታት ከልሱ",
+    "submitTest": "ፈተና ስደዱ",
+    "passed": "ሓሊፍኩም!",
+    "failed": "ኣይሓለፍኩምን",
+    "required": "ዘድሊ",
+    "performance": "ኣፈጻጽማ",
+    "right": "ትኽክል",
+    "wrong": "ጌጋ",
+    "time": "ግዜ",
+    "categoryBreakdown": "ዝርዝር ብምድብ",
+    "weakAreas": "ድኹም ጎንታት",
+    "review": "ከልሱ",
+    "retake": "እንደገና ተፈተኑ"
+  },
+  "leaderboard": {
+    "title": "ደረጃ ተወዳደርቲ",
+    "daily": "መዓልታዊ",
+    "weekly": "ሰሙናዊ",
+    "monthly": "ወርሓዊ",
+    "topPlayers": "ቀዳሞት ተማሃሮ",
+    "yourRank": "ደረጃኹም",
+    "subtitle": "ደረጃኹም ንምምሕያሽ ዝያዳ ተለማመዱ",
+    "points": "ነጥቢ",
+    "you": "ንስኹም",
+    "accuracyValue": "{value}%",
+    "secondsValue": "{value} ሰከንድ",
+    "rankSummary": "ደረጃ #{rank} · {accuracy}% ትኽክል · ኣብ ሕቶ {seconds} ሰከንድ",
+    "emptyTitle": "ገና ደረጃ የለን",
+    "emptyBody": "ኣብ ደረጃ ተወዳደርቲ ንምርኣይ ምልምማድ ጀምሩ።",
+    "howItWorksTitle": "ከመይ ይሰርሕ",
+    "howItWorksBody": "ንቕኑዓት መልስታት ነጥቢ ትረኽቡ። ትኽክለኛነትን ቅልጣፈን ክልቲኦም ይቑጸሩ።",
+    "climbTitle": "ደረጃኹም ኣልዕሉ",
+    "climbBody": "ብቐጻሊ ብምልምማድ ንላዕሊ ደይቡ፣ ቀዳምነትኩም ድማ ዓቕቡ።",
+    "top3Title": "ቀዳሞት 3",
+    "top3Body": "ኣብ ነፍሲ ወከፍ እዋን እቶም ሰለስተ ዝበለጹ ተማሃሮ ጎሊሖም ይርኣዩ።"
+  },
+  "profile": {
+    "settingsPage": {
+      "backToProfile": "ናብ ፕሮፋይል ተመለሱ",
+      "title": "ቅጥዕታት",
+      "subtitle": "ነቲ ኣፕ ምስ ኣመሃህራኹም ኣሰማምዕዎ",
+      "accountTitle": "ኣካውንት",
+      "accountHint": "ሓበሬታ ምእታውኩም",
+      "fullName": "ምሉእ ስም",
+      "email": "ኢሜይል",
+      "verified": "ተረጋጊጹ",
+      "needHelp": "ገለ ነገር ክትቕይሩ ትደልዩ ዶ?",
+      "contactSupport": "ደገፍ ርኸቡ",
+      "languageTitle": "ቋንቋ",
+      "appLanguage": "ቋንቋ ኣፕ",
+      "appLanguageHint": "ቋንቋ ሜኑታት፣ ቁልፍታትን መልእኽትታትን",
+      "contentLanguage": "ቋንቋ ሕቶታት",
+      "contentLanguageHint": "ንሕቶታት፣ መብርሂታትን ምኽርታትን ዝጥቀመሉ ቋንቋ",
+      "manageStudyLanguages": "ቋንቋታት ትምህርቲ ኣመሓድሩ",
+      "appearanceTitle": "ገጽታ",
+      "themeHint": "ብሩህ ወይ ጸልማት ገጽታ ሕረዩ፣ ወይ ከም መሳርሒኹም ግደፍዎ",
+      "notificationsTitle": "መፍለጢታት",
+      "emailNotifications": "ሓበሬታ ብኢሜይል",
+      "emailNotificationsHint": "ዜናን ሓበሬታ ኣካውንትን ብኢሜይል",
+      "dailyReminders": "መዓልታዊ መዘኻኸሪ",
+      "dailyRemindersHint": "መዓልታዊ ክትለማመዱ ዘዘኻኽር",
+      "learningTitle": "ትምህርቲ",
+      "showExplanations": "መብርሂ ኣርኢ",
+      "showExplanationsHint": "ድሕሪ ምምላስኩም መብርሂ እቲ መልሲ የርኢ",
+      "showTips": "ምኽርታት ኣርኢ",
+      "showTipsHint": "ምስ ሕቶታት ጠቐምቲ ምኽርታት የርኢ"
+    },
+    "jurisdictionsPage": {
+      "backToProfile": "ናብ ፕሮፋይል ተመለሱ",
+      "title": "ክልላት",
+      "subtitle": "ፈተና መንጃ ፍቓድ እትዳለውሉ ክልል ሕረዩ",
+      "add": "ክልል ወስኽ",
+      "active": "ንጡፍ",
+      "activate": "ንጡፍ ግበር",
+      "remove": "ኣልግስ",
+      "removeLabel": "{name} ኣልግስ",
+      "removeTitle": "ነዚ ክልል ከተልግስዎ ዶ?",
+      "removeBody": "{name} ካብ ዝርዝርኩም ክወጽእ እዩ። ጸኒሕኩም እንደገና ክትውስኽዎ ትኽእሉ ኢኹም።",
+      "emptyTitle": "ገና ክልል የለን",
+      "emptyBody": "ምምሃር ንምጅማር ክልል ወስኹ።",
+      "selectCountry": "ሃገር ሕረዩ",
+      "whichCountry": "ንኣየናይ ሃገር ኢኹም እትዳለዉ ዘለኹም?",
+      "selectJurisdiction": "ክልል ሕረዩ",
+      "chooseIn": "ክልላት ኣብ {country}",
+      "backToCountries": "ናብ ሃገራት ተመለሱ",
+      "allAdded": "ኣብ {country} ዘለዉ ኩሎም ክልላት ወሲኽኩም ኣለኹም"
+    }
+  },
+  "revisionStartPage": {
+    "title": "ክለሳ ጀምር",
+    "subtitle": "ናይ ክለሳ ግዜኹም ንምጅማር ምድብ ሕረዩ።",
+    "subcategorySubtitle": "ኣብ ውሽጢ {category} ንኡስ ምድብ ሕረዩ",
+    "backToCategories": "ናብ ምድባት ተመለስ",
+    "noCategoriesTitle": "ዝተረኽቡ ምድባት የለዉን",
+    "noCategoriesDescription": "ንኸባቢኹም ዝምልከቱ ምድባት ምስ ተወሰኹ ኣብዚ ክረኣዩ እዮም።",
+    "subcategories": "ንኡሳን ምድባት",
+    "subcategoriesCount": "{count} ንኡሳን ምድባት",
+    "progress": "ዕቤት",
+    "questionsCount": "{attempted}/{total} ሕቶታት",
+    "accuracy": "{value}% ትኽክለኛነት",
+    "missingLicenceCategory": "ክለሳ ቅድሚ ምጅማርኩም ካብ ናይ ጎኒ ሜኑ ዓይነት መንጃ ፍቓድ ሕረዩ።",
+    "sessionChoiceTitle": "ክትቀጽሉ ወይስ እንደገና ክትጅምሩ?",
+    "sessionChoiceDescription": "ኣብ ውሽጢ {category} ከመይ ጌርኩም ክትቕጽሉ ከም እትደልዩ ሕረዩ።",
+    "continueSession": "ካብ ዝበጻሕካዮ ቀጽል",
+    "restartSession": "እንደገና ጀምር",
+    "completedSessionTitle": "እቲ ግዜ ተዛዚሙ",
+    "completedSessionDescription": "ነዚ ናይ {category} ግዜ ወዲእኩምዎ ኣለኹም። ሓድሽ ግዜ ጀምሩ ወይ ድማ ፈተነታትኩም ርኣዩ።",
+    "reviewAttempts": "ፈተነታት ርኣዩ",
+    "startNewSession": "ሓድሽ ግዜ ጀምር",
+    "questionCountTitle": "ክንደይ ሕቶታት?",
+    "questionCountDescription": "ን{category} ንምልምማድ ዝኸውን ብዝሒ ሕቶታት ሕረዩ።",
+    "count10": "10 ሕቶታት",
+    "count20": "20 ሕቶታት",
+    "count50": "50 ሕቶታት",
+    "countAll": "ኩሎም ሕቶታት",
+    "startSession": "ጀምር",
+    "cancel": "ሰርዝ",
+    "allDoneTitle": "ኹሉ ተዛዚሙ",
+    "allDoneDescription": "ኣብ ውሽጢ {category} ንዘለዉ ኩሎም ሕቶታት ወዲእኩም ኣለኹም። እንደገና ንምፍታን ብሓድሽ ጀምሩ።",
+    "restart": "እንደገና ጀምር",
+    "restartingSession": "እንደገና ይጅምር ኣሎ...",
+    "startingSession": "ናይ ክለሳ ግዜ ይጅምር ኣሎ...",
+    "preparingQuestions": "{count} ሕቶታት ይዳለዉ ኣለዉ",
+    "completedSummary": "ካብ {total} ኣርእስታት {completed} ተዛዚሞም",
+    "remainingSummary": "ንምምልካዕ {count} ኣርእስታት ተሪፎም",
+    "history": "ታሪኽ"
+  },
+  "revisionPracticePage": {
+    "title": "ልምምድ",
+    "reviewTitle": "ፈተነታት ርኣዩ",
+    "backToCategories": "ናብ ምድባት ተመለስ",
+    "questionNumber": "ሕቶ {index}",
+    "noQuestionsFound": "ዝተረኽበ ሕቶ የለን",
+    "openSettings": "ምርጫ ብዝሒ ሕቶታት ክፈት",
+    "showExplanation": "መብርሂ ኣርኢ",
+    "hideExplanation": "መብርሂ ሓብእ",
+    "showTip": "ምኽሪ ኣርኢ",
+    "hideTip": "ምኽሪ ሓብእ",
+    "explanation": "መብርሂ",
+    "tips": "ምኽርታት",
+    "tipNumber": "ምኽሪ {index}",
+    "flag": "ምልክት ግበር",
+    "unflag": "ምልክት ኣልግስ",
+    "submitting": "መልሲ ይለኣኽ ኣሎ...",
+    "previous": "ዝሓለፈ",
+    "next": "ቀጻሊ",
+    "finish": "ወድእ",
+    "questionCountTitle": "ምርጫ ብዝሒ ሕቶታት",
+    "questionCountSettingsDescription": "ንዚ ምድብ ዝኸውን ብዝሒ ሕቶታት ቀይሩ። ምስ ኣቐመጥኩምዎ ካብ ምርጫ ምድብ እንደገና ክጅምር እዩ።",
+    "count10": "10 ሕቶታት",
+    "count20": "20 ሕቶታት",
+    "count50": "50 ሕቶታት",
+    "countAll": "ኩሎም ሕቶታት",
+    "cancel": "ሰርዝ",
+    "saveAndRestart": "ኣቐምጥን እንደገና ጀምርን",
+    "questionsReviewed": "{count} ሕቶታት ተገምጊሞም",
+    "questionOf": "ሕቶ {current} ካብ {total}",
+    "startAgain": "እንደገና ጀምር"
+  },
+  "loginPage": {
+    "welcomeBack": "እንቋዕ ብደሓን ተመለስኩም!",
+    "subtitle": "ካብ ዝበጻሕኩምዎ ንምቕጻል እተዉ።",
+    "emailLabel": "ኢሜይል",
+    "passwordLabel": "መሕለፊ ቓል",
+    "forgotPassword": "መሕለፊ ቓል ረሲዕኩም?",
+    "signingIn": "ይኣቱ ኣሎ…",
+    "signIn": "እተዉ",
+    "noAccount": "ኣብ ዜይ ድራይቭ ሓድሽ ዲኹም?",
+    "createOne": "ናጻ ኣካውንት ክፈቱ",
+    "emailRequired": "በጃኹም ኢሜይልኩም ኣእትዉ።",
+    "invalidEmail": "እቲ ኢሜይል ቅኑዕ ኣይመስልን። በጃኹም ኣረጋግጽዎ።",
+    "passwordRequired": "በጃኹም መሕለፊ ቓልኩም ኣእትዉ።",
+    "invalidCredentials": "ኢሜይል ወይ መሕለፊ ቓል ጌጋ እዩ። በጃኹም እንደገና ፈትኑ።",
+    "emailPlaceholder": "name@example.com",
+    "googleFailed": "ብGoogle ምእታው ኣይሰለጠን። በጃኹም እንደገና ፈትኑ።"
+  },
+  "registerPage": {
+    "createAccount": "ኣካውንትኩም ፍጠሩ",
+    "selectCountry": "ሃገርኩም ሕረዩ",
+    "selectJurisdiction": "ክልልኩም ሕረዩ",
+    "back": "ንድሕሪት",
+    "loadingCountries": "ሃገራት ይጽዓኑ ኣለዉ…",
+    "loadingRegions": "ክልላት ይጽዓኑ ኣለዉ…",
+    "noJurisdictions": "ነዛ ሃገር እዚኣ ገና ዝርከብ ክልል የለን።",
+    "fullNameLabel": "ምሉእ ስም",
+    "emailLabel": "ኢሜይል",
+    "passwordLabel": "መሕለፊ ቓል",
+    "confirmPasswordLabel": "መሕለፊ ቓል ኣረጋግጹ",
+    "creatingAccount": "ኣካውንትኩም ይፍጠር ኣሎ…",
+    "createAccountBtn": "ኣካውንት ፍጠሩ",
+    "alreadyHaveAccount": "ኣካውንት ኣለኩም ዶ?",
+    "signIn": "እተዉ",
+    "fullNameRequired": "በጃኹም ምሉእ ስምኩም ኣእትዉ።",
+    "emailRequired": "በጃኹም ኢሜይልኩም ኣእትዉ።",
+    "invalidEmail": "እቲ ኢሜይል ቅኑዕ ኣይመስልን። በጃኹም ኣረጋግጽዎ።",
+    "passwordRequired": "በጃኹም መሕለፊ ቓል ሕረዩ።",
+    "passwordMinLength": "ብውሑዱ 8 ፊደላት ተጠቐሙ።",
+    "passwordsNoMatch": "መሕለፊ ቓላት ኣይመሳሰሉን።",
+    "registrationFailed": "ኣካውንትኩም ክንፈጥር ኣይከኣልናን። በጃኹም እንደገና ፈትኑ።",
+    "countryStepHint": "ፈተና መንጃ ፍቓድኩም ኣበይ ክትወስዱ ኢኹም?",
+    "jurisdictionStepHint": "ቅኑዓት ሕቶታት ምእንቲ ከነርእየኩም ክልልኩም ሕረዩ።",
+    "formStepHint": "ክትውድኡ ቀሪብኩም! ቁሩብ ሓበሬታ ጥራይ ተሪፉ።",
+    "stepOf": "ስጉምቲ {current} ካብ {total}",
+    "change": "ቀይር",
+    "loadFailed": "ዝርዝር ክንጽዕን ኣይከኣልናን። ርክብኩም ኣረጋግጹ እሞ እንደገና ፈትኑ።",
+    "retry": "እንደገና ፈትኑ",
+    "noCountries": "ሕጂ ዝርከብ ሃገር የለን።",
+    "fullNamePlaceholder": "ንኣብነት ኣበበ ከበደ",
+    "emailPlaceholder": "name@example.com",
+    "termsNote": "ኣካውንት ብምፍጣርኩም፣ ምስ <terms>ውዕል ኣገልግሎት</terms>ን <privacy>ፖሊሲ ብሕትውና</privacy>ን ተሰማሚዕኩም ኣለኹም።",
+    "googleFailed": "ብGoogle ምእታው ኣይሰለጠን። በጃኹም እንደገና ፈትኑ።"
+  },
+  "mockTestStartPage": {
+    "noConfigTitle": "ሞዴል ፈተና ኣይተረኽበን",
+    "noConfigDescription": "ንክልልኩም ዝኸውን ሞዴል ፈተና ገና ኣይተዳለወን።",
+    "totalQuestions": "ጠቕላላ ሕቶታት",
+    "duration": "ዝተመደበ ግዜ",
+    "passMark": "መሕለፊ ነጥቢ",
+    "practiceExam": "ናይ ልምምድ ፈተና",
+    "mockTest": "ሞዴል ፈተና",
+    "subtitle": "ነቲ ናይ ሓቂ ፈተና ብዝመስል ሞዴል ፈተና ተዳለዉ፣ ድሉውነትኩም ድማ ፈትሹ",
+    "licenceCategoryRequired": "ደረጃ መንጃ ፍቓድ የድሊ",
+    "licenceCategoryRequiredDesc": "ቅድሚ ምጅማርኩም ካብ ናይ ጎኒ ሜኑ ደረጃ መንጃ ፍቓድ ሕረዩ።",
+    "beforeYouBegin": "ቅድሚ ምጅማርኩም",
+    "instruction1": "ሕቶታት ካብ ኩሎም ምድባት ብማዕረ ይውሰዱ",
+    "instruction2": "ነቲ ፈተና ኣብ ውሽጢ {minutes} ደቓይቕ ወድእዎ",
+    "instruction3": "ንምሕላፍ {passMark} ቅኑዓት መልስታት የድልየኩም ({passPercentage}%)",
+    "instruction4": "ግዜ ምስ ተወድአ እቲ ፈተና ባዕሉ ይለኣኽ",
+    "instruction5": "ቅድሚ ግዜ ምውዳኡ እንተ ወዲእኩም ክትሰዱ ትኽእሉ ኢኹም",
+    "instruction6": "ነቲ ገጽ እንተ ኣሐደስኩምዎ'ውን ዝሰራሕኩምዎ ኣይጠፍእን",
+    "startMockTest": "ሞዴል ፈተና ጀምሩ",
+    "viewTestHistory": "ታሪኽ ፈተናታት ርኣዩ",
+    "loadingConfig": "ዝርዝር ፈተና ይጽዕን ኣሎ…",
+    "minutesValue": "{count} ደቒቕ",
+    "passMarkValue": "{passMark}/{total}",
+    "passPercentageValue": "({percent}%)",
+    "premiumTitle": "ፕሪሚየም፡ ደረት ዘይብሉ ሞዴል ፈተና",
+    "premiumBody": "ቅድሚ እቲ ናይ ሓቂ ፈተና፣ ክሳብ ዘድለየኩም ሞዴል ፈተናታት ውሰዱ።",
+    "freeTitle": "ናጻ መደብ፡ ውሱን ሞዴል ፈተና",
+    "freeBody": "ናጻ ኣካውንት ውሱናት ሞዴል ፈተናታት ጥራይ የጠቓልል። ደረት ዘይብሉ ፈተናን ኩሎም ሕቶታትን ንምርካብ ናብ ፕሪሚየም ኣማሓይሹ።",
+    "upgrade": "ናብ ፕሪሚየም ኣማሓይሹ"
+  },
+  "mockTestResultsPage": {
+    "loadingResults": "ውጽኢታት ይጽዓኑ ኣለዉ…",
+    "noResultsFound": "ውጽኢት ኣይተረኽበን",
+    "noTestResultsFound": "ናይ ፈተና ውጽኢት ኣይተረኽበን",
+    "failedToLoadResults": "ውጽኢታት ክጽዓኑ ኣይከኣሉን",
+    "backToHistory": "ናብ ታሪኽ ተመለሱ",
+    "youPassed": "እንቋዕ ሓጎሰኩም፣ ሓሊፍኩም!",
+    "notPassed": "ኣብዚ ግዜ ኣይሓለፍኩምን",
+    "score": "ውጽኢት",
+    "timeTaken": "ዝወሰደ ግዜ",
+    "passMark": "መሕለፊ ነጥቢ",
+    "performanceByCategory": "ኣፈጻጽማ ብምድብ",
+    "questionReview": "ክለሳ ሕቶታት",
+    "incorrectOnly": "ጌጋታት ጥራይ",
+    "showAll": "ኩሉ ኣርኢ",
+    "allCorrect": "ኩሎም ሕቶታት ብትኽክል ተመሊሶም!",
+    "questionOf": "ሕቶ {current} ካብ {total}",
+    "correct": "ትኽክል",
+    "incorrect": "ጌጋ",
+    "yourAnswer": "መልስኹም",
+    "correctAnswer": "ቅኑዕ መልሲ",
+    "explanation": "መብርሂ",
+    "takeAnotherTest": "እንደገና ተፈተኑ",
+    "backToDashboard": "ናብ መበገሲ ተመለሱ",
+    "notAnswered": "ኣይተመለሰን",
+    "passedBadge": "ሓሊፍኩም",
+    "failedBadge": "ኣይሓለፍኩምን",
+    "scoreSummary": "ካብ {total} ሕቶታት {correct} ብትኽክል መሊስኩም።",
+    "passedBody": "ጽቡቕ ስራሕ። ንናይ ሓቂ ፈተና ኣብ ቅኑዕ መገዲ ኣለኹም።",
+    "failedBody": "ኣብ ታሕቲ ዝተጋገኹምዎም ሕቶታት ከልሱ፣ ድሕሪኡ እንደገና ፈትኑ።",
+    "categoriesCount": "{count, plural, one {# ምድብ} other {# ምድባት}}",
+    "viewHistory": "ታሪኽ ፈተና"
+  },
+  "mockTestHistoryPage": {
+    "title": "ታሪኽ ሞዴል ፈተና",
+    "subtitle": "ዝሓለፉ ፈተነታት ሞዴል ፈተናኹም ከልሱ",
+    "newTest": "ሓድሽ ፈተና",
+    "noHistoryYet": "ገና ታሪኽ ፈተና የለን",
+    "takeFirstTest": "ቀዳማይ ሞዴል ፈተናኹም ውሰዱ",
+    "passed": "ሓሊፍኩም",
+    "failed": "ኣይሓለፍኩምን",
+    "score": "ውጽኢት",
+    "time": "ግዜ",
+    "details": "ዝርዝር",
+    "prev": "ዝሓለፈ",
+    "next": "ቀጻሊ",
+    "loading": "ታሪኽ ፈተናኹም ይጽዕን ኣሎ…",
+    "noHistoryBody": "ውጽኢታትኩምን ምዕባለኹምን ኣብዚ ንምርኣይ ግዜ ዝተወሰነሉ ሞዴል ፈተና ውሰዱ።",
+    "pagination": "ገጻት",
+    "pageOf": "ገጽ {page} ካብ {total}"
+  },
+  "mockTestTestPage": {
+    "invalidParams": "ዘይቅኑዕ ሓበሬታ ፈተና። በጃኹም ካብ ገጽ ሞዴል ፈተና ጀምሩ።",
+    "failedToLoadTest": "ፈተና ክጽዕን ኣይከኣለን",
+    "failedToSubmitTest": "ፈተና ክለኣኽ ኣይከኣለን",
+    "error": "ጌጋ",
+    "timesUp": "ግዜ ተወዲኡ!",
+    "timesUpDesc": "ግዜ ፈተናኹም ተወዲኡ። መልስታትኩም ሕጂ ይለኣኹ ኣለዉ…",
+    "submitTestTitle": "ፈተና ክትሰድዎ ዶ?",
+    "questionsRemain": "{count, plural, one {# ሕቶ ገና ኣይተመለሰን} other {# ሕቶታት ገና ኣይተመለሱን}}።",
+    "continue": "ቀጽሉ",
+    "submitting": "ይለኣኽ ኣሎ…",
+    "submit": "ስደዱ",
+    "mockTest": "ሞዴል ፈተና",
+    "answered": "ዝተመለሱ",
+    "previous": "ዝሓለፈ",
+    "next": "ቀጻሊ",
+    "backToStart": "ናብ ሞዴል ፈተና ተመለሱ",
+    "loadingTest": "ፈተናኹም ይጽዕን ኣሎ…",
+    "enlargeImage": "ስእሊ ኣግፍሕ",
+    "imagePreview": "ቅድመ-ምርኣይ ስእሊ",
+    "notAnswered": "ዘይተመለሰ",
+    "flagged": "ምልክት ዝተገብረሉ",
+    "current": "ሕጂ ዘለኹምዎ",
+    "goToQuestion": "ናብ ሕቶ {number} ኪዱ",
+    "questionCounter": "ሕቶ {current} ካብ {total}",
+    "timeRemaining": "ዝተረፈ ግዜ",
+    "openNavigator": "ኩሎም ሕቶታት ኣርኢ",
+    "answeredOf": "ካብ {total} {answered} ተመሊሶም",
+    "questionNumber": "ሕቶ {number}",
+    "flag": "ንክለሳ ምልክት ግበር",
+    "unflag": "ምልክት ኣልግስ",
+    "navigator": "ሕቶታት",
+    "submitTest": "ፈተና ስደዱ",
+    "submitTestDesc": "ካብ {total} ሕቶታት {answered} መሊስኩም ኣለኹም። ድሕሪ ምልኣኽ መልስታትኩም ክትቕይሩ ኣይትኽእሉን።",
+    "flaggedRemain": "{count, plural, one {# ሕቶ ንክለሳ ምልክት ተገይሩሉ ኣሎ} other {# ሕቶታት ንክለሳ ምልክት ተገይሩሎም ኣሎ}}።",
+    "pleaseWait": "በጃኹም ተጸበዩ…"
+  },
+  "revisionHistoryPage": {
+    "backToCategories": "ናብ ምድባት ተመለሱ",
+    "sessionHistory": "ታሪኽ ልምምድ",
+    "startAgain": "እንደገና ጀምሩ",
+    "starting": "ይጅምር ኣሎ…",
+    "noCompletedSessions": "ነዚ ምድብ ዝተዛዘመ ልምምድ ኣይተረኽበን።",
+    "latest": "ናይ መወዳእታ",
+    "attempt": "ፈተነ {number}",
+    "correct": "ትኽክል",
+    "incorrect": "ጌጋ",
+    "previous": "ዝሓለፈ",
+    "next": "ቀጻሊ",
+    "noCompletedSessionsHint": "ውጽኢትኩም ኣብዚ ንምርኣይ ኣብዚ ኣርእስቲ ሓደ ልምምድ ወድኡ።",
+    "summaryTitle": "ጽማቕ ልምምድ",
+    "total": "ጠቕላላ",
+    "questionsTitle": "ሕቶታት",
+    "pageOf": "ገጽ {current} ካብ {total}",
+    "pagination": "ገጻት",
+    "noData": "ገና መልሲ የለን",
+    "accuracyLabel": "ትኽክል",
+    "gradeExcellent": "ብጣዕሚ ጽቡቕ",
+    "gradeGood": "ጽቡቕ",
+    "gradeFair": "ማእከላይ",
+    "gradeNeedsWork": "ተወሳኺ ልምምድ የድሊ",
+    "ofTotal": "{value} ካብ {total}",
+    "enlargeImage": "ስእሊ ኣግፍሕ",
+    "imagePreview": "ቅድመ-ምርኣይ ስእሊ"
+  },
+  "profilePage": {
+    "title": "ፕሮፋይል",
+    "emailVerified": "ኢሜይል ተረጋጊጹ",
+    "memberSince": "ካብ {date} ጀሚሩ ኣባል",
+    "progress": "ምዕባለኹም",
+    "questionsProgress": "{completed}/{total} ሕቶታት",
+    "yourJurisdictions": "ክልላትኩም",
+    "noJurisdictions": "ገና ክልል ኣይተወሰኸን",
+    "primary": "ንጡፍ",
+    "manageJurisdictions": "ክልላት ኣመሓድሩ",
+    "logout": "ውጻእ",
+    "defaultName": "ተማሃራይ",
+    "activeJurisdiction": "ክልል",
+    "licenceCategory": "ደረጃ መንጃ ፍቓድ",
+    "notSet": "ኣይተመረጸን",
+    "progressHint": "ኣብ ኩሎም ኣርእስታት ዝተለማመድኩምዎም ሕቶታት",
+    "continuePracticing": "ልምምድ ቀጽሉ",
+    "noProgressTitle": "ገና ምዕባለ የለን",
+    "noProgressBody": "ቀዳሞት ሕቶታትኩም ምስ መለስኩም ምዕባለኹም ኣብዚ ክርአ እዩ።",
+    "startPracticing": "ልምምድ ጀምሩ",
+    "jurisdictionCount": "{count, plural, =1 {1 ክልል} other {# ክልላት}}",
+    "studyLanguages": "ቋንቋታት ትምህርቲ",
+    "studyLanguagesHint": "ሕቶታት ከተንብቡሎም እትኽእሉ ቋንቋታት",
+    "addLanguage": "ወስኽ",
+    "noLanguages": "ገና ቋንቋ ትምህርቲ የለን",
+    "noLanguagesHint": "ሕቶታት ብቋንቋ ንምንባብ ነቲ ቋንቋ ወስኹ።",
+    "removeLanguage": "{language} ኣልግስ",
+    "addLanguagesTitle": "ቋንቋታት ትምህርቲ ወስኹ",
+    "addLanguagesHint": "ሓደ ወይ ልዕሊኡ ቋንቋታት ሕረዩ።",
+    "selectedCount": "{count, plural, =1 {1 ቋንቋ ተመሪጹ} other {# ቋንቋታት ተመሪጾም}}",
+    "allLanguagesAdded": "ኩሎም ዘለዉ ቋንቋታት ወሲኽኩም ኣለኹም",
+    "adding": "ይውሰኽ ኣሎ…",
+    "addSelected": "{count, plural, =0 {ወስኽ} =1 {1 ቋንቋ ወስኽ} other {# ቋንቋታት ወስኽ}}",
+    "languageAddFailed": "ቋንቋታት ክንውስኽ ኣይከኣልናን። በጃኹም እንደገና ፈትኑ።",
+    "languageRemoveFailed": "ነቲ ቋንቋ ከነልግሶ ኣይከኣልናን። በጃኹም እንደገና ፈትኑ።",
+    "quickLinks": "ናይ ኣካውንት መራኸቢታት",
+    "settingsLink": "ቅጥዕታት",
+    "settingsLinkHint": "ቋንቋ፣ ገጽታን መፍለጢታትን",
+    "jurisdictionsLinkHint": "እትዳለውሉ ክልል ሕረዩ",
+    "flaggedLink": "ዝተዓቀቡ ሕቶታት",
+    "flaggedLinkHint": "ንክለሳ ምልክት ዝገበርኩምሎም ሕቶታት",
+    "leaderboardLink": "ደረጃ ተወዳደርቲ",
+    "leaderboardLinkHint": "ምስ ካልኦት ተማሃሮ ዘለኩም ደረጃ ርኣዩ",
+    "contactLink": "ሓገዝን ርክብን",
+    "contactLinkHint": "ብዛዕባ ኣካውንትኩም ወይ ክፍሊት ሕቶታት",
+    "logoutTitle": "ክትወጹ ዶ?",
+    "logoutBody": "ምዕባለኹም ተዓቂቡ ኣሎ። ኣብ ዝኾነ ግዜ ተመሊስኩም ክትኣትዉ ትኽእሉ ኢኹም።"
+  },
+  "flagsPage": {
+    "title": "ዝተዓቀቡ ሕቶታት",
+    "subtitle": "ጸኒሕኩም ክትከልስዎም ምልክት ዝገበርኩምሎም ሕቶታት",
+    "previous": "ዝሓለፈ",
+    "next": "ቀጻሊ",
+    "page": "ገጽ",
+    "pageNumber": "ገጽ {page}",
+    "pagination": "ገጻት",
+    "emptyTitle": "ዝተዓቀበ ሕቶ የለን",
+    "emptyBody": "ኣብ እዋን ልምምድ ኣብ ሕቶ ምልክት ምስ ገበርኩም፣ ንክለሳ ኣብዚ ክርአ እዩ።",
+    "startPracticing": "ልምምድ ጀምሩ",
+    "answeredCorrectly": "ብትኽክል ተመሊሱ",
+    "answeredIncorrectly": "ብጌጋ ተመሊሱ",
+    "notAnswered": "ገና ኣይተመለሰን",
+    "showExplanation": "መብርሂ",
+    "hideExplanation": "መብርሂ ሓብእ",
+    "showTips": "ምኽርታት",
+    "hideTips": "ምኽርታት ሓብእ",
+    "unflag": "ካብ ዝተዓቀቡ ኣልግስ",
+    "removing": "የልግስ ኣሎ…",
+    "close": "ዕጾ",
+    "explanation": "መብርሂ",
+    "loadingExplanation": "መብርሂ ይጽዕን ኣሎ…",
+    "tips": "ምኽርታት",
+    "tipNumber": "ምኽሪ {index}",
+    "loadingTips": "ምኽርታት ይጽዓኑ ኣለዉ…",
+    "noTips": "ነዚ ሕቶ ምኽሪ የለን።"
+  },
+  "trafficSignsCategoryPage": {
+    "additionalTab": "ዝዛመዱ",
+    "realLifeTab": "ፎቶታት",
+    "backToCategories": "ኩሎም ምድባት",
+    "subtitle": "ትርጉሙ ንምርኣይ ኣብ ምልክት ጠውቑ።",
+    "signsCount": "{count, plural, one {# ምልክት} other {# ምልክታት}}",
+    "loadError": "ምልክታት ክጽዓኑ ኣይከኣሉን",
+    "emptyTitle": "ኣብዚ ምድብ ገና ምልክት የለን",
+    "signNumber": "ምልክት {number}",
+    "signPosition": "{current} / {total}",
+    "meaning": "ትርጉም",
+    "noMeaning": "ገና መብርሂ ኣይተወሰኸን።",
+    "loadMore": "ተወሳኺ ምልክታት ኣጽዕን",
+    "loadingMore": "ይጽዕን ኣሎ…",
+    "previousSign": "ዝሓለፈ ምልክት",
+    "nextSign": "ዝቕጽል ምልክት",
+    "swipeHint": "ኣብ መንጎ ምልክታት ንምንቅሳቕ ነቲ ስክሪን ሰሓብዎ ወይ ቁልፍታት ቀስቲ ተጠቐሙ።",
+    "galleryLabel": "ተወሳኺ ስእልታት",
+    "enlargeImage": "ስእሊ ኣግፍሕ",
+    "enlargedTitle": "ቅድመ-ምርኣይ ስእሊ",
+    "exampleImageAlt": "ኣብነታዊ ፎቶ ናይቲ ምልክት",
+    "video": "ቪድዮ"
+  },
+  "pwa": {
+    "installTitle": "ዜይ ድራይቭ ጽዓኑ",
+    "installDescription": "ብሓደ ጠውቕ ንምኽፋትን ከም ኣፕ ንምጥቃምን ዜይ ድራይቭ ናብ መበገሲ ገጽ ስልክኹም ወስኹ።",
+    "benefit1": "ካብ ስልክኹም ብቕጽበት ይኽፈት",
+    "benefit2": "ኢንተርነት ዝሓለ እንተኾነ'ውን ቀልጢፉ ይኽፈት",
+    "benefit3": "ውሑድ ዳታን መኽዘንን ይጥቀም",
+    "installNow": "ሕጂ ጽዓኑ",
+    "gotIt": "ተረዲኡኒ!",
+    "iosStep1Prefix": "ኣብ Safari ናይ",
+    "iosStep1Suffix": "ምምቃል (Share) ቁልፊ ጠውቑ",
+    "iosStep2": "ድሕሪኡ \"ናብ መበገሲ ገጽ ወስኽ\" (Add to Home Screen) ዝብል ጠውቑ",
+    "androidManual": "ኣብ ብራውዘር (⋮) ዝብል ክፈቱ እሞ \"ናብ መበገሲ ገጽ ወስኽ\" ወይ \"ኣፕ ጽዓን\" ዝብል ጠውቑ።",
+    "alreadyInstalled": "ዜይ ድራይቭ ኣብ ስልክኹም ድሮ ተጻዒኑ ኣሎ። ካብ መበገሲ ገጽኩም ክፈትዎ!",
+    "dismiss": "ሕጂ ኣይኮነን"
+  },
+  "meta": {
+    "appName": "ዜይ ድራይቭ",
+    "title": "ዜይ ድራይቭ፡ ናይ መንጃ ፍቓድ ቲዮሪ ፈተናኹም ሕለፉ",
+    "description": "ናይ ኢትዮጵያ መምርሒ ስልጠና መዘውርቲ ተማሃሩ፣ ከም ናይ ፈተና ብዝኾኑ ሕቶታት ተለማመዱ፣ ግዜ ዝተወሰነሉ ሞዴል ፈተና ውሰዱ። ብኣምሓርኛ፣ ብኣፋን ኦሮሞ፣ ብትግርኛን ብእንግሊዝኛን።"
+  },
+  "nav": {
+    "main": "ቀንዲ መዘዋወሪ",
+    "home": "መበገሲ",
+    "practice": "ልምምድ",
+    "mockTest": "ሞዴል ፈተና",
+    "trafficSigns": "ምልክታት",
+    "flags": "ዝተዓቀቡ",
+    "profile": "ፕሮፋይል",
+    "settings": "ቅጥዕታት",
+    "pricing": "መደባትን ዋጋን",
+    "contact": "ሓገዝን ርክብን",
+    "backOffice": "ናይ ምምሕዳር ገጽ",
+    "logout": "ውጻእ",
+    "login": "እቶ",
+    "account": "ኣካውንት",
+    "learner": "ተማሃራይ",
+    "menu": "ሜኑ",
+    "openMenu": "ሜኑ ክፈት",
+    "premium": "ፕሪሚየም",
+    "upgradeTitle": "ኩሉ ክፈቱ",
+    "upgradeBody": "ኩሎም ኣርእስታት፣ ምሉእ ባንኪ ሕቶታትን ደረት ዘይብሉ ሞዴል ፈተናን።",
+    "seePlans": "መደባት ርኣዩ",
+    "licenceCategory": "ደረጃ መንጃ ፍቓድ",
+    "loading": "ይጽዕን ኣሎ…",
+    "noLicenceCategories": "ዝኾነ ደረጃ ፍቓድ የለን",
+    "book": "መጽሓፍ"
+  },
+  "publicNav": {
+    "howItWorks": "ከመይ ይሰርሕ",
+    "features": "ባህርያት",
+    "pricing": "ዋጋ",
+    "faq": "ተደጋገምቲ ሕቶታት",
+    "signIn": "እቶ",
+    "startFree": "ብናጻ ጀምሩ",
+    "openApp": "ኣፕ ክፈት",
+    "footerTagline": "ዘመናዊ ናይ ኢትዮጵያ ኣሰልጣኒ ቲዮሪ መንጃ ፍቓድ። ወግዓዊ መምርሒ ተማሃሩ፣ ተለማመዱ፣ ፈተናኹም ብቐዳማይ ፈተነ ሕለፉ።",
+    "product": "ፍርያት",
+    "legal": "ሕጋዊ",
+    "contact": "ርኸቡና",
+    "terms": "ውዕል ኣገልግሎት",
+    "privacy": "ፖሊሲ ብሕትውና",
+    "cookies": "ፖሊሲ ኩኪ",
+    "accountDeletion": "ኣካውንት ደምስስ",
+    "rights": "ኩሉ መሰላት ብሕጊ ዝተሓለወ እዩ።",
+    "madeIn": "ኣብ ኣዲስ ኣበባ፣ ኢትዮጵያ ዝተሰርሐ"
+  },
+  "store": {
+    "getItOn": "ኣውርዱ ካብ",
+    "downloadOn": "ኣውርዱ ካብ"
+  },
+  "pricing": {
+    "eyebrow": "መደባት",
+    "title": "ሓደ ግዜ ክፈሉ። ኩሉ ይኽፈት።",
+    "subtitle": "ወርሓዊ ምዝገባ ወይ ባዕሉ ዝሕደስ ክፍሊት የለን። Telebirr ወይ ዝኾነ ናይ ArifPay መገዲ ተጠቒምኩም ሓደ ግዜ ክፈሉ፣ ክሳዕ ፈተናኹም ድማ ኣጽንዑ።",
+    "periodLifetime": "ሓደ ግዜ ክፍሊት፣ ዕድመ ልኽ ተጠቃምነት",
+    "periodMonths": "{count, plural, =1 {ን1 ወርሒ} other {ን# ኣዋርሕ}}",
+    "perMonth": "ኣብ ወርሒ {price} ጥራይ",
+    "sale": "ቅናሽ",
+    "saleEnds": "እዚ ቅናሽ ብ{date} ይውዳእ",
+    "featureAllTopics": "ኩሎም ኣርእስታትን ኩሎም ምዕራፋት እቲ መምርሕን",
+    "featureQuestionBank": "ምሉእ ባንኪ ሕቶታት ከም ናይ ፈተና፣ ምስ መብርሂ",
+    "featureMockTests": "ደረት ዘይብሉ ግዜ ዝተወሰነሉ ሞዴል ፈተና",
+    "featureLanguages": "ኣምሓርኛ፣ ኣፋን ኦሮሞ፣ ትግርኛን እንግሊዝኛን",
+    "featureDevices": "ኣብ ሞባይል ኣፕ {count, plural, =1 {ኣብ 1 መሳርሒ} other {ኣብ # መሳርሒታት}} ብዘይ ኢንተርነት",
+    "featureOffline": "ኣብ ሞባይል ኣፕ ብዘይ ኢንተርነት ኣጽንዑ",
+    "choose": "መደብ ምረጽ",
+    "extend": "ግዜ ኣናውሕ",
+    "retry": "እንደገና ፈትን",
+    "loadErrorTitle": "መደባት ክንጽዕን ኣይከኣልናን",
+    "loadErrorBody": "ርክብ ኢንተርነትኩም ኣረጋግጹ እሞ እንደገና ፈትኑ።",
+    "emptyTitle": "ሕጂ ዝኾነ መደብ የለን",
+    "emptyBody": "በጃኹም ድሕሪ ቁሩብ ተመለሱ ወይ ርኸቡና።",
+    "reasonFreeUsedTitle": "ናይ ናጻ ሞዴል ፈተናኹም ተጠቒምኩምሉ",
+    "reasonFreeUsedBody": "ብደረት ዘይብሉ ሞዴል ፈተና ልምምድኩም ንምቕጻል መደብ ምረጹ።",
+    "reasonPremiumTitle": "እዚ ትሕዝቶ ክፋል ፕሪሚየም እዩ",
+    "reasonPremiumBody": "ኩሎም ኣርእስታትን ምዕራፋትን ንምኽፋት መደብ ምረጹ።",
+    "activeTitle": "ናይ ፕሪሚየም ተጠቃምነትኩም ንጡፍ እዩ",
+    "activeUntil": "ክሳዕ {date} ምሉእ ተጠቃምነት ኣለኩም።",
+    "activeLifetime": "ዕድመ ልኽ ተጠቃምነት ኣለኩም።",
+    "extendHint": "እንደገና እንተ ገዚእኩም፣ ግዜ ኣብቲ ሕጂ ዘሎ መደብኩም ይውሰኽ።",
+    "trustSecureTitle": "ውሑስ ክፍሊት",
+    "trustSecureBody": "ክፍሊታት ብመንገዲ ArifPay ይፍጸሙ። PIN ወይ ቁጽሪ ካርድኩም ፈጺምና ኣይንርእን ኢና።",
+    "trustTelebirrTitle": "Telebirr ኣብ ሰከንድታት",
+    "trustTelebirrBody": "ኣብ ስልክኹም ብዝመጽእ መልእኽቲ ክፍሊት ኣጽድቑ፤ ኢንተርነት ዝሓለ እንተኾነ'ውን ይሰርሕ።",
+    "trustNoRenewTitle": "ዘይተጸበኹምዎ ክፍሊት የለን",
+    "trustNoRenewBody": "መደባት ባዕሎም ኣይሕደሱን። ተጠቃምነትኩም ቅድሚ ምውዳኡ ነዘኻኽረኩም ኢና።",
+    "faqTitle": "ብዛዕባ ክፍሊት ዝለዓሉ ሕቶታት",
+    "faq": {
+      "renew": {
+        "q": "ባዕሉ እንደገና ገንዘብ ክቑረጸኒ ድዩ?",
+        "a": "ኣይፋል። ነፍሲ ወከፍ መደብ ንዝተወሰነ ግዜ (ወይ ንዕድመ ልኽ) ዝኽፈል ሓደ ግዜ ክፍሊት እዩ። ምስ ተወድአ፣ ገና እንተ ኣድለየኩም እንደገና ክትገዝኡ ትኽእሉ ኢኹም።"
+      },
+      "devices": {
+        "q": "ኣብ ስልከይን ኣብ መርበብ ሓበሬታን ክጥቀመሉ እኽእል ድየ?",
+        "a": "እወ። ኣብ መርበብ ሓበሬታን ኣብ ሞባይል ኣፕን ብሓደ ኣካውንት እተዉ። ሞባይል ኣፕ ኣብ ውሱናት መሳርሒታት ብዘይ ኢንተርነት'ውን ይሰርሕ።"
+      },
+      "languages": {
+        "q": "ንካልኦት ቋንቋታት ተወሳኺ እኸፍል ድየ?",
+        "a": "ኣይፋል። ነፍሲ ወከፍ መደብ ኩሎም ዘለዉ ቋንቋታት የጠቓልል፡ ኣምሓርኛ፣ ኣፋን ኦሮሞ፣ ትግርኛን እንግሊዝኛን።"
+      },
+      "refund": {
+        "q": "ክፍሊተይ እንተ ዘይተዓወተ ወይ ክልተ ግዜ እንተ ተቖሪጹኒኸ?",
+        "a": "ገንዘብ ካብ ሕሳብኩም ወጺኡ ተጠቃምነትኩም ኣብ ውሽጢ ቁሩብ ደቓይቕ እንተ ዘይተኸፊቱ፣ ቁጽሪ መወከሲ ክፍሊት ሒዝኩም ርኸቡና፤ ክንፈትሖ ኢና።"
+      }
+    },
+    "badgePopular": "ዝበለጸ ተመራጺ",
+    "badgeBestValue": "ዝበለጸ ዋጋ",
+    "featureLifetime": "ሓንሳብ ክፈሉ — ተጠቃምነት ኣይውዳእን"
+  },
+  "checkout": {
+    "title": "ክፍሊትኩም ኣጠናቕቑ",
+    "summary": "{plan} · {price}",
+    "methodLabel": "ብኸመይ ክትከፍሉ ትደልዩ?",
+    "telebirrTitle": "Telebirr",
+    "telebirrBody": "ናብ ስልክኹም ናይ ክፍሊት መልእኽቲ ክንሰድድ ኢና። ንምጽዳቕ ናይ Telebirr PIN ኣእትዉ።",
+    "checkoutTitle": "ካልኦት መገድታት ብመንገዲ ArifPay",
+    "checkoutBody": "CBE Birr፣ M-Pesa፣ ካርድታት ባንክን ካልኦትን። ኣብ ውሑስ ገጽ ArifPay ክትቕጽሉ ኢኹም።",
+    "recommended": "ዝምከር",
+    "phoneLabel": "ቁጽሪ ስልኪ Telebirr",
+    "phoneHint": "ኣብ Telebirr ዝተመዝገበ ቁጽሪ፣ ንኣብነት 0911 234 567።",
+    "payTelebirr": "መልእኽቲ ስደድ · {price}",
+    "payCheckout": "ናብ ክፍሊት ቀጽል · {price}",
+    "secure": "ብሓለዋ ArifPay",
+    "signInFirst": "መደብ ምስ ኣካውንትኩም ንምትእስሳር፣ መጀመርታ እተዉ ወይ ናጻ ኣካውንት ክፈቱ።",
+    "signIn": "እቶ",
+    "createAccount": "ኣካውንት ክፈት",
+    "errorPhone": "ቅኑዕ ናይ ኢትዮጵያ ቁጽሪ ሞባይል ኣእትዉ (09… ወይ 07…)።",
+    "errorNetwork": "ርክብ የለን። ኢንተርነትኩም ኣረጋግጹ እሞ እንደገና ፈትኑ።",
+    "errorAuth": "ግዜ ምእታውኩም ኣኺሉ። በጃኹም እንደገና እተዉ።",
+    "errorUnavailable": "ናይ ኦንላይን ክፍሊት ሕጂ የለን። በጃኹም ጸኒሕኩም ፈትኑ ወይ ርኸቡና።",
+    "errorGeneric": "ክፍሊት ክንጅምር ኣይከኣልናን። በጃኹም እንደገና ፈትኑ።"
+  },
+  "paymentReturn": {
+    "pendingTitle": "ክፍሊትኩም ነረጋግጽ ኣለና…",
+    "pendingBody": "እዚ ብዙሕ ግዜ ቁሩብ ሰከንድታት ይወስድ። በጃኹም ነዚ ገጽ ኣይትዕጸውዎ።",
+    "pendingTelebirr": "ስልክኹም ርኣዩ፡ መልእኽቲ Telebirr ይመጽእ ኣሎ። ክፍሊት ንምጽዳቕ PIN ኣእትዉ።",
+    "autoCheck": "ኣብ ነፍሲ ወከፍ ቁሩብ ሰከንድታት ባዕልና ነረጋግጽ።",
+    "succeededTitle": "ሕጂ ፕሪሚየም ኢኹም!",
+    "succeededBody": "ክፍሊት በጺሑና። ኩሉ ተኸፊቱ።",
+    "succeededUntil": "ክፍሊት በጺሑና። ኩሉ ክሳዕ {date} ተኸፊቱ።",
+    "failedTitle": "ክፍሊት ኣይተዓወተን",
+    "failedBody": "ዝተቖርጸ ገንዘብ የለን፣ ወይ ኣቕራቢ ኣገልግሎትኩም ክመልሶ እዩ። እንደገና ክትፍትኑ ትኽእሉ ኢኹም።",
+    "reviewTitle": "ክፍሊትኩም ንምርምር ኣለና",
+    "reviewBody": "ጉጅለና ነዚ ክፍሊት የጻሪ ኣሎ። ምስ ተረጋገጸ ተጠቃምነትኩም ክኽፈት እዩ።",
+    "timeoutTitle": "ገና መረጋገጺ ንጽበ ኣለና",
+    "timeoutBody": "ክፍሊት ምስ በጽሐ ኣረጋጊጽና ተጠቃምነትኩም ባዕሉ ክንከፍት ኢና። ነዚ ገጽ ክትዓጽውዎ ትኽእሉ ኢኹም።",
+    "signedOutTitle": "ArifPay ክፍሊት ተቐቢሉ",
+    "signedOutBody": "ንምውዳእ ናብ ኣፕ ዜይ ድራይቭ ተመለሱ። ክፍሊት ምስ ተረጋገጸ ተጠቃምነትኩም ባዕሉ ክኽፈት እዩ።",
+    "missingTitle": "ዝርአ ክፍሊት የለን",
+    "missingBody": "ቁጽሪ መወከሲ ክፍሊት ኣይረኸብናን። እንተ ከፊልኩም፣ ተጠቃምነትኩም ባዕሉ ክኽፈት እዩ።",
+    "reference": "መወከሲ",
+    "amount": "መጠን",
+    "method": "መገዲ ክፍሊት",
+    "startPractising": "ልምምድ ጀምር",
+    "tryAgain": "እንደገና ፈትን",
+    "checkAgain": "እንደገና ኣረጋግጽ",
+    "signInToCheck": "ኩነታት ንምርኣይ እተዉ",
+    "openApp": "ኣፕ ዜይ ድራይቭ ክፈት",
+    "needHelp": "ሓገዝ ትደልዩ ዶ?"
+  },
+  "landing": {
+    "eyebrow": "ንተማሃሮ መዘውርቲ ኢትዮጵያ ዝተዳለወ",
+    "heroTitle": "ናይ መንጃ ፍቓድ ቲዮሪ ፈተናኹም ብቐዳማይ ፈተነ ሕለፉ",
+    "heroSubtitle": "ወግዓዊ ናይ ኢትዮጵያ መምርሒ ስልጠና መዘውርቲ ተማሃሩ፣ ከም ናይ ፈተና ብዝኾኑ ሕቶታትን ንጹር መብርሂን ተለማመዱ፣ ድሕሪኡ ብግዜ ዝተወሰነሉ ሞዴል ፈተና ድሉውነትኩም ኣረጋግጹ።",
+    "ctaPrimary": "ብናጻ ጀምሩ",
+    "ctaSecondary": "ኣካውንት ኣለኒ",
+    "trust1": "ንምጅማር ናጻ",
+    "trust2": "ብTelebirr ክፈሉ",
+    "trust3": "ኣብ ኣፕ ብዘይ ኢንተርነት ይሰርሕ",
+    "preview": {
+      "topic": "ምልክታት ትራፊክ",
+      "counter": "ሕቶ 3 ካብ 20",
+      "question": "እዚ ምልክት እንታይ ይሕብረካ?",
+      "a": "ንኹሉ ተሽከርካሪ ምእታው ክልኩል እዩ",
+      "b": "ኣብ ቅድሚት ስራሕ ጽርግያ ኣሎ",
+      "c": "መወዳእታ ደረት ፍጥነት",
+      "explanation": "ቅኑዕ! ቀይሕ ሰለስተ መኣዝን ኣብ ቅድሚት ዘሎ ሓደጋ የጠንቅቕ። ፍጥነትኩም ኣጉድሉ እሞ ደው ንምባል ተዳለዉ።",
+      "streak": "ናይ 5 መዓልቲ ተኸታታሊ ምጽናዕ",
+      "offline": "ብዘይ ኢንተርነት ድሉው"
+    },
+    "howEyebrow": "ከመይ ይሰርሕ",
+    "howTitle": "ካብ ቀዳማይ ገጽ ክሳዕ መንጃ ፍቓድ ብሰለስተ ስጉምትታት",
+    "howSubtitle": "መልስታት ብልቢ ምሓዝ ጥራይ ዘይኮነስ ሓቀኛ ምርዳእ ዝሃንጽ ንጹር መገዲ።",
+    "step1Title": "ተማሃሩ",
+    "step1Body": "መምርሒ ስልጠና መዘውርቲ ምዕራፍ ብምዕራፍ፣ ምስ ምልክታትን ስእልታትን፣ ብቋንቋኹም ኣንብቡ።",
+    "step2Title": "ተለማመዱ",
+    "step2Body": "ሕቶታት ብኣርእስቲ መልሱ። ነፍሲ ወከፍ መልሲ ምስ መብርሂ ስለ ዝመጽእ፣ ጌጋታት ናብ ፍልጠት ይቕየሩ።",
+    "step3Title": "ርእስኹም ፈትኑ",
+    "step3Body": "ከም ናይ ሓቂ ፈተና ዝተዳለዉ ግዜ ዝተወሰነሎም ሞዴል ፈተናታት ውሰዱ። ድሉውነትኩም ልዑል ምስ ኮነ፣ ናይ ፈተና ቆጸራ ሓዙ።",
+    "featuresEyebrow": "ዘድልየኩም ኩሉ",
+    "featuresTitle": "ኢትዮጵያውያን ብሓቂ ምዝዋር ብዝመሃሩሉ መገዲ ዝተሃንጸ",
+    "featuresSubtitle": "ቅድሚ ኹሉ ንጹር ኣምሓርኛ፣ ኩሎም ቀንዲ ቋንቋታት፣ ብዘይ ዳታ ምስራሕ ዘየቋርጽ ኣፕን።",
+    "featureReadingTitle": "ብቐሊሉ ዝንበብ መምርሒ",
+    "featureReadingBody": "ነፍሲ ወከፍ ምዕራፍ መምርሒ ስልጠና መዘውርቲ ምስ ምልክታትን ስእልታትን ብንጹር ተሰሪዑ።",
+    "featureBankTitle": "ባንኪ ሕቶታት ምስ መብርሂ",
+    "featureBankBody": "ብኣርእስቲ ዝተሰርዑ ከም ናይ ፈተና ሕቶታት፣ ነፍሲ ወከፍ ሓጺርን ንጹርን መብርሂ ዘለዎ።",
+    "featureMockTitle": "ናይ ሓቂ ዝመስሉ ሞዴል ፈተናታት",
+    "featureMockBody": "ከም ናይ ሓቂ ፈተና ካብ ኩሎም ኣርእስታት ዝተዋጽኡ ግዜ ዝተወሰነሎም ፈተናታት፣ ኣብ መወዳእታ ውጽኢትን ገምጋምን።",
+    "featureOfflineTitle": "ብዘይ ኢንተርነት ዝሰርሕ ሞባይል ኣፕ",
+    "featureOfflineBody": "ሓደ ግዜ ኣውሪድኩም ኣብ ኣውቶቡስ ወይ ኣብ ገጠር ኣጽንዑ። ናብ ኢንተርነት ምስ ተመለስኩም ምዕባለኹም ይመሳሰል።",
+    "featureSignsTitle": "ኩሎም ምልክታት ትራፊክ",
+    "featureSignsBody": "ናይ መጠንቀቕታ፣ ናይ ቁጽጽርን ናይ ሓበሬታን ምልክታት ምስ ትርጉሞም፣ ብጉጅለ ዝተሰርዑን ክድለዩ ዝኽእሉን።",
+    "featureLanguagesTitle": "ኣርባዕተ ቋንቋታት",
+    "featureLanguagesBody": "ኣምሓርኛ፣ ኣፋን ኦሮሞ፣ ትግርኛን እንግሊዝኛን። ብዘይ ተወሳኺ ክፍሊት ኣብ ዝኾነ ግዜ ቀይሩ።",
+    "pricingEyebrow": "ቀሊል ዋጋ",
+    "pricingTitle": "ብናጻ ጀምሩ። ምስ ተዳለኹም ኣማሓይሹ።",
+    "pricingSubtitle": "ሕቶታት ምልክታት ትራፊክ፣ ሓደ ምሉእ ምዕራፍን ሓደ ሞዴል ፈተናን ናጻ እዮም። መደባት ባዕሎም ዘይሕደሱ ሓደ ግዜ ክፍሊታት እዮም።",
+    "pricingCta": "ኩሎም መደባት ኣወዳድሩ",
+    "faqEyebrow": "ተደጋገምቲ ሕቶታት",
+    "faqTitle": "ተማሃሮ ዝሓትዎም ሕቶታት",
+    "faq": {
+      "free": {
+        "q": "ብናጻ እንታይ ክገብር እኽእል?",
+        "a": "ኩሎም ሕቶታት ምልክታት ትራፊክ ክትለማመዱ፣ ብዛዕባ ጠባይ ምዝዋር ዘሎ ምዕራፍ ብምሉኡ (ከምኡ'ውን ቀዳማይ ኣንቀጽ ናይ ኩሎም ካልኦት ክፍልታት) ከተንብቡ፣ ሓደ ምሉእ ሞዴል ፈተና ክትወስዱ ትኽእሉ ኢኹም።"
+      },
+      "manual": {
+        "q": "እቲ ትሕዝቶ ኣብ ወግዓዊ ጽሑፍ ዝተመስረተ ድዩ?",
+        "a": "እወ። ትምህርትታትን ሕቶታትን ንቲዮሪ ፈተና ንምድላው ዘገልግል መምርሒ ስልጠና መዘውርቲ ኢትዮጵያ ይስዕቡ። ሓድሽ ሕግታት ኩሉ ግዜ ምስ ቤት ትምህርቲ ምዝዋርኩምን ምስ ሰበ-ስልጣን ትራንስፖርትን ኣረጋግጹ።"
+      },
+      "languages": {
+        "q": "ኣየኖት ቋንቋታት ኣለዉ?",
+        "a": "ኣምሓርኛ፣ ኣፋን ኦሮሞ፣ ትግርኛን እንግሊዝኛን። ቋንቋ ኣብ ዝኾነ ግዜ ክትቕይሩ ትኽእሉ ኢኹም።"
+      },
+      "offline": {
+        "q": "ብዘይ ኢንተርነት ይሰርሕ ድዩ?",
+        "a": "ናይ ኣንድሮይድ ኣፕ ድሕሪ ቀዳማይ ምውራድ ብዘይ ኢንተርነት ይሰርሕ፣ ምስ ተራኸብኩም ድማ ምዕባለኹም የመሳስል። እቲ መርበብ ሓበሬታ ግን ርክብ ኢንተርነት የድልዮ።"
+      },
+      "payment": {
+        "q": "ብኸመይ እኸፍል?",
+        "a": "ብቐጥታ ብTelebirr፣ ወይ ብመንገዲ ArifPay ብCBE Birr፣ M-Pesa፣ ካርድታት ባንክን ካልኦትን። ነፍሲ ወከፍ መደብ ሓደ ግዜ ክፍሊት እዩ።"
+      },
+      "devices": {
+        "q": "ሓደ ኣካውንት ኣብ ብዙሓት መሳርሒታት ክጥቀም እኽእል ድየ?",
+        "a": "እወ። ኣብ መርበብ ሓበሬታን ኣብ ስልክኹምን ሓደ ኣካውንት ተጠቐሙ። ብዘይ ኢንተርነት ምጥቃም ንነፍሲ ወከፍ መደብ ኣብ ውሱናት መሳርሒታት ጥራይ እዩ።"
+      }
+    },
+    "appEyebrow": "ሞባይል ኣፕ",
+    "appTitle": "ዜይ ድራይቭ ምሳኹም ሒዝኩም ተንቀሳቐሱ፣ ብዘይ ኢንተርነት'ውን",
+    "appBody": "ብኣንድሮይድ ኣፕ ኣብ ጉዕዞ ኣጽንዑ። ትምህርትታት፣ ሕቶታትን ሞዴል ፈተናታትን ብዘይ ሞባይል ዳታ ይሰርሑ።"
+  },
+  "home": {
+    "greetingMorning": "ከመይ ሓዲርኩም",
+    "greetingAfternoon": "ከመይ ውዒልኩም",
+    "greetingEvening": "ከመይ ኣምሲኹም",
+    "welcome": "ንምልምማድ ድሉዋት ዶ ኢኹም?",
+    "welcomeName": "እንቋዕ ብደሓን መጻእኩም፣ {name}",
+    "studyingFor": "ትዳለውሉ ዘለኹም፡",
+    "upgradeTitle": "ኩሎም ኣርእስታትን ደረት ዘይብሉ ሞዴል ፈተናን ክፈቱ",
+    "upgradeBody": "ሓደ ግዜ ክፍሊት፣ ባዕሉ ምሕዳስ የለን። ብTelebirr ኣብ ሰከንድታት ክፈሉ።",
+    "upgradeCta": "መደባት ርኣዩ",
+    "premiumUntil": "ፕሪሚየም ክሳዕ {date} ንጡፍ እዩ።",
+    "premiumLifetime": "ዕድመ ልኽ ናይ ፕሪሚየም ተጠቃምነት ኣለኩም።",
+    "practiceTitle": "ብኣርእስቲ ተለማመዱ",
+    "practiceBody": "ሕቶታት ኣርእስቲ ብኣርእስቲ ምስ መብርሂ መልሱ።",
+    "mockTitle": "ሞዴል ፈተና",
+    "mockBody": "ከም ናይ ሓቂ ፈተና ዝተዳለወ ግዜ ዝተወሰነሉ ፈተና።",
+    "signsTitle": "ምልክታት ትራፊክ",
+    "signsBody": "ነፍሲ ወከፍ ምልክትን ትርጉሙን ተማሃሩ።",
+    "savedTitle": "ዝተዓቀቡ ሕቶታት",
+    "savedBody": "ምልክት ዝገበርኩምሎም ሕቶታት ከልሱ።",
+    "appTitle": "ብሞባይል ኣፕ ብዘይ ኢንተርነት ኣጽንዑ",
+    "appBody": "ትምህርትታትን ሕቶታትን ብዘይ ሞባይል ዳታ ምስራሕ ይቕጽሉ።",
+    "help": "ሓገዝ ትደልዩ ዶ? ርኸቡና",
+    "bookTitle": "መምሃሪ መጽሓፍ ምዝዋር",
+    "bookBody": "ወግዓዊ ትሕዝቶ ትምህርቲ ብምዕራፍ ብምዕራፍ ኣንብቡ።"
+  },
+  "planCard": {
+    "label": "መደብኩም",
+    "premium": "ፕሪሚየም",
+    "free": "ናጻ",
+    "active": "ንጡፍ",
+    "endingSoon": "ቀልጢፉ ይውዳእ",
+    "until": "ክሳዕ {date} ምሉእ ተጠቃምነት ({days, plural, =1 {1 መዓልቲ ተሪፉ} other {# መዓልትታት ተሪፎም}})",
+    "lifetime": "ዕድመ ልኽ ተጠቃምነት",
+    "freeBody": "ሕቶታት ምልክታት ትራፊክ፣ ሓደ ምዕራፍን ሓደ ሞዴል ፈተናን ናጻ እዮም። ኩሉ ንምኽፋት ኣማሓይሹ።",
+    "upgrade": "ናብ ፕሪሚየም ኣማሓይሹ",
+    "extend": "ግዜ ኣናውሕ",
+    "noRenew": "መደብኩም ባዕሉ ኣይሕደስን። እንደገና እንተ ገዚእኩም ግዜ ይውሰኽ።"
+  },
+  "authCommon": {
+    "brandName": "ዜይ ድራይቭ",
+    "brandNameAlt": "Zey Drive",
+    "panelTitle": "ፈተና ቲዮሪ መንጃ ፍቓድኩም ብርግጽነት ሕለፉ",
+    "panelSubtitle": "ብቋንቋኹም ኣጽንዑ፣ ከም ናይ ፈተና ብዝኾኑ ሕቶታት ተለማመዱ፣ ምዕባለኹም ድማ ተኸታተሉ።",
+    "panelPoint1": "ከም ናይ ሓቂ ፈተና ዝተዳለዉ ሕቶታት ልምምድ",
+    "panelPoint2": "ውጽኢቱ ብቕጽበት ዝርአ ምሉእ ሞዴል ፈተና",
+    "panelPoint3": "ምልክታት ትራፊክን ንጹር መብርሂን ብቋንቋኹም",
+    "showPassword": "መሕለፊ ቓል ኣርኢ",
+    "hidePassword": "መሕለፊ ቓል ሓብእ",
+    "orContinueWithEmail": "ወይ ብኢሜይል ቀጽሉ",
+    "strengthLabel": "ሓይሊ መሕለፊ ቓል፡ {level}",
+    "strengthWeak": "ድኹም",
+    "strengthFair": "ማእከላይ",
+    "strengthGood": "ጽቡቕ",
+    "strengthStrong": "ሓያል",
+    "reqLength": "ብውሑዱ 8 ፊደላት",
+    "reqUppercase": "ሓደ ዓቢ ፊደል እንግሊዝኛ (A–Z)",
+    "reqNumber": "ሓደ ቁጽሪ",
+    "reqSymbol": "ሓደ ምልክት (ንኣብነት ! @ #)"
+  },
+  "forgotPasswordPage": {
+    "title": "መሕለፊ ቓልኩም ረሲዕኩም ዶ?",
+    "subtitle": "ኣይትሻቐሉ። ኢሜይልኩም ኣእትዉ፣ መሕለፊ ቓል ዘሐድስ ሊንክ ክንሰደልኩም ኢና።",
+    "emailLabel": "ኢሜይል",
+    "emailPlaceholder": "name@example.com",
+    "emailRequired": "በጃኹም ኢሜይልኩም ኣእትዉ።",
+    "invalidEmail": "እቲ ኢሜይል ቅኑዕ ኣይመስልን። በጃኹም ኣረጋግጽዎ።",
+    "sendFailed": "ሊንክ ክንሰድድ ኣይከኣልናን። በጃኹም እንደገና ፈትኑ።",
+    "sending": "ይለኣኽ ኣሎ…",
+    "sendLink": "ሊንክ ምሕዳስ ስደድ",
+    "rememberPassword": "ዘኪርኩምዎ ዶ?",
+    "signIn": "እተዉ",
+    "successTitle": "ኢሜይልኩም ርኣዩ",
+    "successSubtitle": "ሊንክ ምሕዳስ ተላኢኹ ኣሎ።",
+    "successBody": "ናብ <strong>{email}</strong> ሊንክ ሰዲድና ኣለና። ሓድሽ መሕለፊ ቓል ንምምራጽ ክፈትዎ።",
+    "spamHint": "እንተ ዘይረኺብኩምዎ፣ ናይ spam ፎልደርኩም ርኣዩ፣ ወይ ድሕሪ ቁሩብ ደቓይቕ እንደገና ፈትኑ።",
+    "tryDifferentEmail": "ካልእ ኢሜይል ተጠቐሙ"
+  },
+  "resetPasswordPage": {
+    "title": "ሓድሽ መሕለፊ ቓል ኣቐምጡ",
+    "subtitle": "ክትዝክርዎ እትኽእሉ ሓያል መሕለፊ ቓል ሕረዩ።",
+    "newPasswordLabel": "ሓድሽ መሕለፊ ቓል",
+    "confirmPasswordLabel": "ሓድሽ መሕለፊ ቓል ኣረጋግጹ",
+    "passwordRequired": "በጃኹም ሓድሽ መሕለፊ ቓል ኣእትዉ።",
+    "passwordMinLength": "ብውሑዱ 8 ፊደላት ተጠቐሙ።",
+    "confirmRequired": "በጃኹም መሕለፊ ቓልኩም እንደገና ጽሓፉ።",
+    "passwordsNoMatch": "መሕለፊ ቓላት ኣይመሳሰሉን።",
+    "passwordsMatch": "መሕለፊ ቓላት ይመሳሰሉ",
+    "passwordsNotYet": "መሕለፊ ቓላት ገና ኣይተመሳሰሉን",
+    "resetFailed": "መሕለፊ ቓልኩም ክንቕይር ኣይከኣልናን። በጃኹም እንደገና ፈትኑ።",
+    "resetting": "ይዕቀብ ኣሎ…",
+    "resetButton": "ሓድሽ መሕለፊ ቓል ዓቅብ",
+    "rememberPassword": "ዘኪርኩምዎ ዶ?",
+    "signIn": "እተዉ",
+    "invalidTokenTitle": "እዚ ሊንክ ኣይሰርሕን",
+    "invalidTokenBody": "ሊንክ ምሕዳስ የለን ወይ ግዜኡ ሓሊፉ እዩ።",
+    "requestNewLink": "ሓድሽ ሊንክ ሕተቱ",
+    "successTitle": "መሕለፊ ቓል ተቐይሩ!",
+    "successSubtitle": "ኩሉ ድሉው እዩ።",
+    "successBody": "መሕለፊ ቓልኩም ተቐይሩ ኣሎ። ሕጂ ብሓድሽ መሕለፊ ቓልኩም ክትኣትዉ ትኽእሉ ኢኹም።",
+    "goToSignIn": "ናብ መእተዊ ኪዱ",
+    "redirecting": "ኣብ ውሽጢ ቁሩብ ሰከንድታት ናብ መእተዊ ገጽ ክትውሰዱ ኢኹም…"
+  },
+  "accountDeletionPage": {
+    "title": "ኣካውንት ዜይ ድራይቭኩም ምድምሳስ",
+    "intro": "ኣካውንት ዜይ ድራይቭኩምን ምስኡ ዝተኣሳሰረ ሓበሬታን ብኸመይ ከም እትድምስሱ።",
+    "registeredTitle": "ዝተመዝገቡ ተጠቀምቲ",
+    "registeredBody": "ኣካውንትኩም ባዕልኹም ካብ ገጽ ፕሮፋይል ኣብ ኣፕ ዜይ ድራይቭ ወይ ካብ ገጽ ፕሮፋይል ኣብ መርበብ ሓበሬታ ክትድምስስዎ ትኽእሉ ኢኹም።",
+    "step1": "ኣፕ ወይ መርበብ ሓበሬታ ዜይ ድራይቭ ክፈቱ እሞ እተዉ።",
+    "step2": "ናብ ፕሮፋይልኩም ኪዱ።",
+    "step3": "ኣማራጺ ምድምሳስ ኣካውንት ሕረዩ።",
+    "step4": "ኣካውንትኩም ክትድምስሱ ከም እትደልዩ ኣረጋግጹ።",
+    "openProfile": "ናብ ፕሮፋይለይ ኪድ",
+    "whatDeletedTitle": "እንታይ ይድምሰስ?",
+    "deletedAccount": "ከም ስምኩምን ኣድራሻ ኢሜይልኩምን ዝኣመሰሉ ሓበሬታ ኣካውንት",
+    "deletedProgress": "ምዕባለ ትምህርትኹም፣ ታሪኽ ልምምድኩምን ውጽኢታት ሞዴል ፈተናኹምን",
+    "deletedPreferences": "ከም ቋንቋን ደረጃ መንጃ ፍቓድን ዝኣመሰሉ ዝዓቀብኩምዎም ቅጥዕታት",
+    "retentionNote": "ኣካውንት ምድምሳስ ክምለስ ኣይክእልን። ብሕጊ ክንዕቅቦም ዝግብኣና መዛግብቲ፣ ከም መዛግብቲ ክፍሊት፣ ሕጊ ክሳብ ዝሓትቶ ግዜ ጥራይ ይዕቀቡ።",
+    "guestTitle": "ጋሻ ተጠቀምቲ (ኣብ ሞባይል ኣፕ ጥራይ)",
+    "guestBody1": "ኣገልግሎት ጋሻ ኣብ ሞባይል ኣፕ ዜይ ድራይቭ ጥራይ እዩ ዘሎ። ኣብ መርበብ ሓበሬታ ናይ ጋሻ ኣካውንት የለን።",
+    "guestBody2": "ጋሻ ተጠቀምቲ ኣብ ውሽጢ ኣፕ ታሪኾም ዳግም ክጅምሩ ይኽእሉ። እዚ ዘሎ ሓበሬታ ታሪኽ ጋሻ ይድምስስ፣ ሓድሽን ባዶን ናይ ጋሻ ኣካውንት ድማ ባዕሉ ይፍጠር።",
+    "helpTitle": "ሓገዝ ትደልዩ ዶ?",
+    "helpBody": "ጸገም እንተ ኣጋጢሙኩም፣ ወይ ኣፕ ወይ መርበብ ሓበሬታ ክትከፍቱ እንተ ዘይከኣልኩም፣ ካብቲ ምስ ኣካውንትኩም ዝተኣሳሰረ ኢሜይል ጽሓፉልና፤ ኣካውንትኩም ንምድምሳስ ክንሕግዘኩም ኢና።",
+    "contactForm": "ፎርም ርክብ ተጠቐሙ",
+    "emailSubject": "ሕቶ ምድምሳስ ኣካውንት",
+    "privacyNote": "ሓበሬታኹም ብኸመይ ከም እንሕዞ ንምፍላጥ <link>ፖሊሲ ብሕትውናና</link> ኣንብቡ።"
+  },
+  "revisionResultsPage": {
+    "title": "ልምምድ ተዛዚሙ",
+    "subtitle": "ካብ {total} ሕቶታት {correct} ብትኽክል መሊስኩም",
+    "accuracy": "ትኽክል",
+    "verdictGreat": "ብጣዕሚ ጽቡቕ ስራሕ",
+    "verdictGood": "ጽቡቕ ምዕባለ",
+    "verdictKeepGoing": "ልምምድ ቀጽሉ",
+    "correct": "ትኽክል",
+    "incorrect": "ጌጋ",
+    "points": "ነጥብታት",
+    "nextActions": "ቀጺሉ እንታይ?",
+    "startNewSession": "ሓድሽ ልምምድ ጀምሩ",
+    "reviewFlagged": "ዝተዓቀቡ ሕቶታት ከልሱ",
+    "backToPractice": "ናብ ልምምድ ተመለሱ",
+    "viewLeaderboard": "ደረጃ ተወዳደርቲ ርኣዩ",
+    "breakdown": "ዝርዝር ሕቶታት",
+    "questionNumber": "ሕቶ {index}",
+    "pointsShort": "+{count} ነጥቢ",
+    "noQuestions": "ኣብዚ ልምምድ ሕቶ የለን"
+  },
+  "trafficSignsPage": {
+    "title": "ምልክታት ትራፊክ",
+    "subtitle": "ኩሎም ምልክታት ጽርግያን ትርጉሞምን ተማሃሩ።",
+    "categoriesCount": "{count, plural, one {# ምድብ} other {# ምድባት}}",
+    "viewSigns": "ምልክታት ርኣዩ",
+    "loadError": "ምድባት ምልክታት ክጽዓኑ ኣይከኣሉን",
+    "emptyTitle": "ገና ምልክት የለን",
+    "emptyBody": "ምልክታት ትራፊክ ምስ ተወሰኹ ኣብዚ ክርኣዩ እዮም።",
+    "premiumTitle": "ትሕዝቶ ፕሪሚየም",
+    "premiumBody": "ኩሎም ምልክታት ትራፊክ ንምኽፋት ናብ ፕሪሚየም ኣማሓይሹ።",
+    "premiumCta": "መደባት ርኣዩ"
+  },
+  "contactPage": {
+    "title": "ሓገዝን ደገፍን",
+    "subtitle": "እንታይ ከም ዘድልየኩም ንገሩና፣ ጉጅለና ክምልሰልኩም እዩ።",
+    "formTitle": "መልእኽቲ ስደዱልና",
+    "formDescription": "ነፍሲ ወከፍ መልእኽቲ ነንብብ፣ ብዝተኻእለ መጠን ቀልጢፍና ድማ ንምልስ።",
+    "sendingAs": "ብስም {name} ይለኣኽ",
+    "nameLabel": "ስምኩም",
+    "namePlaceholder": "ምሉእ ስም",
+    "emailLabel": "ኣድራሻ ኢሜይል",
+    "emailPlaceholder": "you@example.com",
+    "topicLabel": "ኣርእስቲ",
+    "topicPlaceholder": "ኣርእስቲ ሕረዩ",
+    "topics": {
+      "account": "ኣካውንትን ምእታውን",
+      "payment": "ክፍሊትን መደብን",
+      "content": "ሕቶታትን ትሕዝቶ ትምህርትን",
+      "technical": "ቴክኒካዊ ጸገም",
+      "feedback": "ርእይቶ ወይ ሓሳብ",
+      "other": "ካልእ ጉዳይ"
+    },
+    "messageLabel": "መልእኽቲ",
+    "messagePlaceholder": "ሕቶኹም ወይ ዘጋጠመኩም ጸገም ግለጹ…",
+    "charCount": "{count} / {max}",
+    "submit": "መልእኽቲ ስደዱ",
+    "sending": "ይለኣኽ ኣሎ…",
+    "errors": {
+      "nameRequired": "በጃኹም ስምኩም ኣእትዉ።",
+      "nameTooLong": "ስምኩም ካብ {max} ፊደላት ክውሕድ ኣለዎ።",
+      "emailRequired": "በጃኹም ኣድራሻ ኢሜይልኩም ኣእትዉ።",
+      "emailInvalid": "ቅኑዕ ኣድራሻ ኢሜይል ኣእትዉ።",
+      "emailTooLong": "ኢሜይልኩም ካብ {max} ፊደላት ክውሕድ ኣለዎ።",
+      "topicRequired": "በጃኹም ኣርእስቲ ሕረዩ።",
+      "messageRequired": "በጃኹም መልእኽቲ ጽሓፉ።",
+      "messageTooLong": "መልእኽትኹም ካብ {max} ፊደላት ክውሕድ ኣለዎ።"
+    },
+    "sendFailedTitle": "መልእኽትኹም ኣይተላእከን",
+    "sendFailed": "በጃኹም ርክብ ኢንተርነትኩም ኣረጋግጹ እሞ እንደገና ፈትኑ።",
+    "successTitle": "መልእኽቲ ተላኢኹ",
+    "successBody": "ስለ ዝረኸብኩምና የቐንየልና። ብዝተኻእለ መጠን ቀልጢፍና ክንምልሰልኩም ኢና።",
+    "referenceLabel": "ቁጽሪ መወከሲ መልእኽትኹም",
+    "copyReference": "ቁጽሪ መወከሲ ቅዳሕ",
+    "copied": "ተቐዲሑ",
+    "guestHint": "ነዚ ቁጽሪ መወከሲ ዓቕብዎ። መልስታት ንምክትታል ምስ ኢሜይልኩም ከድልየኩም እዩ።",
+    "userHint": "ነዚ ዝርርብ ካብ ፕሮፋይልኩም ክትከታተልዎ ትኽእሉ ኢኹም።",
+    "trackCta": "ነዚ መልእኽቲ ተኸታተሉ",
+    "viewMessages": "መልእኽትታተይ ርአ",
+    "redirecting": "ናብ መልእኽትታትኩም ንወስደኩም ኣለና…",
+    "sendAnother": "ካልእ መልእኽቲ ስደዱ",
+    "side": {
+      "title": "ካልኦት መገድታት ሓገዝ",
+      "emailTitle": "ብኢሜይል ርኸቡና",
+      "emailBody": "ኢሜይል ትመርጹ ዶ? ብቐጥታ ጽሓፉልና።",
+      "faqTitle": "ተደጋገምቲ ሕቶታት",
+      "faqBody": "ብዙሓት መልስታት ኣብ ተደጋገምቲ ሕቶታትና ኣለዉ።",
+      "faqCta": "ተደጋገምቲ ሕቶታት ኣንብቡ",
+      "trackTitle": "ድሮ መልእኽቲ ሰዲድኩም ዶ?",
+      "trackBody": "መልሲ እንተሎ ንምፍላጥ ቁጽሪ መወከሲን ኢሜይልን ተጠቐሙ።",
+      "trackCta": "መልእኽቲ ተኸታተሉ"
+    }
+  },
+  "contactTrackPage": {
+    "title": "መልእኽትኹም ተኸታተሉ",
+    "subtitle": "መልሲ ጉጅለና ንምርኣይ ቁጽሪ መወከሲን ኢሜይልኩምን ኣእትዉ።",
+    "lookupTitle": "መልእኽትኹም ድለዩ",
+    "lookupDescription": "ቁጽሪ መወከሲ መልእኽትኹም ምስ ሰደድኩም ተዋሂቡኩም ነይሩ።",
+    "referenceLabel": "ቁጽሪ መወከሲ",
+    "referencePlaceholder": "ንኣብነት 10000001",
+    "emailLabel": "ኣድራሻ ኢሜይል",
+    "emailPlaceholder": "you@example.com",
+    "submit": "መልእኽቲ ድለ",
+    "searching": "ይደሊ ኣሎ…",
+    "errors": {
+      "missingFields": "ቁጽሪ መወከሲን ኢሜይልን ክልቲኦም ኣእትዉ።",
+      "emailInvalid": "ቅኑዕ ኣድራሻ ኢሜይል ኣእትዉ።",
+      "notFound": "ነቲ መልእኽቲ ክንረኽቦ ኣይከኣልናን። ቁጽሪ መወከሲን ኢሜይልን ኣረጋግጹ።",
+      "replyFailed": "መልስኹም ኣይተላእከን። በጃኹም እንደገና ፈትኑ።"
+    },
+    "newSearch": "ሓድሽ ምድላይ",
+    "createdAt": "ዝተኸፍተሉ፡ {date}",
+    "status": {
+      "NEW": "ሓድሽ",
+      "READ": "ተራእዩ",
+      "REPLIED": "ተመሊሱ",
+      "CLOSED": "ተዓጽዩ"
+    },
+    "conversation": "ዝርርብ",
+    "you": "ንስኹም",
+    "support": "ደገፍ ዜይ ድራይቭ",
+    "replyLabel": "መልሲ ወስኹ",
+    "replyPlaceholder": "መልስኹም ጽሓፉ…",
+    "sendReply": "መልሲ ስደዱ",
+    "replySent": "መልስኹም ተላኢኹ።",
+    "closedNotice": "እዚ መልእኽቲ ተዓጽዩ ስለ ዘሎ፣ ተወሳኺ መልሲ ክውሰኽ ኣይከኣልን።",
+    "newMessagePrompt": "ሓድሽ መልእኽቲ ክትሰዱ ትደልዩ ዶ?",
+    "contactUs": "ደገፍ ርኸቡ"
+  },
+  "legal": {
+    "eyebrow": "ሕጋዊ",
+    "lastUpdated": "ንመወዳእታ ግዜ ዝተመሓየሸሉ፡ {date}",
+    "updatedDate": "ዕለት 2 ታሕሳስ 2019 ዓ.ም. (11 ዲሰምበር 2026 ብኣቆጻጽራ ፈረንጂ)",
+    "contents": "ትሕዝቶ",
+    "questionsTitle": "ብዛዕባ እዚ ሰነድ ሕቶ ኣለኩም ዶ?",
+    "questionsBody": "ብ{email} ጽሓፉልና፤ ጉጅለና ብዝተኻእለ መጠን ቀልጢፉ መልሲ ክህበኩም እዩ። ከምኡ'ውን [ገጽ ርክብና](/contact) ክትጥቀሙ ትኽእሉ ኢኹም።",
+    "otherDocuments": "ካልኦት ሕጋውያን ሰነዳት"
+  },
+  "termsPage": {
+    "title": "ውዕል ኣገልግሎት",
+    "metaDescription": "Zey Drive፣ ንኢትዮጵያ ዝተዳለወ ናይ መንጃ ፍቓድ ቲዮሪ መለማመዲ ኣፕ፣ ክትጥቀሙ ከለኹም ተፈጻምነት ዘለዎም ውዕላትን ኩነታትን።",
+    "intro": "እዚ ውዕል ኣገልግሎት Zey Drive ንምጥቃም ዘድልዩ ሕግታት የብርህ፤ እዚ ድማ ኣካውንት፣ ናይ ፕሪሚየም መደባት ተጠቃምነት፣ ክፍሊት፣ ምምላስ ገንዘብን ብዘይ ኢንተርነት ምጥቃም ሞባይል ኣፕን የጠቓልል። ኣካውንት ቅድሚ ምኽፋትኩም ወይ ክፍሊት ቅድሚ ምፍጻምኩም፣ በጃኹም ብጥንቃቐ ኣንብብዎ።",
+    "sections": [
+      {
+        "id": "about",
+        "title": "ብዛዕባ Zey Drive ከምኡ'ውን ብዛዕባ እዚ ውዕል",
+        "paragraphs": [
+          "Zey Drive («Zey Drive»፣ «ንሕና»፣ «ናትና» ወይ «ንዓና») ኣብ ኢትዮጵያ ንዝርከቡ ተማሃሮ መዘውርቲ ዝተዳለወ ናይ መንጃ ፍቓድ ቲዮሪ መለማመዲ ኣገልግሎት እዩ። እቲ ኣገልግሎት ከም ናይ መርበብ ሓበሬታ ኣፕን ንኣንድሮይድን ንiOSን ዝተዳለዉ ሞባይል ኣፕታትን ይቐርብ (ብሓባር «እቲ ኣገልግሎት» ተባሂሎም ይጽውዑ)።",
+          "እዚ ውዕል ኣገልግሎት («እቲ ውዕል») ኣብ መንጎኹምን Zey Driveን ዘሎ ኣሳሪ ስምምዕ እዩ። ኣካውንት ብምኽፋት፣ መደብ ተጠቃምነት ብምዕዳግ ወይ ነቲ ኣገልግሎት ብዝኾነ ካልእ መገዲ ብምጥቃም፣ ነዚ ውዕል ከም ዘንበብኩምዎ፣ ከም ዝተረዳእኩምዎን ከም ዝተቐበልኩምዎን ተረጋግጹ። እንተ ዘይተሰማማዕኩም፣ በጃኹም ነቲ ኣገልግሎት ኣይትጠቐሙ።"
+        ]
+      },
+      {
+        "id": "independence",
+        "title": "ምንጪ ትሕዝቶን ርእሰ-ምኽኣልን",
+        "paragraphs": [
+          "ትምህርትታትናን ሕቶታት ልምምድናን ኣብ መምርሒ ስልጠና መዘውርቲ ኢትዮጵያ ዝተመስረቱ ኮይኖም፣ ቢሮታት ትራንስፖርት ክልላት ዝጥቀምሉ ወግዓዊ ኣቀራርባ ሕቶታት ይስዕቡ።",
+          "Zey Drive ርእሱ ዝኸኣለ ብሕታዊ ኣገልግሎት እዩ። ምስ ዝኾነ ፈደራላዊ ወይ ክልላዊ ሰበ-ስልጣን መንግስቲ፣ ቢሮ ትራንስፖርት፣ ቤት ጽሕፈት ፍቓድ መንጃ ወይ ቤት ትምህርቲ ምዝዋር ዝኾነ ምትእስሳር የብሉን፤ ብኣታቶም ኣይጸደቐን፤ ኣብ ክንዳኦም ኮይኑ'ውን ኣይሰርሕን።",
+          "ትሕዝቶና ቅኑዕን ብግዚኡ ዝተሓደሰን ንኽኸውን ብትግሃት ንሰርሕ፤ ይኹን እምበር ሕግታት፣ እቲ መምርሕን ኣቀራርባ ፈተናን ክቕየሩ ይኽእሉ እዮም። Zey Drive ሓጋዚ መጽናዕቲ ጥራይ እዩ። ንወግዓዊ መምርሒ፣ ንስሩዕ ስልጠና መዘውርቲ ወይ ንወግዓዊ ፈተና ኣይትክእን፤ ምጥቃሙ'ውን ዝኾነ ፈተና ከም እትሓልፉ ወይ መንጃ ፍቓድ ከም እትረኽቡ ውሕስነት ኣይህብን።"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "ነቲ ኣገልግሎት መን ክጥቀመሉ ይኽእል",
+        "paragraphs": [
+          "ነቲ ኣገልግሎት ንምጥቃም፡"
+        ],
+        "items": [
+          "ብመሰረት ሕጊ ኢትዮጵያ ኣሳሪ ስምምዕ ንምእታው ሕጋዊ ዓቕሚ ክህልወኩም ኣለዎ፤ እንተዘይኮይኑ ነቲ ኣገልግሎት ብፍቓድን ቁጽጽርን ወላዲ ወይ ሕጋዊ ኣላዪ ክትጥቀምሉ ኣለኩም፤",
+          "ኣብ እዋን ምዝገባ ቅኑዕን ምሉእን ሓበሬታ ክትህቡን ነቲ ሓበሬታ ብግዚኡ ከተሐድስዎን ኣለኩም፤ ከምኡ'ውን",
+          "ነዚ ውዕል ብምጥሓስ ቅድሚ ሕጂ ነቲ ኣገልግሎት ካብ ምጥቃም ዝተኸልከልኩም ክትኮኑ የብልኩምን።"
+        ]
+      },
+      {
+        "id": "account",
+        "title": "ኣካውንትኩም",
+        "paragraphs": [
+          "ብኢመይል ኣድራሻ ወይ ብቁጽሪ ስልኪ ክትምዝገቡ ትኽእሉ ኢኹም። ኣብ መርበብ ሓበሬታን ኣብ ሞባይል ኣፕታትን መጽናዕትኹም ክትቕጽሉ ምእንቲ፣ ኣካውንትኩም ምዕባለ ልምምድኩም፣ ውጽኢት ሞዴል ፈተናታትኩምን ምልክት ዝገበርኩምሎም ሕቶታትን የቐምጥ።"
+        ],
+        "items": [
+          "መሕለፊ ቃልኩምን ኮዳት መረጋገጺኹምን ብምስጢር ምሕላው፣ ከምኡ'ውን ብኣካውንትኩም ንዝፍጸሙ ኩሎም ንጥፈታት ሓላፍነት ናትኩም እዩ።",
+          "ኣካውንትኩም ውልቃዊ እዩ። ንኻልእ ሰብ ከተካፍልዎ፣ ክትሸጥዎ፣ ከተለቕሕዎ ወይ ከተሕልፍዎ የብልኩምን።",
+          "ካልእ ሰብ ናብ ኣካውንትኩም ከም ዝኣተወ እንተ ጠርጢርኩም፣ መሕለፊ ቃልኩም ቀይሩ፤ ብቕጽበት ድማ ብ{email} ርኸቡና።"
+        ]
+      },
+      {
+        "id": "languages",
+        "title": "ቋንቋታት",
+        "paragraphs": [
+          "እቲ ኣገልግሎትን እዚ ውዕልን ብኣምሓርኛ፣ ብኣፋን ኦሮሞ፣ ብትግርኛን ብእንግሊዝኛን ይርከቡ። ቋንቋ ኣብ ዝኾነ ግዜ ክትቕይሩ ትኽእሉ ኢኹም። ኣብ መንጎ ናይ ቋንቋ ቅዳሓት እዚ ውዕል ዝኾነ ፍልልይ እንተ ተረኺቡ፣ እቲ ናይ ኣምሓርኛ ቅዳሕ ቀዳምነት ኣለዎ።"
+        ]
+      },
+      {
+        "id": "premium",
+        "title": "ናይ ፕሪሚየም መደባት ተጠቃምነትን ክፍሊትን",
+        "paragraphs": [
+          "ገለ ክፋል ናይቲ ኣገልግሎት ናጻ እዩ። ናይ ፕሪሚየም ትሕዝቶታትን ባህርያትን ዝኽፈቱ መደብ ተጠቃምነት ብምዕዳግ እዩ። እቲ መደብ ንዝተወሰነ ግዜ (ንኣብነት ን1 ወርሒ፣ ን6 ኣዋርሕ ወይ ን1 ዓመት) ወይ ብሓንሳብ ክፍሊት ዘይውዳእ (ንዕድሜ ልክ) ክኸውን ይኽእል። ዋጋ፣ ንውሓት ግዜን ዘጠቓልሎም ባህርያትን ናይ ነፍሲ ወከፍ መደብ ቅድሚ ምኽፋልኩም ብንጹር ይረኣዩ። ኩሎም ዋጋታት ብብር ኢትዮጵያ (ETB) እዮም።"
+        ],
+        "items": [
+          "ናይ ኦንላይን ክፍሊታት ብመሻርኽትና ክፍሊት ArifPay ይፍጸሙ፤ ArifPay ንTelebirr፣ CBE Birr፣ ካርድታት ባንክን ካልኦት መገድታት ክፍሊትን ይድግፍ። ክፍሊትኩም ብውዕላት ArifPayን ናይቲ ዝመረጽኩምዎ መገዲ ክፍሊትን እውን ይግዛእ።",
+          "ናይ ኦንላይን ክፍሊት ክትጥቀሙ እንተ ዘይከኣልኩም፣ ብናይ ባንኪ ምስግጋር ከፊልኩም ቅብሊትኩም ኣብቲ ኣፕ ከተቕርቡ ትኽእሉ ኢኹም። መደብኩም ዝነጥፍ ነቲ ቅብሊት ምስ ኣረጋገጽና እዩ፤ እዚ ምርግጋጽ ድማ ቁሩብ ግዜ ክወስድ ይኽእል።",
+          "Zey Drive ምሉእ ቁጽሪ ካርድኩም፣ ናይ ሞባይል ዋሌት PIN ወይ ናይ ባንኪ መሕለፊ ቃልኩም ፈጺሙ ኣይቕበልን፤ ኣየቐምጥን።",
+          "መደባት ባዕሎም ኣይሕደሱን፤ ብዘይ ናትኩም ተግባር ድማ ፈጺሙ ክፍሊት ኣይቑረጸኩምን። ግዜ መደብ ምስ ወድአ፣ ኣካውንትኩም ናብቲ ናጻ መደብ ይምለስ፤ ምዕባለኹም ድማ ተዓቂቡ ይጸንሕ። እንደገና ክፍሊት ዝቑረጸኩም ሓድሽ መደብ ክትዕድጉ ምስ እትመርጹ ጥራይ እዩ።"
+        ]
+      },
+      {
+        "id": "refunds",
+        "title": "ምምላስ ገንዘብ",
+        "items": [
+          "ነቲ ናይ ፕሪሚየም ትሕዝቶ ብዓቢ መጠን እንተ ዘይተጠቒምኩምሉ፣ ክፍሊት ካብ ዝፈጸምኩምሉ ኣብ ውሽጢ 7 መዓልታት ምምላስ ገንዘብ ክትሓቱ ትኽእሉ ኢኹም። ሕቶ ንምቕራብ፣ ኢመይል ወይ ቁጽሪ ስልኪ ኣካውንትኩምን ቁጽሪ መወከሲ ክፍሊትኩምን ጠቒስኩም ናብ {email} ጽሓፉ።",
+          "ድሕሪ 7 መዓልታት፣ ወይ እቲ ናይ ፕሪሚየም ትሕዝቶ ብዓቢ መጠን ምስ ተጠቕመሉ፣ ተፈጻሚ ዝኾነ ሕጊ ገንዘብ ክምለስ ዘገድድ እንተ ዘይኮይኑ፣ ክፍሊታት ኣይምለሱን።",
+          "ዝጸደቐ ምምላስ ገንዘብ ብዝተኻእለ መጠን በቲ ክፍሊት ዝተፈጸመሉ መገዲ፣ እዚ እንተ ዘይተኻኢሉ ድማ ብናይ ባንኪ ምስግጋር ይምለስ። ገንዘብ ምስ ተመልሰ፣ እቲ ተዛማዲ መደብ ይውዳእ።"
+        ]
+      },
+      {
+        "id": "devices",
+        "title": "ሞባይል ኣፕ፣ ብዘይ ኢንተርነት ምጥቃምን መሳርሒታትን",
+        "paragraphs": [
+          "ብዘይ ርክብ ኢንተርነት ከተጽንዑ ምእንቲ፣ እቲ ሞባይል ኣፕ ትሕዝቶ ትምህርቲ ኣብ መሳርሒኹም ከቐምጥ ይኽእል። ነዚ ትሕዝቶ ንምሕላው፣ ነፍሲ ወከፍ መሳርሒ ምስ ኣካውንትኩም ዝተኣሳሰረ፣ ንዝተወሰነ ግዜ ዘገልግል ፍቓድ መሳርሒ ይወሃቦ፤ ኣብ ሓደ ኣካውንት ብሓደ ግዜ ንጡፋት ክኾኑ ዝኽእሉ ውሑዳት መሳርሒታት ጥራይ እዮም።"
+        ],
+        "items": [
+          "ፍቓድ መሳርሒ ንምሕዳስን ምዕባለኹም ንምምስሳልን፣ እቲ ኣፕ ካብ ግዜ ናብ ግዜ ምስ ኢንተርነት ክራኸብ ኣለዎ።",
+          "ካልእ መሳርሒ ንምጥቃም ሓደ መሳርሒ ካብ ኣካውንትኩም ከተወግዱ ትኽእሉ ኢኹም። ብዘይ ግቡእ ምጥቃም ንምክልኻል፣ ተደጋጋሚ ምቕያር መሳርሒታት ክድረት ይኽእል።",
+          "ብዘይ ኢንተርነት ዝርከብ ትሕዝቶ ፍቓድ ዝተዋህቦ ንውልቃዊ መጽናዕትኹም ጥራይ እዩ። ነቲ ትሕዝቶ ከተውጽእዎ፣ ክትቀድሕዎ፣ ናብ ካልእ ከተሰጋግርዎ (export) ወይ ከተካፍልዎ የብልኩምን።"
+        ]
+      },
+      {
+        "id": "acceptable-use",
+        "title": "ተቐባልነት ዘለዎ ኣጠቓቕማ",
+        "paragraphs": [
+          "ነቲ ኣገልግሎት ክትጥቀሙ ከለኹም፣ ነዞም ዝስዕቡ ከይትገብሩ ትሰማምዑ፡"
+        ],
+        "items": [
+          "ካብቲ ኣገልግሎት ዝተረኽቡ ሕቶታት፣ መብርሂታት፣ ስእልታት ወይ ካልእ ትሕዝቶ ምቕዳሕ፣ ዳግማይ ምሻጥ፣ ምሕታም ወይ ምዝርጋሕ፤",
+          "ትሕዝቶ ንምርካብ ወይ ንምእካብ ቦትታት (bots)፣ ስክሬፐራት (scrapers) ወይ ካልኦት ኣውቶማቲካዊ መገድታት ምጥቃም፤",
+          "ደረት መሳርሒታት፣ ቁጽጽር ተጠቃምነት፣ መረጋገጺ ፍቓድ ወይ ክፍሊት ንምዝላል ምፍታን፤",
+          "ኣብ ድሕንነት፣ ምሉእነት ወይ ኣሰራርሓ እቲ ኣገልግሎት ጣልቃ ምእታው፤ ወይ",
+          "ነቲ ኣገልግሎት ንዘይሕጋዊ ዕላማ ወይ ንኻልኦት ብዝጎድእ መገዲ ምጥቃም።"
+        ]
+      },
+      {
+        "id": "intellectual-property",
+        "title": "ንብረት ኣእምሮ",
+        "paragraphs": [
+          "ሶፍትዌሩ፣ ዲዛይኑ፣ ኣቀማምጣ ቃላት ሕቶታት፣ መብርሂታት፣ ስእላዊ መግለጺታት ከምኡ'ውን ስም Zey Driveን ኣርማኡን ሓዊሱ፣ እቲ ኣገልግሎት ናይ Zey Drive ወይ ናይ ፍቓድ ሃብቱ ንብረት ኮይኑ ብሕጊ ዝተሓለወ እዩ።",
+          "እዚ ውዕል ኣብ ግብሪ ኣብ ዘለወሉ እዋን፣ ነቲ ኣገልግሎት ንናይ ገዛእ ርእስኹም ትምህርቲ ክትጥቀምሉ ውልቃዊ፣ ውሱን፣ በይናዊ ዘይኮነን ናብ ካልእ ዘይሰጋገርን ፍቓድ ንህበኩም። ወግዓውያን ሕታማት ናይ ሰበ-ስልጣን መንግስቲ ንብረት ናይ ነናይ ወነንቶም ኮይኖም ይቕጽሉ።"
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "ተበጻሕነትን ለውጥታትን ኣገልግሎት",
+        "paragraphs": [
+          "ንኣብነት ኣብ መምርሒ ወይ ኣብ ኣቀራርባ ፈተና ዝግበሩ ለውጥታት ንምንጽባቕ፣ ክፋላት ናይቲ ኣገልግሎት ካብ ግዜ ናብ ግዜ ከነሐድስ፣ ከነመሓይሽ፣ ንግዝያዊ ደው ከነብል ወይ ክንስሕብ ንኽእል ኢና። እቲ ኣገልግሎት ኩሉ ግዜ ክርከብ ንጽዕር፤ ይኹን እምበር ብዘይ ምቁራጽ ወይ ብዘይ ጌጋ ከም ዝሰርሕ ውሕስነት ክንህብ ኣይንኽእልን። ሓደ ለውጢ ንዝኸፈልኩምሉ ንጡፍ መደብ ብዓቢ መጠን ዝጸሉ እንተ ኮይኑ፣ ኣቐዲምና ክንሕብረኩም ምኽኑይ ጻዕሪ ክንገብር ኢና።"
+        ]
+      },
+      {
+        "id": "termination",
+        "title": "ምእጋድን ምቁራጽን",
+        "paragraphs": [
+          "ነቲ ኣገልግሎት ምጥቃም ኣብ ዝኾነ ግዜ ደው ከተብሉን ኣካውንትኩም ክድምሰስ ኣብ [ገጽ ምድምሳስ ኣካውንትና](/account-deletion) ክትሓቱን ትኽእሉ ኢኹም።",
+          "ነዚ ውዕል ብኸቢድ ወይ ብተደጋጋሚ ዝጥሕስ ኣካውንት፣ ምኽኑይ ኣብ ዝኾነሉ ኩነታት ኣቐዲምና ሓበሬታ ሂብና፣ ከነእግዶ ወይ ክንዓጽዎ ንኽእል ኢና። ኣካውንት በዚ ዓይነት ጥሕሰት እንተ ተዓጽዩ፣ ሕጊ ዘገድድ እንተ ዘይኮይኑ፣ ናይ ዝኾነ መደብ ዝተረፈ ግዜ ገንዘብ ኣይምለስን።"
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "ዘይምውሳድ ሓላፍነትን ደረት ሓላፍነትን",
+        "paragraphs": [
+          "እቲ ኣገልግሎት ዝቐርብ «ከም ዘለዎ» ከምኡ'ውን «ከም ዝርከቦ» እዩ። ሕጊ ኢትዮጵያ ብዝፈቕዶ መጠን፣ Zey Drive ፈተና ዘይምሕላፍ፣ መንጃ ፍቓድ ኣብ ምርካብ ዝግበር ምድንጓይ ወይ ካብ ምኽኑይ ቁጽጽርና ወጻኢ ብዝኾኑ ፍጻመታት ዝኸሰተ ምጥፋእ ሓበሬታ ሓዊሱ፣ ንዝኾነ ዘይቀጥታዊ ወይ ሳዕቤናዊ ክሳራ ሓላፍነት ኣይወስድን።",
+          "ሕጊ ብዝፈቕዶ መጠን፣ ምስቲ ኣገልግሎት ተተሓሒዙ ንዝቐርብ ዝኾነ ናይ መሰል ሕቶ ንዓኹም ዘሎና ጠቕላላ ሓላፍነት፣ እቲ ናይ መሰል ሕቶ ቅድሚ ምልዓሉ ኣብ ዝነበሩ 12 ኣዋርሕ ንዓና ብዝኸፈልኩምዎ መጠን ገንዘብ ዝተደረተ እዩ። ኣብዚ ውዕል ዘሎ ዝኾነ ድንጋጌ፣ ብመሰረት ተፈጻሚ ሕጊ ክግለል ወይ ክድረት ዘይክእል ሓላፍነት ኣየግልልን ወይ ኣይደርትን።"
+        ]
+      },
+      {
+        "id": "privacy",
+        "title": "ብሕትውናን ኩኪታትን",
+        "paragraphs": [
+          "[ፖሊሲ ብሕትውናና](/privacy) ውልቃዊ ሓበሬታኹም ብኸመይ ከም እንእክብን ከም እንሕሉን የብርህ፤ [ፖሊሲ ኩኪና](/cookies) ድማ ኩኪታትን ተመሳሰልቲ መኽዘናትን ብኸመይ ከም እንጥቀም የብርህ። ክልቲኦም ክፋል እዚ ውዕል እዮም።"
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "ኣብዚ ውዕል ዝግበሩ ለውጥታት",
+        "paragraphs": [
+          "ነዚ ውዕል ካብ ግዜ ናብ ግዜ ከነመሓይሾ ንኽእል ኢና። ሓድሽ ቅዳሕ ምስ ሓድሽ ዕለት «ንመወዳእታ ግዜ ዝተመሓየሸሉ» ኣብዚ ገጽ ክንሓትም ኢና፤ ኣገደስቲ ለውጥታት ምስ ዝህልዉ ድማ ብኣፕ፣ ብኢመይል ወይ ብኤስኤምኤስ ክንሕብረኩም ኢና። ለውጥታት ኣብ ግብሪ ምስ ኣተዉ ነቲ ኣገልግሎት ምጥቃም እንተ ቀጺልኩም፣ ነቲ ዝተመሓየሸ ውዕል ከም ዝተቐበልኩምዎ ይቑጸር።"
+        ]
+      },
+      {
+        "id": "governing-law",
+        "title": "ዝገዝእ ሕግን ምፍታሕ ግርጭትን",
+        "paragraphs": [
+          "እዚ ውዕል ብሕግታት ፈደራላዊት ዲሞክራሲያዊት ሪፐብሊክ ኢትዮጵያ ይግዛእ። ጥርዓን እንተ ሃልዩኩም፣ ብሰላም ክንፈትሖ ምእንቲ በጃኹም ቅድም ርኸቡና። በዚ መገዲ ክፍታሕ ዘይከኣለ ዝኾነ ግርጭት ስልጣን ብዘለዎም ቤት ፍርድታት ኢትዮጵያ ይውሰን።"
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "ርኸቡና",
+        "paragraphs": [
+          "ብዛዕባ እዚ ውዕል ዝኾነ ሕቶ እንተ ሃልዩኩም፣ በጃኹም ብ{email} ርኸቡና።"
+        ]
+      }
+    ]
+  },
+  "privacyPage": {
+    "title": "ፖሊሲ ብሕትውና",
+    "metaDescription": "Zey Drive ውልቃዊ ሓበሬታኹም ብኸመይ ከም ዝእክብ፣ ከም ዝጥቀመሉ፣ ከም ዘቐምጦን ከም ዝሕልዎን።",
+    "intro": "ብሕትውናኹም ንዓና ኣገዳሲ እዩ። እዚ ፖሊሲ ብሕትውና፣ ናይ መርበብ ሓበሬታ ኣፕናን ናይ ኣንድሮይድን iOSን ኣፕታትናን ክትጥቀሙ ከለኹም፣ Zey Drive እንታይ ዓይነት ውልቃዊ ሓበሬታ ከም ዝእክብ፣ ስለምንታይ ከም ዝእክቦ፣ ክንደይ ግዜ ከም ዘቐምጦ፣ ከምኡ'ውን ዘለዉኹም ምርጫታትን መሰላትን የብርህ።",
+    "sections": [
+      {
+        "id": "who-we-are",
+        "title": "መን ኢና",
+        "paragraphs": [
+          "Zey Drive («ንሕና»፣ «ናትና» ወይ «ንዓና») ኣብ ኢትዮጵያ ንዝርከቡ ተማሃሮ መዘውርቲ ናይ መንጃ ፍቓድ ቲዮሪ መለማመዲ ኣገልግሎት ይህብ። ነቲ ኣብዚ ፖሊሲ ዝተገልጸ ውልቃዊ ሓበሬታ ሓላፍነት ዝወስድ ንሕና ኢና።",
+          "ውልቃዊ ሓበሬታ ንመሓድሮ ብመሰረት ተፈጻሚ ዝኾነ ሕጊ ምሕላው ውልቃዊ ሓበሬታ ኢትዮጵያ እዩ። Zey Drive ርእሱ ዝኸኣለ ኣገልግሎት ኮይኑ፣ ምስ ዝኾነ ሰበ-ስልጣን መንግስቲ ምትእስሳር የብሉን።"
+        ]
+      },
+      {
+        "id": "data-we-collect",
+        "title": "እንእክቦ ሓበሬታ",
+        "items": [
+          "ሓበሬታ ኣካውንት፡ እንተ ሂብኩምና ስምኩም፣ ኢመይል ኣድራሻኹም ወይ ቁጽሪ ስልክኹም፣ መሕለፊ ቃልኩም (ብዝተመስጠረን ናብ ንቡር ክምለስ ብዘይክእል ሃሽ (hash) ቅርጽን ጥራይ ዝዕቀብ) ከምኡ'ውን ዝመረጽኩምዎ ቋንቋ።",
+          "ሓበሬታ ትምህርቲ፡ ምዕባለ ልምምድኩም፣ ውጽኢትን ነጥብታትን ሞዴል ፈተና፣ ምልክት ዝገበርኩምሎም ሕቶታትን ተዛመድቲ ንጥፈታት መጽናዕትን።",
+          "ሓበሬታ ክፍሊት፡ ዝዓደግኩምዎ መደብ፣ መጠን፣ ዕለት፣ ቁጽሪ መወከሲ ምንቅስቓስ ገንዘብ (transaction) ከምኡ'ውን ካብ ArifPay እንቕበሎ ኩነታት ክፍሊት፤ ብናይ ባንኪ ምስግጋር ምስ እትኸፍሉ ድማ እትሰቕልዎ ቅብሊት። ምሉእ ቁጽሪ ካርድኩም ወይ መእተዊ ሓበሬታ ሞባይል ዋሌትኩም ፈጺምና ኣይንርእን።",
+          "ሓበሬታ መሳርሒ፡ መለለዪ መሳርሒን ሞዴሉን፣ ኦፐሬቲንግ ሲስተምን ሕታም ኣፕን፤ እዚ ድማ ብዘይ ኢንተርነት ዝሰርሑ ፍቓዳት መሳርሒን ደረት መሳርሒታትን ንምምሕዳር የገልግል።",
+          "ቴክኒካውን ናይ መርመራን ሓበሬታ፡ IP ኣድራሻ፣ ዓይነት ብራውዘር፣ እትጥቀምሎም ገጻት፣ ጸብጻባት ምብልሻው (crash reports) ከምኡ'ውን መዝገባት ጌጋ።",
+          "ርክባት፡ ናብ ጉጅለ ደገፍና እትሰድዎም መልእኽትታትን መልስታትናን።"
+        ]
+      },
+      {
+        "id": "how-we-use",
+        "title": "ሓበሬታኹም ብኸመይ ንጥቀመሉ",
+        "paragraphs": [
+          "ሓበሬታኹም ንዝስዕቡ ዕላማታት ንጥቀመሉ፡"
+        ],
+        "items": [
+          "ኣካውንትኩም ንምኽፋትን ንምምሕዳርን፣ ከምኡ'ውን ምዕባለኹም ኣብ መንጎ መርበብ ሓበሬታን ሞባይል ኣፕታትን ንምምስሳል፤",
+          "ምዕባለኹምን ውጽኢት ፈተናታትኩምን ንምርኣይ፣ ከምኡ'ውን ኣብቶም ክትለማመድዎም ዘድልየኩም ኣርእስታት ከተተኩሩ ንምሕጋዝ፤",
+          "ክፍሊታት ንምፍጻም፣ መደባት ንምንጣፍን ቅብሊታት ናይ ባንኪ ምስግጋር ንምርግጋጽን፤",
+          "ብዘይ ኢንተርነት ዝሰርሑ ፍቓዳት ንምምሕዳርን ደረት መሳርሒታት ንምትግባርን፤",
+          "መልእኽትታት ኣገልግሎት፣ ከምኡ'ውን እንተ ፈቒድኩም፣ ናይ ኣፕ መፍለጢታት (push notifications) ንምልኣኽ፤",
+          "ምብልሻዋት ንምምርማር፣ ጌጋታት ንምእራምን ትሕዝቶናን ባህርያትናን ንምምሕያሽን፤",
+          "ምትላልን ብዘይ ግቡእ ምጥቃምን ንምክልኻልን ድሕንነት እቲ ኣገልግሎት ንምሕላውን፤ ከምኡ'ውን",
+          "መዛግብቲ ግብሪ ምሓዝ ሓዊሱ፣ ሕጋዊ ግዴታታትና ንምፍጻም።"
+        ]
+      },
+      {
+        "id": "legal-basis",
+        "title": "ሓበሬታኹም ንምጥቃም ዘፍቅደልና ሕጋዊ መሰረት",
+        "paragraphs": [
+          "ውልቃዊ ሓበሬታኹም ንመሓድሮ ሕጋዊ ምኽንያት ምስ ዝህልወና ጥራይ እዩ፡ ብመሰረት [ውዕል ኣገልግሎትና](/terms) ምሳኹም ዝገበርናዮ ስምምዕ ንምፍጻም፣ ሕጋዊ ግዴታታት ንምፍጻም፣ ነቲ ኣገልግሎት ኣብ ምክያድ፣ ድሕንነቱ ኣብ ምሕላውን ኣብ ምምሕያሹን ንዘሎና ሕጋዊ ረብሓ፣ ወይ ብፍቓድኩም። ኣብ ፍቓድኩም ተመርኲስና ኣብ እንሰርሓሉ ግዜ፣ ንኣብነት ንናይ ኣፕ መፍለጢታት፣ ፍቓድኩም ኣብ ዝኾነ ግዜ ክትስሕቡ ትኽእሉ ኢኹም።"
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "ሓበሬታ ብኸመይ ነካፍል",
+        "paragraphs": [
+          "ውልቃዊ ሓበሬታኹም ኣይንሸጥን፤ ንረክላም ዕላማ'ውን ኣይነካፍሎን። ነካፍሎ ምስዞም ዝስዕቡ ጥራይ እዩ፡"
+        ],
+        "items": [
+          "ኣብ ክንዳና ነቲ ኣገልግሎት ዘቐምጡን ዘካይዱን ኣቕረብቲ ኣገልግሎት ክላውድ (cloud hosting)፤",
+          "ክፍሊታትኩም ንምፍጻም፣ ArifPay ከምኡ'ውን ምስኡ ዝተኣሳሰሩ ኣቕረብቲ ክፍሊት፣ ከም Telebirr፣ CBE Birr፣ ባንክታትን መርበባት ካርድን፤",
+          "Sentry ሓዊሱ፣ ሓበሬታ መርመራ ምብልሻውን ቴክኒካዊ ሓበሬታን ዝቕበሉ ኣገልግሎታት ትንተናን ክትትል ጌጋን፤",
+          "ናይ ኣፕ መፍለጢታት ንምብጻሕ፣ ብሞባይል መድረኻት ከም Google ን Apple ን ዝቐርቡ ኣገልግሎታት መፍለጢ፤ ከምኡ'ውን",
+          "ሕጊ ምስ ዘገድደና ወይ መሰልን ድሕንነትን ተጠቀምትና ወይ Zey Drive ንምሕላው ኣድላዪ ምስ ዝኸውን፣ ንዝምልከቶም ኣካላት መንግስቲ።"
+        ],
+        "closing": [
+          "ኣቕረብቲ ኣገልግሎትና ሓበሬታኹም ክጥቀሙሉ ዝኽእሉ ንዓና ኣገልግሎት ንምሃብ ጥራይ ኮይኑ፣ ብምስጢርን ብድሕንነትን ክሕልውዎ ግዴታ ኣለዎም።"
+        ]
+      },
+      {
+        "id": "storage-location",
+        "title": "ሓበሬታኹም ኣበይ ይዕቀብ",
+        "paragraphs": [
+          "ሓበሬታኹም ኣብ ሰርቨራት ክላውድ ይዕቀብ፤ እዞም ሰርቨራት ካብ ኢትዮጵያ ወጻኢ ክርከቡ ይኽእሉ። ሓበሬታ ናብ ወጻኢ ኢትዮጵያ ኣብ ዝሰጋገረሉ እዋን፣ ብመሰረት ተፈጻሚ ዝኾነ ሕጊ ምሕላው ውልቃዊ ሓበሬታ ኢትዮጵያ ሓለዋኡ ከም ዝቕጽል ንምርግጋጽ ስጉምትታት ንወስድ።"
+        ]
+      },
+      {
+        "id": "notifications",
+        "title": "ናይ ኣፕ መፍለጢታት",
+        "paragraphs": [
+          "ብፍቓድኩም፣ መዘኻኸሪ መጽናዕቲ፣ ግዜ መደብኩም ክውዳእ ምዃኑ ዝሕብሩ መፍለጢታት ከምኡ'ውን ብዛዕባ እቲ ኣገልግሎት ኣገደስቲ ሓበሬታታት ክንሰደልኩም ንኽእል ኢና። መፍለጢታት ኣብ ዝኾነ ግዜ ኣብ ቅጥዕታት ኣፕ ወይ ኣብ ቅጥዕታት መሳርሒኹም ከተጥፍእዎም ትኽእሉ ኢኹም። ብዛዕባ ኣካውንትኩም ወይ ክፍሊትኩም ዝምልከቱ ኣዝዮም ኣገደስቲ መልእኽትታት ግን ብኢመይል ወይ ብኤስኤምኤስ ክለኣኹ ይኽእሉ እዮም።"
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "ሓበሬታኹም ክንደይ ግዜ ነቐምጥ",
+        "items": [
+          "ሓበሬታ ኣካውንትን ትምህርትን ኣካውንትኩም ንጡፍ ክሳዕ ዝጸንሕ ይዕቀብ።",
+          "ኣካውንትኩም ክድምሰስ ምስ ሓተትኩም፣ ብዘይካ እቲ ኣብ ታሕቲ ዝተገልጸ፣ ውልቃዊ ሓበሬታኹም ሕቶ ካብ ዝቐረበሉ ኣብ ውሽጢ 30 መዓልታት ይድምሰስ።",
+          "መዛግብቲ ክፍሊት ሕጊ ግብሪ ኢትዮጵያ ንዝሓቶ ግዜ ይዕቀቡ።",
+          "ናይ መርመራ ሓበሬታን መዛግብቲ ጌጋን ንውሱን ግዜ ጥራይ ይዕቀቡ፤ ድሕሪኡ ይድምሰሱ ወይ መንነት ብዘይገልጽ መገዲ ይቕየሩ።"
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "መሰላትኩም",
+        "paragraphs": [
+          "ብመሰረት ተፈጻሚ ሕጊ፣ እዞም ዝስዕቡ መሰላት ኣለዉኹም፡"
+        ],
+        "items": [
+          "ብዛዕባኹም ዝሓዝናዮ ውልቃዊ ሓበሬታ ክትርእዩ ምሕታትን ቅዳሑ ምቕባልን፤",
+          "ዘይቅኑዕ ወይ ዘይምሉእ ሓበሬታ ክእረም ምሕታት፤",
+          "ብ[ገጽ ምድምሳስ ኣካውንትና](/account-deletion) ኣቢልኩም ሓዊሱ፣ ሓበሬታኹም ክድምሰስ ምሕታት፤",
+          "ንገለ ኣተሓሕዛ ሓበሬታ ምቅዋም ወይ ክድረት ምሕታት፤",
+          "ኣብ ፍቓድኩም ተመርኲስና ኣብ እንሰርሓሉ ግዜ፣ ፍቓድኩም ኣብ ዝኾነ ግዜ ምስሓብ፤ ከምኡ'ውን",
+          "ናብቲ ኣብ ኢትዮጵያ ዝምልከቶ ብቑዕ ሰበ-ስልጣን ምሕላው ውልቃዊ ሓበሬታ ጥርዓን ምቕራብ።"
+        ],
+        "closing": [
+          "ካብዞም መሰላት ንዝኾነ ንምጥቃም፣ ብ{email} ርኸቡና። ኣብ ሕቶኹም ስጉምቲ ቅድሚ ምውሳድና መንነትኩም ከነረጋግጽ ከድልየና ይኽእል፤ ኣብ ውሽጢ ምኽኑይ ግዜ ድማ መልሲ ክንህብ ኢና።"
+        ]
+      },
+      {
+        "id": "account-deletion",
+        "title": "ኣካውንትኩም ምድምሳስ",
+        "paragraphs": [
+          "ኣካውንትኩም ክድምሰስ ኣብ ዝኾነ ግዜ ኣብ [ገጽ ምድምሳስ ኣካውንትና](/account-deletion) ወይ ናብ {email} ብምጽሓፍ ክትሓቱ ትኽእሉ ኢኹም። ምድምሳስ ፕሮፋይልኩም፣ ምዕባለኹም፣ ውጽኢት ፈተናታትኩምን ምልክት ዝገበርኩምሎም ሕቶታትን የወግድ፤ ንዝኾነ ንጡፍ መደብ ዘለኩም ተጠቃምነት'ውን የቋርጽ። እዚ ምድምሳስ ክምለስ ኣይክእልን። መዛግብቲ ክፍሊት ዝዕቀቡ ሕጊ ግብሪ ኢትዮጵያ ብዝሓቶ መጠን ጥራይ እዩ።"
+        ]
+      },
+      {
+        "id": "security",
+        "title": "ድሕንነት",
+        "paragraphs": [
+          "ሓበሬታኹም ከም ዝተመስጠሩ ርክባት (HTTPS)፣ ብሃሽ ዝተዓቀቡ መሕለፊ ቃላት፣ ቁጽጽር ተጠቃምነትን ክትትልን ዝኣመሰሉ ስጉምትታት ተጠቒምና ንሕልዎ። ምሉእ ብምሉእ ውሑስ ዝኾነ ስርዓት ስለ ዘየለ፣ በጃኹም ሓያል መሕለፊ ቃል ምረጹ፣ ብምስጢር ሓዝዎ፣ ዘይተፈቕደ ምእታው ከም ዘሎ እንተ ጠርጢርኩም ድማ ብቕጽበት ሓብሩና።"
+        ]
+      },
+      {
+        "id": "children",
+        "title": "ዕድመ ብጽሕና ዘይበጽሑ ተጠቀምቲ",
+        "paragraphs": [
+          "እቲ ኣገልግሎት ንፈተና መንጃ ፍቓድ ንዝዳለዉ ሰባት ዝተዳለወ እዩ። ብመሰረት ሕጊ ኢትዮጵያ ዕድመ ብጽሕና እንተ ዘይበጻሕኩም፣ በጃኹም ነቲ ኣገልግሎት ብፍቓድ ወላዲ ወይ ሕጋዊ ኣላዪ ጥራይ ተጠቐሙ። ብዘይ ከምዚ ዓይነት ፍቓድ ውልቃዊ ሓበሬታ ናይ ዕድመ ብጽሕና ዘይበጽሐ ሰብ ከም ዝሓዝና እንተ ፈሊጥና፣ ክንድምስሶ ኢና።"
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "ኣብዚ ፖሊሲ ዝግበሩ ለውጥታት",
+        "paragraphs": [
+          "ነዚ ፖሊሲ ብሕትውና ካብ ግዜ ናብ ግዜ ከነመሓይሾ ንኽእል ኢና። ሓድሽ ቅዳሕ ምስ ሓድሽ ዕለት «ንመወዳእታ ግዜ ዝተመሓየሸሉ» ኣብዚ ገጽ ክንሓትም ኢና፤ ኣገደስቲ ለውጥታት ምስ ዝህልዉ ድማ ብኣፕ፣ ብኢመይል ወይ ብኤስኤምኤስ ክንሕብረኩም ኢና።"
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "ርኸቡና",
+        "paragraphs": [
+          "ብዛዕባ እዚ ፖሊሲ ወይ ብዛዕባ ኣተሓሕዛና ንውልቃዊ ሓበሬታኹም ዝኾነ ሕቶ እንተ ሃልዩኩም፣ በጃኹም ብ{email} ርኸቡና።"
+        ]
+      }
+    ]
+  },
+  "cookiesPage": {
+    "title": "ፖሊሲ ኩኪ",
+    "metaDescription": "Zey Drive ኩኪታት፣ ናይ ከባቢ መኽዘን (local storage) ከምኡ'ውን ብዘይ ኢንተርነት ንምጥቃም ዝኸውን መኽዘን ብኸመይ ከም ዝጥቀም።",
+    "intro": "እዚ ፖሊሲ ኩኪ፣ Zey Drive ኣብ ናይ መርበብ ሓበሬታ ኣፕና ኩኪታትን ከም ናይ ከባቢ መኽዘን (local storage) ከምኡ'ውን ናይ service-worker መኽዘን (service-worker cache) ዝኣመሰሉ ተመሳሰልቲ ቴክኖሎጂታትን ብኸመይ ከም ዝጥቀም፣ ከምኡ'ውን ንስኹም ብኸመይ ክትቆጻጸርዎም ከም እትኽእሉ የብርህ። ንዓታቶም እንጥቀመሎም ነቲ ኣገልግሎት ንምክያድ ጥራይ እዩ፤ ንረክላም ፈጺምና ኣይንጥቀመሎምን።",
+    "sections": [
+      {
+        "id": "what-are-cookies",
+        "title": "ኩኪታትን ናይ ከባቢ መኽዘንን እንታይ እዮም",
+        "paragraphs": [
+          "ኩኪታት ሓደ መርበብ ሓበሬታ ኣብ ብራውዘርኩም ዘቐምጦም ንኣሽቱ ፋይላት ጽሑፍ እዮም። ናይ ከባቢ መኽዘንን ናይ service-worker መኽዘንን፣ ሓደ ናይ መርበብ ሓበሬታ ኣፕ ሓበሬታን ፋይላትን ኣብ መሳርሒኹም ከቐምጥ ዘኽእሉ ተመሳሰልቲ ቴክኖሎጂታት እዮም።",
+          "ሞባይል ኣፕታትና'ውን ኣቲኹም ክትጸንሑ፣ ቅጥዕታትኩም ንምዝካርን ንመጽናዕቲ ብዘይ ኢንተርነት ትሕዝቶ ንምቕማጥን ኣብ መሳርሒኹም ተመሳሳሊ መኽዘን ይጥቀሙ።"
+        ]
+      },
+      {
+        "id": "what-we-use",
+        "title": "እንጥቀመሉን ምኽንያቱን",
+        "items": [
+          "ቶከን ምእታውን መረጋገጽን (session and authentication token)፡ ኣቲኹም ክትጸንሑ ይገብር፤ ኣካውንትኩም'ውን ይሕሉ። እዚ ንምስራሕ እቲ ኣገልግሎት ብፍጹም ኣድላዪ እዩ።",
+          "ምርጫ ቋንቋ፡ ኣምሓርኛ፣ ኣፋን ኦሮሞ፣ ትግርኛ ወይ እንግሊዝኛ እትጥቀሙ ምዃንኩም ይዝክር።",
+          "ምርጫ ገጽታ፡ ብሩህ ወይ ጸልማት ገጽታ ከም ዝመረጽኩም ይዝክር።",
+          "ናይ service-worker መኽዘን፡ እቲ ናይ መርበብ ሓበሬታ ኣፕ ቀልጢፉ ክኽፈትን ብዘይ ኢንተርነት ክሰርሕን ምእንቲ፣ ፋይላት ኣፕን ትሕዝቶ ትምህርትን ኣብ መሳርሒኹም የቐምጥ።"
+        ],
+        "closing": [
+          "መሳርሒታት ትንተናን ክትትል ጌጋን ናትና ቴክኒካዊ ሓበሬታን ሓበሬታ ምብልሻውን ዝእክቡ ኣብ [ፖሊሲ ብሕትውናና](/privacy) ብዝተገልጸ መሰረት እዩ።"
+        ]
+      },
+      {
+        "id": "no-advertising",
+        "title": "ናይ ረክላም ኩኪታት ኣይንጥቀምን",
+        "paragraphs": [
+          "ናይ ረክላም ኩኪታት ወይ ኣብ መንጎ መርበባት ሓበሬታ ዝግበር ክትትል (cross-site tracking) ኣይንጥቀምን፤ መርበባት ረክላም ብመንገዲ Zey Drive ክከታተሉኹም'ውን ኣይንፈቕድን። ውልቃዊ ሓበሬታኹም ኣይንሸጥን።"
+        ]
+      },
+      {
+        "id": "payment-pages",
+        "title": "ገጻት ክፍሊት",
+        "paragraphs": [
+          "ብኦንላይን ክትከፍሉ ከለኹም፣ ናብ ውሑስ ገጽ ArifPay ወይ ናይቲ ዝመረጽኩምዎ ኣቕራቢ ክፍሊት ክትውሰዱ ኢኹም። እዞም ገጻት ናይ ገዛእ ርእሶም ኩኪታት ከቐምጡ ይኽእሉ፤ እዞም ኩኪታት ድማ ብናይ ገዛእ ርእሱ ፖሊሲታት እቲ ኣቕራቢ ይግዝኡ።"
+        ]
+      },
+      {
+        "id": "managing",
+        "title": "ኩኪታትን መኽዘንን ምቁጽጻር",
+        "paragraphs": [
+          "ኣብ ቅጥዕታት ብራውዘርኩም ኩኪታትን ሓበሬታ መርበብን ኣብ ዝኾነ ግዜ ክትርእዩ፣ ክትዓግቱ ወይ ክትድምስሱ ትኽእሉ ኢኹም። በጃኹም ነዚ ዝስዕብ ኣስተውዕሉ፡"
+        ],
+        "items": [
+          "ሓበሬታ መርበብ ምድምሳስ ካብ ኣካውንትኩም የውጽኣኩም፤ ምርጫታት ቋንቋን ገጽታን'ውን ናብ መበገሲኦም ይመልስ፤",
+          "ናይ service-worker መኽዘን ምጽራይ ንብዘይ ኢንተርነት ምጥቃም ዝተቐመጠ ትሕዝቶ የወግድ፤ እዚ ትሕዝቶ ድማ ኣብ ዝቕጽል ግዜ ምስ ኢንተርነት ምስ ተራኸብኩም እንደገና ይወርድ፤ ከምኡ'ውን",
+          "ብፍጹም ኣድለይቲ ዝኾኑ ኩኪታት እንተ ዓገትኩም፣ ናብቲ ኣገልግሎት ክትኣትዉ ኣይክትክእሉን ኢኹም።"
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "ኣብዚ ፖሊሲ ዝግበሩ ለውጥታት",
+        "paragraphs": [
+          "ነዚ ፖሊሲ ኩኪ ካብ ግዜ ናብ ግዜ ከነመሓይሾ ንኽእል ኢና። ሓድሽ ቅዳሕ ምስ ሓድሽ ዕለት «ንመወዳእታ ግዜ ዝተመሓየሸሉ» ኣብዚ ገጽ ክንሓትም ኢና።"
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "ርኸቡና",
+        "paragraphs": [
+          "ብዛዕባ ኣጠቓቕማና ንኩኪታት ወይ ንናይ ከባቢ መኽዘን ዝኾነ ሕቶ እንተ ሃልዩኩም፣ በጃኹም ብ{email} ርኸቡና።"
+        ]
+      }
+    ]
+  },
+  "book": {
+    "title": "መምሃሪ መጽሓፍ ምዝዋር",
+    "subtitle": "ወግዓዊ ትሕዝቶ ትምህርቲ ብምዕራፍ ብምዕራፍ ኣንብቡ።",
+    "freeNotice": "ብናጻ መእተዊ ናይ ነፍሲ ወከፍ ክፍሊ ከተንብቡ ትኽእሉ ኢኹም። ኩሉ ንምንባብ ፕሪሚየም ክፈቱ።",
+    "emptyTitle": "ክሳብ ሕጂ ምዕራፋት የለዉን",
+    "emptyBody": "እቲ መጽሓፍ ነዚ ዓይነት መንጃ ፍቓድ ገና ኣይቀረበን።",
+    "sectionsCount": "{count, plural, =1 {# ክፍሊ} other {# ክፍልታት}}",
+    "previewOnly": "ቅድመ ርእይቶ",
+    "allChapters": "ኩሎም ምዕራፋት",
+    "chapter": "ምዕራፍ {number}",
+    "noSections": "እዚ ምዕራፍ ክሳብ ሕጂ ክፍልታት የብሉን።",
+    "contents": "ትሕዝቶ",
+    "shownInAmharic": "ብቋንቋኹም ገና ስለ ዘይቀረበ ብኣምሓርኛ ይርአ ኣሎ።",
+    "lockedTitle": "ብፕሪሚየም ምንባብ ቀጽሉ",
+    "lockedBody": "ምሉእ መጽሓፍ፣ ኩሎም ሕቶታት ልምምድን ደረት ዘይብሎም ሞዴል ፈተናታትን ክፈቱ።",
+    "practiceHint": "ኣብዚ ክፍሊ ንርእስኹም ፈትኑ",
+    "practiceTopic": "ነዚ ኣርእስቲ ተለማመዱ",
+    "sectionNav": "መዘዋወሪ ክፍልታት",
+    "imagePreview": "ቅድመ ርእይቶ ስእሊ"
+  },
+  "learn": {
+    "topicsTitle": "ብኣርእስቲ ተለማመዱ",
+    "topicsSubtitle": "ሕቶታት ብኣርእስቲ ብኣርእስቲ መልሱ፤ ድሕሪ ነፍሲ ወከፍ መልሲ መብርሂ ብቕጽበት ርኣዩ።",
+    "topicsCompleted": "ካብ {total} ኣርእስታት {completed} ተዛዚሞም",
+    "topicsHint": "ልምምድ ንምጅማር ኣርእስቲ ምረጹ።",
+    "noTopicsTitle": "ክሳብ ሕጂ ኣርእስታት የለዉን",
+    "noTopicsBody": "ኣርእስታት ልምምድ ነዚ ዓይነት መንጃ ፍቓድ ገና ኣይቀረቡን።",
+    "answeredOf": "ካብ {total} {answered} ተመሊሶም",
+    "accuracy": "{value}% ቅኑዕ",
+    "savedHint": "ኣብ ግዜ ልምምድ ዝዓቀብኩምዎም ሕቶታት ኣብዚ ትረኽብዎም፦",
+    "savedLink": "ዝተዓቀቡ ሕቶታት",
+    "noTopicChosen": "ልምምድ ንምጅማር ኣርእስቲ ምረጹ",
+    "backToTopics": "ናብ ኣርእስታት ተመለስ",
+    "loadingQuestions": "ሕቶታት ይጽዓኑ ኣለዉ…",
+    "noQuestionsTitle": "ኣብዚ ኣርእስቲ ሕቶታት የለዉን",
+    "noQuestionsBody": "እዚ ኣርእስቲ ክሳብ ሕጂ ሕቶታት ልምምድ የብሉን። ካልእ ኣርእስቲ ፈትኑ።",
+    "sessionDone": "ነቲ ኣርእስቲ ወዲእኩምዎ!",
+    "sessionScore": "ካብ {total} ሕቶታት {correct} ብቕኑዕ መሊስኩም።",
+    "reviewMistakes": "{count, plural, =1 {# ጌጋ ከልሱ} other {# ጌጋታት ከልሱ}}",
+    "practiseAgain": "እንደገና ተለማመዱ",
+    "reviewingMistakes": "ጌጋታት ይኽለሱ ኣለዉ",
+    "questionOf": "ሕቶ {current} ካብ {total}",
+    "enlargeImage": "ስእሊ ኣግዝፍ",
+    "flag": "ንድሓር ዓቅብ",
+    "unflag": "ካብ ዝተዓቀቡ ኣውጽእ",
+    "correct": "ቅኑዕ",
+    "incorrect": "ቅኑዕ ኣይኮነን",
+    "keyboardHint": "ንምምላስ 1–5 · ንዝቕጽል Enter",
+    "explanation": "መብርሂ",
+    "noExplanation": "ነዚ ሕቶ መብርሂ የለን።",
+    "readInBook": "ኣብቲ መጽሓፍ ተወሳኺ ኣንብቡ፦",
+    "readSection": "ክፍሊ {number} ኣንብብ",
+    "practiseTopic": "ነዚ ኣርእስቲ ተለማመዱ",
+    "otherTopic": "ካልእ",
+    "passMarkNeeded": "ንምሕላፍ ካብ {total} {passMark} የድሊ ነይሩ።",
+    "byTopic": "ውጽኢት ብኣርእስቲ",
+    "startFailed": "ሞዴል ፈተና ምጅማር ኣይተኻእለን። በጃኹም እንደገና ፈትኑ።",
+    "mockInstructionDraw": "ሕቶታት ካብ ምሉእ ባንኪ ሕቶታት ናይ ዓይነት መንጃ ፍቓድኩም ብዕድል ይምረጹ።",
+    "mockInstructionReview": "ዘየረጋገጽኩምሎም ሕቶታት ምልክት ግበሩሎም፤ ቅድሚ ምእታውኩም ኣብ ገጽ ምኽላስ ርኣይዎም።",
+    "resumeTitle": "ዘይወድኡኩምዎ ሞዴል ፈተና ኣሎ",
+    "resumeBody": "ግዜ ከይወደአ ካብ ዝኣቐምኩምሉ ቀጽሉ።",
+    "resume": "ቀጽል",
+    "freeMocksLeft": "{count, plural, =1 {# ናጻ ሞዴል ፈተና ተሪፉኩም ኣሎ።} other {# ናጻ ሞዴል ፈተናታት ተሪፎምኩም ኣለዉ።}}",
+    "freeMocksUsed": "ኩሎም ናጻ ሞዴል ፈተናታትኩም ተጠቒምኩምሎም።",
+    "startNew": "ሓድሽ ፈተና ጀምር",
+    "reviewTitle": "መልስታትኩም ከልሱ",
+    "reviewAndSubmit": "ከልስን ኣእቱን",
+    "reviewBody": "ቅድሚ ምእታውኩም ዘይተመልሱን ምልክት ዝተገብረሎምን ሕቶታት ርኣዩ።",
+    "mockKeyboardHint": "ንምምላስ 1–5 · ምልክት ንምግባር F · ንምንቅስቓስ ← →"
+  }
+}

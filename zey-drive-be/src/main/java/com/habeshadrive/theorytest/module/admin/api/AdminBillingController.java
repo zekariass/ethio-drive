@@ -1,0 +1,87 @@
+package com.habeshadrive.theorytest.module.admin.api;
+
+import com.habeshadrive.theorytest.common.dto.ApiResponse;
+import com.habeshadrive.theorytest.common.util.SecurityUtils;
+import com.habeshadrive.theorytest.module.payment.dto.request.AdminReviewPaymentRequest;
+import com.habeshadrive.theorytest.module.payment.dto.response.AdminPaymentListResponse;
+import com.habeshadrive.theorytest.module.payment.service.AdminPaymentVerificationService;
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
+import io.swagger.v3.oas.annotations.tags.Tag;
+import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
+import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
+import org.springframework.security.core.annotation.AuthenticationPrincipal;
+import org.springframework.security.core.userdetails.UserDetails;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.UUID;
+
+@Slf4j
+@RestController
+@RequestMapping("/api/v1/admin/billing")
+@RequiredArgsConstructor
+@SecurityRequirement(name = "Bearer Authentication")
+@Tag(name = "Admin - Billing & Payment Verification", description = "Admin payment verification and management endpoints")
+@PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
+public class AdminBillingController {
+
+    private final AdminPaymentVerificationService adminPaymentVerificationService;
+    private final SecurityUtils securityUtils;
+
+    @GetMapping("/payments")
+    @Operation(summary = "List payments for review",
+               description = "List payments filtered by status, user, and payment method. Defaults to verification_pending.")
+    public ResponseEntity<ApiResponse<Page<AdminPaymentListResponse>>> listPaymentsForReview(
+            @Parameter(description = "Filter by status (default: verification_pending)")
+            @RequestParam(required = false) String status,
+            @Parameter(description = "Filter by user ID")
+            @RequestParam(required = false) UUID userId,
+            @Parameter(description = "Filter by payment method ID")
+            @RequestParam(required = false) Long paymentMethodId,
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "20") int size) {
+
+        Pageable pageable = PageRequest.of(page, size, Sort.by(Sort.Direction.DESC, "createdAt"));
+        Page<AdminPaymentListResponse> payments = adminPaymentVerificationService
+                .listPaymentsForReview(status, userId, paymentMethodId, pageable);
+        return ResponseEntity.ok(ApiResponse.success(payments));
+    }
+
+    @PostMapping("/payments/{id}/approve")
+    @Operation(summary = "Approve a manual transfer payment",
+               description = "Admin approves a payment in verification_pending status. Creates entitlement.")
+    public ResponseEntity<ApiResponse<AdminPaymentListResponse>> approvePayment(
+            @AuthenticationPrincipal UserDetails userDetails,
+            @PathVariable Long id,
+            @Valid @RequestBody(required = false) AdminReviewPaymentRequest request) {
+
+        UUID adminUserId = securityUtils.getUserIdFromUserDetails(userDetails);
+        String reviewNote = request != null ? request.getReviewNote() : null;
+        AdminPaymentListResponse response = adminPaymentVerificationService
+                .approvePayment(adminUserId, id, reviewNote);
+        return ResponseEntity.ok(ApiResponse.success(response));
+    }
+
+    @PostMapping("/payments/{id}/reject")
+    @Operation(summary = "Reject a manual transfer payment",
+               description = "Admin rejects a payment in verification_pending status.")
+    public ResponseEntity<ApiResponse<AdminPaymentListResponse>> rejectPayment(
+            @AuthenticationPrincipal UserDetails userDetails,
+            @PathVariable Long id,
+            @Valid @RequestBody(required = false) AdminReviewPaymentRequest request) {
+
+        UUID adminUserId = securityUtils.getUserIdFromUserDetails(userDetails);
+        String reviewNote = request != null ? request.getReviewNote() : null;
+        AdminPaymentListResponse response = adminPaymentVerificationService
+                .rejectPayment(adminUserId, id, reviewNote);
+        return ResponseEntity.ok(ApiResponse.success(response));
+    }
+}

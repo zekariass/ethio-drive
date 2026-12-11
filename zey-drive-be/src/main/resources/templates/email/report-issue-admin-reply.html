@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Response to Your Issue Report</title>
+</head>
+<body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px;">
+    <div style="background-color: #f8f9fa; padding: 20px; border-radius: 5px;">
+        <h2 style="color: #2c3e50; margin-top: 0;">Response to Your Issue Report</h2>
+        
+        <p>Dear User,</p>
+        
+        <p>An administrator has responded to your issue report.</p>
+        
+        <div style="background-color: #fff; padding: 15px; border-left: 4px solid #3498db; margin: 20px 0;">
+            <p style="margin: 0;"><strong>Report ID:</strong> <span th:text="${reportId}">12345</span></p>
+            <p style="margin: 10px 0 0 0;"><strong>Question ID:</strong> <span th:text="${questionId}">Q123</span></p>
+            <p style="margin: 10px 0 0 0;"><strong>Status:</strong> <span th:text="${status}" style="color: #27ae60; font-weight: bold;">RESOLVED</span></p>
+        </div>
+        
+        <div style="background-color: #fff; padding: 15px; margin: 20px 0;">
+            <p style="margin: 0;"><strong>Your Original Report:</strong></p>
+            <p style="margin: 10px 0 0 0; color: #7f8c8d;" th:text="${description}">Original description...</p>
+        </div>
+        
+        <div style="background-color: #e8f5e9; padding: 15px; border-left: 4px solid #27ae60; margin: 20px 0;">
+            <p style="margin: 0;"><strong>Administrator Response:</strong></p>
+            <p style="margin: 10px 0 0 0;" th:text="${adminResponse}">Admin response here...</p>
+        </div>
+        
+        <p>Thank you for helping us improve the quality of our questions!</p>
+        
+        <p style="margin-top: 30px;">Best regards,<br>
+        <strong>The Zey Drive Team</strong></p>
+    </div>
+    
+    <div style="margin-top: 20px; padding: 15px; background-color: #ecf0f1; border-radius: 5px; font-size: 12px; color: #7f8c8d;">
+        <p style="margin: 0;">This is an automated message. Please do not reply to this email.</p>
+    </div>
+</body>
+</html>

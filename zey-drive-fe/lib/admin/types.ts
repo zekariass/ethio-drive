@@ -1,0 +1,593 @@
+/**
+ * Back office types. Shapes follow the backend DTOs:
+ * - content: `AdminContentDtos` / `ContentDrafts` (BE-2), text fields are language maps {am, om, ti, en};
+ * - translations: `AdminTranslationController` (BE-1);
+ * - billing, devices, activity: BE-3.
+ */
+
+export type LangCode = 'am' | 'om' | 'ti' | 'en';
+export type LangMap = Partial<Record<string, string>>;
+
+export const CONTENT_LANGS: { code: LangCode; native: string }[] = [
+  { code: 'am', native: 'አማርኛ' },
+  { code: 'om', native: 'Afaan Oromoo' },
+  { code: 'ti', native: 'ትግርኛ' },
+  { code: 'en', native: 'English' },
+];
+
+// ------------------------------------------------------------------ content
+
+export interface TopicAdmin {
+  id: number;
+  code: string;
+  parentId?: number | null;
+  parentCode?: string | null;
+  name: LangMap;
+  description?: LangMap;
+  sort?: number;
+  isFree?: boolean;
+  effectiveFree?: boolean;
+  icon?: string | null;
+  active?: boolean;
+  licenceCategoryIds?: number[];
+  sectionIds?: number[];
+  sectionNumbers?: string[];
+  questionCount?: number;
+  children?: TopicAdmin[];
+}
+
+export interface TopicDraft {
+  code?: string;
+  parentId?: number | null;
+  name?: LangMap;
+  description?: LangMap;
+  sort?: number;
+  isFree?: boolean;
+  icon?: string | null;
+  active?: boolean;
+  licenceCategoryIds?: number[];
+  sectionIds?: number[];
+}
+
+export interface SectionAdmin {
+  id: number;
+  bookId?: number;
+  bookCode?: string;
+  parentId?: number | null;
+  number: string;
+  title: LangMap;
+  bodyMd?: LangMap;
+  sort?: number;
+  isFree?: boolean | null;
+  effectiveFree?: boolean;
+  active?: boolean;
+  targetQuestions?: number | null;
+  licenceCategoryIds?: number[];
+  questionCount?: number;
+  signIds?: number[];
+  updatedAt?: string;
+  children?: SectionAdmin[];
+}
+
+export interface BookAdmin {
+  id: number;
+  code: string;
+  number: string;
+  title: LangMap;
+  description?: LangMap;
+  sort?: number;
+  isFree?: boolean;
+  active?: boolean;
+  licenceCategoryIds?: number[];
+  sectionCount?: number;
+  sections?: SectionAdmin[];
+}
+
+export interface BookDraft {
+  code?: string;
+  number?: string;
+  title?: LangMap;
+  description?: LangMap;
+  sort?: number;
+  isFree?: boolean;
+  active?: boolean;
+  licenceCategoryIds?: number[];
+}
+
+export interface SectionDraft {
+  number?: string;
+  bookId?: number;
+  title?: LangMap;
+  bodyMd?: LangMap;
+  sort?: number;
+  isFree?: boolean | null;
+  inheritFree?: boolean;
+  active?: boolean;
+  targetQuestions?: number | null;
+  licenceCategoryIds?: number[];
+}
+
+export type QuestionType = 'SINGLE_CHOICE' | 'TRUE_FALSE';
+export type QuestionStatus = 'draft' | 'in_review' | 'published';
+
+export interface OptionAdmin {
+  id?: number;
+  position?: number;
+  text: LangMap;
+  correct?: boolean;
+  media?: string | null;
+  mediaUrl?: string | null;
+}
+
+export interface QuestionAdmin {
+  id: number;
+  code: string;
+  type: QuestionType;
+  topicId?: number;
+  topicCode?: string;
+  sectionIds?: number[];
+  sectionNumbers?: string[];
+  difficulty?: number;
+  shuffleOptions?: boolean;
+  media?: string | null;
+  mediaUrl?: string | null;
+  status: QuestionStatus;
+  sourceRef?: string | null;
+  active?: boolean;
+  text: LangMap;
+  options: OptionAdmin[];
+  explanation?: LangMap;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
+export interface QuestionListItem {
+  id: number;
+  code: string;
+  type: QuestionType;
+  status: QuestionStatus;
+  active?: boolean;
+  topicId?: number;
+  topicCode?: string;
+  sectionNumbers?: string[];
+  difficulty?: number;
+  text?: string;
+  optionCount?: number;
+  hasExplanation?: boolean;
+  media?: string | null;
+  updatedAt?: string;
+}
+
+export interface OptionDraft {
+  id?: number;
+  text: LangMap;
+  correct: boolean;
+  media?: string | null;
+}
+
+export interface QuestionDraft {
+  code?: string;
+  type: QuestionType;
+  topicId?: number;
+  sectionIds: number[];
+  difficulty: number;
+  shuffleOptions: boolean;
+  media?: string | null;
+  status?: QuestionStatus;
+  sourceRef?: string | null;
+  active?: boolean;
+  text: LangMap;
+  options: OptionDraft[];
+  explanation?: LangMap;
+}
+
+export interface SignCategoryAdmin {
+  id: number;
+  code: string;
+  name: LangMap;
+  description?: LangMap;
+  sort?: number;
+  media?: string | null;
+  mediaUrl?: string | null;
+  active?: boolean;
+  signCount?: number;
+}
+
+export interface SignAdmin {
+  id: number;
+  code: string;
+  categoryId: number;
+  categoryCode?: string;
+  name?: LangMap;
+  description?: LangMap;
+  media?: string | null;
+  mediaUrl?: string | null;
+  sectionId?: number | null;
+  sectionNumber?: string | null;
+  sort?: number;
+  active?: boolean;
+}
+
+export interface SignCategoryDraft {
+  code?: string;
+  name?: LangMap;
+  description?: LangMap;
+  sort?: number;
+  media?: string | null;
+  active?: boolean;
+}
+
+export interface SignDraft {
+  code?: string;
+  categoryId?: number;
+  name?: LangMap;
+  description?: LangMap;
+  media?: string | null;
+  sectionId?: number | null;
+  sort?: number;
+  active?: boolean;
+}
+
+export interface MediaAdmin {
+  id: number;
+  key: string;
+  mime?: string;
+  width?: number | null;
+  height?: number | null;
+  sha256?: string;
+  size?: number;
+  storage?: string;
+  url?: string;
+  updatedAt?: string;
+}
+
+export interface ContentSettings {
+  maxOptions: number;
+  freeMockTests: number;
+}
+
+export interface MarkdownCheck {
+  valid: boolean;
+  errors: string[];
+  teaser: string;
+  mediaKeys: string[];
+  tableRows: number;
+  proseLength: number;
+}
+
+export type CoverageStatus = 'green' | 'amber' | 'red';
+
+export interface CoverageSection {
+  id: number;
+  number: string;
+  title: string;
+  bookId: number;
+  bookCode: string;
+  depth: number;
+  published: number;
+  unpublished: number;
+  target: number;
+  targetOverride?: number | null;
+  status: CoverageStatus;
+  proseLength: number;
+  tableRows: number;
+  signs: number;
+  topicIds: number[];
+}
+
+export interface CoverageReport {
+  totals: { sections: number; green: number; amber: number; red: number; published: number; target: number };
+  sections: CoverageSection[];
+  topics: { topicId: number; code: string; name: string; parentId?: number | null; published: number; target: number; status: CoverageStatus }[];
+}
+
+export interface ReleaseAdmin {
+  id: number;
+  version: number;
+  lang: string;
+  publishedAt: string;
+  publishedBy?: string;
+  sha256?: string;
+  size?: number;
+  storageKey?: string;
+  mediaCount?: number;
+  notes?: string | null;
+  minAppVersion?: string | null;
+}
+
+export interface ImportIssue {
+  file: string;
+  code: string;
+  reason: string;
+}
+
+export interface ImportReport {
+  dryRun: boolean;
+  ok: boolean;
+  errors: ImportIssue[];
+  warnings: ImportIssue[];
+  counts: Record<string, number>;
+  created: Record<string, number>;
+}
+
+// ------------------------------------------------------------------ translations
+
+export type TranslationEntity =
+  | 'questions'
+  | 'options'
+  | 'explanations'
+  | 'tips'
+  | 'categories'
+  | 'licence-categories'
+  | 'traffic-sign-categories'
+  | 'traffic-signs'
+  | 'books'
+  | 'book-sections'
+  | 'subscription-packages';
+
+export type TranslationStatus = 'draft' | 'machine' | 'reviewed' | 'published';
+
+export interface TranslationView {
+  lang: string;
+  languageId: number;
+  nativeName: string;
+  isSource: boolean;
+  isContentEnabled: boolean;
+  exists: boolean;
+  status: TranslationStatus | null;
+  isStale: boolean;
+  fields: Record<string, string | null>;
+  updatedAt?: string | null;
+}
+
+export interface TranslationCoverage {
+  languages: { code: string; nativeName: string; isSource: boolean; isUiEnabled: boolean; isContentEnabled: boolean }[];
+  entities: {
+    entity: TranslationEntity;
+    total: number;
+    byLanguage: Record<string, { translated: number; published: number; stale: number; missing: number; percentPublished: number }>;
+  }[];
+}
+
+// ------------------------------------------------------------------ reference data
+
+export interface LicenceCategory {
+  id: number;
+  code: string;
+  name: string;
+  description?: string | null;
+  sort?: number;
+  isDefault?: boolean;
+  questionCount?: number;
+}
+
+export interface LanguageAdmin {
+  id: number;
+  code: string;
+  name: string;
+  nativeName: string;
+  isSource: boolean;
+  isUiEnabled: boolean;
+  isContentEnabled: boolean;
+  sortOrder: number;
+  deletedAt?: string | null;
+}
+
+export interface SystemConfigItem {
+  id: number;
+  name: string;
+  value: string;
+  jurisdictionId?: number | null;
+  updatedAt?: string;
+}
+
+// ------------------------------------------------------------------ mock tests
+
+export interface MockTestConfigAdmin {
+  id: number;
+  jurisdictionId: number;
+  jurisdictionCode?: string;
+  licenceCategoryId: number;
+  licenceCategoryCode?: string;
+  licenceCategoryName?: string;
+  totalQuestions: number;
+  durationMinutes: number;
+  passMark: number;
+  passPercentage?: number;
+  topicWeights: Record<string, number> | null;
+  avoidRecentSessions: number | null;
+  active: boolean;
+  updatedAt?: string;
+}
+
+export interface MockTestAdmin {
+  id: number;
+  userId: string;
+  userEmail?: string;
+  userName?: string;
+  licenceCategory?: { id: number; code: string; name: string } | null;
+  status: string;
+  totalQuestions: number;
+  questionsAnswered?: number;
+  correctAnswers?: number;
+  totalScore?: number;
+  passingScore?: number;
+  passed?: boolean | null;
+  totalTimeSeconds?: number | null;
+  startedAt?: string;
+  completedAt?: string | null;
+}
+
+// ------------------------------------------------------------------ billing
+
+export interface PackageAdmin {
+  id: number;
+  jurisdictionId: number;
+  code: string;
+  name: string;
+  description?: string | null;
+  amountMinor: number;
+  currency: string;
+  period: string;
+  periodDisplay?: string;
+  isActive: boolean;
+  saleType?: 'NONE' | 'PERCENTAGE' | 'FIXED' | null;
+  saleValue?: number | null;
+  saleExpireAt?: string | null;
+  durationMonths: number | null;
+  sortOrder: number;
+  badge?: string | null;
+  availableFrom?: string | null;
+  availableUntil?: string | null;
+  maxDevices?: number | null;
+  offlineLeaseDays?: number | null;
+  isLifetime: boolean;
+  salePriceMinor?: number;
+  saleEndsAt?: string;
+  payableMinor: number;
+  licenceCategoryScope?: string[];
+  configuredSalePriceMinor?: number;
+  translations?: Record<string, Record<string, string>>;
+  featuresMd?: string | null;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
+export interface PackageWrite {
+  jurisdictionId?: number;
+  code?: string;
+  amountMinor?: number;
+  currency?: string;
+  period?: string;
+  durationMonths?: number | null;
+  isActive?: boolean;
+  sortOrder?: number;
+  badge?: string | null;
+  availableFrom?: string | null;
+  availableUntil?: string | null;
+  maxDevices?: number | null;
+  offlineLeaseDays?: number | null;
+  salePriceMinor?: number | null;
+  saleExpireAt?: string | null;
+  saleType?: 'NONE';
+  licenceCategoryScope?: string[];
+  clearSale?: boolean;
+  clearAvailability?: boolean;
+  translations?: Record<string, Record<string, string>>;
+}
+
+export interface PaymentAdmin {
+  id: number;
+  paymentReference: string;
+  status: string;
+  paymentChannel?: string;
+  paymentMethodCode?: string;
+  paymentMethodDisplayName?: string;
+  amountMinor: number;
+  currency: string;
+  userId: string;
+  userEmail?: string;
+  subscriptionPackageId?: number;
+  subscriptionPackageCode?: string;
+  subscriptionPeriodSnapshot?: string;
+  durationMonthsSnapshot?: number | null;
+  verificationMode?: string | null;
+  providerTransactionId?: string | null;
+  gatewayReference?: string | null;
+  reviewedBy?: string | null;
+  reviewedAt?: string | null;
+  reviewNote?: string | null;
+  paymentExpiresAt?: string | null;
+  paidAt?: string | null;
+  createdAt: string;
+  updatedAt?: string;
+}
+
+export interface BillingSummary {
+  from: string;
+  to: string;
+  timeZone: string;
+  currency: string;
+  totals: { payments: number; revenueMinor: number; payers: number };
+  byPackage: { packageId: number; code: string; payments: number; revenueMinor: number }[];
+  byMethod: { method: string; channel: string; payments: number; revenueMinor: number }[];
+  byDay: { date: string; payments: number; revenueMinor: number }[];
+  paymentsCreatedByStatus: Record<string, number>;
+  activeEntitledUsers: number;
+  devicesSeen: { last7Days: number; last30Days: number; users7Days: number; users30Days: number };
+}
+
+// ------------------------------------------------------------------ users
+
+export interface UserListItem {
+  id: string;
+  email: string;
+  fullName?: string | null;
+  role: string;
+  hasActiveSubscription?: boolean;
+  emailVerified?: boolean;
+  isActive?: boolean;
+  createdAt?: string;
+  lastLoginAt?: string | null;
+}
+
+export interface UserDetail {
+  id: string;
+  email: string;
+  fullName?: string | null;
+  role: string;
+  active?: boolean;
+  emailVerified?: boolean;
+  phoneNumber?: string | null;
+  preferredLanguage?: string | null;
+  createdAt?: string;
+  lastLoginAt?: string | null;
+  deactivatedAt?: string | null;
+}
+
+export interface DeviceAdmin {
+  id: number;
+  deviceId: string;
+  platform?: string | null;
+  model?: string | null;
+  appVersion?: string | null;
+  firstSeen?: string;
+  lastSeen?: string;
+  revokedAt?: string | null;
+  revokedReason?: 'DEVICE_LIMIT' | 'ADMIN' | null;
+  active: boolean;
+}
+
+export interface UserActivity {
+  lastSeen?: string | null;
+  lastEventAt?: string | null;
+  eventsByType?: Record<string, { accepted: number; rejected: number }>;
+  practiceAttempts?: number;
+  mockTests?: { completed: number; passed: number; lastCompletedAt?: string | null };
+  readingSections?: { touched: number; completed: number };
+  premium?: boolean;
+  entitlement?: unknown;
+}
+
+export interface EntitlementAdmin {
+  id: number;
+  userId: string;
+  entitlementType?: string;
+  type?: string;
+  provider?: string;
+  providerRef?: string | null;
+  status: string;
+  startsAt?: string;
+  expiresAt?: string | null;
+  createdAt?: string;
+}
+
+// ------------------------------------------------------------------ paging
+
+export interface Paged<T> {
+  items: T[];
+  page: number;
+  size: number;
+  totalElements: number;
+  totalPages: number;
+}

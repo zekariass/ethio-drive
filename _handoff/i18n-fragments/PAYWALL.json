@@ -1,0 +1,306 @@
+{
+  "en": {
+    "paywall": {
+      "currency": "ETB",
+      "hero": {
+        "title": "Unlock the full course",
+        "subtitle": "Everything you need to pass the theory test, in one place."
+      },
+      "benefits": {
+        "chapters": "Every chapter of the handbook",
+        "questions": "All practice questions, with explanations",
+        "mockTests": "Unlimited mock tests",
+        "offline": "Works offline, no internet needed"
+      },
+      "plansTitle": "Choose your plan",
+      "period": {
+        "oneMonth": "1 month",
+        "threeMonths": "3 months",
+        "sixMonths": "6 months",
+        "oneYear": "1 year",
+        "lifetime": "Lifetime"
+      },
+      "badges": {
+        "bestValue": "Best value",
+        "popular": "Most popular",
+        "recommended": "Recommended"
+      },
+      "sale": "Sale",
+      "saleEnds": "Offer ends {{date}}",
+      "offlineDays": "Works offline for {{days}} days",
+      "payWith": "Pay with",
+      "secureNote": "Payments are processed securely by ArifPay.",
+      "method": {
+        "telebirrDesc": "Pay with Telebirr through ArifPay",
+        "onlineDesc": "Telebirr and other options through ArifPay",
+        "bankDesc": "Transfer to our bank account, then enter the transaction reference"
+      },
+      "cta": {
+        "pay": "Pay {{amount}}",
+        "continueToPayment": "Continue to payment"
+      },
+      "manual": {
+        "headerTitle": "Bank transfer",
+        "subtitle": "Choose the account you sent the money to, then enter the reference from your receipt SMS."
+      },
+      "status": {
+        "checkoutTitle": "Complete your payment",
+        "checkoutMessage": "Finish paying on the ArifPay page. We're confirming your payment… this can take a minute.",
+        "confirmingTitle": "We're confirming your payment…",
+        "confirmingMessage": "This can take a minute. Please keep this screen open.",
+        "delayedTitle": "We'll confirm when the payment arrives",
+        "delayedMessage": "This is taking longer than usual. You can close this screen: full access unlocks as soon as your payment is confirmed.",
+        "checkAgain": "Check again"
+      },
+      "success": {
+        "message": "Every chapter, question and mock test is now unlocked."
+      },
+      "backToPlans": "Back to plans",
+      "errors": {
+        "unavailableTitle": "Plans unavailable",
+        "paymentTitle": "Payment didn't go through",
+        "checkoutOpen": "We couldn't open the payment page. Please try again."
+      },
+      "validation": {
+        "required": "{{field}} is required",
+        "minLength": "{{field}} must be at least {{min}} characters",
+        "maxLength": "{{field}} must be at most {{max}} characters",
+        "invalid": "{{field}} format is invalid",
+        "noParams": "This payment method has no verification fields. Please choose another one."
+      },
+      "fieldHint": {
+        "range": "{{min}}–{{max}} characters",
+        "min": "At least {{min}} characters",
+        "max": "Up to {{max}} characters"
+      }
+    }
+  },
+  "am": {
+    "paywall": {
+      "currency": "ብር",
+      "hero": {
+        "title": "ሙሉውን ኮርስ ይክፈቱ",
+        "subtitle": "የንድፈ ሐሳብ ፈተናውን ለማለፍ የሚያስፈልግዎ ሁሉ በአንድ ቦታ።"
+      },
+      "benefits": {
+        "chapters": "የመማሪያ መጽሐፉ ሁሉም ምዕራፎች",
+        "questions": "ሁሉም የልምምድ ጥያቄዎች ከማብራሪያ ጋር",
+        "mockTests": "ያልተገደበ የሙከራ ፈተና",
+        "offline": "ያለ ኢንተርኔት ይሠራል"
+      },
+      "plansTitle": "እቅድዎን ይምረጡ",
+      "period": {
+        "oneMonth": "1 ወር",
+        "threeMonths": "3 ወር",
+        "sixMonths": "6 ወር",
+        "oneYear": "1 ዓመት",
+        "lifetime": "ዕድሜ ልክ"
+      },
+      "badges": {
+        "bestValue": "ምርጥ ዋጋ",
+        "popular": "በብዛት የተመረጠ",
+        "recommended": "የሚመከር"
+      },
+      "sale": "ቅናሽ",
+      "saleEnds": "ቅናሹ {{date}} ያበቃል",
+      "offlineDays": "ያለ ኢንተርኔት ለ{{days}} ቀናት ይሠራል",
+      "payWith": "የክፍያ ዘዴ",
+      "secureNote": "ክፍያዎ በArifPay በኩል ደህንነቱ ተጠብቆ ይከናወናል።",
+      "method": {
+        "telebirrDesc": "በቴሌብር በArifPay በኩል ይክፈሉ",
+        "onlineDesc": "ቴሌብር እና ሌሎች አማራጮች በArifPay በኩል",
+        "bankDesc": "ወደ ባንክ ሂሳባችን ያስተላልፉ፣ ከዚያ የግብይት ቁጥሩን ያስገቡ"
+      },
+      "cta": {
+        "pay": "{{amount}} ይክፈሉ",
+        "continueToPayment": "ወደ ክፍያ ይቀጥሉ"
+      },
+      "manual": {
+        "headerTitle": "የባንክ ዝውውር",
+        "subtitle": "ገንዘቡን የላኩበትን ሂሳብ ይምረጡ፣ ከዚያ በደረሰኝ ኤስኤምኤስዎ ላይ ያለውን የግብይት ቁጥር ያስገቡ።"
+      },
+      "status": {
+        "checkoutTitle": "ክፍያዎን ያጠናቅቁ",
+        "checkoutMessage": "ክፍያውን በArifPay ገጽ ላይ ያጠናቅቁ። ክፍያዎን እያረጋገጥን ነው… ይህ እስከ አንድ ደቂቃ ሊወስድ ይችላል።",
+        "confirmingTitle": "ክፍያዎን እያረጋገጥን ነው…",
+        "confirmingMessage": "ይህ እስከ አንድ ደቂቃ ሊወስድ ይችላል። እባክዎ ይህን ገጽ አይዝጉት።",
+        "delayedTitle": "ክፍያው ሲደርስ እናረጋግጣለን",
+        "delayedMessage": "ከወትሮው በላይ እየቆየ ነው። ይህን ገጽ መዝጋት ይችላሉ፤ ክፍያዎ እንደተረጋገጠ ሙሉ ጥቅሙ ይከፈታል።",
+        "checkAgain": "እንደገና ያረጋግጡ"
+      },
+      "success": {
+        "message": "ሁሉም ምዕራፎች፣ ጥያቄዎችና የሙከራ ፈተናዎች አሁን ተከፍተዋል።"
+      },
+      "backToPlans": "ወደ እቅዶቹ ይመለሱ",
+      "errors": {
+        "unavailableTitle": "እቅዶች አይገኙም",
+        "paymentTitle": "ክፍያው አልተሳካም",
+        "checkoutOpen": "የክፍያ ገጹን መክፈት አልቻልንም። እባክዎ እንደገና ይሞክሩ።"
+      },
+      "validation": {
+        "required": "{{field}} ያስፈልጋል",
+        "minLength": "{{field}} ቢያንስ {{min}} ቁምፊዎች መሆን አለበት",
+        "maxLength": "{{field}} ከ{{max}} ቁምፊዎች መብለጥ የለበትም",
+        "invalid": "የ{{field}} ቅርጸት ትክክል አይደለም",
+        "noParams": "ይህ የክፍያ ዘዴ የማረጋገጫ መስኮች የሉትም። እባክዎ ሌላ ዘዴ ይምረጡ።"
+      },
+      "fieldHint": {
+        "range": "{{min}}–{{max}} ቁምፊዎች",
+        "min": "ቢያንስ {{min}} ቁምፊዎች",
+        "max": "እስከ {{max}} ቁምፊዎች"
+      }
+    }
+  },
+  "ti": {
+    "paywall": {
+      "currency": "ብር",
+      "hero": {
+        "title": "ምሉእ ኮርስ ክፈቱ",
+        "subtitle": "ፈተና ቲዮሪ ንምሕላፍ ዘድልየኩም ኩሉ ኣብ ሓደ ቦታ።"
+      },
+      "benefits": {
+        "chapters": "ኩሎም ምዕራፋት መምሃሪ መጽሓፍ",
+        "questions": "ኩሎም ሕቶታት ልምምድ ምስ መብርሂ",
+        "mockTests": "ደረት ዘይብሉ ናይ ፈተነ ፈተናታት",
+        "offline": "ብዘይ ኢንተርነት ይሰርሕ"
+      },
+      "plansTitle": "መደብኩም ምረጹ",
+      "period": {
+        "oneMonth": "1 ወርሒ",
+        "threeMonths": "3 ኣዋርሕ",
+        "sixMonths": "6 ኣዋርሕ",
+        "oneYear": "1 ዓመት",
+        "lifetime": "ንሓዋሩ"
+      },
+      "badges": {
+        "bestValue": "ዝበለጸ ዋጋ",
+        "popular": "ብብዝሒ ዝተመርጸ",
+        "recommended": "ዝምከር"
+      },
+      "sale": "ቅናሽ",
+      "saleEnds": "ቅናሽ ብ{{date}} ይውዳእ",
+      "offlineDays": "ብዘይ ኢንተርነት ን{{days}} መዓልታት ይሰርሕ",
+      "payWith": "ኣገባብ ክፍሊት",
+      "secureNote": "ክፍሊትኩም ብArifPay ብውሑስ መንገዲ ይካየድ።",
+      "method": {
+        "telebirrDesc": "ብቴሌብር ብArifPay ኣቢልኩም ክፈሉ",
+        "onlineDesc": "ቴሌብርን ካልኦት ኣማራጺታትን ብArifPay",
+        "bankDesc": "ናብ ሕሳብ ባንክና ኣሰጋግሩ፣ ድሕሪኡ ቁጽሪ ምንቅስቓስ ኣእትዉ"
+      },
+      "cta": {
+        "pay": "{{amount}} ክፈሉ",
+        "continueToPayment": "ናብ ክፍሊት ቀጽሉ"
+      },
+      "manual": {
+        "headerTitle": "ምስግጋር ባንክ",
+        "subtitle": "ገንዘብ ዝሰደድኩምሉ ሕሳብ ምረጹ፣ ድሕሪኡ ኣብ መቐበሊ SMS ዘሎ ቁጽሪ ምንቅስቓስ ኣእትዉ።"
+      },
+      "status": {
+        "checkoutTitle": "ክፍሊትኩም ዛዝሙ",
+        "checkoutMessage": "ኣብ ገጽ ArifPay ክፍሊት ዛዝሙ። ክፍሊትኩም ነረጋግጽ ኣለና… እዚ ክሳብ ሓንቲ ደቒቕ ክወስድ ይኽእል።",
+        "confirmingTitle": "ክፍሊትኩም ነረጋግጽ ኣለና…",
+        "confirmingMessage": "እዚ ክሳብ ሓንቲ ደቒቕ ክወስድ ይኽእል። በጃኹም እዚ ገጽ ክፉት ግደፍዎ።",
+        "delayedTitle": "ክፍሊት ምስ በጽሐ ክነረጋግጽ ኢና",
+        "delayedMessage": "ካብ ልሙድ ንላዕሊ ይጸንሕ ኣሎ። እዚ ገጽ ክትዓጽውዎ ትኽእሉ፤ ክፍሊትኩም ምስ ተረጋገጸ ምሉእ ረብሓ ይኽፈት።",
+        "checkAgain": "ደጊምኩም ኣረጋግጹ"
+      },
+      "success": {
+        "message": "ኩሎም ምዕራፋት፣ ሕቶታትን ናይ ፈተነ ፈተናታትን ሕጂ ተኸፊቶም ኣለው።"
+      },
+      "backToPlans": "ናብ መደባት ተመለሱ",
+      "errors": {
+        "unavailableTitle": "መደባት ኣይርከቡን",
+        "paymentTitle": "ክፍሊት ኣይተሳኽዐን",
+        "checkoutOpen": "ገጽ ክፍሊት ክንከፍቶ ኣይከኣልናን። በጃኹም ደጊምኩም ፈትኑ።"
+      },
+      "validation": {
+        "required": "{{field}} የድሊ",
+        "minLength": "{{field}} እንተወሓደ {{min}} ፊደላት ክኸውን ኣለዎ",
+        "maxLength": "{{field}} ካብ {{max}} ፊደላት ክበዝሕ የብሉን",
+        "invalid": "ቅርጺ {{field}} ቅኑዕ ኣይኮነን",
+        "noParams": "እዚ ኣገባብ ክፍሊት መረጋገጺ ሜዳታት የብሉን። በጃኹም ካልእ ምረጹ።"
+      },
+      "fieldHint": {
+        "range": "{{min}}–{{max}} ፊደላት",
+        "min": "እንተወሓደ {{min}} ፊደላት",
+        "max": "ክሳብ {{max}} ፊደላት"
+      }
+    }
+  },
+  "om": {
+    "paywall": {
+      "currency": "Birrii",
+      "hero": {
+        "title": "Koorsii guutuu banadhu",
+        "subtitle": "Qormaata tiyoorii darbuuf wanti si barbaachisu hundi bakka tokkotti."
+      },
+      "benefits": {
+        "chapters": "Boqonnaalee kitaaba barnootaa hunda",
+        "questions": "Gaaffilee shaakalaa hunda, ibsa waliin",
+        "mockTests": "Qormaata yaalii daangaa malee",
+        "offline": "Interneetii malee hojjeta"
+      },
+      "plansTitle": "Karoora kee filadhu",
+      "period": {
+        "oneMonth": "Ji'a 1",
+        "threeMonths": "Ji'a 3",
+        "sixMonths": "Ji'a 6",
+        "oneYear": "Waggaa 1",
+        "lifetime": "Bara baraan"
+      },
+      "badges": {
+        "bestValue": "Gatii filatamaa",
+        "popular": "Kan baay'ee filatame",
+        "recommended": "Kan gorfamu"
+      },
+      "sale": "Hir'ina gatii",
+      "saleEnds": "Hir'inni gatii {{date}} xumurama",
+      "offlineDays": "Interneetii malee guyyoota {{days}}f hojjeta",
+      "payWith": "Mala kaffaltii",
+      "secureNote": "Kaffaltiin ArifPay'n nageenyaan raawwatama.",
+      "method": {
+        "telebirrDesc": "Telebirr'n karaa ArifPay kaffali",
+        "onlineDesc": "Telebirr fi filannoowwan biroo karaa ArifPay",
+        "bankDesc": "Gara herrega baankii keenyaatti dabarsi, sana booda lakkoofsa daldalaa galchi"
+      },
+      "cta": {
+        "pay": "{{amount}} kaffali",
+        "continueToPayment": "Gara kaffaltiitti itti fufi"
+      },
+      "manual": {
+        "headerTitle": "Dabarsa baankii",
+        "subtitle": "Herrega maallaqa itti ergite filadhu, sana booda lakkoofsa daldalaa SMS ragaa irra jiru galchi."
+      },
+      "status": {
+        "checkoutTitle": "Kaffaltii kee xumuri",
+        "checkoutMessage": "Fuula ArifPay irratti kaffaltii xumuri. Kaffaltii kee mirkaneessaa jirra… kun hanga daqiiqaa tokkoo fudhachuu danda'a.",
+        "confirmingTitle": "Kaffaltii kee mirkaneessaa jirra…",
+        "confirmingMessage": "Kun hanga daqiiqaa tokkoo fudhachuu danda'a. Maaloo fuula kana hin cufin.",
+        "delayedTitle": "Yeroo kaffaltiin nu ga'u ni mirkaneessina",
+        "delayedMessage": "Kun yeroo baramaa caalaa fudhachaa jira. Fuula kana cufuu dandeessa; akkuma kaffaltiin kee mirkanaa'een tajaajilli guutuun ni banama.",
+        "checkAgain": "Irra deebi'ii mirkaneessi"
+      },
+      "success": {
+        "message": "Boqonnaaleen, gaaffileen fi qormaanni yaalii hundi amma banamaniiru."
+      },
+      "backToPlans": "Gara karoorawwaniitti deebi'i",
+      "errors": {
+        "unavailableTitle": "Karoorri hin argamu",
+        "paymentTitle": "Kaffaltiin hin milkoofne",
+        "checkoutOpen": "Fuula kaffaltii banuu hin dandeenye. Maaloo irra deebi'ii yaali."
+      },
+      "validation": {
+        "required": "{{field}} barbaachisaadha",
+        "minLength": "{{field}} yoo xiqqaate qubee {{min}} qabaachuu qaba",
+        "maxLength": "{{field}} qubee {{max}} caaluu hin qabu",
+        "invalid": "Bifni {{field}} sirrii miti",
+        "noParams": "Malli kaffaltii kun dirreewwan mirkaneessaa hin qabu. Maaloo kan biraa filadhu."
+      },
+      "fieldHint": {
+        "range": "Qubee {{min}}–{{max}}",
+        "min": "Yoo xiqqaate qubee {{min}}",
+        "max": "Hanga qubee {{max}}"
+      }
+    }
+  }
+}

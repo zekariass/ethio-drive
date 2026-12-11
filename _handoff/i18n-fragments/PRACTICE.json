@@ -1,0 +1,90 @@
+{
+  "en": {
+    "practice": {
+      "myMistakes": "My mistakes",
+      "topicsTitle": "Topics"
+    },
+    "categories": {
+      "questionCount": "{{total}} questions",
+      "answeredOf": "{{done}} of {{total}} answered",
+      "accuracyValue": "Accuracy {{value}}%"
+    },
+    "question": {
+      "counter": "Question {{current}} / {{total}}",
+      "restartTitle": "Restart this practice?",
+      "restartMessage": "Your answers in this round will be cleared and you start again from the first question.",
+      "readInBook": "Read in book §{{section}}",
+      "zoomImage": "Tap to enlarge the image"
+    },
+    "history": {
+      "questionsTitle": "Questions",
+      "questionNumber": "Question {{number}}"
+    }
+  },
+  "am": {
+    "practice": {
+      "myMistakes": "ስህተቶቼ",
+      "topicsTitle": "ርዕሶች"
+    },
+    "categories": {
+      "questionCount": "{{total}} ጥያቄዎች",
+      "answeredOf": "ከ{{total}} ጥያቄዎች {{done}} ተመልሰዋል",
+      "accuracyValue": "ትክክለኛነት {{value}}%"
+    },
+    "question": {
+      "counter": "ጥያቄ {{current}} / {{total}}",
+      "restartTitle": "ይህን ልምምድ እንደገና ይጀምሩ?",
+      "restartMessage": "በዚህ ዙር የሰጧቸው መልሶች ይሰረዛሉ፤ ከመጀመሪያው ጥያቄ እንደገና ይጀምራሉ።",
+      "readInBook": "በመጽሐፉ ውስጥ ያንብቡ §{{section}}",
+      "zoomImage": "ምስሉን ለማስፋት ይንኩ"
+    },
+    "history": {
+      "questionsTitle": "ጥያቄዎች",
+      "questionNumber": "ጥያቄ {{number}}"
+    }
+  },
+  "ti": {
+    "practice": {
+      "myMistakes": "ጌጋታተይ",
+      "topicsTitle": "ኣርእስትታት"
+    },
+    "categories": {
+      "questionCount": "{{total}} ሕቶታት",
+      "answeredOf": "ካብ {{total}} ሕቶታት {{done}} ተመሊሶም",
+      "accuracyValue": "ልክዕነት {{value}}%"
+    },
+    "question": {
+      "counter": "ሕቶ {{current}} / {{total}}",
+      "restartTitle": "እዚ ልምምድ ካብ መጀመርታ ክትጅምሮ ትደሊ ዶ?",
+      "restartMessage": "ኣብዚ ዙር ዝሃብካዮም መልስታት ክድምሰሱ እዮም፤ ካብ ቀዳማይ ሕቶ ደጊምካ ክትጅምር ኢኻ።",
+      "readInBook": "ኣብ መጽሓፍ ኣንብብ §{{section}}",
+      "zoomImage": "ነቲ ስእሊ ንምግፋሕ ጠውቕ"
+    },
+    "history": {
+      "questionsTitle": "ሕቶታት",
+      "questionNumber": "ሕቶ {{number}}"
+    }
+  },
+  "om": {
+    "practice": {
+      "myMistakes": "Dogoggora koo",
+      "topicsTitle": "Mata-dureewwan"
+    },
+    "categories": {
+      "questionCount": "Gaaffii {{total}}",
+      "answeredOf": "Gaaffii {{total}} keessaa {{done}} deebi'aniiru",
+      "accuracyValue": "Sirrummaa {{value}}%"
+    },
+    "question": {
+      "counter": "Gaaffii {{current}} / {{total}}",
+      "restartTitle": "Shaakala kana irra deebitee jalqabdaa?",
+      "restartMessage": "Deebiin marsaa kanaa ni haqama; gaaffii jalqabaa irraa irra deebitee jalqabda.",
+      "readInBook": "Kitaaba keessatti dubbisi §{{section}}",
+      "zoomImage": "Suuraa guddisuuf tuqi"
+    },
+    "history": {
+      "questionsTitle": "Gaaffilee",
+      "questionNumber": "Gaaffii {{number}}"
+    }
+  }
+}

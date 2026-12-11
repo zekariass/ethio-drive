@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Response to Your Contact Message</title>
+</head>
+<body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px;">
+    <div style="background-color: #f8f9fa; padding: 20px; border-radius: 5px;">
+        <h2 style="color: #2c3e50; margin-top: 0;">Response to Your Contact Message</h2>
+        
+        <p>Dear User,</p>
+        
+        <p>We have responded to your contact message.</p>
+        
+        <div style="background-color: #fff; padding: 15px; border-left: 4px solid #3498db; margin: 20px 0;">
+            <p style="margin: 0;"><strong>Reference Number:</strong> <span th:text="${reference}" style="font-size: 18px; color: #3498db; font-weight: bold;">12345678</span></p>
+            <p style="margin: 10px 0 0 0;"><strong>Subject:</strong> <span th:text="${subject}">Subject here</span></p>
+        </div>
+        
+        <div style="background-color: #e8f5e9; padding: 15px; border-left: 4px solid #27ae60; margin: 20px 0;">
+            <p style="margin: 0;"><strong>Our Response:</strong></p>
+            <p style="margin: 10px 0 0 0;" th:text="${adminMessage}">Admin response here...</p>
+        </div>
+        
+        <p>If you have any further questions, feel free to reply to this thread using your reference number.</p>
+        
+        <p style="margin-top: 30px;">Best regards,<br>
+        <strong>The Zey Drive Team</strong></p>
+    </div>
+    
+    <div style="margin-top: 20px; padding: 15px; background-color: #ecf0f1; border-radius: 5px; font-size: 12px; color: #7f8c8d;">
+        <p style="margin: 0;">This is an automated message. Please do not reply to this email.</p>
+    </div>
+</body>
+</html>

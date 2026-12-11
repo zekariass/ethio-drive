@@ -1,0 +1,657 @@
+package com.habeshadrive.theorytest.module.payment.service;
+
+import com.habeshadrive.theorytest.common.exception.BadRequestException;
+import com.habeshadrive.theorytest.common.exception.ResourceNotFoundException;
+import com.habeshadrive.theorytest.module.compliance.domain.Jurisdiction;
+import com.habeshadrive.theorytest.module.compliance.repository.JurisdictionRepository;
+import com.habeshadrive.theorytest.module.payment.config.BillingProperties;
+import com.habeshadrive.theorytest.module.payment.config.VerifyEtProperties;
+import com.habeshadrive.theorytest.module.payment.domain.Payment;
+import com.habeshadrive.theorytest.module.payment.domain.PaymentMethod;
+import com.habeshadrive.theorytest.module.payment.domain.PaymentVerification;
+import com.habeshadrive.theorytest.module.payment.domain.SubscriptionPackage;
+import com.habeshadrive.theorytest.module.payment.dto.request.CreateManualPaymentRequest;
+import com.habeshadrive.theorytest.module.payment.dto.request.CreatePaymentRequest;
+import com.habeshadrive.theorytest.module.payment.dto.request.SubmitManualVerificationRequest;
+import com.habeshadrive.theorytest.module.payment.dto.request.SubmitVerificationRequest;
+import com.habeshadrive.theorytest.module.payment.domain.BillingPeriod;
+import com.habeshadrive.theorytest.module.payment.dto.response.CreatePaymentResponse;
+import com.habeshadrive.theorytest.module.payment.dto.response.ManualTransferOptionsResponse;
+import com.habeshadrive.theorytest.module.payment.dto.response.PaymentChannelResponse;
+import com.habeshadrive.theorytest.module.payment.dto.response.PaymentDetailResponse;
+import com.habeshadrive.theorytest.module.payment.dto.response.PaymentMethodResponse;
+import com.habeshadrive.theorytest.module.payment.dto.response.SubscriptionPackageResponse;
+import com.habeshadrive.theorytest.module.payment.dto.response.VerificationSubmissionResponse;
+import com.habeshadrive.theorytest.module.payment.gateway.NormalizedVerifyEtResult;
+import com.habeshadrive.theorytest.module.payment.gateway.OnlinePaymentGatewayAdapter;
+import com.habeshadrive.theorytest.module.payment.gateway.VerifyEtAdapter;
+import com.habeshadrive.theorytest.module.payment.repository.PaymentMethodRepository;
+import com.habeshadrive.theorytest.module.payment.repository.PaymentRepository;
+import com.habeshadrive.theorytest.module.payment.repository.PaymentVerificationRepository;
+import com.habeshadrive.theorytest.module.payment.repository.SubscriptionPackageRepository;
+import com.habeshadrive.theorytest.module.user.domain.User;
+import com.habeshadrive.theorytest.module.user.repository.UserRepository;
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.time.Duration;
+import java.time.Instant;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+import java.util.UUID;
+import java.util.stream.Collectors;
+
+@Service
+@RequiredArgsConstructor
+@Slf4j
+public class BillingService {
+
+    private final PaymentRepository paymentRepository;
+    private final PaymentMethodRepository paymentMethodRepository;
+    private final SubscriptionPackageRepository subscriptionPackageRepository;
+    private final JurisdictionRepository jurisdictionRepository;
+    private final UserRepository userRepository;
+    private final com.habeshadrive.theorytest.module.payment.gateway.PaymentGatewayRegistry gatewayRegistry;
+    private final ArifPayPaymentService arifPayPaymentService;
+    private final org.springframework.transaction.support.TransactionTemplate transactionTemplate;
+    private final PaymentFinalizationService paymentFinalizationService;
+    private final VerifyEtAdapter verifyEtAdapter;
+    private final PaymentVerificationRepository paymentVerificationRepository;
+    private final BillingProperties billingProperties;
+    private final VerifyEtProperties verifyEtProperties;
+    private final SubscriptionPackagePublicService subscriptionPackagePublicService;
+    @Value("${app.backend-base-url:}")
+    private String backendBaseUrl;
+
+    // ========== Payment Channels ==========
+
+    public List<PaymentChannelResponse> getPaymentChannels(Long jurisdictionId) {
+        List<PaymentMethod> methods = paymentMethodRepository
+                .findByJurisdictionIdAndIsActiveTrueOrderByDisplayOrderAsc(jurisdictionId);
+
+        Map<String, Boolean> channelAvailability = new HashMap<>();
+        channelAvailability.put("ONLINE_PAYMENT", false);
+        channelAvailability.put("MANUAL_TRANSFER", false);
+
+        for (PaymentMethod method : methods) {
+            channelAvailability.put(method.getPaymentChannel(), true);
+        }
+
+        return List.of(
+                PaymentChannelResponse.builder()
+                        .channel("ONLINE_PAYMENT")
+                        .displayName("Online Payment")
+                        .available(channelAvailability.get("ONLINE_PAYMENT"))
+                        .build(),
+                PaymentChannelResponse.builder()
+                        .channel("MANUAL_TRANSFER")
+                        .displayName("Manual Transfer")
+                        .available(channelAvailability.get("MANUAL_TRANSFER"))
+                        .build()
+        );
+    }
+
+    // ========== Manual Transfer Options ==========
+
+    @Transactional(readOnly = true)
+    public ManualTransferOptionsResponse getManualTransferOptions(Long jurisdictionId) {
+        List<PaymentMethod> methods = paymentMethodRepository
+                .findByJurisdictionIdAndPaymentChannelAndIsActiveTrueOrderByDisplayOrderAsc(
+                        jurisdictionId, "MANUAL_TRANSFER");
+
+        List<SubscriptionPackage> packages = subscriptionPackageRepository
+                .findActiveByJurisdictionId(jurisdictionId);
+
+        return ManualTransferOptionsResponse.builder()
+                .paymentMethods(methods.stream()
+                        .map(this::toPaymentMethodResponse)
+                        .collect(Collectors.toList()))
+                .subscriptionPackages(packages.stream()
+                        .map(this::toSubscriptionPackageResponse)
+                        .collect(Collectors.toList()))
+                .build();
+    }
+
+    // ========== Payment Methods (MANUAL_TRANSFER only) ==========
+
+    public List<PaymentMethodResponse> getPaymentMethods(Long jurisdictionId) {
+        List<PaymentMethod> methods = paymentMethodRepository
+                .findByJurisdictionIdAndPaymentChannelAndIsActiveTrueOrderByDisplayOrderAsc(
+                        jurisdictionId, "MANUAL_TRANSFER");
+
+        return methods.stream()
+                .map(this::toPaymentMethodResponse)
+                .collect(Collectors.toList());
+    }
+
+    private PaymentMethodResponse toPaymentMethodResponse(PaymentMethod method) {
+        List<Map<String, Object>> verificationParams = null;
+        if (method.getVerificationParams() != null) {
+            // Convert the JSONB map to a list format for frontend
+            verificationParams = List.of(method.getVerificationParams());
+        }
+
+        return PaymentMethodResponse.builder()
+                .id(method.getId())
+                .code(method.getCode())
+                .displayName(method.getDisplayName())
+                .paymentChannel(method.getPaymentChannel())
+                .displayOrder(method.getDisplayOrder())
+                .paymentInstructions(method.getPaymentInstructions())
+                .verificationParams(verificationParams)
+                .supportsOnlineVerification(method.getSupportsOnlineVerification())
+                .supportsManualReview(method.getSupportsManualReview())
+                .build();
+    }
+
+    // ========== Create Payment (ONLINE_PAYMENT only) ==========
+
+    private record OnlineContext(SubscriptionPackage pkg, Jurisdiction jurisdiction, PaymentMethod method,
+                                 User user, String providerCode, String packageName, Payment existing) { }
+
+    /**
+     * CONTRACT §8: {subscriptionPackageId, method: ARIFPAY_CHECKOUT | ARIFPAY_TELEBIRR, phone?}.
+     * Not transactional as a whole: the payment row is committed before the gateway is called.
+     */
+    public CreatePaymentResponse createPayment(UUID userId, CreatePaymentRequest request) {
+        OnlineContext ctx = transactionTemplate.execute(status -> loadOnlineContext(userId, request));
+        if (ctx.existing() != null) {
+            log.info("Idempotent request — returning existing payment {}", ctx.existing().getId());
+            return toCreatePaymentResponse(ctx.existing(), ctx.method(), checkoutUrlOf(ctx.existing()));
+        }
+
+        String reference = generatePaymentReference();
+        if ("ARIFPAY".equalsIgnoreCase(ctx.providerCode())) {
+            String method = resolveArifPayMethod(request.getMethod());
+            ArifPayPaymentService.Created created = arifPayPaymentService.create(userId, ctx.user(), ctx.pkg(),
+                    ctx.method(), ctx.jurisdiction(), method, request.getPhone(), request.getIdempotencyKey(),
+                    reference, ctx.packageName());
+            CreatePaymentResponse resp = toCreatePaymentResponse(created.payment(), ctx.method(), created.checkoutUrl());
+            resp.setMessage(created.message());
+            return resp;
+        }
+        if (request.getMethod() != null && request.getMethod().toUpperCase().startsWith("ARIFPAY")) {
+            throw new BadRequestException("ArifPay is not the active online payment method");
+        }
+        return createLegacyOnlinePayment(userId, request, ctx, reference);
+    }
+
+    private OnlineContext loadOnlineContext(UUID userId, CreatePaymentRequest request) {
+        SubscriptionPackage pkg = subscriptionPackageRepository.findById(request.getSubscriptionPackageId())
+                .orElseThrow(() -> new ResourceNotFoundException("SubscriptionPackage", "id",
+                        request.getSubscriptionPackageId().toString()));
+        if (!pkg.isAvailableAt(Instant.now())) {
+            throw new BadRequestException("Subscription package is not available");
+        }
+        Jurisdiction jurisdiction = jurisdictionRepository.findById(pkg.getJurisdictionId())
+                .orElseThrow(() -> new ResourceNotFoundException("Jurisdiction", "id",
+                        pkg.getJurisdictionId().toString()));
+        // The active online payment method (one at most, enforced by a DB index)
+        PaymentMethod paymentMethod = paymentMethodRepository.findActiveOnlinePaymentMethod()
+                .orElseThrow(() -> new BadRequestException("No active online payment method configured"));
+        User user = userRepository.findByIdAndDeletedAtIsNull(userId)
+                .orElseThrow(() -> new ResourceNotFoundException("User", "id", userId.toString()));
+        Payment existing = null;
+        if (request.getIdempotencyKey() != null && !request.getIdempotencyKey().isEmpty()) {
+            existing = paymentRepository.findByUserIdAndIdempotencyKey(userId, request.getIdempotencyKey()).orElse(null);
+        }
+        String provider = paymentMethod.getProviderCode() != null ? paymentMethod.getProviderCode() : paymentMethod.getCode();
+        String name = com.habeshadrive.theorytest.common.i18n.AdminText.packageName(pkg);
+        return new OnlineContext(pkg, jurisdiction, paymentMethod, user, provider, name, existing);
+    }
+
+    static String resolveArifPayMethod(String method) {
+        if (method == null || method.isBlank()) return ArifPayPaymentService.METHOD_CHECKOUT;
+        String m = method.trim().toUpperCase();
+        if (ArifPayPaymentService.METHOD_CHECKOUT.equals(m) || ArifPayPaymentService.METHOD_TELEBIRR.equals(m)) return m;
+        throw new BadRequestException("method must be ARIFPAY_CHECKOUT or ARIFPAY_TELEBIRR");
+    }
+
+    private static String checkoutUrlOf(Payment p) {
+        Map<String, Object> snap = p.getPaymentInstructionSnapshot();
+        Object url = snap != null ? snap.get("checkoutUrl") : null;
+        return url != null ? url.toString() : null;
+    }
+
+    /** Previous single-gateway flow (Chapa), kept for when Chapa is the active online method. */
+    private CreatePaymentResponse createLegacyOnlinePayment(UUID userId, CreatePaymentRequest request,
+                                                           OnlineContext ctx, String paymentReference) {
+        SubscriptionPackage pkg = ctx.pkg();
+        PaymentMethod paymentMethod = ctx.method();
+        OnlinePaymentGatewayAdapter gateway = gatewayRegistry.find(ctx.providerCode())
+                .orElseThrow(() -> new BadRequestException("No gateway adapter for " + ctx.providerCode()));
+
+        Payment payment = Payment.builder()
+                .userId(userId)
+                .jurisdiction(ctx.jurisdiction())
+                .subscriptionPackage(pkg)
+                .paymentMethodRef(paymentMethod)
+                .paymentReference(paymentReference)
+                .idempotencyKey(request.getIdempotencyKey())
+                .paymentChannel("ONLINE_PAYMENT")
+                .checkoutMethod(ctx.providerCode().toUpperCase())
+                .amountMinor((long) pkg.effectivePriceMinor(Instant.now()))
+                .currency(pkg.getCurrency())
+                .status("initiated")
+                .subscriptionPeriodSnapshot(pkg.getPeriod())
+                .durationMonthsSnapshot(pkg.getDurationMonths())
+                .build();
+        payment = paymentRepository.save(payment);
+        log.info("Created payment {} for user {} (ONLINE_PAYMENT, method={})",
+                payment.getId(), userId, paymentMethod.getCode());
+
+        User user = ctx.user();
+        OnlinePaymentGatewayAdapter.GatewayInitResponse gatewayResponse = gateway.initializeCheckout(
+                OnlinePaymentGatewayAdapter.GatewayInitRequest.builder()
+                        .paymentReference(paymentReference)
+                        .amountMinor(payment.getAmountMinor())
+                        .currency(payment.getCurrency())
+                        .userEmail(user.getEmail())
+                        .userFullName(user.getFullName())
+                        .successUrl(request.getSuccessUrl())
+                        .cancelUrl(request.getCancelUrl())
+                        .callbackUrl(request.getCallbackUrl())
+                        .packageName(ctx.packageName())
+                        .build());
+
+        if ("failed".equals(gatewayResponse.getStatus())) {
+            payment.setStatus("failed");
+            payment.setFailedAt(Instant.now());
+            paymentRepository.save(payment);
+            throw new BadRequestException("Failed to initialize payment gateway: " + gatewayResponse.getMessage());
+        }
+
+        payment.setGatewayReference(gatewayResponse.getGatewayReference());
+        payment.setStatus("pending");
+        payment = paymentRepository.save(payment);
+        return toCreatePaymentResponse(payment, paymentMethod, gatewayResponse.getCheckoutUrl());
+    }
+
+    // ========== Manual Transfer — Create + Verify ==========
+
+    @Transactional
+    public VerificationSubmissionResponse createManualPayment(UUID userId, CreateManualPaymentRequest request) {
+        PaymentMethod paymentMethod = validateManualPaymentMethod(request.getPaymentMethodId());
+        SubscriptionPackage pkg = validateActivePackage(request.getSubscriptionPackageId());
+        Jurisdiction jurisdiction = resolveJurisdiction(pkg, paymentMethod);
+
+        if (request.getIdempotencyKey() != null) {
+            Optional<Payment> existing = paymentRepository.findByUserIdAndIdempotencyKey(userId, request.getIdempotencyKey());
+            if (existing.isPresent()) {
+                return toVerificationSubmissionResponse(existing.get(), "Existing payment returned");
+            }
+        }
+
+        Map<String, Object> instructionSnapshot = buildInstructionSnapshot(paymentMethod);
+        Instant expiresAt = Instant.now().plus(Duration.ofHours(billingProperties.getMaxTransferAgeHours()));
+
+        Payment payment = Payment.builder()
+                .userId(userId)
+                .jurisdiction(jurisdiction)
+                .subscriptionPackage(pkg)
+                .paymentMethodRef(paymentMethod)
+                .paymentReference(generatePaymentReference())
+                .paymentChannel("MANUAL_TRANSFER")
+                .amountMinor((long) pkg.effectivePriceMinor(Instant.now()))
+                .currency(pkg.getCurrency())
+                .status("verification_pending")
+                .verificationMode("verify_et")
+                .subscriptionPeriodSnapshot(pkg.getPeriod())
+                .durationMonthsSnapshot(pkg.getDurationMonths())
+                .paymentInstructionSnapshot(instructionSnapshot)
+                .paymentExpiresAt(expiresAt)
+                .idempotencyKey(request.getIdempotencyKey())
+                .build();
+
+        payment = paymentRepository.save(payment);
+        log.info("Created manual payment {} for user {} method={}", payment.getId(), userId, paymentMethod.getCode());
+        return toVerificationSubmissionResponse(payment, "Payment created. Submit your receipt to verify.");
+    }
+
+    @Transactional
+    public VerificationSubmissionResponse submitPaymentVerification(
+            UUID userId, String paymentReference, SubmitManualVerificationRequest request) {
+
+        Payment payment = paymentRepository.findByPaymentReference(paymentReference)
+                .orElseThrow(() -> new ResourceNotFoundException("Payment", "reference", paymentReference));
+
+        if (!payment.getUserId().equals(userId)) {
+            throw new BadRequestException("You do not own this payment");
+        }
+        if (!"MANUAL_TRANSFER".equals(payment.getPaymentChannel())) {
+            throw new BadRequestException("Payment is not a manual transfer");
+        }
+        if ("succeeded".equals(payment.getStatus())) {
+            return toVerificationSubmissionResponse(payment, "Payment already succeeded");
+        }
+        if ("expired".equals(payment.getStatus())) {
+            return toVerificationSubmissionResponse(payment, "Payment has expired");
+        }
+        if (payment.getPaymentExpiresAt() != null && Instant.now().isAfter(payment.getPaymentExpiresAt())) {
+            payment.setStatus("expired");
+            payment.setExpiredAt(Instant.now());
+            paymentRepository.save(payment);
+            return toVerificationSubmissionResponse(payment, "Payment window has expired");
+        }
+
+        if (request.getSubmissionKey() != null) {
+            Optional<PaymentVerification> dup = paymentVerificationRepository
+                    .findByPayment_IdAndClientSubmissionKey(payment.getId(), request.getSubmissionKey());
+            if (dup.isPresent()) {
+                return toVerificationSubmissionResponse(payment, "Verification already submitted");
+            }
+        }
+
+        paymentVerificationRepository.findActiveAttemptByPaymentId(payment.getId()).ifPresent(active -> {
+            throw new BadRequestException("A verification is already in progress for this payment");
+        });
+
+        PaymentMethod method = payment.getPaymentMethodRef();
+        if (method == null) {
+            throw new BadRequestException("Payment has no associated method");
+        }
+
+        String bankCode = method.getProviderCode() != null ? method.getProviderCode() : method.getCode();
+        Map<String, Object> bankPayload = verifyEtAdapter.buildBankPayload(
+                bankCode,
+                request.getReference(),
+                request.getAccountSuffix(),
+                request.getPhoneNumber());
+        if (request.getAdditionalFields() != null) {
+            bankPayload.putAll(request.getAdditionalFields());
+        }
+
+        Map<String, Object> submissionSnapshot = new HashMap<>();
+        submissionSnapshot.put("reference", request.getReference());
+        submissionSnapshot.put("submitted_at", Instant.now().toString());
+        if (request.getAdditionalFields() != null) {
+            submissionSnapshot.put("additional_fields", request.getAdditionalFields());
+        }
+        payment.setVerificationSubmissionSnapshot(submissionSnapshot);
+        payment = paymentRepository.save(payment);
+
+        PaymentVerification verification = PaymentVerification.builder()
+                .payment(payment)
+                .providerCode(VerifyEtAdapter.PROVIDER_CODE)
+                .bankCode(bankCode)
+                .providerIdempotencyKey("billing-payment-" + payment.getId() + "-" + UUID.randomUUID())
+                .clientSubmissionKey(request.getSubmissionKey())
+                .requestPayload(bankPayload)
+                .providerProcessingStatus("submitted")
+                .build();
+        verification = paymentVerificationRepository.save(verification);
+
+        String idempotencyKey = "billing-payment-" + payment.getId() + "-attempt-" + verification.getId();
+        verification.setProviderIdempotencyKey(idempotencyKey);
+        verification = paymentVerificationRepository.save(verification);
+
+        if (!verifyEtAdapter.isConfigured()) {
+            log.info("Verify.et not configured — payment {} left in verification_pending for admin review", payment.getId());
+            return toVerificationSubmissionResponse(payment,
+                    "Your payment is pending review. You will be notified once processed.");
+        }
+
+        String webhookUrl = buildWebhookUrl(payment);
+        log.info("Payment {} submitting to Verify.et — webhookUrl={}", payment.getId(),
+                webhookUrl != null ? webhookUrl : "<null — webhooks will not be received>");
+        NormalizedVerifyEtResult result = verifyEtAdapter.submitVerification(bankPayload, webhookUrl, idempotencyKey);
+
+        if (result.getRequestId() != null) {
+            try {
+                verification.setVerifyRequestId(UUID.fromString(result.getRequestId()));
+            } catch (IllegalArgumentException ignored) { }
+        }
+        if (result.getRawPayload() != null) {
+            verification.setInitialResponsePayload(result.getRawPayload());
+        }
+        verification.setProviderProcessingStatus(result.getProcessingStatus() != null ? result.getProcessingStatus() : "unknown");
+        paymentVerificationRepository.save(verification);
+
+        String failureReason = null;
+        if (result.isTerminal()) {
+            FinalizationResult finalization = paymentFinalizationService.applyTerminalVerification(
+                    verification.getId(), result, PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
+            payment = paymentRepository.findById(payment.getId()).orElse(payment);
+            failureReason = finalization.getReason();
+        } else if (result.isQueued()) {
+            log.info("Payment {} queued at Verify.et (requestId={}) — waiting for webhook or reconciliation",
+                    payment.getId(), result.getRequestId());
+        }
+
+        return toVerificationSubmissionResponse(payment,
+                resolveVerificationMessage(payment.getStatus(), result), failureReason);
+    }
+
+    @Transactional
+    public VerificationSubmissionResponse submitVerification(UUID userId, SubmitVerificationRequest request) {
+        CreateManualPaymentRequest createRequest = CreateManualPaymentRequest.builder()
+                .subscriptionPackageId(request.getSubscriptionPackageId())
+                .paymentMethodId(request.getPaymentMethodId())
+                .build();
+        VerificationSubmissionResponse createResp = createManualPayment(userId, createRequest);
+
+        if ("succeeded".equals(createResp.getStatus()) || "expired".equals(createResp.getStatus())) {
+            return createResp;
+        }
+
+        SubmitManualVerificationRequest verifyRequest = SubmitManualVerificationRequest.builder()
+                .reference(request.getReferenceNumber())
+                .additionalFields(request.getVerificationData())
+                .build();
+        return submitPaymentVerification(userId, createResp.getPaymentReference(), verifyRequest);
+    }
+
+    private String resolveVerificationMessage(String status, NormalizedVerifyEtResult result) {
+        return switch (status) {
+            case "succeeded" -> "Payment verified successfully";
+            case "expired" -> "Payment has expired";
+            case "review_required" -> "Payment is under review";
+            case "verification_pending" -> "Verification is being processed";
+            default -> "Verification submitted";
+        };
+    }
+
+    private String buildWebhookUrl(Payment payment) {
+        if (!verifyEtAdapter.isConfigured()) return null;
+        String path = verifyEtProperties.getWebhookPath();
+        if (path == null || path.isBlank()) return null;
+        if (backendBaseUrl == null || backendBaseUrl.isBlank()) return null;
+        String base = backendBaseUrl.endsWith("/") ? backendBaseUrl.substring(0, backendBaseUrl.length() - 1) : backendBaseUrl;
+        return base + (path.startsWith("/") ? path : "/" + path);
+    }
+
+    private PaymentMethod validateManualPaymentMethod(Long id) {
+        PaymentMethod m = paymentMethodRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("PaymentMethod", "id", id.toString()));
+        if (!m.getIsActive()) throw new BadRequestException("Payment method is not active");
+        if (!"MANUAL_TRANSFER".equals(m.getPaymentChannel()))
+            throw new BadRequestException("Payment method is not a MANUAL_TRANSFER method");
+        return m;
+    }
+
+    private SubscriptionPackage validateActivePackage(Long id) {
+        SubscriptionPackage pkg = subscriptionPackageRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("SubscriptionPackage", "id", id.toString()));
+        if (!pkg.getIsActive()) throw new BadRequestException("Subscription package is not active");
+        return pkg;
+    }
+
+    private Jurisdiction resolveJurisdiction(SubscriptionPackage pkg, PaymentMethod method) {
+        Jurisdiction j = jurisdictionRepository.findById(pkg.getJurisdictionId())
+                .orElseThrow(() -> new ResourceNotFoundException("Jurisdiction", "id", pkg.getJurisdictionId().toString()));
+        if (!method.getJurisdictionId().equals(j.getId()))
+            throw new BadRequestException("Payment method does not belong to the package's jurisdiction");
+        return j;
+    }
+
+    private Map<String, Object> buildInstructionSnapshot(PaymentMethod method) {
+        if (method.getPaymentInstructions() == null) return null;
+        Map<String, Object> snap = new HashMap<>();
+        snap.put("method_code", method.getCode());
+        snap.put("method_name", method.getDisplayName());
+        snap.put("instructions", method.getPaymentInstructions());
+        return snap;
+    }
+
+    private VerificationSubmissionResponse toVerificationSubmissionResponse(Payment payment, String message) {
+        return toVerificationSubmissionResponse(payment, message, payment.getVerificationFailureCode());
+    }
+
+    private VerificationSubmissionResponse toVerificationSubmissionResponse(Payment payment, String message, String failureReason) {
+        return VerificationSubmissionResponse.builder()
+                .paymentId(payment.getId())
+                .paymentReference(payment.getPaymentReference())
+                .status(payment.getStatus())
+                .paymentChannel(payment.getPaymentChannel())
+                .paymentMethodCode(payment.getPaymentMethodRef() != null ? payment.getPaymentMethodRef().getCode() : null)
+                .paymentMethodDisplayName(payment.getPaymentMethodRef() != null ? payment.getPaymentMethodRef().getDisplayName() : null)
+                .amountMinor(payment.getAmountMinor())
+                .currency(payment.getCurrency())
+                .verificationMode(payment.getVerificationMode())
+                .submittedAt(Instant.now())
+                .message(message)
+                .failureReason(failureReason)
+                .build();
+    }
+
+    // ========== Get Payment Detail ==========
+
+    @Transactional(readOnly = true)
+    public PaymentDetailResponse getPaymentDetail(UUID userId, Long paymentId) {
+        Payment payment = paymentRepository.findById(paymentId)
+                .orElseThrow(() -> new ResourceNotFoundException("Payment", "id", paymentId.toString()));
+
+        if (!payment.getUserId().equals(userId)) {
+            throw new BadRequestException("You do not own this payment");
+        }
+
+        return toPaymentDetailResponse(payment);
+    }
+
+    @Transactional(readOnly = true)
+    public PaymentDetailResponse getPaymentByReference(UUID userId, String paymentReference) {
+        Payment payment = paymentRepository.findByPaymentReference(paymentReference)
+                .orElseThrow(() -> new ResourceNotFoundException("Payment", "reference", paymentReference));
+
+        if (!payment.getUserId().equals(userId)) {
+            throw new BadRequestException("You do not own this payment");
+        }
+
+        return toPaymentDetailResponse(payment);
+    }
+
+    /**
+     * CONTRACT §8 status poll: {@code GET /billing/payments/{reference}} (a numeric value is read as the id).
+     * An open ArifPay payment is re-checked with the gateway first (at most every few seconds), so the
+     * client sees success even when the notify callback cannot reach this server.
+     */
+    public PaymentDetailResponse getPaymentStatus(UUID userId, String idOrReference) {
+        Payment payment = (idOrReference.chars().allMatch(Character::isDigit)
+                ? paymentRepository.findById(Long.parseLong(idOrReference))
+                : paymentRepository.findByPaymentReference(idOrReference))
+                .orElseThrow(() -> new ResourceNotFoundException("Payment", "reference", idOrReference));
+        if (!payment.getUserId().equals(userId)) {
+            throw new BadRequestException("You do not own this payment");
+        }
+        if (ArifPayPaymentService.isArifPay(payment)
+                && ("pending".equals(payment.getStatus()) || "initiated".equals(payment.getStatus()))) {
+            try {
+                arifPayPaymentService.refresh(payment, true);
+            } catch (Exception e) {
+                log.warn("ArifPay refresh for {} failed: {}", payment.getPaymentReference(), e.getMessage());
+            }
+        }
+        Long id = payment.getId();
+        return transactionTemplate.execute(st -> toPaymentDetailResponse(paymentRepository.findById(id).orElseThrow()));
+    }
+
+    // ========== Get Payment History ==========
+
+    @Transactional(readOnly = true)
+    public List<PaymentDetailResponse> getPaymentHistory(UUID userId, Long jurisdictionId) {
+        return paymentRepository.findByUserIdAndJurisdiction_Id(
+                        userId, jurisdictionId,
+                        org.springframework.data.domain.PageRequest.of(0, 100))
+                .stream()
+                .map(this::toPaymentDetailResponse)
+                .collect(Collectors.toList());
+    }
+
+    // ========== Private Helpers ==========
+
+    private CreatePaymentResponse toCreatePaymentResponse(Payment payment, PaymentMethod method, String checkoutUrl) {
+        return CreatePaymentResponse.builder()
+                .paymentId(payment.getId())
+                .paymentReference(payment.getPaymentReference())
+                .status(payment.getStatus())
+                .paymentChannel(payment.getPaymentChannel())
+                .paymentMethodCode(method != null ? method.getCode() : null)
+                .amountMinor(payment.getAmountMinor())
+                .currency(payment.getCurrency())
+                .subscriptionPeriodSnapshot(payment.getSubscriptionPeriodSnapshot())
+                .durationMonthsSnapshot(payment.getDurationMonthsSnapshot())
+                .paymentInstructions(method != null ? method.getPaymentInstructions() : null)
+                .checkoutUrl(checkoutUrl)
+                .method(payment.getCheckoutMethod())
+                .gatewayReference(payment.getGatewayReference())
+                .paymentExpiresAt(payment.getPaymentExpiresAt())
+                .verificationParams(method != null && method.getVerificationParams() != null
+                        ? List.of(method.getVerificationParams()) : null)
+                .build();
+    }
+
+    private PaymentDetailResponse toPaymentDetailResponse(Payment payment) {
+        PaymentDetailResponse.PaymentDetailResponseBuilder builder = PaymentDetailResponse.builder()
+                .id(payment.getId())
+                .paymentReference(payment.getPaymentReference())
+                .status(payment.getStatus())
+                .paymentChannel(payment.getPaymentChannel())
+                .amountMinor(payment.getAmountMinor())
+                .currency(payment.getCurrency())
+                .subscriptionPeriodSnapshot(payment.getSubscriptionPeriodSnapshot())
+                .durationMonthsSnapshot(payment.getDurationMonthsSnapshot())
+                .gatewayReference(payment.getGatewayReference())
+                .providerTransactionId(payment.getProviderTransactionId())
+                .verificationMode(payment.getVerificationMode())
+                .method(payment.getCheckoutMethod())
+                .checkoutUrl(checkoutUrlOf(payment))
+                .failureReason(payment.getVerificationFailureCode())
+                .paymentExpiresAt(payment.getPaymentExpiresAt())
+                .paidAt(payment.getPaidAt())
+                .failedAt(payment.getFailedAt())
+                .refundedAt(payment.getRefundedAt())
+                .createdAt(payment.getCreatedAt())
+                .updatedAt(payment.getUpdatedAt());
+
+        if (payment.getPaymentMethodRef() != null) {
+            builder.paymentMethodCode(payment.getPaymentMethodRef().getCode())
+                    .paymentMethodDisplayName(payment.getPaymentMethodRef().getDisplayName())
+                    .paymentInstructions(payment.getPaymentMethodRef().getPaymentInstructions())
+                    .verificationParams(payment.getPaymentMethodRef().getVerificationParams() != null
+                            ? List.of(payment.getPaymentMethodRef().getVerificationParams()) : null);
+        }
+
+        if (payment.getEntitlement() != null) {
+            builder.entitlementId(payment.getEntitlement().getId())
+                    .entitlementStatus(payment.getEntitlement().getStatus())
+                    .entitlementStartsAt(payment.getEntitlement().getStartsAt())
+                    .entitlementExpiresAt(payment.getEntitlement().getExpiresAt());
+        }
+
+        return builder.build();
+    }
+
+    private SubscriptionPackageResponse toSubscriptionPackageResponse(SubscriptionPackage pkg) {
+        return subscriptionPackagePublicService.toResponse(pkg);
+    }
+
+    private String generatePaymentReference() {
+        return "PAY-" + System.currentTimeMillis() + "-" +
+                UUID.randomUUID().toString().substring(0, 8).toUpperCase();
+    }
+}

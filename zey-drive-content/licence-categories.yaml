@@ -1,0 +1,48 @@
+# Licence categories. Must match the V2 seed codes. Upserted by code.
+- code: MOTO
+  name: { am: "ሞተር ሳይክል (ሞ)", en: "Motorcycle" }
+  description: { am: "ሞተር ሳይክል፣ ባለሁለት ወይም ባለሶስት እግር ተሽከርካሪ" }
+  sort: 10
+  isDefault: false
+- code: AUTO
+  name: { am: "አውቶሞቢል (አ)", en: "Automobile" }
+  description: { am: "እስከ 12 መቀመጫ ያለው ሞተር ተሽከርካሪ፣ ሞተር ከቀላል ተሳቢ ጋር ወይም ባለሶስት እግር ተሽከርካሪ" }
+  sort: 20
+  isDefault: true
+- code: TAXI1
+  name: { am: "ታክሲ 1 (ታ1)", en: "Taxi 1" }
+  description: { am: "በታክሲ አገልግሎት የተመዘገበ ባለሶስት እግር ሞተር ተሽከርካሪ" }
+  sort: 30
+  isDefault: false
+- code: TAXI2
+  name: { am: "ታክሲ 2 (ታ2)", en: "Taxi 2" }
+  description: { am: "ከሞተር ሳይክል በስተቀር እስከ 12 መቀመጫ ያለው በታክሲ አገልግሎት የተመዘገበ ሞተር ተሽከርካሪ" }
+  sort: 40
+  isDefault: false
+- code: PUBLIC1
+  name: { am: "ህዝብ ማመላለሻ 1 (ህ1)", en: "Public transport 1" }
+  description: { am: "እስከ 24 መቀመጫ ያለው የህዝብ ማመላለሻ ተሽከርካሪ" }
+  sort: 50
+  isDefault: false
+- code: PUBLIC2
+  name: { am: "ህዝብ ማመላለሻ 2 (ህ2)", en: "Public transport 2" }
+  description: { am: "ማንኛውም የህዝብ ማመላለሻ ተሽከርካሪ" }
+  sort: 60
+  isDefault: false
+- code: DRY1
+  name: { am: "ደረቅ ጭነት 1 (ደ1)", en: "Dry cargo 1" }
+  description: { am: "ጠቅላላ ክብደቱ እስከ 7,000 ኪሎ ግራም የሆነ የደረቅ ጭነት ማመላለሻ ተሽከርካሪ" }
+  sort: 70
+  isDefault: false
+- code: DRY2
+  name: { am: "ደረቅ ጭነት 2 (ደ2)", en: "Dry cargo 2" }
+  sort: 80
+  isDefault: false
+- code: LIQUID1
+  name: { am: "ፈሳሽ ጭነት 1 (ፈ1)", en: "Liquid cargo 1" }
+  sort: 90
+  isDefault: false
+- code: LIQUID2
+  name: { am: "ፈሳሽ ጭነት 2 (ፈ2)", en: "Liquid cargo 2" }
+  sort: 100
+  isDefault: false

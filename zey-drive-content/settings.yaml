@@ -1,0 +1,8 @@
+# Global content settings (imported into system_config).
+maxOptions: 4          # 2..5 (hard cap 5). Answer letters: ሀ ለ ሐ መ ሠ
+freeMockTests: 1
+lease:
+  defaultDays: 14
+  lifetimeDays: 60
+devices:
+  defaultMax: 2

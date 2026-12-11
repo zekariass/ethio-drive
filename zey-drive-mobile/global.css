@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Type scale (CONTRACT §9) with tablet scaling ─────────────────────────
+   The root view carries `font-scale`; tailwind `text-*` sizes read these vars. */
+@layer base {
+  .font-scale {
+    --text-xs: 12px;
+    --text-sm: 14px;
+    --text-base: 16px;
+    --text-lg: 18px;
+    --text-xl: 20px;
+    --text-2xl: 22px;
+    --text-3xl: 28px;
+    --text-4xl: 34px;
+    --text-5xl: 40px;
+  }
+
+  @media (min-width: 768px) {
+    .font-scale {
+      --text-xs: 15px;
+      --text-sm: 18px;
+      --text-base: 20px;
+      --text-lg: 23px;
+      --text-xl: 26px;
+      --text-2xl: 28px;
+      --text-3xl: 36px;
+      --text-4xl: 44px;
+      --text-5xl: 52px;
+    }
+  }
+}

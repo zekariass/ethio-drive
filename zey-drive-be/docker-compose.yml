@@ -1,0 +1,20 @@
+name: zeydrive
+services:
+  postgres-zeydrive:
+    image: postgis/postgis:17-3.5
+    environment:
+      POSTGRES_DB: zeydrive
+      POSTGRES_USER: zeydrive
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    ports:
+      - "5440:5432"
+    volumes:
+      - postgres_data_platform_zeydrive:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U zeydrive -d zeydrive"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data_platform_zeydrive:

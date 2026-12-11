@@ -1,0 +1,12 @@
+# Zey Drive DEV licence public key (Ed25519). For local development only. Never ship it in a production build.
+#
+# Source: zey-drive-be/.dev-license-key (gitignored). The backend generated this file on its first run without
+# LICENSE_SIGNING_PRIVATE_KEY. It is reused on later runs, so this key stays valid until someone deletes that file.
+# If you delete it, read the new key from GET /api/v1/license/public-keys, or from the startup log line
+# "DEV licence signing key in use (kid=...)".
+#
+# Format: base64url, no padding, the raw 32-byte Ed25519 public key (the same format as /license/public-keys).
+
+keyId=dev-3AZ0_BkdCz0
+alg=EdDSA
+publicKey=OfoW92HLvy-21CrF0kWgoq6QHeb96GGg--tlEpwdO-0

@@ -1,0 +1,6 @@
+code: ch06
+number: "6"
+title: { am: "የደረቅ ጭነት አጫጫንና አወራረድ ስልት" }
+sort: 60
+isFree: false
+licenceCategories: [DRY1, DRY2]

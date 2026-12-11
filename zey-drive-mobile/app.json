@@ -1,0 +1,84 @@
+{
+  "expo": {
+    "name": "Zey Drive",
+    "slug": "ethio-drive",
+    "scheme": [
+      "zeydrive",
+      "ethiodrive"
+    ],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./icon-1024.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "bundleIdentifier": "com.ethiodrive.app",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.ethiodrive.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-video",
+      "expo-apple-authentication",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.1059817063826-c4vms2k27bl3vipjbsl4k7bd22gite4e"
+        }
+      ],
+      [
+        "@sentry/react-native/expo",
+        {
+          "organization": "ethio-drive",
+          "project": "react-native"
+        }
+      ],
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./icon-1024.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF",
+          "dark": {
+            "image": "./icon-1024.png",
+            "backgroundColor": "#0B1220"
+          }
+        }
+      ],
+      "expo-sqlite",
+      "expo-web-browser",
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9c94f963-9573-46b4-85ec-3e3711888a22"
+      }
+    },
+    "locales": {
+      "am": "./locales/am.json",
+      "en": "./locales/en.json"
+    }
+  }
+}

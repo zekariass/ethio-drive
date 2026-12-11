@@ -1,0 +1,178 @@
+{
+  "en": {
+    "mockTest": {
+      "start": {
+        "startButton": "Start mock test",
+        "historyButton": "View test history",
+        "minutes": "Minutes",
+        "freeTestsLeft": "Free tests left: {{count}}",
+        "chooseCategory": "Choose licence category",
+        "resumeTitle": "Test in progress",
+        "resumeMessage": "{{answered}} of {{total}} answered · {{time}} left",
+        "resumeButton": "Resume test"
+      },
+      "screen": {
+        "previous": "Previous",
+        "continueTest": "Continue test",
+        "submitNow": "Submit test",
+        "questionOfTotal": "Question {{number}} / {{total}}",
+        "questions": "Questions",
+        "navigatorSubtitle": "{{answered}} of {{total}} answered",
+        "legendAnswered": "Answered",
+        "legendCurrent": "Current",
+        "legendUnanswered": "Not answered",
+        "reviewSubmit": "Review & submit",
+        "leaveTitle": "Leave the test?",
+        "leaveMessage": "Your answers are saved and the timer keeps running. You can resume from the Mock test tab.",
+        "leave": "Leave for now",
+        "timeLeft": "Time left",
+        "submittingMessage": "Please wait while we process your answers."
+      },
+      "result": {
+        "passed": "You passed!",
+        "failed": "Not passed",
+        "takeAnotherTest": "Take another test",
+        "backToDashboard": "Back to home",
+        "notAnswered": "Not answered"
+      },
+      "history": {
+        "passed": "Passed",
+        "failed": "Failed",
+        "takeFirstTest": "Take your first test",
+        "correctCount": "{{score}} / {{total}} correct"
+      }
+    }
+  },
+  "am": {
+    "mockTest": {
+      "start": {
+        "startButton": "የሙከራ ፈተና ይጀምሩ",
+        "historyButton": "የፈተና ታሪክዎን ይመልከቱ",
+        "minutes": "ደቂቃዎች",
+        "freeTestsLeft": "የቀሩ ነጻ ፈተናዎች፦ {{count}}",
+        "chooseCategory": "የመንጃ ፈቃድ ምድብ ይምረጡ",
+        "resumeTitle": "ያልተጠናቀቀ ፈተና አለ",
+        "resumeMessage": "ከ{{total}} ውስጥ {{answered}} ተመልሷል · {{time}} ቀርቷል",
+        "resumeButton": "ፈተናውን ይቀጥሉ"
+      },
+      "screen": {
+        "previous": "ቀዳሚ",
+        "continueTest": "ፈተናውን ይቀጥሉ",
+        "submitNow": "ፈተናውን አሁን ይላኩ",
+        "submittingMessage": "መልሶችዎን እያዘጋጀን ነው። እባክዎ ይጠብቁ።",
+        "questionOfTotal": "ጥያቄ {{number}} / {{total}}",
+        "questions": "ጥያቄዎች",
+        "navigatorSubtitle": "ከ{{total}} ውስጥ {{answered}} ተመልሷል",
+        "legendAnswered": "የተመለሰ",
+        "legendCurrent": "አሁን ያለው",
+        "legendUnanswered": "ያልተመለሰ",
+        "reviewSubmit": "ገምግመው ይላኩ",
+        "leaveTitle": "ፈተናውን ትተው ይወጣሉ?",
+        "leaveMessage": "መልሶችዎ ተቀምጠዋል፤ ሰዓቱ ግን መቁጠሩን ይቀጥላል። ከ«የሙከራ ፈተና» ገጽ መቀጠል ይችላሉ።",
+        "leave": "ለአሁን ይውጡ",
+        "timeLeft": "የቀረው ጊዜ"
+      },
+      "result": {
+        "passed": "አልፈዋል!",
+        "failed": "አላለፉም",
+        "takeAnotherTest": "ሌላ ፈተና ይውሰዱ",
+        "backToDashboard": "ወደ ዋና ገጽ ይመለሱ",
+        "notAnswered": "አልተመለሰም"
+      },
+      "history": {
+        "passed": "አልፈዋል",
+        "failed": "አላለፉም",
+        "takeFirstTest": "የመጀመሪያ ፈተናዎን ይስሩ",
+        "correctCount": "{{score}} / {{total}} ትክክል"
+      }
+    }
+  },
+  "ti": {
+    "mockTest": {
+      "start": {
+        "startButton": "ናይ ፈተና ልምምድ ጀምሩ",
+        "historyButton": "ታሪኽ ፈተናኹም ርኣዩ",
+        "minutes": "ደቓይቕ",
+        "freeTestsLeft": "ዝተረፉ ነጻ ፈተናታት፦ {{count}}",
+        "chooseCategory": "ምድብ መንጃ ፍቓድ ምረጹ",
+        "resumeTitle": "ዘይተወደአ ፈተና ኣሎ",
+        "resumeMessage": "ካብ {{total}} {{answered}} ተመሊሱ · {{time}} ተሪፉ",
+        "resumeButton": "ፈተና ቀጽሉ"
+      },
+      "screen": {
+        "previous": "ዝሓለፈ",
+        "continueTest": "ፈተና ቀጽሉ",
+        "submitNow": "ፈተና ሕጂ ስደዱ",
+        "submittingMessage": "መልስታትኩም ነዳልው ኣለና። በጃኹም ተጸበዩ።",
+        "questionOfTotal": "ሕቶ {{number}} / {{total}}",
+        "questions": "ሕቶታት",
+        "navigatorSubtitle": "ካብ {{total}} {{answered}} ተመሊሱ",
+        "legendAnswered": "ዝተመለሰ",
+        "legendCurrent": "ሕጂ ዘሎ",
+        "legendUnanswered": "ዘይተመለሰ",
+        "reviewSubmit": "ገምጊምኩም ስደዱ",
+        "leaveTitle": "ካብ ፈተና ክትወጹ ኢኹም?",
+        "leaveMessage": "መልስታትኩም ተዓቂቦም ኣለዉ፤ ሰዓት ግን ምቑጻር ይቕጽል። ካብ «ናይ ፈተና ልምምድ» ገጽ ክትቕጽሉ ትኽእሉ ኢኹም።",
+        "leave": "ንሕጂ ውጹ",
+        "timeLeft": "ዝተረፈ ግዜ"
+      },
+      "result": {
+        "passed": "ሓሊፍኩም!",
+        "failed": "ኣይሓለፍኩምን",
+        "takeAnotherTest": "ካልእ ፈተና ውሰዱ",
+        "backToDashboard": "ናብ ቀንዲ ገጽ ተመለሱ",
+        "notAnswered": "ኣይተመለሰን"
+      },
+      "history": {
+        "passed": "ሓሊፉ",
+        "failed": "ኣይሓለፈን",
+        "takeFirstTest": "ቀዳማይ ፈተናኹም ስርሑ",
+        "correctCount": "{{score}} / {{total}} ቅኑዕ"
+      }
+    }
+  },
+  "om": {
+    "mockTest": {
+      "start": {
+        "startButton": "Qormaata shaakalaa jalqabi",
+        "historyButton": "Seenaa qormaataa ilaali",
+        "minutes": "Daqiiqaa",
+        "freeTestsLeft": "Qormaata bilisaa hafe: {{count}}",
+        "chooseCategory": "Gosa hayyama konkolaachisaa filadhu",
+        "resumeTitle": "Qormaanni itti fufaa jira",
+        "resumeMessage": "{{total}} keessaa {{answered}} deebi'eera · {{time}} hafeera",
+        "resumeButton": "Qormaata itti fufi"
+      },
+      "screen": {
+        "previous": "Kan duraa",
+        "continueTest": "Qormaata itti fufi",
+        "submitNow": "Qormaata amma ergi",
+        "submittingMessage": "Deebii kee qopheessaa jirra. Maaloo eegi.",
+        "questionOfTotal": "Gaaffii {{number}} / {{total}}",
+        "questions": "Gaaffilee",
+        "navigatorSubtitle": "{{total}} keessaa {{answered}} deebi'eera",
+        "legendAnswered": "Kan deebi'e",
+        "legendCurrent": "Kan amma",
+        "legendUnanswered": "Kan hin deebine",
+        "reviewSubmit": "Ilaaliitii ergi",
+        "leaveTitle": "Qormaata dhiistee baataa?",
+        "leaveMessage": "Deebiin kee olkaa'ameera, sa'aatiin garuu lakkaa'uu itti fufa. Kutaa \"Qormaata Shaakalaa\" irraa itti fufuu dandeessa.",
+        "leave": "Amma ba'i",
+        "timeLeft": "Yeroo hafe"
+      },
+      "result": {
+        "passed": "Darbiteetta!",
+        "failed": "Hin darbine",
+        "takeAnotherTest": "Qormaata biraa fudhadhu",
+        "backToDashboard": "Gara fuula jalqabaatti deebi'i",
+        "notAnswered": "Hin deebifamne"
+      },
+      "history": {
+        "passed": "Darbe",
+        "failed": "Hin darbine",
+        "takeFirstTest": "Qormaata kee jalqabaa fudhadhu",
+        "correctCount": "{{score}} / {{total}} sirrii"
+      }
+    }
+  }
+}

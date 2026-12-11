@@ -1,0 +1,1404 @@
+{
+  "_meta": {
+    "note": "Afaan Oromoo translation produced by an AI translator during the M-1 build (2026-12-11). Needs review by a native speaker before release."
+  },
+  "common": {
+    "appName": "Zey Drive",
+    "loading": "Fe'amaa jira...",
+    "error": "Rakkoon uumameera",
+    "retry": "Irra deebi'i",
+    "noInternet": "Interneetiin hin jiru",
+    "noInternetMessage": "Maaloo walqunnamtii kee mirkaneessiitii irra deebi'ii yaali.",
+    "errorTitle": "Uffi!",
+    "errorMessage": "Rakkoon uumameera. Maaloo irra deebi'ii yaali.",
+    "emptyTitle": "Wanti tokkollee hin jiru",
+    "emptyMessage": "Yeroo ammaa odeeffannoon hin jiru.",
+    "networkErrorTitle": "Walqunnamtiin cite",
+    "networkErrorMessage": "Sarvarii qaqqabuu hin dandeenye. Maaloo walqunnamtii interneetii kee mirkaneessiitii irra deebi'ii yaali.",
+    "genericErrorTitle": "Rakkoon Uumameera",
+    "genericErrorMessage": "Dogoggorri hin eegamne uumameera. Maaloo booda irra deebi'ii yaali.",
+    "back": "Duubatti",
+    "close": "Cufi",
+    "cancel": "Dhiisi",
+    "continue": "Itti fufi",
+    "seeAll": "Hunda ilaali",
+    "done": "Xumureera",
+    "comingSoon": "Dhiyootti ni dhufa",
+    "version": "Veerjinii {{version}}",
+    "free": "Bilisa",
+    "premium": "Premium"
+  },
+  "theme": {
+    "light": "Ifaa",
+    "dark": "Dukkana",
+    "system": "Sirna"
+  },
+  "tabs": {
+    "home": "Mana",
+    "profile": "Piroofaayilii",
+    "learn": "Baradhu",
+    "practice": "Shaakali",
+    "mock": "Qormaata"
+  },
+  "splash": {
+    "tagline": "Baradhu. Shaakali. Darbi."
+  },
+  "jurisdiction": {
+    "empty": "Zey Drive yeroo ammaa hin argamu. Maaloo booda irra deebi'ii yaali.",
+    "fetchError": "Fe'uun hin milkoofne. Maaloo irra deebi'ii yaali.",
+    "unavailableTitle": "Tajaajilli hin jiru"
+  },
+  "home": {
+    "flaggedQuestions": "Gaaffiiwwan mallatteeffaman",
+    "guestGreeting": "Barataa",
+    "startPractice": "Shaakala Jalqabi",
+    "categoriesError": "Gosoota fe'uun hin milkoofne",
+    "categoriesEmpty": "Gosoonni hin jiran",
+    "verifyPayment": "Kaffaltii mirkaneessi",
+    "greetingMorning": "Akkam bulte",
+    "greetingAfternoon": "Akkam ooltee",
+    "greetingEvening": "Galgala gaarii",
+    "subtitle": "Qormaata tiyoorii konkolaachisummaaf si haa qopheessinu.",
+    "readinessTitle": "Qophii qormaataa",
+    "readinessHint": "Bu'aa shaakalaa fi qormaata fakkeenyaa kee irratti hundaa'a.",
+    "readinessEmpty": "Hammam akka qophoofte ilaaluuf gaaffiiwwan muraasa deebisi.",
+    "readinessLabel": "qophaa'e",
+    "continueTitle": "Bakka itti dhaabde irraa itti fufi",
+    "continueMock": "Qormaanni fakkeenyaa adeemsa irra jira",
+    "continueMockMeta": "{{total}} keessaa {{answered}} deebi'eera",
+    "continuePractice": "Shaakala: {{name}}",
+    "continuePracticeMeta": "Gaaffii {{current}}/{{total}}",
+    "continueReading": "Kitaaba qajeelfamaatiin jalqabi",
+    "continueReadingMeta": "Boqonnaawwan bilisaa kaffaltii malee dubbisaa",
+    "resume": "Itti fufi",
+    "quickActions": "Jalqaba saffisaa",
+    "actionRead": "Kitaaba dubbisi",
+    "actionPractice": "Gaaffiiwwan shaakali",
+    "actionMock": "Qormaata fakkeenyaa fudhadhu",
+    "actionSigns": "Mallattoolee tiraafikaa",
+    "dailyGoal": "Galma guyyaa",
+    "dailyGoalValue": "Gaaffii {{done}} / {{goal}}",
+    "streak": "Guyyoota walitti aanan",
+    "streakValue": "{{count}} g",
+    "statsPending": "Akkuma shaakaltuun guddinni kee asitti mul'ata.",
+    "licenceCategory": "Gosa hayyamaa",
+    "licenceCategorySheetTitle": "Gosa hayyama konkolaachisummaa kee filadhu",
+    "licenceCategorySheetSubtitle": "Gaaffiiwwanii fi qormaanni fakkeenyaa gosa kana hordofu.",
+    "upgradeTitle": "Barnoota guutuu bani",
+    "upgradeMessage": "Boqonnaa hunda, gaaffii hunda fi qormaata fakkeenyaa daangaa malee. Interneetii malee hojjeta.",
+    "upgradeCta": "Karoorota ilaali",
+    "premiumActive": "Premium hojii irra jira",
+    "more": "Dabalata",
+    "flaggedDesc": "Gaaffiiwwan mallatteessite deebi'ii ilaali",
+    "verifyPaymentDesc": "Baankii ykn Telebirr'n kaffalteettaa? Asitti mirkaneessi."
+  },
+  "readingMaterial": {
+    "title": "Barruu Dubbisaa",
+    "intro": "Barruu tiyoorii konkolaachisummaa Itoophiyaa isa seeraa kutaa kutaan dubbisi. Guddina kee hordofi, qabiyyee keessaa boqonnaa kamittuu darbi.",
+    "startReading": "Dubbisuu Jalqabi",
+    "sectionsCount": "Kutaalee {{count}}",
+    "readingTime": "~Daqiiqaa {{minutes}} dubbisa",
+    "empty": "Ammaaf barruun dubbisaa hin jiru.",
+    "bookNotFound": "Barruun dubbisaa kun hin argamne.",
+    "comingSoon": "Dhiyootti Ni Dhufa",
+    "contentComingSoon": "Qabiyyeen kutaa kanaa qophaa'aa jira, dhiyootti ni argama.",
+    "backToList": "Mana kitaabaa",
+    "contents": "Qabiyyee",
+    "section": "Kutaa",
+    "sectionOf": "Kutaa {{current}}/{{total}}",
+    "previous": "Kan duraa",
+    "next": "Itti aanu",
+    "imagePending": "Fakkiin dhiyootti ni dabalama",
+    "smallerText": "Barreeffama xiqqeessi",
+    "largerText": "Barreeffama guddisi",
+    "bookmark": "Mallattoo kaa'i",
+    "finish": "Xumuri"
+  },
+  "guest": {
+    "preparingApp": "Appiin qophaa'aa jira...",
+    "sessionFailed": "Marsaa keessummaa uumuun hin milkoofne. Maaloo irra deebi'ii yaali.",
+    "sessionFailedTitle": "Dogoggora Marsaa",
+    "noLanguagesAvailable": "Naannoo kanaaf afaan tokkollee hin jiru.",
+    "networkError": "Dogoggora networkii. Maaloo walqunnamtii kee mirkaneessi."
+  },
+  "session": {
+    "restoring": "Marsaan deebi'aa jira...",
+    "creatingGuest": "Marsaan keessummaa uumamaa jira...",
+    "expiredTitle": "Yeroon Marsaa Darbeera",
+    "recoveryTitle": "Marsaa Deebisuun Hin Milkoofne",
+    "recoveryMessage": "Marsaa kee deebisuu hin dandeenye. Maaloo irra deebi'ii yaali.",
+    "signInAgain": "Yeroon marsaa keetii darbeera. Maaloo irra deebi'ii seeni.",
+    "signedOutTitle": "Baga Nagaan Deebite",
+    "signedOutSubtitle": "Bakka itti dhaabde irraa itti fufuuf seeni.",
+    "networkError": "Dogoggora networkii. Maaloo walqunnamtii kee mirkaneessi.",
+    "retry": "Irra deebi'i"
+  },
+  "auth": {
+    "signIn": {
+      "title": "Seeni",
+      "subtitle": "Baga nagaan deebite! Herrega keetti seeni.",
+      "signInButton": "Seeni",
+      "signingIn": "Seenaa jira...",
+      "forgotPassword": "Jecha icciitii irraanfattee?",
+      "orContinueWith": "YKN",
+      "noAccount": "Herrega hin qabduu?",
+      "signUpLink": "Galmaa'i",
+      "createNewAccount": "Herrega Haaraa Uumi",
+      "signUpWith": "Galmaa'i",
+      "continueAsGuest": "Akka Keessummaatti Itti Fufi",
+      "backToHome": "Gara Fuula Jalqabaatti"
+    },
+    "signUp": {
+      "title": "Herrega Uumi",
+      "subtitle": "Guddina kee olkaa'uu fi tajaajila hunda argachuuf galmaa'i.",
+      "createWithEmail": "Imeeliidhaan Uumi",
+      "signUpButton": "Herrega Uumi",
+      "creatingAccount": "Herregni uumamaa jira...",
+      "hasAccount": "Duraan herrega qabdaa?",
+      "signInLink": "Seeni"
+    },
+    "upgrade": {
+      "title": "Herrega Fooyyessi",
+      "heading": "Herrega Kee Bani",
+      "description": "Guddina kee olkaa'uuf, meeshaalee hunda irratti walsimsiisuu fi tajaajila hunda argachuuf herrega guutuu uumi.",
+      "cardTitle": "Herrega Kee Fooyyessi",
+      "cardSubtitle": "Meeshaalee hunda irratti walsimsiisi",
+      "upgradeButton": "Amma Fooyyessi",
+      "withEmail": "Imeeliidhaan Itti Fufi",
+      "hasAccount": "Duraan herrega qabdaa?",
+      "signInLink": "Seeni",
+      "maybeLater": "Booda",
+      "emailTitle": "Imeeliidhaan Fooyyessuu",
+      "emailHeading": "Herrega Kee Xumuri",
+      "emailDescription": "Herrega kee eeguuf imeelii fi jecha icciitii kee galchi.",
+      "createAccountButton": "Herrega Uumi",
+      "upgrading": "Fooyya'aa jira...",
+      "benefit_syncData": "Guddina kee meeshaalee kee hunda irratti walsimsiisi",
+      "benefit_accessAll": "Tajaajila hundaa fi qabiyyee premium argadhu",
+      "benefit_customProfile": "Piroofaayilii fi filannoowwan kee akka barbaaddetti qindeessi"
+    },
+    "forgotPassword": {
+      "title": "Jecha Icciitii Haaromsi",
+      "heading": "Jecha Icciitii Irraanfattee?",
+      "description": "Imeelii kee galchi, jecha icciitii kee haaromsuuf liinkii siif ergina.",
+      "sendLink": "Liinkii Haaromsaa Ergi",
+      "sending": "Ergamaa jira...",
+      "successTitle": "Imeeliin Ergameera",
+      "successMessage": "Yoo herregni imeelii kanaan jiraate, liinkiin jecha icciitii haaromsuu ergameera.",
+      "backToSignIn": "Gara Seensaatti Deebi'i",
+      "error": "Liinkii haaromsaa erguun hin milkoofne. Maaloo irra deebi'ii yaali."
+    },
+    "fields": {
+      "email": "Imeelii",
+      "emailPlaceholder": "Imeelii kee galchi",
+      "password": "Jecha icciitii",
+      "passwordPlaceholder": "Jecha icciitii kee galchi",
+      "confirmPassword": "Jecha Icciitii Mirkaneessi",
+      "confirmPasswordPlaceholder": "Jecha icciitii kee mirkaneessi",
+      "fullName": "Maqaa Guutuu",
+      "fullNamePlaceholder": "Maqaa kee guutuu galchi",
+      "showPassword": "Jecha icciitii agarsiisi",
+      "hidePassword": "Jecha icciitii dhoksi",
+      "passwordHint": "Yoo xiqqaate qubee 8; qubee gurguddaa fi xixiqqaa, lakkoofsa fi mallattoo (@$!%*?&) qabaachuu qaba."
+    },
+    "validation": {
+      "emailRequired": "Imeeliin barbaachisaadha",
+      "emailInvalid": "Maaloo teessoo imeelii sirrii galchi",
+      "passwordRequired": "Jechi icciitii barbaachisaadha",
+      "passwordTooShort": "Jechi icciitii yoo xiqqaate qubee 8 qabaachuu qaba",
+      "passwordMissingUpper": "Jechi icciitii qubee guddaa qabaachuu qaba",
+      "passwordMissingLower": "Jechi icciitii qubee xiqqaa qabaachuu qaba",
+      "passwordMissingDigit": "Jechi icciitii lakkoofsa qabaachuu qaba",
+      "passwordMissingSpecial": "Jechi icciitii mallattoo addaa (@$!%*?&) qabaachuu qaba",
+      "passwordMismatch": "Jechoonni icciitii wal hin simne",
+      "passwordTooLong": "Jechi icciitii qubee 128 caaluu hin qabu"
+    },
+    "errors": {
+      "loginFailed": "Imeeliin ykn jechi icciitii sirrii miti. Maaloo irra deebi'ii yaali.",
+      "registrationFailed": "Galmeessi hin milkoofne. Maaloo irra deebi'ii yaali.",
+      "upgradeFailed": "Herrega fooyyessuun hin milkoofne. Maaloo irra deebi'ii yaali.",
+      "missingJurisdiction": "Naannoon hin filatamne. Maaloo duubatti deebi'iitii tokko filadhu.",
+      "googleNotConfigured": "Google'n seenuun ammaaf hin jiru.",
+      "googleFailed": "Google'n seenuun hin milkoofne. Maaloo irra deebi'ii yaali.",
+      "appleNotAvailable": "Meeshaa kana irratti Apple'n seenuun hin danda'amu.",
+      "appleFailed": "Apple'n seenuun hin milkoofne. Maaloo irra deebi'ii yaali.",
+      "providerConflict": "Herregni imeelii kanaan mala seensa biraatiin duraan jira. Maaloo mala kee isa duraatiin seeni."
+    },
+    "social": {
+      "google": "Google'n Itti Fufi",
+      "apple": "Apple'n Itti Fufi"
+    },
+    "legal": {
+      "prefix": "Herrega uumuudhaan, kan keenya",
+      "terms": "Haalawwanii fi Dambii",
+      "and": "fi",
+      "acknowledge": "akka dubbiste ni mirkaneessita:",
+      "privacy": "Imaammata Dhuunfaa"
+    },
+    "phoneOtp": {
+      "continueWithPhone": "Bilbilaan itti fufi",
+      "useEmailInstead": "Kanaa mannaa imeelii fayyadami",
+      "signInWithEmail": "Imeeliidhaan seeni",
+      "phoneScreen": {
+        "headerTitle": "Bilbilaan Seenuu",
+        "title": "Lakkoofsa Bilbila Kee Galchi",
+        "subtitle": "Koodii mirkaneessaa SMS'n siif ergina.",
+        "label": "Lakkoofsa Bilbilaa",
+        "placeholder": "0912345678",
+        "hint": "Lakkoofsota Itoophiyaa: 09..., 07..., 251..., +251...",
+        "sendOtpButton": "Koodii Ergi",
+        "hintLocal": "Lakkoofsi moobaayilaa 9 ykn 7 tiin jalqaba. 0 jalqabarratti barreessuun ni danda'ama."
+      },
+      "otpScreen": {
+        "headerTitle": "Koodii Mirkaneessi",
+        "title": "Koodii Mirkaneessaa Galchi",
+        "subtitle": "Koodii dijiitii 6 gara {{phone}} ergame galchi",
+        "verifyButton": "Mirkaneessi",
+        "resendButton": "Koodii Irra Deebi'ii Ergi",
+        "resendIn": "Sekondii {{seconds}} booda irra deebi'ii ergi",
+        "changeNumber": "Lakkoofsa bilbilaa jijjiiri",
+        "mustResend": "Yaaliin baay'ateera. Maaloo koodii haaraa gaafadhu.",
+        "digitLabel": "Lakkoofsa {{index}} kan {{total}} keessaa"
+      },
+      "validation": {
+        "phoneRequired": "Lakkoofsi bilbilaa barbaachisaadha",
+        "phoneInvalid": "Maaloo lakkoofsa bilbila Itoophiyaa sirrii galchi (09..., 07..., +2519..., +2517...)",
+        "otpRequired": "Maaloo koodii dijiitii 6 galchi",
+        "otpInvalid": "Koodiin dijiitii 6 ta'uu qaba"
+      },
+      "errors": {
+        "requestFailed": "Koodii erguun hin milkoofne. Maaloo irra deebi'ii yaali.",
+        "verifyFailed": "Mirkaneessuun hin milkoofne. Maaloo irra deebi'ii yaali.",
+        "invalidOtp": "Koodiin sirrii miti ykn yeroon isaa darbeera. Maaloo irra deebi'ii yaali.",
+        "validationError": "Galteen sirrii miti. Maaloo odeeffannoo kee mirkaneessi.",
+        "rateLimited": "Gaaffiin baay'ateera. Maaloo xiqqoo eegiitii irra deebi'ii yaali.",
+        "tooManyAttempts": "Yaaliin baay'ateera. Maaloo koodii haaraa gaafadhu.",
+        "networkError": "Dogoggora networkii. Maaloo walqunnamtii kee mirkaneessi."
+      }
+    },
+    "common": {
+      "or": "yookaan"
+    }
+  },
+  "categories": {
+    "title": "Gosoota Kuusaa Gaaffii",
+    "locked": "Cufaadha",
+    "completed": "Xumurameera",
+    "subcategories": "gosoota xixiqqoo",
+    "progressBar": "Guddina",
+    "accuracyBar": "Sirrummaa",
+    "overallProgress": "Guddina Waliigalaa",
+    "completedCount": "{{total}} keessaa {{completed}} xumurameera",
+    "remainingCount": "{{count}} hafeera",
+    "fetchError": "Gosoota fe'uun hin milkoofne",
+    "emptyTitle": "Gosoonni Hin Jiran",
+    "emptyMessage": "Gosa hayyamaa kanaaf gosoonni hin jiran.",
+    "sessionError": "Marsaa irra deebi'anii ilaaluu jalqabuun hin milkoofne. Maaloo irra deebi'ii yaali.",
+    "startingSession": "Marsaan irra deebi'anii ilaaluu jalqabamaa jira...",
+    "missingJurisdictionTitle": "Naannoon Hin Filatamne",
+    "missingJurisdictionMessage": "Gosoota ilaaluuf maaloo naannoo filadhu.",
+    "missingLicenceCategoryTitle": "Gosni Hayyamaa Hin Filatamne",
+    "missingLicenceCategoryMessage": "Gosni hayyamaa hin filatamne. Maaloo duubatti deebi'iitii tokko filadhu.",
+    "upgradeTitle": "Tajaajila Guutuu Bani",
+    "upgradeMessage": "Gosoota hunda argachuu fi kuusaa gaaffii guutuu banuuf miseensa ta'i.",
+    "upgradeCta": "Karoorota Ilaali",
+    "maybeLater": "Booda",
+    "tapToViewSubcategories": "Gosoota xixiqqoo ilaaluuf tuqi",
+    "tapToUpgrade": "Filannoowwan fooyyessuu ilaaluuf tuqi",
+    "tapToStartRevision": "Irra deebi'anii ilaaluu jalqabuuf tuqi",
+    "viewHistory": "Seenaa shaakalaa ilaali",
+    "questionCount": "Gaaffii {{total}}",
+    "answeredOf": "Gaaffii {{total}} keessaa {{done}} deebi'aniiru",
+    "accuracyValue": "Sirrummaa {{value}}%"
+  },
+  "question": {
+    "previous": "Kan duraa",
+    "prev": "Duraa",
+    "next": "Itti aanu",
+    "finish": "Xumuri",
+    "restart": "Irra deebi'ii jalqabi",
+    "explanation": "Ibsa",
+    "tips": "Gorsa",
+    "tipNumber": "Gorsa {{number}}",
+    "flag": "Mallatteessi",
+    "flagged": "Mallatteeffameera",
+    "noQuestions": "Gosa kanaaf gaaffiin hin jiru.",
+    "failedToSubmit": "Deebii erguun hin milkoofne. Maaloo irra deebi'ii yaali.",
+    "failedToComplete": "Marsaa xumuruun hin milkoofne. Maaloo irra deebi'ii yaali.",
+    "failedToRestart": "Marsaa irra deebi'ii jalqabuun hin milkoofne. Maaloo irra deebi'ii yaali.",
+    "counter": "Gaaffii {{current}} / {{total}}",
+    "restartTitle": "Shaakala kana irra deebitee jalqabdaa?",
+    "restartMessage": "Deebiin marsaa kanaa ni haqama; gaaffii jalqabaa irraa irra deebitee jalqabda.",
+    "readInBook": "Kitaaba keessatti dubbisi §{{section}}",
+    "zoomImage": "Suuraa guddisuuf tuqi"
+  },
+  "history": {
+    "title": "Seenaa Shaakalaa",
+    "sessionHistory": "Seenaa Marsaa",
+    "startAgain": "Irra Deebi'ii Jalqabi",
+    "latest": "Kan dhumaa",
+    "attempt": "Yaalii",
+    "correct": "Sirrii",
+    "incorrect": "Dogoggora",
+    "total": "Waliigala",
+    "loadMore": "Dabalata Fe'i",
+    "noCompletedSessions": "Marsaan Xumurame Hin Jiru",
+    "noCompletedSessionsMessage": "Bu'aa kee asitti arguuf marsaa irra deebi'anii ilaaluu tokko xumuri.",
+    "failedToStart": "Marsaa jalqabuun hin milkoofne. Maaloo irra deebi'ii yaali.",
+    "accuracy": "Sirrummaa",
+    "noData": "Odeeffannoon hin jiru",
+    "previous": "Kan duraa",
+    "next": "Itti aanu",
+    "failedToLoad": "Odeeffannoo marsaa fe'uun hin milkoofne. Maaloo irra deebi'ii yaali.",
+    "needsWork": "Hojii Barbaada",
+    "fair": "Giddugaleessa",
+    "good": "Gaarii",
+    "excellent": "Baay'ee Gaarii",
+    "backToCategories": "Duubatti",
+    "questionsTitle": "Gaaffilee",
+    "questionNumber": "Gaaffii {{number}}"
+  },
+  "mockTest": {
+    "start": {
+      "badge": "Qormaata Shaakalaa",
+      "title": "Qormaata Fakkeenyaa",
+      "subtitle": "Haala qormaata dhugaa fakkaatuun beekumsa kee qori. Osoo hin jalqabin yeroo gahaa akka qabdu mirkaneeffadhu.",
+      "loading": "Qindaa'inni qormaataa fe'amaa jira...",
+      "unavailable": "Naannoo fi gosa hayyamaa kee ammaatiif qormaanni fakkeenyaa hin jiru.",
+      "startButton": "Qormaata shaakalaa jalqabi",
+      "historyButton": "Seenaa qormaataa ilaali",
+      "totalQuestions": "Gaaffiiwwan Waliigalaa",
+      "duration": "Yeroo",
+      "passMark": "Qabxii Darbiinsaa",
+      "passPercentage": "Dhibbeentaa Darbiinsaa",
+      "instructionsTitle": "Osoo Hin Jalqabin",
+      "instruction1": "Osoo yeroon hin xumuramin gaaffiiwwan hunda deebisi.",
+      "instruction2": "Qormaata xumuruuf daqiiqaa {{minutes}} qabda.",
+      "instruction3": "Darbuuf deebii sirrii {{passMark}} ({{passPercentage}}%) si barbaachisa.",
+      "instruction4": "Gaaffiiwwan gidduu bilisaan socho'uu dandeessa.",
+      "instruction5": "Yeroon yoo xumurame qormaanni kee ofumaan ergama.",
+      "categoryWarning": "Maaloo dursa gosa hayyamaa filadhu.",
+      "subscriptionRequired": "Qormaata fakkeenyaa argachuuf miseensummaan hojii irra jiru barbaachisa.",
+      "upgradeNow": "Amma Fooyyessi",
+      "freeTestsExhausted": "Qormaata fakkeenyaa bilisaa hunda fayyadamteetta. Shaakaluu itti fufuuf miseensa ta'i.",
+      "minutes": "Daqiiqaa",
+      "freeTestsLeft": "Qormaata bilisaa hafe: {{count}}",
+      "chooseCategory": "Gosa hayyama konkolaachisaa filadhu",
+      "resumeTitle": "Qormaanni itti fufaa jira",
+      "resumeMessage": "{{total}} keessaa {{answered}} deebi'eera · {{time}} hafeera",
+      "resumeButton": "Qormaata itti fufi"
+    },
+    "screen": {
+      "title": "Qormaata Fakkeenyaa",
+      "question": "G {{number}}",
+      "submit": "Ergi",
+      "submitTest": "Qormaata Ergi",
+      "submitCount": "Qormaata Ergi ({{answered}}/{{total}})",
+      "next": "Itti aanu",
+      "previous": "Kan duraa",
+      "timeUp": "Yeroon Xumurameera!",
+      "timeUpMessage": "Deebiin kee amma ergamaa jira...",
+      "submitConfirmTitle": "Erguuf qophaa'eettaa?",
+      "submitConfirmMessage": "Gaaffii {{total}} keessaa {{answered}} deebifteetta.",
+      "answered": "deebi'e",
+      "remaining": "hafe",
+      "unansweredWarning": "Gaaffiiwwan {{count}} osoo hin deebi'in hafu.",
+      "continueTest": "Qormaata itti fufi",
+      "submitNow": "Qormaata amma ergi",
+      "invalidParams": "Odeeffannoon qormaataa sirrii miti.",
+      "loadError": "Gaaffiiwwan qormaataa fe'uun hin milkoofne. Maaloo irra deebi'ii yaali.",
+      "submitError": "Qormaata erguun hin milkoofne. Maaloo irra deebi'ii yaali.",
+      "submitting": "Ergamaa jira...",
+      "submittingMessage": "Deebii kee qopheessaa jirra. Maaloo eegi.",
+      "testExpired": "Yeroon qormaata keetii darbeera.",
+      "questionOfTotal": "Gaaffii {{number}} / {{total}}",
+      "questions": "Gaaffilee",
+      "navigatorSubtitle": "{{total}} keessaa {{answered}} deebi'eera",
+      "legendAnswered": "Kan deebi'e",
+      "legendCurrent": "Kan amma",
+      "legendUnanswered": "Kan hin deebine",
+      "reviewSubmit": "Ilaaliitii ergi",
+      "leaveTitle": "Qormaata dhiistee baataa?",
+      "leaveMessage": "Deebiin kee olkaa'ameera, sa'aatiin garuu lakkaa'uu itti fufa. Kutaa \"Qormaata Shaakalaa\" irraa itti fufuu dandeessa.",
+      "leave": "Amma ba'i",
+      "timeLeft": "Yeroo hafe"
+    },
+    "result": {
+      "title": "Bu'aa Qormaataa",
+      "passed": "Darbiteetta!",
+      "failed": "Hin darbine",
+      "scoreLabel": "Gaaffii {{total}} keessaa {{correct}} argatteetta",
+      "score": "Qabxii",
+      "accuracy": "Sirrummaa",
+      "timeTaken": "Yeroo Fudhatame",
+      "passMark": "Qabxii Darbiinsaa",
+      "categoryBreakdown": "Raawwii Gosaan",
+      "questionReview": "Gaaffiiwwan Deebi'ii Ilaaluu",
+      "showAll": "Hunda Agarsiisi",
+      "incorrectOnly": "Dogoggora Qofa",
+      "allCorrect": "Gaaffiiwwan hundi sirriitti deebi'aniiru!",
+      "questionOf": "Gaaffii {{current}}/{{total}}",
+      "yourAnswer": "Deebii Kee",
+      "correctAnswer": "Deebii Sirrii",
+      "explanation": "Ibsa",
+      "takeAnotherTest": "Qormaata biraa fudhadhu",
+      "backToDashboard": "Gara fuula jalqabaatti deebi'i",
+      "backToHistory": "Seenaa",
+      "back": "Duubatti",
+      "loadError": "Bu'aa qormaataa fe'uun hin milkoofne.",
+      "noResults": "Bu'aan hin argamne.",
+      "notAnswered": "Hin deebifamne"
+    },
+    "history": {
+      "title": "Seenaa Qormaataa",
+      "subtitle": "Yaalii qormaata fakkeenyaa darbe ilaali",
+      "newTest": "Qormaata Haaraa",
+      "noHistory": "Ammaaf seenaan hin jiru",
+      "noHistoryMessage": "Bu'aa kee asitti arguuf qormaata fakkeenyaa tokko xumuri.",
+      "takeFirstTest": "Qormaata kee jalqabaa fudhadhu",
+      "details": "Bal'ina",
+      "passed": "Darbe",
+      "failed": "Hin darbine",
+      "score": "Qabxii",
+      "accuracy": "Sirr.",
+      "time": "Yeroo",
+      "prev": "Duraa",
+      "next": "Itti aanu",
+      "loadError": "Seenaa qormaataa fe'uun hin milkoofne.",
+      "back": "Duubatti",
+      "correctCount": "{{score}} / {{total}} sirrii"
+    },
+    "common": {
+      "correct": "Sirrii",
+      "incorrect": "Dogoggora",
+      "retry": "Irra deebi'i",
+      "loading": "Fe'amaa jira...",
+      "error": "Rakkoon uumameera",
+      "min": "daq"
+    }
+  },
+  "settings": {
+    "title": "Qindaa'ina",
+    "subtitle": "Filannoowwan kee to'adhu",
+    "appearance": {
+      "title": "Bifa",
+      "system": "Akka sirnaatti",
+      "light": "Ifaa",
+      "dark": "Dukkana"
+    },
+    "notifications": {
+      "title": "Beeksisota",
+      "description": "Akkaataa beeksisota itti argattu to'adhu",
+      "push": "Beeksisota push",
+      "reminders": "Yaadachiisota",
+      "marketing": "Gabaa"
+    }
+  },
+  "trafficSigns": {
+    "categories": {
+      "title": "Mallattoolee Tiraafikaa",
+      "subtitle": "Mallattoolee naannoo keetii fi hiika isaanii baradhu",
+      "loading": "Gosoonni fe'amaa jiru…",
+      "emptyTitle": "Ammaaf mallattoon hin jiru",
+      "emptyDescription": "Mallattooleen tiraafikaa naannoo keetii erga dabalamanii asitti mul'atu.",
+      "failedToLoad": "Gosoota fe'uun hin danda'amne",
+      "retry": "Irra deebi'i",
+      "viewAll": "Mallattoolee Hunda Ilaali"
+    },
+    "detail": {
+      "loading": "Mallattooleen fe'amaa jiru…",
+      "failedToLoad": "Mallattoolee fe'uun hin milkoofne",
+      "noSignsTitle": "Mallattoon Hin Jiru",
+      "noSignsDescription": "Gosa kana keessa ammaaf mallattoon hin jiru.",
+      "backToCategories": "Gosoota",
+      "cardMode": "Kaardii",
+      "immersiveMode": "Guutuu",
+      "explanation": "Ibsa",
+      "additional": "Dabalata",
+      "realLife": "Jireenya Dhugaa",
+      "previous": "Duraa",
+      "next": "Itti aanu",
+      "loadingMore": "Fe'amaa jira…",
+      "video": "VIIDIYOO",
+      "enlarge": "Guddisi",
+      "close": "Cufi",
+      "signLabel": "MALLATTOO #{{number}}",
+      "signNumber": "Mallattoo {{number}}"
+    }
+  },
+  "flagged": {
+    "title": "Gaaffiiwwan Mallatteeffaman",
+    "subtitle": "Gaaffiiwwan yeroo shaakalaa mallatteessite deebi'ii ilaali",
+    "emptyTitle": "Gaaffiin Mallatteeffame Hin Jiru",
+    "emptyDescription": "Ammaaf gaaffii tokkollee hin mallatteessine. Booda deebi'ii ilaaluuf yeroo shaakalaa gaaffiiwwan mallatteessi.",
+    "previous": "Duraa",
+    "next": "Itti aanu",
+    "page": "Fuula",
+    "pageLabel": "Fuula {{page}}",
+    "explanation": "Ibsa",
+    "hideExplanation": "Ibsa Dhoksi",
+    "tips": "Gorsa",
+    "hideTips": "Gorsa Dhoksi",
+    "unflag": "Mallattoo Haqi",
+    "removing": "Haqamaa jira...",
+    "close": "Cufi",
+    "loadingTips": "Gorsi fe'amaa jira...",
+    "loadingExplanation": "Ibsi fe'amaa jira...",
+    "noTips": "Gaaffii kanaaf gorsi hin jiru.",
+    "failedToLoad": "Gaaffiiwwan mallatteeffaman fe'uun hin milkoofne.",
+    "failedToUnflag": "Mallattoo haquun hin milkoofne. Maaloo irra deebi'ii yaali.",
+    "correct": "Sirrii",
+    "incorrect": "Dogoggora",
+    "unknown": "Hin yaalamne",
+    "selectAnswer": "Deebii filadhu",
+    "tipNumber": "Gorsa {{number}}",
+    "assets": "Meeshaalee",
+    "back": "Duubatti",
+    "questionNumber": "G{{id}}."
+  },
+  "info": {
+    "title": "Waa'ee",
+    "legal": "Seeraa",
+    "termsAndConditions": "Haalawwanii fi Dambii",
+    "privacyPolicy": "Imaammata Dhuunfaa",
+    "accountDeletion": "Herrega Haquu",
+    "acknowledgements": "Galateeffannaa",
+    "faqTitle": "Gaaffiiwwan Yeroo Baay'ee Gaafataman",
+    "faq": {
+      "q1": "Zey Drive maali?",
+      "a1": "Zey Drive kitaaba qajeelfamaa, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaatiin qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaatiif akka qophoofttu kan si gargaaru appii dha.",
+      "q2": "Shaakaluu akkamitti jalqaba?",
+      "a2": "Fuula Shaakalaa bani, mata-duree filadhuu saffisa keetiin gaaffiiwwan deebisi. Deebii sirrii fi ibsa isaa battaluma argita.",
+      "q3": "Qormaanni fakkeenyaa maali?",
+      "a3": "Qormaanni fakkeenyaa qormaata yeroon daangeffame, gaaffiiwwan carraan filatamanii fi qabxii darbiinsaa qabu, akkuma qormaata seeraa ti. Qormaanni fakkeenyaa hundi gaaffiiwwan haaraa fida.",
+      "q4": "Appicha interneetii malee fayyadamuu nan danda'aa?",
+      "a4": "Eeyyee. Erga yeroo jalqabaaf buufattee booda, kitaabni, gaaffiiwwanii fi qormaanni fakkeenyaa interneetii malee hojjetu. Yeroo interneetiin deebi'u guddinni kee ni walsimsiifama.",
+      "q5": "Deeggarsa akkamitti argachuu danda'a?",
+      "a5": "Imeelii support@zeydrive.com irratti nuuf barreessi ykn Piroofaayilii → Gargaarsa & quunnamtii jala jiru unka quunnamtii fayyadami."
+    },
+    "companyTagline": "Baradhu. Shaakali. Darbi.",
+    "about": "Zey Drive kitaaba leenjii konkolaachiftootaa, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaa yeroon daangeffameen, Afaan Amaaraa, Afaan Oromoo, Afaan Tigiraay fi Afaan Ingilizii'n, qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaatiif akka qophoofttu si gargaara.",
+    "contact": "Quunnamtii",
+    "contactEmail": "Imeeliidhaan nu quunnami",
+    "website": "Marsariitii",
+    "madeIn": "Itoophiyaa keessatti hojjetame"
+  },
+  "profile": {
+    "title": "Piroofaayilii",
+    "identity": {
+      "verified": "Mirkanaa'eera",
+      "memberSince": "{{date}} irraa jalqabee"
+    },
+    "subscription": {
+      "title": "Miseensummaa Kee",
+      "viewPricing": "Karoorota Ilaali",
+      "noSubscription": "Miseensummaan Hojii Irra Jiru Hin Jiru",
+      "subscribeMessage": "Tajaajila hundaa fi qabiyyee premium banuuf miseensa ta'i.",
+      "currentPlan": "Karoora Ammaa",
+      "renewsOn": "Kan haaromfamu",
+      "accessEndsOn": "Fayyadamni kan xumuramu",
+      "expired": "Kan xumurame",
+      "expiredMessage": "Miseensummaan kee xumurameera. Tajaajila premium argachuu itti fufuuf irra deebi'ii miseensa ta'i.",
+      "subscribeAgain": "Irra Deebi'ii Miseensa Ta'i",
+      "planPremium": "Premium",
+      "refresh": "Haala haaromsi",
+      "refreshed": "Haalli miseensummaa keetii haaraadha."
+    },
+    "logout": {
+      "title": "Ba'i",
+      "confirmTitle": "Ba'uu barbaaddaa?",
+      "confirmBody": "Guddinni kee olkaa'ameera. Yeroo barbaadde irra deebi'ii seenuu dandeessa.",
+      "cancel": "Dhiisi",
+      "signOut": "Ba'i"
+    },
+    "deleteAccount": {
+      "title": "Herrega Haqi",
+      "button": "Herrega Haqi",
+      "buttonGuest": "Odeeffannoo Keessummaa Haaromsi",
+      "confirmTitle": "Herrega haquu?",
+      "confirmTitleGuest": "Odeeffannoo keessummaa haaromsuu?",
+      "confirmBody": "Gochi kun duubatti hin deebi'u. Piroofaayilii, guddinaa fi seenaa miseensummaa kee dabalatee odeeffannoon kee hundi bara baraan ni haqama.",
+      "confirmBody2": "Dhugumaan herrega kee haquu barbaaddaa?",
+      "confirmBodyGuest": "Marsaan keessummaa haaraan ni uumama. Seenaa fi guddinni kee ni eegama.",
+      "confirmBody2Guest": "Dhugumaan odeeffannoo keessummaa kee haaromsuu barbaaddaa?",
+      "cancel": "Dhiisi",
+      "delete": "Haqi",
+      "deleteGuest": "Haaromsi",
+      "deleting": "Haqamaa jira...",
+      "deletingGuest": "Haaromfamaa jira...",
+      "successTitle": "Herregni Haqameera",
+      "successTitleGuest": "Odeeffannoon Keessummaa Haaromfameera",
+      "successMessage": "Herregni kee milkaa'inaan haqameera.",
+      "successMessageGuest": "Odeeffannoon keessummaa kee haaromfameera. Seenaan kee eegameera.",
+      "error": "Herrega haquun hin milkoofne. Maaloo irra deebi'ii yaali."
+    },
+    "changePassword": {
+      "title": "Jecha Icciitii Jijjiiri",
+      "actionTitle": "Jijjiiri",
+      "description": "Jecha icciitii herrega keetii haaromsi.",
+      "currentPassword": "Jecha Icciitii Ammaa",
+      "currentPasswordPlaceholder": "Jecha icciitii kee ammaa galchi",
+      "newPassword": "Jecha Icciitii Haaraa",
+      "newPasswordPlaceholder": "Jecha icciitii haaraa galchi",
+      "confirmNewPassword": "Jecha Icciitii Haaraa Mirkaneessi",
+      "confirmNewPasswordPlaceholder": "Jecha icciitii haaraa irra deebi'ii galchi",
+      "submit": "Jecha Icciitii Jijjiiri",
+      "submitting": "Jijjiiramaa jira...",
+      "successTitle": "Jechi Icciitii Jijjiirameera",
+      "successMessage": "Jechi icciitii kee milkaa'inaan jijjiirameera.",
+      "backToProfile": "Gara Piroofaayiliitti Deebi'i",
+      "error": "Jecha icciitii jijjiiruun hin milkoofne. Maaloo irra deebi'ii yaali.",
+      "currentPasswordRequired": "Jechi icciitii ammaa barbaachisaadha",
+      "newPasswordRequired": "Jechi icciitii haaraan barbaachisaadha",
+      "confirmPasswordRequired": "Maaloo jecha icciitii haaraa mirkaneessi",
+      "passwordsMismatch": "Jechoonni icciitii haaraan wal hin simne",
+      "sameAsCurrentPassword": "Jechi icciitii haaraan kan ammaa irraa adda ta'uu qaba",
+      "notAvailable": "Herregoota miidiyaa hawaasaa qofaan seenaniif jecha icciitii jijjiiruun hin danda'amu"
+    },
+    "common": {
+      "loading": "Fe'amaa jira...",
+      "retry": "Irra deebi'i",
+      "error": "Dogoggora"
+    },
+    "guestName": "Barataa keessummaa",
+    "guestBadge": "Keessummaa",
+    "freePlan": "Karoora bilisaa",
+    "sectionPreferences": "Filannoowwan",
+    "sectionSupport": "Gargaarsaa fi odeeffannoo",
+    "sectionLegal": "Seeraa",
+    "sectionAccount": "Herrega",
+    "language": "Afaan",
+    "appearance": "Bifa",
+    "help": "Gargaarsa & quunnamtii",
+    "share": "Zey Drive Qoodi",
+    "about": "Waa'ee Zey Drive"
+  },
+  "share": {
+    "message": "{{appName}} ilaali — appii qormaata tiyoorii konkolaachisummaaf qophaa'uuf caalu!",
+    "dialogTitle": "{{appName}} qoodi"
+  },
+  "help": {
+    "title": "Nu Quunnamaa",
+    "subtitleUser": "Ergaa nuuf ergi, dhiyootti deebii siif kennina.",
+    "subtitleGuest": "Unka guuti, dhiyootti deebii siif kennina.",
+    "sendingAs": "Kan ergu",
+    "sendingAsRegisteredUser": "Akka fayyadamaa galmaa'eetti ergamaa jira",
+    "guestReplyByEmail": "Teessoo imeelii keetiin deebii siif kennina.",
+    "name": "Maqaa Kee",
+    "namePlaceholder": "Caalaa Guddataa",
+    "email": "Imeelii Kee",
+    "emailPlaceholder": "you@example.com",
+    "subject": "Mata-duree",
+    "subjectPlaceholder": "Akkamitti si gargaaruu dandeenya?",
+    "message": "Ergaa",
+    "messagePlaceholder": "Maaloo gaaffii ykn rakkoo kee ibsi…",
+    "sendMessage": "Ergaa Ergi",
+    "sending": "Ergamaa jira…",
+    "cancel": "Dhiisi",
+    "messageSentTitle": "Ergaan Ergameera!",
+    "messageSentBody": "Galatoomi. Ergaa kee argannee jirra, imeeliidhaan deebii siif kennina.",
+    "backToHome": "Gara Fuula Jalqabaatti",
+    "sendAnother": "Ergaa Biroo Ergi",
+    "errorTitle": "Rakkoon uumameera",
+    "errorSubtitle": "Ergaa kee erguu hin dandeenye. Maaloo irra deebi'ii yaali.",
+    "tryAgain": "Irra Deebi'ii Yaali",
+    "validation": {
+      "nameRequired": "Maqaan barbaachisaadha",
+      "nameTooLong": "Maqaan qubee 255 gadi ta'uu qaba",
+      "emailRequired": "Imeeliin barbaachisaadha",
+      "emailInvalid": "Bifti imeelii sirrii miti",
+      "emailTooLong": "Imeeliin qubee 255 gadi ta'uu qaba",
+      "subjectRequired": "Mata-dureen barbaachisaadha",
+      "subjectTooLong": "Mata-dureen qubee 255 gadi ta'uu qaba",
+      "messageRequired": "Ergaan barbaachisaadha",
+      "messageTooLong": "Ergaan qubee 5,000 gadi ta'uu qaba"
+    },
+    "heroTitle": "Akkamitti si gargaaruu dandeenya?",
+    "emailUs": "Imeeliin nu quunnamaa",
+    "formTitle": "Ergaa nuuf ergaa"
+  },
+  "subscriptions": {
+    "title": "Tajaajila Guutuu",
+    "loading": "Karoorotni fe'amaa jiru...",
+    "noOfferings": "Yeroo ammaa karoorri miseensummaa hin jiru.",
+    "purchase": "Miseensa Ta'i",
+    "restore": "Haala haaromsi",
+    "restoreTitle": "Bittaa",
+    "restoring": "Deebi'aa jira...",
+    "success": "Miseensummaan hojii irra ooleera!",
+    "error": "Rakkoon uumameera. Maaloo irra deebi'ii yaali.",
+    "saveYourSubscriptionTitle": "Miseensummaa Kee Olkaa'i",
+    "saveYourSubscriptionMessage": "Miseensummaa kee meeshaa biraa irratti argachuuf herrega uumi ykn seeni. Akka keessummaattis itti fufuu dandeessa.",
+    "createAccountOrLogin": "Herrega Uumi / Seeni",
+    "continueAsGuest": "Akka Keessummaatti Itti Fufi",
+    "cancel": "Dhiisi",
+    "guestPurchaseSuccess": "Miseensummaan hojii irra jira. Bittaa kee eeguu fi meeshaa biraa irratti argachuuf herrega uumi.",
+    "premiumActive": "Tajaajilli Guutuun Hojii Irra Jira",
+    "signInRequiredTitle": "Seenuun Barbaachisa",
+    "signInRequiredMessage": "Bittaa kee to'achuuf maaloo herrega keetti seeni.",
+    "signInToContinue": "Seeni",
+    "paymentFailed": "Kaffaltiin hin milkoofne. Maaloo irra deebi'ii yaali.",
+    "continueToDashboard": "Itti fufi",
+    "selectPackage": "Karoora miseensummaa filadhu",
+    "verifyPaymentTitle": "Kaffaltii Mirkaneessi",
+    "verifyPaymentSubtitle": "Paakeejii itti kaffalte filadhu",
+    "selectPaymentMethod": "Mala Kaffaltii Filadhu",
+    "onlinePaymentDesc": "Fuula kaffaltii toora interneetiin kaffali",
+    "manualTransferDesc": "Maallaqa ergiitii lakkoofsa ragaa galchi",
+    "selectMethod": "Mala Kaffaltii Filadhu",
+    "paymentInstructions": "Qajeelfama Kaffaltii",
+    "verificationDetails": "Odeeffannoo Mirkaneessaa",
+    "verificationHint": "Kaffaltii kee erga xumurtee booda, odeeffannoo SMS mirkaneessaa siif dhufe irraa galchi. Erga mirkanaa'ee booda miseensummaan kee ofumaan hojii irra oola.",
+    "referenceNumber": "Lakkoofsa Ragaa / Daldalaa",
+    "submitVerification": "Mirkaneessa Ergi",
+    "processingPayment": "Kaffaltiin hojjetamaa jira...",
+    "submittingVerification": "Mirkaneessi ergamaa jira...",
+    "verifyingPayment": "Kaffaltiin kee mirkanaa'aa jira...",
+    "verificationPendingMessage": "Kun yeroo xiqqoo fudhachuu danda'a.",
+    "reviewRequiredTitle": "Ilaalcha Jala Jira",
+    "reviewRequiredMessage": "Kaffaltiin kee ilaalcha harkaatiif mallatteeffameera. Bulchaan tokko dhiyootti ni mirkaneessa. Maaloo yeroo muraasa booda deebi'ii ilaali.",
+    "paymentExpired": "Yeroon kaffaltii kanaa darbeera. Maaloo irra deebi'ii yaali.",
+    "verificationFailedTitle": "Mirkaneessi Hin Milkoofne",
+    "verificationFailed": "Mirkaneessi kaffaltii hin milkoofne. Maaloo odeeffannoo kee mirkaneessiitii irra deebi'ii yaali.",
+    "backToHome": "Duubatti",
+    "noVerificationParams": "Odeeffannoon mirkaneessaa barbaachisu hin jiru"
+  },
+  "sync": {
+    "online": "Toora irra",
+    "offline": "Toora ala",
+    "syncing": "Walsimsiifamaa jira…",
+    "justNow": "amma walsimsiifame",
+    "minutesAgo": "daqiiqaa {{count}} dura walsimsiifame",
+    "hoursAgo": "sa'aatii {{count}} dura walsimsiifame",
+    "daysAgo": "guyyaa {{count}} dura walsimsiifame"
+  },
+  "lock": {
+    "title": "Qabiyyee premium",
+    "message": "Boqonnaa fi gaaffii hunda bani. Erga miseensa taatee booda interneetii malee hojjeta.",
+    "unlock": "Bani"
+  },
+  "language": {
+    "title": "Afaan",
+    "subtitle": "Appichii fi qabiyyeen isaa afaan kana fayyadamu."
+  },
+  "learn": {
+    "title": "Baradhu",
+    "subtitle": "Kitaaba leenjii konkolaachiftootaa, boqonnaa boqonnaan.",
+    "chapters": "Boqonnaalee"
+  },
+  "practice": {
+    "title": "Shaakali",
+    "subtitle": "Mata-duree filadhuu saffisa keetiin deebisi.",
+    "myMistakes": "Dogoggora koo",
+    "topicsTitle": "Mata-dureewwan"
+  },
+  "legal": {
+    "updated": "Yeroo dhumaaf kan haaromfame: Muddee 2026",
+    "privacy": {
+      "title": "Imaammata Dhuunfaa",
+      "intro": "Imaammanni kun odeeffannoo Zey Drive walitti qabu, maaliif akka walitti qabnuu fi filannoowwan qabdu ibsa. Zey Drive Itoophiyaa keessatti hojjeta.",
+      "sections": [
+        {
+          "title": "Odeeffannoo walitti qabnu",
+          "bullets": [
+            "Odeeffannoo herregaa nuuf kennitu: maqaa, lakkoofsa bilbilaa, akkasumas yoo imeelii, Google ykn Apple'n seente teessoo imeelii.",
+            "Odeeffannoo barnootaa: deebii kee, bu'aa shaakalaa fi qormaata fakkeenyaa, guddina dubbisaa, gaaffiiwwan mallatteeffamanii fi mallattoo kitaabaa.",
+            "Odeeffannoo meeshaa: eenyummeessaa meeshaa, moodeela, veerjinii appii fi afaan. Fayyadama interneetii malee nageenyaan eeguu fi baay'ina meeshaalee miseensummaa tokko qooddatanii daangessuuf itti fayyadamna.",
+            "Galmee kaffaltii: paakeejii, hanga, lakkoofsa ragaa kaffaltii fi haala isaa. Odeeffannoon kaardii, Telebirr ykn baankii keetii ArifPay'n qabama; PIN ykn lakkoofsa kaardii kee gonkumaa hin arginu, hin kuufnus."
+          ]
+        },
+        {
+          "title": "Akkaataa itti fayyadamnu",
+          "bullets": [
+            "Herrega kee hojjechiisuu fi guddina kee meeshaalee gidduutti walsimsiisuuf.",
+            "Qabiyyee kaffaltii, fayyadama interneetii malee dabalatee, siif banuuf.",
+            "Koodii mirkaneessaa yeroo tokkoo SMS'n erguuf.",
+            "Gaaffii deeggarsaa kee deebisuuf.",
+            "Istaatistiksii walitti qabame fayyadamuudhaan gaaffiiwwan fooyyessuu fi dogoggora sirreessuuf."
+          ]
+        },
+        {
+          "title": "Kaffaltii",
+          "body": "Kaffaltiin toora interneetii ArifPay'n raawwatama, Telebirr fi karaalee biroo inni deeggaru dabalatee. Daddabarsi baankii harkaan lakkoofsa ragaa daldalaa ati ergituun mirkanaa'a. Odeeffannoo fuula ArifPay irratti galchitu irratti haalli dhuunfaa ArifPay mataa isaa hojii irra oola."
+        },
+        {
+          "title": "Qooduu",
+          "body": "Odeeffannoo kee hin gurgurru. Dhiyeessitoota tajaajilaa Zey Drive hojjechiisuuf nu gargaaran qofaaf (dhiyeessitoota SMS koodii mirkaneessaaf, ArifPay kaffaltiif, kuusaa duumessaa fi gabaasa kufaatii) hanga tajaajilli tokko tokkoon barbaachisu qofa, ykn yeroo seerri Itoophiyaa dirqisiisu qoodna."
+        },
+        {
+          "title": "Fayyadama interneetii malee fi kuusaa",
+          "body": "Qabiyyeen barnootaa fi guddinni kee akka appichi interneetii malee hojjetuuf meeshaa kee irratti kuufama. Yeroo interneetiin deebi'u guddinni kee ol ergama."
+        },
+        {
+          "title": "Hanga yeroo odeeffannoo itti kuufnu",
+          "body": "Hamma herregni kee hojii irra jirutti odeeffannoo herrega keetii ni kuufna. Galmeen kaffaltii hamma seerri gibiraa fi herregaa Itoophiyaa barbaadutti kuufama. Yeroo herrega kee haqxu, odeeffannoon barnoota keetii ni haqama."
+        },
+        {
+          "title": "Filannoowwan kee",
+          "bullets": [
+            "Piroofaayilii kee appicha keessatti ilaali, sirreessi.",
+            "Herrega kee Piroofaayilii → Herrega haqi jalatti haqi.",
+            "Garagalcha odeeffannoo keetii gaafachuuf nu quunnami."
+          ]
+        },
+        {
+          "title": "Barattoota umuriin xiqqaa",
+          "body": "Zey Drive namoota hayyama konkolaachisummaaf qophaa'aniif kan qophaa'eedha. Yoo umuriin kee 18 gadi ta'e, maaloo hayyama maatii ykn guddisaa keetiin fayyadami."
+        },
+        {
+          "title": "Jijjiirama fi quunnamtii",
+          "body": "Jijjiirama barbaachisaa imaammata kanaa appicha keessatti ni beeksifna. Yoo gaaffii qabaatte, support@zeydrive.com irratti imeelii ergi."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Haalawwanii fi Dambii",
+      "intro": "Zey Drive fayyadamuudhaan haalawwan kanaaf ni walii galta. Maaloo of eeggannoon dubbisi.",
+      "sections": [
+        {
+          "title": "Tajaajila",
+          "body": "Zey Drive gargaarsa qo'annoo qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaati. Barruu dubbisaa maanuwaala leenjii konkolaachiftootaa Itoophiyaa irratti hundaa'e, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaa of keessaa qaba. Qormaata seeraa miti; qormaata fakkeenyaa darbuun qormaata seeraa akka darbitu wabii hin ta'u."
+        },
+        {
+          "title": "Herrega kee",
+          "bullets": [
+            "Appicha akka keessummaatti fayyadamuu, ykn lakkoofsa bilbilaa, Google, Apple ykn imeelii keetiin herrega uumuu dandeessa.",
+            "Koodii mirkaneessaa fi jecha icciitii kee icciitiin qabadhu.",
+            "Sochii herrega kee irratti raawwatamuuf itti gaafatamaa ati."
+          ]
+        },
+        {
+          "title": "Qabiyyee bilisaa fi kaffaltii",
+          "body": "Qabiyyeen tokko tokko bilisa. Paakeejiin kaffaltii kan hafe yeroo ati bitteef ni bana. Gatiin osoo hin kaffalin dura appicha keessatti qarshii Itoophiyaatiin (ETB) agarsiifama."
+        },
+        {
+          "title": "Kaffaltii fi deebisa maallaqaa",
+          "bullets": [
+            "Kaffaltiin ArifPay'n raawwatama, Telebirr dabalatee. Daddabarsi baankii harkaa erga lakkoofsa ragaa mirkaneessinee booda hojii irra oola.",
+            "Paakeejiin ofumaan hin haaromfamu; yeroo irra deebi'ii bittu ati murteessita.",
+            "Yoo kaffaltee garuu tajaajila argachuu baatte, lakkoofsa ragaa kaffaltii keetiin nu quunnami; ni sirreessina ykn maallaqa kee siif deebisna.",
+            "Gaaffiin deebisa maallaqaa biroo seera eegumsa fayyadamtootaa Itoophiyaatiin ilaalama."
+          ]
+        },
+        {
+          "title": "Meeshaalee fi fayyadama interneetii malee",
+          "body": "Miseensummaan tokko meeshaalee lakkoofsi isaanii daangeffame irratti fayyadamuu danda'a. Appichi yeroo toora irra jiru fayyadama kee mirkaneessa, guyyoota murtaa'eef immoo interneetii malee hojjechuu itti fufa. Meeshaa haaraa irratti seenuun meeshaa ati yeroo dheeraaf hin fayyadamin keessaa si baasuu danda'a."
+        },
+        {
+          "title": "Fayyadama haqaa",
+          "bullets": [
+            "Gaaffiiwwan ykn qabiyyee kitaabaa hin garagalchin, irra deebi'ii hin gurgurin, hin maxxansin.",
+            "Kaffaltii ykn daangaa meeshaalee dabruuf hin yaalin.",
+            "Appicha karaa dogoggoraatiin hin fayyadamin, fayyadamtoota biroos hin jeeqin."
+          ]
+        },
+        {
+          "title": "Sirrummaa qabiyyee",
+          "body": "Qabiyyeen sirrii akka ta'uu fi maanuwaala leenjii konkolaachiftootaa fi seera tiraafikaa Itoophiyaa waliin akka walsimu ni hojjenna. Yoo dogoggora argatte, maaloo nutti himi. Seerri seeraa abbaa taayitaa geejjibaa yeroo hunda dursa qaba."
+        },
+        {
+          "title": "Itti gaafatamummaa",
+          "body": "Zey Drive akkuma jirutti dhiyaata. Hanga seerri hayyamutti, kasaaraa kallattii hin taaneef ykn bu'aa qormaata seeraa keetiif itti gaafatamoo miti."
+        },
+        {
+          "title": "Jijjiirama fi seera hojii irra oolu",
+          "body": "Haalawwan kana haaromsuu dandeenya, jijjiirama barbaachisaa appicha keessatti ni beeksifna. Haalawwan kun seerota Rippabliika Federaalawaa Dimokraatawaa Itoophiyaatiin bulu."
+        },
+        {
+          "title": "Quunnamtii",
+          "body": "support@zeydrive.com"
+        }
+      ]
+    },
+    "acknowledgements": {
+      "title": "Galateeffannaa",
+      "intro": "Zey Drive madda fi sooftiweerota madda-banaa armaan gadii gargaaruudhaan ijaarame.",
+      "sections": [
+        {
+          "title": "Qabiyyee barnootaa",
+          "body": "Barruun dubbisaa, gaaffiiwwanii fi ibsi mallattoolee tiraafikaa maanuwaala leenjii konkolaachiftootaa Itoophiyaa fi seeraa fi mallattoolee tiraafikaa Itoophiyaa keessatti fayyadaman irratti hundaa'u. Zey Drive gargaarsa qo'annoo walabaa ti; qaama mootummaa kamiinuu wal hin qabatu."
+        },
+        {
+          "title": "Bocquubee",
+          "body": "Noto Sans Ethiopic kan Google, SIL Open Font License 1.1 jalatti hayyamame."
+        },
+        {
+          "title": "Asoolee",
+          "body": "Asoolee Lucide, ISC License jalatti hayyamame."
+        },
+        {
+          "title": "Sooftiweerii madda-banaa",
+          "body": "React Native, Expo fi laybrarii madda-banaa biroo. Hayyamni isaanii paakeejii tokkoon tokkoon isaanii waliin dabalameera."
+        }
+      ]
+    },
+    "deletion": {
+      "title": "Herrega haquu",
+      "intro": "Herrega Zey Drive kee yeroo kamiyyuu haquu dandeessa.",
+      "sections": [
+        {
+          "title": "Fayyadamtoota galmaa'an",
+          "body": "Herrega kee appicha keessatti haqi:",
+          "bullets": [
+            "Fuula Piroofaayilii bani.",
+            "“Herrega haqi” tuqi.",
+            "Mirkaneessi."
+          ],
+          "after": "Piroofaayiliin, guddinni, gaaffiiwwan mallatteeffamanii fi meeshaaleen kee ni haqamu. Galmeen kaffaltii hamma seerri Itoophiyaa barbaadutti qofa kuufama."
+        },
+        {
+          "title": "Fayyadamtoota keessummaa",
+          "body": "Herregni keessummaa meeshaa kana irratti qofa jira. “Odeeffannoo keessummaa haaromsi” seenaa keessummaa kee haqee herrega keessummaa haaraa, duwwaa jalqaba."
+        },
+        {
+          "title": "Gargaarsa barbaaddaa?",
+          "body": "Yoo appicha banuu dadhabde, lakkoofsa bilbilaa ykn teessoo imeelii herrega kee irra jiruun support@zeydrive.com irratti imeelii ergi, ykn Piroofaayilii → Gargaarsa & quunnamtii jala jiru unka quunnamtii fayyadami."
+        }
+      ]
+    }
+  },
+  "paywall": {
+    "currency": "Birrii",
+    "hero": {
+      "title": "Koorsii guutuu banadhu",
+      "subtitle": "Qormaata tiyoorii darbuuf wanti si barbaachisu hundi bakka tokkotti."
+    },
+    "benefits": {
+      "chapters": "Boqonnaalee kitaaba barnootaa hunda",
+      "questions": "Gaaffilee shaakalaa hunda, ibsa waliin",
+      "mockTests": "Qormaata yaalii daangaa malee",
+      "offline": "Interneetii malee hojjeta"
+    },
+    "plansTitle": "Karoora kee filadhu",
+    "period": {
+      "oneMonth": "Ji'a 1",
+      "threeMonths": "Ji'a 3",
+      "sixMonths": "Ji'a 6",
+      "oneYear": "Waggaa 1",
+      "lifetime": "Bara baraan"
+    },
+    "badges": {
+      "bestValue": "Gatii filatamaa",
+      "popular": "Kan baay'ee filatame",
+      "recommended": "Kan gorfamu"
+    },
+    "sale": "Hir'ina gatii",
+    "saleEnds": "Hir'inni gatii {{date}} xumurama",
+    "offlineDays": "Interneetii malee guyyoota {{days}}f hojjeta",
+    "payWith": "Mala kaffaltii",
+    "secureNote": "Kaffaltiin ArifPay'n nageenyaan raawwatama.",
+    "method": {
+      "telebirrDesc": "Telebirr'n karaa ArifPay kaffali",
+      "onlineDesc": "Telebirr fi filannoowwan biroo karaa ArifPay",
+      "bankDesc": "Gara herrega baankii keenyaatti dabarsi, sana booda lakkoofsa daldalaa galchi"
+    },
+    "cta": {
+      "pay": "{{amount}} kaffali",
+      "continueToPayment": "Gara kaffaltiitti itti fufi"
+    },
+    "manual": {
+      "headerTitle": "Dabarsa baankii",
+      "subtitle": "Herrega maallaqa itti ergite filadhu, sana booda lakkoofsa daldalaa SMS ragaa irra jiru galchi."
+    },
+    "status": {
+      "checkoutTitle": "Kaffaltii kee xumuri",
+      "checkoutMessage": "Fuula ArifPay irratti kaffaltii xumuri. Kaffaltii kee mirkaneessaa jirra… kun hanga daqiiqaa tokkoo fudhachuu danda'a.",
+      "confirmingTitle": "Kaffaltii kee mirkaneessaa jirra…",
+      "confirmingMessage": "Kun hanga daqiiqaa tokkoo fudhachuu danda'a. Maaloo fuula kana hin cufin.",
+      "delayedTitle": "Yeroo kaffaltiin nu ga'u ni mirkaneessina",
+      "delayedMessage": "Kun yeroo baramaa caalaa fudhachaa jira. Fuula kana cufuu dandeessa; akkuma kaffaltiin kee mirkanaa'een tajaajilli guutuun ni banama.",
+      "checkAgain": "Irra deebi'ii mirkaneessi"
+    },
+    "success": {
+      "message": "Boqonnaaleen, gaaffileen fi qormaanni yaalii hundi amma banamaniiru."
+    },
+    "backToPlans": "Gara karoorawwaniitti deebi'i",
+    "errors": {
+      "unavailableTitle": "Karoorri hin argamu",
+      "paymentTitle": "Kaffaltiin hin milkoofne",
+      "checkoutOpen": "Fuula kaffaltii banuu hin dandeenye. Maaloo irra deebi'ii yaali."
+    },
+    "validation": {
+      "required": "{{field}} barbaachisaadha",
+      "minLength": "{{field}} yoo xiqqaate qubee {{min}} qabaachuu qaba",
+      "maxLength": "{{field}} qubee {{max}} caaluu hin qabu",
+      "invalid": "Bifni {{field}} sirrii miti",
+      "noParams": "Malli kaffaltii kun dirreewwan mirkaneessaa hin qabu. Maaloo kan biraa filadhu."
+    },
+    "fieldHint": {
+      "range": "Qubee {{min}}–{{max}}",
+      "min": "Yoo xiqqaate qubee {{min}}",
+      "max": "Hanga qubee {{max}}"
+    }
+  },
+  "offline": {
+    "gate": {
+      "title": "Qabiyyee barnootaa kee qopheessaa jira",
+      "message": "Kun yeroo tokko qofa ta'a. Sana booda interneetii malee barachuu dandeessa.",
+      "opening": "Banaa jira…",
+      "errorTitle": "Qabiyyee banuun hin danda'amne",
+      "errorMessage": "Maaloo irra deebi'ii yaali. Yoo itti fufe, appicha cufii irra deebi'ii bani."
+    }
+  },
+  "media": {
+    "unavailable": "Suurri hin argamne",
+    "tapToZoom": "Guddisuuf tuqi"
+  },
+  "homeOffline": {
+    "leaseEndsToday": "Fayyadamni toora alaa keessan har'a xumurama",
+    "leaseEndsIn": "Fayyadamni toora alaa keessan guyyaa {{count}} keessatti xumurama",
+    "leaseRenewHint": "Haaromsuuf yeroo tokko interneetii wajjin wal qunnamaa.",
+    "renewNow": "Amma haaromsi",
+    "revokedTitle": "Meeshaan kun ala ba'eera",
+    "revokedMessage": "Herreegni keessan meeshaalee biroo irratti hojjechaa jira. Premium as deebisuuf irra deebi'aa seenaa.",
+    "revokedCta": "Irra deebi'ii seeni"
+  },
+  "paywallOffline": {
+    "worksOfflineUntil": "Hanga {{date}}tti toora ala hojjeta",
+    "phoneLabel": "Lakkoofsa bilbilaa Telebirr",
+    "phoneHint": "Gaaffiin kaffaltii lakkoofsa kanatti ni ergama.",
+    "phoneInvalid": "Lakkoofsa bilbilaa sirrii galchaa (09… ykn 07…).",
+    "method": {
+      "telebirrTitle": "Telebirr",
+      "telebirrDesc": "Bilbila keessanitti gaaffii ni ergina; PIN Telebirr keessaniin mirkaneessaa",
+      "checkoutTitle": "Filannoowwan kaffaltii biroo",
+      "checkoutDesc": "CBE Birr, M-Pesa, kaardii fi kan biroo fuula ArifPay irratti"
+    },
+    "status": {
+      "sendingTitle": "Gaaffiin bilbila keessanitti ergamaa jira…",
+      "approveTitle": "Kaffaltii bilbila keessan irratti mirkaneessaa",
+      "approveMessage": "Gaaffii Telebirr bilbila keessan irratti ilaalaatii PIN keessan galchaa. Akkuma kaffaltiin mirkanaa'een fayyadamni guutuun ni banama.",
+      "waiting": "Mirkaneessa eegaa jira…",
+      "otherMethod": "Mala biraa fayyadami"
+    }
+  },
+  "downloads": {
+    "title": "Qabiyyee toora alaa",
+    "homeDesc": "Haaromsa ilaalaa fi buufannaa to'adhaa",
+    "intro": "Boqonnaan, gaaffiin fi mallattoon hundi bilbila keessan irratti kuufamee interneetii malee hojjeta.",
+    "installed": "Qabiyyee fe'ame",
+    "version": "Fooyya'iinsa",
+    "language": "Afaan",
+    "size": "Hamma",
+    "bundled": "Appii wajjin dhufe",
+    "lastChecked": "Yeroo dhumaa kan ilaalame",
+    "never": "Gonkumaa",
+    "notChecked": "Qabiyyeen haaraan jiraachuu isaa ilaalaa",
+    "upToDate": "Qabiyyeen keessan kan yeroo ammaati",
+    "available": "Qabiyyeen haaraan jira (fooyya'iinsa {{version}})",
+    "availableSize": "Hamma buufannaa: {{size}}",
+    "updateNow": "Amma haaromsi",
+    "checkNow": "Haaromsa ilaali",
+    "downloading": "Haaromsaa jira…",
+    "keepOpen": "Hanga xumuramutti appii banaa dhiisaa.",
+    "updated": "Qabiyyeen gara fooyya'iinsa {{version}}tti haaromfameera",
+    "cellularTitle": "Daataa mobaayilaatiin buufamuu?",
+    "cellularMessage": "Wi-Fi irra hin jirtan. Haaromsi kun daataa mobaayilaa keessan fayyadama.",
+    "cellularMessageSize": "Wi-Fi irra hin jirtan. Haaromsi kun daataa mobaayilaa {{size}} fayyadama.",
+    "downloadAnyway": "Haa ta'u malee buusi",
+    "preferences": "Filannoo buufannaa",
+    "wifiOnly": "Wi-Fi qofaan buusi",
+    "wifiOnlyDesc": "Haaromsi qabiyyee ofumaan kan buufamu yeroo Wi-Fi irra jirtan qofa.",
+    "errors": {
+      "wifiOnly": "Buufannaan Wi-Fi qofaaf qindaa'eera. Wi-Fi wajjin wal qunnamaa ykn daataa mobaayilaatiin buusaa.",
+      "appTooOld": "Haaromsi kun fooyya'iinsa appii haaraa barbaada. Maaloo dura appii haaromsaa.",
+      "offline": "Toora ala jirtu. Yeroo wal qunnamtan irra deebi'aa yaalaa.",
+      "checkFailed": "Haaromsa ilaaluu hin dandeenye. Maaloo irra deebi'aa yaalaa.",
+      "installFailed": "Haaromsi hin xumuramne. Qabiyyeen keessan amma jiru hin jijjiiramne; irra deebi'aa yaalaa."
+    }
+  },
+  "diagnostics": {
+    "title": "Qorannoo toora alaa",
+    "devOnly": "Misoomsitoota qofaaf",
+    "content": "Qabiyyee",
+    "lease": "Meeshaa fi hayyama",
+    "sync": "Walsimsiisuu",
+    "actions": "Gochaalee",
+    "syncNow": "Amma walsimsiisi",
+    "fetchLease": "Hayyama fidi",
+    "checkUpdate": "Haaromsa ilaali",
+    "clearLease": "Hayyama haqi",
+    "clearLeaseConfirm": "Hayyamni kuufame ni haqama; appiin hanga haaromsa itti aanutti akka bilisaatti hojjeta.",
+    "outboxEmpty": "Saanduqni ergaa duwwaa dha",
+    "lastResult": "Bu'aa dhumaa"
+  },
+  "learnOffline": {
+    "title": "Barnoota",
+    "subtitle": "Kitaaba qajeelfama konkolaachisaa — interneetii malee",
+    "search": "Barbaadi",
+    "searchPlaceholder": "Kutaa, mallattoo ykn gaaffii barbaadi…",
+    "clearSearch": "Barbaacha haqi",
+    "searchHintTitle": "Kitaaba keessa barbaadi",
+    "searchHint": "Yoo xiqqaate qubee 2 barreessi. Barbaachi interneetii malee hojjeta.",
+    "searchSections": "Kutaalee kitaabaa",
+    "searchSigns": "Mallattoolee tiraafikaa",
+    "searchQuestions": "Gaaffilee",
+    "noResultsTitle": "Bu'aan hin argamne",
+    "noResults": "“{{query}}” waliin kan walsimu hin jiru. Jecha biraa yaali.",
+    "bookmarks": "Mallatteeffamoo",
+    "addBookmark": "Mallatteessi",
+    "removeBookmark": "Mallattoo haqi",
+    "noBookmarksTitle": "Ammaaf mallatteeffamni hin jiru",
+    "noBookmarks": "Yeroo dubbistu mallattoo tuqi; kutaan asitti kuufama.",
+    "loadError": "Kitaabicha fe'uun hin danda'amne.",
+    "chapters": "Boqonnaalee",
+    "chaptersHint": "Boqonnaawwan «Bilisa» jedhaman nama hundaaf banaadha",
+    "emptyTitle": "Qabiyyeen hin jiru",
+    "emptyMessage": "Yeroo interneetii argattu kitaabni ni buufama.",
+    "continueReading": "Dubbisuu itti fufi",
+    "chapterN": "Boqonnaa {{number}}",
+    "sectionsProgress": "Kutaalee: {{done}} / {{total}}",
+    "premium": "Pireemiyeemii",
+    "lockedChapterHint": "Boqonnaan kun Pireemiyeemiidhaan banama. Jalqaba kutaa hundaa dubbisuu dandeessa.",
+    "chapterEmpty": "Kutaaleen boqonnaa kanaa dhiyootti ni dabalamu.",
+    "fontSize": "Hamma qubee",
+    "fontSmaller": "Qubee xiqqeessi",
+    "fontLarger": "Qubee guddisi",
+    "fontGlyph": "A",
+    "sectionMissingTitle": "Kutaan hin argamne",
+    "sectionMissing": "Kutaan kun meeshaa kana irra hin jiru. Erga qabiyyeen haaromee booda irra deebi'ii yaali.",
+    "lockedTitle": "Kan hafe Pireemiyeemiidhaan dubbisi",
+    "lockedMessage": "Kitaaba guutuu, gaaffilee hunda fi qormaata yaalii bani.",
+    "practiceSection": "Kutaa kana shaakali",
+    "practiceSectionCount": "Gaaffilee walqabatan: {{count}}",
+    "previous": "Kan duraa",
+    "next": "Kan itti aanu"
+  },
+  "signsOffline": {
+    "title": "Mallattoolee tiraafikaa",
+    "subtitle": "Mallattoolee gosaan ilaali — hundi bilisa.",
+    "entrySubtitle": "Mallattoolee hundaa fi hiika isaanii",
+    "loadError": "Mallattoolee fe'uun hin danda'amne.",
+    "emptyTitle": "Mallattoon hin jiru",
+    "empty": "Yeroo interneetii argattu mallattooleen ni buufamu.",
+    "emptyCategory": "Gosni kun mallattoo hin qabu.",
+    "signCount": "Mallattoolee: {{count}}",
+    "position": "{{index}} / {{total}}",
+    "tapToZoom": "Guddisuuf tuqi",
+    "meaning": "Hiika",
+    "readInBook": "Kitaaba keessatti dubbisi §{{number}}",
+    "readInBookPlain": "Kitaaba keessatti dubbisi",
+    "missingTitle": "Mallattoon hin argamne",
+    "missing": "Mallattoon kun meeshaa kana irra hin jiru."
+  },
+  "mockOffline": {
+    "common": {
+      "seconds": "sekondii {{count}}",
+      "minutes": "daqiiqaa {{count}}",
+      "minutesSeconds": "daqiiqaa {{m}} sekondii {{s}}",
+      "questionN": "Gaaffii {{n}}",
+      "questionOf": "{{total}} keessaa {{n}}",
+      "questionImage": "Suuraa gaaffii"
+    },
+    "grid": {
+      "answered": "Kan deebi'e",
+      "unanswered": "Kan hin deebi'in",
+      "marked": "Kan mallattaa'e",
+      "current": "Ammaa"
+    },
+    "run": {
+      "answeredOf": "Deebi'e: {{total}} keessaa {{answered}}",
+      "finish": "Xumuri",
+      "fiveMinutes": "Daqiiqaan 5 hafe. Gaaffilee mallatteessite ilaali.",
+      "oneMinute": "Daqiiqaa 1 qofatu hafe! Qormaanni ofumaan ni ergama.",
+      "keepGoing": "Qormaata itti fufi",
+      "leave": "Ba'i",
+      "leaveTitle": "Qormaata keessaa ba'uu?",
+      "leaveMessage": "Sa'aatiin lakkaa'uu itti fufa. Yeroon osoo hin dhumin kutaa Qormaata Fakkeenyaa irraa itti fufuu dandeessa.",
+      "loadErrorTitle": "Qormaata banuun hin danda'amne",
+      "loadError": "Maaloo irra deebi'ii yaali.",
+      "mark": "Mallatteessi",
+      "unmark": "Mallattoo kaasi",
+      "navigator": "Gaaffilee",
+      "next": "Itti aanu",
+      "previous": "Duraa",
+      "reviewAndSubmit": "Ilaalii ergi",
+      "submitting": "Qormaanni kee ergamaa jira…",
+      "timeLeftA11y": "Yeroo hafe: {{time}}"
+    },
+    "review": {
+      "title": "Deebii ilaali",
+      "subtitle": "Osoo hin ergin dura mirkaneessi",
+      "submit": "Qormaata ergi",
+      "backToTest": "Gara qormaataatti deebi'i",
+      "unansweredTitle": "Kan hin deebi'in: {{count}}",
+      "unansweredHint": "Gaaffiileen hin deebi'in akka dogoggoraatti lakkaa'amu.",
+      "goFirst": "Deemi",
+      "allQuestions": "Gaaffilee hunda",
+      "tapToOpen": "Gaaffii banuuf lakkoofsa tuqi.",
+      "confirmTitle": "Qormaata erguu?",
+      "confirmUnanswered": "Kan hin deebi'in: {{count}}. Kunniin akka dogoggoraatti lakkaa'amu. Erga ergitee booda deebii jijjiiruu hin dandeessu.",
+      "confirmAll": "Gaaffilee hunda deebifteetta. Erga ergitee booda deebii jijjiiruu hin dandeessu.",
+      "confirmSubmit": "Ergi",
+      "keepAnswering": "Deebisuu itti fufi"
+    },
+    "result": {
+      "title": "Bu'aa",
+      "passed": "Darbeera",
+      "failed": "Hin darbine",
+      "passTitle": "Baga gammadde, darbiteetta!",
+      "failTitle": "Ammaaf miti — shaakala itti fufi",
+      "passMessage": "Qabxii darbiinsaa: {{total}} keessaa {{passMark}}.",
+      "failMessage": "Qabxii darbiinsaa: {{total}} keessaa {{passMark}}. Deebii sirrii dabalataa barbaachisu: {{missing}}.",
+      "percent": "{{pct}}%",
+      "correct": "Sirrii",
+      "wrong": "Dogoggora",
+      "timeUsed": "Yeroo fudhate",
+      "byTopic": "Mata dureedhaan",
+      "byTopicHint": "Mata dureewwan laafoon dura",
+      "otherTopic": "Kan biroo",
+      "readInBook": "Kitaaba keessatti dubbisi",
+      "reviewAnswers": "Deebii ilaali",
+      "newTest": "Qormaata haaraa",
+      "home": "Mana",
+      "notFoundTitle": "Bu'aan hin argamne",
+      "notFound": "Qormaanni kun meeshaa kana irra hin jiru."
+    },
+    "answers": {
+      "title": "Deebiiwwan",
+      "filterAll": "Hunda ({{count}})",
+      "filterWrong": "Dogoggora ({{count}})",
+      "correct": "Sirrii",
+      "wrong": "Dogoggora",
+      "notAnswered": "Hin deebi'amne",
+      "yourAnswerHint": "Diimaan deebii kee ti; magariisni deebii sirrii ti.",
+      "explanation": "Ibsa",
+      "readInBook": "Kitaaba keessatti dubbisi §{{section}}",
+      "noWrongTitle": "Dogoggorri hin jiru",
+      "noWrong": "Gaaffilee hunda sirriitti deebifteetta.",
+      "unavailableTitle": "Deebiin hin argamu",
+      "unavailable": "Qormaanni kun meeshaa biraa irratti fudhatame, kanaaf gaaffileen isaa asitti hin kuufamne."
+    },
+    "history": {
+      "title": "Seenaa qormaata fakkeenyaa",
+      "empty": "Qormaanni fakkeenyaa xumurte asitti mul'ata.",
+      "emptyTitle": "Ammaaf qormaanni hin jiru",
+      "otherDevice": "Meeshaa biraa",
+      "otherDeviceHint": "Meeshaa biraa irratti fudhatame — asitti qabxii qofatu jira.",
+      "taken": "Fudhataman",
+      "passedCount": "Darban",
+      "best": "Isa caalu"
+    },
+    "start": {
+      "title": "Qormaata fakkeenyaa",
+      "noConfigTitle": "Qormaanni fakkeenyaa hin jiru",
+      "noConfig": "Gosa hayyama konkolaachisuu kanaaf qormaanni fakkeenyaa ammaaf hin qophoofne.",
+      "heroTitle": "Shaakala qormaataa",
+      "heroSubtitle": "Bifa qormaata tiyoorii dhugaa wajjin walfakkaata.",
+      "questions": "Gaaffilee",
+      "minutes": "Daqiiqaa",
+      "toPass": "Darbuuf",
+      "worksOffline": "Interneetii malee hojjeta",
+      "fallbackNote": "Gosa kanaaf bifa qormaataa idilee fayyadamaa jira.",
+      "resumeTitle": "Qormaata hin xumuramin",
+      "resumeMessage": "{{total}} keessaa {{answered}} deebi'e · {{time}} hafe",
+      "resume": "Itti fufi",
+      "unlimited": "Qormaata daangaa malee",
+      "freeLeft": "Qormaata bilisaa hafe: {{total}} keessaa {{left}}",
+      "startNew": "Qormaata haaraa jalqabi",
+      "start": "Qormaata jalqabi",
+      "lockedTitle": "Qormaanni bilisaa dhumeera",
+      "lockedMessage": "Qormaata fakkeenyaa daangaa malee argachuuf Premium bani.",
+      "unlock": "Premium bani",
+      "rulesTitle": "Seera qormaataa",
+      "rule1": "Daqiiqaa {{minutes}} qabda. Yeroon yoo dhume qormaanni ofumaan ni ergama.",
+      "rule2": "Qabxii darbiinsaa: {{total}} keessaa {{passMark}} sirrii ({{pct}}%).",
+      "rule3": "Yeroo qormaataa deebiin sirriin hin mul'atu.",
+      "rule4": "Osoo hin ergin dura itti deebi'uuf gaaffilee mallatteessi.",
+      "rule5": "Appii yoo cufte, yeroon hanga jirutti itti fufuu dandeessa.",
+      "recentTitle": "Bu'aa dhihoo",
+      "seeAll": "Hunda ilaali",
+      "history": "Seenaa qormaataa",
+      "discardTitle": "Qormaata haaraa jalqabuu?",
+      "discardMessage": "Qormaanni ati hin xumurin ni haqama.",
+      "discardConfirm": "Haqii jalqabi"
+    },
+    "errors": {
+      "noFreeTests": "Qormaata fakkeenyaa bilisaa hunda fayyadamteetta. Qormaata daangaa maleef gara Premium ol guddisi.",
+      "noConfig": "Gosa hayyama kanaaf qormaanni fakkeenyaa hin qophoofne.",
+      "noQuestions": "Gaaffileen gahaan ammaaf hin buufamne. Qabiyyee haaromsii irra deebi'ii yaali.",
+      "generic": "Qormaata jalqabuun hin danda'amne. Maaloo irra deebi'ii yaali."
+    }
+  },
+  "practiceOffline": {
+    "home": {
+      "title": "Shaakala",
+      "subtitle": "{{category}}",
+      "overall": "Adeemsa waliigalaa",
+      "answeredOf": "Gaaffilee {{answered}} / {{total}} deebi'aniiru",
+      "accuracy": "Sirrummaa",
+      "topics": "Mata dureewwan",
+      "modes": "Akkaataa shaakalaa",
+      "continueTitle": "Shaakala itti fufi",
+      "continueSubtitle": "{{answered}} / {{total}} deebi'aniiru",
+      "freeBannerTitle": "Mata duree hunda bani",
+      "freeBannerMessage": "Amma mata dureewwan bilisaa shaakaluu dandeessa. Gaaffilee hundaaf Premium argadhu.",
+      "unlock": "Bani",
+      "noTopicsTitle": "Ammaaf mata dureen hin jiru",
+      "noTopicsMessage": "Gaaffileen shaakalaa ramaddii hayyama konkolaachisaa kanaaf ammallee hin buufamne. Yeroo interneetiin jiru irra deebi'ii yaali."
+    },
+    "modes": {
+      "topic": "Mata dureen",
+      "mistakes": "Dogoggora koo",
+      "mistakesHint": "Gaaffilee dogoggorte irra deebi'ii yaali",
+      "flagged": "Mallattoo kan qaban",
+      "flaggedHint": "Gaaffilee ati olkaa'atte",
+      "random": "Akkaataa kamiinuu",
+      "randomHint": "Mata duree hunda irraa walmakaa"
+    },
+    "topic": {
+      "questions": "Gaaffilee: {{count}}",
+      "subtopics": "Mata duree xixiqqoo: {{count}}",
+      "accuracy": "{{value}}%",
+      "notStarted": "Hin jalqabamne",
+      "locked": "Cufameera",
+      "allOf": "Hunda: {{name}}"
+    },
+    "empty": {
+      "title": "Wanti shaakalamu hin jiru",
+      "topic": "Mata duree kana keessa gaaffiin shaakalamu hin jiru.",
+      "mistakes": "Hanga ammaatti dogoggorri hin jiru. Baay'ee gaarii!",
+      "flagged": "Gaaffii mallatteessite hin qabdu. Yeroo shaakalaa mallattoo alaabaa tuqi.",
+      "random": "Gaaffiin shaakalamu hin argamne.",
+      "ok": "Tole"
+    },
+    "errors": {
+      "loadTitle": "Fe'uun hin danda'amne",
+      "loadMessage": "Odeeffannoo shaakala keetii fe'uu hin dandeenye. Maaloo irra deebi'ii yaali.",
+      "startFailed": "Shaakala kana jalqabuu hin dandeenye. Maaloo irra deebi'ii yaali."
+    },
+    "session": {
+      "counter": "Gaaffii {{current}} / {{total}}",
+      "answeredCount": "Deebi'an: {{count}} / {{total}}",
+      "correct": "Sirrii!",
+      "wrong": "Sirrii miti",
+      "explanation": "Ibsa",
+      "readInBook": "Kitaaba keessatti dubbisi §{{number}}",
+      "flag": "Gaaffii mallatteessi",
+      "unflag": "Mallattoo kaasi",
+      "flagged": "Mallatteeffameera",
+      "trueFalse": "Dhugaa / Soba",
+      "imageAlt": "Suuraa gaaffii",
+      "previous": "Kan duraa",
+      "next": "Itti aanu",
+      "finish": "Xumuri",
+      "notFound": "Shaakalli kun hin argamne"
+    },
+    "summary": {
+      "title": "Bu'aa shaakalaa",
+      "accuracy": "Sirrummaa",
+      "answered": "Deebi'an",
+      "correct": "Sirrii",
+      "wrong": "Dogoggora",
+      "great": "Bu'aa gaarii!",
+      "keepGoing": "Shaakaluu itti fufi!",
+      "reviewMistakes": "Dogoggora kee irra deebi'ii ilaali",
+      "noMistakes": "Dogoggorri hin jiru. Hunda sirriitti deebifteetta!",
+      "yourAnswer": "Deebii kee",
+      "correctAnswer": "Deebii sirrii",
+      "practiseMistakes": "Dogoggora koo shaakali",
+      "practiseAgain": "Irra deebi'ii shaakali",
+      "backToPractice": "Gara shaakalaatti deebi'i"
+    }
+  }
+}

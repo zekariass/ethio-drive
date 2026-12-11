@@ -1,0 +1,8 @@
+--ALTER TABLE categories ADD COLUMN is_locked BOOLEAN NOT NULL DEFAULT FALSE;
+--ALTER TABLE categories ADD COLUMN icon_url VARCHAR(500);
+
+
+
+
+ALTER TABLE public.categories ADD COLUMN is_locked BOOLEAN NOT NULL DEFAULT FALSE;
+ALTER TABLE public.categories ADD COLUMN icon_url VARCHAR(500);

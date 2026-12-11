@@ -1,0 +1,66 @@
+{
+  "en": {
+    "learn": { "chapters": "Chapters" },
+    "readingMaterial": {
+      "imagePending": "Illustration coming soon",
+      "smallerText": "Smaller text",
+      "largerText": "Larger text",
+      "bookmark": "Bookmark",
+      "finish": "Finish"
+    },
+    "trafficSigns": { "detail": { "signNumber": "Sign {{number}}" } },
+    "help": {
+      "heroTitle": "How can we help?",
+      "emailUs": "Email us",
+      "formTitle": "Send us a message"
+    }
+  },
+  "am": {
+    "learn": { "chapters": "ምዕራፎች" },
+    "readingMaterial": {
+      "imagePending": "ምስሉ በቅርቡ ይጨመራል",
+      "smallerText": "ፊደሉን አሳንስ",
+      "largerText": "ፊደሉን አሳድግ",
+      "bookmark": "ዕልባት",
+      "finish": "ጨርስ"
+    },
+    "trafficSigns": { "detail": { "signNumber": "ምልክት {{number}}" } },
+    "help": {
+      "heroTitle": "እንዴት ልንረዳዎ እንችላለን?",
+      "emailUs": "በኢሜይል ያግኙን",
+      "formTitle": "መልእክት ይላኩልን"
+    }
+  },
+  "ti": {
+    "learn": { "chapters": "ምዕራፋት" },
+    "readingMaterial": {
+      "imagePending": "ስእሊ ብቕልጡፍ ክውሰኽ እዩ",
+      "smallerText": "ፊደል ኣንእስ",
+      "largerText": "ፊደል ኣዕቢ",
+      "bookmark": "ዕልባት",
+      "finish": "ወድእ"
+    },
+    "trafficSigns": { "detail": { "signNumber": "ምልክት {{number}}" } },
+    "help": {
+      "heroTitle": "ብኸመይ ክንሕግዘኩም ንኽእል?",
+      "emailUs": "ብኢመይል ርኸቡና",
+      "formTitle": "መልእኽቲ ስደዱልና"
+    }
+  },
+  "om": {
+    "learn": { "chapters": "Boqonnaalee" },
+    "readingMaterial": {
+      "imagePending": "Fakkiin dhiyootti ni dabalama",
+      "smallerText": "Barreeffama xiqqeessi",
+      "largerText": "Barreeffama guddisi",
+      "bookmark": "Mallattoo kaa'i",
+      "finish": "Xumuri"
+    },
+    "trafficSigns": { "detail": { "signNumber": "Mallattoo {{number}}" } },
+    "help": {
+      "heroTitle": "Akkamitti si gargaaruu dandeenya?",
+      "emailUs": "Imeeliin nu quunnamaa",
+      "formTitle": "Ergaa nuuf ergaa"
+    }
+  }
+}

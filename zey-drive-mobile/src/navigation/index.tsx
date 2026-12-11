@@ -1,0 +1,123 @@
+import { useEffect, useMemo, useState, useCallback, useRef } from "react";
+import { View } from "react-native";
+import { useTranslation } from "react-i18next";
+import { NavigationContainer, type Theme, type LinkingOptions } from "@react-navigation/native";
+import { MapPinOff, ShieldAlert } from "lucide-react-native";
+import { RootStack } from "./RootStack";
+import type { RootStackParamList } from "./types";
+import { SplashScreen } from "@/screens/splash";
+import { NetworkErrorScreen } from "@/screens/error";
+import { Screen, ErrorState, LoadingState } from "@/components/ui";
+import { useJurisdictionFlow, useSubscriptionSync } from "@/hooks";
+import { useResolvedTheme } from "@/hooks/useResolvedTheme";
+import { fonts } from "@/config/theme";
+import { OfflineGate } from "@/components/offline/OfflineGate";
+import { bootstrapOffline } from "@/offline";
+
+export type { RootStackParamList, MainTabParamList, AppNavigation } from "./types";
+
+const linking: LinkingOptions<RootStackParamList> = {
+  prefixes: ["zeydrive://", "ethiodrive://"],
+  config: {
+    screens: {
+      // zeydrive://payment/return?ref=… (ArifPay return, CONTRACT §8)
+      PaywallScreen: "payment/return",
+    },
+  },
+};
+
+export function RootNavigator() {
+  const [splashDone, setSplashDone] = useState(false);
+  const { t } = useTranslation();
+  const { colors, isDark } = useResolvedTheme();
+
+  const { flowState, isError, guestError, refetch, retryGuest } = useJurisdictionFlow();
+
+  // Sync subscription state from backend on startup + foreground
+  useSubscriptionSync();
+
+  const enteredMainAppRef = useRef(false);
+  if (flowState === "ready" || flowState === "signedOut") {
+    enteredMainAppRef.current = true;
+  }
+
+  const handleSplashReady = useCallback(() => setSplashDone(true), []);
+
+  // M-2: open the local databases (and import the bundled pack on first launch)
+  // while the splash animates. OfflineGate shows progress if it is not done yet.
+  useEffect(() => {
+    bootstrapOffline();
+  }, []);
+
+  const navigationTheme: Theme = useMemo(
+    () => ({
+      dark: isDark,
+      colors: {
+        primary: colors.primary,
+        background: colors.background,
+        card: colors.surface,
+        text: colors.text,
+        border: colors.border,
+        notification: colors.accent,
+      },
+      fonts: {
+        regular: { fontFamily: fonts.regular, fontWeight: "normal" as const },
+        medium: { fontFamily: fonts.medium, fontWeight: "normal" as const },
+        bold: { fontFamily: fonts.bold, fontWeight: "normal" as const },
+        heavy: { fontFamily: fonts.bold, fontWeight: "normal" as const },
+      },
+    }),
+    [isDark, colors],
+  );
+
+  // Branded splash (outside NavigationContainer — no nav hooks used)
+  if (!splashDone) {
+    return <SplashScreen onReady={handleSplashReady} />;
+  }
+
+  const renderContent = () => {
+    if (isError) {
+      return <NetworkErrorScreen onRetry={() => refetch()} />;
+    }
+
+    if (flowState === "noJurisdiction") {
+      return (
+        <Screen>
+          <ErrorState icon={MapPinOff} title={t("jurisdiction.unavailableTitle")} message={t("jurisdiction.empty")} onRetry={() => refetch()} />
+        </Screen>
+      );
+    }
+
+    if (flowState === "authError") {
+      const errorMessage =
+        guestError === "noLanguagesAvailable" ? t("guest.noLanguagesAvailable") : t("guest.sessionFailed");
+      return (
+        <Screen>
+          <ErrorState icon={ShieldAlert} title={t("guest.sessionFailedTitle")} message={errorMessage} onRetry={retryGuest} />
+        </Screen>
+      );
+    }
+
+    // Keep the navigator mounted once the main app has been shown, so transient
+    // auth refreshes don't drop navigation state.
+    if ((flowState === "loading" || flowState === "authenticating") && !enteredMainAppRef.current) {
+      return (
+        <Screen>
+          <LoadingState message={flowState === "authenticating" ? t("session.restoring") : undefined} />
+        </Screen>
+      );
+    }
+
+    return <RootStack />;
+  };
+
+  return (
+    <OfflineGate>
+      <NavigationContainer theme={navigationTheme} linking={linking}>
+        <View style={{ flex: 1 }} className="font-scale">
+          {renderContent()}
+        </View>
+      </NavigationContainer>
+    </OfflineGate>
+  );
+}
