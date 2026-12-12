@@ -1,0 +1,414 @@
+# Questions whose primary book section is 1.4.5 (licence offences and penalties).
+# Written in our own words against facts/1.4.5.md. Upserted by code.
+# The penalty for a 4th serious offence is cut off in the print (F17, waiting for
+# confirmation): no question asks about it, and no distractor relies on it.
+
+- code: q-1.4.5-001
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F01"
+  text: { am: "ከመንጃ ፈቃድ ጋር የተያያዙ ጥፋቶች እንዴት ይመደባሉ?" }
+  options:
+    - { text: { am: "ቀላል እና ከባድ ተብለው በሁለት" }, correct: true }
+    - { text: { am: "ቀላል፣ መካከለኛ እና ከባድ ተብለው በሶስት" } }
+    - { text: { am: "እንደ ፈቃዱ ምድብ በአስራ አንድ" } }
+    - { text: { am: "አይመደቡም፤ ሁሉም አንድ ዓይነት ናቸው" } }
+  explanation: { am: "ከመንጃ ፈቃድ ጋር የተያያዙ ጥፋቶች ቀላል እና ከባድ ተብለው በሁለት ይመደባሉ። (📖 1.4.5)" }
+
+- code: q-1.4.5-002
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F02"
+  text: { am: "አሽከርካሪው አንድን ጥፋት በተደጋጋሚ ሲፈጽም ቅጣቱ ምን ይሆናል?" }
+  options:
+    - { text: { am: "እያደገ ሄዶ ፈቃድ እስከ ማገድ እና መሰረዝ ይደርሳል" }, correct: true }
+    - { text: { am: "በየጊዜው ተመሳሳይ የገንዘብ ቅጣት ይሆናል" } }
+    - { text: { am: "ከሁለተኛው ጊዜ ጀምሮ እየቀነሰ ይሄዳል" } }
+    - { text: { am: "የገንዘብ ቅጣት ብቻ ሆኖ ያለ ገደብ ይቀጥላል" } }
+  explanation: { am: "ጥፋቱ በተደጋገመ ቁጥር ቅጣቱ እያደገ ይሄዳል፤ በመጨረሻም ፈቃድ እስከ ማገድ እና መሰረዝ ይደርሳል። (📖 1.4.5)" }
+
+- code: q-1.4.5-003
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F03"
+  text: { am: "መንጃ ፈቃድ እያለው ፈቃዱን ሳይዝ ያሽከረከረ አሽከርካሪ ለመጀመሪያ ጊዜ የሚቀጣው ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 100" }, correct: true }
+    - { text: { am: "ብር 150" } }
+    - { text: { am: "ብር 200" } }
+    - { text: { am: "ብር 1,000" } }
+  explanation: { am: "ፈቃድ እያለው ፈቃዱን ሳይዝ ማሽከርከር ቀላል ጥፋት ሲሆን ቅጣቱ ብር 100 ነው። (📖 1.4.5)" }
+
+- code: q-1.4.5-004
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F03"
+  text: { am: "መንጃ ፈቃድ እያለው ፈቃዱን ሳይዝ ማሽከርከር የትኛው ዓይነት ጥፋት ነው?" }
+  options:
+    - { text: { am: "የብር 100 ቅጣት ያለው ቀላል ጥፋት" }, correct: true }
+    - { text: { am: "የብር 1,000 ቅጣት ያለው ከባድ ጥፋት" } }
+    - { text: { am: "የብር 5,000 ቅጣት ያለው ከባድ ጥፋት" } }
+    - { text: { am: "ቅጣት የሌለው የማስጠንቀቂያ ጉዳይ" } }
+  explanation: { am: "ፈቃድ ኖሮ ሳይዙ ማሽከርከር ቀላል ጥፋት ነው፤ ቅጣቱም ብር 100 ነው። ፈቃድ ሳይኖር ማሽከርከር ግን የብር 5,000 ቅጣት ያለው ከባድ ጥፋት ነው። (📖 1.4.5)" }
+
+- code: q-1.4.5-005
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F04"
+  text: { am: "የዕድሳት ጊዜው ካለፈ በኋላ መንጃ ፈቃዱን ለማሳደስ የቀረበ አሽከርካሪ የሚቀጣው ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 150" }, correct: true }
+    - { text: { am: "ብር 100" } }
+    - { text: { am: "ብር 200" } }
+    - { text: { am: "ብር 500" } }
+  explanation: { am: "የዕድሳት ጊዜ ካለፈ በኋላ ፈቃድ ለማሳደስ መቅረብ ቀላል ጥፋት ሲሆን ቅጣቱ ብር 150 ነው። (📖 1.4.5)" }
+
+- code: q-1.4.5-006
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F05"
+  text: { am: "መንጃ ፈቃዱን ሳያሳድስ ተሽከርካሪ ያሽከረከረ አሽከርካሪ ለመጀመሪያ ጊዜ የሚቀጣው ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 200" }, correct: true }
+    - { text: { am: "ብር 100" } }
+    - { text: { am: "ብር 150" } }
+    - { text: { am: "ብር 5,000" } }
+  explanation: { am: "ፈቃድ ሳያሳድሱ ተሽከርካሪ ማሽከርከር ቀላል ጥፋት ሲሆን ቅጣቱ ብር 200 ነው። (📖 1.4.5)" }
+
+- code: q-1.4.5-007
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F05 fact:1.4.5-F08"
+  text: { am: "የፈቃዱ ጊዜ ማለፉን እያወቀ ሳያሳድስ ማሽከርከሩን የቀጠለ አሽከርካሪ ለመጀመሪያ ጊዜ ሲያዝ የሚጣልበት ቅጣት የትኛው ነው?" }
+  options:
+    - { text: { am: "ብር 200 (ፈቃድ ሳያሳድሱ ማሽከርከር)" }, correct: true }
+    - { text: { am: "ብር 5,000 (ፈቃድ ሳይኖር ማሽከርከር)" } }
+    - { text: { am: "ብር 100 (ፈቃድ ሳይዙ ማሽከርከር)" } }
+    - { text: { am: "ብር 1,000 (ከፈቃድ ምድብ ውጪ ማሽከርከር)" } }
+  explanation: { am: "ፈቃድ ያለው ነገር ግን ያላሳደሰ አሽከርካሪ ጥፋቱ 'ፈቃድ ሳያሳድሱ ማሽከርከር' ነው፤ ቅጣቱም ብር 200 የሆነ ቀላል ጥፋት ነው። ብር 5,000 የሚቀጣው ፈጽሞ ፈቃድ ሳይኖር ያሽከረከረ ነው። (📖 1.4.5)" }
+
+- code: q-1.4.5-008
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F06"
+  text: { am: "መንጃ ፈቃድ እያለው ከፈቃዱ ምድብ ውጪ የሆነ ተሽከርካሪ ያሽከረከረ አሽከርካሪ ለመጀመሪያ ጊዜ የሚቀጣው ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 1,000" }, correct: true }
+    - { text: { am: "ብር 200" } }
+    - { text: { am: "ብር 3,000" } }
+    - { text: { am: "ብር 5,000" } }
+  explanation: { am: "ከፈቃድ ምድብ ውጪ የሆነ ተሽከርካሪ ማሽከርከር ከባድ ጥፋት ሲሆን ቅጣቱ ብር 1,000 ነው። (📖 1.4.5)" }
+
+- code: q-1.4.5-009
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5", "1.4.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F06"
+  text: { am: "የአውቶሞቢል (አ) ምድብ ፈቃድ ብቻ ያለው አሽከርካሪ ጠቅላላ ክብደቱ 20,000 ኪሎ ግራም የሆነ የደረቅ ጭነት ተሽከርካሪ ሲያሽከረክር ለመጀመሪያ ጊዜ ተያዘ። ቅጣቱ ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 1,000 (ከፈቃድ ምድብ ውጪ ማሽከርከር)" }, correct: true }
+    - { text: { am: "ብር 5,000 (ፈቃድ ሳይኖር ማሽከርከር)" } }
+    - { text: { am: "ብር 100 (ፈቃድ ሳይዙ ማሽከርከር)" } }
+    - { text: { am: "ብር 3,000 (ፈቃድ ለሌለው ሰው መስጠት)" } }
+  explanation: { am: "አሽከርካሪው ፈቃድ አለው፤ ነገር ግን የአ ምድብ ፈቃድ የደረቅ ጭነት ተሽከርካሪ አያስነዳም። ስለዚህ ጥፋቱ ከፈቃድ ምድብ ውጪ ማሽከርከር ሲሆን ቅጣቱ ብር 1,000 ነው። (📖 1.4.5)" }
+
+- code: q-1.4.5-010
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F07"
+  text: { am: "የሚያሽከረክረውን ተሽከርካሪ መንጃ ፈቃድ ለሌለው ሰው እንዲያሽከረክር የሰጠ አሽከርካሪ ለመጀመሪያ ጊዜ የሚቀጣው ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 3,000" }, correct: true }
+    - { text: { am: "ብር 1,000" } }
+    - { text: { am: "ብር 4,500" } }
+    - { text: { am: "ብር 5,000" } }
+  explanation: { am: "ተሽከርካሪን ፈቃድ ለሌለው ሰው እንዲያሽከረክር መስጠት ከባድ ጥፋት ሲሆን ቅጣቱ ብር 3,000 ነው። ለሁለተኛ ጊዜ ከሆነ ብር 4,500 ይሆናል። (📖 1.4.5)" }
+
+- code: q-1.4.5-011
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F08"
+  text: { am: "መንጃ ፈቃድ ሳይኖረው ተሽከርካሪ ያሽከረከረ ሰው ለመጀመሪያ ጊዜ የሚቀጣው ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 5,000" }, correct: true }
+    - { text: { am: "ብር 1,000" } }
+    - { text: { am: "ብር 3,000" } }
+    - { text: { am: "ብር 7,500" } }
+  explanation: { am: "ፈቃድ ሳይኖር ተሽከርካሪ ማሽከርከር ከባድ ጥፋት ሲሆን ቅጣቱ ብር 5,000 ነው። ለሁለተኛ ጊዜ ከሆነ ብር 7,500 ይሆናል። (📖 1.4.5)" }
+
+- code: q-1.4.5-012
+  type: TRUE_FALSE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.5-F08"
+  text: { am: "መንጃ ፈቃድ ሳይኖር ተሽከርካሪ ማሽከርከር ከባድ ጥፋት ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "ፈቃድ ሳይኖር ማሽከርከር ከከባድ ጥፋቶች አንዱ ሲሆን ለመጀመሪያ ጊዜ ብር 5,000 ያስቀጣል። (📖 1.4.5)" }
+
+- code: q-1.4.5-013
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F06 fact:1.4.5-F03 fact:1.4.5-F04 fact:1.4.5-F05"
+  text: { am: "ከሚከተሉት ጥፋቶች ውስጥ ከባድ ጥፋት የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከፈቃድ ምድብ ውጪ የሆነ ተሽከርካሪ ማሽከርከር" }, correct: true }
+    - { text: { am: "ፈቃድ እያለው ፈቃዱን ሳይዝ ማሽከርከር" } }
+    - { text: { am: "የዕድሳት ጊዜ ካለፈ በኋላ ፈቃድ ለማሳደስ መቅረብ" } }
+    - { text: { am: "ፈቃድ ሳያሳድሱ ተሽከርካሪ ማሽከርከር" } }
+  explanation: { am: "ፈቃድ ሳይዙ ማሽከርከር፣ ዘግይቶ ለዕድሳት መቅረብ እና ሳያሳድሱ ማሽከርከር ቀላል ጥፋቶች ናቸው። ከፈቃድ ምድብ ውጪ ማሽከርከር ግን ከባድ ጥፋት ነው። (📖 1.4.5)" }
+
+- code: q-1.4.5-014
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F09"
+  text: { am: "ማንኛውንም ቀላል ጥፋት ለሁለተኛ ጊዜ የፈጸመ አሽከርካሪ የሚቀጣው ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 500" }, correct: true }
+    - { text: { am: "ብር 200" } }
+    - { text: { am: "ብር 1,000" } }
+    - { text: { am: "ብር 1,500" } }
+  explanation: { am: "ቀላል ጥፋትን ለሁለተኛ ጊዜ መፈጸም ብር 500 ያስቀጣል፤ ለሶስተኛ ጊዜ ደግሞ ብር 1,500 ይሆናል። (📖 1.4.5)" }
+
+- code: q-1.4.5-015
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F10"
+  text: { am: "ማንኛውንም ቀላል ጥፋት ለሶስተኛ ጊዜ የፈጸመ አሽከርካሪ ምን ይደርስበታል?" }
+  options:
+    - { text: { am: "ብር 1,500 ይቀጣል" }, correct: true }
+    - { text: { am: "ብር 500 ይቀጣል" } }
+    - { text: { am: "ብር 3,000 ይቀጣል" } }
+    - { text: { am: "መንጃ ፈቃዱ ለአንድ ዓመት ይታገዳል" } }
+  explanation: { am: "ቀላል ጥፋት ለሶስተኛ ጊዜ ሲደገም ቅጣቱ ብር 1,500 ነው። የአንድ ዓመት እገዳ የሚመጣው በአራተኛው ጊዜ ነው። (📖 1.4.5)" }
+
+- code: q-1.4.5-016
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F11"
+  text: { am: "ማንኛውንም ቀላል ጥፋት ለአራተኛ ጊዜ የፈጸመ አሽከርካሪ ምን ይደርስበታል?" }
+  options:
+    - { text: { am: "መንጃ ፈቃዱ ለአንድ ዓመት ይታገዳል" }, correct: true }
+    - { text: { am: "መንጃ ፈቃዱ ይሰረዛል" } }
+    - { text: { am: "ብር 1,500 ይቀጣል" } }
+    - { text: { am: "መንጃ ፈቃዱ ለስድስት ወር ይታገዳል" } }
+  explanation: { am: "ቀላል ጥፋት ለአራተኛ ጊዜ ሲደገም መንጃ ፈቃዱ ለአንድ ዓመት ይታገዳል፤ ለአምስተኛ ጊዜ ሲደገም ደግሞ ይሰረዛል። (📖 1.4.5)" }
+
+- code: q-1.4.5-017
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F12"
+  text: { am: "ማንኛውንም ቀላል ጥፋት ለአምስተኛ ጊዜ የፈጸመ አሽከርካሪ ምን ይደርስበታል?" }
+  options:
+    - { text: { am: "መንጃ ፈቃዱ ይሰረዛል" }, correct: true }
+    - { text: { am: "መንጃ ፈቃዱ ለአንድ ዓመት ይታገዳል" } }
+    - { text: { am: "መንጃ ፈቃዱ ለሁለት ዓመት ይታገዳል" } }
+    - { text: { am: "ብር 2,500 ይቀጣል" } }
+  explanation: { am: "ቀላል ጥፋትን ለአምስተኛ ጊዜ የፈጸመ አሽከርካሪ መንጃ ፈቃዱ ይሰረዛል። (📖 1.4.5)" }
+
+- code: q-1.4.5-018
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F03 fact:1.4.5-F12"
+  text: { am: "አንድ አሽከርካሪ ፈቃዱን ሳይዝ ሲያሽከረክር ለአምስተኛ ጊዜ ተያዘ። ምን ይደርስበታል?" }
+  options:
+    - { text: { am: "መንጃ ፈቃዱ ይሰረዛል" }, correct: true }
+    - { text: { am: "ብር 100 ብቻ ይቀጣል" } }
+    - { text: { am: "ብር 1,500 ይቀጣል" } }
+    - { text: { am: "መንጃ ፈቃዱ ለአንድ ዓመት ይታገዳል" } }
+  explanation: { am: "ፈቃድን ሳይዙ ማሽከርከር ቀላል ጥፋት ነው። ማንኛውም ቀላል ጥፋት ለአምስተኛ ጊዜ ሲደገም መንጃ ፈቃዱ ይሰረዛል። (📖 1.4.5)" }
+
+- code: q-1.4.5-019
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F13"
+  text: { am: "ከፈቃድ ምድብ ውጪ የሆነ ተሽከርካሪ ለሁለተኛ ጊዜ ያሽከረከረ አሽከርካሪ የሚቀጣው ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 1,500" }, correct: true }
+    - { text: { am: "ብር 1,000" } }
+    - { text: { am: "ብር 4,500" } }
+    - { text: { am: "ብር 7,500" } }
+  explanation: { am: "ከፈቃድ ምድብ ውጪ ማሽከርከር ለመጀመሪያ ጊዜ ብር 1,000፣ ለሁለተኛ ጊዜ ደግሞ ብር 1,500 ያስቀጣል። (📖 1.4.5)" }
+
+- code: q-1.4.5-020
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F14"
+  text: { am: "ተሽከርካሪውን ፈቃድ ለሌለው ሰው ለሁለተኛ ጊዜ እንዲያሽከረክር የሰጠ አሽከርካሪ የሚቀጣው ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 4,500" }, correct: true }
+    - { text: { am: "ብር 1,500" } }
+    - { text: { am: "ብር 3,000" } }
+    - { text: { am: "ብር 7,500" } }
+  explanation: { am: "ተሽከርካሪን ፈቃድ ለሌለው ሰው መስጠት ለመጀመሪያ ጊዜ ብር 3,000፣ ለሁለተኛ ጊዜ ደግሞ ብር 4,500 ያስቀጣል። (📖 1.4.5)" }
+
+- code: q-1.4.5-021
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F15"
+  text: { am: "መንጃ ፈቃድ ሳይኖረው ለሁለተኛ ጊዜ ተሽከርካሪ ሲያሽከረክር የተያዘ ሰው የሚቀጣው ስንት ነው?" }
+  options:
+    - { text: { am: "ብር 7,500" }, correct: true }
+    - { text: { am: "ብር 4,500" } }
+    - { text: { am: "ብር 5,000" } }
+    - { text: { am: "ብር 10,000" } }
+  explanation: { am: "ፈቃድ ሳይኖር ማሽከርከር ለመጀመሪያ ጊዜ ብር 5,000፣ ለሁለተኛ ጊዜ ደግሞ ብር 7,500 ያስቀጣል። (📖 1.4.5)" }
+
+- code: q-1.4.5-022
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F16"
+  text: { am: "ማንኛውንም ከባድ ጥፋት ለሶስተኛ ጊዜ የፈጸመ አሽከርካሪ ምን ይደርስበታል?" }
+  options:
+    - { text: { am: "መንጃ ፈቃዱ ለአንድ ዓመት ይታገዳል" }, correct: true }
+    - { text: { am: "ብር 1,500 ይቀጣል" } }
+    - { text: { am: "ብር 7,500 ይቀጣል" } }
+    - { text: { am: "መንጃ ፈቃዱ ለስድስት ወር ይታገዳል" } }
+  explanation: { am: "ማንኛውንም ከባድ ጥፋት ለሶስተኛ ጊዜ መፈጸም መንጃ ፈቃዱ ለአንድ ዓመት እንዲታገድ ያደርጋል። (📖 1.4.5)" }
+
+- code: q-1.4.5-023
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F11"
+  text: { am: "ቀላል ጥፋት የመንጃ ፈቃድ እገዳ የሚያስከትለው ለስንተኛ ጊዜ ሲደገም ነው?" }
+  options:
+    - { text: { am: "ለአራተኛ ጊዜ" }, correct: true }
+    - { text: { am: "ለሁለተኛ ጊዜ" } }
+    - { text: { am: "ለሶስተኛ ጊዜ" } }
+    - { text: { am: "ለአምስተኛ ጊዜ" } }
+  explanation: { am: "ቀላል ጥፋት ለሁለተኛ እና ለሶስተኛ ጊዜ ሲደገም የገንዘብ ቅጣት (ብር 500 እና ብር 1,500) ይጣላል፤ ለአራተኛ ጊዜ ፈቃዱ ለአንድ ዓመት ይታገዳል፤ ለአምስተኛ ጊዜ ደግሞ ይሰረዛል። (📖 1.4.5)" }
+
+- code: q-1.4.5-024
+  type: TRUE_FALSE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.5-F16"
+  text: { am: "ከባድ ጥፋትን ለሶስተኛ ጊዜ መፈጸም መንጃ ፈቃድ ለአንድ ዓመት እንዲታገድ ያደርጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "ማንኛውም ከባድ ጥፋት ለሶስተኛ ጊዜ ሲፈጸም መንጃ ፈቃዱ ለአንድ ዓመት ይታገዳል። (📖 1.4.5)" }
+
+- code: q-1.4.5-025
+  type: TRUE_FALSE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.5-F09"
+  text: { am: "ቀላል ጥፋትን ለሁለተኛ ጊዜ የፈጸመ አሽከርካሪ መንጃ ፈቃዱ ወዲያውኑ ይሰረዛል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ቀላል ጥፋትን ለሁለተኛ ጊዜ መፈጸም የብር 500 ቅጣት ያስከትላል። ፈቃድ የሚሰረዘው ቀላል ጥፋት ለአምስተኛ ጊዜ ሲደገም ነው። (📖 1.4.5)" }
+
+- code: q-1.4.5-026
+  type: SINGLE_CHOICE
+  topic: licences.penalties
+  sections: ["1.4.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.5-F07 fact:1.4.5-F14"
+  text: { am: "አንድ አሽከርካሪ ተሽከርካሪውን ፈቃድ ለሌለው ሰው እንዲያሽከረክር ሰጥቶ ለመጀመሪያ ጊዜ ብር 3,000 ተቀጥቷል። ይህንኑ ጥፋት በድጋሚ ቢፈጽም ቅጣቱ ስንት ይሆናል?" }
+  options:
+    - { text: { am: "ብር 4,500" }, correct: true }
+    - { text: { am: "ብር 3,000" } }
+    - { text: { am: "ብር 6,000" } }
+    - { text: { am: "ብር 7,500" } }
+  explanation: { am: "ተሽከርካሪን ፈቃድ ለሌለው ሰው መስጠት በተደጋገመ ጊዜ ቅጣቱ ይጨምራል፤ ለሁለተኛ ጊዜ ብር 4,500 ነው። ብር 7,500 የሚቀጣው ፈቃድ ሳይኖር ለሁለተኛ ጊዜ ያሽከረከረ ነው። (📖 1.4.5)" }

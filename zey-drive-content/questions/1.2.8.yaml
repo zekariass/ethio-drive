@@ -1,0 +1,158 @@
+# Questions whose primary book section is 1.2.8 (axle weight limits).
+# Written in our own words against facts/1.2.8.md. Upserted by code.
+
+- code: q-1.2.8-001
+  type: SINGLE_CHOICE
+  topic: rules.weights
+  sections: ["1.2.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.8-F02"
+  text: { am: "የአንድ ተሽከርካሪ የመሪ አክስል የሚፈቀድለት ከፍተኛ ጭነት ስንት ነው?" }
+  options:
+    - { text: { am: "8 ቶን" }, correct: true }
+    - { text: { am: "6 ቶን" } }
+    - { text: { am: "10 ቶን" } }
+    - { text: { am: "12 ቶን" } }
+  explanation: { am: "የመሪ አክስል ከ8 ቶን በላይ ጭነት እንዲሸከም አይፈቀድም። (📖 1.2.8)" }
+
+- code: q-1.2.8-002
+  type: TRUE_FALSE
+  topic: rules.weights
+  sections: ["1.2.8"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.8-F02"
+  text: { am: "የተሽከርካሪ የመሪ አክስል እስከ 10 ቶን ጭነት መሸከም ይፈቀድለታል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ለመሪ አክስል የተፈቀደው ከፍተኛ ጭነት 8 ቶን ነው፤ 10 ቶን የሚፈቀደው ጥንድ ጎማ ላለው የኋላ አክስል ነው። (📖 1.2.8)" }
+
+- code: q-1.2.8-003
+  type: SINGLE_CHOICE
+  topic: rules.weights
+  sections: ["1.2.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.8-F03"
+  text: { am: "ነጠላ ጎማ ያለው አክስል ሊሸከም የሚፈቀድለት ከፍተኛ ጭነት ስንት ነው?" }
+  options:
+    - { text: { am: "8 ቶን" }, correct: true }
+    - { text: { am: "5 ቶን" } }
+    - { text: { am: "10 ቶን" } }
+    - { text: { am: "12 ቶን" } }
+  explanation: { am: "ነጠላ ጎማ ያለው አክስል ከ8 ቶን በላይ ጭነት እንዲሸከም አይፈቀድም። (📖 1.2.8)" }
+
+- code: q-1.2.8-004
+  type: SINGLE_CHOICE
+  topic: rules.weights
+  sections: ["1.2.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.8-F04"
+  text: { am: "ጥንድ ጎማ ያለው የኋላ አክስል ሊሸከም የሚፈቀድለት ከፍተኛ ጭነት ስንት ነው?" }
+  options:
+    - { text: { am: "10 ቶን" }, correct: true }
+    - { text: { am: "8 ቶን" } }
+    - { text: { am: "12 ቶን" } }
+    - { text: { am: "15 ቶን" } }
+  explanation: { am: "ጥንድ ጎማ ያለው የኋላ አክስል እስከ 10 ቶን ጭነት መሸከም ይፈቀድለታል፤ ከዚያ በላይ አይፈቀድም። (📖 1.2.8)" }
+
+- code: q-1.2.8-005
+  type: SINGLE_CHOICE
+  topic: rules.weights
+  sections: ["1.2.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.8-F04"
+  text: { am: "የአንድ የጭነት ተሽከርካሪ ጥንድ ጎማ ያለው የኋላ አክስል 11 ቶን ጭነት ተሸክሟል። ይህ በህጉ መሠረት እንዴት ይታያል?" }
+  options:
+    - { text: { am: "አይፈቀድም፤ ገደቡ 10 ቶን ነው" }, correct: true }
+    - { text: { am: "ይፈቀዳል፤ ገደቡ 12 ቶን ነው" } }
+    - { text: { am: "ይፈቀዳል፤ ገደቡ 15 ቶን ነው" } }
+    - { text: { am: "ጭነቱ በሸራ ከተሸፈነ ይፈቀዳል" } }
+  explanation: { am: "ጥንድ ጎማ ላለው የኋላ አክስል የተፈቀደው ከፍተኛ ጭነት 10 ቶን ስለሆነ 11 ቶን ከገደቡ በላይ ነው። (📖 1.2.8)" }
+
+- code: q-1.2.8-006
+  type: SINGLE_CHOICE
+  topic: rules.weights
+  sections: ["1.2.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.8-F05"
+  text: { am: "ሦስት አክስሎች ያሉት ተሽከርካሪ እያንዳንዱ አክስሉ በአውራ ጎዳና ላይ የሚያሳርፈው ክብደት ከስንት ቶን መብለጥ የለበትም?" }
+  options:
+    - { text: { am: "10 ቶን" }, correct: true }
+    - { text: { am: "8 ቶን" } }
+    - { text: { am: "12 ቶን" } }
+    - { text: { am: "13 ቶን" } }
+  explanation: { am: "ተሽከርካሪው ሦስት ወይም ከዚያ በላይ አክስሎች ሲኖሩት እያንዳንዱ አክስል በአውራ ጎዳናው ላይ የሚያሳርፈው ክብደት ከ10 ቶን መብለጥ የለበትም። (📖 1.2.8)" }
+
+- code: q-1.2.8-007
+  type: SINGLE_CHOICE
+  topic: rules.weights
+  sections: ["1.2.8"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.8-F05"
+  text: { am: "እያንዳንዱ አክስል ከ10 ቶን በላይ ክብደት እንዳያሳርፍ የሚለው ገደብ የሚጸናው በሁለት ተቀራራቢ አክስሎች መካከል ያለው ርቀት ከስንት በላይ ሲሆን ነው?" }
+  options:
+    - { text: { am: "ከ1,300 ሚሊ ሜትር" }, correct: true }
+    - { text: { am: "ከ800 ሚሊ ሜትር" } }
+    - { text: { am: "ከ2,000 ሚሊ ሜትር" } }
+    - { text: { am: "ከ3,000 ሚሊ ሜትር" } }
+  explanation: { am: "በሁለት ተቀራራቢ አክስሎች መካከል ያለው ርቀት ከ1,300 ሚሊ ሜትር በላይ ሲሆን (ወይም ተሽከርካሪው ሦስት እና ከዚያ በላይ አክስሎች ሲኖሩት) እያንዳንዱ አክስል ከ10 ቶን በላይ ማሳረፍ የለበትም። (📖 1.2.8)" }
+
+- code: q-1.2.8-008
+  type: TRUE_FALSE
+  topic: rules.weights
+  sections: ["1.2.8"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.8-F05"
+  text: { am: "ሦስት ወይም ከዚያ በላይ አክስሎች ያሉት ተሽከርካሪ እያንዳንዱ አክስል በአውራ ጎዳናው ላይ ከ10 ቶን በላይ ክብደት ማሳረፍ የለበትም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሦስት ወይም ከዚያ በላይ አክስሎች ላለው ተሽከርካሪ የእያንዳንዱ አክስል ገደብ 10 ቶን ነው። (📖 1.2.8)" }
+
+- code: q-1.2.8-009
+  type: SINGLE_CHOICE
+  topic: rules.weights
+  sections: ["1.2.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.8-F06"
+  text: { am: "የክብደት ገደቡ መከበሩን ለመቆጣጠር በተከታታይ አክስሎች መካከል ያለው ርቀት እንዴት ይለካል?" }
+  options:
+    - { text: { am: "ከአንዱ አክስል መሀል እስከ ቀጣዩ አክስል መሀል" }, correct: true }
+    - { text: { am: "ከአንዱ ጎማ ጠርዝ እስከ ቀጣዩ ጎማ ጠርዝ" } }
+    - { text: { am: "ከተሽከርካሪው የፊት ጫፍ እስከ እያንዳንዱ አክስል" } }
+    - { text: { am: "ከአንዱ አክስል ጫፍ እስከ ቀጣዩ አክስል መጀመሪያ" } }
+  explanation: { am: "በተከታታይ አክስሎች መካከል ያለው ርቀት የሚለካው ከአንዱ አክስል መሀል እስከ ቀጣዩ አክስል መሀል ድረስ ነው። (📖 1.2.8)" }
+
+- code: q-1.2.8-010
+  type: SINGLE_CHOICE
+  topic: rules.weights
+  sections: ["1.2.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.8-F01"
+  text: { am: "በተሽከርካሪ አክስሎች ላይ የክብደት ገደብ የተጣለው ለምንድን ነው?" }
+  options:
+    - { text: { am: "መንገዶች ከአቅማቸው በላይ በሆነ ክብደት እንዳይጎዱ" }, correct: true }
+    - { text: { am: "ተሽከርካሪዎች ነዳጅ እንዲቆጥቡ" } }
+    - { text: { am: "ተሽከርካሪዎች በፍጥነት እንዲጓዙ" } }
+    - { text: { am: "አሽከርካሪዎች እንዳይደክሙ" } }
+  explanation: { am: "እያንዳንዱ አክስል በመንገዱ ላይ የሚያሳርፈው ክብደት የተገደበው መንገዶች ከአቅማቸው በላይ በሆነ ክብደት እንዳይጎዱ ለመከላከል ነው። (📖 1.2.8)" }

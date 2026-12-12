@@ -21,7 +21,7 @@ import {
 import { MediaImage } from "@/components/media/MediaImage";
 import { MarkdownView } from "@/components/markdown/MarkdownView";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
-import { contentRepo, useLocalQuery, userRepo, type QuestionRow } from "@/offline";
+import { contentRepo, resolveMedia, useLocalQuery, userRepo, type QuestionRow } from "@/offline";
 import type { AppNavigation, RootStackParamList } from "@/navigation/types";
 
 type Route = RouteProp<RootStackParamList, "MockAnswers">;
@@ -188,7 +188,16 @@ export function MockAnswersScreen() {
           {order.map((oid, i) => {
             const o = optionsById.get(oid);
             if (!o) return null;
-            return <OptionCard key={oid} index={i} text={o.text} state={stateFor(oid)} disabled />;
+            return (
+              <OptionCard
+                key={oid}
+                index={i}
+                text={o.text}
+                state={stateFor(oid)}
+                imageSource={o.mediaKey ? resolveMedia(o.mediaKey) : null}
+                disabled
+              />
+            );
           })}
         </View>
         {chosen != null && !correct ? (

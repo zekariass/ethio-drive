@@ -1,0 +1,18 @@
+# Questions whose primary book section is 1.1.4 (how traffic at junctions is controlled).
+# Written in our own words from facts/1.1.4.md. Upserted by code.
+
+- code: q-1.1.4-001
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4-F01"
+  text: { am: "በመገናኛ መንገዶች ላይ ተሽከርካሪዎችና እግረኞች ሳይጋጩ በየተራ እንዲተላለፉ የሚደረግባቸው ሦስቱ ዘዴዎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የትራፊክ መብራቶች፣ የትራፊክ ፖሊስ የእጅ ምልክቶችና የአሽከርካሪዎች ምልክቶች" }, correct: true }
+    - { text: { am: "የትራፊክ መብራቶች፣ የፍጥነት ካሜራዎችና የመንገድ ደሴቶች" } }
+    - { text: { am: "የመንገድ ዳር ምልክቶች፣ የጡሩምባ ድምፅና የፍጥነት መቀነሻዎች" } }
+    - { text: { am: "የትራፊክ ፖሊስ፣ የእግረኛ ድልድዮችና የመኪና ማቆሚያዎች" } }
+  explanation: { am: "በመገናኛዎች ላይ ተራ በተራ ማስተላለፍ የሚደረገው በትራፊክ መብራቶች፣ በትራፊክ ፖሊስ የእጅ ምልክቶችና አሽከርካሪዎች በሚለዋወጧቸው ምልክቶች ነው። (📖 1.1.4)" }

@@ -1,0 +1,142 @@
+# Questions whose primary book section is 1.1.4.4 (when hand signals are needed).
+# Written in our own words from facts/1.1.4.4.md. Upserted by code.
+
+- code: q-1.1.4.4-001
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.4-F01"
+  text: { am: "አሽከርካሪው ዓላማውን ለሌሎች ተላላፊዎች በእጅ ምልክት ማሳወቅ ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ፍሬቻው ወይም የፍሬን መብራቱ ካልሠራ ወይም ከሩቅ በግልጽ የማይታይ ከሆነ" }, correct: true }
+    - { text: { am: "በከተማ ውስጥ ሲያሽከረክር ብቻ" } }
+    - { text: { am: "ተሳፋሪ ሲጭን ብቻ" } }
+    - { text: { am: "ፍሬቻው በትክክል እየሠራ በቀን ሲያሽከረክር ብቻ" } }
+  explanation: { am: "ፍሬቻ ወይም የፍሬን መብራት በብልሽት ካልሠራ ወይም ከሩቅ በግልጽ ካልታየ አሽከርካሪው በእጅ ምልክት ማሳወቅ አለበት። (📖 1.1.4.4)" }
+
+- code: q-1.1.4.4-002
+  type: TRUE_FALSE
+  topic: markings.driver-signals
+  sections: ["1.1.4.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.4.4-F01"
+  text: { am: "የተሽከርካሪው ፍሬቻ ከተበላሸ አሽከርካሪው የሚታጠፍበትን አቅጣጫ ለሌሎች ማሳወቅ አያስፈልገውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ፍሬቻው ካልሠራ አሽከርካሪው ዓላማውን በእጅ ምልክት ማሳወቅ አለበት። (📖 1.1.4.4)" }
+
+- code: q-1.1.4.4-003
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.4-F02"
+  text: { am: "ፍሬቻው የተበላሸበት አሽከርካሪ የእጅ ምልክት መስጠት ከሚያስፈልገው ሁኔታ አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ከቆመበት ቦታ ተነስቶ ጉዞ ሲጀምር" }, correct: true }
+    - { text: { am: "በያዘው ረድፍ ውስጥ ቀጥ ብሎ ሲጓዝ" } }
+    - { text: { am: "የመስታወት መጥረጊያውን ሲያበራ" } }
+    - { text: { am: "የነዳጅ መለኪያውን ሲመለከት" } }
+  explanation: { am: "ከቆሙበት ተነስቶ ጉዞ መጀመር የእጅ ምልክት ከሚያስፈልግባቸው ሁኔታዎች አንዱ ነው። (📖 1.1.4.4)" }
+
+- code: q-1.1.4.4-004
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.4-F03"
+  text: { am: "ፍሬቻው የማይሠራ አሽከርካሪ የእጅ ምልክት መስጠት የሚያስፈልገው መቼ ነው?" }
+  options:
+    - { text: { am: "የያዘውን ረድፍ ትቶ ወደ ሌላ ረድፍ ሲቀይር" }, correct: true }
+    - { text: { am: "በያዘው ረድፍ ውስጥ ቀጥ ብሎ ሲጓዝ" } }
+    - { text: { am: "የመስታወት መጥረጊያውን ሲያበራ" } }
+    - { text: { am: "የነዳጅ መለኪያውን ሲመለከት" } }
+  explanation: { am: "የያዙትን ረድፍ ትቶ ወደ ሌላ መቀየር የእጅ ምልክት ከሚያስፈልግባቸው ሁኔታዎች አንዱ ነው። (📖 1.1.4.4)" }
+
+- code: q-1.1.4.4-005
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.4-F04"
+  text: { am: "ፍሬቻ በማይሠራበት ጊዜ ከሚከተሉት ውስጥ የእጅ ምልክት የሚያስፈልገው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ ሲቀድም" }, correct: true }
+    - { text: { am: "በያዘው ረድፍ ውስጥ ቀጥ ብሎ ሲጓዝ" } }
+    - { text: { am: "የመስታወት መጥረጊያውን ሲያበራ" } }
+    - { text: { am: "የነዳጅ መለኪያውን ሲመለከት" } }
+  explanation: { am: "ከፊት ያለውን ተሽከርካሪ መቅደም የእጅ ምልክት ከሚያስፈልግባቸው ሁኔታዎች አንዱ ነው። (📖 1.1.4.4)" }
+
+- code: q-1.1.4.4-006
+  type: TRUE_FALSE
+  topic: markings.driver-signals
+  sections: ["1.1.4.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.4.4-F05"
+  text: { am: "ፍሬቻ በማይሠራበት ጊዜ ወደ ግራ ወይም ወደ ቀኝ ሲታጠፉ የእጅ ምልክት መስጠት ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ወደ ግራ ወይም ወደ ቀኝ መታጠፍ የእጅ ምልክት ከሚያስፈልግባቸው ሁኔታዎች አንዱ ነው። (📖 1.1.4.4)" }
+
+- code: q-1.1.4.4-007
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.4-F06"
+  text: { am: "ፍሬቻው የተበላሸበት አሽከርካሪ በእጅ ምልክት ማሳወቅ ያለበት ሌላው ሁኔታ የትኛው ነው?" }
+  options:
+    - { text: { am: "በግራ በኩል ዞሮ ወደ ኋላ ሲመለስ" }, correct: true }
+    - { text: { am: "በያዘው ረድፍ ውስጥ ቀጥ ብሎ ሲጓዝ" } }
+    - { text: { am: "የመስታወት መጥረጊያውን ሲያበራ" } }
+    - { text: { am: "የነዳጅ መለኪያውን ሲመለከት" } }
+  explanation: { am: "በግራ በኩል ዞሮ ወደ ኋላ መመለስ የእጅ ምልክት ከሚያስፈልግባቸው ሁኔታዎች አንዱ ነው። (📖 1.1.4.4)" }
+
+- code: q-1.1.4.4-008
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.4-F07"
+  text: { am: "ፍሬቻ በማይሠራበት ጊዜ የእጅ ምልክት ከሚያስፈልግባቸው ሁኔታዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ከኋላ የሚከተለው ተሽከርካሪ እንዲያልፍ ሲፈቅድ" }, correct: true }
+    - { text: { am: "በያዘው ረድፍ ውስጥ ቀጥ ብሎ ሲጓዝ" } }
+    - { text: { am: "የመስታወት መጥረጊያውን ሲያበራ" } }
+    - { text: { am: "የነዳጅ መለኪያውን ሲመለከት" } }
+  explanation: { am: "ከኋላ የሚከተለው ተሽከርካሪ እንዲያልፍ መፍቀድም በእጅ ምልክት የሚገለጽ ነው። (📖 1.1.4.4)" }
+
+- code: q-1.1.4.4-009
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.4-F08"
+  text: { am: "የፍሬን መብራቱ የማይሠራ አሽከርካሪ ለመቆም ሲፈልግ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ለመቆም መፈለጉን በእጅ ምልክት ማሳወቅ" }, correct: true }
+    - { text: { am: "ምንም ምልክት ሳይሰጥ ድንገት መቆም" } }
+    - { text: { am: "ጡሩምባ ብቻ ማሰማት" } }
+    - { text: { am: "የኋላ መብራቱን አጥፍቶ መቆም" } }
+  explanation: { am: "የፍሬን መብራቱ ካልሠራ አሽከርካሪው ለመቆም መፈለጉን በእጅ ምልክት ማሳወቅ አለበት። (📖 1.1.4.4)" }

@@ -1,0 +1,302 @@
+# Questions whose primary book section is 1.4.1 (licence categories).
+# Written in our own words against facts/1.4.1.md. Upserted by code.
+# The public transport code letters (ህ1/ህ2 vs printed ሀ1/ሀ2) wait for confirmation,
+# so those categories are named "የህዝብ ማመላለሻ 1/2" without the letter.
+
+- code: q-1.4.1-001
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F01"
+  text: { am: "መንጃ ፈቃድ በምድብ የሚሰጠው ምድቡ ምን ስለሚወስን ነው?" }
+  options:
+    - { text: { am: "ባለፈቃዱ ሊያሽከረክራቸው የሚችላቸውን ተሽከርካሪዎች" }, correct: true }
+    - { text: { am: "ፈቃዱ የሚጸናበትን የዓመታት ብዛት" } }
+    - { text: { am: "ባለፈቃዱ የሚያሽከረክርበትን ክልል" } }
+    - { text: { am: "ባለፈቃዱ የሚከፍለውን የቅጣት መጠን" } }
+  explanation: { am: "እያንዳንዱ የፈቃድ ምድብ ባለፈቃዱ ሊያሽከረክራቸው የሚችላቸውን ተሽከርካሪዎች ይወስናል። የፈቃዱ የጸና ጊዜ ግን ለሁሉም ምድቦች አራት ዓመት ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-002
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F02"
+  text: { am: "የሞተር ሳይክል (ሞ) ምድብ መንጃ ፈቃድ የትኛውን ተሽከርካሪ ለማሽከርከር ይፈቅዳል?" }
+  options:
+    - { text: { am: "ባለሁለት ወይም ባለሶስት እግር ሞተር ሳይክል" }, correct: true }
+    - { text: { am: "ባለሁለት እግር ሞተር ሳይክል ብቻ" } }
+    - { text: { am: "ሞተር ሳይክል እና እስከ 12 መቀመጫ ያለው አውቶሞቢል" } }
+    - { text: { am: "ማንኛውንም ቀላል የቤት ተሽከርካሪ" } }
+  explanation: { am: "የሞ ምድብ ፈቃድ ባለሁለት እግርም ሆነ ባለሶስት እግር ሞተር ሳይክል ለማሽከርከር ያስችላል። አውቶሞቢል ለማሽከርከር ግን የአ ምድብ ፈቃድ ያስፈልጋል። (📖 1.4.1)" }
+
+- code: q-1.4.1-003
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F03"
+  text: { am: "የአውቶሞቢል (አ) ምድብ መንጃ ፈቃድ የትኛውን ተሽከርካሪ ለማሽከርከር ይፈቅዳል?" }
+  options:
+    - { text: { am: "እስከ 12 መቀመጫ ያለው አውቶሞቢል ወይም ባለሶስት እግር ተሽከርካሪ" }, correct: true }
+    - { text: { am: "እስከ 24 መቀመጫ ያለው የህዝብ ማመላለሻ ተሽከርካሪ" } }
+    - { text: { am: "ጠቅላላ ክብደቱ እስከ 7,000 ኪሎ ግራም የሆነ የደረቅ ጭነት ተሽከርካሪ" } }
+    - { text: { am: "ለታክሲ አገልግሎት የተመዘገበ እስከ 12 መቀመጫ ያለው ተሽከርካሪ" } }
+  explanation: { am: "የአ ምድብ ፈቃድ እስከ 12 መቀመጫ ያለውን አውቶሞቢል (ከቀላል ተሳቢ ጋርም ቢሆን) ወይም ባለሶስት እግር ተሽከርካሪ ያስነዳል። ለታክሲ፣ ለህዝብ ማመላለሻ እና ለጭነት ተሽከርካሪዎች የየራሳቸው ምድብ አላቸው። (📖 1.4.1)" }
+
+- code: q-1.4.1-004
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F03"
+  text: { am: "የአውቶሞቢል (አ) ምድብ ፈቃድ ያለው አሽከርካሪ ሊያሽከረክረው የሚችለው አውቶሞቢል ቢበዛ ስንት መቀመጫ ያለው ነው?" }
+  options:
+    - { text: { am: "እስከ 12 መቀመጫ" }, correct: true }
+    - { text: { am: "እስከ 8 መቀመጫ" } }
+    - { text: { am: "እስከ 18 መቀመጫ" } }
+    - { text: { am: "እስከ 24 መቀመጫ" } }
+  explanation: { am: "የአ ምድብ ፈቃድ የሚያስነዳው እስከ 12 መቀመጫ ያለውን አውቶሞቢል ነው። እስከ 24 መቀመጫ የሚለው የህዝብ ማመላለሻ 1 ምድብ ገደብ ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-005
+  type: TRUE_FALSE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.1-F03"
+  text: { am: "የአውቶሞቢል (አ) ምድብ ፈቃድ ቀላል ተሳቢ የተያያዘበትን አውቶሞቢል ማሽከርከርንም ይጨምራል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "የአ ምድብ ፈቃድ እስከ 12 መቀመጫ ያለውን አውቶሞቢል ከቀላል ተሳቢ ጋር ማሽከርከርንም ይፈቅዳል። (📖 1.4.1)" }
+
+- code: q-1.4.1-006
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F04"
+  text: { am: "የታክሲ ምድብ ታ1 መንጃ ፈቃድ የትኛውን ተሽከርካሪ ለማሽከርከር ይፈቅዳል?" }
+  options:
+    - { text: { am: "ለታክሲ አገልግሎት የተመዘገበ ባለሶስት እግር ሞተር ሳይክል ወይም ተሽከርካሪ" }, correct: true }
+    - { text: { am: "ለታክሲ አገልግሎት የተመዘገበ እስከ 12 መቀመጫ ያለው ባለሞተር ተሽከርካሪ" } }
+    - { text: { am: "ለታክሲ አገልግሎት የተመዘገበ ማንኛውም ዓይነት ተሽከርካሪ" } }
+    - { text: { am: "እስከ 24 መቀመጫ ያለው የህዝብ ማመላለሻ ተሽከርካሪ" } }
+  explanation: { am: "ታ1 ለታክሲ አገልግሎት የተመዘገበ ባለሶስት እግር ሞተር ሳይክል ወይም ተሽከርካሪ ያስነዳል። እስከ 12 መቀመጫ ያለው የታክሲ ተሽከርካሪ የታ2 ምድብ ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-007
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F05"
+  text: { am: "ለታክሲ አገልግሎት የተመዘገበ፣ እስከ 12 መቀመጫ ያለው ባለሞተር ተሽከርካሪ (ሞተር ሳይክል ያልሆነ) ለማሽከርከር የሚያስፈልገው የትኛው ምድብ ፈቃድ ነው?" }
+  options:
+    - { text: { am: "ታ2" }, correct: true }
+    - { text: { am: "ታ1" } }
+    - { text: { am: "ሞ" } }
+    - { text: { am: "ደ1" } }
+  explanation: { am: "ለታክሲ አገልግሎት የተመዘገበ፣ እስከ 12 መቀመጫ ያለው ባለሞተር ተሽከርካሪ የሚነዳው በታ2 ፈቃድ ነው። ታ1 ለባለሶስት እግር የታክሲ ተሽከርካሪዎች ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-008
+  type: TRUE_FALSE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.1-F05"
+  text: { am: "የታክሲ ምድብ ታ2 ፈቃድ ለታክሲ አገልግሎት የተመዘገበ ሞተር ሳይክልን ለማሽከርከርም ያገለግላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "የታ2 ምድብ ፈቃድ ሞተር ሳይክልን አይጨምርም። የሚያስነዳው ለታክሲ የተመዘገበ፣ እስከ 12 መቀመጫ ያለው ባለሞተር ተሽከርካሪ ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-009
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F06"
+  text: { am: "የህዝብ ማመላለሻ 1 ምድብ ፈቃድ ቢበዛ ስንት መቀመጫ ያለውን የህዝብ ማመላለሻ ተሽከርካሪ ለማሽከርከር ይፈቅዳል?" }
+  options:
+    - { text: { am: "እስከ 24 መቀመጫ" }, correct: true }
+    - { text: { am: "እስከ 12 መቀመጫ" } }
+    - { text: { am: "እስከ 45 መቀመጫ" } }
+    - { text: { am: "የመቀመጫ ገደብ የለውም" } }
+  explanation: { am: "የህዝብ ማመላለሻ 1 ምድብ ፈቃድ እስከ 24 መቀመጫ ያለውን የህዝብ ማመላለሻ ተሽከርካሪ ያስነዳል። ገደብ የሌለው የህዝብ ማመላለሻ 2 ምድብ ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-010
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F07"
+  text: { am: "የመቀመጫ ብዛቱ ምንም ያህል ቢሆን ማንኛውንም የህዝብ ማመላለሻ ተሽከርካሪ ለማሽከርከር የሚያስችለው የትኛው ፈቃድ ነው?" }
+  options:
+    - { text: { am: "የህዝብ ማመላለሻ 2 ምድብ" }, correct: true }
+    - { text: { am: "የህዝብ ማመላለሻ 1 ምድብ" } }
+    - { text: { am: "የታክሲ ታ2 ምድብ" } }
+    - { text: { am: "የአውቶሞቢል አ ምድብ" } }
+  explanation: { am: "የህዝብ ማመላለሻ 2 ምድብ ፈቃድ ማንኛውንም የህዝብ ማመላለሻ ተሽከርካሪ ያስነዳል። የህዝብ ማመላለሻ 1 ግን እስከ 24 መቀመጫ ብቻ ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-011
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F06 fact:1.4.1-F07"
+  text: { am: "30 መቀመጫ ያለው የህዝብ ማመላለሻ አውቶቡስ ለማሽከርከር ከሚከተሉት ፈቃዶች የሚያስፈልገው የትኛው ነው?" }
+  options:
+    - { text: { am: "የህዝብ ማመላለሻ 2 ምድብ" }, correct: true }
+    - { text: { am: "የህዝብ ማመላለሻ 1 ምድብ" } }
+    - { text: { am: "የታክሲ ታ2 ምድብ" } }
+    - { text: { am: "የደረቅ ጭነት ደ2 ምድብ" } }
+  explanation: { am: "የህዝብ ማመላለሻ 1 የሚያስነዳው እስከ 24 መቀመጫ ብቻ ነው። 30 መቀመጫ ያለው አውቶቡስ ስለሆነ ማንኛውንም የህዝብ ማመላለሻ የሚያስነዳው የህዝብ ማመላለሻ 2 ምድብ ያስፈልጋል። (📖 1.4.1)" }
+
+- code: q-1.4.1-012
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F09"
+  text: { am: "የደረቅ ጭነት ምድብ ደ1 ፈቃድ ጠቅላላ ክብደቱ እስከ ስንት የሆነ የደረቅ ጭነት ተሽከርካሪ ለማሽከርከር ይፈቅዳል?" }
+  options:
+    - { text: { am: "እስከ 7,000 ኪሎ ግራም" }, correct: true }
+    - { text: { am: "እስከ 3,500 ኪሎ ግራም" } }
+    - { text: { am: "እስከ 18,000 ኪሎ ግራም" } }
+    - { text: { am: "እስከ 28,000 ኪሎ ግራም" } }
+  explanation: { am: "የደ1 ምድብ ፈቃድ ጠቅላላ ክብደቱ እስከ 7,000 ኪሎ ግራም የሆነ የደረቅ ጭነት ተሽከርካሪ ያስነዳል። 28,000 ኪሎ ግራም የደ2 ገደብ ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-013
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F10"
+  text: { am: "የደረቅ ጭነት ምድብ ደ2 ፈቃድ የትኛውን ተሽከርካሪ ለማሽከርከር ይፈቅዳል?" }
+  options:
+    - { text: { am: "ጠቅላላ ክብደቱ እስከ 28,000 ኪሎ ግራም የሆነ ተሳቢ የሌለው የደረቅ ጭነት ተሽከርካሪ" }, correct: true }
+    - { text: { am: "ጠቅላላ ክብደቱ እስከ 28,000 ኪሎ ግራም የሆነ ተሳቢ ያለው የደረቅ ጭነት ተሽከርካሪ" } }
+    - { text: { am: "ማንኛውም የደረቅ ጭነት ተሽከርካሪ ከተሳቢ ጋር ወይም ሎቤድ" } }
+    - { text: { am: "እስከ 18,000 ሊትር የሚይዝ ተሳቢ የሌለው የፈሳሽ ጭነት ተሽከርካሪ" } }
+  explanation: { am: "የደ2 ምድብ ፈቃድ ጠቅላላ ክብደቱ እስከ 28,000 ኪሎ ግራም የሆነ፣ ተሳቢ የሌለው የደረቅ ጭነት ተሽከርካሪ ያስነዳል። ተሳቢ ያለው ወይም ሎቤድ የደ3 ምድብ ይፈልጋል። (📖 1.4.1)" }
+
+- code: q-1.4.1-014
+  type: TRUE_FALSE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.1-F10 fact:1.4.1-F11"
+  text: { am: "የደረቅ ጭነት ምድብ ደ2 ፈቃድ ያለው አሽከርካሪ ተሳቢ የተያያዘበትን የደረቅ ጭነት ተሽከርካሪ ማሽከርከር ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "የደ2 ፈቃድ የሚያገለግለው ተሳቢ ለሌለው የደረቅ ጭነት ተሽከርካሪ ነው። ተሳቢ ያለው የደረቅ ጭነት ተሽከርካሪ ወይም ሎቤድ የሚነዳው በደ3 ፈቃድ ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-015
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F11"
+  text: { am: "ሎቤድ ወይም ተሳቢ ያለው የደረቅ ጭነት ተሽከርካሪ ለማሽከርከር የሚያስፈልገው የትኛው ምድብ ፈቃድ ነው?" }
+  options:
+    - { text: { am: "ደ3" }, correct: true }
+    - { text: { am: "ደ2" } }
+    - { text: { am: "ደ1" } }
+    - { text: { am: "ፈ2" } }
+  explanation: { am: "ማንኛውንም የደረቅ ጭነት ተሽከርካሪ ከተሳቢ ጋር ወይም ሎቤድ ለማሽከርከር የደ3 ምድብ ፈቃድ ያስፈልጋል። (📖 1.4.1)" }
+
+- code: q-1.4.1-016
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F12"
+  text: { am: "የፈሳሽ ጭነት ምድብ ፈ1 ፈቃድ የትኛውን ተሽከርካሪ ለማሽከርከር ይፈቅዳል?" }
+  options:
+    - { text: { am: "እስከ 18,000 ሊትር የመያዝ አቅም ያለው ተሳቢ የሌለው የፈሳሽ ጭነት ተሽከርካሪ" }, correct: true }
+    - { text: { am: "እስከ 28,000 ሊትር የመያዝ አቅም ያለው ተሳቢ የሌለው የፈሳሽ ጭነት ተሽከርካሪ" } }
+    - { text: { am: "እስከ 18,000 ሊትር የመያዝ አቅም ያለው ተሳቢ ያለው የፈሳሽ ጭነት ተሽከርካሪ" } }
+    - { text: { am: "የመያዝ አቅሙ ምንም ያህል የሆነ ማንኛውም የፈሳሽ ጭነት ተሽከርካሪ" } }
+  explanation: { am: "የፈ1 ምድብ ፈቃድ እስከ 18,000 ሊትር የመያዝ አቅም ያለውን፣ ተሳቢ የሌለውን የፈሳሽ ጭነት ተሽከርካሪ ያስነዳል። ማንኛውም የፈሳሽ ጭነት ተሽከርካሪ የፈ2 ምድብ ይፈልጋል። (📖 1.4.1)" }
+
+- code: q-1.4.1-017
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F12"
+  text: { am: "የፈ1 ምድብ ፈቃድ ያለው አሽከርካሪ የሚያሽከረክረው የፈሳሽ ጭነት ተሽከርካሪ ቢበዛ ስንት ሊትር የመያዝ አቅም ሊኖረው ይችላል?" }
+  options:
+    - { text: { am: "18,000 ሊትር" }, correct: true }
+    - { text: { am: "7,000 ሊትር" } }
+    - { text: { am: "12,000 ሊትር" } }
+    - { text: { am: "28,000 ሊትር" } }
+  explanation: { am: "የፈ1 ምድብ ፈቃድ ገደቡ እስከ 18,000 ሊትር የመያዝ አቅም ያለው፣ ተሳቢ የሌለው የፈሳሽ ጭነት ተሽከርካሪ ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-018
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F12 fact:1.4.1-F13"
+  text: { am: "25,000 ሊትር የመያዝ አቅም ያለው የፈሳሽ ጭነት ተሽከርካሪ ለማሽከርከር የሚያስፈልገው የትኛው ምድብ ፈቃድ ነው?" }
+  options:
+    - { text: { am: "ፈ2" }, correct: true }
+    - { text: { am: "ፈ1" } }
+    - { text: { am: "ደ2" } }
+    - { text: { am: "ደ3" } }
+  explanation: { am: "ፈ1 የሚያስነዳው እስከ 18,000 ሊትር የሚይዝ የፈሳሽ ጭነት ተሽከርካሪ ብቻ ነው። ከዚህ በላይ የሆነውን ጨምሮ ማንኛውንም የፈሳሽ ጭነት ተሽከርካሪ የሚያስነዳው ፈ2 ነው። (📖 1.4.1)" }
+
+- code: q-1.4.1-019
+  type: SINGLE_CHOICE
+  topic: licences.categories
+  sections: ["1.4.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.1-F09 fact:1.4.1-F10"
+  text: { am: "ጠቅላላ ክብደቱ 20,000 ኪሎ ግራም የሆነና ተሳቢ የሌለው የደረቅ ጭነት ተሽከርካሪ ለማሽከርከር ከሚከተሉት ፈቃዶች የሚፈቅደው የትኛው ነው?" }
+  options:
+    - { text: { am: "ደ2" }, correct: true }
+    - { text: { am: "ደ1" } }
+    - { text: { am: "ፈ1" } }
+    - { text: { am: "ታ2" } }
+  explanation: { am: "ደ1 የሚፈቅደው እስከ 7,000 ኪሎ ግራም ብቻ ነው። 20,000 ኪሎ ግራም የሆነና ተሳቢ የሌለው የደረቅ ጭነት ተሽከርካሪ በደ2 ፈቃድ (እስከ 28,000 ኪሎ ግራም) ይነዳል። (📖 1.4.1)" }

@@ -1,0 +1,422 @@
+# Questions whose primary book section is 1.1.3.2 (road lines and what they allow).
+# Written in our own words from facts/1.1.3.2.md. Upserted by code.
+
+- code: q-1.1.3.2-001
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F01"
+  text: { am: "በመንገድ ላይ የሚሰመሩ መስመሮች በምን መሠረት በሁለት ይመደባሉ?" }
+  options:
+    - { text: { am: "መንገዱን አቋርጠው በአግድመት የሚሰመሩና የመንገዱን አቅጣጫ ተከትለው የሚሰመሩ" }, correct: true }
+    - { text: { am: "በከተማ ውስጥና ከከተማ ውጭ የሚሰመሩ" } }
+    - { text: { am: "ለእግረኞችና ለእንስሳት የሚሰመሩ" } }
+    - { text: { am: "በቀን ብቻና በሌሊት ብቻ የሚታዩ" } }
+  explanation: { am: "መስመሮቹ መንገዱን አቋርጠው በአግድመት የሚሰመሩና የመንገዱን አቅጣጫ ተከትለው የሚሰመሩ ተብለው ይመደባሉ። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-002
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F02"
+  text: { am: "የዜብራ (የእግረኛ ማቋረጫ) መስመር የሚሰመረው ለምንድን ነው?" }
+  options:
+    - { text: { am: "እግረኞች መንገዱን በአጭር ርቀት እንዲሻገሩ" }, correct: true }
+    - { text: { am: "ተሽከርካሪዎች የሚያቆሙበትን ቦታ ለማሳየት" } }
+    - { text: { am: "ብስክሌተኞች የሚጓዙበትን ረድፍ ለመለየት" } }
+    - { text: { am: "የመንገዱን የፍጥነት ገደብ ለማሳወቅ" } }
+  explanation: { am: "የዜብራ መስመር እግረኞች መንገዱን በአጭር ርቀት እንዲሻገሩ ታስቦ የሚሰመር ነው። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-003
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F03"
+  text: { am: "አሽከርካሪው ወደ ዜብራ መስመር ሲቃረብ በመስመሩ ላይ እየተሻገረ ያለ እግረኛ አየ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ቅድሚያውን ለእግረኛው መስጠት" }, correct: true }
+    - { text: { am: "ጡሩምባ አሰምቶ በፍጥነት ማለፍ" } }
+    - { text: { am: "እግረኛው ከመድረሱ በፊት ፍጥነት ጨምሮ ማለፍ" } }
+    - { text: { am: "ከእግረኛው ጀርባ በኩል ዞሮ ማለፍ" } }
+  explanation: { am: "በዜብራ መስመር ላይ እየተሻገረ ያለ እግረኛ ካለ አሽከርካሪው ሁልጊዜም ቅድሚያውን ለእግረኛው መስጠት አለበት። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-004
+  type: TRUE_FALSE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.3.2-F03"
+  text: { am: "የትራፊክ ፍሰቱ ብዙ ከሆነ አሽከርካሪው በዜብራ መስመር ላይ እየተሻገረ ላለ እግረኛ ቅድሚያ መስጠት አይጠበቅበትም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በዜብራ መስመር ላይ እየተሻገረ ላለ እግረኛ አሽከርካሪው ሁልጊዜም ቅድሚያ መስጠት አለበት። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-005
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F04"
+  text: { am: "የረድፍ መስመሮች ዋና ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪዎች ረድፋቸውን ሳይለቁ እንዲጓዙ ማገዝ" }, correct: true }
+    - { text: { am: "እግረኞች የሚሻገሩበትን ቦታ ማሳየት" } }
+    - { text: { am: "ተሽከርካሪ የሚቆምበትን ቦታ መከለል" } }
+    - { text: { am: "የመንገዱን የፍጥነት ገደብ ማሳየት" } }
+  explanation: { am: "የረድፍ መስመሮች ተሽከርካሪዎች ረድፋቸውን ሳይለቁ እንዲጓዙ ያግዛሉ። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-006
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F04"
+  text: { am: "የረድፍ መስመሮች ባለ አንድ አቅጣጫ መንገድን በረድፍ በመክፈል ምን ያስችላሉ?" }
+  options:
+    - { text: { am: "ከአንድ በላይ ተሽከርካሪ ጎን ለጎን እንዲተላለፍ" }, correct: true }
+    - { text: { am: "ተሽከርካሪዎች ዞረው እንዲመለሱ" } }
+    - { text: { am: "እግረኞች በረድፎቹ መሀል እንዲጓዙ" } }
+    - { text: { am: "ተሽከርካሪዎች በመንገዱ መሀል እንዲያቆሙ" } }
+  explanation: { am: "ባለ አንድ አቅጣጫ መንገድ በረድፍ ሲከፈል ከአንድ በላይ ተሽከርካሪ ጎን ለጎን መተላለፍ ይችላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-007
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F05"
+  text: { am: "በተቆራረጠ መስመር በተከፈለ ባለ ሁለት አቅጣጫ መንገድ ላይ ከፊት ያለውን ተሽከርካሪ መቅደም የፈለገ አሽከርካሪ ምን ማድረግ ይችላል?" }
+  options:
+    - { text: { am: "የመንገዱንና የትራፊኩን ሁኔታ አይቶ በጥንቃቄ መስመሩን አልፎ መቅደም" }, correct: true }
+    - { text: { am: "መስመሩን አቋርጦ መቅደም በምንም ሁኔታ አይችልም" } }
+    - { text: { am: "የመንገዱን የቀኝ ዳርቻ ተጠቅሞ ብቻ መቅደም" } }
+    - { text: { am: "ተቃራኒ ትራፊክ ቢኖርም ፍጥነት ጨምሮ መቅደም" } }
+  explanation: { am: "የተቆራረጠ መስመር የመንገዱና የትራፊኩ ሁኔታ ሲፈቅድ በጥንቃቄ አልፎ ለመቅደም፣ ለመታጠፍና ዞሮ ለመመለስ ያስችላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-008
+  type: TRUE_FALSE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.3.2-F05"
+  text: { am: "በተቆራረጠ የመሀል መስመር በተከፈለ ባለ ሁለት አቅጣጫ መንገድ ላይ ዞሮ መመለስ የፈለገ አሽከርካሪ ሁኔታውን አይቶ በጥንቃቄ መስመሩን ማለፍ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የተቆራረጠውን መስመር የመንገዱንና የትራፊኩን ሁኔታ አይቶ በጥንቃቄ ማለፍ ይቻላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-009
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F06"
+  text: { am: "የተቆራረጠ የመሀል መስመር በአብዛኛው የሚሰመረው በምን ዓይነት መንገዶች ላይ ነው?" }
+  options:
+    - { text: { am: "የትራፊክ መጨናነቅ በማይበዛባቸውና ዕይታ በማይጋረድባቸው መንገዶች" }, correct: true }
+    - { text: { am: "ዕይታ በሚጋረድባቸው ኩርባዎች ላይ" } }
+    - { text: { am: "ወደ መገናኛ በሚቃረቡ የመንገድ ክፍሎች ላይ" } }
+    - { text: { am: "በድልድዮችና በገደላማ ቦታዎች ላይ" } }
+  explanation: { am: "የተቆራረጠ መስመር በአብዛኛው መጨናነቅ በማይበዛባቸውና ዕይታ በማይጋረድባቸው መንገዶች ላይ ይሰመራል። ወደ መገናኛ ሲቃረብ ግን መስመሩ ድፍን ይሆናል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-010
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F07"
+  text: { am: "በድፍን (ባልተቆራረጠ) የመሀል መስመር በተከፈለ መንገድ ላይ የትኛው እንቅስቃሴ ክልክል ነው?" }
+  options:
+    - { text: { am: "መስመሩን አቋርጦ መቅደም" }, correct: true }
+    - { text: { am: "በራሱ ረድፍ ውስጥ ቀጥ ብሎ መጓዝ" } }
+    - { text: { am: "መስመሩን ሳይረግጡ በራስ ነጠላ መንገድ ውስጥ በግራ ረድፍ መቅደም" } }
+    - { text: { am: "በራሱ ረድፍ ውስጥ ፍጥነት መቀነስ" } }
+  explanation: { am: "ድፍኑን መስመር አቋርጦ መቅደም፣ ዞሮ መመለስ ወይም መታጠፍ ለማንኛውም አሽከርካሪ ክልክል ነው። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-011
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F07"
+  text: { am: "በድፍን የመሀል መስመር በተከፈለ መንገድ ላይ መስመሩን አቋርጦ ዞሮ መመለስ ወይም መታጠፍ የሚፈቀደው ለማን ነው?" }
+  options:
+    - { text: { am: "ለማንኛውም አሽከርካሪ አይፈቀድም" }, correct: true }
+    - { text: { am: "ለሕዝብ ማመላለሻ ተሽከርካሪዎች ብቻ" } }
+    - { text: { am: "ትራፊኩ ቀላል ሲሆን ለሁሉም አሽከርካሪዎች" } }
+    - { text: { am: "ለሞተር ብስክሌቶች ብቻ" } }
+  explanation: { am: "ድፍኑን መስመር አቋርጦ ዞሮ መመለስ ወይም መታጠፍ ለማንኛውም አሽከርካሪ አይፈቀድም። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-012
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F08"
+  text: { am: "መንገዱ በድፍን የመሀል መስመር ተከፍሎ በእርስዎ በኩል ሁለት ረድፍ አለ። ከፊትዎ ቀስ ብሎ የሚሄድ ተሽከርካሪን መቅደም የሚችሉት እንዴት ነው?" }
+  options:
+    - { text: { am: "መስመሩን ሳይረግጡ በራስዎ ነጠላ መንገድ ውስጥ የግራ ረድፉን ተጠቅመው" }, correct: true }
+    - { text: { am: "ድፍኑን መስመር አቋርጠው በተቃራኒው ረድፍ በኩል" } }
+    - { text: { am: "የመንገዱን የቀኝ ዳርቻ ተጠቅመው" } }
+    - { text: { am: "ድፍኑን መስመር እየረገጡ በጥንቃቄ" } }
+  explanation: { am: "መንገዱና ትራፊኩ ከፈቀዱ ድፍኑን መስመር ሳይረግጡ በራስ ነጠላ መንገድ ውስጥ የግራ ረድፉን ተጠቅሞ መቅደም ይቻላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-013
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F09"
+  text: { am: "መንገዱ በተቆራረጠና በድፍን ጥንድ መስመር ተከፍሏል። ሁለቱንም መስመሮች አልፎ መቅደም፣ ዞሮ መመለስና መታጠፍ የሚችለው የትኛው አሽከርካሪ ነው?" }
+  options:
+    - { text: { am: "የተቆራረጠው መስመር በኩል ያለው አሽከርካሪ" }, correct: true }
+    - { text: { am: "ድፍኑ መስመር በኩል ያለው አሽከርካሪ" } }
+    - { text: { am: "በሁለቱም በኩል ያሉ አሽከርካሪዎች" } }
+    - { text: { am: "ከሁለቱም በኩል ማንም አሽከርካሪ አይችልም" } }
+  explanation: { am: "በጥንድ መስመር የሚፈቀደው እንቅስቃሴ በየትኛው መስመር በኩል እንዳሉ ይወሰናል። የተቆራረጠው መስመር በኩል ያለው አሽከርካሪ ሁለቱንም መስመሮች አልፎ መቅደም፣ ዞሮ መመለስና መታጠፍ ይችላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-014
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F10"
+  text: { am: "በተቆራረጠና በድፍን ጥንድ መስመር በተከፈለ መንገድ ላይ ድፍኑ መስመር በኩል ያለ አሽከርካሪ ምን ማድረግ ይችላል?" }
+  options:
+    - { text: { am: "መስመሮቹን ሳይረግጥ በራሱ ነጠላ መንገድ ውስጥ የግራ ረድፉን ይዞ መቅደም" }, correct: true }
+    - { text: { am: "ሁለቱንም መስመሮች አቋርጦ ዞሮ መመለስ" } }
+    - { text: { am: "መስመሮቹን አቋርጦ ወደ ግራ መታጠፍ" } }
+    - { text: { am: "ተቃራኒው ረድፍ ባዶ ሲሆን መስመሮቹን አልፎ መቅደም" } }
+  explanation: { am: "ድፍኑ መስመር በኩል ያለ አሽከርካሪ መስመሮቹን አቋርጦ ምንም ማድረግ አይፈቀድለትም። መንገዱና ትራፊኩ ከፈቀዱ ግን በራሱ ነጠላ መንገድ ውስጥ መቅደም ይችላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-015
+  type: TRUE_FALSE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.3.2-F10"
+  text: { am: "በተቆራረጠና በድፍን ጥንድ መስመር በተከፈለ መንገድ ላይ ድፍኑ መስመር በኩል ያለ አሽከርካሪ መስመሮቹን አቋርጦ ወደ ግራ መታጠፍ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ድፍኑ መስመር በኩል ያለ አሽከርካሪ መስመሮቹን አቋርጦ መቅደም፣ ዞሮ መመለስም ሆነ መታጠፍ አይፈቀድለትም። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-016
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F11"
+  text: { am: "በመስመር በተሠራ የትራፊክ ደሴት በተከፈለ መንገድ ላይ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ደሴቱን ረግጦ መቅደም፣ ዞሮ መመለስ ወይም መታጠፍ ለማንም አይፈቀድም" }, correct: true }
+    - { text: { am: "ትራፊክ ከሌለ ደሴቱን ረግጦ መታጠፍ ይቻላል" } }
+    - { text: { am: "ደሴቱን ረግጦ መቅደም የሚቻለው በቀን ብቻ ነው" } }
+    - { text: { am: "ደሴቱን ረግጦ ዞሮ መመለስ የሚቻለው ለአጭር ርቀት ነው" } }
+  explanation: { am: "በመስመር የተሠራውን የትራፊክ ደሴት ረግጦ መቅደም፣ ዞሮ መመለስ ወይም መታጠፍ ለማንኛውም አሽከርካሪ አይፈቀድም። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-017
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F12"
+  text: { am: "በመስመር በተሠራ የትራፊክ ደሴት በተከፈለ መንገድ ላይ ዞሮ መመለስ የፈለገ አሽከርካሪ የት መዞር አለበት?" }
+  options:
+    - { text: { am: "ደሴቱ ተቋርጦ ለመታጠፊያና ለመዞሪያ በተተወው ክፍተት ላይ" }, correct: true }
+    - { text: { am: "ደሴቱ ጠባብ በሆነበት ቦታ ደሴቱን ረግጦ" } }
+    - { text: { am: "ከደሴቱ መጀመሪያ በፊት በእግረኛ ማቋረጫው ላይ" } }
+    - { text: { am: "ደሴቱ ላይ ለአጭር ጊዜ ቆሞ" } }
+  explanation: { am: "ዞሮ መመለስ ወይም መታጠፍ የሚቻለው ደሴቱ ተቋርጦ ለዚህ በተተወው ክፍተት ላይ ብቻ ነው። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-018
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F12"
+  text: { am: "በትራፊክ ደሴቱ ክፍተት ላይ ዞሮ ሲመለስ አሽከርካሪው እንዴት መዞር አለበት?" }
+  options:
+    - { text: { am: "የመንገዱንና የትራፊኩን ሁኔታ አይቶ ወደ ቀኝ አስፍቶ በመውሰድ በጥንቃቄ" }, correct: true }
+    - { text: { am: "ወደ ግራ ጠበብ አድርጎ በፍጥነት" } }
+    - { text: { am: "ደሴቱን በከፊል ረግጦ በአጭሩ" } }
+    - { text: { am: "ጡሩምባ እያሰማ ፍጥነቱን ሳይቀንስ" } }
+  explanation: { am: "በክፍተቱ ላይ የሚዞር አሽከርካሪ የመንገዱንና የትራፊኩን ሁኔታ አይቶ ወደ ቀኝ አስፍቶ በጥንቃቄ ይዞራል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-019
+  type: TRUE_FALSE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.3.2-F13"
+  text: { am: "በመስመር በተሠራ የትራፊክ ደሴት በተከፈለ መንገድ ላይ ደሴቱን ሳይረግጡ በራስዎ ነጠላ መንገድ ውስጥ የግራ ረድፉን ይዘው መቅደም ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ደሴቱን ሳይረግጡ በራስ ነጠላ መንገድ ውስጥ የግራ ረድፉን ተጠቅሞ መቅደም ይቻላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-020
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F14"
+  text: { am: "ወደ መገናኛ ወይም አደባባይ ሲቃረቡ የረድፍ መስመሩ ምን ዓይነት ለውጥ ያሳያል?" }
+  options:
+    - { text: { am: "ከተቆራረጠ ወደ ድፍን ይቀየራል፤ በየረድፉም የአቅጣጫ ቀስቶች ይቀባሉ" }, correct: true }
+    - { text: { am: "ከድፍን ወደ ተቆራረጠ ይቀየራል" } }
+    - { text: { am: "መስመሩ ሙሉ በሙሉ ይጠፋል" } }
+    - { text: { am: "ወደ ዜብራ መስመር ይቀየራል" } }
+  explanation: { am: "ወደ መገናኛ ወይም አደባባይ ሲቃረብ የረድፍ መስመሩ ከተቆራረጠ ወደ ድፍን ይቀየራል፤ በየረድፉም የአቅጣጫ ቀስቶች ይቀባሉ። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-021
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F15"
+  text: { am: "ወደ መገናኛ የሚቃረብ አሽከርካሪ ለሚሄድበት አቅጣጫ የሚሆነውን ረድፍ መምረጥ ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "የተቆራረጠው መስመር አልቆ ድፍኑ ክፍል ከመጀመሩ በፊት" }, correct: true }
+    - { text: { am: "ድፍኑ መስመር ውስጥ ከገባ በኋላ" } }
+    - { text: { am: "የመገናኛው መሀል ከደረሰ በኋላ" } }
+    - { text: { am: "የትራፊክ መብራቱ አረንጓዴ ሲሆን" } }
+  explanation: { am: "ረድፍ መምረጥ የሚገባው ድፍኑ የመስመር ክፍል ከመጀመሩ በፊት ነው፤ ድፍኑ ውስጥ ከገቡ በኋላ ረድፍ መቀየር አይፈቀድም። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-022
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F15"
+  text: { am: "በመገናኛ መዳረሻ ላይ አሽከርካሪው የሚሄድበትን ረድፍ የሚመርጠው በምን መሠረት ነው?" }
+  options:
+    - { text: { am: "በየረድፉ በተቀቡት የአቅጣጫ ቀስቶች" }, correct: true }
+    - { text: { am: "ከፊት ባለው ተሽከርካሪ እንቅስቃሴ" } }
+    - { text: { am: "ባዶ በሆነው ረድፍ" } }
+    - { text: { am: "የእግረኛ ማቋረጫው ባለበት ቦታ" } }
+  explanation: { am: "በመገናኛ መዳረሻ ላይ አሽከርካሪው በየረድፉ በተቀቡት ቀስቶች መሠረት የሚሄድበትን አቅጣጫ መርጦ ረድፉን ይይዛል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-023
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F16"
+  text: { am: "ወደ መገናኛ ሲቃረቡ ድፍኑ የረድፍ መስመር ውስጥ ከገቡ በኋላ ምን ማድረግ አይፈቀድም?" }
+  options:
+    - { text: { am: "ረድፍ መቀየርና መቅደም" }, correct: true }
+    - { text: { am: "በያዙት ረድፍ ውስጥ ፍጥነት መቀነስ" } }
+    - { text: { am: "በቀስቱ መሠረት በያዙት ረድፍ መቀጠል" } }
+    - { text: { am: "ከፊት ካለው ተሽከርካሪ ተገቢ ርቀት መጠበቅ" } }
+  explanation: { am: "ድፍኑ መስመር ውስጥ ከገቡ በኋላ አቅጣጫ መቀየርም ሆነ መቅደም አይፈቀድም። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-024
+  type: TRUE_FALSE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 3
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.3.2-F16"
+  text: { am: "ወደ መገናኛ ሲቃረቡ ድፍኑ የረድፍ መስመር ውስጥ ከገቡ በኋላ የተሳሳተ ረድፍ እንደያዙ ቢገነዘቡ መስመሩን አቋርጠው ረድፍ መቀየር ይችላሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ድፍኑ መስመር ውስጥ ከገቡ በኋላ ረድፍ መቀየርና መቅደም አይፈቀድም፤ ስለዚህ ረድፉን ቀድሞ መምረጥ ያስፈልጋል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-025
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F19 fact:1.1.3.2-F21"
+  text: { am: "በባለ አንድ አቅጣጫ መንገድ ላይ የተከለከለው እንቅስቃሴ የትኛው ነው?" }
+  options:
+    - { text: { am: "ዞሮ መመለስ" }, correct: true }
+    - { text: { am: "ፍጥነት ለመጨመር ረድፍ መቀየር" } }
+    - { text: { am: "ለመታጠፍ ረድፍ መቀየር" } }
+    - { text: { am: "ፍጥነት ለመቀነስ ወደ ሌላ ረድፍ መግባት" } }
+  explanation: { am: "በባለ አንድ አቅጣጫ መንገድ ላይ ሁሉም ረድፎች ወደ አንድ አቅጣጫ ስለሚያመሩ ዞሮ መመለስ ክልክል ነው። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-026
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.2-F20"
+  text: { am: "በባለ አንድ አቅጣጫ መንገድ ላይ አሽከርካሪው የተቆራረጠውን የረድፍ መስመር አልፎ ረድፍ መቀየር የሚችለው ለምን ዓላማ ነው?" }
+  options:
+    - { text: { am: "ፍጥነት ለመጨመር፣ ለመቀነስ ወይም ለመታጠፍ" }, correct: true }
+    - { text: { am: "ዞሮ ለመመለስ ብቻ" } }
+    - { text: { am: "በመንገዱ መሀል ለማቆም ብቻ" } }
+    - { text: { am: "ረድፍ መቀየር በምንም ሁኔታ አይፈቀድም" } }
+  explanation: { am: "በባለ አንድ አቅጣጫ መንገድ ላይ ፍጥነት ለመጨመር፣ ለመቀነስ ወይም ለመታጠፍ የተቆራረጠውን መስመር አልፎ ረድፍ መቀየር ይቻላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-027
+  type: TRUE_FALSE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.3.2-F21"
+  text: { am: "በባለ አንድ አቅጣጫ መንገድ ላይ ሌላ ተሽከርካሪ ከሌለ ዞሮ መመለስ ይፈቀዳል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መንገዱ አንድ አቅጣጫ ብቻ ስለሆነ ዞሮ መመለስ በማንኛውም ጊዜ ክልክል ነው። (📖 1.1.3.2)" }

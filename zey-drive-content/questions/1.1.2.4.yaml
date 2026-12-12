@@ -1,0 +1,271 @@
+# Questions whose primary book section is 1.1.2.4 (informational signs, Tables 1.5 and 1.6).
+# Written in our own words from the facts in facts/1.1.2.4.md. Upserted by code.
+
+- code: q-1.1.2.4-001
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F01"
+  text: { am: "መረጃ ሰጪ የመንገድ ዳር ምልክቶች ቅርጽ ምንድን ነው?" }
+  options:
+    - { text: { am: "አራት ማዕዘን" }, correct: true }
+    - { text: { am: "ክብ" } }
+    - { text: { am: "ሦስት ማዕዘን" } }
+    - { text: { am: "ስምንት ጎን" } }
+  explanation: { am: "መረጃ ሰጪ የመንገድ ዳር ምልክቶች አራት ማዕዘን ቅርጽ አላቸው። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-002
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F02"
+  text: { am: "መረጃ ሰጪ ምልክቶች በምን በምን ይከፈላሉ?" }
+  options:
+    - { text: { am: "አገልግሎት አመልካች እና አቅጣጫ አመልካች" }, correct: true }
+    - { text: { am: "የሚከለክሉ እና የሚያስገድዱ" } }
+    - { text: { am: "የሚያስጠነቅቁ እና ቅድሚያ የሚያሰጡ" } }
+    - { text: { am: "የከተማ ውስጥ እና የከተማ ውጭ" } }
+  explanation: { am: "መረጃ ሰጪ ምልክቶች አገልግሎት አመልካች እና አቅጣጫ አመልካች በሚል በሁለት ይከፈላሉ። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-003
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/1.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F03"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ነዳጅ የሚቀዳበት ቦታ" }, correct: true }
+    - { text: { am: "ለተበላሹ ተሽከርካሪዎች የጥገና አገልግሎት የሚሰጥበት ቦታ" } }
+    - { text: { am: "ስልክ (ቴሌፎን)" } }
+    - { text: { am: "ምግብ ቤቶች የሚገኙበት አካባቢ" } }
+  explanation: { am: "የነዳጅ መቅጃ ማሽን ስዕል በአቅራቢያው ነዳጅ የሚቀዳበት ቦታ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-004
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/2.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F04"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የእግር ጉዞ የሚጀመርበት ቦታ" }, correct: true }
+    - { text: { am: "እግረኞች መሄድ ክልክል ነው" } }
+    - { text: { am: "ሆቴል ወይም ሞቴል" } }
+    - { text: { am: "ስልክ (ቴሌፎን)" } }
+  explanation: { am: "በአራት ማዕዘን መረጃ ሰጪ ምልክት ላይ የሚታዩት የሚራመዱ ሰዎች የእግር ጉዞ የሚጀመርበትን ቦታ ያሳያሉ፤ ክልከላ አይደለም። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-005
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/3.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F05"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ሆቴል ወይም ሞቴል" }, correct: true }
+    - { text: { am: "ምግብ ቤቶች የሚገኙበት አካባቢ" } }
+    - { text: { am: "ነዳጅ የሚቀዳበት ቦታ" } }
+    - { text: { am: "ስልክ (ቴሌፎን)" } }
+  explanation: { am: "የአልጋ ስዕል ያለበት ምልክት በአቅራቢያው ሆቴል ወይም ሞቴል መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-006
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/4.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F06"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የጎብኚዎች ማረፊያ መንደር" }, correct: true }
+    - { text: { am: "ነዳጅ የሚቀዳበት ቦታ" } }
+    - { text: { am: "ስልክ (ቴሌፎን)" } }
+    - { text: { am: "ለተበላሹ ተሽከርካሪዎች የጥገና አገልግሎት የሚሰጥበት ቦታ" } }
+  explanation: { am: "መጽሐፉ ይህን ምልክት የጎብኚዎች ማረፊያ መንደር የሚገኝበትን ቦታ የሚያሳይ አገልግሎት አመልካች ምልክት አድርጎ ያቀርበዋል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-007
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/5.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F07"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ምግብ ቤቶች የሚገኙበት አካባቢ" }, correct: true }
+    - { text: { am: "ነዳጅ የሚቀዳበት ቦታ" } }
+    - { text: { am: "ስልክ (ቴሌፎን)" } }
+    - { text: { am: "የእግር ጉዞ የሚጀመርበት ቦታ" } }
+  explanation: { am: "ማንኪያና ሹካ ያለበት ምልክት ምግብ ቤቶች የሚገኙበትን አካባቢ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-008
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/6.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F08"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "መዝናኛ ወይም ቡና ቤት" }, correct: true }
+    - { text: { am: "ስልክ (ቴሌፎን)" } }
+    - { text: { am: "ሆቴል ወይም ሞቴል" } }
+    - { text: { am: "ለተበላሹ ተሽከርካሪዎች የጥገና አገልግሎት የሚሰጥበት ቦታ" } }
+  explanation: { am: "የሻይ ወይም የቡና ስኒ ስዕል መዝናኛ ወይም ቡና ቤት መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-009
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.4/7.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F09"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ተጎታች ቤቶችና የማረፊያ ድንኳኖች የሚገኙበት አካባቢ" }, correct: true }
+    - { text: { am: "ለተበላሹ ተሽከርካሪዎች የጥገና አገልግሎት የሚሰጥበት ቦታ" } }
+    - { text: { am: "ምግብ ቤቶች የሚገኙበት አካባቢ" } }
+    - { text: { am: "የእግር ጉዞ የሚጀመርበት ቦታ" } }
+  explanation: { am: "ይህ ምልክት ተጎታች ቤቶች (ሰረገላዎች) እና የማረፊያ ድንኳኖች የሚገኙበትን አካባቢ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-010
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/8.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F10"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ስልክ (ቴሌፎን)" }, correct: true }
+    - { text: { am: "ለተበላሹ ተሽከርካሪዎች የጥገና አገልግሎት የሚሰጥበት ቦታ" } }
+    - { text: { am: "መዝናኛ ወይም ቡና ቤት" } }
+    - { text: { am: "ነዳጅ የሚቀዳበት ቦታ" } }
+  explanation: { am: "የስልክ መነጋገሪያ ስዕል በአቅራቢያው ስልክ (ቴሌፎን) መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-011
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/9.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F11"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ለተበላሹ ተሽከርካሪዎች የጥገና አገልግሎት የሚሰጥበት ቦታ" }, correct: true }
+    - { text: { am: "ተጎታች ቤቶችና የማረፊያ ድንኳኖች የሚገኙበት አካባቢ" } }
+    - { text: { am: "ነዳጅ የሚቀዳበት ቦታ" } }
+    - { text: { am: "ምግብ ቤቶች የሚገኙበት አካባቢ" } }
+  explanation: { am: "የመፍቻ (ቁልፍ) ስዕል ለተበላሹ ተሽከርካሪዎች የጥገና አገልግሎት የሚሰጥበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-012
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F12"
+  text: { am: "የአቅጣጫ አመልካች ምልክቶች ዋና ዓላማ ምንድን ነው?" }
+  options:
+    - { text: { am: "መንገዶቹ ወዴት እንደሚዘልቁና እንደሚቀጥሉ ማሳየት" }, correct: true }
+    - { text: { am: "በመንገዱ ላይ የተፈቀደውን ከፍተኛ ፍጥነት ማሳየት" } }
+    - { text: { am: "በአቅራቢያ ያሉ እንደ ነዳጅና ሆቴል ያሉ አገልግሎቶችን ማሳየት" } }
+    - { text: { am: "ወደፊት ስላለ አደገኛ ሁኔታ ማስጠንቀቅ" } }
+  explanation: { am: "አቅጣጫ አመልካች ምልክቶች መንገዶቹ ወዴት እንደሚዘልቁና ወደፊትም የሚቀጥሉ መሆን አለመሆናቸውን ይገልጻሉ፤ አገልግሎቶችን የሚያሳዩት አገልግሎት አመልካች ምልክቶች ናቸው። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-013
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.4/10.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F13"
+  text: { am: "ይህ ምልክት ከየትኛው ዓይነት ምልክት ይመደባል?" }
+  options:
+    - { text: { am: "አቅጣጫ አመልካች ምልክት" }, correct: true }
+    - { text: { am: "አገልግሎት አመልካች ምልክት" } }
+    - { text: { am: "የሚያስገድድ ምልክት" } }
+    - { text: { am: "የሚያስጠነቅቅ ምልክት" } }
+  explanation: { am: "ምልክቱ ከአደባባዩ የሚወጡት መንገዶች ወዴት እንደሚወስዱ ያሳያል፤ ስለዚህ አቅጣጫ አመልካች ምልክት ነው። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-014
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.4/10.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F13"
+  text: { am: "በዚህ ምልክት መሰረት ከአደባባዩ ከሚወጡት መውጫዎች ውስጥ ያልተጠቀሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጅማ" }, correct: true }
+    - { text: { am: "መገናኛ" } }
+    - { text: { am: "ቦሌ ኤርፖርት" } }
+    - { text: { am: "ደምበል" } }
+  explanation: { am: "ምልክቱ ከአደባባዩ ወደ መገናኛ፣ ቦሌ ኤርፖርት፣ ቦሌ ሚካኤል እና ደምበል የሚወስዱትን መውጫዎች ያሳያል፤ ጅማ በዚህ ምልክት ላይ የለም። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-015
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/11.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F14"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ወደ ደብረ ዘይት እና ወደ ጅማ የሚወስዱትን አቅጣጫዎች" }, correct: true }
+    - { text: { am: "ደብረ ዘይትና ጅማ ያሉበትን ርቀት በኪሎ ሜትር" } }
+    - { text: { am: "ወደ ደብረ ዘይትና ጅማ የሚወስደው መንገድ መዘጋቱን" } }
+    - { text: { am: "በደብረ ዘይትና በጅማ ያሉ ሆቴሎችን" } }
+  explanation: { am: "ይህ አቅጣጫ አመልካች ምልክት ወደ ደብረ ዘይት እና ወደ ጅማ የሚወስዱትን አቅጣጫዎች ያመለክታል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-016
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.4/3.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F02"
+  text: { am: "ይህ ምልክት ከየትኛው ዓይነት ምልክት ይመደባል?" }
+  options:
+    - { text: { am: "አገልግሎት አመልካች ምልክት" }, correct: true }
+    - { text: { am: "አቅጣጫ አመልካች ምልክት" } }
+    - { text: { am: "የሚከለክል ምልክት" } }
+    - { text: { am: "ቅድሚያ የሚያሰጥ ምልክት" } }
+  explanation: { am: "አልጋ የሚታይበት ይህ አራት ማዕዘን ምልክት በአቅራቢያ ያለ አገልግሎትን (ሆቴል ወይም ሞቴል) ያሳያል፤ ስለዚህ አገልግሎት አመልካች ምልክት ነው። (📖 1.1.2.4)" }

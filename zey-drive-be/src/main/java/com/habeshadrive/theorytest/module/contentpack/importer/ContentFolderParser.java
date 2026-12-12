@@ -253,7 +253,7 @@ public class ContentFolderParser {
         String body = bodyStart < 0 ? "" : text.substring(bodyStart + 1).strip();
         Object y;
         try {
-            y = new Yaml(new SafeConstructor(new LoaderOptions())).load(fm);
+            y = loadYaml(fm);
         } catch (Exception e) {
             error(rel(f), null, "front matter YAML: " + firstLine(e.getMessage()));
             return null;
@@ -326,10 +326,73 @@ public class ContentFolderParser {
         }
     }
 
+    // ------------------------------------------------------------------ YAML loading
+
+    private static final char SUPP_OPEN = '\uE000';
+    private static final char SUPP_CLOSE = '\uE001';
+    private static final Pattern SUPP_TOKEN = Pattern.compile(SUPP_OPEN + "([0-9a-f]{5,6})" + SUPP_CLOSE);
+
+    /**
+     * Parses YAML text. SnakeYAML's stream reader can fail with
+     * "Range [1024, 1024 + 1) out of bounds" when a character outside the Basic
+     * Multilingual Plane (an emoji such as 📖, stored as a surrogate pair) falls
+     * across its 1024-character read buffer. To make that impossible, every such
+     * character is swapped for a private-use token before parsing and swapped
+     * back in every string of the result.
+     */
+    static Object loadYaml(String text) {
+        Object y = new Yaml(new SafeConstructor(new LoaderOptions())).load(protectSupplementary(text));
+        return restoreSupplementary(y);
+    }
+
+    static String protectSupplementary(String s) {
+        StringBuilder out = null;
+        for (int i = 0; i < s.length(); ) {
+            int cp = s.codePointAt(i);
+            int len = Character.charCount(cp);
+            if (Character.isSupplementaryCodePoint(cp)) {
+                if (out == null) {
+                    out = new StringBuilder(s.length() + 16).append(s, 0, i);
+                }
+                out.append(SUPP_OPEN).append(String.format("%05x", cp)).append(SUPP_CLOSE);
+            } else if (out != null) {
+                out.append(s, i, i + len);
+            }
+            i += len;
+        }
+        return out == null ? s : out.toString();
+    }
+
+    static Object restoreSupplementary(Object y) {
+        if (y instanceof String s) {
+            if (s.indexOf(SUPP_OPEN) < 0) {
+                return s;
+            }
+            Matcher m = SUPP_TOKEN.matcher(s);
+            StringBuilder sb = new StringBuilder();
+            while (m.find()) {
+                m.appendReplacement(sb, Matcher.quoteReplacement(new String(Character.toChars(Integer.parseInt(m.group(1), 16)))));
+            }
+            m.appendTail(sb);
+            return sb.toString();
+        }
+        if (y instanceof Map<?, ?> map) {
+            Map<Object, Object> out = new LinkedHashMap<>();
+            map.forEach((k, v) -> out.put(restoreSupplementary(k), restoreSupplementary(v)));
+            return out;
+        }
+        if (y instanceof List<?> list) {
+            List<Object> out = new ArrayList<>(list.size());
+            list.forEach(v -> out.add(restoreSupplementary(v)));
+            return out;
+        }
+        return y;
+    }
+
     private Object yaml(Path f) {
         try {
             String s = Files.readString(f, StandardCharsets.UTF_8);
-            return new Yaml(new SafeConstructor(new LoaderOptions())).load(s);
+            return loadYaml(s);
         } catch (Exception e) {
             error(rel(f), null, "YAML: " + firstLine(e.getMessage()));
             return null;

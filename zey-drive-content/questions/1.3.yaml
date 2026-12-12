@@ -1,0 +1,32 @@
+# Questions whose primary book section is 1.3 (road-use rules: intro).
+# Written in our own words against facts/1.3.md. Upserted by code.
+
+- code: q-1.3-001
+  type: SINGLE_CHOICE
+  topic: road-use
+  sections: ["1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3-F01"
+  text: { am: "የመንገድ አጠቃቀም ህጎች ከአሽከርካሪዎች በተጨማሪ የትኞቹን የመንገድ ተጠቃሚዎች ይመለከታሉ?" }
+  options:
+    - { text: { am: "እግረኞችን፣ እንስሳትን የሚነዱ ሰዎችንና ተሽከርካሪያቸውን የሚጠግኑ ሰዎችን" }, correct: true }
+    - { text: { am: "የትራፊክ ፖሊሶችንና የመንገድ ሠራተኞችን ብቻ" } }
+    - { text: { am: "የተሽከርካሪ ባለቤቶችንና ተሳፋሪዎችን ብቻ" } }
+    - { text: { am: "የመንገድ ዳር ነጋዴዎችን ብቻ" } }
+  explanation: { am: "መንገድ የአሽከርካሪዎች ብቻ አይደለም፤ እግረኞች፣ እንስሳትን የሚነዱ ሰዎችና ተሽከርካሪያቸውን የሚጠግኑ ሰዎችም መንገዱን እንዴት መጠቀም እንዳለባቸው ህግ ተቀምጦላቸዋል። (📖 1.3)" }
+
+- code: q-1.3-002
+  type: TRUE_FALSE
+  topic: road-use
+  sections: ["1.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.3-F01"
+  text: { am: "መንገድ የአሽከርካሪዎች ብቻ ስለሆነ እግረኞችና እንስሳትን የሚነዱ ሰዎች የሚከተሉት የመንገድ አጠቃቀም ህግ የለም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እግረኞች፣ እንስሳትን የሚነዱ ሰዎችና ተሽከርካሪያቸውን በመንገድ ላይ የሚጠግኑ ሰዎችም የሚከተሏቸው የመንገድ አጠቃቀም ህጎች አሉ። (📖 1.3)" }

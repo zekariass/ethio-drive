@@ -1,0 +1,986 @@
+# Questions whose primary book section is 1.1.2 (regulatory signs, Table 1.2).
+# Written in our own words from the facts in facts/1.1.2.md. Upserted by code.
+
+- code: q-1.1.2-001
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2-F01"
+  text: { am: "የሚቆጣጠሩ የመንገድ ዳር ምልክቶች በሦስት ንዑሳን ክፍሎች ይመደባሉ። ከሚከተሉት ውስጥ ከሦስቱ ክፍሎች አንዱ ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "መረጃ ሰጪ ምልክቶች" }, correct: true }
+    - { text: { am: "የሚከለክሉ ምልክቶች" } }
+    - { text: { am: "ቅድሚያ የሚያሰጡ ምልክቶች" } }
+    - { text: { am: "የሚያስገድዱ ምልክቶች" } }
+  explanation: { am: "የሚቆጣጠሩ ምልክቶች የሚከለክሉ፣ ቅድሚያ የሚያሰጡ እና የሚያስገድዱ ተብለው በሦስት ይከፈላሉ። መረጃ ሰጪ ምልክቶች ከእነዚህ ሦስት ክፍሎች ውስጥ አይቆጠሩም። (📖 1.1.2)" }
+
+- code: q-1.1.2-002
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2-F02"
+  text: { am: "የሚከለክሉ የመንገድ ዳር ምልክቶች ቅርጽና ቀለም የትኛው ነው?" }
+  options:
+    - { text: { am: "ክብ ቅርጽ፣ በቀይ የተከበበ ዙሪያ እና ነጭ መደብ" }, correct: true }
+    - { text: { am: "ክብ ቅርጽ፣ ሰማያዊ መደብ እና ነጭ ስዕል" } }
+    - { text: { am: "ሦስት ማዕዘን ቅርጽ፣ በቀይ የተከበበ ዙሪያ እና ነጭ መደብ" } }
+    - { text: { am: "አራት ማዕዘን ቅርጽ እና ሰማያዊ መደብ" } }
+  explanation: { am: "የሚከለክሉ ምልክቶች ክብ ናቸው፤ ዙሪያቸው በቀይ ቀለም የተከበበ ሲሆን መደባቸው ነጭ ነው። ሰማያዊ መደብ የሚያስገድዱ ምልክቶች መለያ ነው። (📖 1.1.2)" }
+
+- code: q-1.1.2-003
+  type: TRUE_FALSE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.2-F02"
+  text: { am: "በሚከለክሉ ምልክቶች ላይ መልዕክቱ የሚተላለፈው በጥቁር ቀለም በተሳለ ስዕል፣ ቀስት ወይም ጽሑፍ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የሚከለክሉ ምልክቶች ነጭ መደብ አላቸው፤ መልዕክታቸውንም በጥቁር ስዕል፣ ቀስት ወይም ጽሑፍ ያሳያሉ። (📖 1.1.2)" }
+
+- code: q-1.1.2-004
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2-F03"
+  text: { am: "ቅድሚያ የሚያሰጡ ምልክቶችን በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ቅርጻቸው የተለያየ ቢሆንም ሁሉም ለሌላው የመንገድ ተጠቃሚ ቅድሚያ መስጠትን ያሳስባሉ" }, correct: true }
+    - { text: { am: "ሁሉም ክብ ቅርጽና ሰማያዊ መደብ አላቸው፤ የሚገኙትም በመገናኛ መንገዶች ላይ ብቻ ነው" } }
+    - { text: { am: "ሁሉም ሦስት ማዕዘን ቅርጽ አላቸው፤ ወደፊት ስላለ አደገኛ ሁኔታ ብቻ ያስጠነቅቃሉ" } }
+    - { text: { am: "ሁሉም አራት ማዕዘን ቅርጽ አላቸው፤ በአቅራቢያ ስላሉ አገልግሎቶች መረጃ ይሰጣሉ" } }
+  explanation: { am: "ቅድሚያ የሚያሰጡ ምልክቶች አንድ ዓይነት ቅርጽ የላቸውም፤ ሁሉም ግን ለሌላው የመንገድ ተጠቃሚ ቅድሚያ መስጠት እንደሚያስፈልግ ያሳስባሉ። (📖 1.1.2)" }
+
+- code: q-1.1.2-005
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2-F04"
+  text: { am: "የሚያስገድዱ ምልክቶች የሚገኙት በየትኛው ቦታ ነው?" }
+  options:
+    - { text: { am: "በመስቀለኛና በመገናኛ መንገዶች ላይ" }, correct: true }
+    - { text: { am: "በከተማ መውጫዎች ላይ ብቻ" } }
+    - { text: { am: "በድልድዮች መግቢያ ላይ ብቻ" } }
+    - { text: { am: "በነዳጅ ማደያዎች አጠገብ ብቻ" } }
+  explanation: { am: "መጽሐፉ የሚያስገድዱ ምልክቶች በመስቀለኛ እና በመገናኛ መንገዶች ላይ እንደሚገኙ ይገልጻል። (📖 1.1.2)" }
+
+- code: q-1.1.2-006
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2-F04"
+  text: { am: "የሚያስገድዱ ምልክቶች መደብና የመልዕክታቸው ቀለም የትኛው ነው?" }
+  options:
+    - { text: { am: "ሰማያዊ መደብ፣ ነጭ ቀስት ወይም ስዕል" }, correct: true }
+    - { text: { am: "ነጭ መደብ፣ ጥቁር ስዕል እና ቀይ ዙሪያ" } }
+    - { text: { am: "ቢጫ መደብ፣ ጥቁር ቀስት" } }
+    - { text: { am: "ቀይ መደብ፣ ነጭ ጽሑፍ" } }
+  explanation: { am: "የሚያስገድዱ ምልክቶች መደባቸው ሰማያዊ ሲሆን መልዕክታቸውን በነጭ ቀስት፣ ስዕል ወይም ጽሑፍ ያሳያሉ። (📖 1.1.2)" }
+
+- code: q-1.1.2-007
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/1.png
+  status: published
+  sourceRef: "fact:1.1.2-F06"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ለማንኛውም ተሽከርካሪ፣ በእጅ የሚገፉትንም ጨምሮ፣ የተዘጋ መንገድ" }, correct: true }
+    - { text: { am: "የከተማ ክልል መጀመሪያ" } }
+    - { text: { am: "የማስጠንቀቂያ ወይም የጡሩንባ ድምጽ ማሰማት ክልክል ነው" } }
+    - { text: { am: "የዝቅተኛ ፍጥነት ገደቡ መጨረሻ" } }
+  explanation: { am: "ውስጡ ባዶ የሆነ ቀይ ክብ ምልክት መንገዱ ለማንኛውም ዓይነት ተሽከርካሪ፣ በእጅ የሚገፉትንም ጨምሮ፣ የተዘጋ መሆኑን ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-008
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/1.png
+  status: published
+  sourceRef: "fact:1.1.2-F06"
+  text: { am: "ይህ ምልክት የተተከለበትን መንገድ በእጅ የሚገፋ ጋሪ ይዞ ማለፍ ይቻላል?" }
+  options:
+    - { text: { am: "አይቻልም፤ መንገዱ በእጅ ለሚገፉ ተሽከርካሪዎችም ጭምር ዝግ ነው" }, correct: true }
+    - { text: { am: "ይቻላል፤ ክልከላው የሞተር ተሽከርካሪዎችን ብቻ ይመለከታል" } }
+    - { text: { am: "ይቻላል፤ ክልከላው የጭነት ተሽከርካሪዎችን ብቻ ይመለከታል" } }
+    - { text: { am: "ይቻላል፤ ክልከላው የእንስሳት ጋሪዎችን ብቻ ይመለከታል" } }
+  explanation: { am: "ይህ ምልክት የሚዘጋው መንገዱን ለማንኛውም ዓይነት ተሽከርካሪ ነው፤ መጽሐፉ በእጅ የሚገፉትንም በግልጽ ያካትታል። (📖 1.1.2)" }
+
+- code: q-1.1.2-009
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/2.png
+  status: published
+  sourceRef: "fact:1.1.2-F07"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በዚህ አቅጣጫ መግባት ክልክል ነው" }, correct: true }
+    - { text: { am: "ለአጭርም ሆነ ለረጅም ጊዜ ማቆም ክልክል ነው" } }
+    - { text: { am: "መቅደም ክልክል ነው" } }
+    - { text: { am: "የመኪና ማቆም ክልከላው መጨረሻ" } }
+  explanation: { am: "ቀይ ክብ ውስጥ ያለው ነጭ አግድም ሰረዝ ምልክቱ ወደተተከለበት አቅጣጫ ተሽከርካሪ እያሽከረከሩ ማለፍ እንደማይፈቀድ ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-010
+  type: TRUE_FALSE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  media: signs/1.1.2/2.png
+  status: published
+  sourceRef: "fact:1.1.2-F07"
+  text: { am: "ይህ ምልክት ባለበት በኩል ተሽከርካሪ እያሽከረከሩ ማለፍ አይፈቀድም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ይህ ምልክት ወደተተከለበት አቅጣጫ እያሽከረከሩ መግባትን ይከለክላል። (📖 1.1.2)" }
+
+- code: q-1.1.2-011
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/3.png
+  status: published
+  sourceRef: "fact:1.1.2-F08"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ወደ ቀኝ መታጠፍ ክልክል ነው" }, correct: true }
+    - { text: { am: "ወደ ግራ መታጠፍ ክልክል ነው" } }
+    - { text: { am: "ወደኋላ ዞሮ መመለስ ክልክል ነው" } }
+    - { text: { am: "በቀኝ በኩል ብቻ ማለፍ ግዴታ ነው" } }
+  explanation: { am: "ቀስቱ ወደ ቀኝ የሚታጠፍ ሲሆን በላዩ ላይ ያለው ቀይ ሰያፍ መስመር ወደ ቀኝ መታጠፍ እንደተከለከለ ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-012
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/4.png
+  status: published
+  sourceRef: "fact:1.1.2-F09"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ወደ ግራ መታጠፍ ክልክል ነው" }, correct: true }
+    - { text: { am: "ወደ ቀኝ መታጠፍ ክልክል ነው" } }
+    - { text: { am: "ወደኋላ ዞሮ መመለስ ክልክል ነው" } }
+    - { text: { am: "ቀስቱ በሚያሳየው አቅጣጫ ብቻ ማሽከርከር ግዴታ ነው" } }
+  explanation: { am: "ቀስቱ ወደ ግራ የሚታጠፍ ሲሆን ቀዩ ሰያፍ መስመር ይህ መታጠፍ እንደተከለከለ ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-013
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/5.png
+  status: published
+  sourceRef: "fact:1.1.2-F10"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "መቅደም ክልክል ነው" }, correct: true }
+    - { text: { am: "ከፊት ካለው ተሽከርካሪ ከተወሰነው ርቀት ባነሰ ተጠግቶ መንዳት ክልክል ነው" } }
+    - { text: { am: "የተበላሸ ተሽከርካሪ እየጎተቱ መሄድ ክልክል ነው" } }
+    - { text: { am: "ከሁለት በላይ ጎማ ያላቸው የሞተር ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+  explanation: { am: "ጎን ለጎን ያሉት ሁለት መኪናዎች (አንዱ ቀይ) መቅደም እንደተከለከለ ያሳያሉ። ክልከላው «መጨረሻ» የሚል ምልክት እስኪታለፍ ይቆያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-014
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/5.png
+  status: published
+  sourceRef: "fact:1.1.2-F10"
+  text: { am: "ይህ ምልክት የሚሰጠው የመቅደም ክልከላ እስከ የት ድረስ ይቆያል?" }
+  options:
+    - { text: { am: "«መጨረሻ» የሚል ሌላ ምልክት እስኪታለፍ ድረስ" }, correct: true }
+    - { text: { am: "ከምልክቱ አንስቶ 100 ሜትር እስኪሄድ ድረስ ብቻ" } }
+    - { text: { am: "ቀጣዩ ድልድይ እስኪታለፍ ድረስ ብቻ" } }
+    - { text: { am: "የከተማው መውጫ እስኪደረስ ድረስ ብቻ" } }
+  explanation: { am: "መጽሐፉ እንደሚለው ክልከላው ምልክቱ ከተተከለበት ቦታ አንስቶ «መጨረሻ» የሚል ሌላ ምልክት እስኪታለፍ ድረስ ይቆያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-015
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.2/5.png
+  status: published
+  sourceRef: "fact:1.1.2-F10"
+  text: { am: "ይህ ምልክት ባለበት መንገድ ላይ መቅደም የማይፈቀደው የትኞቹን ተሽከርካሪዎች ነው?" }
+  options:
+    - { text: { am: "ከሁለት በላይ ጎማ ያላቸውን አነስተኛ ተሽከርካሪዎች" }, correct: true }
+    - { text: { am: "ክብደታቸው ከፍ ያለ የጭነት ተሽከርካሪዎችን ብቻ" } }
+    - { text: { am: "ሁለት ጎማ ያላቸውን ሞተር ብስክሌቶች ብቻ" } }
+    - { text: { am: "በእንስሳ የሚሳቡ ጋሪዎችንና ብስክሌቶችን ብቻ" } }
+  explanation: { am: "ምልክቱ ከሁለት በላይ ጎማ ያላቸውን አነስተኛ ተሽከርካሪዎች መቅደም እንደማይቻል ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-016
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/6.png
+  status: published
+  sourceRef: "fact:1.1.2-F11"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ከሁለት በላይ ጎማ ያላቸው የሞተር ተሽከርካሪዎች ማለፍ ክልክል ነው" }, correct: true }
+    - { text: { am: "መቅደም ክልክል ነው" } }
+    - { text: { am: "የማስጠንቀቂያ ወይም የጡሩንባ ድምጽ ማሰማት ክልክል ነው" } }
+    - { text: { am: "ለጭነት ተሽከርካሪዎች የተፈቀደ መንገድ" } }
+  explanation: { am: "በቀይ ክብ ውስጥ የሚታየው መኪና ከሁለት በላይ ጎማ ያላቸው የሞተር ተሽከርካሪዎች በዚህ መንገድ መሄድ እንደማይፈቀድላቸው ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-017
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.2/6.png
+  status: published
+  sourceRef: "fact:1.1.2-F11"
+  text: { am: "ይህ ምልክት ባለበት መንገድ ላይ ባለሁለት ጎማ ሞተር ብስክሌት ማሽከርከር ይፈቀዳል?" }
+  options:
+    - { text: { am: "ይፈቀዳል፤ የተከለከሉት ከሁለት በላይ ጎማ ያላቸው ናቸው" }, correct: true }
+    - { text: { am: "አይፈቀድም፤ በሞተር የሚንቀሳቀስ ማንኛውም ተሽከርካሪ ተከልክሏል" } }
+    - { text: { am: "አይፈቀድም፤ የተከለከለው ሞተር ብስክሌት ብቻ ነው" } }
+    - { text: { am: "አይፈቀድም፤ ከከተማ ክልል ውጭ ካልሆነ በስተቀር" } }
+  explanation: { am: "ምልክቱ የሚከለክለው ከሁለት በላይ ጎማ ያላቸውን የሞተር ተሽከርካሪዎች ነው፤ ባለሁለት ጎማ ሞተር ብስክሌት በዚህ ክልከላ ውስጥ አይገባም። ሁሉንም የሞተር ተሽከርካሪዎች የሚከለክለው ሞተር ብስክሌትና መኪና አብረው የሚታዩበት ምልክት ነው። (📖 1.1.2)" }
+
+- code: q-1.1.2-018
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/7.png
+  status: published
+  sourceRef: "fact:1.1.2-F12"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ሞተር ብስክሌት ማሽከርከር ክልክል ነው" }, correct: true }
+    - { text: { am: "ብስክሌት መንዳት ክልክል ነው" } }
+    - { text: { am: "እግረኞች መሄድ ክልክል ነው" } }
+    - { text: { am: "እንስሳትና በእንስሳ የሚሳቡ ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+  explanation: { am: "በቀይ ክብ ውስጥ ያለው ሞተር ብስክሌት በዚህ መንገድ ሞተር ብስክሌት ማሽከርከር እንደማይፈቀድ ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-019
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/8.png
+  status: published
+  sourceRef: "fact:1.1.2-F13"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በሞተር ኃይል የሚንቀሳቀስ ማንኛውም ተሽከርካሪ ማለፍ ክልክል ነው" }, correct: true }
+    - { text: { am: "በሰው ጉልበት የሚንቀሳቀሱ ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+    - { text: { am: "ብስክሌት መንዳት ክልክል ነው" } }
+    - { text: { am: "የተበላሸ ተሽከርካሪ እየጎተቱ መሄድ ክልክል ነው" } }
+  explanation: { am: "ሞተር ብስክሌትና መኪና አብረው የሚታዩበት ይህ ምልክት በሞተር ኃይል የሚንቀሳቀስ የትኛውም ተሽከርካሪ እንዳያልፍ ይከለክላል። (📖 1.1.2)" }
+
+- code: q-1.1.2-020
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/8.png
+  status: published
+  sourceRef: "fact:1.1.2-F13"
+  text: { am: "ይህ ምልክት ባለበት መንገድ ላይ ሞተር ብስክሌት ማሽከርከር ይቻላል?" }
+  options:
+    - { text: { am: "አይቻልም፤ ማንኛውም የሞተር ተሽከርካሪ ተከልክሏል" }, correct: true }
+    - { text: { am: "ይቻላል፤ የተከለከሉት መኪናዎች ብቻ ናቸው" } }
+    - { text: { am: "ይቻላል፤ የተከለከሉት የጭነት ተሽከርካሪዎች ብቻ ናቸው" } }
+    - { text: { am: "ይቻላል፤ ፍጥነትን ቀንሶ ከተነዳ" } }
+  explanation: { am: "ይህ ምልክት ሞተር ብስክሌትን ጨምሮ በሞተር ኃይል የሚንቀሳቀሱ ሁሉንም ተሽከርካሪዎች ይከለክላል። (📖 1.1.2)" }
+
+- code: q-1.1.2-021
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/9.png
+  status: published
+  sourceRef: "fact:1.1.2-F14"
+  text: { am: "ይህ ምልክት ማለፍ የሚከለክለው የትኞቹን ተሽከርካሪዎች ነው?" }
+  options:
+    - { text: { am: "ጠቅላላ ክብደታቸው በምልክቱ ላይ ከተጻፈው የሚበልጥ የጭነት ተሽከርካሪዎችን" }, correct: true }
+    - { text: { am: "የአክስል ጭነታቸው በምልክቱ ላይ ከተጻፈው የሚበልጥ ተሽከርካሪዎችን" } }
+    - { text: { am: "ርዝመታቸው በምልክቱ ላይ ከተጻፈው የሚበልጥ ተሽከርካሪዎችን" } }
+    - { text: { am: "ክብደታቸው ምንም ይሁን ምን ሁሉንም የጭነት ተሽከርካሪዎች" } }
+  explanation: { am: "የጭነት ተሽከርካሪ ስዕልና የክብደት ቁጥር ያለበት ይህ ምልክት ጠቅላላ ክብደታቸው ከተጻፈው መጠን የሚበልጥ የጭነት ተሽከርካሪዎችን ብቻ ይከለክላል። (📖 1.1.2)" }
+
+- code: q-1.1.2-022
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/10.png
+  status: published
+  sourceRef: "fact:1.1.2-F15"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ጠቅላላ ክብደቱ በምልክቱ ላይ ከተገለጸው በላይ የሆነ ማንኛውም ተሽከርካሪ ማለፍ አይችልም" }, correct: true }
+    - { text: { am: "ጠቅላላ ስፋቱ በምልክቱ ላይ ከተገለጸው በላይ የሆነ ተሽከርካሪ ማለፍ አይችልም" } }
+    - { text: { am: "ጠቅላላ ከፍታው በምልክቱ ላይ ከተገለጸው በላይ የሆነ ተሽከርካሪ ማለፍ አይችልም" } }
+    - { text: { am: "በዚህ መንገድ ቢያንስ በምልክቱ ላይ በተጻፈው ፍጥነት መንዳት ያስፈልጋል" } }
+  explanation: { am: "በቶን የተጻፈ ክብደት ብቻ ያለበት ይህ ምልክት ጠቅላላ ክብደቱ ከተገለጸው በላይ የሆነ ማንኛውም ዓይነት ተሽከርካሪ እንዳያልፍ ይከለክላል። (📖 1.1.2)" }
+
+- code: q-1.1.2-023
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.2/10.png
+  status: published
+  sourceRef: "fact:1.1.2-F15"
+  text: { am: "ይህ ምልክት ባለበት መንገድ ላይ ጠቅላላ ክብደቱ 25 ቶን የሆነ የሕዝብ ማመላለሻ አውቶቡስ መጓዝ ይችላል?" }
+  options:
+    - { text: { am: "አይችልም፤ ክልከላው ማንኛውንም ዓይነት ተሽከርካሪ ይመለከታል" }, correct: true }
+    - { text: { am: "ይችላል፤ ክልከላው የጭነት ተሽከርካሪዎችን ብቻ ይመለከታል" } }
+    - { text: { am: "ይችላል፤ ተሳፋሪ የጫኑ ተሽከርካሪዎች ከክልከላው ነጻ ናቸው" } }
+    - { text: { am: "ይችላል፤ ክልከላው የአክስል ጭነትን ብቻ ይመለከታል" } }
+  explanation: { am: "ምልክቱ 20 ቶን ያሳያል፤ የሚከለክለውም ጠቅላላ ክብደቱ ከዚህ በላይ የሆነ ማንኛውንም ዓይነት ተሽከርካሪ ነው። 25 ቶን የሚመዝነው አውቶቡስ ስለዚህ ማለፍ አይችልም። (📖 1.1.2)" }
+
+- code: q-1.1.2-024
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/11.png
+  status: published
+  sourceRef: "fact:1.1.2-F16"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ወደኋላ ዞሮ መመለስ ክልክል ነው" }, correct: true }
+    - { text: { am: "ወደ ግራ መታጠፍ ክልክል ነው" } }
+    - { text: { am: "ወደ ቀኝ መታጠፍ ክልክል ነው" } }
+    - { text: { am: "መቅደም ክልክል ነው" } }
+  explanation: { am: "ዞሮ ወደኋላ የሚመለሰው ቀስትና በላዩ ያለው ቀይ ሰያፍ መስመር ወደ ግራ ዞሮ ወደኋላ መመለስ እንደተከለከለ ያሳያሉ። (📖 1.1.2)" }
+
+- code: q-1.1.2-025
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/12.png
+  status: published
+  sourceRef: "fact:1.1.2-F17"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በዚህ መንገድ ብስክሌት መንዳት ክልክል ነው" }, correct: true }
+    - { text: { am: "ለብስክሌቶች ብቻ የተፈቀደ መንገድ" } }
+    - { text: { am: "ሞተር ብስክሌት ማሽከርከር ክልክል ነው" } }
+    - { text: { am: "እግረኞች መሄድ ክልክል ነው" } }
+  explanation: { am: "ነጭ መደብና ቀይ ዙሪያ ባለው ክብ ውስጥ ያለ ብስክሌት በዚህ መንገድ ብስክሌት እየነዱ ማለፍ እንደማይፈቀድ ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-026
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/13.png
+  status: published
+  sourceRef: "fact:1.1.2-F18"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "እንስሳትና በእንስሳ የሚሳቡ ተሽከርካሪዎች ማለፍ ክልክል ነው" }, correct: true }
+    - { text: { am: "በሰው ጉልበት የሚንቀሳቀሱ ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+    - { text: { am: "የተበላሸ ተሽከርካሪ እየጎተቱ መሄድ ክልክል ነው" } }
+    - { text: { am: "የጭነት ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+  explanation: { am: "ፈረስና ጋሪ የሚታዩበት ይህ ምልክት ማንኛውም እንስሳም ሆነ በእንስሳ የሚሳብ ተሽከርካሪ በዚህ በኩል እንዳያልፍ ይከለክላል። (📖 1.1.2)" }
+
+- code: q-1.1.2-027
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/14.png
+  status: published
+  sourceRef: "fact:1.1.2-F19"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በሰው ጉልበት የሚንቀሳቀሱ ተሽከርካሪዎችን ማሳለፍ ክልክል ነው" }, correct: true }
+    - { text: { am: "እንስሳትና በእንስሳ የሚሳቡ ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+    - { text: { am: "የተበላሸ ተሽከርካሪ እየጎተቱ መሄድ ክልክል ነው" } }
+    - { text: { am: "ሞተር ብስክሌት ማሽከርከር ክልክል ነው" } }
+  explanation: { am: "ሰው የሚገፋው ጋሪ የሚታይበት ይህ ምልክት በሰው ጉልበት የሚንቀሳቀሱ ተሽከርካሪዎችን በዚህ መንገድ ማሳለፍ እንደማይቻል ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-028
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/15.png
+  status: published
+  sourceRef: "fact:1.1.2-F20"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "እግረኞች መሄድ ክልክል ነው" }, correct: true }
+    - { text: { am: "የእግር ጉዞ የሚጀመርበት ቦታ" } }
+    - { text: { am: "በሰው ጉልበት የሚንቀሳቀሱ ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+    - { text: { am: "ብስክሌት መንዳት ክልክል ነው" } }
+  explanation: { am: "በቀይ ክብ ውስጥ የሚታየው የሚራመድ ሰው ምልክቱ ባለበት መንገድ ላይ እግረኞች መሄድ እንደማይፈቀድላቸው ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-029
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/16.png
+  status: published
+  sourceRef: "fact:1.1.2-F21"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የአክስል ጭነታቸው ከተጻፈው ክብደት የሚበልጥ ተሽከርካሪዎች ማለፍ አይችሉም" }, correct: true }
+    - { text: { am: "ጠቅላላ ክብደታቸው ከተጻፈው የሚበልጥ ማንኛውም ተሽከርካሪ ማለፍ አይችልም" } }
+    - { text: { am: "ጠቅላላ ርዝመታቸው ከተጻፈው የሚበልጥ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+    - { text: { am: "ጠቅላላ ስፋታቸው ከተጻፈው የሚበልጥ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+  explanation: { am: "ከክብደቱ ቁጥር ስር የሚታየው አክስል (ዘንግና ጎማዎቹ) ምልክቱ የሚገድበው የአክስል ጭነትን መሆኑን ያሳያል፤ ጠቅላላ ክብደትን አይደለም። (📖 1.1.2)" }
+
+- code: q-1.1.2-030
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/17.png
+  status: published
+  sourceRef: "fact:1.1.2-F22"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ጠቅላላ ስፋታቸው ከተጻፈው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" }, correct: true }
+    - { text: { am: "ጠቅላላ ከፍታቸው ከተጻፈው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+    - { text: { am: "ጠቅላላ ርዝመታቸው ከተጻፈው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+    - { text: { am: "ከፊት ካለው ተሽከርካሪ ቢያንስ በተጻፈው ሜትር መራቅ ያስፈልጋል" } }
+  explanation: { am: "ቁጥሩ በግራና በቀኝ በኩል በሚያመለክቱ ሁለት ቀስቶች መካከል ሲጻፍ ምልክቱ ስፋትን ይገድባል፤ ስፋታቸው ከተጠቀሰው በላይ የሆነ ተሽከርካሪዎች ማለፍ አይፈቀድላቸውም። (📖 1.1.2)" }
+
+- code: q-1.1.2-031
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/18.png
+  status: published
+  sourceRef: "fact:1.1.2-F23"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ጠቅላላ ከፍታቸው ከተጻፈው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" }, correct: true }
+    - { text: { am: "ጠቅላላ ስፋታቸው ከተጻፈው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+    - { text: { am: "ጠቅላላ ርዝመታቸው ከተጻፈው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+    - { text: { am: "ጠቅላላ ክብደታቸው ከተጻፈው በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+  explanation: { am: "ቁጥሩ ከላይና ከታች በሚያመለክቱ ቀስቶች መካከል ሲጻፍ ምልክቱ ከፍታን ይገድባል፤ ከፍታቸው ከተጠቀሰው በላይ የሆነ ተሽከርካሪዎች ማለፍ አይፈቀድላቸውም። (📖 1.1.2)" }
+
+- code: q-1.1.2-032
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.2/18.png
+  status: published
+  sourceRef: "fact:1.1.2-F23"
+  text: { am: "ይህ ምልክት ባለበት መንገድ ላይ ጠቅላላ ከፍታው 4.5 ሜትር የሆነ የጭነት ተሽከርካሪ ማለፍ ይችላል?" }
+  options:
+    - { text: { am: "አይችልም፤ ከፍታው በምልክቱ ላይ ከተጻፈው 4 ሜትር በላይ ነው" }, correct: true }
+    - { text: { am: "ይችላል፤ ምልክቱ የሚገድበው የተሽከርካሪውን ስፋት ብቻ ነው" } }
+    - { text: { am: "ይችላል፤ ምልክቱ የሚገድበው የተሽከርካሪውን ርዝመት ብቻ ነው" } }
+    - { text: { am: "ይችላል፤ በዝግታና በጥንቃቄ ካሽከረከረ ብቻ" } }
+  explanation: { am: "ምልክቱ 4 ሜትር ከፍታ ገደብ ያሳያል፤ ከፍታው ከዚህ በላይ የሆነ ተሽከርካሪ ማለፍ አይፈቀድለትም። በዝግታ ማሽከርከር ገደቡን አይለውጠውም። (📖 1.1.2)" }
+
+- code: q-1.1.2-033
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/37.png
+  status: published
+  sourceRef: "fact:1.1.2-F42"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ጠቅላላ ርዝመታቸው ከተጻፈው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" }, correct: true }
+    - { text: { am: "ጠቅላላ ስፋታቸው ከተጻፈው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+    - { text: { am: "ጠቅላላ ከፍታቸው ከተጻፈው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+    - { text: { am: "የአክስል ጭነታቸው ከተጻፈው በላይ የሆነ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+  explanation: { am: "ከጭነት ተሽከርካሪው ስር ወደፊትና ወደኋላ የሚያመለክቱት ቀስቶች ርዝመትን ያሳያሉ፤ ርዝመታቸው ከተጠቀሰው በላይ የሆነ ተሽከርካሪዎች ማለፍ አይፈቀድላቸውም። (📖 1.1.2)" }
+
+- code: q-1.1.2-034
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/19.png
+  status: published
+  sourceRef: "fact:1.1.2-F24"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የከተማ ክልል መጀመሪያ" }, correct: true }
+    - { text: { am: "የከተማ ክልልና የፍጥነት ገደቡ መጨረሻ" } }
+    - { text: { am: "ለማንኛውም ተሽከርካሪ የተዘጋ መንገድ" } }
+    - { text: { am: "ከፍታቸው ከተወሰነ በላይ የሆኑ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+  explanation: { am: "ይህ ምልክት የከተማ ክልል መጀመሩን ያሳያል፤ ከዚህ ቦታ ጀምሮ በከተማ ውስጥ ለማሽከርከር የተደነገጉትን ሕጎች ማክበር ያስፈልጋል። (📖 1.1.2)" }
+
+- code: q-1.1.2-035
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/20.png
+  status: published
+  sourceRef: "fact:1.1.2-F25"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የከተማ ክልልና የፍጥነት ገደቡ መጨረሻ" }, correct: true }
+    - { text: { am: "የከተማ ክልልና የፍጥነት ገደቡ መጀመሪያ" } }
+    - { text: { am: "የዝቅተኛ ፍጥነት ገደቡ መጨረሻ" } }
+    - { text: { am: "«ቅድሚያ ያለው መንገድ» ትዕዛዝ መጨረሻ" } }
+  explanation: { am: "በሰያፍ የተሰረዘው ይህ ምልክት የከተማ ክልሉና የከተማው የፍጥነት ገደብ የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-036
+  type: TRUE_FALSE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  media: signs/1.1.2/19.png
+  status: published
+  sourceRef: "fact:1.1.2-F24"
+  text: { am: "ይህን ምልክት ካለፉ በኋላ በከተማ ውስጥ ለማሽከርከር የተደነገጉትን ሕጎች ማክበር ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ይህ የከተማ ክልል መጀመሪያ ምልክት ነው፤ ከዚህ ጀምሮ የከተማ ውስጥ የማሽከርከር ሕጎች ተፈጻሚ ይሆናሉ። (📖 1.1.2)" }
+
+- code: q-1.1.2-037
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/21.png
+  status: published
+  sourceRef: "fact:1.1.2-F26"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የማስጠንቀቂያ ወይም የጡሩንባ ድምጽ ማሰማት ክልክል ነው" }, correct: true }
+    - { text: { am: "የተበላሸ ተሽከርካሪ እየጎተቱ መሄድ ክልክል ነው" } }
+    - { text: { am: "ቁም፤ የጉምሩክ ፍተሻ ቦታ ነው" } }
+    - { text: { am: "እንስሳትና በእንስሳ የሚሳቡ ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+  explanation: { am: "በቀይ ሰያፍ መስመር የተሰረዘው ጡሩንባ የትኛውንም ዓይነት የማስጠንቀቂያ ወይም የጡሩንባ ድምጽ ማሰማት እንደማይፈቀድ ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-038
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/23.png
+  status: published
+  sourceRef: "fact:1.1.2-F28"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ተሽከርካሪን ለረጅም ጊዜ ማቆም ክልክል ነው" }, correct: true }
+    - { text: { am: "ለአጭርም ሆነ ለረጅም ጊዜ ማቆም ክልክል ነው" } }
+    - { text: { am: "የመኪና ማቆም ክልከላው መጨረሻ" } }
+    - { text: { am: "የተዘጋጀ የተሽከርካሪ ማቆሚያ ቦታ አለ" } }
+  explanation: { am: "በ«P» ፊደል ላይ ያለው ቀይ ሰያፍ መስመር ለረጅም ጊዜ ማቆምን ይከለክላል። አሽከርካሪው ከተሽከርካሪው ሳይወርድ ሰው ለማሳፈር ወይም ዕቃ ለመጫንና ለማውረድ ለአጭር ጊዜ ማቆም ይችላል። (📖 1.1.2)" }
+
+- code: q-1.1.2-039
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.2/23.png
+  status: published
+  sourceRef: "fact:1.1.2-F28"
+  text: { am: "ይህ ምልክት ባለበት ቦታ አሽከርካሪው ከተሽከርካሪው ሳይወርድ ተሳፋሪ ለማውረድ ለአጭር ጊዜ ማቆም ይችላል?" }
+  options:
+    - { text: { am: "ይችላል፤ ለአጭር ጊዜ ማቆም ይፈቀዳል" }, correct: true }
+    - { text: { am: "አይችልም፤ ማንኛውም ዓይነት ማቆም ክልክል ነው" } }
+    - { text: { am: "ይችላል፤ ወርዶ ተሽከርካሪውን ትቶ መሄድም ይችላል" } }
+    - { text: { am: "አይችልም፤ ማቆም የሚፈቀደው በምሽት ብቻ ነው" } }
+  explanation: { am: "ይህ ምልክት የሚከለክለው ለረጅም ጊዜ ማቆምን ነው። አሽከርካሪው ከተሽከርካሪው ሳይወርድ ሰዎችን ለማሳፈር ወይም ዕቃ ለመጫንና ለማውረድ ለአጭር ጊዜ ማቆም ይችላል። (📖 1.1.2)" }
+
+- code: q-1.1.2-040
+  type: TRUE_FALSE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: false
+  media: signs/1.1.2/23.png
+  status: published
+  sourceRef: "fact:1.1.2-F28"
+  text: { am: "ይህ ምልክት የሚሰጠው ክልከላ ቀጣዩ መገናኛ ወይም መስቀለኛ መንገድ፣ ወይም «መጨረሻ» የሚል ተመሳሳይ ምልክት እስኪታለፍ ድረስ ይቆያል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ለረጅም ጊዜ ማቆምን የሚከለክለው ይህ ምልክት ቀጣዩ መገናኛ ወይም «መጨረሻ» የሚል ተመሳሳይ ምልክት እስኪታለፍ ድረስ ይሰራል። (📖 1.1.2)" }
+
+- code: q-1.1.2-041
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/25.png
+  status: published
+  sourceRef: "fact:1.1.2-F30"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ቁም፤ የጉምሩክ ፍተሻ ቦታ ነው" }, correct: true }
+    - { text: { am: "የማስጠንቀቂያ ወይም የጡሩንባ ድምጽ ማሰማት ክልክል ነው" } }
+    - { text: { am: "ፈንጂ ሊያስከትል የሚችል ጭነት የጫኑ ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+    - { text: { am: "ለማንኛውም ተሽከርካሪ የተዘጋ መንገድ" } }
+  explanation: { am: "ይህ ምልክት የጉምሩክ መስሪያ ቤት (የፍተሻ ቦታ) መኖሩን ያሳያል፤ ማንኛውም አሽከርካሪ አቁሞ ሳይፈተሽ ማለፍ አይችልም። (📖 1.1.2)" }
+
+- code: q-1.1.2-042
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/25.png
+  status: published
+  sourceRef: "fact:1.1.2-F30"
+  text: { am: "ይህ የጉምሩክ ፍተሻ ምልክት ባለበት ቦታ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን አቁሞ በጉምሩክ ተቆጣጣሪዎች መፈተሽ አለበት" }, correct: true }
+    - { text: { am: "ፍጥነቱን ቀንሶ ሳይቆም ማለፍ ይችላል" } }
+    - { text: { am: "መቆም ያለበት የጭነት ተሽከርካሪ ሲያሽከረክር ብቻ ነው" } }
+    - { text: { am: "ጡሩንባ አሰምቶ ማለፍ ይችላል" } }
+  explanation: { am: "ምልክቱ ባለበት ቦታ ሁሉ ማንኛውም አሽከርካሪ ተሽከርካሪውን አቁሞ በጉምሩክ ተቆጣጣሪዎች ሳይፈተሽ ማለፍ አይችልም፤ ይህ የጭነት ተሽከርካሪዎችን ብቻ አይመለከትም። (📖 1.1.2)" }
+
+- code: q-1.1.2-043
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/26.png
+  status: published
+  sourceRef: "fact:1.1.2-F31"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የመኪና ማቆም ክልከላው የሚያበቃበት ቦታ" }, correct: true }
+    - { text: { am: "ለአጭርም ሆነ ለረጅም ጊዜ ማቆም ክልክል ነው" } }
+    - { text: { am: "ቅድሚያ ያለው መንገድ መጨረሻ" } }
+    - { text: { am: "የዝቅተኛ ፍጥነት ገደቡ መጨረሻ" } }
+  explanation: { am: "«መጨረሻ» የሚል ጽሑፍ ያለበት ይህ ምልክት መኪና ማቆምን የሚከለክለው ምልክት ትዕዛዝ የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-044
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/27.png
+  status: published
+  sourceRef: "fact:1.1.2-F32"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ከፊት ካለው ተሽከርካሪ በምልክቱ ላይ ከተጻፈው ርቀት ባነሰ ተጠግቶ መንዳት ክልክል ነው" }, correct: true }
+    - { text: { am: "መቅደም ክልክል ነው" } }
+    - { text: { am: "የተበላሸ ተሽከርካሪ እየጎተቱ መሄድ ክልክል ነው" } }
+    - { text: { am: "ርዝመታቸው በምልክቱ ላይ ከተጻፈው በላይ የሆኑ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+  explanation: { am: "በሁለቱ መኪናዎች መካከል የተጻፈው ርቀት ከፊት ካለው ተሽከርካሪ ቢያንስ ምን ያህል መራቅ እንዳለበት ያሳያል፤ ከዚያ ባነሰ ተጠግቶ ማሽከርከር አይፈቀድም። (📖 1.1.2)" }
+
+- code: q-1.1.2-045
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/27.png
+  status: published
+  sourceRef: "fact:1.1.2-F32"
+  text: { am: "ይህ ምልክት («70 ሜ») ባለበት መንገድ ላይ ከፊትዎ ካለው ተሽከርካሪ ምን ያህል ርቀት መያዝ አለብዎት?" }
+  options:
+    - { text: { am: "ቢያንስ 70 ሜትር" }, correct: true }
+    - { text: { am: "ቢበዛ 70 ሜትር" } }
+    - { text: { am: "ቢያንስ 7 ሜትር" } }
+    - { text: { am: "ርቀቱ አይወሰንም፤ የተከለከለው መቅደም ብቻ ነው" } }
+  explanation: { am: "ምልክቱ ከተጻፈው ርቀት ባነሰ ተጠግቶ መንዳትን ይከለክላል፤ ስለዚህ ቢያንስ 70 ሜትር ርቀት መያዝ ያስፈልጋል። (📖 1.1.2)" }
+
+- code: q-1.1.2-046
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/28.png
+  status: published
+  sourceRef: "fact:1.1.2-F33"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ለአጭርም ሆነ ለረጅም ጊዜ ማቆም ክልክል ነው" }, correct: true }
+    - { text: { am: "ለረጅም ጊዜ ማቆም ብቻ ክልክል ነው፤ ለአጭር ጊዜ ማቆም ይቻላል" } }
+    - { text: { am: "የመኪና ማቆም ክልከላው መጨረሻ" } }
+    - { text: { am: "ቁም፤ የጉምሩክ ፍተሻ ቦታ ነው" } }
+  explanation: { am: "በሰማያዊ መደብ ላይ ያለው ቀይ «X» ከምልክቱ አንስቶ እስከሚቀጥለው መስቀለኛ መንገድ ወይም «መጨረሻ» የሚል ምልክት ድረስ ለአጭርም ሆነ ለረጅም ጊዜ ማቆምን ይከለክላል። (📖 1.1.2)" }
+
+- code: q-1.1.2-047
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.2/28.png
+  status: published
+  sourceRef: "fact:1.1.2-F33"
+  text: { am: "ይህ ምልክት ባለበት ቦታ አሽከርካሪው ተሳፋሪ ለማውረድ ብቻ ለአጭር ጊዜ ማቆም ይችላል?" }
+  options:
+    - { text: { am: "አይችልም፤ ለአጭርም ሆነ ለረጅም ጊዜ ማቆም ክልክል ነው" }, correct: true }
+    - { text: { am: "ይችላል፤ ከተሽከርካሪው ካልወረደ" } }
+    - { text: { am: "ይችላል፤ ክልከላው ለረጅም ጊዜ ማቆምን ብቻ ይመለከታል" } }
+    - { text: { am: "ይችላል፤ የአደጋ ጊዜ መብራቱን ካበራ" } }
+  explanation: { am: "ቀዩ «X» ያለበት ምልክት ማንኛውንም ማቆም ይከለክላል። ለአጭር ጊዜ ሰው ለማውረድ ማቆም የሚፈቀደው በ«P» ላይ ሰያፍ መስመር ባለበት ምልክት ብቻ ነው። (📖 1.1.2)" }
+
+- code: q-1.1.2-048
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/29.png
+  status: published
+  sourceRef: "fact:1.1.2-F34"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ፈንጂ ሊያስከትል የሚችል አደገኛ ጭነት የጫኑ ተሽከርካሪዎች እንዲያልፉበት የተፈቀደ መንገድ" }, correct: true }
+    - { text: { am: "ፈንጂ ሊያስከትል የሚችል አደገኛ ጭነት የጫኑ ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+    - { text: { am: "ለብስክሌቶች ብቻ የተፈቀደ መንገድ" } }
+    - { text: { am: "የተበላሸ ተሽከርካሪ እየጎተቱ መሄድ ክልክል ነው" } }
+  explanation: { am: "ሰማያዊው መደብ መፍቀድን ያሳያል፤ ይህ ምልክት ፍንዳታ ሊያስከትል የሚችል ጭነት የጫኑ ተሽከርካሪዎች እንዲያልፉበት የተፈቀደ መንገድ መሆኑን ያመለክታል። (📖 1.1.2)" }
+
+- code: q-1.1.2-049
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/30.png
+  status: published
+  sourceRef: "fact:1.1.2-F35"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ፈንጂ ሊያስከትል የሚችል አደገኛ ጭነት የጫኑ ተሽከርካሪዎች ማለፍ ክልክል ነው" }, correct: true }
+    - { text: { am: "ፈንጂ ሊያስከትል የሚችል አደገኛ ጭነት የጫኑ ተሽከርካሪዎች እንዲያልፉበት የተፈቀደ መንገድ" } }
+    - { text: { am: "የጭነት ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+    - { text: { am: "የማስጠንቀቂያ ወይም የጡሩንባ ድምጽ ማሰማት ክልክል ነው" } }
+  explanation: { am: "በቀይ ዙሪያ ውስጥ ፍንዳታ ያለበት ተሽከርካሪ የሚታይበት ይህ ምልክት ፍንዳታ ሊያስከትል የሚችል ጭነት የጫኑ ተሽከርካሪዎች እንዳያልፉ ይከለክላል። (📖 1.1.2)" }
+
+- code: q-1.1.2-050
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/31.png
+  status: published
+  sourceRef: "fact:1.1.2-F36"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ለጭነት ተሽከርካሪዎች የተፈቀደ መንገድ" }, correct: true }
+    - { text: { am: "የጭነት ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+    - { text: { am: "ለብስክሌቶች ብቻ የተፈቀደ መንገድ" } }
+    - { text: { am: "የተዘጋጀ የተሽከርካሪ ማቆሚያ ቦታ አለ" } }
+  explanation: { am: "በሰማያዊ መደብ ላይ የሚታየው የጭነት ተሽከርካሪ መንገዱ የጭነት ተሽከርካሪዎች እንዲጓዙበት የተፈቀደ መሆኑን ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-051
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/32.png
+  status: published
+  sourceRef: "fact:1.1.2-F37"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የጭነት ተሽከርካሪዎች ማለፍ ክልክል ነው" }, correct: true }
+    - { text: { am: "ለጭነት ተሽከርካሪዎች የተፈቀደ መንገድ" } }
+    - { text: { am: "ርዝመታቸው ከተጻፈው በላይ የሆኑ ተሽከርካሪዎች ማለፍ አይችሉም" } }
+    - { text: { am: "ከሁለት በላይ ጎማ ያላቸው የሞተር ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+  explanation: { am: "በቀይ ሰያፍ መስመር የተሰረዘው የጭነት ተሽከርካሪ የጭነት ተሽከርካሪዎች በዚህ መንገድ ማለፍ እንደማይፈቀድላቸው ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-052
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/33.png
+  status: published
+  sourceRef: "fact:1.1.2-F38"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የተበላሸ ተሽከርካሪ እየጎተቱ መሄድ ክልክል ነው" }, correct: true }
+    - { text: { am: "መቅደም ክልክል ነው" } }
+    - { text: { am: "የጭነት ተሽከርካሪዎች ማለፍ ክልክል ነው" } }
+    - { text: { am: "የማስጠንቀቂያ ወይም የጡሩንባ ድምጽ ማሰማት ክልክል ነው" } }
+  explanation: { am: "በገመድ የተያያዙት ሁለት መኪናዎች የተበላሸ ተሽከርካሪን እየጎተቱ መሄድ በዚህ መንገድ እንደማይፈቀድ ያሳያሉ። (📖 1.1.2)" }
+
+- code: q-1.1.2-053
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2/34.png
+  status: published
+  sourceRef: "fact:1.1.2-F39"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ለብስክሌቶች ብቻ የተፈቀደ መንገድ" }, correct: true }
+    - { text: { am: "በዚህ መንገድ ብስክሌት መንዳት ክልክል ነው" } }
+    - { text: { am: "ሞተር ብስክሌት ማሽከርከር ክልክል ነው" } }
+    - { text: { am: "ለጭነት ተሽከርካሪዎች የተፈቀደ መንገድ" } }
+  explanation: { am: "በሰማያዊ መደብ ላይ ያለው ነጭ ብስክሌት መንገዱ ለብስክሌቶች ብቻ የተፈቀደ መሆኑን ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-054
+  type: TRUE_FALSE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: false
+  media: signs/1.1.2/12.png
+  status: published
+  sourceRef: "fact:1.1.2-F17"
+  text: { am: "ይህ ምልክት መንገዱ ለብስክሌቶች ብቻ የተፈቀደ መሆኑን ያሳያል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ይህ በቀይ የተከበበ ምልክት ብስክሌት መንዳትን ይከለክላል። ለብስክሌቶች ብቻ የተፈቀደ መንገድን የሚያሳየው ነጭ ብስክሌት ያለበት ሰማያዊ ክብ ምልክት ነው። (📖 1.1.2)" }
+
+- code: q-1.1.2-055
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/35.png
+  status: published
+  sourceRef: "fact:1.1.2-F40"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በመንገዱ ላይ የሚፈለገው ዝቅተኛ ፍጥነት" }, correct: true }
+    - { text: { am: "በመንገዱ ላይ የተፈቀደው ከፍተኛ ፍጥነት" } }
+    - { text: { am: "የዝቅተኛ ፍጥነት ገደቡ መጨረሻ" } }
+    - { text: { am: "ከፊት ካለው ተሽከርካሪ መያዝ ያለበት ርቀት" } }
+  explanation: { am: "በሰማያዊ ክብ ውስጥ በነጭ የተጻፈው ቁጥር በመንገዱ ላይ ሊጠበቅ የሚገባውን ዝቅተኛ የማሽከርከሪያ ፍጥነት ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-056
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.2/35.png
+  status: published
+  sourceRef: "fact:1.1.2-F40"
+  text: { am: "ይህ ምልክት ባለበት መንገድ ላይ ከሚከተሉት ፍጥነቶች ውስጥ የምልክቱን ትዕዛዝ የሚጥሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "በሰዓት 20 ኪ.ሜ" }, correct: true }
+    - { text: { am: "በሰዓት 30 ኪ.ሜ" } }
+    - { text: { am: "በሰዓት 40 ኪ.ሜ" } }
+    - { text: { am: "በሰዓት 45 ኪ.ሜ" } }
+  explanation: { am: "ምልክቱ ዝቅተኛውን ፍጥነት (በሰዓት 30 ኪ.ሜ) ያሳያል፤ ከዚያ በታች ማሽከርከር ትዕዛዙን መጣስ ነው። (📖 1.1.2)" }
+
+- code: q-1.1.2-057
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/36.png
+  status: published
+  sourceRef: "fact:1.1.2-F41"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የዝቅተኛ ፍጥነት ገደቡ መጨረሻ" }, correct: true }
+    - { text: { am: "ዝቅተኛ የፍጥነት ገደብ" } }
+    - { text: { am: "የከተማ ክልልና የፍጥነት ገደቡ መጨረሻ" } }
+    - { text: { am: "በሰዓት 30 ኪ.ሜ ማሽከርከር ክልክል ነው" } }
+  explanation: { am: "በሰያፍ መስመር የተሰረዘው ሰማያዊ የፍጥነት ምልክት የዝቅተኛ ፍጥነት ገደቡ የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2)" }
+
+- code: q-1.1.2-058
+  type: TRUE_FALSE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.2-F04"
+  text: { am: "የሚያስገድዱ ምልክቶች መደባቸው ነጭ ሲሆን ዙሪያቸው በቀይ ቀለም የተከበበ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ነጭ መደብና ቀይ ዙሪያ የሚከለክሉ ምልክቶች መለያ ነው፤ የሚያስገድዱ ምልክቶች ሰማያዊ መደብና ነጭ ቀስት ወይም ስዕል አላቸው። (📖 1.1.2)" }
+
+- code: q-1.1.2-059
+  type: SINGLE_CHOICE
+  topic: signs.regulatory
+  sections: ["1.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2/32.png
+  status: published
+  sourceRef: "fact:1.1.2-F02"
+  text: { am: "ይህ ምልክት ከየትኛው የምልክቶች ዓይነት ይመደባል?" }
+  options:
+    - { text: { am: "የሚከለክሉ ምልክቶች" }, correct: true }
+    - { text: { am: "የሚያስገድዱ ምልክቶች" } }
+    - { text: { am: "መረጃ ሰጪ ምልክቶች" } }
+    - { text: { am: "የሚያስጠነቅቁ ምልክቶች" } }
+  explanation: { am: "ክብ ቅርጹ፣ ቀዩ ዙሪያና ነጩ መደብ የሚከለክሉ ምልክቶች መለያ ናቸው። (📖 1.1.2)" }

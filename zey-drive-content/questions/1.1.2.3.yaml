@@ -1,0 +1,215 @@
+# Questions whose primary book section is 1.1.2.3 (priority-giving signs, Table 1.4).
+# Written in our own words from the facts in facts/1.1.2.3.md. Upserted by code.
+
+- code: q-1.1.2.3-001
+  type: TRUE_FALSE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.2.3-F01"
+  text: { am: "ቅድሚያ የሚያሰጡ ምልክቶች ሁሉም አንድ ዓይነት ቅርጽ አላቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቅድሚያ የሚያሰጡ ምልክቶች ቅርጻቸው የተለያየ ነው፤ የሚያስተላልፉት መልዕክት ግን ተመሳሳይነት አለው። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-002
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.3/1.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F03"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ከመስቀለኛ መንገዱ በፊት መቆም ግዴታ ነው" }, correct: true }
+    - { text: { am: "ፍጥነትን ቀንሶ ሳይቆሙ ማለፍ ይቻላል" } }
+    - { text: { am: "መንገዱ ቅድሚያ ያለው መንገድ ነው" } }
+    - { text: { am: "ቁም፤ የጉምሩክ ፍተሻ ቦታ ነው" } }
+  explanation: { am: "ስምንት ጎን ያለው ቀይ ምልክት የ«ቁም» ምልክት ነው፤ የሚመጣ ማንኛውም ተሽከርካሪ ወደ መስቀለኛ መንገዱ ከመግባቱ በፊት መቆም አለበት። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-003
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.3/1.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F03"
+  text: { am: "ይህ ምልክት ባለበት መስቀለኛ መንገድ ላይ ምንም ተሽከርካሪ እየመጣ አይታይም። አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ቢሆንም ከመግባቱ በፊት መቆም አለበት" }, correct: true }
+    - { text: { am: "ተሽከርካሪ ስለሌለ ሳይቆም ማለፍ ይችላል" } }
+    - { text: { am: "ጡሩንባ አሰምቶ ሳይቆም ማለፍ ይችላል" } }
+    - { text: { am: "ፍጥነቱን ቀንሶ ብቻ ማለፍ ይችላል" } }
+  explanation: { am: "የ«ቁም» ምልክት ባለበት ቦታ የሚመጣ ማንኛውም ተሽከርካሪ ወደ መስቀለኛ መንገዱ ከመግባቱ በፊት መቆም ግዴታ አለበት፤ ሌላ ተሽከርካሪ አለመኖሩ ይህን ግዴታ አያስቀርም። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-004
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.3/2.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F04"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ቅድሚያ ያለው መንገድ" }, correct: true }
+    - { text: { am: "ቅድሚያ ያለው መንገድ መጨረሻ" } }
+    - { text: { am: "ቁም፤ ከመስቀለኛ መንገድ በፊት መቆም ግዴታ ነው" } }
+    - { text: { am: "ለሚተላለፉ ተሽከርካሪዎችና መንገደኞች ቅድሚያ መስጠት ያስፈልጋል" } }
+  explanation: { am: "በጥቁር ክፈፍ ውስጥ ያለው ቢጫ አልማዝ (ሰያፍ አራት ማዕዘን) መንገዱ ቅድሚያ ያለው መንገድ መሆኑን ያሳያል። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-005
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.3/3.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F05"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ቅድሚያ ያለው መንገድ መጨረሻ" }, correct: true }
+    - { text: { am: "ቅድሚያ ያለው መንገድ" } }
+    - { text: { am: "የከተማ ክልልና የፍጥነት ገደቡ መጨረሻ" } }
+    - { text: { am: "የመኪና ማቆም ክልከላው መጨረሻ" } }
+  explanation: { am: "በሰያፍ መስመሮች የተሰረዘው ቢጫ አልማዝ «ቅድሚያ ያለው መንገድ» የሚለው ምልክት ትዕዛዝ የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-006
+  type: TRUE_FALSE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  media: signs/1.1.2.3/3.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F05"
+  text: { am: "ይህን ምልክት ካለፉ በኋላ እየተጓዙበት ያለው መንገድ ቅድሚያ ያለው መንገድ መሆኑ ይቀጥላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ይህ ምልክት «ቅድሚያ ያለው መንገድ» የሚለው ትዕዛዝ የሚያበቃበትን ቦታ ያሳያል፤ ከዚህ በኋላ መንገዱ ቅድሚያ የለውም። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-007
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.3/5.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F07"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ለሚተላለፉት ቅድሚያ ሰጥቶ በጥንቃቄ ማለፍ" }, correct: true }
+    - { text: { am: "መንገዱ ቅድሚያ ያለው መንገድ ነው" } }
+    - { text: { am: "ለአጭርም ሆነ ለረጅም ጊዜ ማቆም ክልክል ነው" } }
+    - { text: { am: "ወደፊት አደገኛ ሁኔታ እንዳለ ያስጠነቅቃል" } }
+  explanation: { am: "ጫፉ ወደ ታች የሆነው ሦስት ማዕዘን በመንገዱ ላይ ለሚተላለፉ ተሽከርካሪዎችና መንገደኞች ቅድሚያ ሰጥቶ በጥንቃቄ ማለፍ እንደሚያስፈልግ ያሳያል። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-008
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.2.3/5.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F07"
+  text: { am: "ይህ ምልክት ባለበት መገናኛ ላይ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ለሚተላለፉት ቅድሚያ ሰጥቶ በጥንቃቄ ማለፍ" }, correct: true }
+    - { text: { am: "ሁልጊዜ ሙሉ በሙሉ ቆሞ ጡሩንባ ማሰማት" } }
+    - { text: { am: "ቅድሚያ ስላለው ፍጥነቱን ሳይቀንስ ማለፍ" } }
+    - { text: { am: "ወደኋላ ተመልሶ ሌላ መንገድ መያዝ" } }
+  explanation: { am: "ይህ ምልክት ለሚተላለፉ ተሽከርካሪዎችና መንገደኞች ቅድሚያ ሰጥቶ በጥንቃቄ ማለፍን ያስገድዳል። ሁልጊዜ ሙሉ በሙሉ መቆምን የሚያስገድደው ስምንት ጎን ያለው የ«ቁም» ምልክት ነው። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-009
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.3-F03 fact:1.1.2.3-F07"
+  text: { am: "ስምንት ጎን ያለው የ«ቁም» ምልክትና ጫፉ ወደ ታች የሆነው ሦስት ማዕዘን ምልክት የሚለያዩት በምንድን ነው?" }
+  options:
+    - { text: { am: "«ቁም» ባለበት ሁልጊዜ መቆም ግዴታ ነው፤ በሦስት ማዕዘኑ ቅድሚያ ሰጥቶ በጥንቃቄ ማለፍ ይቻላል" }, correct: true }
+    - { text: { am: "በሦስት ማዕዘኑ ሁልጊዜ መቆም ግዴታ ነው፤ «ቁም» ባለበት ቅድሚያ ሰጥቶ በጥንቃቄ ማለፍ ይቻላል" } }
+    - { text: { am: "ሁለቱም ያለምንም ልዩነት ሁልጊዜ ሙሉ በሙሉ መቆምን ያስገድዳሉ" } }
+    - { text: { am: "ሁለቱም መንገዱ ቅድሚያ ያለው መንገድ መሆኑን ያሳያሉ" } }
+  explanation: { am: "የ«ቁም» ምልክት ወደ መስቀለኛ መንገድ ከመግባት በፊት መቆምን ያስገድዳል። ሦስት ማዕዘኑ ምልክት ደግሞ ለሚተላለፉት ቅድሚያ ሰጥቶ በጥንቃቄ ማለፍን ይጠይቃል። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-010
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.3/6.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F08"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የደሴቱን ቀኝ ይዞ ማሽከርከር ያስፈልጋል" }, correct: true }
+    - { text: { am: "የደሴቱን ግራ ይዞ ማሽከርከር ያስፈልጋል" } }
+    - { text: { am: "በደሴቱ ግራ ወይም ቀኝ በኩል ማለፍ ይቻላል" } }
+    - { text: { am: "ወደ ቀኝ መታጠፍ ክልክል ነው" } }
+  explanation: { am: "መጽሐፉ እንደሚለው ይህ ምልክት የደሴቱን ቀኝ ይዞ ማሽከርከር እንደሚያስፈልግ ያሳያል። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-011
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.3/7.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F09"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የደሴቱን ግራ ይዞ ማሽከርከር ያስፈልጋል" }, correct: true }
+    - { text: { am: "የደሴቱን ቀኝ ይዞ ማሽከርከር ያስፈልጋል" } }
+    - { text: { am: "በደሴቱ ግራ ወይም ቀኝ በኩል ማለፍ ይቻላል" } }
+    - { text: { am: "ወደ ግራ መታጠፍ ክልክል ነው" } }
+  explanation: { am: "መጽሐፉ እንደሚለው ይህ ምልክት የደሴቱን ግራ ይዞ ማሽከርከር እንደሚያስፈልግ ያሳያል። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-012
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.3/9.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F11"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ለእያንዳንዱ ረድፍ ተፈጻሚ የሚሆነውን የፍጥነት ወሰን" }, correct: true }
+    - { text: { am: "ለእያንዳንዱ ረድፍ የተፈቀዱትን የተሽከርካሪ ዓይነቶች" } }
+    - { text: { am: "ከፊት ካለው ተሽከርካሪ መያዝ ያለበትን ርቀት" } }
+    - { text: { am: "ወደ እያንዳንዱ ከተማ ያለውን ርቀት በኪሎ ሜትር" } }
+  explanation: { am: "በየረድፉ ላይ የተቀመጡት ቁጥሮች ለእያንዳንዱ ረድፍ ተፈጻሚ እንዲሆን የተቀመጠውን የፍጥነት ወሰን ያመለክታሉ። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-013
+  type: TRUE_FALSE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  media: signs/1.1.2.3/9.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F11"
+  text: { am: "ይህ ምልክት የሚያሳየው የፍጥነት ወሰን ለሁሉም ረድፎች አንድ ዓይነት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ምልክቱ ለእያንዳንዱ ረድፍ የተለየ የፍጥነት ወሰን ያሳያል፤ በየረድፉ ላይ የተጻፈውን ቁጥር መከተል ያስፈልጋል። (📖 1.1.2.3)" }

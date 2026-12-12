@@ -1,4 +1,4 @@
-import { Image, Pressable, View } from "react-native";
+import { Image, Pressable, View, type ImageSourcePropType } from "react-native";
 import { Check, X } from "lucide-react-native";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { haptics } from "@/utils/haptics";
@@ -20,6 +20,11 @@ export interface OptionCardProps {
   disabled?: boolean;
   /** Optional option image (uri). */
   imageUri?: string | null;
+  /**
+   * Optional option image as any image source: a bundled asset (number from
+   * require) or { uri }. Takes precedence over imageUri. Use resolveMedia().
+   */
+  imageSource?: ImageSourcePropType | null;
   /** Use A B C … instead of ሀ ለ ሐ … (e.g. English UI). Default false. */
   latinLetters?: boolean;
   /** Haptic tick on press (default true). */
@@ -57,6 +62,7 @@ export function OptionCard({
   onPress,
   disabled,
   imageUri,
+  imageSource,
   latinLetters = false,
   haptic = true,
   className,
@@ -97,8 +103,12 @@ export function OptionCard({
         )}
       </View>
       <View className="flex-1">
-        {imageUri ? (
-          <Image source={{ uri: imageUri }} resizeMode="contain" className="mb-2 h-28 w-full rounded-control" />
+        {imageSource || imageUri ? (
+          <Image
+            source={imageSource ?? { uri: imageUri as string }}
+            resizeMode="contain"
+            className="mb-2 h-28 w-full rounded-control"
+          />
         ) : null}
         <Text variant="body" className={state === "idle" || state === "dimmed" ? "text-ink dark:text-ink-dark" : "text-ink dark:text-ink-dark font-medium"}>
           {text}

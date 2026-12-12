@@ -1,0 +1,664 @@
+# Questions whose primary book section is 1.2.1 (speed limits).
+# Written in our own words against the checklist facts/1.2.1.md. Upserted by code. 
+
+- code: q-1.2.1-001
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F01"
+  text: { am: "አንድ አሽከርካሪ ደንቡ ከፈቀደው ከፍተኛ ፍጥነት በታች ማሽከርከር የሚኖርበት መቼ ነው?" }
+  options:
+    - { text: { am: "የመንገዱ፣ የትራፊኩ ወይም የታይነቱ ሁኔታ ከፍተኛውን ፍጥነት በማይፈቅድበት ጊዜ ሁሉ" }, correct: true }
+    - { text: { am: "የትራፊክ ፖሊስ በአካባቢው መኖሩን ባየ ጊዜ ብቻ" } }
+    - { text: { am: "ከከተማ ክልል ውጭ በሚጓዝበት ጊዜ ብቻ" } }
+    - { text: { am: "ተሳፋሪዎች ፍጥነት እንዲቀንስ በጠየቁት ጊዜ ብቻ" } }
+  explanation: { am: "ደንቡ የፈቀደው ፍጥነት ሁልጊዜ ተገቢ ፍጥነት አይደለም። አሽከርካሪው የመንገዱ ሁኔታ፣ የትራፊኩ ብዛት፣ ወደፊት የማየት አቅሙ እና ተሽከርካሪውን የመቆጣጠር ችሎታው ከሚፈቅዱለት ፍጥነት በላይ ማሽከርከር የለበትም። (📖 1.2.1)" }
+
+- code: q-1.2.1-002
+  type: TRUE_FALSE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.1-F01"
+  text: { am: "ደንቡ የፈቀደው ከፍተኛ ፍጥነት በማንኛውም ሁኔታ ሁልጊዜ ተገቢ ፍጥነት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የተፈቀደው ፍጥነት ከፍተኛ ወሰን ብቻ ነው፤ መንገዱ፣ ትራፊኩ ወይም ታይነቱ ካልፈቀደ አሽከርካሪው ከዚያ በታች ማሽከርከር አለበት። (📖 1.2.1)" }
+
+- code: q-1.2.1-003
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F02"
+  text: { am: "በአንድ መንገድ ላይ የተፈቀደውን ፍጥነት ለተወሰነ ጊዜ ወይም በቋሚነት ዝቅ ማድረግ የሚችለው ማን ነው?" }
+  options:
+    - { text: { am: "የመንገዶች ባለስልጣን" }, correct: true }
+    - { text: { am: "የተሽከርካሪው ባለቤት" } }
+    - { text: { am: "የአሽከርካሪዎች ማሰልጠኛ ተቋም" } }
+    - { text: { am: "የትራንስፖርት ማህበር" } }
+  explanation: { am: "ፍጥነት መገደብ አስፈላጊ ሆኖ ሲገኝ የመንገዶች ባለስልጣን በክልሉ ውስጥ ባለ በማንኛውም መንገድ ላይ የተፈቀደውን ፍጥነት ለጊዜው ወይም በቋሚነት ዝቅ ሊያደርግ ይችላል። (📖 1.2.1)" }
+
+- code: q-1.2.1-004
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F03"
+  text: { am: "የመንገዶች ባለስልጣን በአንድ መንገድ ላይ የፍጥነት ወሰን ዝቅ ሲያደርግ ውሳኔውን ለህዝብ የሚያሳውቀው እንዴት ነው?" }
+  options:
+    - { text: { am: "ተገቢውን የመንገድ ምልክት በመትከል" }, correct: true }
+    - { text: { am: "ለእያንዳንዱ አሽከርካሪ ደብዳቤ በመላክ" } }
+    - { text: { am: "በመንጃ ፈቃድ እድሳት ወቅት በመንገር" } }
+    - { text: { am: "ማሳወቅ አያስፈልገውም" } }
+  explanation: { am: "የፍጥነት ወሰን ዝቅ ሲደረግ አሽከርካሪዎች እንዲያውቁት ባለስልጣኑ ተገቢውን የመንገድ ምልክት በመትከል ለህዝብ ማሳወቅ ይኖርበታል። (📖 1.2.1)" }
+
+- code: q-1.2.1-005
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F04"
+  text: { am: "አንድ አሽከርካሪ ወደ እግረኛ ማቋረጫ ሲቃረብ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን ፍጥነት በከፍተኛ መጠን መቀነስ" }, correct: true }
+    - { text: { am: "ፍጥነቱን ሳይቀይር መብራቱን ብልጭ ድርግም ማድረግ" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ማቋረጫውን ቶሎ ማለፍ" } }
+    - { text: { am: "ፍጥነቱን ጠብቆ ጡሩምባ ማሰማት" } }
+  explanation: { am: "የእግረኛ ማቋረጫ ፍጥነት መቀነስ ግዴታ ከሆነባቸው ቦታዎች አንዱ ነው፤ አሽከርካሪው ሲቃረበው ፍጥነቱን በከፍተኛ መጠን መቀነስ አለበት። (📖 1.2.1)" }
+
+- code: q-1.2.1-006
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F04"
+  text: { am: "ከሚከተሉት ውስጥ አሽከርካሪ ሲቃረበው ፍጥነቱን በከፍተኛ መጠን መቀነስ ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "የኮረብታ ጫፍ" }, correct: true }
+    - { text: { am: "ቀጥ ያለ ሰፊ መንገድ" } }
+    - { text: { am: "ከሌሎች ተሽከርካሪዎች ነፃ የሆነ ሜዳማ መንገድ" } }
+    - { text: { am: "ሰፊ የመኪና ማቆሚያ ቦታ" } }
+  explanation: { am: "መስቀለኛ መንገድ፣ ጎባጣ ወይም ጠማማ መንገድ፣ የእግረኛ ማቋረጫ፣ ጠባብ ድልድይ፣ የኮረብታ ጫፍ ወይም ቁልቁለት ሲቃረብ ፍጥነትን በከፍተኛ መጠን መቀነስ ግዴታ ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-007
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F05"
+  text: { am: "በጠባብ ድልድይ ወይም በጠመዝማዛ መንገድ ላይ ሲጓዙ ትክክለኛው አነዳድ የቱ ነው?" }
+  options:
+    - { text: { am: "ፍጥነትን በከፍተኛ መጠን ቀንሶ ማሽከርከር" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ ቦታውን ቶሎ ማለፍ" } }
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ መቅደም" } }
+    - { text: { am: "በመንገዱ መሀል ላይ ማሽከርከር" } }
+  explanation: { am: "በጠባብ ድልድይ ላይ ወይም በጠባብ አሊያም በጠመዝማዛ መንገድ ላይ ሲጓዙ ፍጥነትን በከፍተኛ መጠን መቀነስ ግዴታ ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-008
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F06"
+  text: { am: "የማየት አቅም (ታይነት) በሚቀንስበት ወቅት አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ፍጥነቱን በከፍተኛ መጠን መቀነስ" }, correct: true }
+    - { text: { am: "የፍጥነት ወሰኑ እስከሚፈቅደው ድረስ መጓዝ" } }
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ በፍጥነት መቅደም" } }
+    - { text: { am: "ፍጥነቱን ሳይቀይር የመንገዱን መሀል መያዝ" } }
+  explanation: { am: "ታይነት ሲቀንስ አሽከርካሪው ከፊቱ ያለውን በጊዜ ማየትና ማቆም እንዲችል ፍጥነቱን በከፍተኛ መጠን መቀነስ አለበት። (📖 1.2.1)" }
+
+- code: q-1.2.1-009
+  type: TRUE_FALSE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.1-F07"
+  text: { am: "ለእግረኞች አደጋ ሊፈጠር ይችላል የሚል ስጋት ሲኖር፣ አሽከርካሪው በፍጥነት ወሰኑ ውስጥ እስካለ ድረስ ፍጥነቱን መቀነስ አይጠበቅበትም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ለእግረኞች ወይም ለሌሎች የመንገድ ተጠቃሚዎች አደጋ ሊፈጠር ይችላል የሚል ስጋት ባለበት በማንኛውም ጊዜ ፍጥነትን በከፍተኛ መጠን መቀነስ ግዴታ ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-010
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F08"
+  text: { am: "በአገራችን መንገዶች በመጀመሪያ ደረጃ በስንት ይመደባሉ?" }
+  options:
+    - { text: { am: "በሁለት፤ በከተማ ክልል ውስጥ ያሉ እና ከከተማ ክልል ውጭ ያሉ" }, correct: true }
+    - { text: { am: "በሁለት፤ የአስፋልት እና የጠጠር መንገዶች" } }
+    - { text: { am: "በሦስት፤ ፈጣን፣ መካከለኛ እና ዝግ መንገዶች" } }
+    - { text: { am: "በአራት፤ እንደ መንገዱ ስፋት" } }
+  explanation: { am: "መንገዶች በከተማ ክልል ውስጥ ያሉ እና ከከተማ ክልል ውጭ ያሉ ተብለው በሁለት ይመደባሉ፤ ከከተማ ውጭ ያሉት ደግሞ በሦስት ደረጃዎች ይከፈላሉ። (📖 1.2.1)" }
+
+- code: q-1.2.1-011
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F09"
+  text: { am: "ከከተማ ክልል ውጭ ያሉ መንገዶች በስንት ደረጃዎች ይከፈላሉ?" }
+  options:
+    - { text: { am: "በሦስት" }, correct: true }
+    - { text: { am: "በሁለት" } }
+    - { text: { am: "በአራት" } }
+    - { text: { am: "በአምስት" } }
+  explanation: { am: "ከከተማ ክልል ውጭ ያሉ መንገዶች 1ኛ፣ 2ኛ እና 3ኛ ደረጃ ተብለው በሦስት ደረጃዎች ይከፈላሉ። (📖 1.2.1)" }
+
+- code: q-1.2.1-012
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F10"
+  text: { am: "ሀገርን ከሀገር የሚያገናኝ መንገድ በየትኛው ደረጃ ይመደባል?" }
+  options:
+    - { text: { am: "1ኛ ደረጃ መንገድ" }, correct: true }
+    - { text: { am: "2ኛ ደረጃ መንገድ" } }
+    - { text: { am: "3ኛ ደረጃ መንገድ" } }
+    - { text: { am: "የከተማ ክልል መንገድ" } }
+  explanation: { am: "1ኛ ደረጃ መንገድ ሀገርን ከሀገር ያገናኛል፤ 2ኛ ደረጃ ክልልን ከክልል፣ 3ኛ ደረጃ ደግሞ የዞን፣ የወረዳ እና የቀበሌ መንገዶችን ያገናኛል። (📖 1.2.1)" }
+
+- code: q-1.2.1-013
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F11"
+  text: { am: "ክልልን ከክልል የሚያገናኝ መንገድ በየትኛው ደረጃ ይመደባል?" }
+  options:
+    - { text: { am: "2ኛ ደረጃ መንገድ" }, correct: true }
+    - { text: { am: "1ኛ ደረጃ መንገድ" } }
+    - { text: { am: "3ኛ ደረጃ መንገድ" } }
+    - { text: { am: "የከተማ ክልል መንገድ" } }
+  explanation: { am: "ክልልን ከክልል የሚያገናኘው 2ኛ ደረጃ መንገድ ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-014
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F12"
+  text: { am: "የዞን፣ የወረዳ እና የቀበሌ መንገዶችን የሚያገናኝ መንገድ በየትኛው ደረጃ ይመደባል?" }
+  options:
+    - { text: { am: "3ኛ ደረጃ መንገድ" }, correct: true }
+    - { text: { am: "1ኛ ደረጃ መንገድ" } }
+    - { text: { am: "2ኛ ደረጃ መንገድ" } }
+    - { text: { am: "የከተማ ክልል መንገድ" } }
+  explanation: { am: "የዞን፣ የወረዳ እና የቀበሌ መንገዶችን የሚያገናኘው 3ኛ ደረጃ መንገድ ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-015
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F10"
+  text: { am: "1ኛ ደረጃ መንገድ ምንን ያገናኛል?" }
+  options:
+    - { text: { am: "ሀገርን ከሀገር" }, correct: true }
+    - { text: { am: "ክልልን ከክልል" } }
+    - { text: { am: "የዞን፣ የወረዳ እና የቀበሌ መንገዶችን" } }
+    - { text: { am: "በከተማ ውስጥ ያሉ ሰፈሮችን" } }
+  explanation: { am: "1ኛ ደረጃ መንገድ ሀገርን ከሀገር የሚያገናኝ መንገድ ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-016
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F13"
+  text: { am: "በደንቡ የተቀመጠው የተሽከርካሪዎች የፍጥነት ገደብ የሚወሰነው በየትኞቹ ሁለት ነገሮች ነው?" }
+  options:
+    - { text: { am: "በተሽከርካሪው ጠቅላላ ክብደት እና በመንገዱ ደረጃ" }, correct: true }
+    - { text: { am: "በተሽከርካሪው የተመረተበት ዓመት እና በሞተሩ ጉልበት" } }
+    - { text: { am: "በአሽከርካሪው ዕድሜ እና በመንጃ ፈቃዱ ደረጃ" } }
+    - { text: { am: "በተሳፋሪዎች ብዛት እና በቀኑ ሰዓት" } }
+  explanation: { am: "የፍጥነት ገደብ ሠንጠረዡ ገደቡን በተሽከርካሪው ጠቅላላ ክብደት እና በመንገዱ ደረጃ (1ኛ፣ 2ኛ፣ 3ኛ ደረጃ ወይም ከተማ ክልል) ይወስናል። (📖 1.2.1)" }
+
+- code: q-1.2.1-017
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F14"
+  text: { am: "ጠቅላላ ክብደቱ እስከ 3500 ኪሎ ግራም የሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "100 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "80 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "70 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ እስከ 3500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ ያለው ከፍተኛ ፍጥነት 100 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-018
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F15"
+  text: { am: "ጠቅላላ ክብደቱ እስከ 3500 ኪሎ ግራም የሆነ ተሽከርካሪ በ2ኛ ደረጃ መንገድ ላይ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "70 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "100 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "80 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ እስከ 3500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ2ኛ ደረጃ መንገድ ላይ ያለው ከፍተኛ ፍጥነት 70 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-019
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F16"
+  text: { am: "ጠቅላላ ክብደቱ እስከ 3500 ኪሎ ግራም የሆነ ተሽከርካሪ በ3ኛ ደረጃ መንገድ ላይ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "60 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "70 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "50 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "40 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ እስከ 3500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ3ኛ ደረጃ መንገድ ላይ ያለው ከፍተኛ ፍጥነት 60 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-020
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F17"
+  text: { am: "ጠቅላላ ክብደቱ እስከ 3500 ኪሎ ግራም የሆነ ተሽከርካሪ በከተማ ክልል ውስጥ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "60 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "40 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "30 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "70 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ እስከ 3500 ኪሎ ግራም ለሆነ ተሽከርካሪ በከተማ ክልል ውስጥ ያለው ከፍተኛ ፍጥነት 60 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-021
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F18"
+  text: { am: "ጠቅላላ ክብደቱ ከ3500 እስከ 7500 ኪሎ ግራም የሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "80 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "100 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "70 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ ከ3500 እስከ 7500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ ያለው ከፍተኛ ፍጥነት 80 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-022
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F19"
+  text: { am: "ጠቅላላ ክብደቱ ከ3500 እስከ 7500 ኪሎ ግራም የሆነ ተሽከርካሪ በ2ኛ ደረጃ መንገድ ላይ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "60 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "70 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "50 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "80 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ ከ3500 እስከ 7500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ2ኛ ደረጃ መንገድ ላይ ያለው ከፍተኛ ፍጥነት 60 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-023
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F20"
+  text: { am: "ጠቅላላ ክብደቱ ከ3500 እስከ 7500 ኪሎ ግራም የሆነ ተሽከርካሪ በ3ኛ ደረጃ መንገድ ላይ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "50 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "40 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "30 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ ከ3500 እስከ 7500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ3ኛ ደረጃ መንገድ ላይ ያለው ከፍተኛ ፍጥነት 50 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-024
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F21"
+  text: { am: "ጠቅላላ ክብደቱ ከ3500 እስከ 7500 ኪሎ ግራም የሆነ ተሽከርካሪ በከተማ ክልል ውስጥ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "40 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "30 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "50 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ ከ3500 እስከ 7500 ኪሎ ግራም ለሆነ ተሽከርካሪ በከተማ ክልል ውስጥ ያለው ከፍተኛ ፍጥነት 40 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-025
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F22"
+  text: { am: "ጠቅላላ ክብደቱ ከ7500 ኪሎ ግራም በላይ የሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "70 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "80 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "100 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "50 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ ከ7500 ኪሎ ግራም በላይ ለሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ ያለው ከፍተኛ ፍጥነት 70 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-026
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F23"
+  text: { am: "ጠቅላላ ክብደቱ ከ7500 ኪሎ ግራም በላይ የሆነ ተሽከርካሪ በ2ኛ ደረጃ መንገድ ላይ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "50 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "70 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "40 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ ከ7500 ኪሎ ግራም በላይ ለሆነ ተሽከርካሪ በ2ኛ ደረጃ መንገድ ላይ ያለው ከፍተኛ ፍጥነት 50 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-027
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F24"
+  text: { am: "ጠቅላላ ክብደቱ ከ7500 ኪሎ ግራም በላይ የሆነ ተሽከርካሪ በ3ኛ ደረጃ መንገድ ላይ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "40 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "50 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "30 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ ከ7500 ኪሎ ግራም በላይ ለሆነ ተሽከርካሪ በ3ኛ ደረጃ መንገድ ላይ ያለው ከፍተኛ ፍጥነት 40 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-028
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F25"
+  text: { am: "ጠቅላላ ክብደቱ ከ7500 ኪሎ ግራም በላይ የሆነ ተሽከርካሪ በከተማ ክልል ውስጥ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "30 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "40 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "50 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "በፍጥነት ገደብ ሠንጠረዡ መሰረት ጠቅላላ ክብደቱ ከ7500 ኪሎ ግራም በላይ ለሆነ ተሽከርካሪ በከተማ ክልል ውስጥ ያለው ከፍተኛ ፍጥነት 30 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-029
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F17"
+  text: { am: "ጠቅላላ ክብደቱ 2000 ኪሎ ግራም የሆነ የቤት መኪና በከተማ ክልል ውስጥ ሲጓዝ ማለፍ የሌለበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "60 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "40 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "100 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "70 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "2000 ኪሎ ግራም እስከ 3500 ኪሎ ግራም በሚለው ምድብ ውስጥ ይገባል፤ ይህ ምድብ በከተማ ክልል ውስጥ ቢበዛ 60 ኪ.ሜ በሰዓት ይፈቀድለታል። (📖 1.2.1)" }
+
+- code: q-1.2.1-030
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F25"
+  text: { am: "ጠቅላላ ክብደቱ 12,000 ኪሎ ግራም የሆነ የጭነት ተሽከርካሪ በከተማ ክልል ውስጥ ሊያሽከረክር የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "30 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "40 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "50 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "12,000 ኪሎ ግራም ከ7500 ኪሎ ግራም በላይ ነው፤ ይህ ምድብ በከተማ ክልል ውስጥ ቢበዛ 30 ኪ.ሜ በሰዓት ብቻ ይፈቀድለታል፤ ይህም በሠንጠረዡ ውስጥ ዝቅተኛው ገደብ ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-031
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F14 fact:1.2.1-F10"
+  text: { am: "ጠቅላላ ክብደቱ 3000 ኪሎ ግራም የሆነ ተሽከርካሪ ሀገርን ከሀገር በሚያገናኝ መንገድ ላይ ሊጓዝ የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "100 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "80 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "70 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "ሀገርን ከሀገር የሚያገናኘው 1ኛ ደረጃ መንገድ ነው፤ እስከ 3500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ ከፍተኛው ፍጥነት 100 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-032
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F23 fact:1.2.1-F11"
+  text: { am: "ጠቅላላ ክብደቱ 9000 ኪሎ ግራም የሆነ የጭነት ተሽከርካሪ ክልልን ከክልል በሚያገናኝ መንገድ ላይ ሊጓዝ የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "50 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "70 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "40 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "ክልልን ከክልል የሚያገናኘው 2ኛ ደረጃ መንገድ ነው፤ ከ7500 ኪሎ ግራም በላይ ለሆነ ተሽከርካሪ በ2ኛ ደረጃ መንገድ ላይ ከፍተኛው ፍጥነት 50 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-033
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F18"
+  text: { am: "ጠቅላላ ክብደቱ 5000 ኪሎ ግራም የሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ ሊጓዝ የሚችልበት ከፍተኛ ፍጥነት ስንት ነው?" }
+  options:
+    - { text: { am: "80 ኪ.ሜ በሰዓት" }, correct: true }
+    - { text: { am: "100 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "70 ኪ.ሜ በሰዓት" } }
+    - { text: { am: "60 ኪ.ሜ በሰዓት" } }
+  explanation: { am: "5000 ኪሎ ግራም ከ3500 እስከ 7500 ኪሎ ግራም በሚለው ምድብ ውስጥ ይገባል፤ ይህ ምድብ በ1ኛ ደረጃ መንገድ ላይ ቢበዛ 80 ኪ.ሜ በሰዓት ይፈቀድለታል። (📖 1.2.1)" }
+
+- code: q-1.2.1-034
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F21"
+  text: { am: "በከተማ ክልል ውስጥ ከፍተኛው የፍጥነት ገደብ 40 ኪ.ሜ በሰዓት የሆነው ጠቅላላ ክብደቱ ምን ያህል ለሆነ ተሽከርካሪ ነው?" }
+  options:
+    - { text: { am: "ከ3500 እስከ 7500 ኪሎ ግራም" }, correct: true }
+    - { text: { am: "እስከ 3500 ኪሎ ግራም" } }
+    - { text: { am: "ከ7500 ኪሎ ግራም በላይ" } }
+  explanation: { am: "በከተማ ክልል ውስጥ እስከ 3500 ኪሎ ግራም ለሆነ 60፣ ከ3500 እስከ 7500 ኪሎ ግራም ለሆነ 40፣ ከ7500 ኪሎ ግራም በላይ ለሆነ ደግሞ 30 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-035
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F22"
+  text: { am: "በ1ኛ ደረጃ መንገድ ላይ ከፍተኛው የፍጥነት ገደብ 70 ኪ.ሜ በሰዓት የሆነው ጠቅላላ ክብደቱ ምን ያህል ለሆነ ተሽከርካሪ ነው?" }
+  options:
+    - { text: { am: "ከ7500 ኪሎ ግራም በላይ" }, correct: true }
+    - { text: { am: "እስከ 3500 ኪሎ ግራም" } }
+    - { text: { am: "ከ3500 እስከ 7500 ኪሎ ግራም" } }
+  explanation: { am: "በ1ኛ ደረጃ መንገድ ላይ እስከ 3500 ኪሎ ግራም ለሆነ 100፣ ከ3500 እስከ 7500 ኪሎ ግራም ለሆነ 80፣ ከ7500 ኪሎ ግራም በላይ ለሆነ ደግሞ 70 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-036
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F14"
+  text: { am: "በደንቡ ከተቀመጡት የፍጥነት ገደቦች ከፍተኛው 100 ኪ.ሜ በሰዓት ነው። ይህ የሚፈቀደው ለየትኛው ተሽከርካሪ እና በየትኛው መንገድ ላይ ነው?" }
+  options:
+    - { text: { am: "እስከ 3500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ" }, correct: true }
+    - { text: { am: "እስከ 3500 ኪሎ ግራም ለሆነ ተሽከርካሪ በከተማ ክልል ውስጥ" } }
+    - { text: { am: "ከ3500 እስከ 7500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ" } }
+    - { text: { am: "ከ7500 ኪሎ ግራም በላይ ለሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ" } }
+  explanation: { am: "100 ኪ.ሜ በሰዓት የሚፈቀደው ጠቅላላ ክብደቱ እስከ 3500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ1ኛ ደረጃ መንገድ ላይ ብቻ ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-037
+  type: TRUE_FALSE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.1-F16 fact:1.2.1-F17"
+  text: { am: "ጠቅላላ ክብደቱ እስከ 3500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ3ኛ ደረጃ መንገድ ላይም ሆነ በከተማ ክልል ውስጥ ያለው የፍጥነት ገደብ ተመሳሳይ (60 ኪ.ሜ በሰዓት) ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። እስከ 3500 ኪሎ ግራም ለሆነ ተሽከርካሪ በ3ኛ ደረጃ መንገድም ሆነ በከተማ ክልል ውስጥ ገደቡ 60 ኪ.ሜ በሰዓት ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-038
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F26"
+  text: { am: "ለህዝብ ደህንነት አስፈላጊ ሆኖ ሲገኝ፣ በአንድ መንገድ ወይም ድልድይ ላይ የሚጓዙ ተሽከርካሪዎች ምን እንዲያደርጉ ይገደዳሉ?" }
+  options:
+    - { text: { am: "ፍጥነታቸውን በሠንጠረዡ ከተቀመጠው ወሰን በታች ዝቅ እንዲያደርጉ" }, correct: true }
+    - { text: { am: "ፍጥነታቸውን ከሠንጠረዡ ወሰን በላይ እንዲጨምሩ" } }
+    - { text: { am: "መንገዱን ትተው በሌላ መንገድ ብቻ እንዲጓዙ" } }
+    - { text: { am: "በምሽት ጊዜ ብቻ እንዲጓዙ" } }
+  explanation: { am: "ለህዝብ ደህንነት አስፈላጊ ሆኖ ሲገኝ በመንገዱ በሙሉ ወይም በከፊሉ አሊያም በድልድይ ላይ ልዩ የፍጥነት ወሰን ይወሰናል፤ ተሽከርካሪዎች ፍጥነታቸውን ከሠንጠረዡ ወሰን በታች ዝቅ ማድረግ አለባቸው። (📖 1.2.1)" }
+
+- code: q-1.2.1-039
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F27"
+  text: { am: "ከከተማ ክልል ውጭ ላሉ መንገዶች የፍጥነት ወሰን የመወሰን ኃላፊነት የተሰጠው ለማን ነው?" }
+  options:
+    - { text: { am: "ለኢትዮጵያ መንገዶች ባለስልጣን" }, correct: true }
+    - { text: { am: "ለማዘጋጃ ቤቶች" } }
+    - { text: { am: "ለፌዴራል ፖሊስ" } }
+    - { text: { am: "ለትራንስፖርት ማህበራት" } }
+  explanation: { am: "ከከተማ ክልል ውጭ ላሉ መንገዶች የፍጥነት ወሰን የመወሰን ኃላፊነትና ውክልና የኢትዮጵያ መንገዶች ባለስልጣን ነው፤ በከተማ ክልል ውስጥ ግን ለክልሎችና ለማዘጋጃ ቤቶች ተሰጥቷል። (📖 1.2.1)" }
+
+- code: q-1.2.1-040
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F28"
+  text: { am: "በከተማ ክልል ውስጥ ከሠንጠረዡ የተለየ የፍጥነት ወሰን እንደ አስፈላጊነቱ የመወሰን ኃላፊነት በውክልና የተሰጠው ለማን ነው?" }
+  options:
+    - { text: { am: "ለክልሎች እና ለማዘጋጃ ቤቶች" }, correct: true }
+    - { text: { am: "ለኢትዮጵያ መንገዶች ባለስልጣን ብቻ" } }
+    - { text: { am: "ለትራፊክ ፖሊስ ተቆጣጣሪዎች" } }
+    - { text: { am: "ለአሽከርካሪዎች ማህበር" } }
+  explanation: { am: "በከተማ ክልል ውስጥ ከሠንጠረዡ የተለየ የፍጥነት ወሰን የመወሰን ኃላፊነት በየከተማቸው እንዲተገብሩት ለክልሎች እና ለማዘጋጃ ቤቶች በውክልና ተሰጥቷል። (📖 1.2.1)" }
+
+- code: q-1.2.1-041
+  type: TRUE_FALSE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.1-F27"
+  text: { am: "ከከተማ ክልል ውጭ ያሉ መንገዶችን የፍጥነት ወሰን የመወሰን ኃላፊነት የማዘጋጃ ቤቶች ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከከተማ ክልል ውጭ ያሉ መንገዶችን የፍጥነት ወሰን የሚወስነው የኢትዮጵያ መንገዶች ባለስልጣን ነው፤ ማዘጋጃ ቤቶች የሚወስኑት በከተማቸው ውስጥ ያለውን ነው። (📖 1.2.1)" }
+
+- code: q-1.2.1-042
+  type: SINGLE_CHOICE
+  topic: rules.speed
+  sections: ["1.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.1-F29"
+  text: { am: "ልዩ የፍጥነት ወሰን ሲወሰን ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "ወሰኑን የሚገልጽ የመንገድ ምልክት በግልጽ በሚታይ ቦታ መተከል አለበት" }, correct: true }
+    - { text: { am: "ወሰኑ በጋዜጣ ላይ ብቻ መታወጅ አለበት" } }
+    - { text: { am: "ምልክት ሳያስፈልግ ወዲያውኑ ተግባራዊ ይሆናል" } }
+    - { text: { am: "አሽከርካሪዎች ፈቃዳቸውን ሲያድሱ ብቻ ይነገራቸዋል" } }
+  explanation: { am: "የትኛውም ልዩ የፍጥነት ወሰን ሲወሰን ወሰኑን የሚገልጽ የመንገድ ምልክት በመንገዱ ወይም በድልድዩ ላይ በግልጽ በሚታይ ቦታ መተከል አለበት። (📖 1.2.1)" }

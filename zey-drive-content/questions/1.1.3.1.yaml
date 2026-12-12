@@ -1,0 +1,142 @@
+# Questions whose primary book section is 1.1.3.1 (functions of road lines and paint).
+# Written in our own words from facts/1.1.3.1.md. Upserted by code.
+
+- code: q-1.1.3.1-001
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.1-F01"
+  text: { am: "የመንገድ ላይ መስመሮችና ቅቦች ከሚሰጡት አገልግሎት አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ወደ ተቃራኒው ረድፍ ገብቶ መቅደም የሚፈቀድበትንና የማይፈቀድበትን ቦታ ማሳየት" }, correct: true }
+    - { text: { am: "የመንገዱን ርዝመት በኪሎ ሜትር ማሳየት" } }
+    - { text: { am: "የነዳጅ ማደያዎች ያሉበትን ቦታ መጠቆም" } }
+    - { text: { am: "የተሽከርካሪዎችን የመጫን አቅም መወሰን" } }
+  explanation: { am: "መስመሮቹ ወደ ተቃራኒው አቅጣጫ ረድፍ ገብቶ መቅደም የት እንደሚፈቀድና የት እንደማይፈቀድ ያሳያሉ። (📖 1.1.3.1)" }
+
+- code: q-1.1.3.1-002
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.1-F02"
+  text: { am: "ለመታጠፍና ዞሮ ለመመለስ የሚያገለግለውን ረድፍ የሚለየው ምንድን ነው?" }
+  options:
+    - { text: { am: "በመንገዱ ላይ የሚሰመሩ መስመሮችና ቅቦች" }, correct: true }
+    - { text: { am: "የተሽከርካሪው ፍሬቻ" } }
+    - { text: { am: "የመንገድ ዳር የፍጥነት ገደብ ምልክት" } }
+    - { text: { am: "የመንገድ ዳር መብራት ምሰሶዎች" } }
+  explanation: { am: "የመንገድ ላይ መስመሮችና ቅቦች ለመታጠፍና ዞሮ ለመመለስ የሚያገለግለውን ረድፍ ይለያሉ። (📖 1.1.3.1)" }
+
+- code: q-1.1.3.1-003
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.1-F03"
+  text: { am: "በትራፊክ መብራት አካባቢ ተሽከርካሪዎች የሚቆሙበትን ቦታ የሚወስነው ምንድን ነው?" }
+  options:
+    - { text: { am: "በመንገዱ ላይ የተሰመረው መስመር" }, correct: true }
+    - { text: { am: "የትራፊክ መብራቱ ምሰሶ የቆመበት ቦታ" } }
+    - { text: { am: "የመገናኛው መሀል" } }
+    - { text: { am: "የእግረኛ ማቋረጫው መሀል" } }
+  explanation: { am: "በትራፊክ መብራት አካባቢ ተሽከርካሪዎች የሚቆሙበትን ቦታ የሚወስነው በመንገዱ ላይ የተሰመረው መስመር ነው። (📖 1.1.3.1)" }
+
+- code: q-1.1.3.1-004
+  type: TRUE_FALSE
+  topic: markings.lines
+  sections: ["1.1.3.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.3.1-F04"
+  text: { am: "የመንገድ ላይ መስመሮች የመንገዱን መሀልና ጠርዝ ያሳያሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "የመንገዱን መሀልና ጠርዝ ማሳየት ከመስመሮቹ ተግባራት አንዱ ነው። (📖 1.1.3.1)" }
+
+- code: q-1.1.3.1-005
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.1-F05"
+  text: { am: "ከሚከተሉት ውስጥ የመንገድ ላይ መስመሮችና ቅቦች ተግባር የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "እግረኞች መንገድ የሚያቋርጡበትን የተከለለ ቦታ ማመልከት" }, correct: true }
+    - { text: { am: "የአሽከርካሪውን የመንጃ ፈቃድ ደረጃ ማሳየት" } }
+    - { text: { am: "የመንገዱን ርዝመት በኪሎ ሜትር ማሳየት" } }
+    - { text: { am: "የተሽከርካሪዎችን የመጫን አቅም መወሰን" } }
+  explanation: { am: "መስመሮቹ እግረኞች መንገድ የሚያቋርጡበትን የተከለለ ቦታ ያመለክታሉ። (📖 1.1.3.1)" }
+
+- code: q-1.1.3.1-006
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.1-F06"
+  text: { am: "አንድን መንገድ ለሁለት ከፍሎ ሁለት ነጠላ መንገዶች የሚያደርገው ምንድን ነው?" }
+  options:
+    - { text: { am: "በመንገዱ ላይ የሚሰመር መስመር" }, correct: true }
+    - { text: { am: "የመንገድ ዳር የፍጥነት ገደብ ምልክት" } }
+    - { text: { am: "የትራፊክ መብራት" } }
+    - { text: { am: "የአሽከርካሪዎች የእጅ ምልክት" } }
+  explanation: { am: "በመንገዱ ላይ የሚሰመር መስመር አንድን መንገድ ለሁለት ከፍሎ ሁለት ነጠላ መንገዶች ያደርገዋል። (📖 1.1.3.1)" }
+
+- code: q-1.1.3.1-007
+  type: TRUE_FALSE
+  topic: markings.lines
+  sections: ["1.1.3.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.3.1-F07"
+  text: { am: "በባለ አንድ አቅጣጫ መንገድ ላይ የሚሰመሩ መስመሮች መንገዱን በረድፎች ይከፋፍላሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "ባለ አንድ አቅጣጫ መንገድን በረድፎች መከፋፈል ከመስመሮቹ ተግባራት አንዱ ነው። (📖 1.1.3.1)" }
+
+- code: q-1.1.3.1-008
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.1-F08"
+  text: { am: "የመንገድ ዳር ምልክት መትከል በሚያስቸግርበት ቦታ የምልክቱን ሥራ ተክቶ የሚሠራው ምንድን ነው?" }
+  options:
+    - { text: { am: "የመንገድ ላይ መስመርና ቅብ" }, correct: true }
+    - { text: { am: "የአሽከርካሪዎች የእጅ ምልክት" } }
+    - { text: { am: "የተሽከርካሪ ጡሩምባ" } }
+    - { text: { am: "የመንገድ ዳር መብራት" } }
+  explanation: { am: "ምልክት መትከል በሚያስቸግርበት ቦታ መስመሮችና ቅቦች የመንገድ ዳር ምልክቱን ሥራ ተክተው ይሠራሉ። (📖 1.1.3.1)" }
+
+- code: q-1.1.3.1-009
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.3.1-F02 fact:1.1.3.1-F05 fact:1.1.3.1-F07"
+  text: { am: "ከሚከተሉት ውስጥ የመንገድ ላይ መስመሮችና ቅቦች ተግባር የማይሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪዎችን የመጫን አቅም መወሰን" }, correct: true }
+    - { text: { am: "ለመታጠፍና ዞሮ ለመመለስ የሚያገለግለውን ረድፍ መለየት" } }
+    - { text: { am: "እግረኞች የሚያቋርጡበትን ቦታ ማመልከት" } }
+    - { text: { am: "ባለ አንድ አቅጣጫ መንገድን በረድፎች መከፋፈል" } }
+  explanation: { am: "የመጫን አቅም በመስመር አይወሰንም። ሌሎቹ ሦስቱ ግን የመስመሮችና የቅቦች ተግባራት ናቸው። (📖 1.1.3.1)" }

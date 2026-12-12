@@ -1,0 +1,80 @@
+# Questions whose primary book section is 1.1 (road signs: introduction).
+# Written in our own words from facts/1.1.md. Upserted by code.
+
+- code: q-1.1-001
+  type: SINGLE_CHOICE
+  topic: signs
+  sections: ["1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1-F02"
+  text: { am: "ዓለም አቀፍ የመንገድ ዳር ምልክቶች በሚያስተላልፉት መልዕክት መሠረት በስንት ዋና ዋና ቡድኖች ይመደባሉ?" }
+  options:
+    - { text: { am: "በሦስት" }, correct: true }
+    - { text: { am: "በሁለት" } }
+    - { text: { am: "በአራት" } }
+    - { text: { am: "በአምስት" } }
+  explanation: { am: "ዓለም አቀፍ የመንገድ ዳር ምልክቶች በሦስት ዋና ዋና ቡድኖች ይመደባሉ፦ የሚያስጠነቅቁ፣ የሚቆጣጠሩ እና መረጃ የሚሰጡ። (📖 1.1)" }
+
+- code: q-1.1-002
+  type: SINGLE_CHOICE
+  topic: signs
+  sections: ["1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1-F02"
+  text: { am: "ከሚከተሉት ውስጥ ከሦስቱ ዋና ዋና የመንገድ ዳር ምልክቶች ቡድኖች አንዱ ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሚያስቀጡ ምልክቶች" }, correct: true }
+    - { text: { am: "የሚያስጠነቅቁ ምልክቶች" } }
+    - { text: { am: "የሚቆጣጠሩ ምልክቶች" } }
+    - { text: { am: "መረጃ የሚሰጡ ምልክቶች" } }
+  explanation: { am: "ሦስቱ ዋና ዋና ቡድኖች የሚያስጠነቅቁ፣ የሚቆጣጠሩ እና መረጃ የሚሰጡ ምልክቶች ናቸው፤ «የሚያስቀጡ ምልክቶች» የሚባል ቡድን የለም። (📖 1.1)" }
+
+- code: q-1.1-003
+  type: SINGLE_CHOICE
+  topic: signs
+  sections: ["1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1-F03"
+  text: { am: "አንድ የመንገድ ዳር ምልክት ምን ዓይነት መልዕክት እንደያዘ ለመለየት ዋና ፍንጭ የሚሰጠው ምንድን ነው?" }
+  options:
+    - { text: { am: "የምልክቱ ቀለምና ቅርጽ" }, correct: true }
+    - { text: { am: "የምልክቱ የተተከለበት ከፍታ" } }
+    - { text: { am: "የምልክቱ መጠን (ትልቅ ወይም ትንሽ መሆኑ)" } }
+    - { text: { am: "ምልክቱ የተሠራበት የብረት ዓይነት" } }
+  explanation: { am: "የአንድ ምልክት ቀለምና ቅርጽ ምን ዓይነት መልዕክት እንደያዘ ለመለየት ዋና ፍንጭ ነው፤ ለምሳሌ ሦስት ማዕዘንና ቀይ ጠርዝ ያለው ምልክት የሚያስጠነቅቅ ነው። (📖 1.1)" }
+
+- code: q-1.1-004
+  type: SINGLE_CHOICE
+  topic: signs
+  sections: ["1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1-F01"
+  text: { am: "ከሚከተሉት ውስጥ የመንገድ ዳር ምልክቶች ለመንገድ ተጠቃሚዎች የሚያሳውቁት የትኛውን ነው?" }
+  options:
+    - { text: { am: "የአገልግሎት መስጫ ተቋማት የሚገኙበትን ርቀት" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ መጠን" } }
+    - { text: { am: "የአሽከርካሪውን የመንጃ ፈቃድ ደረጃ" } }
+    - { text: { am: "የተሽከርካሪውን የጥገና ቀን" } }
+  explanation: { am: "የመንገድ ዳር ምልክቶች ስለ ትራንስፖርት ሕግና ደንብ፣ ስለ አደገኛ ቦታዎች፣ የአገልግሎት መስጫ ተቋማት ስለሚገኙበት ርቀትና መንገዶች ወዴት እንደሚያደርሱ ያሳውቃሉ። (📖 1.1)" }
+
+- code: q-1.1-005
+  type: TRUE_FALSE
+  topic: signs
+  sections: ["1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1-F01"
+  text: { am: "የመንገድ ዳር ምልክቶች የትራፊክ እንቅስቃሴን ለመቆጣጠርና ለማቀላጠፍ የሚያገለግሉ መሣሪያዎች ናቸው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የመንገድ ዳር ምልክቶች የትራፊክ እንቅስቃሴን ይቆጣጠራሉ፣ ያቀላጥፋሉም፤ አሽከርካሪዎች ከመንገዱ ሁኔታ ጋር ተስማምተው እንዲያሽከረክሩም ያግዛሉ። (📖 1.1)" }

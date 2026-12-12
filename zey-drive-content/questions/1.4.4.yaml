@@ -1,0 +1,78 @@
+# Questions whose primary book section is 1.4.4 (suspending a licence).
+# Written in our own words against facts/1.4.4.md. Upserted by code.
+
+- code: q-1.4.4-001
+  type: SINGLE_CHOICE
+  topic: licences.suspension
+  sections: ["1.4.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.4-F01"
+  text: { am: "የመንጃ ፈቃድ ማገጃ ሁኔታ ሲያጋጥም ፈቃድ ሰጪው አካል ባለፈቃዱን ምን እንዲያደርግ ሊያስገድደው ይችላል?" }
+  options:
+    - { text: { am: "የጤና ምርመራ እንዲያደርግ፣ የችሎታ ፈተና እንዲወስድ ወይም ሁለቱንም" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የቴክኒክ ምርመራ እንዲያስደርግ" } }
+    - { text: { am: "ለሌላ ምድብ ፈቃድ አዲስ ማመልከቻ እንዲያቀርብ" } }
+    - { text: { am: "የትምህርት ማስረጃውን እንደገና እንዲያቀርብ" } }
+  explanation: { am: "በእንደዚህ ዓይነት ሁኔታ ፈቃድ ሰጪው አካል ባለፈቃዱ የጤና ምርመራ እንዲያደርግ፣ የችሎታ ማረጋገጫ ፈተና እንዲወስድ ወይም ሁለቱንም እንዲፈጽም ሊያስገድደው፣ ፈቃዱንም ሊያግድ ይችላል። (📖 1.4.4)" }
+
+- code: q-1.4.4-002
+  type: SINGLE_CHOICE
+  topic: licences.suspension
+  sections: ["1.4.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.4-F02 fact:1.4.4-F03 fact:1.4.4-F04"
+  text: { am: "ከሚከተሉት ውስጥ ፈቃድ ሰጪው አካል መንጃ ፈቃድን ለማገድ የሚያበቃው ምክንያት ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ባለፈቃዱ መኖሪያውን ወደ ሌላ ከተማ መቀየሩ" }, correct: true }
+    - { text: { am: "የባለፈቃዱ የትራፊክ ደንብ መተላለፍ ጥፋቶች ሪከርድ" } }
+    - { text: { am: "ባለፈቃዱ የጤንነት ችግር ሲገጥመው" } }
+    - { text: { am: "የባለፈቃዱ የማሽከርከር ችሎታ አጥጋቢ አለመሆኑ ሲረጋገጥ" } }
+  explanation: { am: "ፈቃድ ሊታገድ የሚችለው በትራፊክ ጥፋቶች ሪከርድ፣ በጤንነት ችግር ወይም የማሽከርከር ችሎታ አጥጋቢ አለመሆኑ ሲረጋገጥ ነው። መኖሪያ መቀየር ከነዚህ ውስጥ የለም። (📖 1.4.4)" }
+
+- code: q-1.4.4-003
+  type: SINGLE_CHOICE
+  topic: licences.suspension
+  sections: ["1.4.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.4-F02"
+  text: { am: "አንድ አሽከርካሪ የበርካታ የትራፊክ ደንብ መተላለፍ ጥፋቶች ሪከርድ አለው። ፈቃድ ሰጪው አካል ምን ሊያደርግ ይችላል?" }
+  options:
+    - { text: { am: "ምርመራ ወይም ፈተና እንዲወስድ አስገድዶ ፈቃዱን ሊያግድ ይችላል" }, correct: true }
+    - { text: { am: "ፈቃዱን ወደ ከፍተኛ ምድብ ሊያሳድግለት ይችላል" } }
+    - { text: { am: "የፈቃዱን የጸና ጊዜ ወደ ስምንት ዓመት ሊያራዝምለት ይችላል" } }
+    - { text: { am: "ሪከርዱ ብቻውን ምንም እርምጃ አያስወስድም" } }
+  explanation: { am: "የትራፊክ ደንብ መተላለፍ ጥፋቶች ሪከርድ ፈቃድ ሰጪው አካል ምርመራ ወይም ፈተና እንዲደረግ አስገድዶ ፈቃዱን እንዲያግድ ከሚያበቁት ምክንያቶች አንዱ ነው። (📖 1.4.4)" }
+
+- code: q-1.4.4-004
+  type: TRUE_FALSE
+  topic: licences.suspension
+  sections: ["1.4.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.4-F03"
+  text: { am: "የባለፈቃዱ የጤንነት ሁኔታ ችግር ሲገጥመው ፈቃድ ሰጪው አካል መንጃ ፈቃዱን ሊያግድ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "የጤንነት ችግር ፈቃድ ሰጪው አካል የጤና ምርመራ እንዲደረግ አስገድዶ ፈቃዱን ሊያግድ ከሚችልባቸው ሁኔታዎች አንዱ ነው። (📖 1.4.4)" }
+
+- code: q-1.4.4-005
+  type: TRUE_FALSE
+  topic: licences.suspension
+  sections: ["1.4.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.4-F02 fact:1.4.4-F03 fact:1.4.4-F04"
+  text: { am: "ፈቃድ ሰጪው አካል መንጃ ፈቃድን ሊያግድ የሚችለው የትራፊክ ጥፋት ሪከርድ ሲኖር ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "የትራፊክ ጥፋት ሪከርድ ብቻ አይደለም፤ የጤንነት ችግር ሲገጥም ወይም የማሽከርከር ችሎታ አጥጋቢ አለመሆኑ ሲረጋገጥም ፈቃድ ሊታገድ ይችላል። (📖 1.4.4)" }

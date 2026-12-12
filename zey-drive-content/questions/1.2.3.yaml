@@ -1,0 +1,188 @@
+# Questions whose primary book section is 1.2.3 (emergency-service vehicles).
+# Written in our own words against the checklist facts/1.2.3.md. Upserted by code.
+
+- code: q-1.2.3-001
+  type: SINGLE_CHOICE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.3-F01"
+  text: { am: "የየአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪ ከአንዳንድ የትራፊክ ህጎች ነፃ የሚሆነው መቼ ነው?" }
+  options:
+    - { text: { am: "ተግባሩን በሚወጣበት (በሥራ ላይ ባለበት) ወቅት" }, correct: true }
+    - { text: { am: "በማንኛውም ጊዜ፣ ተሽከርካሪው የአደጋ አገልግሎት ስለሆነ" } }
+    - { text: { am: "ሥራውን ጨርሶ ወደ ጣቢያው ሲመለስ" } }
+    - { text: { am: "በምሽት ጊዜ ብቻ" } }
+  explanation: { am: "የየአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪ ልዩ ፈቃዶቹን የሚያገኘው ተግባሩን በሚወጣበት ወቅት ብቻ ነው። (📖 1.2.3)" }
+
+- code: q-1.2.3-002
+  type: SINGLE_CHOICE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.3-F02"
+  text: { am: "በተግባር ላይ ያለ የየአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪ እንዲያደርግ ከሚፈቀድለት ውስጥ የቱ ነው?" }
+  options:
+    - { text: { am: "የትኛውም ደንብ የሚጥለውን የማቆም ግዴታ ሳይጠብቅ ተሽከርካሪውን ማቆም" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ለግል ጉዳዩ መጠቀም" } }
+    - { text: { am: "ሌሎች አሽከርካሪዎችን መቅጣት" } }
+    - { text: { am: "ሥራ ላይ ባይሆንም ከፍጥነት ወሰን በላይ ማሽከርከር" } }
+  explanation: { am: "በተግባር ላይ ያለ የየአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪ ደንቦች የሚጥሉትን የማቆም ግዴታ ሳይጠብቅ ማቆም ይፈቀድለታል፤ ይህ ፈቃድ ግን ከሥራው ውጭ አይሠራም። (📖 1.2.3)" }
+
+- code: q-1.2.3-003
+  type: SINGLE_CHOICE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.3-F03"
+  text: { am: "በተግባር ላይ ያለ የአደጋ አገልግሎት ተሽከርካሪ “ቁም” የሚል ምልክት ላይ ሲደርስ ምን ማድረግ ይፈቀድለታል?" }
+  options:
+    - { text: { am: "ፍጥነቱን ቀንሶ አደጋ በማያደርስ ሁኔታ ሳይቆም ማለፍ" }, correct: true }
+    - { text: { am: "ፍጥነቱን ሳይቀንስ በሙሉ ፍጥነት ማለፍ" } }
+    - { text: { am: "ሁልጊዜ ቆሞ ቅድሚያ መስጠት አለበት" } }
+    - { text: { am: "ሳይቆም ማለፍ የሚችለው በምሽት ብቻ ነው" } }
+  explanation: { am: "በተግባር ላይ ያለ የአደጋ አገልግሎት ተሽከርካሪ “ቁም” ምልክት ላይ ሳይቆም ማለፍ ይችላል፤ ነገር ግን ፍጥነቱን ቀንሶ አደጋ በማያደርስ ሁኔታ ብቻ ነው። (📖 1.2.3)" }
+
+- code: q-1.2.3-004
+  type: TRUE_FALSE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.3-F03"
+  text: { am: "በተግባር ላይ ያለ የአደጋ አገልግሎት ተሽከርካሪ “ቁም” ምልክት ላይ ሳይቆም ሲያልፍ ፍጥነቱን መቀነስ አይጠበቅበትም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሳይቆም ማለፍ የሚፈቀድለት ፍጥነቱን ቀንሶ አደጋ በማያደርስ ሁኔታ ብቻ ነው። (📖 1.2.3)" }
+
+- code: q-1.2.3-005
+  type: TRUE_FALSE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.3-F04"
+  text: { am: "በተግባር ላይ ያለ የየአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪ ከተወሰነው የፍጥነት ወሰን በላይ ማሽከርከር ይፈቀድለታል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተግባሩን ለመወጣት በተግባር ላይ ያለ የየአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪ ከፍጥነት ወሰን በላይ ማሽከርከር ይፈቀድለታል። (📖 1.2.3)" }
+
+- code: q-1.2.3-006
+  type: SINGLE_CHOICE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.3-F05"
+  text: { am: "በተግባር ላይ ያለ የየአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪ ስለ መታጠፍ የተሰጠው ፈቃድ የቱ ነው?" }
+  options:
+    - { text: { am: "የትራፊክ ድንጋጌዎችንና የመንገድ ምልክቶችን ሳይከተል ወደሚፈልገው አቅጣጫ መታጠፍ" }, correct: true }
+    - { text: { am: "ወደ ቀኝ ብቻ መታጠፍ" } }
+    - { text: { am: "በአደባባይ ላይ ብቻ መታጠፍ" } }
+    - { text: { am: "ምንም ልዩ ፈቃድ የለውም፤ እንደ ማንኛውም አሽከርካሪ ይታጠፋል" } }
+  explanation: { am: "ተግባሩን ለመፈጸም ሲያስፈልገው የየአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪ የትራፊክ ድንጋጌዎችንና የመንገድ ምልክቶችን ሳይከተል ወደሚፈልገው አቅጣጫ መታጠፍ ይፈቀድለታል። (📖 1.2.3)" }
+
+- code: q-1.2.3-007
+  type: SINGLE_CHOICE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.3-F06"
+  text: { am: "የአደጋ አገልግሎት ተሽከርካሪን ከተፈቀደለት ተግባር ውጭ ለሌላ ጉዳይ መጠቀም ይቻላል?" }
+  options:
+    - { text: { am: "አይቻልም፤ ለተፈቀደለት ተግባር ብቻ ይውላል" }, correct: true }
+    - { text: { am: "ይቻላል፤ የተሽከርካሪው ኃላፊ ከፈቀደ" } }
+    - { text: { am: "ይቻላል፤ በምሽት ጊዜ ብቻ" } }
+    - { text: { am: "ይቻላል፤ የፍጥነት ወሰን እስካልተላለፈ ድረስ" } }
+  explanation: { am: "የአደጋ አገልግሎት ተሽከርካሪ ከተፈቀደለት የአደጋ አገልግሎት ተግባር ውጭ ለሌላ ጉዳይ መዋል የለበትም። (📖 1.2.3)" }
+
+- code: q-1.2.3-008
+  type: SINGLE_CHOICE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.3-F07"
+  text: { am: "ሌሎች አሽከርካሪዎች በሥራ ላይ ያለን የአደጋ አገልግሎት ተሽከርካሪ ከስንት ሜትር ባነሰ ርቀት ተጠግተው መከተል የለባቸውም?" }
+  options:
+    - { text: { am: "100 ሜትር" }, correct: true }
+    - { text: { am: "50 ሜትር" } }
+    - { text: { am: "30 ሜትር" } }
+    - { text: { am: "200 ሜትር" } }
+  explanation: { am: "ሌሎች አሽከርካሪዎች በሥራ ላይ ያለን የአደጋ አገልግሎት ተሽከርካሪ ከ100 ሜትር ባነሰ ርቀት ተጠግተው መከተል የለባቸውም። (📖 1.2.3)" }
+
+- code: q-1.2.3-009
+  type: SINGLE_CHOICE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.3-F07"
+  text: { am: "ከፊትዎ በሥራ ላይ ያለ የአደጋ አገልግሎት ተሽከርካሪ (ለምሳሌ አምቡላንስ) እየሄደ ነው። ከኋላው ቢከተሉ ቢያንስ ምን ያህል ርቀት መጠበቅ አለብዎት?" }
+  options:
+    - { text: { am: "100 ሜትር" }, correct: true }
+    - { text: { am: "50 ሜትር" } }
+    - { text: { am: "20 ሜትር" } }
+    - { text: { am: "ገደብ የለውም፤ ተጠግቶ መከተል ይቻላል" } }
+  explanation: { am: "በሥራ ላይ ያለን የአደጋ አገልግሎት ተሽከርካሪ ቢያንስ በ100 ሜትር ርቀት ብቻ መከተል ይቻላል፤ ተጠግቶ መከተል ክልክል ነው። (📖 1.2.3)" }
+
+- code: q-1.2.3-010
+  type: TRUE_FALSE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.3-F07"
+  text: { am: "ሌሎች አሽከርካሪዎች በሥራ ላይ ያለን የአደጋ አገልግሎት ተሽከርካሪ ተጠግተው በመከተል የሚከፈትላቸውን መንገድ መጠቀም ይችላሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በሥራ ላይ ያለን የአደጋ አገልግሎት ተሽከርካሪ ከ100 ሜትር ባነሰ ርቀት ተጠግቶ መከተል የተከለከለ ነው። (📖 1.2.3)" }
+
+- code: q-1.2.3-011
+  type: SINGLE_CHOICE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.3-F08"
+  text: { am: "በሥራ ላይ ያለን የአደጋ አገልግሎት ተሽከርካሪ ከ100 ሜትር ባነሰ ርቀት መከተል የሚፈቀድለት ማን ነው?" }
+  options:
+    - { text: { am: "በዚያው ተግባር ላይ የተሰማራ የሌላ የአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪ" }, correct: true }
+    - { text: { am: "ማንኛውም የህዝብ ማመላለሻ አሽከርካሪ" } }
+    - { text: { am: "በምሽት የሚጓዝ ማንኛውም አሽከርካሪ" } }
+    - { text: { am: "የታመመ ዘመዱን የያዘ የግል መኪና አሽከርካሪ" } }
+  explanation: { am: "የ100 ሜትሩ ክልከላ የማይመለከተው በዚያው ተግባር ላይ የተሰማራ የሌላ የአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪን ብቻ ነው። (📖 1.2.3)" }
+
+- code: q-1.2.3-012
+  type: SINGLE_CHOICE
+  topic: rules.emergency
+  sections: ["1.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.3-F06 fact:1.2.3-F04 fact:1.2.3-F03 fact:1.2.3-F05"
+  text: { am: "በተግባር ላይ ያለ የየአደጋ አገልግሎት ተሽከርካሪ አሽከርካሪ እንዲያደርግ የማይፈቀድለት የቱ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን ከተፈቀደለት ተግባር ውጭ ለሌላ ጉዳይ መጠቀም" }, correct: true }
+    - { text: { am: "ከፍጥነት ወሰን በላይ ማሽከርከር" } }
+    - { text: { am: "ፍጥነቱን ቀንሶ “ቁም” ምልክት ላይ ሳይቆም ማለፍ" } }
+    - { text: { am: "ምልክቶችን ሳይከተል ወደሚፈልገው አቅጣጫ መታጠፍ" } }
+  explanation: { am: "በተግባር ላይ ያለ የአደጋ አገልግሎት ተሽከርካሪ ከፍጥነት ወሰን በላይ መሄድ፣ ፍጥነቱን ቀንሶ “ቁም” ላይ ሳይቆም ማለፍ እና ወደሚፈልገው አቅጣጫ መታጠፍ ይፈቀድለታል፤ ተሽከርካሪውን ከተግባሩ ውጭ መጠቀም ግን አይፈቀድም። (📖 1.2.3)" }

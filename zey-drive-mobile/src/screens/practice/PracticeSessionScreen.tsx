@@ -267,8 +267,8 @@ export function PracticeSessionScreen() {
 
         <View className="gap-3" accessibilityRole="radiogroup">
           {orderedOptions.map((o, i) => {
+            // resolveMedia returns a bundled asset (number) or { uri }; OptionCard takes either.
             const src = o.mediaKey ? resolveMedia(o.mediaKey) : null;
-            const uri = src && typeof src === "object" && "uri" in src ? (src as { uri?: string }).uri ?? null : null;
             return (
               <OptionCard
                 key={o.id}
@@ -276,7 +276,7 @@ export function PracticeSessionScreen() {
                 text={o.text}
                 state={stateFor(o.id)}
                 disabled={answered || saving}
-                imageUri={uri}
+                imageSource={src}
                 onPress={() => choose(o.id)}
               />
             );

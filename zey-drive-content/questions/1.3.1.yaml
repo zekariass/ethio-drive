@@ -1,0 +1,204 @@
+# Questions whose primary book section is 1.3.1 (pedestrians).
+# Written in our own words against facts/1.3.1.md. Upserted by code.
+
+- code: q-1.3.1-001
+  type: SINGLE_CHOICE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3.1-F01"
+  text: { am: "እግረኞች ተሽከርካሪ በሚተላለፍበት የመንገዱ ክፍል ላይ መሄድ የሚችሉት መቼ ነው?" }
+  options:
+    - { text: { am: "የእግረኛ መሄጃ ከሌለ ወይም መንገዱን ለማቋረጥ ሲሆን" }, correct: true }
+    - { text: { am: "የእግረኛ መሄጃው በሰው ሲጨናነቅ" } }
+    - { text: { am: "በቡድን ሆነው ሲሄዱ" } }
+    - { text: { am: "በምሽት ጊዜ ብቻ" } }
+  explanation: { am: "እግረኞች ተሽከርካሪ በሚሄድበት የመንገድ ክፍል ላይ መሄድ የሚችሉት የእግረኛ መሄጃ ከሌለ ወይም መንገዱን ለማቋረጥ ሲሆን ብቻ ነው። (📖 1.3.1)" }
+
+- code: q-1.3.1-002
+  type: TRUE_FALSE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.3.1-F01"
+  text: { am: "የእግረኛ መሄጃ ባለበት ቦታ እግረኞች መንገዱን ለማቋረጥ ካልሆነ በስተቀር ተሽከርካሪ በሚተላለፍበት የመንገዱ ክፍል ላይ መሄድ የለባቸውም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የእግረኛ መሄጃ ካለ እግረኞች ሊጠቀሙበት ይገባል፤ ወደ ተሽከርካሪ መንገዱ የሚገቡት ለማቋረጥ ብቻ ነው። (📖 1.3.1)" }
+
+- code: q-1.3.1-003
+  type: SINGLE_CHOICE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3.1-F02"
+  text: { am: "የእግረኛ መሄጃ በሌለበት መንገድ ላይ መንገዱን ተከትለው የሚሄዱ እግረኞች የትኛውን ጠርዝ ይዘው መሄድ አለባቸው?" }
+  options:
+    - { text: { am: "የመንገዱን ግራ ጠርዝ" }, correct: true }
+    - { text: { am: "የመንገዱን ቀኝ ጠርዝ" } }
+    - { text: { am: "የመንገዱን መሀል" } }
+    - { text: { am: "ሰፊ የሆነውን የትኛውንም ጠርዝ" } }
+  explanation: { am: "የእግረኛ መሄጃ በሌለበት እግረኞች የመንገዱን ግራ ጠርዝ ይዘው ይሄዳሉ፤ በዚህ መንገድ ከፊታቸው የሚመጣውን ትራፊክ እያዩ ይጓዛሉ። (📖 1.3.1)" }
+
+- code: q-1.3.1-004
+  type: SINGLE_CHOICE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3.1-F03"
+  text: { am: "የእግረኛ መሄጃ በሌለበት መንገድ እግረኞች የመንገዱን ግራ ጠርዝ ይዘው መሄዳቸው ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ከፊት ለፊታቸው የሚመጣውን ትራፊክ እያዩ እንዲሄዱ ያስችላቸዋል" }, correct: true }
+    - { text: { am: "ከኋላቸው የሚመጡ አሽከርካሪዎች እንዲያዩአቸው ያደርጋል" } }
+    - { text: { am: "ወደ መንገድ ዳር ሱቆች እንዲቀርቡ ያደርጋቸዋል" } }
+    - { text: { am: "በፍጥነት እንዲጓዙ ያስችላቸዋል" } }
+  explanation: { am: "በግራ ጠርዝ የሚሄድ እግረኛ ወደ እሱ የሚመጣውን ትራፊክ ፊት ለፊት ስለሚያይ፣ አደጋ ሲመጣ አስቀድሞ አይቶ መራቅ ይችላል። (📖 1.3.1)" }
+
+- code: q-1.3.1-005
+  type: TRUE_FALSE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.3.1-F02"
+  text: { am: "የእግረኛ መሄጃ በሌለበት መንገድ እግረኞች ትራፊኩን ከኋላቸው አድርገው የመንገዱን ቀኝ ጠርዝ ይዘው መሄድ አለባቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እግረኞች የመንገዱን ግራ ጠርዝ ይዘው፣ የሚመጣውን ትራፊክ ፊት ለፊት እያዩ መሄድ አለባቸው። (📖 1.3.1)" }
+
+- code: q-1.3.1-006
+  type: SINGLE_CHOICE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3.1-F04"
+  text: { am: "አንድ እግረኛ መንገድ ከማቋረጡ በፊት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የትራፊኩን ብዛትና ሁኔታ አይቶ ያለ ጉዳት ማቋረጥ እንደሚችል ማረጋገጥ" }, correct: true }
+    - { text: { am: "አሽከርካሪዎች እንዲቆሙለት በእጁ ምልክት መስጠት ብቻ" } }
+    - { text: { am: "ሳይመለከት በሩጫ መሻገር" } }
+    - { text: { am: "አንድ ተሽከርካሪ ጥሩምባ እስኪያሰማለት መጠበቅ" } }
+  explanation: { am: "እግረኛው የትራፊኩን ብዛትና ሁኔታ በሚገባ አይቶ በራሱም ሆነ በሌሎች ላይ ጉዳት ሳይደርስ ማቋረጥ እንደሚችል ሳያረጋግጥ መሻገር የለበትም። (📖 1.3.1)" }
+
+- code: q-1.3.1-007
+  type: SINGLE_CHOICE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3.1-F05"
+  text: { am: "እግረኛ መንገድ ሲያቋርጥ በምን ዓይነት መስመር መሻገር አለበት?" }
+  options:
+    - { text: { am: "ቀጥተኛና አጭር በሆነ መስመር" }, correct: true }
+    - { text: { am: "በተሽከርካሪዎች መካከል እየተሹለከለከ" } }
+    - { text: { am: "መንገዱን ተከትሎ ረጅም ርቀት እየሄደ" } }
+    - { text: { am: "በሰያፍ፣ ወደ ሚፈልገው ቦታ በቀጥታ እያመራ" } }
+  explanation: { am: "መንገድ የሚቋረጠው በተገቢ ጥንቃቄና ፍጥነት፣ ቀጥተኛና አጭር በሆነ መስመር ነው፤ ይህም እግረኛው በመንገዱ ላይ የሚቆይበትን ጊዜ ያሳጥራል። (📖 1.3.1)" }
+
+- code: q-1.3.1-008
+  type: TRUE_FALSE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.3.1-F06"
+  text: { am: "እግረኛ መንገድ እያቋረጠ በስልክ ለመነጋገር በመንገዱ መሀል መቆም ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መንገድ በሚያቋርጡበት ጊዜ ያለ በቂ ምክንያት በመንገዱ መሀል መቆም ወይም መዘግየት አይገባም። (📖 1.3.1)" }
+
+- code: q-1.3.1-009
+  type: SINGLE_CHOICE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3.1-F07"
+  text: { am: "እግረኛ መንገድ ማቋረጥ ከተከለከለባቸው ቦታዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ከቆመ ተሽከርካሪ ጀርባ" }, correct: true }
+    - { text: { am: "ምልክት በተደረገበት የእግረኛ ማቋረጫ ላይ" } }
+    - { text: { am: "በእግረኛ መሸጋገሪያ ድልድይ ላይ" } }
+    - { text: { am: "ዕይታ ባልተገደበበት ቀጥ ያለ መንገድ ላይ" } }
+  explanation: { am: "ከቆመ ተሽከርካሪ ጀርባ የሚያቋርጥ እግረኛ የሚመጣው አሽከርካሪ ሊያየው ስለማይችል እዚያ ሆኖ መንገድ ማቋረጥ የተከለከለ ነው። (📖 1.3.1)" }
+
+- code: q-1.3.1-010
+  type: SINGLE_CHOICE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3.1-F07"
+  text: { am: "አንድ እግረኛ ከአንድ አቅጣጫ የሚመጡ አሽከርካሪዎች ሊያዩት በማይችሉበት የመንገድ መታጠፊያ ላይ ቆሟል። መንገዱን ማቋረጥን በተመለከተ ህጉ ምን ይላል?" }
+  options:
+    - { text: { am: "ከዚያ ቦታ ሆኖ መንገዱን ማቋረጥ የለበትም" }, correct: true }
+    - { text: { am: "እየሮጠ ከተሻገረ ማቋረጥ ይችላል" } }
+    - { text: { am: "እጁን ከፍ አድርጎ ማቋረጥ ይችላል" } }
+    - { text: { am: "በምሽት ብቻ ማቋረጥ ይችላል" } }
+  explanation: { am: "ከአንድ አቅጣጫ የሚመጣ አሽከርካሪ ሊያየው በማይችልበት ማንኛውም ቦታ ላይ ሆኖ መንገድ ማቋረጥ ተከልክሏል፤ እግረኛው ታይነት ወዳለበት ቦታ ሄዶ ማቋረጥ አለበት። (📖 1.3.1)" }
+
+- code: q-1.3.1-011
+  type: SINGLE_CHOICE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3.1-F08"
+  text: { am: "በከተማ ውስጥ ምልክት የተደረገበት የእግረኛ ማቋረጫ ወይም የእግረኛ መሸጋገሪያ ድልድይ ካለ እግረኞች መንገዱን የት ማቋረጥ አለባቸው?" }
+  options:
+    - { text: { am: "በእግረኛ ማቋረጫው ወይም በመሸጋገሪያ ድልድዩ ብቻ" }, correct: true }
+    - { text: { am: "ተሽከርካሪ በሌለበት በማንኛውም ቦታ" } }
+    - { text: { am: "በአቅራቢያው ባለው መስቀለኛ መንገድ በሰያፍ" } }
+    - { text: { am: "የትራፊክ መጨናነቅ በሌለበት ሰዓት በማንኛውም ቦታ" } }
+  explanation: { am: "በከተማ ውስጥ ምልክት የተደረገበት ማቋረጫ ወይም የመሸጋገሪያ ድልድይ ካለ፣ መንገዱን ማቋረጥ የሚቻለው በእነዚሁ ብቻ ነው። (📖 1.3.1)" }
+
+- code: q-1.3.1-012
+  type: SINGLE_CHOICE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3.1-F08"
+  text: { am: "በከተማ ውስጥ መንገድ ማቋረጥ የፈለጉበት ቦታ አጠገብ የእግረኛ መሸጋገሪያ ድልድይ አለ። ምን ማድረግ አለብዎት?" }
+  options:
+    - { text: { am: "መሸጋገሪያ ድልድዩን ተጠቅመው ማቋረጥ" }, correct: true }
+    - { text: { am: "ትራፊኩ ቀላል ከሆነ በቀጥታ መንገዱን ማቋረጥ" } }
+    - { text: { am: "በተቆሙ ተሽከርካሪዎች መካከል ሾልከው ማቋረጥ" } }
+    - { text: { am: "በአቅራቢያው ያለውን መስቀለኛ መንገድ በሰያፍ ማቋረጥ" } }
+  explanation: { am: "በከተማ ውስጥ የእግረኛ መሸጋገሪያ ድልድይ ካለ መንገዱን ማቋረጥ የሚቻለው በእሱ ብቻ ነው፤ ትራፊኩ ቀላል መሆኑ ይህን ግዴታ አያስቀርም። (📖 1.3.1)" }
+
+- code: q-1.3.1-013
+  type: SINGLE_CHOICE
+  topic: road-use.pedestrians
+  sections: ["1.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.3.1-F09"
+  text: { am: "መስቀለኛ መንገድን በሰያፍ (ከአንዱ ጥግ ወደ ተቃራኒው ጥግ) ማቋረጥን በተመለከተ ህጉ ምን ይላል?" }
+  options:
+    - { text: { am: "አይፈቀድም" }, correct: true }
+    - { text: { am: "አጭሩ መንገድ ስለሆነ ይፈቀዳል" } }
+    - { text: { am: "ተሽከርካሪ ከሌለ ይፈቀዳል" } }
+    - { text: { am: "በምሽት ብቻ ይፈቀዳል" } }
+  explanation: { am: "መስቀለኛ መንገድን በሰያፍ ማቋረጥ የተከለከለ ነው፤ እግረኛው ብዙ አቅጣጫ ለሚመጣ ትራፊክ ተጋልጦ በመንገዱ ላይ ረጅም ጊዜ ይቆያል። (📖 1.3.1)" }

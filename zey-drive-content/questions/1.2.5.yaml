@@ -1,0 +1,188 @@
+# Questions whose primary book section is 1.2.5 (use of vehicle lights).
+# Written in our own words against facts/1.2.5.md. Upserted by code.
+
+- code: q-1.2.5-001
+  type: SINGLE_CHOICE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.5-F02"
+  text: { am: "ከፊት ለፊቱ ቀይ ወይም ሰማያዊ መብራት እያሳየ እንዲንቀሳቀስ የሚፈቀድለት የትኛው ተሽከርካሪ ነው?" }
+  options:
+    - { text: { am: "የአደጋ አገልግሎት ተሽከርካሪ" }, correct: true }
+    - { text: { am: "የህዝብ ማመላለሻ አውቶቡስ" } }
+    - { text: { am: "ከባድ የጭነት ተሽከርካሪ" } }
+    - { text: { am: "ታክሲ" } }
+  explanation: { am: "ቀይ ወይም ሰማያዊ የፊት መብራት የአደጋ አገልግሎት ተሽከርካሪዎች መለያ ነው። ሌላ ማንኛውም ተሽከርካሪ እነዚህን መብራቶች ከፊቱ እያሳየ መንቀሳቀስ አይፈቀድለትም። (📖 1.2.5)" }
+
+- code: q-1.2.5-002
+  type: TRUE_FALSE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.5-F02"
+  text: { am: "አንድ ታክሲ ከፊት ለፊቱ ሰማያዊ መብራት እያሳየ ማሽከርከር ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከፊት ቀይ ወይም ሰማያዊ መብራት ማሳየት የሚፈቀደው ለአደጋ አገልግሎት ተሽከርካሪዎች ብቻ ነው፤ ታክሲ ይህን ማድረግ አይችልም። (📖 1.2.5)" }
+
+- code: q-1.2.5-003
+  type: SINGLE_CHOICE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.5-F03"
+  text: { am: "አንድ ተሽከርካሪ ከኋላው ነጭ መብራት ማሳየት የሚፈቀድለት መቼ ነው?" }
+  options:
+    - { text: { am: "ወደ ኋላ በሚነዳበት ጊዜ ብቻ" }, correct: true }
+    - { text: { am: "ፍሬን በሚይዝበት ጊዜ ብቻ" } }
+    - { text: { am: "ወደ ቀኝ በሚታጠፍበት ጊዜ ብቻ" } }
+    - { text: { am: "ሌላ ተሽከርካሪ በሚቀድምበት ጊዜ ብቻ" } }
+  explanation: { am: "ከኋላ የሚታየው ነጭ መብራት ተሽከርካሪው ወደ ኋላ እየሄደ መሆኑን ለሌሎች ያሳውቃል፤ ስለዚህ የሚፈቀደው ወደ ኋላ ሲነዳ ብቻ ነው። (📖 1.2.5)" }
+
+- code: q-1.2.5-004
+  type: TRUE_FALSE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.5-F03"
+  text: { am: "ተሽከርካሪ ወደ ኋላ በሚነዳበት ጊዜ ከኋላው ነጭ መብራት ማሳየት ይፈቀዳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ከኋላ ነጭ መብራት ማሳየት የሚፈቀደው ብቸኛው ጊዜ ተሽከርካሪው ወደ ኋላ የሚነዳበት ጊዜ ነው። (📖 1.2.5)" }
+
+- code: q-1.2.5-005
+  type: SINGLE_CHOICE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.5-F04"
+  text: { am: "በህጉ መሠረት ተሽከርካሪ ለማሽከርከር የትኞቹ መብራቶች መብራት አለባቸው?" }
+  options:
+    - { text: { am: "ሁለቱ የፊት መብራቶች እና የግራና የቀኝ የኋላ መብራቶች" }, correct: true }
+    - { text: { am: "ሁለቱ የፊት መብራቶች ብቻ" } }
+    - { text: { am: "የግራና የቀኝ የኋላ መብራቶች ብቻ" } }
+    - { text: { am: "አንድ የፊት መብራት እና አንድ የኋላ መብራት" } }
+  explanation: { am: "ተሽከርካሪ የሚነዳው ሁለቱ የፊት መብራቶችና የግራና የቀኝ የኋላ መብራቶች ሲበሩ ነው፤ ከእነዚህ አንዱ ቢጠፋ ተሽከርካሪው በሌሎች በትክክል ላይታይ ይችላል። (📖 1.2.5)" }
+
+- code: q-1.2.5-006
+  type: SINGLE_CHOICE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.5-F04"
+  text: { am: "ምሽት ላይ ጉዞ ሊጀምሩ ሲሉ የተሽከርካሪዎ የግራ የኋላ መብራት እንደማይሠራ አስተዋሉ። ሁለቱ የፊት መብራቶችና የቀኝ የኋላ መብራት ይሠራሉ። ህጉ ምን ይላል?" }
+  options:
+    - { text: { am: "መብራቱ እስኪሠራ ድረስ ተሽከርካሪውን ማሽከርከር የለብዎትም" }, correct: true }
+    - { text: { am: "በዝግታ እስካሽከረከሩ ድረስ መሄድ ይችላሉ" } }
+    - { text: { am: "በከተማ ውስጥ ብቻ መሄድ ይችላሉ" } }
+    - { text: { am: "የፊት መብራቶቹ ስለሚሠሩ መሄድ ይችላሉ" } }
+  explanation: { am: "ህጉ ሁለቱ የፊት መብራቶችና የግራና የቀኝ የኋላ መብራቶች ሳይበሩ ማሽከርከርን ይከለክላል። አንዱ የኋላ መብራት ካልሠራ መጀመሪያ መጠገን አለበት። (📖 1.2.5)" }
+
+- code: q-1.2.5-007
+  type: SINGLE_CHOICE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.5-F05"
+  text: { am: "ከፊትና ከኋላ መብራቶች በተጨማሪ ተሽከርካሪ በሚነዳበት ጊዜ በቂ ብርሃን ማግኘት ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "የኋላው የሰሌዳ ቁጥር" }, correct: true }
+    - { text: { am: "የተሽከርካሪው ውስጠኛ ክፍል" } }
+    - { text: { am: "የጎን መስተዋቶቹ" } }
+    - { text: { am: "የሞተሩ ክፍል" } }
+  explanation: { am: "ከፊትና ከኋላ መብራቶቹ በተጨማሪ የኋላው የሰሌዳ ቁጥር በቂ ብርሃን ማግኘት አለበት፤ ያለዚህ ማሽከርከር አይፈቀድም። (📖 1.2.5)" }
+
+- code: q-1.2.5-008
+  type: SINGLE_CHOICE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.5-F06"
+  text: { am: "ከተሽከርካሪው ስሪት ውጭ የሆኑ ከፍተኛ ኃይል ያላቸውን የፊት መብራቶች መግጠምና መጠቀም በተመለከተ ህጉ ምን ይላል?" }
+  options:
+    - { text: { am: "መግጠምም ሆነ መጠቀም የተከለከለ ነው" }, correct: true }
+    - { text: { am: "ከከተማ ውጭ ብቻ መጠቀም ይፈቀዳል" } }
+    - { text: { am: "በምሽት ብቻ መጠቀም ይፈቀዳል" } }
+    - { text: { am: "መግጠም ይፈቀዳል፤ መጠቀም ግን አይፈቀድም" } }
+  explanation: { am: "ህጉ ከተሽከርካሪው ስሪት ውጭ የሆኑ ከፍተኛ ኃይል ያላቸውን የፊት መብራቶች መግጠምንም ሆነ መጠቀምን በማንኛውም ቦታና ሰዓት ይከለክላል። (📖 1.2.5)" }
+
+- code: q-1.2.5-009
+  type: SINGLE_CHOICE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.5-F07"
+  text: { am: "ሁለት የፊት የማቆሚያ መብራቶችና ቀዩን የኋላ መብራት አብርቶ በመንገድ ላይ የመቆም ግዴታ የማይመለከተው የትኛውን ተሽከርካሪ ነው?" }
+  options:
+    - { text: { am: "ሞተር ብስክሌት" }, correct: true }
+    - { text: { am: "ታክሲ" } }
+    - { text: { am: "ሚኒባስ" } }
+    - { text: { am: "የጭነት ተሽከርካሪ" } }
+  explanation: { am: "ህጉ ከሞተር ብስክሌት በስተቀር ማንኛውም ተሽከርካሪ በመንገድ ላይ ሲቆም ሁለቱ የፊት የማቆሚያ መብራቶችና ቀዩ የኋላ መብራት እንዲበሩ ያዛል። (📖 1.2.5)" }
+
+- code: q-1.2.5-010
+  type: SINGLE_CHOICE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.5-F07"
+  text: { am: "አንድ አውቶሞቢል በመንገድ ላይ ሲቆም የትኞቹ መብራቶች መብራት አለባቸው?" }
+  options:
+    - { text: { am: "ሁለቱ የፊት የማቆሚያ መብራቶችና ቀዩ የኋላ መብራት" }, correct: true }
+    - { text: { am: "ቀዩ የኋላ መብራት ብቻ" } }
+    - { text: { am: "ሁለቱ የፊት የማቆሚያ መብራቶች ብቻ" } }
+    - { text: { am: "የግራው አቅጣጫ ጠቋሚ መብራት ብቻ" } }
+  explanation: { am: "ከሞተር ብስክሌት በስተቀር በመንገድ ላይ የሚቆም ተሽከርካሪ ከፊትም ከኋላም እንዲታይ ሁለቱ የፊት የማቆሚያ መብራቶችና ቀዩ የኋላ መብራት መብራት አለባቸው። (📖 1.2.5)" }
+
+- code: q-1.2.5-011
+  type: SINGLE_CHOICE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.5-F08"
+  text: { am: "ለብቻው የተዘጋጀ የማቆሚያ መብራት ያለው ተሽከርካሪ በመንገድ ዳር ሲቆም የትኛው የማቆሚያ መብራት መብራት አለበት?" }
+  options:
+    - { text: { am: "ከቆመበት የመንገድ ጠርዝ ራቅ ብሎ ባለው ጎን የሚገኘው" }, correct: true }
+    - { text: { am: "ከቆመበት የመንገድ ጠርዝ አጠገብ ባለው ጎን የሚገኘው" } }
+    - { text: { am: "በተሽከርካሪው ጣሪያ ላይ የሚገኘው" } }
+    - { text: { am: "ምንም መብራት ማብራት አያስፈልግም" } }
+  explanation: { am: "ከመንገዱ ጠርዝ ራቅ ያለው ጎን ወደ ትራፊኩ የሚያይ ጎን ነው፤ ስለዚህ ተሽከርካሪው በሚያልፉት እንዲታይ በዚያ ጎን ያለው የማቆሚያ መብራት መብራት አለበት። (📖 1.2.5)" }
+
+- code: q-1.2.5-012
+  type: TRUE_FALSE
+  topic: rules.lights
+  sections: ["1.2.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.5-F01"
+  text: { am: "የተሽከርካሪ መብራቶች የሚያገለግሉት አሽከርካሪው መንገዱን እንዲያይ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መብራቶች አሽከርካሪው መንገዱን እንዲያይ ከማድረግ በተጨማሪ ተሽከርካሪው በሌሎች እንዲታይና የሚያስተላልፈው መልዕክት እንዲነበብ ያገለግላሉ። (📖 1.2.5)" }

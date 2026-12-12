@@ -1,0 +1,34 @@
+# Questions whose primary book section is 1.2 (traffic rules: introduction).
+# Written in our own words against the checklist facts/1.2.md. Upserted by code.
+
+- code: q-1.2-001
+  type: SINGLE_CHOICE
+  topic: rules
+  sections: ["1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2-F01"
+  text: { am: "የትራፊክ ህጎች እና ደንቦች የወጡበት ዋና ዓላማ ምንድን ነው?" }
+  options:
+    - { text: { am: "የመንገድ ተጠቃሚዎችን ደህንነት መጠበቅ እና የትራፊክ ፍሰቱን ማቀላጠፍ" }, correct: true }
+    - { text: { am: "ከአሽከርካሪዎች የቅጣት ገቢ መሰብሰብ" } }
+    - { text: { am: "በመንገድ ላይ የሚጓዙ ተሽከርካሪዎችን ቁጥር መቀነስ" } }
+    - { text: { am: "የመንገድ ግንባታ ወጪን መቀነስ" } }
+  explanation: { am: "የትራፊክ ህጎች እና ደንቦች የወጡት የእግረኞችንና የአሽከርካሪዎችን ደህንነት ለመጠበቅ እና ትራፊኩ ያለ መስተጓጎል እንዲፈስ ለማድረግ ነው። (📖 1.2)" }
+
+- code: q-1.2-002
+  type: SINGLE_CHOICE
+  topic: rules
+  sections: ["1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2-F02"
+  text: { am: "ከሚከተሉት ውስጥ የትራፊክ ህጎች እና ደንቦች የሚወስኑት ጉዳይ ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪ መሸጫ ዋጋ" }, correct: true }
+    - { text: { am: "የፍጥነት ወሰን" } }
+    - { text: { am: "ተሽከርካሪን የማቆሚያ ቦታዎች" } }
+    - { text: { am: "በአክስል የሚፈቀድ ከፍተኛ ጭነት" } }
+  explanation: { am: "የትራፊክ ህጎች ከፍጥነት ወሰን ጀምሮ እስከ ማቆም፣ መብራት አጠቃቀም፣ ርቀት መጠበቅ እና የጭነት መጠን ድረስ ያሉ የመንገድ አጠቃቀም ጉዳዮችን ይወስናሉ። የተሽከርካሪ መሸጫ ዋጋ የትራፊክ ህግ ጉዳይ አይደለም። (📖 1.2)" }

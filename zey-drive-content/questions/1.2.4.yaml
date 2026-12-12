@@ -1,0 +1,235 @@
+# Questions whose primary book section is 1.2.4 (stopping and parking).
+# Written in our own words against the checklist facts/1.2.4.md. Upserted by code.
+# Fact F10 (opposite another stopped vehicle, 12 m) is [CONFIRM]: no question until confirmed.
+
+- code: q-1.2.4-001
+  type: TRUE_FALSE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.4-F01"
+  text: { am: "አሽከርካሪ ተሽከርካሪው በራሱ እንዳይንቀሳቀስ ጥንቃቄ ሳያደርግ በመንገድ ላይ አቁሞ መሄድ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ተሽከርካሪው ከቆመበት እንዳይነሳ ወይም እንዳይንቀሳቀስ አስፈላጊውን ጥንቃቄ ሳያደርጉ በመንገድ ላይ አቁሞ መሄድ አይፈቀድም። (📖 1.2.4)" }
+
+- code: q-1.2.4-002
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F02"
+  text: { am: "ተሽከርካሪውን በመንገድ ላይ አቁሞ ትቶ ከመሄዱ በፊት አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሞተሩን ማጥፋት፣ ማስነሻውን ቆልፎ ቁልፉን ማንሳት እና የእጅ ፍሬኑን ማጥበቅ" }, correct: true }
+    - { text: { am: "ሞተሩን እንደበራ ትቶ በሮቹን ብቻ መቆለፍ" } }
+    - { text: { am: "የአደጋ ምልክት መብራቱን ብቻ ማብራት" } }
+    - { text: { am: "ቁልፉን በማስነሻው ላይ ትቶ የእጅ ፍሬኑን ብቻ ማጥበቅ" } }
+  explanation: { am: "ተሽከርካሪውን ትቶ ከመሄድ በፊት ሞተሩን ማጥፋት፣ ማስነሻውን ቆልፎ ቁልፉን ማንሳት እና የእጅ ፍሬኑን (ወይም ተሽከርካሪው እንዳይንቀሳቀስ የሚያደርገውን ሌላ መሣሪያ) ማጥበቅ ያስፈልጋል። (📖 1.2.4)" }
+
+- code: q-1.2.4-003
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F02"
+  text: { am: "ተሽከርካሪን አቁሞ ትቶ ከመሄድ በፊት ከሚደረጉት ጥንቃቄዎች ውስጥ የማይካተተው የቱ ነው?" }
+  options:
+    - { text: { am: "የሞተሩን ሽፋን (ኮፈን) መክፈት" }, correct: true }
+    - { text: { am: "ሞተሩን ማጥፋት" } }
+    - { text: { am: "የማስነሻውን ቁልፍ ማንሳት" } }
+    - { text: { am: "የእጅ ፍሬኑን ማጥበቅ" } }
+  explanation: { am: "የሚጠየቁት ጥንቃቄዎች ሞተሩን ማጥፋት፣ ማስነሻውን ቆልፎ ቁልፉን ማንሳት እና የእጅ ፍሬኑን ማጥበቅ ናቸው፤ ኮፈን መክፈት ከእነዚህ ውስጥ አይደለም። (📖 1.2.4)" }
+
+- code: q-1.2.4-004
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F03"
+  text: { am: "ተሽከርካሪን በቁልቁለት መንገድ ላይ ሲያቆሙ የፊት ጎማዎችን ወዴት ማዞር ያስፈልጋል?" }
+  options:
+    - { text: { am: "ወደ መንገዱ ቅርብ ጠርዝ" }, correct: true }
+    - { text: { am: "ወደ መንገዱ መሀል" } }
+    - { text: { am: "ቀጥ አድርጎ መተው" } }
+    - { text: { am: "ወደ መንገዱ ተቃራኒ ጠርዝ" } }
+  explanation: { am: "በቁልቁለት መንገድ ላይ ሲያቆሙ ተሽከርካሪው ቢንቀሳቀስ ወደ ትራፊኩ እንዳይገባ የፊት ጎማዎችን ወደ መንገዱ ቅርብ ጠርዝ ማዞር አለብዎት። (📖 1.2.4)" }
+
+- code: q-1.2.4-005
+  type: TRUE_FALSE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.4-F03"
+  text: { am: "በቁልቁለት መንገድ ላይ ሲያቆሙ የፊት ጎማዎችን ቀጥ አድርጎ መተው ትክክለኛ የአቆም ዘዴ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በቁልቁለት ላይ ሲያቆሙ የፊት ጎማዎችን ወደ መንገዱ ቅርብ ጠርዝ ማዞር ያስፈልጋል። (📖 1.2.4)" }
+
+- code: q-1.2.4-006
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F04"
+  text: { am: "በማዕዘን ማቆም ባልተፈቀደበትና የድንጋይ ጠርዝ ባለበት መንገድ ላይ ተሽከርካሪን እንዴት ማቆም ይገባል?" }
+  options:
+    - { text: { am: "ከጠርዙ ጋር ትይዩ አድርጎ" }, correct: true }
+    - { text: { am: "ከጠርዙ ጋር ቀጥ ብሎ ገጥሞ" } }
+    - { text: { am: "ከጠርዙ ርቆ በመንገዱ መሀል" } }
+    - { text: { am: "የፊት ጎማዎቹን በጠርዙ ላይ አስወጥቶ" } }
+  explanation: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ተሽከርካሪውን ከጠርዙ ጋር ትይዩ አድርጎ፣ ለጠርዙ ቅርብ የሆነው ጎማ ከ40 ሳንቲ ሜትር በላይ እንዳይርቅ ማቆም አለብዎት። (📖 1.2.4)" }
+
+- code: q-1.2.4-007
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F05"
+  text: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ሲያቆሙ ለጠርዙ ቅርብ የሆነው ጎማ ከጠርዙ ቢበዛ ምን ያህል ሊርቅ ይችላል?" }
+  options:
+    - { text: { am: "40 ሳንቲ ሜትር" }, correct: true }
+    - { text: { am: "60 ሳንቲ ሜትር" } }
+    - { text: { am: "1 ሜትር" } }
+    - { text: { am: "80 ሳንቲ ሜትር" } }
+  explanation: { am: "ለጠርዙ ቅርብ የሆነው ጎማ ከድንጋይ ጠርዙ ከ40 ሳንቲ ሜትር በላይ መራቅ የለበትም። (📖 1.2.4)" }
+
+- code: q-1.2.4-008
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F05"
+  text: { am: "ተሽከርካሪዎን የድንጋይ ጠርዝ ባለበት መንገድ ላይ ከጠርዙ ጋር ትይዩ አድርገው አቁመዋል፤ ለጠርዙ ቅርብ የሆነው ጎማ ከጠርዙ 55 ሳንቲ ሜትር ርቋል። ይህ አቆም ትክክል ነው?" }
+  options:
+    - { text: { am: "ትክክል አይደለም፤ ከ40 ሳንቲ ሜትር በላይ መራቅ የለበትም" }, correct: true }
+    - { text: { am: "ትክክል ነው፤ እስከ 60 ሳንቲ ሜትር ይፈቀዳል" } }
+    - { text: { am: "ትክክል ነው፤ ለአጭር ጊዜ ከሆነ ገደብ የለውም" } }
+    - { text: { am: "ትክክል ነው፤ ገደቡ የሚሠራው በምሽት ብቻ ነው" } }
+  explanation: { am: "ለአጭርም ሆነ ለረጅም ጊዜ ቢያቆሙ፣ ለጠርዙ ቅርብ የሆነው ጎማ ከጠርዙ ከ40 ሳንቲ ሜትር በላይ መራቅ የለበትም፤ 55 ሳንቲ ሜትር ይበዛል። (📖 1.2.4)" }
+
+- code: q-1.2.4-009
+  type: TRUE_FALSE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.4-F05 fact:1.2.4-F04"
+  text: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ለአጭር ጊዜ ብቻ ሲያቆሙ የ40 ሳንቲ ሜትሩ ገደብ አይመለከትዎትም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ደንቡ ለአጭርም ሆነ ለረጅም ጊዜ የሚደረግን ማቆም ይመለከታል። (📖 1.2.4)" }
+
+- code: q-1.2.4-010
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F06"
+  text: { am: "ተሽከርካሪን ከድንጋይ ጠርዝ ጋር ትይዩና ከ40 ሳንቲ ሜትር ባልበለጠ ርቀት የማቆሙ ደንብ የማይሠራው መቼ ነው?" }
+  options:
+    - { text: { am: "ባለስልጣኑ በማዕዘን አቀማመጥ ማቆምን ፈቅዶ ምልክት ባደረገበት መንገድ ላይ" }, correct: true }
+    - { text: { am: "በምሽት ጊዜ ሲያቆሙ" } }
+    - { text: { am: "ለአጭር ጊዜ ብቻ ሲያቆሙ" } }
+    - { text: { am: "አሽከርካሪው ከተሽከርካሪው ካልወረደ" } }
+  explanation: { am: "የሚመለከተው ባለስልጣን ተሽከርካሪዎች በማዕዘን አቀማመጥ እንዲቆሙ ፈቅዶ ምልክት ባደረገበት መንገድ ላይ የትይዩ እና የ40 ሳንቲ ሜትሩ ደንብ አይሠራም። (📖 1.2.4)" }
+
+- code: q-1.2.4-011
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F07"
+  text: { am: "በምሽት ተሽከርካሪን በመንገድ ላይ ሲያቆሙ የትኛውን መብራት ማብራት አለብዎት?" }
+  options:
+    - { text: { am: "የማቆሚያ መብራቱን" }, correct: true }
+    - { text: { am: "ረጅሙን የፊት መብራት" } }
+    - { text: { am: "የውስጥ መብራቱን ብቻ" } }
+    - { text: { am: "ምንም መብራት ማብራት አያስፈልግም" } }
+  explanation: { am: "በምሽት ተሽከርካሪን ሲያቆሙ ሌሎች እንዲያዩት የማቆሚያ መብራቱን ማብራት ግዴታ ነው። (📖 1.2.4)" }
+
+- code: q-1.2.4-012
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F08 fact:1.2.4-F09"
+  text: { am: "ከከተማ ክልል ውጭ ትራፊክ በብዛት በሚተላለፍበት መንገድ ላይ ተሽከርካሪን ማቆም የሚፈቀደው መቼ ነው?" }
+  options:
+    - { text: { am: "ለተሽከርካሪ ማቆሚያ የሚሆን ቦታ ሲኖር" }, correct: true }
+    - { text: { am: "አሽከርካሪው ከተሽከርካሪው ካልወረደ" } }
+    - { text: { am: "ለአጭር ጊዜ ብቻ ከሆነ" } }
+    - { text: { am: "በቀን ብርሃን ጊዜ ብቻ" } }
+  explanation: { am: "ከከተማ ክልል ውጭ ትራፊክ በብዛት በሚተላለፍበት መንገድ ላይ ማቆሚያ ቦታ ከሌለ በስተቀር ለአጭርም ሆነ ለረጅም ጊዜ ማቆም አይፈቀድም፤ አሽከርካሪው ቢወርድም ባይወርድም ክልከላው ይጸናል። (📖 1.2.4)" }
+
+- code: q-1.2.4-013
+  type: TRUE_FALSE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.4-F09"
+  text: { am: "ከከተማ ክልል ውጭ ትራፊክ በብዛት በሚተላለፍበት መንገድ ላይ፣ ማቆሚያ ቦታ ባይኖርም አሽከርካሪው ከተሽከርካሪው ካልወረደ ማቆም ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ማቆሚያ ቦታ ከሌለ አሽከርካሪው ከተሽከርካሪው ቢወርድም ባይወርድም ማቆም አይፈቀድም። (📖 1.2.4)" }
+
+- code: q-1.2.4-014
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F11"
+  text: { am: "ሌሎች አሽከርካሪዎች ከሁለቱም አቅጣጫ ከስንት ሜትር ርቀት ላይ ሆነው ማየት በማይችሉበት ቦታ ተሽከርካሪን በመንገድ ላይ ማቆም አይፈቀድም?" }
+  options:
+    - { text: { am: "50 ሜትር" }, correct: true }
+    - { text: { am: "100 ሜትር" } }
+    - { text: { am: "30 ሜትር" } }
+    - { text: { am: "20 ሜትር" } }
+  explanation: { am: "በዚያው መንገድ የሚጓዙ አሽከርካሪዎች ከሁለቱም አቅጣጫ ከ50 ሜትር ርቀት ላይ ሆነው ማየት በማይችሉበት ቦታ ተሽከርካሪን ማቆም አይፈቀድም። (📖 1.2.4)" }
+
+- code: q-1.2.4-015
+  type: SINGLE_CHOICE
+  topic: rules.stopping
+  sections: ["1.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.4-F11"
+  text: { am: "ከጠመዝማዛ መንገድ መታጠፊያ በኋላ፣ ሌሎች አሽከርካሪዎች ከሁለቱም አቅጣጫ ከ50 ሜትር ርቀት ማየት በማይችሉት ቦታ ተሽከርካሪን ማቆም ይቻላል?" }
+  options:
+    - { text: { am: "አይቻልም፤ ከ50 ሜትር የማይታይ ቦታ ላይ ማቆም ክልክል ነው" }, correct: true }
+    - { text: { am: "ይቻላል፤ የማቆሚያ መብራት ካበሩ" } }
+    - { text: { am: "ይቻላል፤ ለአጭር ጊዜ ብቻ ከሆነ" } }
+    - { text: { am: "ይቻላል፤ አሽከርካሪው ከተሽከርካሪው ካልወረደ" } }
+  explanation: { am: "ሌሎች አሽከርካሪዎች ከሁለቱም አቅጣጫ ከ50 ሜትር ርቀት ማየት በማይችሉበት ቦታ ማቆም በማንኛውም ሁኔታ አይፈቀድም፤ በድንገት ሲደርሱበት መቆም ስለማይችሉ አደጋ ያስከትላል። (📖 1.2.4)" }

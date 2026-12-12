@@ -1,0 +1,319 @@
+# Questions whose primary book section is 1.2.7 (turning, changing lanes, reversing).
+# Written in our own words against facts/1.2.7.md. Upserted by code.
+# No questions on the [CONFIRM] facts: one-way into two-way left turn, traffic
+# island side, lane change "not dangerous" logic, middle lane, reversing at
+# junctions and islands (see _handoff/content-ch01-review.md).
+
+- code: q-1.2.7-001
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F02"
+  text: { am: "አንድ አሽከርካሪ ወደ ሌላ መንገድ ከመታጠፉ በፊት ምን ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ድርጊቱ በሌሎች ተላላፊዎችና ከኋላ በሚከተሉ ተሽከርካሪዎች ላይ አደጋ እንደማያስከትል" }, correct: true }
+    - { text: { am: "ከኋላው የሚከተል ተሽከርካሪ ጥሩምባ እንዳላሰማ" } }
+    - { text: { am: "የተሽከርካሪው ሞተር በቂ ሙቀት እንዳገኘ" } }
+    - { text: { am: "በአካባቢው የትራፊክ ፖሊስ እንደሌለ" } }
+  explanation: { am: "መታጠፍ የሌሎችን እንቅስቃሴ ስለሚያቋርጥ፣ አሽከርካሪው ድርጊቱ በሌሎች ተላላፊዎችና በሚከተሉት ተሽከርካሪዎች ላይ አደጋ እንደማያስከትል ካረጋገጠ በኋላ ብቻ መታጠፍ ይችላል። (📖 1.2.7)" }
+
+- code: q-1.2.7-002
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F02"
+  text: { am: "የቆመ ተሽከርካሪን አስነስቶ አቅጣጫ መቀየር የሚቻለው መቼ ነው?" }
+  options:
+    - { text: { am: "በሌሎች ተላላፊዎችና ከኋላ በሚመጡ ተሽከርካሪዎች ላይ አደጋ እንደማያስከትል ከተረጋገጠ በኋላ" }, correct: true }
+    - { text: { am: "የአቅጣጫ ጠቋሚ መብራቱን እንዳበራ ወዲያውኑ" } }
+    - { text: { am: "ሞተሩን እንዳስነሳ ወዲያውኑ" } }
+    - { text: { am: "ጥሩምባ አሰምቶ ወዲያውኑ" } }
+  explanation: { am: "ከቆመበት ተነስቶ አቅጣጫ መቀየርም እንደ መታጠፍ ይቆጠራል፤ የሚፈቀደው ለሌሎች ተላላፊዎችና ከኋላ ለሚመጡ ተሽከርካሪዎች አደጋ እንደማይፈጥር ከተረጋገጠ በኋላ ብቻ ነው። (📖 1.2.7)" }
+
+- code: q-1.2.7-003
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F03"
+  text: { am: "ከሚከተሉት ሁኔታዎች ውስጥ ወደ ግራ መታጠፍ የተከለከለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው ወደፊት አርቆ ማየት በማይችልበት ጊዜ" }, correct: true }
+    - { text: { am: "መንገዱ ሰፊና ቀጥ ያለ በሆነበት ጊዜ" } }
+    - { text: { am: "ከፊት የሚመጣ ተሽከርካሪ በሌለበት ጊዜ" } }
+    - { text: { am: "መንገዱ በአስፋልት በተሠራበት ጊዜ" } }
+  explanation: { am: "ወደፊት አርቆ ወይም አሻግሮ ማየት ካልተቻለ ከፊት የሚመጣ ተሽከርካሪ መኖሩን ማረጋገጥ ስለማይቻል ወደ ግራ መታጠፍ የተከለከለ ነው። (📖 1.2.7)" }
+
+- code: q-1.2.7-004
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F04"
+  text: { am: "ከሚከተሉት ቦታዎች ውስጥ ወደ ግራ መታጠፍ የማይፈቀደው የት ነው?" }
+  options:
+    - { text: { am: "በኮረብታ ጫፍ ላይ" }, correct: true }
+    - { text: { am: "ወደፊት በግልጽ በሚታይ ቀጥ ያለና ሜዳማ መንገድ ላይ" } }
+    - { text: { am: "የተቆራረጠ የመሀል መስመር ባለበት ሰፊ መንገድ ላይ" } }
+    - { text: { am: "ትራፊክ በሌለበትና ዕይታ ባልተገደበበት መንገድ ላይ" } }
+  explanation: { am: "የኮረብታ ጫፍ ከጀርባው የሚመጣውን ትራፊክ ስለሚሸፍን ወደ ግራ መታጠፍ ከተከለከለባቸው ቦታዎች አንዱ ነው። ቁልቁለት፣ ድልድይ፣ ለብቻው የተሠራ መሿለኪያና ጎባጣ መንገድም እንዲሁ ናቸው። (📖 1.2.7)" }
+
+- code: q-1.2.7-005
+  type: TRUE_FALSE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.7-F04"
+  text: { am: "አሽከርካሪው በዝግታ እስከሄደ ድረስ በጎባጣ (ጠመዝማዛ) መንገድ ላይ ወደ ግራ መታጠፍ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጎባጣ መንገድ ወደ ግራ መታጠፍ ከተከለከለባቸው ቦታዎች አንዱ ነው፤ ፍጥነት መቀነስ ክልከላውን አያስቀርም። (📖 1.2.7)" }
+
+- code: q-1.2.7-006
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F04"
+  text: { am: "ወደ ግራ መታጠፍ ከተከለከለባቸው ቦታዎች መካከል የትኛው ይገኛል?" }
+  options:
+    - { text: { am: "ድልድይ ላይ" }, correct: true }
+    - { text: { am: "ሰፊ የገበያ አደባባይ መግቢያ ላይ" } }
+    - { text: { am: "የነዳጅ ማደያ መግቢያ ላይ" } }
+    - { text: { am: "የመኖሪያ ግቢ በር ላይ" } }
+  explanation: { am: "በድልድይ ላይ ወደ ግራ መታጠፍ የተከለከለ ነው። ሌሎቹ የተከለከሉ ቦታዎች የኮረብታ ጫፍ፣ ቁልቁለት፣ ለብቻው የተሠራ መሿለኪያና ጎባጣ መንገድ ናቸው። (📖 1.2.7)" }
+
+- code: q-1.2.7-007
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F04"
+  text: { am: "አንድ አሽከርካሪ ወደ ኮረብታ ጫፍ እየደረሰ ነው፤ ጫፉ ላይ በግራ በኩል ወደ እርሻ የሚወስድ መንገድ አለ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በኮረብታው ጫፍ ላይ ወደ ግራ መታጠፍ የለበትም" }, correct: true }
+    - { text: { am: "የአቅጣጫ ጠቋሚውን አብርቶ ወደ ግራ መታጠፍ ይችላል" } }
+    - { text: { am: "ጥሩምባ አሰምቶ ወደ ግራ መታጠፍ ይችላል" } }
+    - { text: { am: "ፍጥነቱን ቀንሶ ወደ ግራ መታጠፍ ይችላል" } }
+  explanation: { am: "በኮረብታ ጫፍ ላይ ከፊት የሚመጣው ትራፊክ ስለማይታይ ወደ ግራ መታጠፍ ተከልክሏል። ጠቋሚ ማብራት፣ ጥሩምባ ማሰማት ወይም ፍጥነት መቀነስ ክልከላውን አያስቀሩም። (📖 1.2.7)" }
+
+- code: q-1.2.7-008
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F05"
+  text: { am: "ከመስቀለኛ መንገድ ወይም ከባቡር ሐዲድ ማቋረጫ በስንት ሜትር ርቀት ውስጥ ወደ ግራ መታጠፍ የተከለከለ ነው?" }
+  options:
+    - { text: { am: "30 ሜትር" }, correct: true }
+    - { text: { am: "10 ሜትር" } }
+    - { text: { am: "20 ሜትር" } }
+    - { text: { am: "50 ሜትር" } }
+  explanation: { am: "ከመስቀለኛ መንገድ ወይም ከባቡር ሐዲድ ማቋረጫ በ30 ሜትር ርቀት ውስጥ ወደ ግራ መታጠፍ አይፈቀድም። (📖 1.2.7)" }
+
+- code: q-1.2.7-009
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F05"
+  text: { am: "አንድ አሽከርካሪ ከባቡር ሐዲድ ማቋረጫ 20 ሜትር ርቀት ላይ ሲደርስ በግራ በኩል ወዳለ የጎን መንገድ መታጠፍ ፈለገ። ህጉ ምን ይላል?" }
+  options:
+    - { text: { am: "ከማቋረጫው በ30 ሜትር ውስጥ ስለሆነ ወደ ግራ መታጠፍ አይፈቀድም" }, correct: true }
+    - { text: { am: "ባቡር እስካልታየ ድረስ ወደ ግራ መታጠፍ ይፈቀዳል" } }
+    - { text: { am: "ጥሩምባ አሰምቶ ወደ ግራ መታጠፍ ይፈቀዳል" } }
+    - { text: { am: "ፍጥነቱን ከቀነሰ ወደ ግራ መታጠፍ ይፈቀዳል" } }
+  explanation: { am: "20 ሜትር ከ30 ሜትር ያነሰ ስለሆነ አሽከርካሪው ወደ ግራ መታጠፍ በተከለከለበት ርቀት ውስጥ ይገኛል። ባቡር ባይታይም ክልከላው ይጸናል። (📖 1.2.7)" }
+
+- code: q-1.2.7-010
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F06"
+  text: { am: "የማያቋርጥ የቀለም መስመር በተሰመረበት መንገድ ላይ ወደ ግራ መታጠፍን በተመለከተ ህጉ ምን ይላል?" }
+  options:
+    - { text: { am: "ወደ ግራ መታጠፍ አይፈቀድም" }, correct: true }
+    - { text: { am: "ከፊት የሚመጣ ተሽከርካሪ ከሌለ ይፈቀዳል" } }
+    - { text: { am: "በቀን ብቻ ይፈቀዳል" } }
+    - { text: { am: "ለትናንሽ ተሽከርካሪዎች ብቻ ይፈቀዳል" } }
+  explanation: { am: "የማያቋርጥ የቀለም መስመር ባለበት መንገድ ላይ ወደ ግራ መታጠፍ ከተከለከሉት ሁኔታዎች አንዱ ነው፤ ትራፊክ ባይኖርም ክልከላው ይጸናል። (📖 1.2.7)" }
+
+- code: q-1.2.7-011
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F07"
+  text: { am: "ወደ ቀኝ የሚታጠፍ አሽከርካሪ ተሽከርካሪውን የት አድርጎ መታጠፍ አለበት?" }
+  options:
+    - { text: { am: "በተቻለው መጠን የመንገዱን ቀኝ ጎን ተጠግቶ" }, correct: true }
+    - { text: { am: "የመሀል አካፋይ መስመሩን ተጠግቶ" } }
+    - { text: { am: "በመንገዱ መሀል ላይ ሆኖ" } }
+    - { text: { am: "የመንገዱን ግራ ጎን ተጠግቶ" } }
+  explanation: { am: "ወደ ቀኝ የሚታጠፍ አሽከርካሪ በተቻለው መጠን የመንገዱን ቀኝ ጎን ተጠግቶ መታጠፍ አለበት። (📖 1.2.7)" }
+
+- code: q-1.2.7-012
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F08"
+  text: { am: "ወደ ቀኝ የሚታጠፍ አሽከርካሪ የመንገዱን ቀኝ ጎን ተጠግቶ መታጠፍ የሚችለው በምን ሁኔታ ነው?" }
+  options:
+    - { text: { am: "በቀኝ በኩሉ የሚጓዝ ሌላ ተሽከርካሪ ከሌለ" }, correct: true }
+    - { text: { am: "መንገዱ ባለአንድ አቅጣጫ ከሆነ ብቻ" } }
+    - { text: { am: "የትራፊክ ፖሊስ ምልክት ከሰጠው ብቻ" } }
+    - { text: { am: "በቀን ጊዜ ብቻ" } }
+  explanation: { am: "በቀኝ በኩል የሚጓዝ ሌላ ተሽከርካሪ ካለ ወደ ቀኝ ጠርዝ መጠጋት ከዚያ ተሽከርካሪ ጋር ሊያጋጭ ስለሚችል፣ ይህን ማድረግ የሚቻለው በቀኝ በኩል ተሽከርካሪ ሳይኖር ነው። (📖 1.2.7)" }
+
+- code: q-1.2.7-013
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F09"
+  text: { am: "ከባለሁለት አቅጣጫ መንገድ ወደ ሌላ ባለሁለት አቅጣጫ መንገድ ወደ ግራ የሚታጠፍ አሽከርካሪ ወደ መስቀለኛ መንገዱ እንዴት መግባት አለበት?" }
+  options:
+    - { text: { am: "የመሀል አካፋይ መስመሩን በግራው በኩል አድርጎ" }, correct: true }
+    - { text: { am: "የመሀል አካፋይ መስመሩን አልፎ ተቃራኒውን ረድፍ ይዞ" } }
+    - { text: { am: "የመንገዱን ቀኝ ጠርዝ ተጠግቶ" } }
+    - { text: { am: "የመሀል አካፋይ መስመሩን ረግጦ በመንገዱ መሀል" } }
+  explanation: { am: "ከባለሁለት አቅጣጫ መንገድ ወደ ግራ ሲታጠፉ የመሀል አካፋይ መስመሩ በግራዎ በኩል እንዲሆን አድርገው ወደ መስቀለኛ መንገዱ ይገባሉ፤ ተቃራኒውን ረድፍ አይይዙም። (📖 1.2.7)" }
+
+- code: q-1.2.7-014
+  type: TRUE_FALSE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.7-F09"
+  text: { am: "ከባለሁለት አቅጣጫ መንገድ ወደ ሌላ ባለሁለት አቅጣጫ መንገድ ወደ ግራ የሚታጠፍ አሽከርካሪ፣ በሚታጠፍበት መንገድ ያለውን የመሀል አካፋይ መስመር በግራው በኩል አድርጎ ከመስቀለኛ መንገዱ ይወጣል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ወደ መስቀለኛው ሲገባም ሲወጣም የመሀል አካፋይ መስመሩ በአሽከርካሪው ግራ በኩል መሆን አለበት። (📖 1.2.7)" }
+
+- code: q-1.2.7-015
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F10"
+  text: { am: "ከባለሁለት አቅጣጫ መንገድ ወደ ባለአንድ አቅጣጫ መንገድ ወደ ግራ የሚታጠፍ አሽከርካሪ ከመስቀለኛ መንገዱ እንዴት መውጣት አለበት?" }
+  options:
+    - { text: { am: "የባለአንድ አቅጣጫ መንገዱን የግራ ጠርዝ ይዞ" }, correct: true }
+    - { text: { am: "የባለአንድ አቅጣጫ መንገዱን ቀኝ ጠርዝ ይዞ" } }
+    - { text: { am: "በባለአንድ አቅጣጫ መንገዱ መሀል ላይ ሆኖ" } }
+    - { text: { am: "መንገዱን አቋርጦ በመጨረሻው ቀኝ ረድፍ ገብቶ" } }
+  explanation: { am: "ከባለሁለት አቅጣጫ መንገድ ወደ ባለአንድ አቅጣጫ መንገድ ወደ ግራ ሲታጠፉ የሚገቡበትን ባለአንድ አቅጣጫ መንገድ የግራ ጠርዝ ይዘው ከመስቀለኛ መንገዱ ይወጣሉ። (📖 1.2.7)" }
+
+- code: q-1.2.7-016
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F10"
+  text: { am: "ከባለሁለት አቅጣጫ መንገድ ወደ ባለአንድ አቅጣጫ መንገድ ወደ ግራ የሚታጠፍ አሽከርካሪ ወደ መስቀለኛ መንገዱ እንዴት ይገባል?" }
+  options:
+    - { text: { am: "የመሀል አካፋይ መስመሩን በግራው በኩል አድርጎ" }, correct: true }
+    - { text: { am: "የመንገዱን ቀኝ ጠርዝ ተጠግቶ" } }
+    - { text: { am: "የመሀል አካፋይ መስመሩን አልፎ ተቃራኒውን ረድፍ ይዞ" } }
+    - { text: { am: "በእግረኛ መሄጃው ጠርዝ ተጠግቶ" } }
+  explanation: { am: "ወደ ግራ ሲታጠፉ የሚነሱበት መንገድ ባለሁለት አቅጣጫ እስከሆነ ድረስ የመሀል አካፋይ መስመሩን በግራዎ በኩል አድርገው ወደ መስቀለኛ መንገዱ ይገባሉ። (📖 1.2.7)" }
+
+- code: q-1.2.7-017
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F14"
+  text: { am: "ዕይታን የሚያውክ ነገር ሲኖር ወይም በተወሰነ ርቀት ማየት በማይቻልበት ጊዜ ከሚሄዱበት ነጠላ መንገድ (ረድፍ) ወደ ሌላው መሻገርን በተመለከተ ህጉ ምን ይላል?" }
+  options:
+    - { text: { am: "ወደ ሌላው ረድፍ መሻገር አይፈቀድም" }, correct: true }
+    - { text: { am: "የአቅጣጫ ጠቋሚ መብራት ካበሩ ይፈቀዳል" } }
+    - { text: { am: "በዝግታ ካሽከረከሩ ይፈቀዳል" } }
+    - { text: { am: "ከከተማ ውጭ ከሆነ ይፈቀዳል" } }
+  explanation: { am: "ዕይታ በተገደበበት ጊዜ በሌላው ረድፍ የሚመጣውን ማየት ስለማይቻል፣ የሚሄዱበትን ረድፍ ለቅቆ ወደ ሌላው መሻገር አይፈቀድም። (📖 1.2.7)" }
+
+- code: q-1.2.7-018
+  type: TRUE_FALSE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.7-F14"
+  text: { am: "አሽከርካሪው ወደፊት በተወሰነ ርቀት ማየት ባይችልም በዝግታ እስከሄደ ድረስ ወደ ሌላ ረድፍ መሻገር ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በተወሰነ ርቀት ማየት በማይቻልበት ጊዜ የሚሄዱበትን ረድፍ ለቅቆ ወደ ሌላው መሻገር አይፈቀድም፤ ፍጥነት መቀነስ ክልከላውን አያስቀርም። (📖 1.2.7)" }
+
+- code: q-1.2.7-019
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F16"
+  text: { am: "ተሽከርካሪን ወደ ኋላ ማሽከርከር የሚፈቀደው መቼ ነው?" }
+  options:
+    - { text: { am: "ግድ አስፈላጊ ሲሆንና ተገቢው ጥንቃቄ ሲደረግ ብቻ" }, correct: true }
+    - { text: { am: "መንገዱ ባዶ በሆነበት በማንኛውም ጊዜ" } }
+    - { text: { am: "የሚታጠፉበትን መግቢያ ባለፉ ቁጥር" } }
+    - { text: { am: "የአደጋ ጊዜ ምልክት መብራት ሲያበሩ በማንኛውም ቦታ" } }
+  explanation: { am: "ወደ ኋላ ማሽከርከር የሚፈቀደው ግድ አስፈላጊ ሲሆንና በሰው ሕይወትና በንብረት ላይ አደጋ እንዳይደርስ ተገቢው ጥንቃቄ ሲደረግ ብቻ ነው። (📖 1.2.7)" }
+
+- code: q-1.2.7-020
+  type: SINGLE_CHOICE
+  topic: rules.turning
+  sections: ["1.2.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.7-F16"
+  text: { am: "አንድ አሽከርካሪ መውጫ ከሌለው ጠባብ መንገድ ለመውጣት ጥቂት ሜትሮች ወደ ኋላ መንዳት ግድ ሆነበት። ህጉ ከአሽከርካሪው ምን ይጠብቃል?" }
+  options:
+    - { text: { am: "በሰው ሕይወትና በንብረት ላይ አደጋ እንዳይደርስ ተገቢውን ጥንቃቄ አድርጎ ወደ ኋላ እንዲነዳ" }, correct: true }
+    - { text: { am: "መንገዱን ቶሎ ለመልቀቅ በፍጥነት ወደ ኋላ እንዲነዳ" } }
+    - { text: { am: "ትራፊክ ስለማይጠበቅ ዙሪያውን ሳይመለከት ወደ ኋላ እንዲነዳ" } }
+    - { text: { am: "ጥሩምባ እያሰማ ሳይቆም ወደ ኋላ እንዲነዳ" } }
+  explanation: { am: "ወደ ኋላ መንዳት ግድ በሆነበት ጊዜም ቢሆን አሽከርካሪው በሰው ሕይወትና በንብረት ላይ አደጋ እንዳይደርስ ተገቢውን ጥንቃቄ ማድረግ አለበት። (📖 1.2.7)" }

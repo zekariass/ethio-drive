@@ -1,0 +1,470 @@
+# Questions whose primary book section is 1.1.4.1 (traffic lights: pedestrian and vehicle signals, paired arrow lights).
+# Written in our own words from facts/1.1.4.1.md. Upserted by code.
+
+- code: q-1.1.4.1-001
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F01 fact:1.1.4.1-F02"
+  text: { am: "የትራፊክ ማስተላለፊያ መብራቶች በሚሰጡት አገልግሎት በሁለት ይከፈላሉ። እነርሱም የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የእግረኞች ማስተላለፊያ መብራትና የተሽከርካሪዎች ማስተላለፊያ መብራት" }, correct: true }
+    - { text: { am: "የቀን መብራትና የሌሊት መብራት" } }
+    - { text: { am: "የከተማ መብራትና የገጠር መብራት" } }
+    - { text: { am: "የባቡር መብራትና የአውቶቡስ መብራት" } }
+  explanation: { am: "የትራፊክ ማስተላለፊያ መብራቶች የእግረኞችና የተሽከርካሪዎች ማስተላለፊያ መብራቶች ተብለው በሁለት ይከፈላሉ። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-002
+  type: SINGLE_CHOICE
+  topic: markings.pedestrian-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F04"
+  text: { am: "የእግረኞች ማስተላለፊያ መብራትን ከተሽከርካሪዎች መብራት በቀላሉ ለመለየት የሚያስችለው ምንድን ነው?" }
+  options:
+    - { text: { am: "በመብራቱ ውስጥ የሚታየው የእግረኛ ሥዕል" }, correct: true }
+    - { text: { am: "መብራቱ ሁልጊዜ ብልጭ ድርግም ማለቱ" } }
+    - { text: { am: "መብራቱ ሦስት ቀለማት መያዙ" } }
+    - { text: { am: "መብራቱ በመገናኛው መሀል መተከሉ" } }
+  explanation: { am: "የእግረኞች መብራት ከተሽከርካሪ መብራት እንዲለይ በውስጡ የእግረኛ ሥዕል ይታያል። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-003
+  type: SINGLE_CHOICE
+  topic: markings.pedestrian-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F05"
+  text: { am: "ቀይ የእግረኛ ሥዕል ያለበት መብራት ሲበራ እግረኞች ምን ማድረግ አለባቸው?" }
+  options:
+    - { text: { am: "መንገዱን ማቋረጥ የለባቸውም" }, correct: true }
+    - { text: { am: "በፍጥነት ማቋረጥ አለባቸው" } }
+    - { text: { am: "በዜብራ መስመር ውስጥ ከሆነ ማቋረጥ ይችላሉ" } }
+    - { text: { am: "ተሽከርካሪ ከሌለ ማቋረጥ ይችላሉ" } }
+  explanation: { am: "ቀይ የእግረኛ ሥዕል ሲበራ እግረኞች መንገዱን ማቋረጥ አይፈቀድላቸውም። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-004
+  type: SINGLE_CHOICE
+  topic: markings.pedestrian-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F06"
+  text: { am: "አረንጓዴ የእግረኛ ሥዕል ሲበራ እግረኞች መንገዱን ማቋረጥ ያለባቸው የት ነው?" }
+  options:
+    - { text: { am: "ለእግረኛ መተላለፊያ በተሰመረው መስመር ውስጥ ብቻ" }, correct: true }
+    - { text: { am: "በፈለጉት የመንገዱ ክፍል" } }
+    - { text: { am: "የመገናኛውን መሀል አቋርጠው" } }
+    - { text: { am: "በቆሙት ተሽከርካሪዎች መሀል" } }
+  explanation: { am: "አረንጓዴ የእግረኛ ሥዕል ሲበራ እግረኞች ማቋረጥ ይችላሉ፤ ግን ለእግረኛ መተላለፊያ በተሰመረው መስመር ውስጥ ብቻ። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-005
+  type: TRUE_FALSE
+  topic: markings.pedestrian-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.4.1-F06"
+  text: { am: "አረንጓዴ የእግረኛ ሥዕል ሲበራ እግረኞች ከእግረኛ መተላለፊያው ውጭም ቢሆን መንገዱን ማቋረጥ ይችላሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አረንጓዴው ሲበራም ቢሆን እግረኞች ማቋረጥ ያለባቸው በተሰመረው የእግረኛ መተላለፊያ ውስጥ ብቻ ነው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-006
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F07"
+  text: { am: "የተሽከርካሪዎች ማስተላለፊያ መብራት ከእግረኞች መብራት ጋር ተቀናጅቶ መሥራቱ ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ሁለቱ እየተፈራረቁ እንዲያልፉ በማድረግ አደጋንና መጨናነቅን ይቀንሳል" }, correct: true }
+    - { text: { am: "ተሽከርካሪዎች ሳይቆሙ በከፍተኛ ፍጥነት እንዲያልፉ ያደርጋል" } }
+    - { text: { am: "እግረኞችና ተሽከርካሪዎች በአንድ ጊዜ አብረው እንዲያልፉ ያደርጋል" } }
+    - { text: { am: "ተሽከርካሪዎች ለእግረኞች ቅድሚያ እንዳይሰጡ ያደርጋል" } }
+  explanation: { am: "ሁለቱ መብራቶች ተቀናጅተው ስለሚሠሩ ተሽከርካሪዎችና እግረኞች እየተፈራረቁ ያልፋሉ፤ ይህም አደጋን ይከላከላል፣ መጨናነቅንም ይቀንሳል። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-007
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F08"
+  text: { am: "በተሽከርካሪዎች ማስተላለፊያ መብራት ላይ መብራቶቹ ከላይ ወደ ታች በምን ቅደም ተከተል ተደርድረዋል?" }
+  options:
+    - { text: { am: "ቀይ፣ ቢጫ፣ አረንጓዴ" }, correct: true }
+    - { text: { am: "አረንጓዴ፣ ቢጫ፣ ቀይ" } }
+    - { text: { am: "ቢጫ፣ ቀይ፣ አረንጓዴ" } }
+    - { text: { am: "ቀይ፣ አረንጓዴ፣ ቢጫ" } }
+  explanation: { am: "የተሽከርካሪ መብራቶች ከላይ ወደ ታች ቀይ፣ ቢጫና አረንጓዴ ሆነው ይደረደራሉ። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-008
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F09"
+  text: { am: "ቀይ የተሽከርካሪ መብራት ሲበራ አሽከርካሪዎች የት መቆም አለባቸው?" }
+  options:
+    - { text: { am: "ለእግረኛ መተላለፊያ የተሰመረውን መስመር ሳያልፉ" }, correct: true }
+    - { text: { am: "በእግረኛ መተላለፊያው መስመር ላይ" } }
+    - { text: { am: "ወደ መገናኛው መሀል ገብተው" } }
+    - { text: { am: "የመብራቱን ምሰሶ አልፈው" } }
+  explanation: { am: "ቀይ መብራት ሲበራ ተሽከርካሪዎች ለእግረኛ መተላለፊያ የተሰመረውን መስመር ሳያልፉ መቆም አለባቸው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-009
+  type: TRUE_FALSE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.4.1-F09"
+  text: { am: "ቀይ የተሽከርካሪ መብራት ሲበራ አሽከርካሪው በእግረኛ መተላለፊያው መስመር ላይ ቆሞ መጠበቅ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በቀይ መብራት ጊዜ የእግረኛ መተላለፊያውን መስመር ሳያልፉ መቆም ያስፈልጋል። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-010
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F10"
+  text: { am: "በቀይ መብራት አልፎ መሄድ ምን ያስከትላል?" }
+  options:
+    - { text: { am: "በሕግ ያስጠይቃል፤ ለአደጋም ያጋልጣል" }, correct: true }
+    - { text: { am: "ሌላ ተሽከርካሪ ከሌለ ምንም አያስከትልም" } }
+    - { text: { am: "በምሽት ከሆነ አያስጠይቅም" } }
+    - { text: { am: "የቃል ማስጠንቀቂያ ብቻ ያሰጣል" } }
+  explanation: { am: "በቀይ መብራት አልፎ መሄድ በሕግ የሚያስጠይቅ ከመሆኑም በላይ ለአደጋ ያጋልጣል። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-011
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F11"
+  text: { am: "ብልጭ ድርግም የሚል ቀይ መብራት ሲበራ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ከእግረኛ መተላለፊያ መስመሩ በፊት ቆሞ ማለፉ አደጋ እንደማያስከትል ማረጋገጥ" }, correct: true }
+    - { text: { am: "ፍጥነቱን ብቻ ቀንሶ ሳይቆም ማለፍ" } }
+    - { text: { am: "ሞተሩን አጥፍቶ መብራቱ እስኪጠፋ መጠበቅ" } }
+    - { text: { am: "ጡሩምባ እያሰማ በፍጥነት ማለፍ" } }
+  explanation: { am: "ብልጭ ድርግም የሚል ቀይ መብራት ከፊት አደጋ መኖሩን ያሳያል። አሽከርካሪው ከመስመሩ በፊት ቆሞ ማለፉ አደጋ እንደማያስከትል ሳያረጋግጥ መቀጠል አይችልም። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-012
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F11 fact:1.1.4.1-F19"
+  text: { am: "በብልጭ ድርግም የሚል ቀይ መብራትና በብልጭ ድርግም የሚል ቢጫ መብራት መካከል ያለው ልዩነት የትኛው ነው?" }
+  options:
+    - { text: { am: "በቀዩ ቆሞ ደህንነትን ማረጋገጥ ግዴታ ሲሆን፣ በቢጫው ፍጥነትን ቀንሶ በጥንቃቄ ማለፍ ይቻላል" }, correct: true }
+    - { text: { am: "በቀዩ ፍጥነትን ቀንሶ ማለፍ ሲቻል፣ በቢጫው መቆም ግዴታ ነው" } }
+    - { text: { am: "ሁለቱም ሳይቆሙ በፍጥነት ማለፍን ያመለክታሉ" } }
+    - { text: { am: "ሁለቱም መንገዱ ለረጅም ጊዜ መዘጋቱን ያመለክታሉ" } }
+  explanation: { am: "በብልጭ ድርግም ቀይ ቆሞ ማለፉ አደጋ እንደማያስከትል ማረጋገጥ ያስፈልጋል። በብልጭ ድርግም ቢጫ ግን ፍጥነትን ቀንሶ ለሌሎች ቅድሚያ በመስጠት በጥንቃቄ ማለፍ ይቻላል። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-013
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F12"
+  text: { am: "ብልጭ ድርግም የሚል ቀይ መብራት ከሚበራባቸው ሁኔታዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "በባቡር ሐዲድ ማቋረጫ ላይ ባቡር በሚያልፍበት ጊዜ" }, correct: true }
+    - { text: { am: "ትራፊክ በማይበዛበት የምሽት ሰዓት" } }
+    - { text: { am: "ተሽከርካሪዎች ለመንቀሳቀስ እንዲዘጋጁ ሲፈለግ" } }
+    - { text: { am: "መንገዱ ባዶ ሆኖ ተሽከርካሪዎች በነፃነት ሲያልፉ" } }
+  explanation: { am: "ብልጭ ድርግም ቀይ መብራት ለምሳሌ ባቡር ሲያልፍ፣ የአደጋ አገልግሎት ተሽከርካሪዎች ሲንቀሳቀሱ ወይም ሌላ አደገኛ ሁኔታ ሲኖር ይበራል። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-014
+  type: TRUE_FALSE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.4.1-F12"
+  text: { am: "በመገናኛ ሥፍራዎች የአደጋ አገልግሎት ተሽከርካሪዎች በሚንቀሳቀሱበት ጊዜ ብልጭ ድርግም የሚል ቀይ መብራት ሊበራ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ብልጭ ድርግም የሚል ቀይ መብራት ከሚበራባቸው ሁኔታዎች አንዱ ይህ ነው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-015
+  type: TRUE_FALSE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.4.1-F13"
+  text: { am: "ብልጭ ድርግም የሚል ቀይ መብራትን ችላ ብሎ ያለጥንቃቄ ማለፍ ለከባድ አደጋ ከማጋለጡም በላይ በሕግ ያስቀጣል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የብልጭ ድርግም ቀይ መብራትን መልዕክት ችላ ማለት አደገኛም በሕግ የሚያስቀጣም ነው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-016
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F14"
+  text: { am: "ቀይና ቢጫ መብራቶች አብረው ሲበሩ በቀይ መብራት ቆመው የነበሩ አሽከርካሪዎች ምን ያደርጋሉ?" }
+  options:
+    - { text: { am: "ለመንቀሳቀስ ይዘጋጃሉ" }, correct: true }
+    - { text: { am: "ወዲያውኑ በፍጥነት ይንቀሳቀሳሉ" } }
+    - { text: { am: "ሞተራቸውን አጥፍተው ይጠብቃሉ" } }
+    - { text: { am: "ወደ ኋላ ተመልሰው ረድፍ ይቀይራሉ" } }
+  explanation: { am: "ቀይና ቢጫ አብረው ሲበሩ በቀይ ቆመው የነበሩ አሽከርካሪዎች ለመንቀሳቀስ ይዘጋጃሉ። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-017
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F14"
+  text: { am: "ቀይና ቢጫ መብራቶች አብረው ሲበሩ ገና ወደ መገናኛው በመድረስ ላይ ያለ አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ከእግረኛ መተላለፊያ መስመሩ በፊት ቆሞ ለመሄድ መዘጋጀት" }, correct: true }
+    - { text: { am: "ሳይቆም ወደ መገናኛው መግባት" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ መገናኛውን ማለፍ" } }
+    - { text: { am: "በእግረኛ መተላለፊያው ላይ ቆሞ መጠበቅ" } }
+  explanation: { am: "ገና በመድረስ ላይ ያሉ አሽከርካሪዎች ከእግረኛ መተላለፊያ መስመሩ በፊት ቆመው ለመሄድ ይዘጋጃሉ። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-018
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F15"
+  text: { am: "አረንጓዴ መብራት ሲበራ አሽከርካሪዎች ሲያልፉ በተለይ ለማን ጥንቃቄ ማድረግ ይጠበቅባቸዋል?" }
+  options:
+    - { text: { am: "ዘግይተው በእግረኛ መተላለፊያው ላይ እያቋረጡ ላሉ እግረኞች" }, correct: true }
+    - { text: { am: "በመንገድ ዳር ለቆሙ ተሽከርካሪዎች ብቻ" } }
+    - { text: { am: "ለማንም ጥንቃቄ ማድረግ አያስፈልጋቸውም" } }
+    - { text: { am: "በቀይ መብራት ለቆሙ ተሽከርካሪዎች ብቻ" } }
+  explanation: { am: "አረንጓዴ ሲበራ አሽከርካሪዎች ሲያልፉ ዘግይተው በእግረኛ መተላለፊያው ላይ እያቋረጡ ላሉ እግረኞች ጥንቃቄ ማድረግ አለባቸው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-019
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F15"
+  text: { am: "አረንጓዴ መብራት ሲበራ አሽከርካሪዎች የሚያልፉት ወደ የትኛው አቅጣጫ ነው?" }
+  options:
+    - { text: { am: "አስቀድመው ወደ መረጡት አቅጣጫ" }, correct: true }
+    - { text: { am: "ወደ ቀኝ ብቻ" } }
+    - { text: { am: "ቀጥታ ፊት ለፊት ብቻ" } }
+    - { text: { am: "ወደ ግራ ብቻ" } }
+  explanation: { am: "አረንጓዴ ሲበራ አሽከርካሪዎች አስቀድመው ረድፋቸውን ወደመረጡበት አቅጣጫ ማለፍ አለባቸው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-020
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F16"
+  text: { am: "ቢጫ መብራት ብቻውን የሚበራው ከየትኛው መብራት ቀጥሎ ነው?" }
+  options:
+    - { text: { am: "ከአረንጓዴ" }, correct: true }
+    - { text: { am: "ከቀይ" } }
+    - { text: { am: "ከብልጭ ድርግም የሚል ቀይ" } }
+    - { text: { am: "ቀይና ቢጫ አብረው ከበሩ በኋላ" } }
+  explanation: { am: "ቢጫ መብራት ብቻውን የሚበራው ከአረንጓዴ ቀጥሎ ነው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-021
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F17"
+  text: { am: "ቢጫ መብራት ብቻውን ሲበራ ወደ መገናኛው በመምጣት ላይ ያለ አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ለእግረኛ መተላለፊያ የተሰመረውን መስመር ሳያልፍ መቆም" }, correct: true }
+    - { text: { am: "ቀይ ከመሆኑ በፊት ለማለፍ ፍጥነት መጨመር" } }
+    - { text: { am: "ሳይቆም በጥንቃቄ ማለፍ" } }
+    - { text: { am: "በእግረኛ መተላለፊያው ላይ መቆም" } }
+  explanation: { am: "ቢጫ ብቻውን ሲበራ ወደ መገናኛው የሚመጡ አሽከርካሪዎች የእግረኛ መተላለፊያ መስመሩን ሳያልፉ ይቆማሉ። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-022
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F18"
+  text: { am: "ቢጫ መብራት ብቻውን ሲበራ ቀድሞውኑ ወደ መገናኛው የገባ አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "መገናኛውን በፍጥነት ለቅቆ መውጣት" }, correct: true }
+    - { text: { am: "በመገናኛው መሀል ቆሞ አረንጓዴ እስኪበራ መጠበቅ" } }
+    - { text: { am: "ወደ ኋላ ተመልሶ ከመስመሩ በፊት መቆም" } }
+    - { text: { am: "ሞተሩን አጥፍቶ መጠበቅ" } }
+  explanation: { am: "ቢጫ ብቻውን ሲበራ ቀድመው ወደ መገናኛው የገቡ አሽከርካሪዎች መገናኛውን በፍጥነት ለቀው መውጣት አለባቸው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-023
+  type: TRUE_FALSE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.4.1-F17"
+  text: { am: "ቢጫ መብራት ብቻውን ሲበራ ገና ወደ መገናኛው በመምጣት ላይ ያሉ አሽከርካሪዎች ፍጥነት ጨምረው ማለፍ አለባቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ገና በመምጣት ላይ ያሉ አሽከርካሪዎች የእግረኛ መተላለፊያ መስመሩን ሳያልፉ መቆም አለባቸው፤ ፍጥነት ጨምረው ማለፍ የለባቸውም። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-024
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F19"
+  text: { am: "ብልጭ ድርግም የሚል ቢጫ መብራት ሲበራ አሽከርካሪው ምን ማድረግ ይችላል?" }
+  options:
+    - { text: { am: "ፍጥነቱን ቀንሶ ለሌሎች ተላላፊዎች ቅድሚያ በመስጠት በጥንቃቄ ማለፍ" }, correct: true }
+    - { text: { am: "መብራቱ እስኪቀየር ሙሉ በሙሉ ቆሞ መጠበቅ" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ቶሎ ማለፍ" } }
+    - { text: { am: "ወደ ኋላ ዞሮ መመለስ" } }
+  explanation: { am: "ብልጭ ድርግም ቢጫ አደገኛ ሁኔታ ሊኖር እንደሚችል ያስጠነቅቃል፤ አሽከርካሪው ፍጥነቱን ቀንሶ ቅድሚያ በመስጠት በጥንቃቄ ማለፍ ይችላል። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-025
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F20"
+  text: { am: "ብልጭ ድርግም የሚል ቢጫ መብራት በአብዛኛው የሚያገለግለው መቼ ነው?" }
+  options:
+    - { text: { am: "ትራፊክ በማይበዛበት ጊዜ፣ ለምሳሌ በምሽት" }, correct: true }
+    - { text: { am: "መጨናነቅ በሚበዛበት የጠዋት ሰዓት" } }
+    - { text: { am: "ባቡር በሐዲድ ማቋረጫ ላይ ሲያልፍ" } }
+    - { text: { am: "የአደጋ አገልግሎት ተሽከርካሪዎች ሲያልፉ" } }
+  explanation: { am: "ብልጭ ድርግም ቢጫ በአብዛኛው ትራፊክ በማይበዛበት ጊዜ (ለምሳሌ በምሽት) አሽከርካሪዎች ያለምክንያት ለረጅም ጊዜ እንዳይቆሙ ያገለግላል። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-026
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F21"
+  text: { am: "ጎን ለጎን የቆሙ ቀስት ያላቸው ጥንድ መብራቶች ባሉበት መገናኛ ላይ አሽከርካሪው የሚታዘዘው የትኛውን መብራት ነው?" }
+  options:
+    - { text: { am: "ለሚሄድበት አቅጣጫ ቀስት ስር ያለውን መብራት" }, correct: true }
+    - { text: { am: "ከሁለቱ ውስጥ ቀይ ያልሆነውን መብራት" } }
+    - { text: { am: "በስተቀኝ በኩል ያለውን መብራት ብቻ" } }
+    - { text: { am: "በመጀመሪያ የተቀየረውን መብራት" } }
+  explanation: { am: "በጥንድ መብራት ላይ እያንዳንዱ አሽከርካሪ የሚታዘዘው ለሚሄድበት አቅጣጫ ቀስት ስር ያለውን መብራት ነው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-027
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F22"
+  text: { am: "ወደ ግራ መታጠፊያ ቀስት ስር ያለው መብራት ቀይ፣ ቀጥታና ወደ ቀኝ ቀስት ስር ያለው ደግሞ አረንጓዴ ነው። ወደ ግራ መታጠፍ የሚፈልግ አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የግራ መታጠፊያው መብራት አረንጓዴ እስኪሆን መቆም" }, correct: true }
+    - { text: { am: "ሌላኛው መብራት አረንጓዴ ስለሆነ ወደ ግራ መታጠፍ" } }
+    - { text: { am: "ጡሩምባ አሰምቶ በጥንቃቄ መታጠፍ" } }
+    - { text: { am: "ፍጥነቱን ቀንሶ ሳይቆም መታጠፍ" } }
+  explanation: { am: "ወደ ግራ የሚታጠፉ አሽከርካሪዎች የሚታዘዙት የግራ ቀስቱን መብራት ነው። እሱ ቀይ ስለሆነ መቆም አለባቸው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-028
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F22"
+  text: { am: "ወደ ግራ መታጠፊያ ቀስት ስር ያለው መብራት ቀይ፣ ቀጥታና ወደ ቀኝ ቀስት ስር ያለው ደግሞ አረንጓዴ ነው። ቀጥታ መሄድ የሚፈልግ አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ጉዞውን መቀጠል" }, correct: true }
+    - { text: { am: "የግራው መብራት ቀይ ስለሆነ መቆም" } }
+    - { text: { am: "ወደ ግራ ረድፍ ገብቶ መጠበቅ" } }
+    - { text: { am: "ቢጫ እስኪበራ መጠበቅ" } }
+  explanation: { am: "ቀጥታ የሚሄዱና ወደ ቀኝ የሚታጠፉ አሽከርካሪዎች የሚታዘዙት የቀጥታና የቀኝ ቀስቱን መብራት ነው፤ እሱ አረንጓዴ ስለሆነ ጉዞአቸውን መቀጠል አለባቸው። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-029
+  type: SINGLE_CHOICE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.1-F23"
+  text: { am: "ወደ ግራ መታጠፊያ ቀስት ስር ያለው መብራት አረንጓዴ፣ ቀጥታና ወደ ቀኝ ቀስት ስር ያለው ደግሞ ቀይ ነው። ወደ ቀኝ መታጠፍ የሚፈልግ አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "መቆም" }, correct: true }
+    - { text: { am: "ወደ ቀኝ መታጠፍ" } }
+    - { text: { am: "ከግራ ታጣፊዎች ጋር አብሮ ማለፍ" } }
+    - { text: { am: "ፍጥነቱን ቀንሶ ማለፍ" } }
+  explanation: { am: "ወደ ቀኝ የሚታጠፍ አሽከርካሪ የሚታዘዘው የቀጥታና የቀኝ ቀስቱን መብራት ነው፤ እሱ ቀይ ስለሆነ መቆም አለበት። (📖 1.1.4.1)" }
+
+- code: q-1.1.4.1-030
+  type: TRUE_FALSE
+  topic: markings.vehicle-lights
+  sections: ["1.1.4.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.4.1-F23"
+  text: { am: "የግራ መታጠፊያው ቀስት መብራት አረንጓዴ፣ የቀጥታና የቀኝ ቀስት መብራት ደግሞ ቀይ ሲሆን ወደ ግራ የሚታጠፉ አሽከርካሪዎች እንዲሄዱ ይፈቀድላቸዋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የግራ ቀስቱ መብራት አረንጓዴ ስለሆነ ወደ ግራ የሚታጠፉት ይሄዳሉ፤ ቀጥታ የሚሄዱና ወደ ቀኝ የሚታጠፉት ግን ይቆማሉ። (📖 1.1.4.1)" }

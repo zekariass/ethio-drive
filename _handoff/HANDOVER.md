@@ -6,11 +6,12 @@ Read this first, then `WORKLOG.md` (last entries), `ISSUES.md` (backlog) and `CO
 
 - The book reading material is being rewritten in our own Amharic. Same facts, different wording, gender-neutral voice, spelling normalised. Evident misprints are written as their intended meaning and logged.
 - **Done: all 10 chapters** (213 sections), in `zey-drive-content/book/ch01` … `ch10`. Every chapter has a review list in `_handoff/content-chNN-review.md` for the user.
-  - **Intended rule: only ch01 is free.** For now, by the user's request (2026-12-11), **all chapters are free for testing**: `isFree: true` with a `# TEMP (testing)` comment in ch02–ch10 `_chapter.yaml`. Revert to `false` before any release (it is in `ISSUES.md`). New chapters 8–10: keep `isFree: true` until the user says to lock them.
+  - **Intended rule: only ch01 is free.** For now, by the user's request (2026-12-11), **all chapters are free for testing**: `isFree: true` with a `# TEMP (testing)` comment in ch02–ch10 `_chapter.yaml`. Revert to `false` before any release (it is in `ISSUES.md`). **All practice topics are also TEMP free** (`isFree: true` with a `# TEMP (testing)` comment in `topics.yaml`; only `signs` should be free). New chapters 8–10: keep `isFree: true` until the user says to lock them.
   - Each chapter has a review list for the user in `_handoff/content-ch0N-review.md`. The user has not reviewed any yet.
-- **Next (the user decides):** user review of the chapter lists, revert the TEMP all-free flags before release, figures (9 placeholders + chapter 1 figures to link), and writing questions (only 12 exist). Chapters 6–10 are licence-specific (`licenceCategories` in `_chapter.yaml`). The new default licence "ሁሉም" (code `ALL`, no filter) shows them all. A phone that already chose another licence keeps it: switch it with the pill on the Home screen.
-- Published content on the dev DB is **release v12** (all chapters free for testing; "All" licence is the default). The phone (Galaxy A34) has pack v12 with 213 sections.
-- **Git:** one monorepo at the project root (`main`, remote `origin` = https://github.com/zekariass/ethio-drive.git). It was committed and pushed on 2026-12-11 (21:35). Commit and push only when the user asks. `.env`, `.devdb/`, `ngrok*.yml`, `dist/`, `node_modules`, `materials/` (all of it, by the user's decision) and `_backup/` are ignored. The old per-repo histories are in `_backup/old-git/`.
+- **Questions:** chapter 1 is done, with 538 questions (release v13). The method: a fact checklist per section in `zey-drive-content/facts/`, questions citing facts in `sourceRef`, and `tools/question-coverage.py` must show every testable fact covered. The shared writer brief is in the README ("Fact checklists") and the review list is `_handoff/questions-ch01-review.md`. **Next:** chapter 2 questions, the same way (the user wants every concept covered). Then 3–10.
+- **Other open items (the user decides):** review the chapter lists, revert the TEMP all-free flags before release, figures (9 placeholders plus the chapter 1 figures to link). Chapters 6–10 are licence-specific (`licenceCategories` in `_chapter.yaml`). The new default licence "ሁሉም" (code `ALL`, no filter) shows them all. A phone that already chose another licence keeps it: switch it with the pill on the Home screen.
+- Published content on the dev DB is **release v14** (213 sections plus 538 chapter 1 questions; all chapters and all topics free for testing; "All" licence is the default). The phone has pack v14.
+- **Git:** one monorepo at the project root (`main`, remote `origin` = https://github.com/zekariass/ethio-drive.git). It was committed and pushed on 2026-12-11 (21:35 first commit 1055821; 23:30 second commit 6a528fa with chapters 7–10). Commit and push only when the user asks. `.env`, `.devdb/`, `ngrok*.yml`, `dist/`, `node_modules`, `materials/` (all of it, by the user's decision) and `_backup/` are ignored. The old per-repo histories are in `_backup/old-git/`.
 
 ## Remaining chapters (sources in `materials/transcribed/`)
 
@@ -49,7 +50,7 @@ The full source-issue lists are in the transcriptions' "Transcriber notes" and i
    Expect `DRY RUN OK`, then `created: {sections=N}`. The importer upserts and never deletes.
 6. **Publish a release.**
    - Log in: `POST http://localhost:8085/api/v1/auth/login` with `{"email":"admin@zeydrive.com","password":"Admin@123"}`. The token is in `data.accessToken`.
-   - Publish: `POST /api/v1/admin/content/releases` with `{"notes":"Chapter N"}`. The next release is v13.
+   - Publish: `POST /api/v1/admin/content/releases` with `{"notes":"Chapter N"}`. The next release is v15.
 7. **Export:** `java -jar … --server.port=0 --content.export-pack=../zey-drive-content/dist`.
 8. **Bundle into the app**, from `zey-drive-mobile`:
    ```

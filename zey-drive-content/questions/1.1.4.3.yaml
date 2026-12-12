@@ -1,0 +1,208 @@
+# Questions whose primary book section is 1.1.4.3 (drivers' and riders' hand signals).
+# Written in our own words from facts/1.1.4.3.md. Upserted by code.
+
+- code: q-1.1.4.3-001
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F01"
+  text: { am: "አሽከርካሪዎች ለመታጠፍ ወይም ከቆሙበት ለመነሳት ሲፈልጉ ፍላጎታቸውን በእጅ ምልክት የሚያሳውቁት በዋናነት ለማን ነው?" }
+  options:
+    - { text: { am: "ከኋላ ለሚከተሏቸው አሽከርካሪዎች" }, correct: true }
+    - { text: { am: "ለትራፊክ ፖሊስ ብቻ" } }
+    - { text: { am: "ከፊት ለፊት ለሚመጡ እግረኞች ብቻ" } }
+    - { text: { am: "በተሽከርካሪው ውስጥ ላሉ ተሳፋሪዎች" } }
+  explanation: { am: "አሽከርካሪዎች ለመታጠፍ ወይም ለመነሳት ያላቸውን ፍላጎት ከኋላ ለሚከተሏቸው አሽከርካሪዎች በእጅ ምልክት ያሳውቃሉ። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-002
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F02"
+  text: { am: "የመኪና አሽከርካሪ የሚሰጠው የእጅ ምልክት በምን ምክንያት ይለያያል?" }
+  options:
+    - { text: { am: "የተሽከርካሪው መሪ በግራ ወይም በቀኝ በኩል በመሆኑ" }, correct: true }
+    - { text: { am: "በተሽከርካሪው ቀለም" } }
+    - { text: { am: "በቀኑ ሰዓት" } }
+    - { text: { am: "በመንገዱ ስፋት" } }
+  explanation: { am: "የሚሰጠው የእጅ ምልክት የተሽከርካሪው መሪ በግራ ወይም በቀኝ በኩል በመሆኑ ይለያያል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-003
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F03"
+  text: { am: "መሪው በግራ በኩል የሆነ ተሽከርካሪ አሽከርካሪ ወደ ግራ ለመታጠፍ የእጅ ምልክት ሲሰጥ የመጀመሪያው እርምጃ ምንድን ነው?" }
+  options:
+    - { text: { am: "የግራ በኩል የጎን መስታወቱን ሙሉ በሙሉ ማውረድ" }, correct: true }
+    - { text: { am: "የግራ እጁን ወደ ጎን መዘርጋት" } }
+    - { text: { am: "ጡሩምባ ማሰማት" } }
+    - { text: { am: "ፍሬኑን አጥብቆ መርገጥ" } }
+  explanation: { am: "መጀመሪያ የግራ በኩል የጎን መስታወቱን ሙሉ በሙሉ ያወርዳል፤ ከዚያ መሪውን በቀኝ እጅ ይዞ የግራ እጁን ይዘረጋል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-004
+  type: TRUE_FALSE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.4.3-F03"
+  text: { am: "መሪው በግራ በኩል የሆነ ተሽከርካሪ አሽከርካሪ ወደ ግራ ለመታጠፍ የእጅ ምልክት ከመስጠቱ በፊት የግራ በኩል መስታወቱን ሙሉ በሙሉ ማውረድ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። እጅን በግልጽ ለማውጣት መስታወቱ ሙሉ በሙሉ መውረድ አለበት። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-005
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F04"
+  text: { am: "መሪው በግራ በኩል የሆነ ተሽከርካሪ አሽከርካሪ በግራ እጁ ምልክት እየሰጠ መሪውን የሚይዘው በየትኛው እጁ ነው?" }
+  options:
+    - { text: { am: "በቀኝ እጁ" }, correct: true }
+    - { text: { am: "በግራ እጁ" } }
+    - { text: { am: "በሁለቱም እጆቹ ተራ በተራ" } }
+    - { text: { am: "ተሳፋሪው እንዲይዝለት በማድረግ" } }
+  explanation: { am: "የግራ እጅ ምልክት ሲሰጥ መሪው በቀኝ እጅ አጥብቆ ይያዛል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-006
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F05"
+  text: { am: "መሪው በግራ በኩል የሆነ ተሽከርካሪ አሽከርካሪ የግራ እጁን መዳፉ ወደ መሬት እንዲመለከት አድርጎ በትከሻው ትክክል ቀጥ አድርጎ ወደ ጎን ቢዘረጋ ምን ማሳየቱ ነው?" }
+  options:
+    - { text: { am: "ወደ ግራ ሊታጠፍ ወይም ከቆመበት ሊነሳ መሆኑን" }, correct: true }
+    - { text: { am: "ወደ ቀኝ ሊታጠፍ መሆኑን" } }
+    - { text: { am: "ሊቆም መሆኑን" } }
+    - { text: { am: "ዞሮ ወደ ኋላ ሊመለስ መሆኑን" } }
+  explanation: { am: "ይህ ምልክት ተሽከርካሪው ወደ ግራ ሊታጠፍ ወይም ከቆመበት ሊነሳ መሆኑን ከኋላ ላሉት ያሳያል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-007
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F05"
+  text: { am: "ወደ ግራ ለመታጠፍ ወይም ከቆመበት ለመነሳት ምልክት የሚሰጥ የግራ መሪ ተሽከርካሪ አሽከርካሪ የተዘረጋው እጁ መዳፍ ወደ የት መመልከት አለበት?" }
+  options:
+    - { text: { am: "ወደ መሬት" }, correct: true }
+    - { text: { am: "ወደ ሰማይ" } }
+    - { text: { am: "ወደ ፊት" } }
+    - { text: { am: "ወደ ተሽከርካሪው ውስጥ" } }
+  explanation: { am: "የግራ እጅ መዳፉ ወደ መሬት እንዲመለከት ተደርጎ በትከሻ ትክክል ቀጥ ብሎ ይዘረጋል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-008
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F07"
+  text: { am: "ብስክሌት ወይም ሞተር ብስክሌት የሚያሽከረክር ሰው ወደ ግራ ሊታጠፍ መሆኑን እንዴት ያሳያል?" }
+  options:
+    - { text: { am: "የግራ እጁን በትከሻው ትክክል ቀጥ አድርጎ ወደ ጎን በመዘርጋት" }, correct: true }
+    - { text: { am: "የቀኝ እጁን ወደ ላይ በማንሳት" } }
+    - { text: { am: "የግራ እጁን ወደ ታች በማወዛወዝ" } }
+    - { text: { am: "ጭንቅላቱን ወደ ግራ በማዞር ብቻ" } }
+  explanation: { am: "የብስክሌትና የሞተር ብስክሌት አሽከርካሪ የግራ እጁን በትከሻው ትክክል ቀጥ አድርጎ ወደ ጎን በመዘርጋት ወደ ግራ ሊታጠፍ መሆኑን ያሳያል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-009
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F08 fact:1.1.4.3-F11"
+  text: { am: "መሪው በግራ በኩል የሆነ ተሽከርካሪ አሽከርካሪ ወደ ቀኝ ለመታጠፍ የእጅ ምልክት የሚሰጠው በየትኛው እጁ ነው?" }
+  options:
+    - { text: { am: "በግራ እጁ፣ በመስኮቱ አውጥቶ" }, correct: true }
+    - { text: { am: "በቀኝ እጁ፣ በተሳፋሪው መስኮት አውጥቶ" } }
+    - { text: { am: "በሁለቱም እጆቹ" } }
+    - { text: { am: "እጁን ሳያወጣ በጡሩምባ" } }
+  explanation: { am: "መሪው በግራ ሲሆን ምልክቱ ሁልጊዜ በግራ እጅ ይሰጣል፤ ወደ ቀኝ ለመታጠፍም ቢሆን የግራ እጅ በመስኮቱ ይወጣል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-010
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F08"
+  text: { am: "መሪው በግራ በኩል የሆነ ተሽከርካሪ አሽከርካሪ ወደ ቀኝ ለመታጠፍ ሲፈልግ የሚሰጠው የእጅ ምልክት የትኛው ነው?" }
+  options:
+    - { text: { am: "የግራ እጁን አውጥቶ ወደ ላይ 45 ዲግሪ ያህል አጥፎ፣ ጣቶቹን ዘርግቶ እጁን ከግራ ወደ ቀኝ ማዞር" }, correct: true }
+    - { text: { am: "የግራ እጁን መዳፉ ወደ መሬት አድርጎ ቀጥ አድርጎ ወደ ጎን መዘርጋት" } }
+    - { text: { am: "የግራ እጁን ወደ ታች አድርጎ ወደ ኋላና ወደ ፊት ማወዛወዝ" } }
+    - { text: { am: "የቀኝ እጁን በተሳፋሪው መስኮት አውጥቶ ወደ ጎን መዘርጋት" } }
+  explanation: { am: "ወደ ቀኝ ለመታጠፍ የግራ እጅ በመስኮት ወጥቶ ወደ ላይ 45 ዲግሪ ያህል ይታጠፋል፤ ከትከሻ ጀምሮ ከግራ ወደ ቀኝ ይዞራል። ቀጥ ብሎ የተዘረጋ እጅ ግን ወደ ግራ መታጠፍን ወይም መነሳትን ያሳያል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-011
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F09"
+  text: { am: "መሪው በቀኝ በኩል የሆነ ተሽከርካሪ አሽከርካሪ ወደ ቀኝ ለመታጠፍ ወይም ከቆመበት ለመነሳት ምን ዓይነት የእጅ ምልክት ይሰጣል?" }
+  options:
+    - { text: { am: "የቀኝ እጁን መዳፉ ወደ መሬት አድርጎ በትከሻው ትክክል ቀጥ አድርጎ ወደ ጎን ይዘረጋል" }, correct: true }
+    - { text: { am: "የግራ እጁን በተሳፋሪው መስኮት አውጥቶ ወደ ላይ ያነሳል" } }
+    - { text: { am: "የቀኝ እጁን ወደ ታች አድርጎ ወደ ኋላና ወደ ፊት ያወዛውዛል" } }
+    - { text: { am: "ሁለቱንም እጆቹን ከመሪው አንስቶ ያውለበልባል" } }
+  explanation: { am: "መሪው በቀኝ የሆነ ተሽከርካሪ አሽከርካሪ የቀኝ መስታወቱን አውርዶ፣ መሪውን በግራ እጅ ይዞ የቀኝ እጁን መዳፉ ወደ መሬት አድርጎ ቀጥ አድርጎ ይዘረጋል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-012
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F11"
+  text: { am: "መኪና የሚያሽከረክር ሰው የእጅ ምልክት ለመስጠት በመስኮት የሚያወጣው የትኛውን እጁን ነው?" }
+  options:
+    - { text: { am: "ከአሽከርካሪው ወንበር አጠገብ ያለውን እጅ (መሪው በግራ ከሆነ የግራ፣ በቀኝ ከሆነ የቀኝ)" }, correct: true }
+    - { text: { am: "መሪው በየትኛውም በኩል ቢሆን ሁልጊዜ የቀኝ እጁን" } }
+    - { text: { am: "መሪው በየትኛውም በኩል ቢሆን ሁልጊዜ የግራ እጁን" } }
+    - { text: { am: "ሊታጠፍ በሚፈልግበት አቅጣጫ በኩል ያለውን እጅ" } }
+  explanation: { am: "በመስኮት የሚወጣው ሁልጊዜ ከአሽከርካሪው ወንበር አጠገብ ያለው እጅ ነው፤ ሌላኛው እጅ መሪውን ይይዛል። ስለዚህ የግራ መሪ ተሽከርካሪ ወደ ቀኝ ሲታጠፍም የግራ እጅ ነው የሚወጣው። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-013
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.4.3-F10"
+  text: { am: "ብስክሌት ወይም ሞተር ብስክሌት የሚያሽከረክር ሰው ወደ ቀኝ ሊታጠፍ ሲል ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "መሪውን በግራ እጁ ይዞ የቀኝ እጁን በትከሻው ትክክል ወደ ጎን ዘርግቶ ካሳየ በኋላ መታጠፍ" }, correct: true }
+    - { text: { am: "የግራ እጁን ወደ ጎን ዘርግቶ ካሳየ በኋላ መታጠፍ" } }
+    - { text: { am: "ምንም ምልክት ሳይሰጥ ፍጥነቱን ቀንሶ መታጠፍ" } }
+    - { text: { am: "የቀኝ እጁን ወደ ታች አድርጎ እያወዛወዘ መታጠፍ" } }
+  explanation: { am: "ወደ ቀኝ የሚታጠፍ ብስክሌተኛ መሪውን በግራ እጁ ይዞ የቀኝ እጁን በትከሻው ትክክል ይዘረጋል፤ ምልክቱን በግልጽ ካሳየ በኋላ ይታጠፋል። (📖 1.1.4.3)" }

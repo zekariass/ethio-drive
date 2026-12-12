@@ -1,0 +1,267 @@
+# Questions whose primary book section is 1.2.2 (rules that decide vehicle movement).
+# Written in our own words against the checklist facts/1.2.2.md. Upserted by code.
+# Fact F01 (overtaken driver must not speed up) is [CONFIRM]: no question until confirmed.
+
+- code: q-1.2.2-001
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F02"
+  text: { am: "በሌላ ተሽከርካሪ እየተቀደመ ያለ አሽከርካሪ ወደ የትኛው የመንገዱ ጎን መጠጋት አለበት?" }
+  options:
+    - { text: { am: "ወደ መንገዱ ቀኝ ጎን" }, correct: true }
+    - { text: { am: "ወደ መንገዱ ግራ ጎን" } }
+    - { text: { am: "ወደ መንገዱ መሀል መስመር" } }
+    - { text: { am: "ወደ ተቃራኒው ረድፍ" } }
+  explanation: { am: "የሚቀድመው ተሽከርካሪ በሰላም እንዲያልፍ፣ እየተቀደመ ያለ አሽከርካሪ ወደ መንገዱ ቀኝ ጎን መጠጋት አለበት። (📖 1.2.2)" }
+
+- code: q-1.2.2-002
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F03"
+  text: { am: "ወደ መስቀለኛ መንገድ የደረሰ አሽከርካሪ ቀድሞ ወደ መስቀለኛ መንገዱ ለገባ ተሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ፍጥነት ጨምሮ መቅደም" } }
+    - { text: { am: "ጡሩምባ አሰምቶ እንዲቆም ማድረግ" } }
+    - { text: { am: "መብራት አብርቶ መንገድ እንዲለቅለት ማድረግ" } }
+  explanation: { am: "መስቀለኛ መንገድ የደረሰ አሽከርካሪ ቀድሞ ወደ መስቀለኛ መንገዱ ለገባ ተሽከርካሪ ቅድሚያ መስጠት አለበት። (📖 1.2.2)" }
+
+- code: q-1.2.2-003
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F03"
+  text: { am: "መስቀለኛ መንገድ ላይ ሲደርሱ አንድ ተሽከርካሪ ቀድሞ ወደ መስቀለኛ መንገዱ ገብቷል። ቅድሚያ ያለው የትኛው ነው?" }
+  options:
+    - { text: { am: "ቀድሞ ወደ መስቀለኛ መንገዱ የገባው ተሽከርካሪ" }, correct: true }
+    - { text: { am: "እርስዎ፣ ቀጥ ብለው ስለሚሄዱ" } }
+    - { text: { am: "ከሁለቱ ትልቁ ተሽከርካሪ" } }
+    - { text: { am: "ፍጥነቱ ከፍ ያለው ተሽከርካሪ" } }
+  explanation: { am: "ወደ መስቀለኛ መንገድ ቀድሞ የገባ ተሽከርካሪ ቅድሚያ አለው፤ አዲስ የደረሰው አሽከርካሪ እንዲያልፍ መጠበቅ አለበት። (📖 1.2.2)" }
+
+- code: q-1.2.2-004
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F04"
+  text: { am: "ከተለያዩ አቅጣጫዎች የመጡ ሁለት ተሽከርካሪዎች መስቀለኛ መንገድ ላይ በአንድ ጊዜ ቢደርሱ፣ እያንዳንዱ አሽከርካሪ ቅድሚያ መስጠት ያለበት ለየትኛው ተሽከርካሪ ነው?" }
+  options:
+    - { text: { am: "ከቀኝ በኩሉ ለሚመጣው" }, correct: true }
+    - { text: { am: "ከግራ በኩሉ ለሚመጣው" } }
+    - { text: { am: "ከፊት ለፊቱ ለሚመጣው" } }
+    - { text: { am: "ለትልቁ ተሽከርካሪ" } }
+  explanation: { am: "ተሽከርካሪዎች ከተለያዩ አቅጣጫዎች በአንድ ጊዜ መስቀለኛ መንገድ ላይ ሲደርሱ፣ እያንዳንዱ አሽከርካሪ ከቀኝ በኩሉ ለሚመጣው ቅድሚያ ይሰጣል። (📖 1.2.2)" }
+
+- code: q-1.2.2-005
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F04"
+  text: { am: "እርስዎ እና ሌላ አሽከርካሪ ምልክት በሌለው መስቀለኛ መንገድ ላይ በአንድ ጊዜ ደረሳችሁ፤ ሌላው ተሽከርካሪ ከእርስዎ በስተቀኝ በኩል እየመጣ ነው። ምን ማድረግ አለብዎት?" }
+  options:
+    - { text: { am: "ከቀኝ ለሚመጣው ተሽከርካሪ ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ቅድሚያው የእርስዎ ስለሆነ ቀድመው ማለፍ" } }
+    - { text: { am: "ጡሩምባ አሰምተው ማለፍ" } }
+    - { text: { am: "ሁለታችሁም በአንድ ጊዜ ማለፍ" } }
+  explanation: { am: "በአንድ ጊዜ መስቀለኛ መንገድ ላይ ሲደርሱ ቅድሚያ የሚያገኘው ከቀኝ በኩል የሚመጣው ተሽከርካሪ ነው፤ ስለዚህ እርስዎ መጠበቅ አለብዎት። (📖 1.2.2)" }
+
+- code: q-1.2.2-006
+  type: TRUE_FALSE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.2-F04"
+  text: { am: "ሁለት ተሽከርካሪዎች ከተለያዩ አቅጣጫዎች መስቀለኛ መንገድ ላይ በአንድ ጊዜ ሲደርሱ፣ ቅድሚያ የሚሰጠው ከግራ በኩል ለሚመጣው ተሽከርካሪ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቅድሚያ የሚሰጠው ከቀኝ በኩል ለሚመጣው ተሽከርካሪ ነው። (📖 1.2.2)" }
+
+- code: q-1.2.2-007
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F05"
+  text: { am: "የትራፊክ ክብ (አደባባይ) ወዳለበት መስቀለኛ መንገድ የሚቃረብ አሽከርካሪ ቅድሚያ መስጠት ያለበት ለማን ነው?" }
+  options:
+    - { text: { am: "ቀድሞውኑ ክቡን እየዞሩ ላሉ ተሽከርካሪዎች" }, correct: true }
+    - { text: { am: "ከቀኝ በኩሉ ወደ ክቡ ለሚገቡ ተሽከርካሪዎች" } }
+    - { text: { am: "ለትላልቅ የጭነት ተሽከርካሪዎች ብቻ" } }
+    - { text: { am: "ለማንም፤ ወደ ክቡ የሚገባው ቅድሚያ አለው" } }
+  explanation: { am: "መስቀለኛ መንገዱ የትራፊክ ክብ (አደባባይ) ካለው፣ ወደ ክቡ የሚቃረብ አሽከርካሪ ቀድሞውኑ ክቡን እየዞሩ ላሉ ተሽከርካሪዎች ቅድሚያ መስጠት አለበት። (📖 1.2.2)" }
+
+- code: q-1.2.2-008
+  type: TRUE_FALSE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.2-F05"
+  text: { am: "ወደ አደባባይ የሚገባ አሽከርካሪ ቅድሚያ አለው፤ አደባባዩን እየዞሩ ያሉ ተሽከርካሪዎች ለእሱ መንገድ መልቀቅ አለባቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቅድሚያ ያላቸው አደባባዩን ቀድመው እየዞሩ ያሉ ተሽከርካሪዎች ናቸው፤ ወደ አደባባዩ የሚገባው አሽከርካሪ ይጠብቃል። (📖 1.2.2)" }
+
+- code: q-1.2.2-009
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F06"
+  text: { am: "መስቀለኛ መንገድ ውስጥ ከገባ በኋላ ወደ ግራ መታጠፍ የፈለገ አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በቂ ርቀት ላይ ቆሞ ከፊት ለፊቱ ለሚመጣው ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ፍጥነት ጨምሮ ከፊት ለፊቱ ከሚመጣው ቀድሞ መታጠፍ" } }
+    - { text: { am: "ከፊት ለፊቱ የሚመጣው እንዲቆምለት ጡሩምባ ማሰማት" } }
+    - { text: { am: "ከኋላው ለሚመጡ ተሽከርካሪዎች ብቻ ቅድሚያ መስጠት" } }
+  explanation: { am: "መስቀለኛ መንገድ ውስጥ ገብቶ ወደ ግራ የሚታጠፍ አሽከርካሪ አደጋ እንዳይፈጠር በቂ ርቀት ላይ ቆሞ ከፊት ለፊቱ ለሚመጣው ተሽከርካሪ ቅድሚያ ይሰጣል። (📖 1.2.2)" }
+
+- code: q-1.2.2-010
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F06"
+  text: { am: "መስቀለኛ መንገድ ውስጥ ገብተው ወደ ግራ ለመታጠፍ እየጠበቁ ነው፤ ከፊት ለፊትዎ አንድ ተሽከርካሪ ቀጥ ብሎ እየመጣ ነው። ቅድሚያ ያለው ማን ነው?" }
+  options:
+    - { text: { am: "ከፊት ለፊትዎ እየመጣ ያለው ተሽከርካሪ" }, correct: true }
+    - { text: { am: "እርስዎ፣ ወደ ግራ የሚታጠፍ ቅድሚያ ስላለው" } }
+    - { text: { am: "ከሁለቱ ትልቁ ተሽከርካሪ" } }
+    - { text: { am: "ጡሩምባ ቀድሞ ያሰማው" } }
+  explanation: { am: "ወደ ግራ የሚታጠፍ አሽከርካሪ ከፊት ለፊቱ ለሚመጣው ተሽከርካሪ ቅድሚያ መስጠት አለበት፤ መንገዱ ሲከፈት ብቻ ይታጠፋል። (📖 1.2.2)" }
+
+- code: q-1.2.2-011
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F07"
+  text: { am: "ቅድሚያ ከሚሰጥበት መንገድ ጋር ወደሚገናኝ መስቀለኛ መንገድ የሚቃረብ አሽከርካሪ ቅድሚያ መስጠት ያለበት ለማን ነው?" }
+  options:
+    - { text: { am: "የማለፍ ቅድሚያ ምልክት በተደረገበት መንገድ ላይ ለሚመጡ ተሽከርካሪዎች" }, correct: true }
+    - { text: { am: "ከኋላው ለሚከተሉት ተሽከርካሪዎች" } }
+    - { text: { am: "በራሱ መንገድ ላይ ከፊቱ ለሚሄዱ ተሽከርካሪዎች ብቻ" } }
+    - { text: { am: "ለማንም፤ ቅድሚያው የእሱ ነው" } }
+  explanation: { am: "ቅድሚያ ወደሚሰጥበት መንገድ የሚገባ አሽከርካሪ የማለፍ ቅድሚያ ምልክት በተደረገበት መንገድ ላይ ለሚመጡ ተሽከርካሪዎች ቅድሚያ መስጠት አለበት። (📖 1.2.2)" }
+
+- code: q-1.2.2-012
+  type: TRUE_FALSE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.2-F07"
+  text: { am: "ቅድሚያ ከሚሰጥበት ዋና መንገድ ጋር ወደሚገናኝ መስቀለኛ መንገድ የሚደርስ አሽከርካሪ፣ በዋናው መንገድ ላይ ለሚመጡ ተሽከርካሪዎች ቅድሚያ መስጠት አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ቅድሚያ ምልክት ያለበት መንገድ ላይ የሚመጡ ተሽከርካሪዎች ቅድሚያ አላቸው። (📖 1.2.2)" }
+
+- code: q-1.2.2-013
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F08"
+  text: { am: "“ቁም” የሚል ምልክት ያለበት መስቀለኛ መንገድ የደረሰ አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን ማቆም" }, correct: true }
+    - { text: { am: "ፍጥነት ቀንሶ ሳይቆም ማለፍ" } }
+    - { text: { am: "መንገዱ ባዶ ከሆነ ሳይቆም ማለፍ" } }
+    - { text: { am: "ጡሩምባ አሰምቶ ማለፍ" } }
+  explanation: { am: "“ቁም” የሚል ምልክት ባለበት መስቀለኛ መንገድ አሽከርካሪው መንገዱ ባዶ ቢመስልም ተሽከርካሪውን ማቆም አለበት። (📖 1.2.2)" }
+
+- code: q-1.2.2-014
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F09"
+  text: { am: "“ቁም” የሚል ምልክት ባለበት መስቀለኛ መንገድ ተሽከርካሪን የት ማቆም ይገባል?" }
+  options:
+    - { text: { am: "በማቆሚያ መስመሩ ላይ ወይም አቋራጩን መንገድ ማየት በሚያስችል ቅርብ ቦታ" }, correct: true }
+    - { text: { am: "አቋራጩ መንገድ መሀል ገብቶ ትራፊኩን ማየት በሚያስችል ቦታ" } }
+    - { text: { am: "ከምልክቱ 100 ሜትር ቀደም ብሎ በመንገዱ ዳር" } }
+    - { text: { am: "በእግረኛ ማቋረጫው ላይ ማቋረጫውን ዘግቶ" } }
+  explanation: { am: "“ቁም” ምልክት ላይ የሚቆመው በማቆሚያ መስመሩ ላይ፣ በእግረኛ ማቋረጫው አጠገብ ወይም አቋራጩን መንገድ አሻግሮ ማየት በሚያስችል ቅርብ ቦታ ላይ ነው። (📖 1.2.2)" }
+
+- code: q-1.2.2-015
+  type: TRUE_FALSE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.2.2-F09"
+  text: { am: "“ቁም” ምልክት ባለበት መስቀለኛ መንገድ ተሽከርካሪን በእግረኛ ማቋረጫው ላይ (ማቋረጫውን ዘግቶ) ማቆም ትክክል ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የሚቆመው በማቆሚያ መስመሩ ላይ፣ በእግረኛ ማቋረጫው አጠገብ ወይም አቋራጩን መንገድ ማየት በሚያስችል ቅርብ ቦታ ላይ ነው እንጂ በማቋረጫው ላይ አይደለም። (📖 1.2.2)" }
+
+- code: q-1.2.2-016
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F10"
+  text: { am: "“ቁም” ምልክት ላይ ተሽከርካሪውን ካቆመ በኋላ አሽከርካሪው ቅድሚያ መስጠት ያለበት ለማን ነው?" }
+  options:
+    - { text: { am: "ከአቋራጩ መንገድ ለሚመጣ ለማንኛውም ተሽከርካሪ" }, correct: true }
+    - { text: { am: "ከአቋራጩ መንገድ ለሚመጡ ትላልቅ ተሽከርካሪዎች ብቻ" } }
+    - { text: { am: "ከኋላው ለሚመጡ ተሽከርካሪዎች" } }
+    - { text: { am: "ለማንም፤ ካቆመ በኋላ ቅድሚያው የእሱ ነው" } }
+  explanation: { am: "“ቁም” ምልክት ላይ ከቆመ በኋላ አሽከርካሪው ከአቋራጩ መንገድ ለሚመጣ ለማንኛውም ተሽከርካሪ ቅድሚያ መስጠት አለበት። (📖 1.2.2)" }
+
+- code: q-1.2.2-017
+  type: SINGLE_CHOICE
+  topic: rules.right-of-way
+  sections: ["1.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.2.2-F08 fact:1.2.2-F10"
+  text: { am: "“ቁም” ምልክት ባለበት መስቀለኛ መንገድ ላይ ደርሰዋል፤ በአቋራጩ መንገድ ላይ አንድ ተሽከርካሪ እየቀረበ ነው። ትክክለኛው ተግባር የቱ ነው?" }
+  options:
+    - { text: { am: "ቆመው ተሽከርካሪው እንዲያልፍ ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ፍጥነት ቀንሰው ሳይቆሙ ከፊቱ ማለፍ" } }
+    - { text: { am: "ቆመው ወዲያውኑ ቀድመው መግባት" } }
+    - { text: { am: "ጡሩምባ አሰምተው እንዲቆምልዎ ማድረግ" } }
+  explanation: { am: "“ቁም” ምልክት ማቆምንም ቅድሚያ መስጠትንም ይጠይቃል፤ ቆመው ከአቋራጩ መንገድ የሚመጣው ተሽከርካሪ እስኪያልፍ መጠበቅ አለብዎት። (📖 1.2.2)" }

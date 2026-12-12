@@ -1,0 +1,32 @@
+# Questions whose primary book section is 1.4 (driving licence rules, intro).
+# Written in our own words against facts/1.4.md. Upserted by code.
+
+- code: q-1.4-001
+  type: SINGLE_CHOICE
+  topic: licences
+  sections: ["1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4-F01"
+  text: { am: "አንድ ሰው ተሽከርካሪ ማሽከርከር የሚችለው መቼ ነው?" }
+  options:
+    - { text: { am: "ለዚያ ተሽከርካሪ የሚሆን ህጋዊ መንጃ ፈቃድ ሲኖረው" }, correct: true }
+    - { text: { am: "የማንኛውም ምድብ መንጃ ፈቃድ ሲኖረው" } }
+    - { text: { am: "የማሽከርከር ስልጠና ለመውሰድ ሲመዘገብ" } }
+    - { text: { am: "የተሽከርካሪው ባለቤት ሲፈቅድለት" } }
+  explanation: { am: "ማሽከርከር የሚፈቀደው ለሚያሽከረክሩት ተሽከርካሪ የሚሆን ህጋዊ የአሽከርካሪ ብቃት ማረጋገጫ ፈቃድ ሲኖር ብቻ ነው። የሌላ ምድብ ፈቃድ ወይም የባለቤቱ ፈቃድ አይበቃም። (📖 1.4)" }
+
+- code: q-1.4-002
+  type: TRUE_FALSE
+  topic: licences
+  sections: ["1.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4-F01"
+  text: { am: "የአውቶሞቢል መንጃ ፈቃድ ያለው ሰው በዚሁ ፈቃድ ማንኛውንም የጭነት ተሽከርካሪ ማሽከርከር ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "መንጃ ፈቃድ የሚያገለግለው ለተሰጠበት ምድብ ተሽከርካሪ ብቻ ነው። የጭነት ተሽከርካሪ ለማሽከርከር የጭነት ምድብ ፈቃድ ያስፈልጋል። (📖 1.4)" }

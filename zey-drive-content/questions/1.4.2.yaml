@@ -1,0 +1,145 @@
+# Questions whose primary book section is 1.4.2 (getting a driving licence).
+# Written in our own words against facts/1.4.2.md. Upserted by code.
+# The minimum ages and school grades (F08–F10) wait for confirmation: no questions yet.
+
+- code: q-1.4.2-001
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.2-F01"
+  text: { am: "መንጃ ፈቃድ ለማግኘት አመልካቹ ምን ማድረግ ይጠበቅበታል?" }
+  options:
+    - { text: { am: "ማመልከት፣ ሰነዶችን ማሟላት፣ ስልጠና መውሰድ እና ፈተና ማለፍ" }, correct: true }
+    - { text: { am: "ማመልከቻ ማቅረብ እና የፈቃድ ክፍያ መክፈል ብቻ" } }
+    - { text: { am: "ሰነዶችን አሟልቶ ፈተና ሳይወስድ ስልጠና መጨረስ" } }
+    - { text: { am: "ስልጠና ሳይወስድ የችሎታ ፈተናውን ብቻ ማለፍ" } }
+  explanation: { am: "ፈቃድ ለማግኘት አመልካቹ ማመልከቻ ያቀርባል፣ አስፈላጊ ሰነዶችን ያሟላል፣ ስልጠና ይወስዳል፣ ከዚያም ፈተናውን ማለፍ አለበት። አንዱም ቢጎድል ፈቃድ አይሰጥም። (📖 1.4.2)" }
+
+- code: q-1.4.2-002
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.2-F02"
+  text: { am: "የመንጃ ፈቃድ ማመልከቻ በምን መንገድ ሊቀርብ ይችላል?" }
+  options:
+    - { text: { am: "በአካል፣ በፖስታ ወይም በኤሌክትሮኒክ መልዕክት" }, correct: true }
+    - { text: { am: "በአካል በመቅረብ ብቻ" } }
+    - { text: { am: "በህጋዊ ወኪል አማካኝነት ብቻ" } }
+    - { text: { am: "በማሰልጠኛ ትምህርት ቤቱ በኩል ብቻ" } }
+  explanation: { am: "ማመልከቻው በአካል (በግንባር)፣ በፖስታ ወይም በኤሌክትሮኒክ መልዕክት ሊቀርብ ይችላል። (📖 1.4.2)" }
+
+- code: q-1.4.2-003
+  type: TRUE_FALSE
+  topic: licences.obtaining
+  sections: ["1.4.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.2-F02"
+  text: { am: "የመንጃ ፈቃድ ማመልከቻ በኤሌክትሮኒክ መልዕክት (ኢሜይል) ሊቀርብ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "ማመልከቻ በአካል ብቻ ሳይሆን በፖስታ ወይም በኤሌክትሮኒክ መልዕክትም ሊቀርብ ይችላል። (📖 1.4.2)" }
+
+- code: q-1.4.2-004
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.2-F03 fact:1.4.2-F04 fact:1.4.2-F05"
+  text: { am: "መንጃ ፈቃድ ለማግኘት ከሚቀርቡት ሰነዶች ውስጥ የማይጠየቀው የትኛው ነው?" }
+  options:
+    - { text: { am: "የባንክ ሂሳብ መግለጫ" }, correct: true }
+    - { text: { am: "የትምህርት ማስረጃ" } }
+    - { text: { am: "የጤንነት ምርመራ ውጤት" } }
+    - { text: { am: "የልደት የምስክር ወረቀት ወይም ፓስፖርት" } }
+  explanation: { am: "የሚጠየቁት የትምህርት ማስረጃ፣ የማንነት ማረጋገጫ (የልደት የምስክር ወረቀት፣ ፓስፖርት ወይም የቀበሌ መታወቂያ) እና የጤንነት ምርመራ ውጤት ናቸው። የባንክ ሂሳብ መግለጫ ከነዚህ ውስጥ የለም። (📖 1.4.2)" }
+
+- code: q-1.4.2-005
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.2-F03"
+  text: { am: "መንጃ ፈቃድ ለማግኘት ከሚቀርቡ ሰነዶች መካከል የሚጠየቀው የትኛው ነው?" }
+  options:
+    - { text: { am: "የትምህርት ማስረጃ" }, correct: true }
+    - { text: { am: "የተሽከርካሪ ባለቤትነት ደብተር (ሊብሬ)" } }
+    - { text: { am: "የንግድ ፈቃድ" } }
+    - { text: { am: "የስራ ቅጥር ደብዳቤ" } }
+  explanation: { am: "አመልካቹ የትምህርት ማስረጃ ማቅረብ አለበት። ተሽከርካሪ ባለቤትነት ወይም የስራ ማስረጃ አይጠየቅም። (📖 1.4.2)" }
+
+- code: q-1.4.2-006
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.2-F04"
+  text: { am: "ማንነትን ለማረጋገጥ ከሚከተሉት ሰነዶች መንጃ ፈቃድ ለማግኘት ተቀባይነት ያለው የትኛው ነው?" }
+  options:
+    - { text: { am: "በቀበሌ አስተዳደር የተሰጠ የነዋሪነት መታወቂያ" }, correct: true }
+    - { text: { am: "የማሰልጠኛ ትምህርት ቤት የተማሪ መታወቂያ" } }
+    - { text: { am: "የተሽከርካሪ ባለቤትነት ደብተር (ሊብሬ)" } }
+    - { text: { am: "የባንክ ቁጠባ ደብተር" } }
+  explanation: { am: "ማንነትን ለማረጋገጥ የልደት የምስክር ወረቀት፣ ፓስፖርት ወይም በቀበሌ አስተዳደር የተሰጠ የነዋሪነት መታወቂያ ይቀርባል። (📖 1.4.2)" }
+
+- code: q-1.4.2-007
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.2-F05"
+  text: { am: "መንጃ ፈቃድ ለማግኘት የትኛው የምርመራ ውጤት ያስፈልጋል?" }
+  options:
+    - { text: { am: "የጤንነት ምርመራ ውጤት" }, correct: true }
+    - { text: { am: "የተሽከርካሪ የቴክኒክ ምርመራ ውጤት" } }
+    - { text: { am: "የአልኮል መጠን ምርመራ ውጤት" } }
+    - { text: { am: "የትራፊክ ጥፋት ሪከርድ ማጣሪያ" } }
+  explanation: { am: "አመልካቹ የጤንነት ምርመራ ውጤት ማቅረብ አለበት፤ ይህም ለማሽከርከር ጤንነቱ ብቁ መሆኑን ያሳያል። (📖 1.4.2)" }
+
+- code: q-1.4.2-008
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.2-F06"
+  text: { am: "መንጃ ፈቃድ ለማግኘት የሚወሰደው ስልጠና የትኛው ነው?" }
+  options:
+    - { text: { am: "በስርዓተ ትምህርቱ መሰረት የንድፈ ሃሳብ እና የተግባር ስልጠና" }, correct: true }
+    - { text: { am: "በስርዓተ ትምህርቱ መሰረት የንድፈ ሃሳብ ስልጠና ብቻ" } }
+    - { text: { am: "በስርዓተ ትምህርቱ መሰረት የተግባር ስልጠና ብቻ" } }
+    - { text: { am: "ከቤተሰብ ወይም ከጓደኛ የሚገኝ መደበኛ ያልሆነ ልምምድ" } }
+  explanation: { am: "አመልካቹ በስርዓተ ትምህርቱ መሰረት ሁለቱንም፣ የንድፈ ሃሳብ እና የተግባር ስልጠና መውሰድ አለበት። (📖 1.4.2)" }
+
+- code: q-1.4.2-009
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.2-F07"
+  text: { am: "ስልጠናውን ያጠናቀቀ አመልካች መንጃ ፈቃድ ከማግኘቱ በፊት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የሚሰጠውን የችሎታ ማረጋገጫ ፈተና ማለፍ" }, correct: true }
+    - { text: { am: "የራሱን ተሽከርካሪ ገዝቶ ማስመዝገብ" } }
+    - { text: { am: "የአሰልጣኙን የድጋፍ ደብዳቤ ብቻ ማቅረብ" } }
+    - { text: { am: "ስልጠናውን ለሁለተኛ ጊዜ መድገም" } }
+  explanation: { am: "ስልጠና ብቻውን አይበቃም፤ አመልካቹ የሚሰጠውን የችሎታ ማረጋገጫ ፈተና ማለፍ አለበት። (📖 1.4.2)" }

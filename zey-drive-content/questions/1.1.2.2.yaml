@@ -1,0 +1,169 @@
+# Questions whose primary book section is 1.1.2.2 (mandatory signs, Table 1.3).
+# Written in our own words from the facts in facts/1.1.2.2.md. Upserted by code.
+
+- code: q-1.1.2.2-001
+  type: SINGLE_CHOICE
+  topic: signs.mandatory
+  sections: ["1.1.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.2-F01"
+  text: { am: "የሚያስገድዱ ምልክቶች መደብ ቀለም ምንድን ነው?" }
+  options:
+    - { text: { am: "ፈካ ያለ ሰማያዊ" }, correct: true }
+    - { text: { am: "ፈካ ያለ ቢጫ" } }
+    - { text: { am: "ፈካ ያለ አረንጓዴ" } }
+    - { text: { am: "ነጭ ከቀይ ዙሪያ ጋር" } }
+  explanation: { am: "የሚያስገድዱ ምልክቶች ፈካ ያለ ሰማያዊ መደብ አላቸው፤ ትዕዛዛቸውን በነጭ ቀስት ወይም ስዕል ያሳያሉ። (📖 1.1.2.2)" }
+
+- code: q-1.1.2.2-002
+  type: SINGLE_CHOICE
+  topic: signs.mandatory
+  sections: ["1.1.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.2/3.png
+  status: published
+  sourceRef: "fact:1.1.2.2-F01"
+  text: { am: "ይህ ምልክት ከየትኛው የምልክቶች ዓይነት ይመደባል?" }
+  options:
+    - { text: { am: "የሚያስገድዱ ምልክቶች" }, correct: true }
+    - { text: { am: "የሚከለክሉ ምልክቶች" } }
+    - { text: { am: "የሚያስጠነቅቁ ምልክቶች" } }
+    - { text: { am: "መረጃ ሰጪ ምልክቶች" } }
+  explanation: { am: "ሰማያዊ መደብና ነጭ ቀስት የሚያስገድዱ ምልክቶች መለያ ናቸው። (📖 1.1.2.2)" }
+
+- code: q-1.1.2.2-003
+  type: SINGLE_CHOICE
+  topic: signs.mandatory
+  sections: ["1.1.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.2/1.png
+  status: published
+  sourceRef: "fact:1.1.2.2-F02"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በስተቀኝ በኩል ብቻ ማለፍ ግዴታ ነው" }, correct: true }
+    - { text: { am: "በስተግራ በኩል ብቻ ማለፍ ግዴታ ነው" } }
+    - { text: { am: "በግራም ሆነ በቀኝ በኩል ማለፍ ይቻላል" } }
+    - { text: { am: "ወደ ቀኝ መታጠፍ ክልክል ነው" } }
+  explanation: { am: "ወደ ታች ቀኝ የሚያመለክተው ነጭ ቀስት በስተቀኝ በኩል ብቻ ማለፍ ግዴታ መሆኑን ያሳያል። (📖 1.1.2.2)" }
+
+- code: q-1.1.2.2-004
+  type: SINGLE_CHOICE
+  topic: signs.mandatory
+  sections: ["1.1.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.2/2.png
+  status: published
+  sourceRef: "fact:1.1.2.2-F03"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በስተግራ በኩል ብቻ ማለፍ ግዴታ ነው" }, correct: true }
+    - { text: { am: "በስተቀኝ በኩል ብቻ ማለፍ ግዴታ ነው" } }
+    - { text: { am: "በግራም ሆነ በቀኝ በኩል ማለፍ ይቻላል" } }
+    - { text: { am: "ወደ ግራ መታጠፍ ክልክል ነው" } }
+  explanation: { am: "ወደ ታች ግራ የሚያመለክተው ነጭ ቀስት በስተግራ በኩል ባለው መንገድ ላይ ብቻ ማለፍ ግዴታ መሆኑን ያሳያል። (📖 1.1.2.2)" }
+
+- code: q-1.1.2.2-005
+  type: SINGLE_CHOICE
+  topic: signs.mandatory
+  sections: ["1.1.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.2/3.png
+  status: published
+  sourceRef: "fact:1.1.2.2-F04"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ቀስቱ ወደሚያሳየው አቅጣጫ ብቻ መሄድ ግዴታ ነው" }, correct: true }
+    - { text: { am: "ወደ ግራ የሚታጠፍ አደገኛ ኩርባ ወደፊት አለ" } }
+    - { text: { am: "ወደኋላ ዞሮ መመለስ ክልክል ነው" } }
+    - { text: { am: "በግራም ሆነ በቀኝ በኩል ማለፍ ይቻላል" } }
+  explanation: { am: "ሰማያዊ ምልክት ላይ ያለ ቀስት ትዕዛዝ ነው፤ ማሽከርከር የሚቻለው ቀስቱ በሚያመለክተው አቅጣጫ ባለው መንገድ ላይ ብቻ ነው። (📖 1.1.2.2)" }
+
+- code: q-1.1.2.2-006
+  type: SINGLE_CHOICE
+  topic: signs.mandatory
+  sections: ["1.1.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.2/3.png
+  status: published
+  sourceRef: "fact:1.1.2.2-F04"
+  text: { am: "ይህ ምልክት ባለበት መገናኛ ላይ ቀጥታ ወይም ወደ ቀኝ መሄድ ይቻላል?" }
+  options:
+    - { text: { am: "አይቻልም፤ መሄድ የሚቻለው ወደ ግራ ብቻ ነው" }, correct: true }
+    - { text: { am: "ይቻላል፤ ምልክቱ ወደ ግራ መሄድን ብቻ ይከለክላል" } }
+    - { text: { am: "ይቻላል፤ ምልክቱ ምክር እንጂ ትዕዛዝ አይደለም" } }
+    - { text: { am: "ቀጥታ መሄድ ይቻላል፤ መታጠፍ ግን አይቻልም" } }
+  explanation: { am: "ይህ የሚያስገድድ ምልክት ማሽከርከር የሚቻለው ቀስቱ በሚያመለክተው አቅጣጫ ባለው መንገድ ብቻ መሆኑን ያሳያል፤ ሌሎቹ አቅጣጫዎች አይፈቀዱም። (📖 1.1.2.2)" }
+
+- code: q-1.1.2.2-007
+  type: SINGLE_CHOICE
+  topic: signs.mandatory
+  sections: ["1.1.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.2/4.png
+  status: published
+  sourceRef: "fact:1.1.2.2-F05"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ቀድሞ ወደ ክቡ ለገባ ተሽከርካሪ ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ወደ ክቡ የሚገባው ተሽከርካሪ ቅድሚያ አለው" } }
+    - { text: { am: "ወደኋላ ዞሮ መመለስ ክልክል ነው" } }
+    - { text: { am: "በክቡ ግራ ወይም ቀኝ በኩል ማለፍ ይቻላል" } }
+  explanation: { am: "በክብ የተደረደሩት ቀስቶች የትራፊክ ክብን ያሳያሉ፤ ምልክቱ ባለበት ቦታ ቀድሞ ወደ ክቡ ለገባ ተሽከርካሪ ቅድሚያ መስጠት ያስፈልጋል። (📖 1.1.2.2)" }
+
+- code: q-1.1.2.2-008
+  type: TRUE_FALSE
+  topic: signs.mandatory
+  sections: ["1.1.2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  media: signs/1.1.2.2/4.png
+  status: published
+  sourceRef: "fact:1.1.2.2-F05"
+  text: { am: "ይህ ምልክት ባለበት ቦታ ወደ ትራፊክ ክቡ ለመግባት የሚመጣ ተሽከርካሪ በክቡ ውስጥ ቀድሞ ለገባ ተሽከርካሪ ቅድሚያ መስጠት አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። መጽሐፉ እንደሚለው ይህ ምልክት ባለበት ቦታ ቀድሞ ወደ ትራፊክ ክቡ (ደሴቱ) ለገባ ተሽከርካሪ ቅድሚያ ይሰጣል። (📖 1.1.2.2)" }
+
+- code: q-1.1.2.2-009
+  type: SINGLE_CHOICE
+  topic: signs.mandatory
+  sections: ["1.1.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.2/5.png
+  status: published
+  sourceRef: "fact:1.1.2.2-F06"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በምልክቱ ግራ ወይም ቀኝ በኩል ማለፍ ይቻላል" }, correct: true }
+    - { text: { am: "በስተቀኝ በኩል ብቻ ማለፍ ግዴታ ነው" } }
+    - { text: { am: "በስተግራ በኩል ብቻ ማለፍ ግዴታ ነው" } }
+    - { text: { am: "ወደኋላ ዞሮ መመለስ ክልክል ነው" } }
+  explanation: { am: "ወደ ሁለት አቅጣጫ የሚለያዩት ቀስቶች ምልክቱ ከሚታይበት አቅጣጫ ሲመጡ በምልክቱ ግራ ወይም ቀኝ በኩል ማሽከርከር እንደሚቻል ያሳያሉ። (📖 1.1.2.2)" }
+
+- code: q-1.1.2.2-010
+  type: SINGLE_CHOICE
+  topic: signs.mandatory
+  sections: ["1.1.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.2.2/6.png
+  status: published
+  sourceRef: "fact:1.1.2.2-F07"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ቀስቱ በሚያሳየው በኩል የተዘጋጀ ማቆሚያ አለ" }, correct: true }
+    - { text: { am: "የመኪና ማቆም ክልከላው የሚያበቃበት ቦታ" } }
+    - { text: { am: "ቀስቱ በሚያሳየው በኩል ማቆም ክልክል ነው" } }
+    - { text: { am: "ተሽከርካሪን ለረጅም ጊዜ ማቆም ክልክል ነው" } }
+  explanation: { am: "ከ«P» ፊደል ጋር ያለው ቀስት ለተሽከርካሪዎች የተዘጋጀ ማቆሚያ መኖሩንና ማቆም የሚቻለው ቀስቱ በሚያመለክተው በኩል ባለው ክልል ውስጥ ብቻ መሆኑን ያሳያል። (📖 1.1.2.2)" }

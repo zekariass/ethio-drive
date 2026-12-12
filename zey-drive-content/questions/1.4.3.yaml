@@ -1,0 +1,206 @@
+# Questions whose primary book section is 1.4.3 (using and renewing a licence).
+# Written in our own words against facts/1.4.3.md. Upserted by code.
+
+- code: q-1.4.3-001
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F01"
+  text: { am: "መንጃ ፈቃድ ከተሰጠበት ቀን ጀምሮ ለስንት ዓመት ይጸናል?" }
+  options:
+    - { text: { am: "ለአራት ዓመት" }, correct: true }
+    - { text: { am: "ለሁለት ዓመት" } }
+    - { text: { am: "ለአምስት ዓመት" } }
+    - { text: { am: "ለአስር ዓመት" } }
+  explanation: { am: "የማንኛውም ምድብ መንጃ ፈቃድ ከተሰጠበት ቀን ጀምሮ ለአራት ዓመት ይጸናል። (📖 1.4.3)" }
+
+- code: q-1.4.3-002
+  type: TRUE_FALSE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.3-F01"
+  text: { am: "የመንጃ ፈቃድ የሚጸናበት ጊዜ እንደ ፈቃዱ ምድብ ይለያያል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "የጸና ጊዜው በምድብ አይለያይም፤ የየትኛውም ምድብ ፈቃድ ከተሰጠበት ቀን ጀምሮ ለአራት ዓመት ይጸናል። (📖 1.4.3)" }
+
+- code: q-1.4.3-003
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F02"
+  text: { am: "መንጃ ፈቃድ ለማሳደስ ባለፈቃዱ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የጤንነት ምርመራ ውጤት አቅርቦ ተገቢውን ክፍያ መክፈል" }, correct: true }
+    - { text: { am: "አዲስ የንድፈ ሃሳብ ፈተና ወስዶ ማለፍ" } }
+    - { text: { am: "የተሽከርካሪውን የቴክኒክ ምርመራ ውጤት ማቅረብ" } }
+    - { text: { am: "የትምህርት ማስረጃውን እንደገና ማቅረብ" } }
+  explanation: { am: "ፈቃዱ የሚታደሰው ባለፈቃዱ የጤንነት ምርመራ ውጤት አቅርቦ ተገቢውን ክፍያ ሲከፍል ነው። (📖 1.4.3)" }
+
+- code: q-1.4.3-004
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F03"
+  text: { am: "ዕድሜው ከ55 ዓመት በታች ለሆነ ባለፈቃድ እያንዳንዱ የመንጃ ፈቃድ ዕድሳት ለስንት ዓመት ያገለግላል?" }
+  options:
+    - { text: { am: "ለአራት ዓመት" }, correct: true }
+    - { text: { am: "ለአንድ ዓመት" } }
+    - { text: { am: "ለሁለት ዓመት" } }
+    - { text: { am: "ለሶስት ዓመት" } }
+  explanation: { am: "እያንዳንዱ ዕድሳት ለአራት ዓመት ያገለግላል። በየሁለት ዓመቱ ማሳደስ የሚጠበቅበት ዕድሜው ከ55 ዓመት በላይ የሆነ ባለፈቃድ ብቻ ነው። (📖 1.4.3)" }
+
+- code: q-1.4.3-005
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F04"
+  text: { am: "ዕድሜው ከ55 ዓመት በላይ የሆነ ባለፈቃድ መንጃ ፈቃዱን በየስንት ጊዜው ማሳደስ አለበት?" }
+  options:
+    - { text: { am: "በየሁለት ዓመቱ" }, correct: true }
+    - { text: { am: "በየዓመቱ" } }
+    - { text: { am: "በየሶስት ዓመቱ" } }
+    - { text: { am: "በየአራት ዓመቱ" } }
+  explanation: { am: "ዕድሜው ከ55 ዓመት በላይ የሆነ ባለፈቃድ ፈቃዱን በየሁለት ዓመቱ ማሳደስ አለበት፤ ለሌሎች ዕድሳቱ ለአራት ዓመት ያገለግላል። (📖 1.4.3)" }
+
+- code: q-1.4.3-006
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F04"
+  text: { am: "መንጃ ፈቃዱን በየሁለት ዓመቱ ማሳደስ የሚጠበቅበት ማን ነው?" }
+  options:
+    - { text: { am: "ዕድሜው ከ55 ዓመት በላይ የሆነ ባለፈቃድ" }, correct: true }
+    - { text: { am: "ዕድሜው ከ45 ዓመት በላይ የሆነ ባለፈቃድ" } }
+    - { text: { am: "የህዝብ ማመላለሻ ፈቃድ ያለው ማንኛውም ባለፈቃድ" } }
+    - { text: { am: "ፈቃድ ካገኘ ገና አራት ዓመት ያልሞላው ባለፈቃድ" } }
+  explanation: { am: "በየሁለት ዓመቱ የማሳደስ ግዴታ የተጣለው ዕድሜው ከ55 ዓመት በላይ በሆነ ባለፈቃድ ላይ ነው። ለዚህ የፈቃዱ ምድብ ልዩነት አያመጣም። (📖 1.4.3)" }
+
+- code: q-1.4.3-007
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F05"
+  text: { am: "ባለፈቃዱ መንጃ ፈቃዱን ለፈቃድ ሰጪው አካል አቅርቦ ማሳደስ የሚችለው በማን በኩል ነው?" }
+  options:
+    - { text: { am: "በራሱ ወይም በህጋዊ ወኪሉ በኩል" }, correct: true }
+    - { text: { am: "በራሱ በአካል በመቅረብ ብቻ" } }
+    - { text: { am: "በህጋዊ ወኪሉ በኩል ብቻ" } }
+    - { text: { am: "በማሰልጠኛ ትምህርት ቤቱ በኩል ብቻ" } }
+  explanation: { am: "ባለፈቃዱ ፈቃዱን በራሱ ወይም በህጋዊ ወኪሉ በኩል አቅርቦ ማሳደስ ይችላል፤ በወኪል ግን ሁለት ጊዜ በተከታታይ አይፈቀድም። (📖 1.4.3)" }
+
+- code: q-1.4.3-008
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F06"
+  text: { am: "መንጃ ፈቃድን በወኪል አማካኝነት ስለማሳደስ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "በወኪል አማካኝነት ሁለት ጊዜ በተከታታይ ማሳደስ አይፈቀድም" }, correct: true }
+    - { text: { am: "በወኪል አማካኝነት ማሳደስ ፈጽሞ አይፈቀድም" } }
+    - { text: { am: "በወኪል አማካኝነት ያለ ገደብ በተከታታይ ማሳደስ ይቻላል" } }
+    - { text: { am: "በወኪል ማሳደስ የሚፈቀደው ከ55 ዓመት በላይ ለሆኑ ብቻ ነው" } }
+  explanation: { am: "ፈቃድን በህጋዊ ወኪል ማሳደስ ይቻላል፤ ሆኖም በወኪል አማካኝነት ሁለት ጊዜ በተከታታይ ማሳደስ አይፈቀድም። (📖 1.4.3)" }
+
+- code: q-1.4.3-009
+  type: TRUE_FALSE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.4.3-F06"
+  text: { am: "ባለፈቃዱ ባለፈው ጊዜ ፈቃዱን በወኪል አሳድሶ ከሆነ፣ በዚህኛው ጊዜም በወኪል ማሳደስ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "በወኪል አማካኝነት ሁለት ጊዜ በተከታታይ ማሳደስ አይፈቀድም፤ ስለዚህ በዚህኛው ጊዜ ባለፈቃዱ ራሱ መቅረብ አለበት። (📖 1.4.3)" }
+
+- code: q-1.4.3-010
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F07"
+  text: { am: "መንጃ ፈቃዱን በ60 ቀን ውስጥ ያላሳደሰ አሽከርካሪ ፈቃዱ የሚታደስለት ምን ሲያደርግ ነው?" }
+  options:
+    - { text: { am: "የተግባር ፈተና ተፈትኖ ሲያልፍ" }, correct: true }
+    - { text: { am: "የዕድሳት ክፍያውን ብቻ ሲከፍል" } }
+    - { text: { am: "አዲስ የትምህርት ማስረጃ ሲያቀርብ" } }
+    - { text: { am: "የንድፈ ሃሳብ ስልጠናውን እንደገና ሲወስድ" } }
+  explanation: { am: "ፈቃዱን በ60 ቀን ውስጥ ያላሳደሰ አሽከርካሪ ፈቃዱ የሚታደስለት የተግባር ፈተና ተፈትኖ ካለፈ በኋላ ነው። (📖 1.4.3)" }
+
+- code: q-1.4.3-011
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F07"
+  text: { am: "መንጃ ፈቃዱን በስንት ቀን ውስጥ ያላሳደሰ አሽከርካሪ ለዕድሳት የተግባር ፈተና መፈተን አለበት?" }
+  options:
+    - { text: { am: "60 ቀን" }, correct: true }
+    - { text: { am: "30 ቀን" } }
+    - { text: { am: "90 ቀን" } }
+    - { text: { am: "120 ቀን" } }
+  explanation: { am: "ፈቃዱን በ60 ቀን ውስጥ ያላሳደሰ አሽከርካሪ የተግባር ፈተና ማለፍ አለበት። 90 ቀን የሚለው የምርመራ ወይም የፈተና ውጤት የማቅረቢያ ጊዜ ነው። (📖 1.4.3)" }
+
+- code: q-1.4.3-012
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F08"
+  text: { am: "ፈቃድ ሰጪው አካል መንጃ ፈቃድን ሊሰርዝ የሚችለው በየትኛው ሁኔታ ነው?" }
+  options:
+    - { text: { am: "ምርመራው ወይም ፈተናው ጤንነቱ ወይም ችሎታው አጥጋቢ አለመሆኑን ሲያሳይ" }, correct: true }
+    - { text: { am: "ባለፈቃዱ ፈቃዱን ሳይዝ ሲያሽከረክር ለመጀመሪያ ጊዜ ሲገኝ" } }
+    - { text: { am: "ባለፈቃዱ የመኖሪያ አድራሻውን ወደ ሌላ ከተማ ሲቀይር" } }
+    - { text: { am: "ባለፈቃዱ የሚያሽከረክረውን ተሽከርካሪ ሲሸጥ" } }
+  explanation: { am: "የጤና ምርመራው ወይም የችሎታ ማረጋገጫ ፈተናው ውጤት የባለፈቃዱ ጤንነት ወይም የማሽከርከር ችሎታ አጥጋቢ አለመሆኑን ካሳየ ፈቃድ ሰጪው አካል ፈቃዱን ሊሰርዝ ይችላል። ፈቃድን ሳይዙ ማሽከርከር ግን የብር 100 ቅጣት ያለው ቀላል ጥፋት ነው። (📖 1.4.3)" }
+
+- code: q-1.4.3-013
+  type: SINGLE_CHOICE
+  topic: licences.obtaining
+  sections: ["1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.4.3-F09"
+  text: { am: "ባለፈቃዱ ያለ በቂ ምክንያት የምርመራውን ወይም የፈተናውን ውጤት በስንት ቀናት ውስጥ ካላቀረበ ፈቃዱ ሊሰረዝ ይችላል?" }
+  options:
+    - { text: { am: "90 ቀናት" }, correct: true }
+    - { text: { am: "30 ቀናት" } }
+    - { text: { am: "60 ቀናት" } }
+    - { text: { am: "180 ቀናት" } }
+  explanation: { am: "ባለፈቃዱ ያለ በቂ ምክንያት የምርመራውን ወይም የፈተናውን ውጤት በ90 ቀናት ውስጥ ካላቀረበ ፈቃድ ሰጪው አካል ፈቃዱን ሊሰርዝ ይችላል። (📖 1.4.3)" }

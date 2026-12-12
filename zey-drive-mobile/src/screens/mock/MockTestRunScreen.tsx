@@ -22,7 +22,7 @@ import { MockTimer, TIMER_DANGER_SEC, TIMER_WARN_SEC } from "@/components/mock/M
 import { QuestionGrid, QuestionGridLegend } from "@/components/mock/QuestionGrid";
 import { finishedMockSessions, resetToResults, secondsLeft } from "@/components/mock/mockUtils";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
-import { contentRepo, submitMock, userRepo, useOfflineStore, type MockSession, type QuestionRow } from "@/offline";
+import { contentRepo, resolveMedia, submitMock, userRepo, useOfflineStore, type MockSession, type QuestionRow } from "@/offline";
 import type { AppNavigation, RootStackParamList } from "@/navigation/types";
 import { haptics } from "@/utils/haptics";
 
@@ -306,6 +306,7 @@ export function MockTestRunScreen() {
                 index={i}
                 text={o.text}
                 state={selected === oid ? "selected" : "idle"}
+                imageSource={o.mediaKey ? resolveMedia(o.mediaKey) : null}
                 onPress={() => choose(oid)}
               />
             );

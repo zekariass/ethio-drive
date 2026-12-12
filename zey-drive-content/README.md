@@ -183,10 +183,32 @@ signs:
 ### Write in our own words
 
 - **All questions and explanations are written by us.** Never copy questions from trainer decks, past papers, other apps or websites. The decks may only help decide *which facts* are worth testing.
-- Base each question on **one specific fact in a book section**. Record that fact in `sourceRef` and list the section in `sections`.
+- Base each question on **one specific fact in a book section**. Record that fact in `sourceRef` (`fact:<section>-Fnn`, see below) and list the section in `sections`.
 - Take **wrong options from neighbouring facts** in the same section: other sign meanings, other distances, other speed limits. They should be believable but clearly wrong according to the book.
 - **Explanations** say *why* the answer is right, in our own words: summarize, don't paste the paragraph. End each explanation with the section, for example `(📖 1.1.1)`.
-- Use clear, correct Amharic, and the "አንተ" form the book uses.
+- Use clear, correct Amharic in the **gender-neutral voice** of our rewritten book: speak about "the driver" (አሽከርካሪው / አሽከርካሪዎች) or use the polite form (እርስዎ). Do not use "አንተ"/"አንቺ" forms.
+- **Never write a question on a fact that is waiting for confirmation** (the "Please confirm" lists in `_handoff/content-chNN-review.md`). Mark it `[CONFIRM]` in the checklist instead.
+
+### Fact checklists: `facts/<section>.md` (cover every concept)
+
+Questions are written **against a checklist** of every testable fact in a section, so that nothing in the book is left untested. The importer does not read this folder; it is for authors and reviewers.
+
+```markdown
+---
+section: "1.2.1"
+---
+# 1.2.1 የፍጥነት ገደብ: facts to test
+
+- F01: Motorcycles: 30 km/h in town, 60 km/h outside town (Table 1.7).
+- F02 [CONFIRM]: ... (no question until the user confirms it: ch01 review item 2)
+- F03 [SKIP]: list of sub-sections only (navigation, nothing to test)
+```
+
+- One line per **testable point**: a rule, a number or limit, a sign's meaning, a definition, a part and its job, the order of a procedure. Split a table into one fact per row (or per cell for number tables such as speed limits).
+- `[CONFIRM]` marks a fact we cannot test yet; `[SKIP]` marks text with nothing to test. Both say why.
+- Each question cites the fact(s) it tests: `sourceRef: "fact:1.2.1-F01"` (several: `"fact:1.2.1-F01 fact:1.2.1-F04"`).
+- **Done means covered:** every testable fact has at least one question. Key facts (limits, right of way, licence ages, penalties, signs that are easily confused) get two or three questions asked in different ways.
+- Check with `python tools/question-coverage.py --prefix 1. --list` (from this folder). It lists uncovered facts, questions that cite a missing or `[CONFIRM]` fact, and questions with no `fact:` reference.
 
 ## Coverage
 

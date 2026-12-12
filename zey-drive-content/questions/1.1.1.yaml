@@ -1,5 +1,5 @@
 # Questions whose primary book section is 1.1.1 (warning signs).
-# Written in our own words from the facts in section 1.1.1. Upserted by code.
+# Written in our own words from facts/1.1.1.md; every question cites its fact in sourceRef. Upserted by code.
 
 - code: q-1.1.1-001
   type: SINGLE_CHOICE
@@ -9,14 +9,14 @@
   shuffleOptions: true
   media: signs/1.1.1/1.png
   status: published
-  sourceRef: "book:1.1.1 sign 1"
-  text: { am: "ይህ ምልክት ወደፊት ምን እንደሚያጋጥምህ ያሳውቃል?" }
+  sourceRef: "fact:1.1.1-F101"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
   options:
     - { text: { am: "ጠባብ ድልድይ" }, correct: true }
     - { text: { am: "እየጠበበ የሚሄድ መንገድ" } }
-    - { text: { am: "ተነሺ ድልድይ" } }
-    - { text: { am: "የተከፈለ መንገድ መጨረሻ" } }
-  explanation: { am: "በምልክቱ ውስጥ የሚታዩት ሁለት ቀጥ ያሉ መስመሮች የድልድይ ግድግዳዎችን ይወክላሉ። ወደፊት ጠባብ ድልድይ ስላለ ፍጥነትህን ቀንሰህ በጥንቃቄ እለፍ። (📖 1.1.1)" }
+    - { text: { am: "ተንቀሳቃሽ (ተነሺ) ድልድይ" } }
+    - { text: { am: "ለሁለት ተከፍሎ የቆየው መንገድ የሚያበቃበት ቦታ" } }
+  explanation: { am: "በሦስት ማዕዘኑ ውስጥ ያሉት ሁለት መስመሮች የድልድዩን ጠርዞች ያሳያሉ፤ ምልክቱ ወደፊት ጠባብ ድልድይ እንዳለ ያስጠነቅቃል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
 
 - code: q-1.1.1-002
   type: SINGLE_CHOICE
@@ -26,14 +26,14 @@
   shuffleOptions: true
   media: signs/1.1.1/22.png
   status: published
-  sourceRef: "book:1.1.1 sign 22"
+  sourceRef: "fact:1.1.1-F122"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
   options:
     - { text: { am: "የሚያንሸራትት መንገድ" }, correct: true }
     - { text: { am: "አደገኛ ጠመዝማዛ መንገድ" } }
     - { text: { am: "የተበላሸ መንገድ" } }
     - { text: { am: "ኃይለኛ ንፋስ የሚነፍስበት አካባቢ" } }
-  explanation: { am: "ከመኪናው ኋላ የሚታዩት ጠማማ የጎማ ዱካዎች መንገዱ ተሽከርካሪን ሊያንሸራትት እንደሚችል ያሳያሉ። ፍጥነትህን ቀንሰህ ድንገተኛ ፍሬን እና ድንገተኛ መሪ መጠምዘዝን አስወግድ። (📖 1.1.1)" }
+  explanation: { am: "ከመኪናው በኋላ ያሉት ጠማማ የጎማ ዱካዎች ወደፊት የሚያንሸራትት መንገድ እንዳለ ያሳያሉ። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
 
 - code: q-1.1.1-003
   type: SINGLE_CHOICE
@@ -43,14 +43,14 @@
   shuffleOptions: true
   media: signs/1.1.1/14.png
   status: published
-  sourceRef: "book:1.1.1 sign 14"
-  text: { am: "ይህን ምልክት ካየህ በኋላ ማድረግ ያለብህ ትክክለኛ ተግባር የቱ ነው?" }
+  sourceRef: "fact:1.1.1-F166"
+  text: { am: "ይህ ምልክት ሲያጋጥም አሽከርካሪው ማድረግ ያለበት ትክክለኛ ተግባር የቱ ነው?" }
   options:
-    - { text: { am: "ቆመህ ባቡር እየመጣ አለመሆኑን ካረጋገጥክ በኋላ በጥንቃቄ ማቋረጥ" }, correct: true }
+    - { text: { am: "ቆሞ ባቡር እየመጣ አለመሆኑን ካረጋገጠ በኋላ በጥንቃቄ ማቋረጥ" }, correct: true }
     - { text: { am: "መዝጊያው እስኪከፈት ድረስ ብቻ መጠበቅ" } }
-    - { text: { am: "ፍጥነት ጨምረህ ማቋረጫውን በፍጥነት ማለፍ" } }
-    - { text: { am: "ሳትቆም ጡሩምባ እያሰማህ ማለፍ" } }
-  explanation: { am: "በምልክቱ ላይ የሚታየው የእንፋሎት ባቡር መዝጊያ የሌለው የባቡር ሐዲድ ማቋረጫ እንዳለ ያሳያል። መዝጊያ ስለሌለ ባቡር የሚመጣ መሆኑን የምታረጋግጠው አንተው ነህ፤ ቆመህ ግራና ቀኝ ተመልክተህ ብቻ እለፍ። (📖 1.1.1)" }
+    - { text: { am: "ፍጥነት ጨምሮ ማቋረጫውን በፍጥነት ማለፍ" } }
+    - { text: { am: "ሳይቆም ጡሩምባ እያሰማ ማለፍ" } }
+  explanation: { am: "የባቡሩ ምስል መዝጊያ የሌለው የባቡር ሐዲድ ማቋረጫ ወደፊት እንዳለ ያሳያል። መዝጊያ ስለሌለ አሽከርካሪው ራሱ ቆሞ ባቡር አለመምጣቱን ካረጋገጠ በኋላ ብቻ በጥንቃቄ ማለፍ አለበት። (📖 1.1.1)" }
 
 - code: q-1.1.1-004
   type: SINGLE_CHOICE
@@ -60,14 +60,14 @@
   shuffleOptions: true
   media: signs/1.1.1/20.png
   status: published
-  sourceRef: "book:1.1.1 sign 20"
+  sourceRef: "fact:1.1.1-F120"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
   options:
-    - { text: { am: "ተማሪዎች የሚበዙበት አካባቢ" }, correct: true }
-    - { text: { am: "ብዙ እግረኞች የሚተላለፉበት አካባቢ" } }
-    - { text: { am: "የህጻናት መጫወቻ ቦታ" } }
-    - { text: { am: "የአካል ጉዳተኞች መተላለፊያ" } }
-  explanation: { am: "ቦርሳ የያዙ ሁለት ልጆች የሚታዩበት ይህ ምልክት በአቅራቢያው ትምህርት ቤት ስላለ ተማሪዎች በብዛት እንደሚገኙ ያስጠነቅቃል። ልጆች ድንገት መንገድ ሊያቋርጡ ስለሚችሉ በዝግታ እና በንቃት አሽከርክር። (📖 1.1.1)" }
+    - { text: { am: "ተማሪዎች በብዛት የሚገኙበት አካባቢ" }, correct: true }
+    - { text: { am: "ብዙ ሰዎች መንገዱን የሚያቋርጡበት አካባቢ" } }
+    - { text: { am: "የሕፃናት መጫወቻ ቦታ" } }
+    - { text: { am: "የአካል ጉዳተኞች የሚገኙበት አካባቢ" } }
+  explanation: { am: "አብረው የሚሄዱ የሁለት ልጆች ምስል ተማሪዎች በብዛት የሚገኙበት አካባቢ መሆኑን ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
 
 - code: q-1.1.1-005
   type: SINGLE_CHOICE
@@ -77,14 +77,14 @@
   shuffleOptions: true
   media: signs/1.1.1/15.png
   status: published
-  sourceRef: "book:1.1.1 sign 15"
-  text: { am: "ይህ ምልክት ሲያጋጥምህ እንዴት ማሽከርከር ይገባሃል?" }
+  sourceRef: "fact:1.1.1-F167"
+  text: { am: "ይህ ምልክት ሲያጋጥም አሽከርካሪው እንዴት ማሽከርከር አለበት?" }
   options:
-    - { text: { am: "ዝቅተኛ (ከባድ) ማርሽ አስገብተህ በጥንቃቄ መውረድ" }, correct: true }
-    - { text: { am: "ማርሹን ነጻ አድርገህ መውረድ" } }
+    - { text: { am: "ከባድ (ዝቅተኛ) ማርሽ አስገብቶ በጥንቃቄ መውረድ" }, correct: true }
+    - { text: { am: "ማርሹን ነጻ አድርጎ መውረድ" } }
     - { text: { am: "ቁልቁለቱን ቶሎ ለመጨረስ ፍጥነት መጨመር" } }
-    - { text: { am: "ሞተሩን አጥፍተህ መውረድ" } }
-  explanation: { am: "ይህ ምልክት ወደፊት አደገኛ ቁልቁለት እንዳለ ያሳያል፤ ቁጥሩ የቁልቁለቱን መጠን ያመለክታል። ከባድ ማርሽ ማስገባት የሞተሩ ኃይል ተሽከርካሪውን እንዲቆጣጠር ይረዳል፤ በፍሬን ብቻ መተማመን ፍሬኑን ያግላል። (📖 1.1.1)" }
+    - { text: { am: "ሞተሩን አጥፍቶ መውረድ" } }
+  explanation: { am: "ምልክቱ ወደፊት አደገኛ ቁልቁለት እንዳለ ያሳያል። በእንዲህ ያለ ቁልቁለት ላይ ከባድ ማርሽ አስገብቶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
 
 - code: q-1.1.1-006
   type: SINGLE_CHOICE
@@ -94,14 +94,14 @@
   shuffleOptions: true
   media: signs/1.1.1/27.png
   status: published
-  sourceRef: "book:1.1.1 sign 27"
+  sourceRef: "fact:1.1.1-F127"
   text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
   options:
     - { text: { am: "ክብ አደባባይ" }, correct: true }
-    - { text: { am: "ባለአራት አቅጣጫ መገናኛ" } }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" } }
     - { text: { am: "የትራፊክ መብራት" } }
-    - { text: { am: "Y ቅርፅ ያለው መገናኛ" } }
-  explanation: { am: "በቀስቶች የተከፋፈለው ክብ ቅርፅ ወደፊት ክብ አደባባይ እንዳለ ያሳያል። ወደ አደባባዩ ስትቃረብ ፍጥነትህን ቀንሰህ ተጠንቅቀህ ግባ። (📖 1.1.1)" }
+    - { text: { am: "የ«Y» ቅርጽ ያለው መገናኛ መንገድ" } }
+  explanation: { am: "በክብ የተደረደሩት ቀስቶች ወደፊት ክብ አደባባይ እንዳለ ያሳያሉ። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
 
 - code: q-1.1.1-007
   type: SINGLE_CHOICE
@@ -110,14 +110,14 @@
   difficulty: 3
   shuffleOptions: true
   status: published
-  sourceRef: "book:1.1.1 sign 16"
+  sourceRef: "fact:1.1.1-F160"
   text: { am: "የባቡር ሐዲድ ማቋረጫ መቃረቡን ከሚያሳዩት ተደጋጋሚ ምልክቶች መካከል ሦስት ሠረዝ ያለው ምልክት ማቋረጫው በምን ያህል ርቀት ላይ እንዳለ ያሳያል?" }
   options:
     - { text: { am: "በ250 ሜትር" }, correct: true }
     - { text: { am: "በ170 ሜትር" } }
     - { text: { am: "በ100 ሜትር" } }
     - { text: { am: "በ50 ሜትር" } }
-  explanation: { am: "ሠረዞቹ ወደ ማቋረጫው ስትቃረብ ይቀንሳሉ፤ ሦስት ሠረዝ በ250 ሜትር፣ ሁለት ሠረዝ በ170 ሜትር፣ አንድ ሠረዝ ደግሞ በ100 ሜትር ርቀት ላይ ማቋረጫ እንዳለ ያመለክታሉ። (📖 1.1.1)" }
+  explanation: { am: "ሠረዞቹ ወደ ማቋረጫው ሲቀረብ ይቀንሳሉ፤ ሦስት ሠረዝ በ250 ሜትር፣ ሁለት ሠረዝ በ170 ሜትር፣ አንድ ሠረዝ ደግሞ በ100 ሜትር ርቀት ላይ ማቋረጫ እንዳለ ያመለክታሉ። (📖 1.1.1)" }
 
 - code: q-1.1.1-008
   type: SINGLE_CHOICE
@@ -126,14 +126,14 @@
   difficulty: 1
   shuffleOptions: true
   status: published
-  sourceRef: "book:1.1.1 intro"
+  sourceRef: "fact:1.1.1-F02"
   text: { am: "የሚያስጠነቅቁ የመንገድ ዳር ምልክቶች ቅርጽ ምንድን ነው?" }
   options:
     - { text: { am: "ሦስት ማዕዘን" }, correct: true }
     - { text: { am: "ክብ" } }
     - { text: { am: "አራት ማዕዘን" } }
     - { text: { am: "ስምንት ጎን" } }
-  explanation: { am: "የሚያስጠነቅቁ ምልክቶች በሦስት ማዕዘን ቅርጽ ይሰራሉ። ቅርጹን ብቻ አይተህ ወደፊት አደጋ ሊኖር እንደሚችል ቀድመህ ማወቅ ትችላለህ። (📖 1.1.1)" }
+  explanation: { am: "የሚያስጠነቅቁ ምልክቶች በሦስት ማዕዘን ቅርጽ ይሠራሉ፤ ቅርጹን በማየት ብቻ ወደፊት አደጋ ሊኖር እንደሚችል አስቀድሞ ማወቅ ይቻላል። (📖 1.1.1)" }
 
 - code: q-1.1.1-009
   type: SINGLE_CHOICE
@@ -142,14 +142,14 @@
   difficulty: 2
   shuffleOptions: true
   status: published
-  sourceRef: "book:1.1.1 intro"
+  sourceRef: "fact:1.1.1-F03 fact:1.1.1-F04"
   text: { am: "የሚያስጠነቅቅ ምልክት ቀለም አቀማመጥ የትኛው ነው?" }
   options:
-    - { text: { am: "ቀይ ክፈፍ፣ ነጭ መደብ እና ጥቁር ምስል" }, correct: true }
+    - { text: { am: "ቀይ ጠርዝ፣ ነጭ መደብ እና ጥቁር ምስል" }, correct: true }
     - { text: { am: "ሰማያዊ መደብ እና ነጭ ምስል" } }
     - { text: { am: "ቢጫ መደብ እና ጥቁር ምስል" } }
     - { text: { am: "አረንጓዴ መደብ እና ነጭ ጽሑፍ" } }
-  explanation: { am: "የሚያስጠነቅቁ ምልክቶች ዙሪያቸው በቀይ ቀለም የተከበበ ሲሆን መልዕክታቸው በነጭ መደብ ላይ በጥቁር ቀለም በምስል፣ በቀስት፣ በቁጥር ወይም በምልክት ይገለጻል። (📖 1.1.1)" }
+  explanation: { am: "የሚያስጠነቅቁ ምልክቶች ዙሪያ ጠርዛቸው በቀይ ቀለም የተቀባ ሲሆን መልዕክታቸው በነጭ መደብ ላይ በጥቁር ቀለም በተሳለ ምስል፣ ቀስት፣ ቁጥር ወይም ምልክት ይገለጻል። (📖 1.1.1)" }
 
 - code: q-1.1.1-010
   type: TRUE_FALSE
@@ -158,28 +158,28 @@
   difficulty: 1
   shuffleOptions: false
   status: published
-  sourceRef: "book:1.1.1 intro"
+  sourceRef: "fact:1.1.1-F01"
   text: { am: "የሚያስጠነቅቁ ምልክቶች ዋና ዓላማ አሽከርካሪው ወደፊት ስለሚያጋጥመው አደገኛ ሁኔታ አስቀድሞ እንዲያውቅ ማድረግ ነው።" }
   options:
     - { text: { am: "እውነት" }, correct: true }
     - { text: { am: "ሀሰት" } }
-  explanation: { am: "እውነት ነው። እነዚህ ምልክቶች የሚተከሉት አሽከርካሪው አደጋውን ከመድረሱ በፊት እንዲያውቅና ፍጥነቱን ቀንሶ ጥንቃቄ እንዲያደርግ ነው። (📖 1.1.1)" }
+  explanation: { am: "እውነት ነው። እነዚህ ምልክቶች የሚተከሉት አሽከርካሪው አደጋውን ከመድረሱ በፊት እንዲያውቅና ተገቢውን ጥንቃቄ እንዲያደርግ ነው። (📖 1.1.1)" }
 
 - code: q-1.1.1-011
   type: SINGLE_CHOICE
   topic: signs.warning
   sections: ["1.1.1"]
   difficulty: 3
-  shuffleOptions: false
+  shuffleOptions: true
   status: published
-  sourceRef: "book:1.1.1 signs 13, 14, 17"
-  text: { am: "ከሚከተሉት ውስጥ ወደፊት የባቡር ሐዲድ ማቋረጫ እንዳለ የሚያስጠነቅቀው የትኛው ምልክት ነው?" }
+  sourceRef: "fact:1.1.1-F114"
+  text: { am: "ወደፊት መዝጊያ የሌለው የባቡር ሐዲድ ማቋረጫ እንዳለ የሚያስጠነቅቀው የትኛው ምልክት ነው?" }
   options:
-    - { text: { am: "መዝጊያ ያለው የባቡር ሐዲድ ማቋረጫ ምልክት" } }
-    - { text: { am: "መዝጊያ የሌለው የባቡር ሐዲድ ማቋረጫ ምልክት" } }
-    - { text: { am: "ባለሁለት ሐዲድ ማቋረጫ ምልክት" } }
-    - { text: { am: "ሁሉም መልስ ናቸው" }, correct: true }
-  explanation: { am: "ሦስቱም ምልክቶች የባቡር ሐዲድ ማቋረጫ መቃረቡን ያስጠነቅቃሉ፤ የሚለያዩት ማቋረጫው መዝጊያ ያለው መሆኑን ወይም የሐዲዶቹን ብዛት በማሳየት ነው። ስለዚህ 'ሁሉም መልስ ናቸው' ትክክል ነው። (📖 1.1.1)" }
+    - { media: signs/1.1.1/14.png, correct: true }
+    - { media: signs/1.1.1/13.png }
+    - { media: signs/1.1.1/18.png }
+    - { media: signs/1.1.1/16.png }
+  explanation: { am: "የባቡር ምስል ያለው ምልክት መዝጊያ የሌለው ማቋረጫን ያሳያል። የአጥር (የመዝጊያ) ምስል ያለው መዝጊያ ያለው ማቋረጫን፣ ድርብ «X» የሁለት ባቡሮች ሐዲድን፣ ባለሠረዝ ምሰሶዎቹ ደግሞ ማቋረጫው ምን ያህል እንደቀረበ ያሳያሉ። (📖 1.1.1)" }
 
 - code: q-1.1.1-012
   type: SINGLE_CHOICE
@@ -189,11 +189,1112 @@
   shuffleOptions: true
   media: signs/1.1.1/12.png
   status: published
-  sourceRef: "book:1.1.1 sign 12"
+  sourceRef: "fact:1.1.1-F112"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
   options:
     - { text: { am: "እየጠበበ የሚሄድ መንገድ" }, correct: true }
     - { text: { am: "ጠባብ ድልድይ" } }
-    - { text: { am: "የተከፈለ መንገድ መጀመሪያ" } }
+    - { text: { am: "መንገዱ ለሁለት መከፈል የሚጀምርበት ቦታ" } }
     - { text: { am: "የአስፋልት መንገድ መጨረሻ" } }
-  explanation: { am: "የመንገዱ ሁለት ጠርዞች ወደ ውስጥ መጥበባቸው ወደፊት መንገዱ እንደሚጠብ ያሳያል። በግራና በቀኝ ያሉ ተሽከርካሪዎችን ተመልክተህ ቦታ ተሰጣጥተህ እለፍ። (📖 1.1.1)" }
+  explanation: { am: "ወደ አንዱ እየተጠጉ የሚሄዱት ሁለት መስመሮች መንገዱ ወደፊት እየጠበበ እንደሚሄድ ያሳያሉ። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-013
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/2.png
+  status: published
+  sourceRef: "fact:1.1.1-F102"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በመንገዱ ላይ የሚሠሩ የጥገና ሠራተኞች" }, correct: true }
+    - { text: { am: "መንገድ ቀያሽ ሠራተኛ" } }
+    - { text: { am: "ትራፊኩን በባንዲራ የሚያስተናግድ ሰው" } }
+    - { text: { am: "የተበላሸ መንገድ" } }
+  explanation: { am: "አካፋ የያዘው ሠራተኛ ምስል በመንገዱ ላይ የጥገና ሠራተኞች እየሠሩ መሆኑን ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-014
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/3.png
+  status: published
+  sourceRef: "fact:1.1.1-F103"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" }, correct: true }
+    - { text: { am: "ወደ ግራና ወደ ቀኝ ብቻ የሚያስታጥፍ መገናኛ መንገድ" } }
+    - { text: { am: "የ«Y» ቅርጽ ያለው መገናኛ መንገድ" } }
+    - { text: { am: "ክብ አደባባይ" } }
+  explanation: { am: "የ«+» ቅርጹ ወደፊት ባለአራት አቅጣጫ መገናኛ መንገድ እንዳለ ያሳያል። በመገናኛው ቆሞ ለተሽከርካሪዎችና ለሌሎች ተላላፊዎች ቅድሚያ በመስጠት በጥንቃቄ ማለፍ ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-015
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/4.png
+  status: published
+  sourceRef: "fact:1.1.1-F104"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "ቀጥታና ወደ ግራ የሚያስኬድ መገናኛ መንገድ" }, correct: true }
+    - { text: { am: "ቀጥታና ወደ ቀኝ የሚያስኬድ መገናኛ መንገድ" } }
+    - { text: { am: "ወደ ግራና ወደ ቀኝ ብቻ የሚያስታጥፍ መገናኛ መንገድ" } }
+    - { text: { am: "የ«Y» ቅርጽ ያለው መገናኛ መንገድ" } }
+  explanation: { am: "ቀጥታው መስመርና ወደ ግራ የወጣው ቅርንጫፍ ወደፊት ቀጥታና ወደ ግራ የሚያስኬድ መገናኛ መንገድ እንዳለ ያሳያሉ። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-016
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/5.png
+  status: published
+  sourceRef: "fact:1.1.1-F105"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "ቀጥታና ወደ ቀኝ የሚያስኬድ መገናኛ መንገድ" }, correct: true }
+    - { text: { am: "ቀጥታና ወደ ግራ የሚያስኬድ መገናኛ መንገድ" } }
+    - { text: { am: "ወደ ግራና ወደ ቀኝ ብቻ የሚያስታጥፍ መገናኛ መንገድ" } }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" } }
+  explanation: { am: "ቀጥታው መስመርና ወደ ቀኝ የወጣው ቅርንጫፍ ወደፊት ቀጥታና ወደ ቀኝ የሚያስኬድ መገናኛ መንገድ እንዳለ ያሳያሉ። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-017
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/6.png
+  status: published
+  sourceRef: "fact:1.1.1-F106"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ወደ ግራና ወደ ቀኝ ብቻ የሚያስታጥፍ መገናኛ መንገድ" }, correct: true }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" } }
+    - { text: { am: "ቀጥታና ወደ ግራ የሚያስኬድ መገናኛ መንገድ" } }
+    - { text: { am: "የ«Y» ቅርጽ ያለው መገናኛ መንገድ" } }
+  explanation: { am: "የ«T» ቅርጹ ወደፊት ያለው መገናኛ ወደ ግራና ወደ ቀኝ ብቻ እንደሚያስታጥፍ እንጂ ቀጥታ እንደማያስኬድ ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-018
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/7.png
+  status: published
+  sourceRef: "fact:1.1.1-F107"
+  text: { am: "ይህን ምልክት ያየ አሽከርካሪ ወደፊት ምን ሊያጋጥመው ይችላል?" }
+  options:
+    - { text: { am: "የተበላሸ መንገድ" }, correct: true }
+    - { text: { am: "የሚያንሸራትት መንገድ" } }
+    - { text: { am: "የሚፈናጠር ድንጋይ" } }
+    - { text: { am: "የአስፋልት መንገድ መጨረሻ" } }
+  explanation: { am: "በመንገዱ ገጽ ላይ የሚታዩት ጉብታዎች ወደፊት የተበላሸ መንገድ እንዳለ ያሳያሉ። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-019
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/8.png
+  status: published
+  sourceRef: "fact:1.1.1-F108"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ወደ ግራ የሚታጠፍ መንገድ" }, correct: true }
+    - { text: { am: "ወደ ቀኝ የሚታጠፍ መንገድ" } }
+    - { text: { am: "መጀመሪያ ወደ ግራ፣ ቀጥሎ ወደ ቀኝ የሚታጠፍ መንገድ" } }
+    - { text: { am: "መጀመሪያ ወደ ቀኝ፣ ቀጥሎ ወደ ግራ የሚታጠፍ መንገድ" } }
+  explanation: { am: "ወደ ግራ የታጠፈው ቀስት መንገዱ ወደፊት ወደ ግራ እንደሚታጠፍ ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-020
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/9.png
+  status: published
+  sourceRef: "fact:1.1.1-F109"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ወደ ቀኝ የሚታጠፍ መንገድ" }, correct: true }
+    - { text: { am: "ወደ ግራ የሚታጠፍ መንገድ" } }
+    - { text: { am: "መጀመሪያ ወደ ቀኝ፣ ቀጥሎ ወደ ግራ የሚታጠፍ መንገድ" } }
+    - { text: { am: "መጀመሪያ ወደ ግራ፣ ቀጥሎ ወደ ቀኝ የሚታጠፍ መንገድ" } }
+  explanation: { am: "ወደ ቀኝ የታጠፈው ቀስት መንገዱ ወደፊት ወደ ቀኝ እንደሚታጠፍ ያሳያል፤ የቀኝ ረድፍን ጠብቆ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-021
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/10.png
+  status: published
+  sourceRef: "fact:1.1.1-F110"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "መጀመሪያ ወደ ግራ፣ ቀጥሎ ወደ ቀኝ የሚታጠፍ መንገድ" }, correct: true }
+    - { text: { am: "መጀመሪያ ወደ ቀኝ፣ ቀጥሎ ወደ ግራ የሚታጠፍ መንገድ" } }
+    - { text: { am: "ወደ ግራ የሚታጠፍ መንገድ" } }
+    - { text: { am: "አደገኛ ጠመዝማዛ መንገድ" } }
+  explanation: { am: "ቀስቱ መጀመሪያ ወደ ግራ፣ ቀጥሎ ወደ ቀኝ ይታጠፋል፤ ወደፊት እንዲህ ያለ ተከታታይ መታጠፊያ እንዳለ ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-022
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/11.png
+  status: published
+  sourceRef: "fact:1.1.1-F111"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "መጀመሪያ ወደ ቀኝ፣ ቀጥሎ ወደ ግራ የሚታጠፍ መንገድ" }, correct: true }
+    - { text: { am: "መጀመሪያ ወደ ግራ፣ ቀጥሎ ወደ ቀኝ የሚታጠፍ መንገድ" } }
+    - { text: { am: "ወደ ቀኝ የሚታጠፍ መንገድ" } }
+    - { text: { am: "አደገኛ ጠመዝማዛ መንገድ" } }
+  explanation: { am: "ቀስቱ መጀመሪያ ወደ ቀኝ፣ ቀጥሎ ወደ ግራ ይታጠፋል፤ ወደፊት እንዲህ ያለ ተከታታይ መታጠፊያ እንዳለ ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-023
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/13.png
+  status: published
+  sourceRef: "fact:1.1.1-F113"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "መዝጊያ ያለው የባቡር ሐዲድ ማቋረጫ" }, correct: true }
+    - { text: { am: "መዝጊያ የሌለው የባቡር ሐዲድ ማቋረጫ" } }
+    - { text: { am: "መንገዱን የሚያቋርጥ የሁለት ባቡሮች ሐዲድ" } }
+    - { text: { am: "ተንቀሳቃሽ (ተነሺ) ድልድይ" } }
+  explanation: { am: "የአጥሩ (የመዝጊያው) ምስል ወደፊት መዝጊያ ያለው የባቡር ሐዲድ ማቋረጫ እንዳለ ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-024
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/14.png
+  status: published
+  sourceRef: "fact:1.1.1-F114"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "መዝጊያ የሌለው የባቡር ሐዲድ ማቋረጫ" }, correct: true }
+    - { text: { am: "መዝጊያ ያለው የባቡር ሐዲድ ማቋረጫ" } }
+    - { text: { am: "መንገዱን የሚያቋርጥ የሁለት ባቡሮች ሐዲድ" } }
+    - { text: { am: "በቀኝ በኩል ያለ የባቡር ሐዲድ ማቋረጫ" } }
+  explanation: { am: "የባቡሩ ምስል ወደፊት መዝጊያ የሌለው የባቡር ሐዲድ ማቋረጫ እንዳለ ያሳያል። መዝጊያ ስለሌለ ቆሞ ባቡር አለመምጣቱን ካረጋገጡ በኋላ ብቻ በጥንቃቄ ማለፍ ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-025
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/15.png
+  status: published
+  sourceRef: "fact:1.1.1-F115"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "አደገኛ ቁልቁለት" }, correct: true }
+    - { text: { am: "ናዳ ያለበት መንገድ" } }
+    - { text: { am: "ወደ ወንዝ ዳርቻ የሚያወጣ መንገድ" } }
+    - { text: { am: "አደገኛ ጠመዝማዛ መንገድ" } }
+  explanation: { am: "ምልክቱ ወደፊት አደገኛ ቁልቁለት እንዳለ ያስጠነቅቃል፤ ከባድ ማርሽ አስገብቶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-026
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/17.png
+  status: published
+  sourceRef: "fact:1.1.1-F117"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በመንገዱ ላይ ያለ የባቡር ሐዲድ ማቋረጫ" }, correct: true }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" } }
+    - { text: { am: "መንገዱን የሚያቋርጥ የሁለት ባቡሮች ሐዲድ" } }
+    - { text: { am: "የ«Y» ቅርጽ ያለው መገናኛ መንገድ" } }
+  explanation: { am: "የ«X» ቅርጽ ያለው ምልክት በመንገዱ ላይ የባቡር ሐዲድ ማቋረጫ እንዳለ ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-027
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/18.png
+  status: published
+  sourceRef: "fact:1.1.1-F118"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "መንገዱን የሚያቋርጥ የሁለት ባቡሮች ሐዲድ" }, correct: true }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" } }
+    - { text: { am: "ተገናኝተው ወደ አንድ ነጠላ መንገድ የሚቀላቀሉ ሁለት ነጠላ መንገዶች" } }
+    - { text: { am: "መንገዱ ለሁለት መከፈል የሚጀምርበት ቦታ" } }
+  explanation: { am: "ድርብ የ«X» ቅርጹ የሁለት ባቡሮች ሐዲድ መንገዱን እንደሚያቋርጥ ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-028
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/19.png
+  status: published
+  sourceRef: "fact:1.1.1-F119"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ብዙ ሰዎች መንገዱን የሚያቋርጡበት አካባቢ" }, correct: true }
+    - { text: { am: "ተማሪዎች በብዛት የሚገኙበት አካባቢ" } }
+    - { text: { am: "የሕፃናት መጫወቻ ቦታ" } }
+    - { text: { am: "የአካል ጉዳተኞች የሚገኙበት አካባቢ" } }
+  explanation: { am: "በእግረኛ ማቋረጫ ላይ የሚሄድ ሰው ምስል ብዙ ሰዎች መንገዱን የሚያቋርጡበት አካባቢ መሆኑን ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-029
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/21.png
+  status: published
+  sourceRef: "fact:1.1.1-F121"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ለጊዜው በሁለቱም አቅጣጫ እንዲኬድበት የተፈቀደ የአንድ አቅጣጫ መንገድ" }, correct: true }
+    - { text: { am: "መንገዱ ለሁለት መከፈል የሚጀምርበት ቦታ" } }
+    - { text: { am: "ለሁለት ተከፍሎ የቆየው መንገድ የሚያበቃበት ቦታ" } }
+    - { text: { am: "ተገናኝተው ወደ አንድ ነጠላ መንገድ የሚቀላቀሉ ሁለት ነጠላ መንገዶች" } }
+  explanation: { am: "ተቃራኒ አቅጣጫ ያላቸው ሁለት ቀስቶች በአንድ አቅጣጫ ብቻ በሚኬድበት መንገድ ላይ ለጊዜው በሁለቱም አቅጣጫ መጓዝ መፈቀዱን ያሳያሉ። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-030
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/23.png
+  status: published
+  sourceRef: "fact:1.1.1-F123"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "አስጊ ወይም አደገኛ ሁኔታ" }, correct: true }
+    - { text: { am: "የትራፊክ መብራት" } }
+    - { text: { am: "የተበላሸ መንገድ" } }
+    - { text: { am: "የሚፈናጠር ድንጋይ" } }
+  explanation: { am: "የቃለ አጋኖ («!») ምልክቱ በመንገዱ ላይ አስጊ ወይም አደገኛ ሁኔታ እንዳለ ያስጠነቅቃል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-031
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/24.png
+  status: published
+  sourceRef: "fact:1.1.1-F124"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "የትራፊክ መብራት" }, correct: true }
+    - { text: { am: "ወደፊት ያለ «ቁም» የሚል ምልክት" } }
+    - { text: { am: "ወደፊት ያለ «ቅድሚያ ስጥ» የሚል ምልክት" } }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" } }
+  explanation: { am: "የትራፊክ መብራቱ ምስል ወደፊት የትራፊክ መብራት እንዳለ ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-032
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/25.png
+  status: published
+  sourceRef: "fact:1.1.1-F125"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "መንገዱን ከጎን የሚመታ ኃይለኛ ንፋስ" }, correct: true }
+    - { text: { am: "የሚያንሸራትት መንገድ" } }
+    - { text: { am: "የሚፈናጠር ድንጋይ" } }
+    - { text: { am: "የተበላሸ መንገድ" } }
+  explanation: { am: "ምልክቱ መንገዱን ከጎን (በአግድም) የሚመታ ኃይለኛ ንፋስ እንዳለ ያስጠነቅቃል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-033
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/26.png
+  status: published
+  sourceRef: "fact:1.1.1-F126"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ወደ ግራ የሚታጠፍ አደገኛ ኩርባ" }, correct: true }
+    - { text: { am: "ወደ ቀኝ የሚታጠፍ አደገኛ ኩርባ" } }
+    - { text: { am: "አደገኛ ጠመዝማዛ መንገድ" } }
+    - { text: { am: "እየጠበበ የሚሄድ መንገድ" } }
+  explanation: { am: "በጥቁሩ ሰሌዳ ላይ ወደ ግራ የሚያመለክቱት ነጭ ቀስቶች ወደ ግራ የሚታጠፍ አደገኛ ኩርባ እንዳለ ያሳያሉ፤ ሰሌዳው ወደ ተቃራኒው አቅጣጫ ዞሮ ሲተከል ደግሞ ወደ ቀኝ የሚታጠፍ ኩርባን ያመለክታል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-034
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/28.png
+  status: published
+  sourceRef: "fact:1.1.1-F128"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ተገናኝተው ወደ አንድ ነጠላ መንገድ የሚቀላቀሉ ሁለት ነጠላ መንገዶች" }, correct: true }
+    - { text: { am: "መንገዱ ለሁለት መከፈል የሚጀምርበት ቦታ" } }
+    - { text: { am: "የ«Y» ቅርጽ ያለው መገናኛ መንገድ" } }
+    - { text: { am: "እየጠበበ የሚሄድ መንገድ" } }
+  explanation: { am: "ምልክቱ ሁለት ነጠላ መንገዶች ተገናኝተው ወደ አንድ ነጠላ መንገድ እንደሚቀላቀሉ ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-035
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/29.png
+  status: published
+  sourceRef: "fact:1.1.1-F129"
+  text: { am: "ይህን ምልክት ያየ አሽከርካሪ ወደፊት ምን ሊያጋጥመው ይችላል?" }
+  options:
+    - { text: { am: "የሚፈናጠር ድንጋይ" }, correct: true }
+    - { text: { am: "ናዳ ያለበት መንገድ" } }
+    - { text: { am: "የተበላሸ መንገድ" } }
+    - { text: { am: "የሚያንሸራትት መንገድ" } }
+  explanation: { am: "ከተሽከርካሪው ጎማ የሚፈናጠሩት ድንጋዮች በመንገዱ ላይ የሚፈናጠር ድንጋይ እንዳለ ያሳያሉ። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-036
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/30.png
+  status: published
+  sourceRef: "fact:1.1.1-F130"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "የትራፊክ መጨናነቅ" }, correct: true }
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የጭነት ተሽከርካሪዎች" } }
+    - { text: { am: "ብዙ ሰዎች መንገዱን የሚያቋርጡበት አካባቢ" } }
+    - { text: { am: "በመንገዱ ላይ የሚሠሩ የጥገና ሠራተኞች" } }
+  explanation: { am: "ተከታትለው የቆሙ መኪኖች ምስል ወደፊት የትራፊክ መጨናነቅ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-037
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/31.png
+  status: published
+  sourceRef: "fact:1.1.1-F131"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የቤት እንስሳት" }, correct: true }
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የእርሻ መገልገያ መሣሪያዎች" } }
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የጭነት ተሽከርካሪዎች" } }
+    - { text: { am: "የሕፃናት መጫወቻ ቦታ" } }
+  explanation: { am: "የላሙ ምስል ወደፊት መንገዱን ሊያቋርጡ የሚችሉ የቤት እንስሳት እንዳሉ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-038
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/32.png
+  status: published
+  sourceRef: "fact:1.1.1-F132"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የአካል ጉዳተኞች የሚገኙበት አካባቢ" }, correct: true }
+    - { text: { am: "ብዙ ሰዎች መንገዱን የሚያቋርጡበት አካባቢ" } }
+    - { text: { am: "ተማሪዎች በብዛት የሚገኙበት አካባቢ" } }
+    - { text: { am: "የሕፃናት መጫወቻ ቦታ" } }
+  explanation: { am: "የተሽከርካሪ ወንበሩ ምስል በአካባቢው የአካል ጉዳተኞች እንዳሉ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማለፍ ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-039
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/33.png
+  status: published
+  sourceRef: "fact:1.1.1-F133"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የእርሻ መገልገያ መሣሪያዎች" }, correct: true }
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የጭነት ተሽከርካሪዎች" } }
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የቤት እንስሳት" } }
+    - { text: { am: "በመንገዱ ላይ የሚሠሩ የጥገና ሠራተኞች" } }
+  explanation: { am: "የትራክተሩ ምስል ወደፊት የእርሻ መገልገያ መሣሪያዎች መንገዱን ሊያቋርጡ እንደሚችሉ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-040
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/34.png
+  status: published
+  sourceRef: "fact:1.1.1-F134"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "አደገኛ ጠመዝማዛ መንገድ" }, correct: true }
+    - { text: { am: "መጀመሪያ ወደ ግራ፣ ቀጥሎ ወደ ቀኝ የሚታጠፍ መንገድ" } }
+    - { text: { am: "መጀመሪያ ወደ ቀኝ፣ ቀጥሎ ወደ ግራ የሚታጠፍ መንገድ" } }
+    - { text: { am: "የሚያንሸራትት መንገድ" } }
+  explanation: { am: "ጠመዝማዛው ቀስት ወደፊት አደገኛ ጠመዝማዛ መንገድ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-041
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/35.png
+  status: published
+  sourceRef: "fact:1.1.1-F135"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "የእሳት አደጋ መከላከያ ጣቢያ" }, correct: true }
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የጭነት ተሽከርካሪዎች" } }
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የእርሻ መገልገያ መሣሪያዎች" } }
+    - { text: { am: "የትራፊክ መጨናነቅ" } }
+  explanation: { am: "የእሳት አደጋ መከላከያ ተሽከርካሪው ምስል ወደፊት የእሳት አደጋ መከላከያ ጣቢያ እንዳለና ተሽከርካሪዎቹ መንገዱን ሊያቋርጡ እንደሚችሉ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-042
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/36.png
+  status: published
+  sourceRef: "fact:1.1.1-F136"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የጭነት ተሽከርካሪዎች" }, correct: true }
+    - { text: { am: "የእሳት አደጋ መከላከያ ጣቢያ" } }
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የእርሻ መገልገያ መሣሪያዎች" } }
+    - { text: { am: "የትራፊክ መጨናነቅ" } }
+  explanation: { am: "የጭነት መኪናው ምስል ወደፊት የጭነት ተሽከርካሪዎች መንገዱን ሊያቋርጡ እንደሚችሉ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-043
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/37.png
+  status: published
+  sourceRef: "fact:1.1.1-F137"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "የሕፃናት መጫወቻ ቦታ" }, correct: true }
+    - { text: { am: "ተማሪዎች በብዛት የሚገኙበት አካባቢ" } }
+    - { text: { am: "ብዙ ሰዎች መንገዱን የሚያቋርጡበት አካባቢ" } }
+    - { text: { am: "የአካል ጉዳተኞች የሚገኙበት አካባቢ" } }
+  explanation: { am: "የሚጫወቱ ልጆች ምስል ወደፊት የሕፃናት መጫወቻ ቦታ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-044
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/38.png
+  status: published
+  sourceRef: "fact:1.1.1-F138"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "መንገዱ ለሁለት መከፈል የሚጀምርበት ቦታ" }, correct: true }
+    - { text: { am: "ለሁለት ተከፍሎ የቆየው መንገድ የሚያበቃበት ቦታ" } }
+    - { text: { am: "ለጊዜው በሁለቱም አቅጣጫ እንዲኬድበት የተፈቀደ የአንድ አቅጣጫ መንገድ" } }
+    - { text: { am: "ተገናኝተው ወደ አንድ ነጠላ መንገድ የሚቀላቀሉ ሁለት ነጠላ መንገዶች" } }
+  explanation: { am: "ምልክቱ መንገዱ ለሁለት መከፈል የሚጀምርበትን ቦታ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-045
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/39.png
+  status: published
+  sourceRef: "fact:1.1.1-F139"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ለሁለት ተከፍሎ የቆየው መንገድ የሚያበቃበት ቦታ" }, correct: true }
+    - { text: { am: "መንገዱ ለሁለት መከፈል የሚጀምርበት ቦታ" } }
+    - { text: { am: "ለጊዜው በሁለቱም አቅጣጫ እንዲኬድበት የተፈቀደ የአንድ አቅጣጫ መንገድ" } }
+    - { text: { am: "እየጠበበ የሚሄድ መንገድ" } }
+  explanation: { am: "ምልክቱ ለሁለት ተከፍሎ የቆየው መንገድ የሚያበቃበትን ቦታ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-046
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/40.png
+  status: published
+  sourceRef: "fact:1.1.1-F140"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ወደፊት ያለ «ቁም» የሚል ምልክት" }, correct: true }
+    - { text: { am: "ወደፊት ያለ «ቅድሚያ ስጥ» የሚል ምልክት" } }
+    - { text: { am: "የትራፊክ መብራት" } }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" } }
+  explanation: { am: "ምልክቱ ወደፊት «ቁም» የሚል ምልክት እንዳለ አስቀድሞ ያሳውቃል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-047
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/41.png
+  status: published
+  sourceRef: "fact:1.1.1-F141"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ወደፊት ያለ «ቅድሚያ ስጥ» የሚል ምልክት" }, correct: true }
+    - { text: { am: "ወደፊት ያለ «ቁም» የሚል ምልክት" } }
+    - { text: { am: "የትራፊክ መብራት" } }
+    - { text: { am: "ክብ አደባባይ" } }
+  explanation: { am: "በቀስቱ ሥር ያለው የተገለበጠ ሦስት ማዕዘን ወደፊት «ቅድሚያ ስጥ» የሚል ምልክት እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-048
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/42.png
+  status: published
+  sourceRef: "fact:1.1.1-F142"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "ከጎን በኩል ማዕዘን ሠርቶ የሚገናኝ መንገድ" }, correct: true }
+    - { text: { am: "የ«Y» ቅርጽ ያለው መገናኛ መንገድ" } }
+    - { text: { am: "ወደ ግራና ወደ ቀኝ ብቻ የሚያስታጥፍ መገናኛ መንገድ" } }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" } }
+  explanation: { am: "ከዋናው መንገድ በማዕዘን የወጣው ቅርንጫፍ ከጎን በኩል ማዕዘን ሠርቶ የሚገናኝ መንገድ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-049
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/43.png
+  status: published
+  sourceRef: "fact:1.1.1-F143"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "የ«Y» ቅርጽ ያለው መገናኛ መንገድ" }, correct: true }
+    - { text: { am: "ከጎን በኩል ማዕዘን ሠርቶ የሚገናኝ መንገድ" } }
+    - { text: { am: "ወደ ግራና ወደ ቀኝ ብቻ የሚያስታጥፍ መገናኛ መንገድ" } }
+    - { text: { am: "ተገናኝተው ወደ አንድ ነጠላ መንገድ የሚቀላቀሉ ሁለት ነጠላ መንገዶች" } }
+  explanation: { am: "የ«Y» ቅርጹ ወደፊት የ«Y» ቅርጽ ያለው መገናኛ መንገድ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-050
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/44.png
+  status: published
+  sourceRef: "fact:1.1.1-F144"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "ትራፊኩን በባንዲራ የሚያስተናግድ ሰው" }, correct: true }
+    - { text: { am: "መንገድ ቀያሽ ሠራተኛ" } }
+    - { text: { am: "በመንገዱ ላይ የሚሠሩ የጥገና ሠራተኞች" } }
+    - { text: { am: "ብዙ ሰዎች መንገዱን የሚያቋርጡበት አካባቢ" } }
+  explanation: { am: "ባንዲራ የያዘው ሰው ምስል ወደፊት ትራፊኩን በባንዲራ የሚያስተናግድ ሰው እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-051
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/45.png
+  status: published
+  sourceRef: "fact:1.1.1-F145"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "መንገድ ቀያሽ ሠራተኛ" }, correct: true }
+    - { text: { am: "ትራፊኩን በባንዲራ የሚያስተናግድ ሰው" } }
+    - { text: { am: "በመንገዱ ላይ የሚሠሩ የጥገና ሠራተኞች" } }
+    - { text: { am: "መንገዱን ሊያቋርጡ የሚችሉ የእርሻ መገልገያ መሣሪያዎች" } }
+  explanation: { am: "በመለኪያ መሣሪያ የሚመለከተው ሠራተኛ ምስል ወደፊት መንገድ ቀያሽ ሠራተኛ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-052
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/46.png
+  status: published
+  sourceRef: "fact:1.1.1-F146"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በቀኝ በኩል ያለ የባቡር ሐዲድ ማቋረጫ" }, correct: true }
+    - { text: { am: "በግራ በኩል ከሚገናኘው መንገድ ጋር ትይዩ የሆነ የባቡር ሐዲድ ማቋረጫ" } }
+    - { text: { am: "ከ«T» ቅርጽ መንገድ ጋር ትይዩ የሆነ የባቡር ሐዲድ ማቋረጫ" } }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" } }
+  explanation: { am: "ምልክቱ በቀኝ በኩል የባቡር ሐዲድ ማቋረጫ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-053
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.1/47.png
+  status: published
+  sourceRef: "fact:1.1.1-F147"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "በግራ በኩል ከሚገናኘው መንገድ ጋር ትይዩ የሆነ የባቡር ሐዲድ ማቋረጫ" }, correct: true }
+    - { text: { am: "በቀኝ በኩል ያለ የባቡር ሐዲድ ማቋረጫ" } }
+    - { text: { am: "ከ«T» ቅርጽ መንገድ ጋር ትይዩ የሆነ የባቡር ሐዲድ ማቋረጫ" } }
+    - { text: { am: "ባለአራት አቅጣጫ መገናኛ መንገድ" } }
+  explanation: { am: "ምልክቱ በግራ በኩል ከሚገናኘው መንገድ ጋር ትይዩ የሆነ የባቡር ሐዲድ ማቋረጫ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-054
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.1/48.png
+  status: published
+  sourceRef: "fact:1.1.1-F148"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ከ«T» ቅርጽ መንገድ ጋር ትይዩ የሆነ የባቡር ሐዲድ ማቋረጫ" }, correct: true }
+    - { text: { am: "በቀኝ በኩል ያለ የባቡር ሐዲድ ማቋረጫ" } }
+    - { text: { am: "በግራ በኩል ከሚገናኘው መንገድ ጋር ትይዩ የሆነ የባቡር ሐዲድ ማቋረጫ" } }
+    - { text: { am: "ወደ ግራና ወደ ቀኝ ብቻ የሚያስታጥፍ መገናኛ መንገድ" } }
+  explanation: { am: "ምልክቱ ከ«T» ቅርጽ መንገድ ጋር ትይዩ የሆነ የባቡር ሐዲድ ማቋረጫ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-055
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/49.png
+  status: published
+  sourceRef: "fact:1.1.1-F149"
+  text: { am: "ይህን ምልክት ያየ አሽከርካሪ ወደፊት ምን ሊያጋጥመው ይችላል?" }
+  options:
+    - { text: { am: "የአስፋልት መንገድ መጨረሻ" }, correct: true }
+    - { text: { am: "የተበላሸ መንገድ" } }
+    - { text: { am: "እየጠበበ የሚሄድ መንገድ" } }
+    - { text: { am: "አደገኛ የመንገድ ዳር" } }
+  explanation: { am: "ምልክቱ የአስፋልት መንገዱ ወደፊት እንደሚያበቃ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-056
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.1/50.png
+  status: published
+  sourceRef: "fact:1.1.1-F150"
+  text: { am: "ይህን ምልክት ያየ አሽከርካሪ ወደፊት ምን ሊያጋጥመው ይችላል?" }
+  options:
+    - { text: { am: "ናዳ ያለበት መንገድ" }, correct: true }
+    - { text: { am: "የሚፈናጠር ድንጋይ" } }
+    - { text: { am: "አደገኛ ቁልቁለት" } }
+    - { text: { am: "አደገኛ የመንገድ ዳር" } }
+  explanation: { am: "የሚወድቁት ድንጋዮች ምስል ወደፊት ናዳ ያለበት መንገድ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-057
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/51.png
+  status: published
+  sourceRef: "fact:1.1.1-F151"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "ተንቀሳቃሽ (ተነሺ) ድልድይ" }, correct: true }
+    - { text: { am: "ጠባብ ድልድይ" } }
+    - { text: { am: "ወደ ወንዝ ዳርቻ የሚያወጣ መንገድ" } }
+    - { text: { am: "የአስፋልት መንገድ መጨረሻ" } }
+  explanation: { am: "የሚነሳው የድልድይ ክፍል ምስል ወደፊት ተንቀሳቃሽ (ተነሺ) ድልድይ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-058
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/52.png
+  status: published
+  sourceRef: "fact:1.1.1-F152"
+  text: { am: "ይህ ምልክት ወደፊት ምን እንዳለ ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "ወደ ወንዝ ዳርቻ የሚያወጣ መንገድ" }, correct: true }
+    - { text: { am: "አደገኛ የመንገድ ዳር" } }
+    - { text: { am: "ተንቀሳቃሽ (ተነሺ) ድልድይ" } }
+    - { text: { am: "ናዳ ያለበት መንገድ" } }
+  explanation: { am: "ከዳርቻው ወደ ውሃው የሚያመራው መኪና ምስል ወደፊት ወደ ወንዝ ዳርቻ የሚያወጣ መንገድ እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-059
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/53.png
+  status: published
+  sourceRef: "fact:1.1.1-F153"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "አደገኛ የመንገድ ዳር" }, correct: true }
+    - { text: { am: "ወደ ወንዝ ዳርቻ የሚያወጣ መንገድ" } }
+    - { text: { am: "ናዳ ያለበት መንገድ" } }
+    - { text: { am: "የአስፋልት መንገድ መጨረሻ" } }
+  explanation: { am: "ከመንገዱ ጠርዝ የሚወጣው መኪና ምስል የመንገዱ ዳር አደገኛ መሆኑን ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-060
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/16.png
+  status: published
+  sourceRef: "fact:1.1.1-F116"
+  text: { am: "እነዚህ ባለሠረዝ ምሰሶዎች ምን ያስጠነቅቃሉ?" }
+  options:
+    - { text: { am: "የባቡር ሐዲድ ማቋረጫ በአጭር ርቀት ውስጥ መኖሩን" }, correct: true }
+    - { text: { am: "የመንገዱ ዳር አደገኛ መሆኑን" } }
+    - { text: { am: "መንገዱ ወደፊት እየጠበበ መሄዱን" } }
+    - { text: { am: "ወደፊት ተንቀሳቃሽ ድልድይ መኖሩን" } }
+  explanation: { am: "እነዚህ ባለሠረዝ ምሰሶዎች የባቡር ሐዲድ ማቋረጫ በአጭር ርቀት ውስጥ መኖሩን በተደጋጋሚ ያስጠነቅቃሉ፤ የሠረዞቹ ቁጥር ማቋረጫው ምን ያህል እንደቀረበ ያሳያል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-061
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.1-F161"
+  text: { am: "የባቡር ሐዲድ ማቋረጫ መቃረቡን ከሚያሳዩት ባለሠረዝ ምሰሶዎች መካከል ሁለት ሠረዝ ያለው ማቋረጫው በምን ያህል ርቀት ላይ እንዳለ ያሳያል?" }
+  options:
+    - { text: { am: "በ170 ሜትር" }, correct: true }
+    - { text: { am: "በ250 ሜትር" } }
+    - { text: { am: "በ100 ሜትር" } }
+    - { text: { am: "በ200 ሜትር" } }
+  explanation: { am: "ሁለት ሠረዝ ያለው ምሰሶ ማቋረጫው በ170 ሜትር ርቀት ላይ እንዳለ ያሳያል፤ ሦስት ሠረዝ 250 ሜትር፣ አንድ ሠረዝ ደግሞ 100 ሜትር ነው። (📖 1.1.1)" }
+
+- code: q-1.1.1-062
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.1-F162 fact:1.1.1-F160 fact:1.1.1-F161"
+  text: { am: "ወደ ባቡር ሐዲድ ማቋረጫ ሲቃረቡ ከሚተከሉት ባለሠረዝ ምሰሶዎች መካከል ለማቋረጫው በጣም ቅርብ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "አንድ ሠረዝ ያለው (100 ሜትር)" }, correct: true }
+    - { text: { am: "ሁለት ሠረዝ ያለው (170 ሜትር)" } }
+    - { text: { am: "ሦስት ሠረዝ ያለው (250 ሜትር)" } }
+    - { text: { am: "አራት ሠረዝ ያለው (300 ሜትር)" } }
+  explanation: { am: "የሠረዞቹ ቁጥር ወደ ማቋረጫው ሲቀረብ ይቀንሳል፤ አንድ ሠረዝ ያለው ምሰሶ ከማቋረጫው 100 ሜትር ርቀት ላይ ስለሆነ በጣም ቅርቡ ነው። (📖 1.1.1)" }
+
+- code: q-1.1.1-063
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/3.png
+  status: published
+  sourceRef: "fact:1.1.1-F163"
+  text: { am: "ይህ ምልክት ሲያጋጥም አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ቆሞ ለተሽከርካሪዎችና ለሌሎች ተላላፊዎች ቅድሚያ በመስጠት በጥንቃቄ ማለፍ" }, correct: true }
+    - { text: { am: "ቅድሚያው የራሱ ስለሆነ ሳይቆም ማለፍ" } }
+    - { text: { am: "ፍጥነት ጨምሮ መገናኛውን ቶሎ ማለፍ" } }
+    - { text: { am: "ወደ ቀኝ ብቻ መታጠፍ" } }
+  explanation: { am: "ምልክቱ ወደፊት ባለአራት አቅጣጫ መገናኛ መንገድ እንዳለ ያሳያል። በመገናኛው ቆሞ ለተሽከርካሪዎችና ለሌሎች ተላላፊዎች ቅድሚያ በመስጠት በጥንቃቄ ማለፍ ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-064
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: signs/1.1.1/9.png
+  status: published
+  sourceRef: "fact:1.1.1-F165"
+  text: { am: "ይህ ምልክት ሲያጋጥም አሽከርካሪው የትኛውን ረድፍ ጠብቆ ማሽከርከር አለበት?" }
+  options:
+    - { text: { am: "የቀኝ ረድፍን" }, correct: true }
+    - { text: { am: "የግራ ረድፍን" } }
+    - { text: { am: "የመሀሉን ረድፍ" } }
+    - { text: { am: "ባዶ የሆነውን ማንኛውንም ረድፍ" } }
+  explanation: { am: "ምልክቱ መንገዱ ወደፊት ወደ ቀኝ እንደሚታጠፍ ያሳያል፤ የቀኝ ረድፍን ጠብቆ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-065
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  media: signs/1.1.1/26.png
+  status: published
+  sourceRef: "fact:1.1.1-F168"
+  text: { am: "ይህ ሰሌዳ ወደ ተቃራኒው አቅጣጫ ዞሮ (ቀስቶቹ ወደ ቀኝ እያመለከቱ) ቢተከል ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ወደ ቀኝ የሚታጠፍ አደገኛ ኩርባ" }, correct: true }
+    - { text: { am: "ወደ ግራ የሚታጠፍ አደገኛ ኩርባ" } }
+    - { text: { am: "ወደ ቀኝ የሚታጠፍ መንገድ" } }
+    - { text: { am: "አደገኛ ጠመዝማዛ መንገድ" } }
+  explanation: { am: "በምስሉ እንዳለው ሲተከል ሰሌዳው ወደ ግራ የሚታጠፍ አደገኛ ኩርባን ያሳያል፤ ወደ ተቃራኒው ዞሮ ሲተከል ደግሞ ወደ ቀኝ የሚታጠፍ አደገኛ ኩርባን ያመለክታል። በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-066
+  type: TRUE_FALSE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  media: signs/1.1.1/14.png
+  status: published
+  sourceRef: "fact:1.1.1-F166"
+  text: { am: "መዝጊያ የሌለው የባቡር ሐዲድ ማቋረጫ ምልክት ሲያጋጥም፣ ባቡር የማይታይ ከሆነ ሳይቆሙ በፍጥነት ማለፍ ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መዝጊያ በሌለው ማቋረጫ ላይ ቆሞ ባቡር አለመምጣቱን ካረጋገጡ በኋላ ብቻ በጥንቃቄ ማለፍ ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-067
+  type: TRUE_FALSE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  media: signs/1.1.1/6.png
+  status: published
+  sourceRef: "fact:1.1.1-F106"
+  text: { am: "ይህ ምልክት ባለበት መገናኛ ቀጥታ ማለፍ ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የ«T» ቅርጽ ያለው ይህ ምልክት ወደፊት ያለው መገናኛ ወደ ግራና ወደ ቀኝ ብቻ እንደሚያስታጥፍ እንጂ ቀጥታ እንደማያስኬድ ያሳያል። (📖 1.1.1)" }
+
+- code: q-1.1.1-068
+  type: TRUE_FALSE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  media: signs/1.1.1/41.png
+  status: published
+  sourceRef: "fact:1.1.1-F141"
+  text: { am: "ይህ ምልክት ወደፊት «ቁም» የሚል ምልክት እንዳለ ያሳያል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በቀስቱ ሥር የተገለበጠ ሦስት ማዕዘን ያለው ይህ ምልክት ወደፊት «ቅድሚያ ስጥ» የሚል ምልክት እንዳለ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-069
+  type: TRUE_FALSE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  media: signs/1.1.1/38.png
+  status: published
+  sourceRef: "fact:1.1.1-F138"
+  text: { am: "ይህ ምልክት ለሁለት ተከፍሎ የቆየው መንገድ የሚያበቃበትን ቦታ ያሳያል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ይህ ምልክት መንገዱ ለሁለት መከፈል የሚጀምርበትን ቦታ ያሳያል። ፍጥነትን ቀንሶ በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 1.1.1)" }
+
+- code: q-1.1.1-070
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.1-F104"
+  text: { am: "ወደፊት ቀጥታና ወደ ግራ የሚያስኬድ መገናኛ መንገድ እንዳለ የሚያስጠነቅቀው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.1/4.png, correct: true }
+    - { media: signs/1.1.1/5.png }
+    - { media: signs/1.1.1/6.png }
+    - { media: signs/1.1.1/42.png }
+  explanation: { am: "ቀጥታው መስመር ከግራ ቅርንጫፍ ጋር የሚታይበት ምልክት ቀጥታና ወደ ግራ የሚያስኬድ መገናኛን ያሳያል፤ ቅርንጫፉ በቀኝ ያለው ቀጥታና ወደ ቀኝ፣ የ«T» ቅርጹ ደግሞ ወደ ግራና ወደ ቀኝ ብቻ የሚያስታጥፍ መገናኛን ያሳያል። (📖 1.1.1)" }
+
+- code: q-1.1.1-071
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.1-F110"
+  text: { am: "መንገዱ ወደፊት መጀመሪያ ወደ ግራ፣ ቀጥሎ ወደ ቀኝ እንደሚታጠፍ የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.1/10.png, correct: true }
+    - { media: signs/1.1.1/11.png }
+    - { media: signs/1.1.1/8.png }
+    - { media: signs/1.1.1/34.png }
+  explanation: { am: "ቀስቱ መጀመሪያ ወደ ግራ ቀጥሎ ወደ ቀኝ የሚታጠፍበት ምልክት ነው። በተገላቢጦሽ የሚታጠፈው መጀመሪያ ወደ ቀኝ የሚታጠፍ መንገድን፣ አንድ መታጠፊያ ብቻ ያለው ወደ ግራ የሚታጠፍ መንገድን፣ ጠመዝማዛው ቀስት ደግሞ አደገኛ ጠመዝማዛ መንገድን ያሳያል። (📖 1.1.1)" }
+
+- code: q-1.1.1-072
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.1-F138"
+  text: { am: "መንገዱ ለሁለት መከፈል የሚጀምርበትን ቦታ የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.1/38.png, correct: true }
+    - { media: signs/1.1.1/39.png }
+    - { media: signs/1.1.1/28.png }
+    - { media: signs/1.1.1/21.png }
+  explanation: { am: "መንገዱ ለሁለት መከፈል መጀመሩን የሚያሳየው ምልክት ነው። ሌሎቹ ተከፍሎ የቆየው መንገድ ማብቂያን፣ ሁለት ነጠላ መንገዶች ወደ አንድ መቀላቀላቸውን እና በአንድ አቅጣጫ መንገድ ላይ ለጊዜው በሁለቱም አቅጣጫ መጓዝ መፈቀዱን ያሳያሉ። (📖 1.1.1)" }
+
+- code: q-1.1.1-073
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.1-F120"
+  text: { am: "ተማሪዎች በብዛት የሚገኙበትን አካባቢ የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.1/20.png, correct: true }
+    - { media: signs/1.1.1/19.png }
+    - { media: signs/1.1.1/37.png }
+    - { media: signs/1.1.1/32.png }
+  explanation: { am: "አብረው የሚሄዱ የሁለት ልጆች ምስል ያለው ምልክት ተማሪዎች የሚበዙበትን አካባቢ ያሳያል። በማቋረጫ ላይ የሚሄድ ሰው ብዙ ሰዎች የሚያቋርጡበትን፣ የሚጫወቱ ልጆች የሕፃናት መጫወቻ ቦታን፣ የተሽከርካሪ ወንበሩ ደግሞ የአካል ጉዳተኞችን ያሳያል። (📖 1.1.1)" }
+
+- code: q-1.1.1-074
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.1-F144"
+  text: { am: "ወደፊት ትራፊኩን በባንዲራ የሚያስተናግድ ሰው እንዳለ የሚያስጠነቅቀው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.1/44.png, correct: true }
+    - { media: signs/1.1.1/45.png }
+    - { media: signs/1.1.1/2.png }
+    - { media: signs/1.1.1/19.png }
+  explanation: { am: "ባንዲራ የያዘ ሰው ምስል ያለው ምልክት ነው። በመለኪያ መሣሪያ የሚመለከተው መንገድ ቀያሽን፣ አካፋ የያዘው የጥገና ሠራተኞችን፣ በማቋረጫ ላይ የሚሄደው ሰው ደግሞ ብዙ ሰዎች የሚያቋርጡበትን አካባቢ ያሳያል። (📖 1.1.1)" }
+
+- code: q-1.1.1-075
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.1-F04"
+  text: { am: "የሚያስጠነቅቁ ምልክቶች መልዕክታቸውን የሚያስተላልፉት እንዴት ነው?" }
+  options:
+    - { text: { am: "በነጭ መደብ ላይ በጥቁር ቀለም በተሳለ ምስል፣ ቀስት፣ ቁጥር ወይም ምልክት" }, correct: true }
+    - { text: { am: "በሰማያዊ መደብ ላይ በነጭ ጽሑፍ ብቻ" } }
+    - { text: { am: "በቢጫ መደብ ላይ በቀይ ቀስት ብቻ" } }
+    - { text: { am: "በብልጭ ድርግም በሚል መብራት ብቻ" } }
+  explanation: { am: "የሚያስጠነቅቁ ምልክቶች መልዕክታቸውን በነጭ መደብ ላይ በጥቁር ቀለም በተሳለ ምስል፣ ቀስት፣ ቁጥር ወይም ሌላ ምልክት ያስተላልፋሉ። (📖 1.1.1)" }
+
+- code: q-1.1.1-076
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.1-F03"
+  text: { am: "የሚያስጠነቅቁ የመንገድ ዳር ምልክቶች ዙሪያ ጠርዝ በምን ቀለም ይቀባል?" }
+  options:
+    - { text: { am: "በቀይ" }, correct: true }
+    - { text: { am: "በሰማያዊ" } }
+    - { text: { am: "በአረንጓዴ" } }
+    - { text: { am: "በጥቁር" } }
+  explanation: { am: "የሚያስጠነቅቁ ምልክቶች ዙሪያ ጠርዛቸው በቀይ ቀለም የተቀባ ነው፤ ይህም ከሦስት ማዕዘን ቅርጻቸው ጋር በቀላሉ ለመለየት ይረዳል። (📖 1.1.1)" }
+
+- code: q-1.1.1-077
+  type: TRUE_FALSE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:1.1.1-F02"
+  text: { am: "የሚያስጠነቅቁ የመንገድ ዳር ምልክቶች ክብ ቅርጽ አላቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የሚያስጠነቅቁ ምልክቶች ቅርጻቸው ሦስት ማዕዘን ነው። (📖 1.1.1)" }
+
+- code: q-1.1.1-078
+  type: SINGLE_CHOICE
+  topic: signs.warning
+  sections: ["1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.1-F01"
+  text: { am: "አሽከርካሪው የሚያስጠነቅቅ ምልክት ሲያይ ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "ወደፊት ሊያጋጥም ለሚችለው አደገኛ ሁኔታ ተገቢውን ጥንቃቄ ማድረግ" }, correct: true }
+    - { text: { am: "ምልክቱ ለከባድ ተሽከርካሪዎች ብቻ ስለሆነ ችላ ማለት" } }
+    - { text: { am: "ፍጥነትን ጨምሮ አካባቢውን ቶሎ ማለፍ" } }
+    - { text: { am: "ወዲያውኑ ተሽከርካሪውን አቁሞ መጠበቅ" } }
+  explanation: { am: "የሚያስጠነቅቁ ምልክቶች አሽከርካሪው ወደፊት ሊያጋጥመው የሚችለውን አደገኛ ሁኔታ አስቀድሞ እንዲያውቅና ተገቢውን ጥንቃቄ እንዲያደርግ ያሳስባሉ። (📖 1.1.1)" }
