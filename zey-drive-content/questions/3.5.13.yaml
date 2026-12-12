@@ -1,0 +1,4952 @@
+# Questions whose primary book section is 3.5.13 (preventive maintenance and maintenance procedures).
+# Written in our own words against facts/3.5.13.md. Upserted by code.
+
+- code: q-3.5.13-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F01"
+  text: { am: "ቀላል የሚመስል የተሽከርካሪ ብልሽት በወቅቱ ካልተጠገነ ምን ሊያስከትል ይችላል?" }
+  options:
+    - { text: { am: "ለከባድ ብልሽት መንስኤ ሊሆን ይችላል" }, correct: true }
+    - { text: { am: "ብልሽቱ ጥቂት ቀናት ሲቆይ በራሱ ጊዜ ይጠፋል" } }
+    - { text: { am: "የተሽከርካሪውን ውጫዊ ገጽታ ብቻ ይጎዳል" } }
+    - { text: { am: "ምንም ተጨማሪ ጉዳትም ሆነ ወጪ አያስከትልም" } }
+  explanation: { am: "ቀላል ብልሽቶች ሳይጠገኑ ከቆዩ ወደ ከባድ ብልሽት ሊያድጉ ይችላሉ። ስለዚህ አሽከርካሪዎች በአቅማቸው የሚጠገኑትን ብልሽት ወዲያውኑ መጠገን አለባቸው። (📖 3.5.13)" }
+
+- code: q-3.5.13-002
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F01"
+  text: { am: "አሽከርካሪዎች በራሳቸው አቅም ሊጠግኑት የሚችሉትን ቀላል ብልሽት ወዲያውኑ መጠገን አለባቸው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ቀላል ብልሽት በወቅቱ ካልተጠገነ ለከባድ ብልሽት መንስኤ ሊሆን ስለሚችል ሳይዘገይ መጠገን አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F02"
+  text: { am: "አንድ አሽከርካሪ ከአቅሙ በላይ የሆነ ብልሽት በተሽከርካሪው ላይ ቢያጋጥመው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ለሚመለከተው አካል አሳውቆ በወቅቱ እንዲጠገን ማድረግ" }, correct: true }
+    - { text: { am: "ብልሽቱ እስኪባባስ ድረስ ተሽከርካሪውን ማሽከርከሩን መቀጠል" } }
+    - { text: { am: "ያለ በቂ እውቀት በግምት ክፍሎቹን እየፈታ ለመጠገን መሞከር" } }
+    - { text: { am: "ለማንም ሳያሳውቅ ብልሽቱን እስከ ዓመታዊ ምርመራ ማቆየት" } }
+  explanation: { am: "ከአሽከርካሪው አቅም በላይ የሆነ ብልሽት የከፋ ጉዳት ከመድረሱ በፊት ለሚመለከተው አካል ተነግሮ ተሽከርካሪው ጥገና ማግኘት አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F03"
+  text: { am: "የገመድ ግንኙነት ሲላላ ወይም የኢግኒሽን ኮይል፣ የዲስትሪቢዩተርና የካንዴላ ብልሽት ሲያጋጥም በሞተሩ ላይ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "የሞተሩ ጉልበት ይቀንሳል" }, correct: true }
+    - { text: { am: "የሞተሩ ዘይት ቶሎ ያልቃል" } }
+    - { text: { am: "የራዲያተሩ ውሃ ይፈላል" } }
+    - { text: { am: "የፍሬን ፔዳሉ እስከ ወለሉ ይወርዳል" } }
+  explanation: { am: "የእሳት አቀጣጣይ ክፍሎች ሲበላሹ ወይም ገመዶቻቸው ሲላሉ የሞተሩ ጉልበት ይቀንሳል። መፍትሄው የገመዶቹን ጫፎች በተገቢው መፍቻ ማጥበቅ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F03"
+  text: { am: "የእሳት አቀጣጣይ ገመዶች ግንኙነት በመላላቱ የሞተሩ ጉልበት ሲቀንስ የሚወሰደው መፍትሄ የትኛው ነው?" }
+  options:
+    - { text: { am: "የገመዶቹን ጫፎች በተገቢው መፍቻ ማጥበቅ" }, correct: true }
+    - { text: { am: "የዲስትሪቢዩተሩን ኮንዴንሰር በአዲስ መቀየር" } }
+    - { text: { am: "የባትሪውን ውሃ እስከ ከፍተኛው ምልክት መሙላት" } }
+    - { text: { am: "የራዲያተሩን ውሃ ሙሉ በሙሉ አፍስሶ መቀየር" } }
+  explanation: { am: "የላላ የገመድ ግንኙነት የሞተሩን ጉልበት ስለሚቀንስ የገመዶቹ ጫፎች በተገቢው መፍቻ መጥበቅ አለባቸው። (📖 3.5.13)" }
+
+- code: q-3.5.13-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F04"
+  text: { am: "ሞተሩ አልፎ አልፎ በጭስ ማውጫ በኩል የሚተኩስ ከሆነ አሽከርካሪው የትኛውን ክፍል መፈተሽ ይገባዋል?" }
+  options:
+    - { text: { am: "የዲስትሪቢዩተሩን ክዳን ከፍቶ ኮንታክት ፖይንቱን" }, correct: true }
+    - { text: { am: "የራዲያተሩን ክዳን ከፍቶ በውስጡ ያለውን የውሃ መጠን" } }
+    - { text: { am: "የሾክ አብዞርበሩን ማሰሪያ ብሎኖችና የላስቲክ ጎሚኒዎች" } }
+    - { text: { am: "የባትሪውን ክዳን ከፍቶ በውስጡ ያለውን የውሃ መጠን" } }
+  explanation: { am: "በጭስ ማውጫ በኩል አልፎ አልፎ መተኮስ የኮንታክት ፖይንት ችግር ምልክት ስለሆነ የዲስትሪቢዩተሩ ክዳን ተከፍቶ ኮንታክት ፖይንቱ ይታያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F04"
+  text: { am: "በጭስ ማውጫ በኩል ለሚተኩስ ሞተር ኮንታክት ፖይንቱ ሲፈተሽ የላላ ሆኖ ቢገኝ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ይጠብቃል" }, correct: true }
+    - { text: { am: "በግሪስ ይለሰልሳል" } }
+    - { text: { am: "በውሃ ታጥቦ ይመለሳል" } }
+    - { text: { am: "እንዳለ ይተዋል" } }
+  explanation: { am: "የላላ ኮንታክት ፖይንት ይጠብቃል፤ የተበላ ከሆነ ግን ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F05"
+  text: { am: "የእሳት አቀጣጣይ ክፍሎቹ ሲቆራረጡና ኢግኒሽን ኮይሉ ከመጠን በላይ ሲሞቅ መጀመሪያ መደረግ ያለበት ምንድን ነው?" }
+  options:
+    - { text: { am: "ሞተሩን አጥፍቶ እንዲቀዘቅዝ መተው" }, correct: true }
+    - { text: { am: "ሞተሩን በከፍተኛ ፍጥነት ደጋግሞ ማሰራት" } }
+    - { text: { am: "የባትሪውን ውሃ መሙላት" } }
+    - { text: { am: "የኮይሉን ገመዶች ነቅሎ ማሽከርከር መቀጠል" } }
+  explanation: { am: "ኢግኒሽን ኮይሉ ከመጠን በላይ ሲሞቅ ለብልሽት መንስኤ ሊሆን ስለሚችል በመጀመሪያ ሞተሩ ጠፍቶ እንዲቀዘቅዝ ይደረጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F07"
+  text: { am: "ኮንታክት ፖይንቱ ደጋግሞ የሚቃጠል ከሆነ ችግሩ የየትኛው ክፍል ሊሆን ይችላል?" }
+  options:
+    - { text: { am: "የኮንዴንሰሩ" }, correct: true }
+    - { text: { am: "የሬጉሌተሩ" } }
+    - { text: { am: "የቴርሞስታቱ" } }
+    - { text: { am: "የስታርተር ሞተሩ" } }
+  explanation: { am: "የኮንታክት ፖይንት ደጋግሞ መቃጠል የኮንዴንሰር ችግር ሊሆን ስለሚችል ኮንዴንሰሩ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-010
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F07"
+  text: { am: "ኮንታክት ፖይንቱ ደጋግሞ ሲቃጠል የሚመከረው መፍትሄ ኮንዴንሰሩን መቀየር ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ኮንታክት ፖይንቱ ደጋግሞ መቃጠሉ የኮንዴንሰር ችግር ሊሆን ስለሚችል ኮንዴንሰሩ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-011
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F08"
+  text: { am: "የኤሌክትሪክ ገመዶች ተላጠው ወይም እርስ በርስ ተነካክተው ሲገኙ ገመዶቹን ከማጥበቅና በፕላስተር ከመጠቅለል በፊት ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "የባትሪ ፖሎቹን መፍታት" }, correct: true }
+    - { text: { am: "ሞተሩን አስነስቶ ማሞቅ" } }
+    - { text: { am: "የፊት መብራቶቹን ማብራት" } }
+    - { text: { am: "ፊውዞቹን በትልቅ አምፒር መቀየር" } }
+  explanation: { am: "በኤሌክትሪክ ገመዶች ላይ ከመስራት በፊት የባትሪ ፖሎቹ አስቀድመው ይፈታሉ፤ ከዚያ ገመዶቹ ይጠብቃሉ፤ በፕላስተርም ይጠቀለላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-012
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F08"
+  text: { am: "የተላጡ ወይም እርስ በርስ የሚነካኩ የኤሌክትሪክ ገመዶችን መጠገን በአሽከርካሪው አቅም ካልተቻለ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ለባለሙያ ማሳየት" }, correct: true }
+    - { text: { am: "ገመዶቹን ቆርጦ ማስወገድ" } }
+    - { text: { am: "ባትሪውን በአዲስ መቀየር" } }
+    - { text: { am: "ገመዶቹን በውሃ ማጽዳት" } }
+  explanation: { am: "ገመዶቹን ማጥበቅና በፕላስተር መጠቅለል ካልተቻለ ችግሩ ለባለሙያ መታየት አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-013
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F10"
+  text: { am: "ለባትሪና ለባትሪ መሙያ ክፍሎች አነስተኛ ጥገና ከሚያስፈልጉት መሳሪያዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የቺንጋ መወጠሪያ" }, correct: true }
+    - { text: { am: "ስፔሲሚትር" } }
+    - { text: { am: "የግሪስ ማጠጫ ጋን" } }
+    - { text: { am: "ከለመንዳሪ" } }
+  explanation: { am: "ለባትሪና ለባትሪ መሙያ ክፍሎች ባትሪ፣ የሞተር ቁልፍ፣ ፊውዝ፣ መፍቻዎች፣ ፒንሳ፣ ካቻቢቴና የቺንጋ መወጠሪያ ያስፈልጋሉ። ስፔሲሚትር ለፍሬን፣ የግሪስ ማጠጫ ጋን ለአረግራጊ፣ ከለመንዳሪ ደግሞ ለጎማ ጥገና ይውላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-014
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F11"
+  text: { am: "የዲናሞ ቺንጋ ተሰንጥቆ ወይም ተላጦ ቢገኝ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "በአዲስ መቀየር" }, correct: true }
+    - { text: { am: "በተገቢው መፍቻ አጥብቆ መወጠር" } }
+    - { text: { am: "በግሪስ ማለስለስ" } }
+    - { text: { am: "በፕላስተር መጠቅለል" } }
+  explanation: { am: "የተሰነጠቀ፣ የተላጠ ወይም በጣም የላላ የዲናሞ ቺንጋ በመወጠር አይስተካከልም፤ መቀየር አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-015
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F11"
+  text: { am: "የዲናሞ ቺንጋ የተሰነጠቀ ወይም የተላጠ ከሆነ አጥብቆ መወጠር በቂ ስለሆነ መቀየር አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የተሰነጠቀ ወይም የተላጠ ቺንጋ በአዲስ መቀየር አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-016
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F12"
+  text: { am: "የባትሪ ውሃ ቶሎ ቶሎ የሚያልቅ ከሆነ ችግሩ የየትኛው ክፍል መበላሸት ሊሆን ይችላል?" }
+  options:
+    - { text: { am: "የሬጉሌተሩ" }, correct: true }
+    - { text: { am: "የኮንዴንሰሩ" } }
+    - { text: { am: "የስታርተር ሞተሩ" } }
+    - { text: { am: "የቴርሞስታቱ" } }
+  explanation: { am: "የባትሪ ውሃ ቶሎ ቶሎ ማለቅ ሬጉሌተሩ መበላሸቱን ሊያሳይ ስለሚችል ባለሙያ እንዲያየው ማድረግ ያስፈልጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-017
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F13"
+  text: { am: "የባትሪ ተርሚናሎች ላልተው ቢገኙ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ፈትቶ ማጽዳትና መልሶ በመፍቻ ማጥበቅ" }, correct: true }
+    - { text: { am: "ባትሪውን ወዲያውኑ በአዲስና በትልቅ ባትሪ መቀየር" } }
+    - { text: { am: "ተርሚናሎቹን ሳይፈቱ በፕላስተር አጥብቆ መጠቅለል" } }
+    - { text: { am: "ባትሪውን ለባለሙያ መስጠት" } }
+  explanation: { am: "የላሉ የባትሪ ተርሚናሎች ተፈትተው ይጸዳሉ፤ ከዚያ በመፍቻ መልሰው ይጠብቃሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-018
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F14"
+  text: { am: "ባትሪው በተቀመጠበት ቦታ ላይ የሚንቀሳቀስ ከሆነ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "በተገቢው መፍቻ አጥብቆ ማሰር" }, correct: true }
+    - { text: { am: "የባትሪውን ውሃ መሙላት" } }
+    - { text: { am: "ባትሪውን ወደ ሌላ ቦታ ማዛወር" } }
+    - { text: { am: "ተርሚናሎቹን ማላቀቅ" } }
+  explanation: { am: "ባትሪ በቦታው ላይ መንቀሳቀስ የለበትም፤ የሚንቀሳቀስ ከሆነ በተገቢው መፍቻ መጥበቅ አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-019
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F15"
+  text: { am: "ባትሪው ሞተሩን ለማስነሳት አቅም ቢያጣ አሽከርካሪው ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "ባትሪውን ፈትቶ አውርዶ ለባለሙያ መስጠት" }, correct: true }
+    - { text: { am: "የባትሪውን ውሃ በሙሉ አፍስሶ ባዶውን መተው" } }
+    - { text: { am: "ባትሪውን ሳይፈቱ በቦታው ላይ በውሃ ማጠብ" } }
+    - { text: { am: "የዲናሞ ቺንጋውን አላልቶ መተው" } }
+  explanation: { am: "አቅም ያጣ ባትሪ በአሽከርካሪው የሚጠገን ስላልሆነ ተፈትቶ ወርዶ ለባለሙያ ይሰጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-020
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F16"
+  text: { am: "የባትሪ ውሃ ከጎደለ መሙላት አሽከርካሪው በራሱ አቅም ሊያደርገው የሚችል አነስተኛ ጥገና ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የጎደለ የባትሪ ውሃ መሙላት አሽከርካሪዎች ራሳቸው ከሚያደርጓቸው አነስተኛ ጥገናዎች አንዱ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-021
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F18"
+  text: { am: "የተበላሸ የባትሪ ማገናኛ ቀለበት ሲቀየር አዲሱ ቀለበት ምን ዓይነት መሆን አለበት?" }
+  options:
+    - { text: { am: "ከቀድሞው ጋር ተመሳሳይ የሆነ" }, correct: true }
+    - { text: { am: "ከቀድሞው የበለጠ ትልቅ የሆነ" } }
+    - { text: { am: "ከማንኛውም ብረት የተሰራ" } }
+    - { text: { am: "ከቀድሞው ያነሰ መጠን ያለው" } }
+  explanation: { am: "አሮጌው ቀለበት ተፈትቶ ይወጣል፤ ተመሳሳይ አዲስ ቀለበት ከገመዱ ጋር በደንብ ተገናኝቶ ብሎኖቹ ይጠብቃሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-022
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F19"
+  text: { am: "የባትሪ ማገናኛ ቀለበት ሲቀየር በባትሪ ጡቶቹ ላይ ሻጋታ ቢታይ በምን ይጸዳል?" }
+  options:
+    - { text: { am: "በውሃና በብርጭቆ ወረቀት ቀስ ብሎ" }, correct: true }
+    - { text: { am: "በነጭ ጋዝና በሽቦ ብሩሽ በኃይል ፈቅፍቆ" } }
+    - { text: { am: "በፍሬን ዘይትና በደረቅ ጨርቅ በኃይል" } }
+    - { text: { am: "በሞተር ዘይትና በደረቅ ጨርቅ ቀስ ብሎ" } }
+  explanation: { am: "በባትሪ ጡቶች ላይ ያለ ሻጋታ በውሃና በብርጭቆ ወረቀት ቀስ ብሎ ይጸዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-023
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F21"
+  text: { am: "ለሞተር ማስነሻ ክፍሎች ቀላል ጥገና ከሚያገለግሉት መሳሪያዎች ውስጥ የሚገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጠፍጣፋና ፊሊፕስ ካቻቢቴ" }, correct: true }
+    - { text: { am: "የፍሬን ሸራ" } }
+    - { text: { am: "የግሪስ ማጠጫ ጋን" } }
+    - { text: { am: "የራዲያተር ማጠቢያ (ፍላሸር)" } }
+  explanation: { am: "ለሞተር ማስነሻ ክፍሎች ቁልፍ፣ የተለያየ መጠን ያላቸው መፍቻዎች፣ ፒንሳ እንዲሁም ጠፍጣፋና ፊሊፕስ ካቻቢቴ ያገለግላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-024
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F22 fact:3.5.13-F237"
+  text: { am: "የተቃጠለ ፊውዝ በምን ዓይነት ፊውዝ መቀየር አለበት?" }
+  options:
+    - { text: { am: "ተመሳሳይ አምፒር ባለው ፊውዝ" }, correct: true }
+    - { text: { am: "ከፍ ያለ አምፒር ባለው ጠንካራ ፊውዝ" } }
+    - { text: { am: "ዝቅ ያለ አምፒር ባለው ቀጭን ፊውዝ" } }
+    - { text: { am: "በማንኛውም የሚገጥም ፊውዝ ወይም ሽቦ" } }
+  explanation: { am: "የተቃጠለ ፊውዝ ሁልጊዜ ከቀድሞው ጋር ተመሳሳይ አምፒር ባለው ፊውዝ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-025
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F22 fact:3.5.13-F237"
+  text: { am: "የተቃጠለ ፊውዝ ዳግም በቀላሉ እንዳይቃጠል ከቀድሞው ከፍ ያለ አምፒር ባለው ፊውዝ መቀየር ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የተቃጠለ ፊውዝ የሚቀየረው ተመሳሳይ አምፒር ባለው ፊውዝ ብቻ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-026
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F23"
+  text: { am: "በሞተር ማስነሻ ክፍሎች ላይ የላሉ ተርሚናሎች ቢገኙ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በአዲስ ተርሚናል መቀየር" }, correct: true }
+    - { text: { am: "በፕላስተር አጥብቆ መጠቅለል" } }
+    - { text: { am: "በግሪስ በደንብ መቀባት" } }
+    - { text: { am: "እንዳሉ መተው" } }
+  explanation: { am: "በሞተር ማስነሻ ክፍሎች ላይ የተገኙ የላሉ ተርሚናሎች በአዲስ ይቀየራሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-027
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F24"
+  text: { am: "በማስነሻ ቁልፉ ሞተሩን ለማስነሳት ሲሞከር ሞተሩ ካልተነሳ አሽከርካሪው ሊያደርገው የሚችለው ቀላል ጥገና የትኛው ነው?" }
+  options:
+    - { text: { am: "በስታርተር ሞተሩ ዙሪያ ያሉትን ገመዶች ማጠባበቅ" }, correct: true }
+    - { text: { am: "የራዲያተሩን ውሃ አፍስሶ በአዲስ ንጹህ ውሃ መቀየር" } }
+    - { text: { am: "የሁሉንም ጎማዎች ንፋስ በግፊት መለኪያ አይቶ መሙላት" } }
+    - { text: { am: "የፊትና የኋላ መብራት ማቀፊያዎችን በመፍቻ ማጥበቅ" } }
+  explanation: { am: "ቁልፉ ሲዞር ሞተሩ ካልተነሳ አሽከርካሪው በስታርተር ሞተሩ ዙሪያ ያሉትን ገመዶች ማጠባበቅ ይችላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-028
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F25"
+  text: { am: "መብራቶች መስራት ሲያቆሙ ለጥገና ከሚያስፈልጉት እቃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ባትሪ" }, correct: true }
+    - { text: { am: "የፍሬን ዘይት" } }
+    - { text: { am: "ቴርሞስታት" } }
+    - { text: { am: "የግሪስ ጡት" } }
+  explanation: { am: "ለመብራት ክፍሎች ጥገና አምፖሎች፣ ፊውዝ፣ የእጅ ባትሪ፣ መፍቻዎች፣ ፒንሳ፣ ካቻቢቴና የኤሌክትሪክ ገመዶች ያስፈልጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-029
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F26"
+  text: { am: "የተበጠሰ የኤሌክትሪክ ገመድ ሲያጋጥም ምን ይደረጋል?" }
+  options:
+    - { text: { am: "አጥብቆ ማገናኘት ወይም መቀየር" }, correct: true }
+    - { text: { am: "ፊውዙን በትልቅ አምፒር መቀየር" } }
+    - { text: { am: "ገመዱን ሳያገናኙ መተው" } }
+    - { text: { am: "ገመዱን በውሃ ማጽዳት" } }
+  explanation: { am: "የተበጠሰ የኤሌክትሪክ ገመድ አጥብቆ ይገናኛል ወይም በአዲስ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-030
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F27 fact:3.5.13-F235"
+  text: { am: "የተቃጠለ የመብራት አምፖል በምን ይተካል?" }
+  options:
+    - { text: { am: "በተመሳሳይ አምፖል" }, correct: true }
+    - { text: { am: "ከፍ ያለ ኃይል ባለው አምፖል" } }
+    - { text: { am: "ዝቅ ያለ ኃይል ባለው አምፖል" } }
+    - { text: { am: "በማንኛውም የሚገጥም አምፖል" } }
+  explanation: { am: "የተቃጠለ አምፖል በላዩ ላይ በተጻፈው የኃይል መጠን ልክ በተመሳሳይ አምፖል ይተካል። (📖 3.5.13)" }
+
+- code: q-3.5.13-031
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F28"
+  text: { am: "የመብራት ማቀፊያዎች ቢላሉ የሚደረገው ጥገና የትኛው ነው?" }
+  options:
+    - { text: { am: "በትክክል ማጥበቅ" }, correct: true }
+    - { text: { am: "በፕላስተር መጠቅለል" } }
+    - { text: { am: "ፊውዙን መቀየር" } }
+    - { text: { am: "በግሪስ መቀባት" } }
+  explanation: { am: "የላሉ የመብራት ማቀፊያዎች በትክክል ይጠብቃሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-032
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F29"
+  text: { am: "የተላጡ የኤሌክትሪክ ገመዶች በምን ይጠቀለላሉ?" }
+  options:
+    - { text: { am: "በፕላስተር" }, correct: true }
+    - { text: { am: "በብርጭቆ ወረቀት" } }
+    - { text: { am: "በንጹህ ጨርቅ" } }
+    - { text: { am: "በግሪስ" } }
+  explanation: { am: "የተላጡ የኤሌክትሪክ ገመዶች በፕላስተር ይጠቀለላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-033
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F30"
+  text: { am: "የኤሌክትሪክ ጡሩንባው በትክክል ድምጽ ካላወጣ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ፈትቶ ቆሻሻውን ማጽዳት ወይም በሌላ መተካት" }, correct: true }
+    - { text: { am: "የባትሪውን ውሃ እስከ ከፍተኛው ምልክት መሙላት" } }
+    - { text: { am: "የሞተሩን ዘይትና የዘይት ፊልትሮውን በአዲስ መቀየር" } }
+    - { text: { am: "የዲስትሪቢዩተሩን ኮንዴንሰርና ኮንታክት ፖይንት መቀየር" } }
+  explanation: { am: "በትክክል ድምጽ የማያወጣ ጡሩንባ ተፈትቶ ቆሻሻው ይጸዳል፤ ካልሆነ በሌላ ይተካል። (📖 3.5.13)" }
+
+- code: q-3.5.13-034
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F31"
+  text: { am: "የነዳጅ አስተላላፊ ክፍሎችን ለመጠገን ከሚያስፈልጉት እቃዎች ውስጥ የሚገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "ንጹህ ነዳጅ" }, correct: true }
+    - { text: { am: "የፍሬን ሸራ" } }
+    - { text: { am: "ቴርሞስታት" } }
+    - { text: { am: "የግሪስ ጡት" } }
+  explanation: { am: "ለነዳጅ አስተላላፊ ክፍሎች መፍቻዎች፣ የነዳጅ ማጣሪያ፣ የአየር ማጣሪያ፣ ንጹህ ነዳጅና ንጹህ ጨርቅ ያስፈልጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-035
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F32"
+  text: { am: "በናፍጣ ሞተር የነዳጅ መስመር ውስጥ አየር ሲገባ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "የነዳጁ ግፊት ይቀንሳል" }, correct: true }
+    - { text: { am: "የነዳጁ ግፊት ከመጠን በላይ ይጨምራል" } }
+    - { text: { am: "የሞተሩ ዘይት ይቀጥናል" } }
+    - { text: { am: "የራዲያተሩ ውሃ ይፈላል" } }
+  explanation: { am: "ወደ ናፍጣ መስመር የገባ አየር የነዳጁን ግፊት (ፕሬዠር) ይቀንሳል፤ ይህም ሞተሩ እንዳይነሳ ወይም ኃይሉ እንዲቆራረጥ ሊያደርግ ይችላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-036
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F32"
+  text: { am: "የናፍጣ ሞተር ሳይነሳ ቢቀር ወይም ከተነሳ በኋላ ኃይሉ የሚቆራረጥ ቢሆን ከሚከተሉት ውስጥ ሊሆን የሚችለው ምክንያት የትኛው ነው?" }
+  options:
+    - { text: { am: "በነዳጅ መስመሩ ውስጥ አየር መግባቱ" }, correct: true }
+    - { text: { am: "የራዲያተሩ ፊንሶች መጣመማቸው" } }
+    - { text: { am: "የሾክ አብዞርበሩ ብሎኖች መላላታቸው" } }
+    - { text: { am: "የዝናብ መጥረጊያው ላስቲክ መበላቱ" } }
+  explanation: { am: "በናፍጣ መስመር ውስጥ የገባ አየር የነዳጅ ግፊትን ስለሚቀንስ ሞተሩ እንዳይነሳ ወይም ኃይሉ እንዲቆራረጥ ያደርጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-037
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F32"
+  text: { am: "በናፍጣ ሞተር የነዳጅ መስመር ውስጥ የገባ አየር ሞተሩ እንዳይነሳ ሊያደርግ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አየር የነዳጁን ግፊት ስለሚቀንስ ሞተሩ እንዳይነሳ ወይም ከተነሳ በኋላ ኃይሉ እንዲቆራረጥ ሊያደርግ ይችላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-038
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F33"
+  text: { am: "ከናፍጣ መስመር ውስጥ አየር ሲወጣ የመጀመሪያው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ፓምፑን ደጋግሞ መግፋትና ሲጠነክር ተጭኖ መያዝ" }, correct: true }
+    - { text: { am: "ሞተሩን አስነስቶ ነዳጁ እስኪመጣ ድረስ ደጋግሞ መሞከር" } }
+    - { text: { am: "የአየር ማስተንፈሻ ቫልቩን መልሶ አጥብቆ ማሰርና መዝጋት" } }
+    - { text: { am: "አካባቢውን በጨርቅ ጠርጎ ማጽዳት" } }
+  explanation: { am: "አየር ማስወጣቱ የሚጀምረው የናፍጣውን የእጅ ፓምፕ ደጋግሞ በመግፋትና ሲጠነክር ተጭኖ በመያዝ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-039
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F34"
+  text: { am: "ከናፍጣ መስመር አየር ሲወጣ የአየር ማስተንፈሻ ቫልቩ የሚፈታው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ከአየር ጋር የተቀላቀለው ነዳጅ ወደ ውጭ እንዲፈስ" }, correct: true }
+    - { text: { am: "ንጹህ ነዳጅ ከመስመሩ ተመልሶ ወደ ነዳጅ ጋኑ እንዲገባ" } }
+    - { text: { am: "የሞተሩ ሙቀት በፍጥነት እንዲቀንስና ሞተሩ እንዲቀዘቅዝ" } }
+    - { text: { am: "የእጅ ፓምፑ ግፊት እንዲላላ" } }
+  explanation: { am: "የአየር ማስተንፈሻ ቫልቩ ሲፈታ ከአየር ጋር የተቀላቀለው ነዳጅ ይወጣል፤ በዚህም አየሩ ከመስመሩ ይወገዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-040
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F35"
+  text: { am: "የናፍጣ የአየር ማስተንፈሻ ቫልቩን የመፍታትና የማሰር ሂደት እስከ መቼ ይደጋገማል?" }
+  options:
+    - { text: { am: "አየር ያልተቀላቀለበት ነዳጅ ብቻ እስኪወጣ ድረስ" }, correct: true }
+    - { text: { am: "በነዳጅ ጋኑ ውስጥ ያለው ነዳጅ ሙሉ በሙሉ እስኪያልቅ ድረስ" } }
+    - { text: { am: "ሞተሩ እስኪሞቅ ድረስ" } }
+    - { text: { am: "የእጅ ፓምፑ እስኪላላ ድረስ" } }
+  explanation: { am: "ሂደቱ የሚደጋገመው ከቫልቩ የሚወጣው ነዳጅ አየር ያልተቀላቀለበት እስኪሆን ድረስ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-041
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F36"
+  text: { am: "ከናፍጣ መስመር አየር ሲወጣ የእጅ ፓምፑ ግፊት እየጠነከረ ሲመጣ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "አጥብቆ ማሰርና አካባቢውን በጨርቅ ማጽዳት" }, correct: true }
+    - { text: { am: "ሞተሩን አጥፍቶ ነዳጁን ማፍሰስ" } }
+    - { text: { am: "የነዳጅ ፊልትሮውን መቀየር" } }
+    - { text: { am: "የማስተንፈሻ ቫልቩን ሙሉ በሙሉ ፈትቶ ማውጣት" } }
+  explanation: { am: "የእጅ ፓምፑ ግፊት ሲጠነክር አየሩ መውጣቱን ያሳያል፤ ስለዚህ አጥብቆ ማሰርና የፈሰሰውን በጨርቅ ማጽዳት ይከተላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-042
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F37"
+  text: { am: "ከናፍጣ መስመር አየር ከወጣ በኋላ ሞተሩ ቢሞከርም ካልተነሳ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "የአየር ማስወጣቱን ሂደት እንደገና መሞከር" }, correct: true }
+    - { text: { am: "የሞተሩን ዘይትና ፊልትሮውን ወዲያውኑ መቀየር" } }
+    - { text: { am: "የራዲያተሩን ውሃ ሙሉ በሙሉ አፍስሶ መቀየር" } }
+    - { text: { am: "የሁሉንም ጎማዎች ንፋስ በግፊት መለኪያ መሙላት" } }
+  explanation: { am: "አየር ከወጣ በኋላ ሞተሩ ይነሳል፤ ካልተነሳ ግን አየር የማስወጣቱ ሂደት እንደገና ይሞከራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-043
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F33 fact:3.5.13-F34 fact:3.5.13-F35 fact:3.5.13-F37"
+  text: { am: "ከናፍጣ መስመር ውስጥ አየር ለማስወጣት ትክክለኛው ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ፓምፑን መግፋት → ማስተንፈሻ ቫልቩን መፍታት → ቫልቩን መልሶ ማሰር → ሞተሩን ማስነሳት" }, correct: true }
+    - { text: { am: "ሞተሩን ማስነሳት → የእጅ ፓምፑን መግፋት → ማስተንፈሻ ቫልቩን መፍታት → ቫልቩን መልሶ ማሰር" } }
+    - { text: { am: "ማስተንፈሻ ቫልቩን መፍታት → ሞተሩን ማስነሳት → የእጅ ፓምፑን መግፋት → ቫልቩን መልሶ ማሰር" } }
+    - { text: { am: "ቫልቩን መልሶ ማሰር → ማስተንፈሻ ቫልቩን መፍታት → ሞተሩን ማስነሳት → የእጅ ፓምፑን መግፋት" } }
+  explanation: { am: "መጀመሪያ የእጅ ፓምፑ ይገፋል፤ ከዚያ ማስተንፈሻ ቫልቩ ተፈትቶ አየር ያለበት ነዳጅ ይወጣል፤ ቫልቩ ተመልሶ ይታሰራል፤ በመጨረሻ ሞተሩ ይነሳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-044
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F38"
+  text: { am: "የቆሸሸ የነዳጅ ፊልትሮ በምን ይታጠባል?" }
+  options:
+    - { text: { am: "በንጹህ ነዳጅ" }, correct: true }
+    - { text: { am: "በሙቅ ውሃና በሳሙና" } }
+    - { text: { am: "በፍሬን ዘይት" } }
+    - { text: { am: "በራዲያተር ውሃ" } }
+  explanation: { am: "የነዳጅ ፊልትሮ በትክክለኛው መሳሪያ ተፈትቶ በንጹህ ነዳጅ ደጋግሞ ይታጠባል። (📖 3.5.13)" }
+
+- code: q-3.5.13-045
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F39"
+  text: { am: "የነዳጅ ፊልትሮው በጣም የቆሸሸ ሆኖ ከተገኘ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "በአዲስ ፊልትሮ መተካት" }, correct: true }
+    - { text: { am: "ፊልትሮውን አውጥቶ ያለ ፊልትሮ መንዳት" } }
+    - { text: { am: "በጨርቅ ጠርጎ መልሶ መግጠም" } }
+    - { text: { am: "በንፋስ አድርቆ መመለስ" } }
+  explanation: { am: "በማጠብ ሊጸዳ የማይችል በጣም የቆሸሸ የነዳጅ ፊልትሮ በአዲስ ይተካል። (📖 3.5.13)" }
+
+- code: q-3.5.13-046
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F40"
+  text: { am: "የነዳጅ ፊልትሮ ተገጥሞ አካባቢው ከጸዳ በኋላ የሚረጋገጠው ምንድን ነው?" }
+  options:
+    - { text: { am: "በነዳጅ ጋኑ ውስጥ በቂ ነዳጅ መኖሩ" }, correct: true }
+    - { text: { am: "በራዲያተሩ ውስጥ ያለው የማቀዝቀዣ ውሃ መጠን" } }
+    - { text: { am: "የሁሉም ጎማዎች የአየር ግፊት መጠንና እኩልነት" } }
+    - { text: { am: "በባትሪው ውስጥ ያለው የባትሪ ውሃ መጠን" } }
+  explanation: { am: "ፊልትሮው በተፈታበት ቅደም ተከተል ተገጥሞ አካባቢው ከጸዳ በኋላ በነዳጅ ጋኑ ውስጥ በቂ ነዳጅ መኖሩ ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-047
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F41"
+  text: { am: "የአየር ማጣሪያ በአቧራና በቆሻሻ ሲደፈን ምን ያስከትላል?" }
+  options:
+    - { text: { am: "የሞተሩን ጉልበት ይቀንሳል" }, correct: true }
+    - { text: { am: "የፍሬኑን ብቃት ይቀንሳል" } }
+    - { text: { am: "የባትሪ ውሃ ቶሎ እንዲያልቅ ያደርጋል" } }
+    - { text: { am: "መሪው እንዲከብድ ያደርጋል" } }
+  explanation: { am: "የተደፈነ የአየር ማጣሪያ የሞተሩን ጉልበት ስለሚቀንስ ዘወትር መጽዳት አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-048
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F42"
+  text: { am: "የአየር ማጣሪያ (ፊልትሮ) ሲጸዳ ሞተሩ በምን ሁኔታ ላይ መሆን አለበት?" }
+  options:
+    - { text: { am: "የጠፋ" }, correct: true }
+    - { text: { am: "በሚኒሞ እየሰራ" } }
+    - { text: { am: "በከፍተኛ ፍጥነት እየሰራ" } }
+    - { text: { am: "በመጠኑ እየሞቀ ያለ" } }
+  explanation: { am: "የአየር ማጣሪያው የሚጸዳው ሞተሩ ከጠፋ በኋላ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-049
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F42"
+  text: { am: "የአየር ማጣሪያው ቆሻሻ ከበዛ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በማንዋሉ መሰረት በተመሳሳይ አዲስ ፊልትሮ መቀየር" }, correct: true }
+    - { text: { am: "ፊልትሮውን አውጥቶ ያለ ምንም ማጣሪያ መንዳቱን መቀጠል" } }
+    - { text: { am: "በሞተር ዘይት ቀብቶ መመለስ" } }
+    - { text: { am: "ከሌላ ዓይነት ሞተር የተገኘ ያገለገለ ፊልትሮ መግጠም" } }
+  explanation: { am: "ቆሻሻው የበዛበት የአየር ማጣሪያ ማንዋሉ በሚያዘው መሰረት በተመሳሳይ አዲስ ፊልትሮ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-050
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F43"
+  text: { am: "ለማቀዝቀዣ ክፍሎች ጥገና ከሚያስፈልጉት እቃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ቴርሞስታት" }, correct: true }
+    - { text: { am: "የፍሬን ሸራ" } }
+    - { text: { am: "ከለመንዳሪ" } }
+    - { text: { am: "የግሪስ ጡት" } }
+  explanation: { am: "ለማቀዝቀዣ ክፍሎች ቴርሞስታት፣ የራዲያተር ውሃ፣ ቺንጋ፣ ቬንቲሌተር፣ የራዲያተር ክዳን፣ የራዲያተር ማጠቢያ (ፍላሸር)፣ ፒንሳ፣ ካቻቢቴና መፍቻዎች ያስፈልጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-051
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F44"
+  text: { am: "የራዲያተር ውሃ ለመሙላት የራዲያተሩ ክዳን መከፈት ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ሞተሩ ከመነሳቱ በፊት" }, correct: true }
+    - { text: { am: "ሞተሩ በከፍተኛ ሙቀት እየሰራ እያለ" } }
+    - { text: { am: "ተሽከርካሪው እየተጓዘ እያለ" } }
+    - { text: { am: "ሞተሩ እንደሞቀ ወዲያውኑ" } }
+  explanation: { am: "የራዲያተሩ ክዳን የሚከፈተውና የተጣራ ንጹህ ውሃ የሚጨመረው ሞተሩ ከመነሳቱ በፊት ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-052
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F44"
+  text: { am: "ወደ ራዲያተር የሚጨመረው ውሃ ምን ዓይነት መሆን አለበት?" }
+  options:
+    - { text: { am: "የተጣራ ንጹህ ውሃ" }, correct: true }
+    - { text: { am: "ማንኛውም የተገኘ ውሃ" } }
+    - { text: { am: "ጨው የተቀላቀለበት ውሃ" } }
+    - { text: { am: "ጭቃ ያለበት የወንዝ ውሃ" } }
+  explanation: { am: "ራዲያተሩ እስከ ትክክለኛው መጠን የሚሞላው በተጣራ ንጹህ ውሃ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-053
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F44"
+  text: { am: "የራዲያተር ውሃ ከተሞላ በኋላ በውስጡ የነበረው አየር መውጣት አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ውሃው ከሞላ በኋላ በውስጡ የነበረው አየር ይወጣል፤ ከዚያ ሞተሩ ተነስቶ የጎደለው ውሃ ይሞላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-054
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F44 fact:3.5.13-F45"
+  text: { am: "ራዲያተሩ በውሃ ተሞልቶ አየሩ ከወጣ በኋላ የሚቀጥለው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ሞተሩን አስነስቶ የጎደለውን ውሃ መሙላት" }, correct: true }
+    - { text: { am: "የራዲያተሩን ክዳን ክፍት ትቶ ጉዞ መጀመር" } }
+    - { text: { am: "የሞላውን ውሃ በሙሉ መልሶ ማፍሰስ" } }
+    - { text: { am: "ቴርሞስታቱን ፈትቶ አውጥቶ መጣል" } }
+  explanation: { am: "ሞተሩ ከተነሳ በኋላ ውሃው ከጎደለ እስከ ትክክለኛው መጠን ይሞላል፤ ክዳኑም አጥብቆ ይገጠማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-055
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F46"
+  text: { am: "የማቀዝቀዣው ቺንጋ እስከ መጨረሻው ተወጥሮም የላላ ከሆነ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "የውሃ ፓምፑንና ቬንቲሌተሩን በሚገባ ስለማያዞር ሞተሩ ይሞቃል" }, correct: true }
+    - { text: { am: "የፍሬን ፔዳሉ ከመጠን በላይ ስለሚጠነክር ፍሬኑ በትክክል አይዝም" } }
+    - { text: { am: "የናፍጣው የነዳጅ ፓምፕ ግፊት ስለሚቀንስ ሞተሩ ፈጽሞ አይነሳም" } }
+    - { text: { am: "የጎማዎቹ ንፋስ ከመጠን በላይ ስለሚቀንስ ጎማዎቹ እኩል አይበሉም" } }
+  explanation: { am: "የላላ ቺንጋ የውሃ ፓምፑንና ቬንቲሌተሩን በሚገባ ማዞር ስለማይችል ሞተሩ እንዲሞቅ ያደርጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-056
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F47"
+  text: { am: "ተወጥሮም የላላ የማቀዝቀዣ ቺንጋ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ተቀይሮ በጣም ሳይጠብቅም ሳይላላም ይወጠራል" }, correct: true }
+    - { text: { am: "ሳይቀየር እስከሚችለው ድረስ በጣም ይወጠራል" } }
+    - { text: { am: "በግሪስ ይቀባል" } }
+    - { text: { am: "እንዳለ ይተዋል" } }
+  explanation: { am: "እስከ መጨረሻው ተወጥሮም የላላ ቺንጋ ይቀየራል፤ አዲሱም በጣም ሳይጠብቅም ሳይላላም ይወጠራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-057
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F47"
+  text: { am: "የማቀዝቀዣ ቺንጋ በጣም ሲወጠር የተሻለ ስለሚሰራ በተቻለ መጠን አጥብቆ መወጠር ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቺንጋው በጣም ሳይጠብቅም ሳይላላም በትክክለኛው መጠን መወጠር አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-058
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F48"
+  text: { am: "ቴርሞስታቱ ተዘግቶ ቢቀር በሞተሩ ላይ የሚታየው ምልክት የትኛው ነው?" }
+  options:
+    - { text: { am: "የሞተሩ ሙቀት ይጨምራል" }, correct: true }
+    - { text: { am: "የሞተሩ ጉልበት ይጨምራል" } }
+    - { text: { am: "የባትሪ ውሃ ይጨምራል" } }
+    - { text: { am: "የነዳጅ ግፊቱ ይጨምራል" } }
+  explanation: { am: "ቴርሞስታቱ ተዘግቶ ሲቀር የሞተሩ ሙቀት ይጨምራል፤ ስለዚህ ተፈትቶ ይጸዳል፤ በትክክል መስራቱም ይፈተሻል። (📖 3.5.13)" }
+
+- code: q-3.5.13-059
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F48"
+  text: { am: "ተዘግቶ የሚቀር ቴርሞስታት ተፈትቶ ከጸዳ በኋላ በትክክለኛው ሙቀት መከፈቱና መዘጋቱ እንዴት ይረጋገጣል?" }
+  options:
+    - { text: { am: "በፈላ ውሃ ውስጥ በማስገባት" }, correct: true }
+    - { text: { am: "በቀዝቃዛ ውሃ ውስጥ በማስገባት" } }
+    - { text: { am: "በእጅ ጫን ጫን በማድረግ" } }
+    - { text: { am: "በአየር ግፊት መለኪያ በመለካት" } }
+  explanation: { am: "የጸዳው ቴርሞስታት በፈላ ውሃ ውስጥ ተደርጎ በትክክለኛው የሙቀት መጠን መከፈቱና መዘጋቱ ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-060
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F49"
+  text: { am: "በአግባቡ የማይሰራ ቴርሞስታት በምን ዓይነት ቴርሞስታት መቀየር አለበት?" }
+  options:
+    - { text: { am: "በተመሳሳይ ሙቀት በሚከፈትና በሚዘጋ አዲስ ቴርሞስታት" }, correct: true }
+    - { text: { am: "ዝቅ ባለ ሙቀት በሚከፈትና በሚዘጋ ማንኛውም ቴርሞስታት" } }
+    - { text: { am: "ከፍ ባለ ሙቀት በሚከፈትና በሚዘጋ ማንኛውም ቴርሞስታት" } }
+    - { text: { am: "ከአሮጌ ሞተር ላይ ተፈትቶ በተገኘ ማንኛውም ቴርሞስታት" } }
+  explanation: { am: "አዲሱ ቴርሞስታት ልክ እንደቀድሞው በተመሳሳይ ሙቀት የሚከፈትና የሚዘጋ ትክክለኛ ቴርሞስታት መሆን አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-061
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F50"
+  text: { am: "የተበላሸ ቴርሞስታት ያለው ሞተር ላይ ትክክለኛው አሰራር የትኛው ነው?" }
+  options:
+    - { text: { am: "ቴርሞስታቱን በአዲስ መተካት" }, correct: true }
+    - { text: { am: "ቴርሞስታቱን አውጥቶ ያለ ቴርሞስታት መንዳት" } }
+    - { text: { am: "ቴርሞስታቱን ከፍቶ በሽቦ ማሰር" } }
+    - { text: { am: "የራዲያተሩን ውሃ ብቻ መቀየር" } }
+  explanation: { am: "የተበላሸ ቴርሞስታት አውጥቶ መተው ሞተሩን ስለሚጎዳ በአዲስ መተካት አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-062
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F51"
+  text: { am: "ሞተሩ ያለ ቴርሞስታት እንዲሰራ ቢደረግ ምን ችግር ይፈጠራል?" }
+  options:
+    - { text: { am: "የስራ ሙቀቱ ላይ ቶሎ አይደርስም፤ ክፍሎቹም ይጎዳሉ" }, correct: true }
+    - { text: { am: "ቶሎ ከመጠን በላይ ይግላል፤ የራዲያተሩ ውሃም ይፈላል" } }
+    - { text: { am: "ጉልበቱ ይጨምራል፤ ነዳጅም ይቆጠባል" } }
+    - { text: { am: "ምንም ለውጥ አይኖርም፤ በክፍሎቹ ላይም ጉዳት የለውም" } }
+  explanation: { am: "ያለ ቴርሞስታት ሞተሩ የስራ ሙቀቱ ላይ ቶሎ አይደርስም፤ ሙቀቱም ከሚገባው በታች ሊሆን ስለሚችል የሞተሩን ክፍሎች ይጎዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-063
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F50 fact:3.5.13-F51"
+  text: { am: "የተበላሸ ቴርሞስታት አውጥቶ ያለ ቴርሞስታት ማሽከርከር ሞተሩን አይጎዳም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ያለ ቴርሞስታት ሞተሩ የስራ ሙቀቱ ላይ ቶሎ ስለማይደርስና ሙቀቱ ከሚገባው በታች ሊሆን ስለሚችል የሞተሩ ክፍሎች ይጎዳሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-064
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F52"
+  text: { am: "የሞተር ውሃ ቱቦ (ሆዝ) ሲያፈስ መጀመሪያ የሚሞከረው ምንድን ነው?" }
+  options:
+    - { text: { am: "በተገቢው መፍቻ ማጥበቅ" }, correct: true }
+    - { text: { am: "ቱቦውን ወዲያውኑ መቀየር" } }
+    - { text: { am: "ቱቦውን በፕላስተር መጠቅለል" } }
+    - { text: { am: "ራዲያተሩን መቀየር" } }
+  explanation: { am: "የሚያፈስ የውሃ ቱቦ መጀመሪያ በተገቢው መፍቻ ለማጥበቅ ይሞከራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-065
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F53"
+  text: { am: "የሚያፈስ የውሃ ቱቦ ከተጠበቀም በኋላ ማፍሰሱን ካላቆመ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ማሰሪያውን ሙሉ በሙሉ ፈትቶ ቱቦውን መቀየር" }, correct: true }
+    - { text: { am: "ፍሳሹ እስኪቆም ድረስ ማሰሪያውን ደጋግሞ ማጥበቅ" } }
+    - { text: { am: "በራዲያተሩ ውስጥ ዘይት መጨመር" } }
+    - { text: { am: "የጎደለውን ውሃ በየጊዜው እየሞሉ ማሽከርከር መቀጠል" } }
+  explanation: { am: "ከተጠበቀም በኋላ የሚያፈስ ቱቦ ማሰሪያው (ፋሼታው ወይም ክላምፑ) ሙሉ በሙሉ ተፈትቶ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-066
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F54"
+  text: { am: "የተሰበረ ወይም የተሰነጠቀ ቬንቲሌተር (ፋን) ሞተሩ እንዲሞቅ የሚያደርገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በቂ ቀዝቃዛ አየር ወደ ሞተሩ መግፋት ስለማይችል" }, correct: true }
+    - { text: { am: "የውሃ ፓምፑን ከመጠን በላይ ስለሚያዞር" } }
+    - { text: { am: "የሞተሩን ዘይት ስለሚያፈስ" } }
+    - { text: { am: "ቴርሞስታቱ ተዘግቶ እንዲቀር ስለሚያደርግና ስለሚጎዳ" } }
+  explanation: { am: "የተሰበረ ወይም የተሰነጠቀ ቬንቲሌተር ከውጭ በቂ ቀዝቃዛ አየር ወደ ሞተሩ አካባቢ መግፋት ስለማይችል ሞተሩ ይሞቃል፤ ስለዚህ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-067
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F55"
+  text: { am: "አዲስ ቬንቲሌተር (ፋን) ሲገጠም ልዩ ትኩረት የሚያስፈልገው ምንድን ነው?" }
+  options:
+    - { text: { am: "በትክክለኛው አቅጣጫ መገጠሙ" }, correct: true }
+    - { text: { am: "ከቀድሞው የበለጠ ትልቅ መሆኑ" } }
+    - { text: { am: "ሞተሩ እየሰራ እያለ መገጠሙ" } }
+    - { text: { am: "ያለ ቺንጋ መገጠሙ" } }
+  explanation: { am: "አዲሱ ቬንቲሌተር በትክክለኛው አቅጣጫ ካልተገጠመ አየሩን በሚገባ አይገፋም። (📖 3.5.13)" }
+
+- code: q-3.5.13-068
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F56"
+  text: { am: "የቆሸሸ የራዲያተር ውሃ ለመቀየር የመጀመሪያው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ውሃው የሚፈስበትን ቦታ መርጦ መቀበያ እቃ ማዘጋጀት" }, correct: true }
+    - { text: { am: "የዝገት መከላከያ ኬሚካል ወደ ራዲያተሩ መጨመር" } }
+    - { text: { am: "የማፍሰሻ ብሎኑን አጥብቆ መዝጋት" } }
+    - { text: { am: "ሞተሩን አስነስቶ በሚኒሞ ማሰራት" } }
+  explanation: { am: "መጀመሪያ ውሃው ሊፈስበት በሚችል ቦታ ተሽከርካሪው ይቆማል፤ መቀበያ እቃም ይዘጋጃል። (📖 3.5.13)" }
+
+- code: q-3.5.13-069
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F57"
+  text: { am: "የቆሸሸ የራዲያተር ውሃ ለማፍሰስ የሚፈታው የማፍሰሻ ብሎን የሚገኘው የት ነው?" }
+  options:
+    - { text: { am: "በሞተሩ ወይም በራዲያተሩ የታችኛው ክፍል" }, correct: true }
+    - { text: { am: "በራዲያተሩ ክዳን አጠገብ" } }
+    - { text: { am: "በቬንቲሌተሩ ፊት ለፊት" } }
+    - { text: { am: "በኤክስፓንሽን ታንኩ ላይኛው ክፍል በክዳኑ አጠገብ" } }
+  explanation: { am: "የማፍሰሻ ብሎኑ በሞተሩ ወይም በራዲያተሩ የታችኛው ክፍል ይገኛል፤ ተፈትቶ ውሃው ሙሉ በሙሉ ይፈሳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-070
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F58"
+  text: { am: "የራዲያተሩ ቆሻሻ ተጠርጎ እንዲወጣ ንጹህ ውሃ ሲጨመር ሞተሩ በምን ሁኔታ ላይ መሆን አለበት?" }
+  options:
+    - { text: { am: "በሚኒሞ እየሰራ" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነት እየሰራ" } }
+    - { text: { am: "ሙሉ በሙሉ ጠፍቶ" } }
+    - { text: { am: "ተሽከርካሪው እየተጓዘ" } }
+  explanation: { am: "ንጹህ ውሃ በራዲያተሩ ክዳን በኩል እየተጨመረ ሞተሩ በሚኒሞ ይሰራል፤ በዚህም በውስጡ የነበረው ቆሻሻ ተጠርጎ ይወጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-071
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F59"
+  text: { am: "የቆሸሸ የራዲያተር ውሃ ሲቀየር የማፍሰሻ ብሎኑ የሚዘጋው መቼ ነው?" }
+  options:
+    - { text: { am: "ንጹህ ውሃ በማፍሰሻው በኩል መውጣት ሲጀምር" }, correct: true }
+    - { text: { am: "ንጹህ ውሃ ወደ ራዲያተሩ መጨመር ከመጀመሩ በፊት" } }
+    - { text: { am: "የዝገት መከላከያ ኬሚካል ከተጨመረና ክዳኑ ከተዘጋ በኋላ" } }
+    - { text: { am: "ሞተሩ ከመጠን በላይ ሲሞቅ" } }
+  explanation: { am: "ቆሻሻው ውሃ አልቆ ንጹህ ውሃ በማፍሰሻው መውጣት ሲጀምር ውስጡ መጽዳቱን ያሳያል፤ ያኔ ብሎኑ ይዘጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-072
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F60"
+  text: { am: "የራዲያተር ውሃ ተቀይሮ ራዲያተሩ ከሞላ በኋላ ክዳኑ ከመዘጋቱ በፊት ምን ይጨመራል?" }
+  options:
+    - { text: { am: "የዝገት መከላከያ ኬሚካል" }, correct: true }
+    - { text: { am: "ጥቂት የፍሬን ዘይት" } }
+    - { text: { am: "ጥቂት የሞተር ዘይት" } }
+    - { text: { am: "በውሃ የተበጠበጠ ዱቄት ሳሙና" } }
+  explanation: { am: "ራዲያተሩ ሲሞላ የዝገት መከላከያ ኬሚካል ተጨምሮ ክዳኑ ይዘጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-073
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F56 fact:3.5.13-F57 fact:3.5.13-F59 fact:3.5.13-F60"
+  text: { am: "የቆሸሸ የራዲያተር ውሃ ሲቀየር ከሚከተሉት ተግባራት ውስጥ ከሁሉ በመጨረሻ የሚከናወነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የዝገት መከላከያ ኬሚካል ጨምሮ ክዳኑን መዝጋት" }, correct: true }
+    - { text: { am: "የማፍሰሻ ብሎኑን ፈትቶ የቆሸሸውን ውሃ በሙሉ ማፍሰስ" } }
+    - { text: { am: "ንጹህ ውሃ እየጨመሩ ሞተሩን በሚኒሞ ፍጥነት ማሰራት" } }
+    - { text: { am: "የማፍሰሻ ብሎኑን መዝጋት" } }
+  explanation: { am: "ቅደም ተከተሉ ማፍሰስ፣ በንጹህ ውሃ ማጠብ፣ ብሎኑን መዝጋት፣ ከዚያም ራዲያተሩ ሲሞላ የዝገት መከላከያ ጨምሮ ክዳኑን መዝጋት ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-074
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F61"
+  text: { am: "የራዲያተሩ የፊት ለፊት ክፍል በቆሻሻና በነፍሳት ሲደፈን ወይም ፊንሶቹ ሲጣመሙ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "ሞተሩ ይሞቃል" }, correct: true }
+    - { text: { am: "የሞተሩ ዘይት ይቀጥናል" } }
+    - { text: { am: "ባትሪው ቶሎ ይሞላል" } }
+    - { text: { am: "መሪው ይከብዳል" } }
+  explanation: { am: "የተደፈነ ወይም ፊንሶቹ የተጣመሙ ራዲያተር ሙቀቱን በሚገባ ማስወጣት ስለማይችል ሞተሩ እንዲሞቅ ያደርጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-075
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F61"
+  text: { am: "የራዲያተሩ ፊንሶች ተጨፍልቀው ወይም ተጣምመው ቢገኙ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ቆሻሻውን አጽድቶ ፊንሶቹን ወደ ቦታቸው መመለስ" }, correct: true }
+    - { text: { am: "ራዲያተሩን አውጥቶ ያለ ራዲያተር መንዳቱን መቀጠል" } }
+    - { text: { am: "ፊንሶቹን ቆርጦ ማስወገድ" } }
+    - { text: { am: "የራዲያተሩን ፊት በላስቲክ ወይም በካርቶን ሙሉ በሙሉ መሸፈን" } }
+  explanation: { am: "ቆሻሻው ይጸዳል፤ የተጣመሙት ፊንሶችም ወደ ትክክለኛ ቦታቸው ተመልሰው ይስተካከላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-076
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F61"
+  text: { am: "በራዲያተሩ ፊት ለፊት የተከማቹ ነፍሳትና ቆሻሻ ሞተሩ እንዲሞቅ ሊያደርጉ ይችላሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የራዲያተሩ ፊት ለፊት ሲደፈን ሙቀቱን በሚገባ ማስወጣት ስለማይችል ሞተሩ ይሞቃል። (📖 3.5.13)" }
+
+- code: q-3.5.13-077
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F62"
+  text: { am: "ለመሪ ክፍሎች ጥገና ከሚያገለግሉት እቃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የመሪ ዘይት" }, correct: true }
+    - { text: { am: "ቴርሞስታት" } }
+    - { text: { am: "የፍሬን ሸራ" } }
+    - { text: { am: "የጭስ ማውጫ ጋስኬት" } }
+  explanation: { am: "ለመሪ ክፍሎች የመሪ ዘይት፣ ቺንጋ፣ ግሪስ፣ ንጹህ ጨርቅና የተለያዩ መፍቻዎች ያስፈልጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-078
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F63"
+  text: { am: "የመሪ ዘይት ፓምፕ ቺንጋ ሲበጠስ ወይም ሲላላ በመሪው ላይ ምን ሊከሰት ይችላል?" }
+  options:
+    - { text: { am: "መሪው ከባድ (ጠንካራ) ይሆናል" }, correct: true }
+    - { text: { am: "መሪው ከመጠን በላይ ይቀላል" } }
+    - { text: { am: "የፊት ጎማዎቹ ንፋስ ይቀንሳል" } }
+    - { text: { am: "የመሪው ዘይት ይፈላል" } }
+  explanation: { am: "የመሪ ዘይት ፓምፑ በቺንጋ ይዞራል፤ ቺንጋው ሲበጠስ ወይም ሲላላ ፓምፑ በሚገባ ስለማይሰራ መሪው ይከብዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-079
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F63"
+  text: { am: "በሞተር ኃይል በሚታገዝ መሪ ላይ አሽከርካሪው መሪውን ለማዞር ድንገት ከባድ ሆኖበታል። ከሚከተሉት ውስጥ ይህን ሊያስከትል የሚችለው የትኛው ነው?" }
+  options:
+    - { text: { am: "የመሪ ዘይት ፓምፕ ቺንጋ መበጠስ ወይም መላላት" }, correct: true }
+    - { text: { am: "የራዲያተሩ ፊንሶች በቆሻሻና በነፍሳት መጨፍለቅና መጣመም" } }
+    - { text: { am: "የአየር ማጣሪያው በአቧራ መደፈን" } }
+    - { text: { am: "የዝናብ መጥረጊያው ላስቲክ ተበልቶ መስታወቱን መጫር" } }
+  explanation: { am: "የመሪ ዘይት ፓምፕ ቺንጋ ሲበጠስ ወይም ሲላላ የመሪው እገዛ ስለሚቀንስ መሪው ከባድ ይሆናል። (📖 3.5.13)" }
+
+- code: q-3.5.13-080
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F64"
+  text: { am: "የመሪ ዘይት ፓምፕ ቺንጋ ከመቀየሩ በፊት መጀመሪያ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ሞተሩን አጥፍቶ ኮፈኑን መክፈት" }, correct: true }
+    - { text: { am: "ሞተሩን አስነስቶ መሪውን ማዞር" } }
+    - { text: { am: "የመሪ ዘይቱን ሙሉ በሙሉ ማፍሰስ" } }
+    - { text: { am: "የመሪ ዘይት ቱቦውን መፍታት" } }
+  explanation: { am: "ቺንጋውን ለመቀየር መጀመሪያ ሞተሩ ይጠፋል፤ ኮፈኑ ይከፈታል፤ ከዚያ ቺንጋው በተገቢው መፍቻ ተፈትቶ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-081
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F64"
+  text: { am: "አዲሱ የመሪ ዘይት ፓምፕ ቺንጋ እንዴት መወጠር አለበት?" }
+  options:
+    - { text: { am: "በጣም ሳይወጠርም ሳይላላም" }, correct: true }
+    - { text: { am: "በተቻለ መጠን አጥብቆ በኃይል" } }
+    - { text: { am: "ትንሽ ላላ ብሎ" } }
+    - { text: { am: "ጨርሶ ሳይወጠር" } }
+  explanation: { am: "አዲሱ ቺንጋ በጣም ሳይወጠርም ሳይላላም በትክክለኛው መጠን ይወጠራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-082
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F65"
+  text: { am: "የመሪ ዘይት ቱቦ ሲያፈስ መጀመሪያ የሚደረገው ምንድን ነው?" }
+  options:
+    - { text: { am: "አካባቢውን አጽድቶ ፍሳሹ ከየት እንደሆነ መለየት" }, correct: true }
+    - { text: { am: "ቱቦውን ሳይመረምሩ ወዲያውኑ መቀየር" } }
+    - { text: { am: "ተጨማሪ የመሪ ዘይት ብቻ እየጨመሩ መንዳቱን መቀጠል" } }
+    - { text: { am: "የመሪ ዘይት ፓምፕ ቺንጋውን አላልቶ እንዳለ መተው" } }
+  explanation: { am: "መጀመሪያ አካባቢው ይጸዳል፤ ፍሳሹ ከየት እንደሆነ ይለያል፤ ቱቦው የላላ ከሆነ ይጠብቃል፤ የተቀደደ ከሆነ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-083
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F65"
+  text: { am: "የሚያፈሰው የመሪ ዘይት ቱቦ የተቀደደ ሆኖ ቢገኝ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ዘይቱን በእቃ ተቀብሎ በትክክለኛው መለዋወጫ መቀየር" }, correct: true }
+    - { text: { am: "የተቀደደውን ቱቦ በፕላስተር አጥብቆ ጠቅልሎ ጉዞውን መቀጠል" } }
+    - { text: { am: "ቱቦውን በተገቢው መፍቻ ማጥበቅ ብቻ" } }
+    - { text: { am: "ዘይቱን በሙሉ አፍስሶ ያለ መሪ ዘይት ማሽከርከር መቀጠል" } }
+  explanation: { am: "የተቀደደ የመሪ ዘይት ቱቦ በማጥበቅ አይስተካከልም፤ ዘይቱ በእቃ ተቀብሎ ቱቦው በትክክለኛው መለዋወጫ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-084
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F66"
+  text: { am: "በሞተር ኃይል በሚታገዝና በዘይት በሚሰራ መሪ ላይ ቱቦ ከተቀየረ በኋላ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ወደ መስመሩ የገባውን አየር ማስወጣት" }, correct: true }
+    - { text: { am: "የፍሬን ዘይት ቋቱን እስከ ጫፉ ድረስ መሙላት" } }
+    - { text: { am: "የፊት ጎማዎቹን ቦታ እርስ በርስ ማቀያየር" } }
+    - { text: { am: "የራዲያተሩን ውሃ ሙሉ በሙሉ አፍስሶ መቀየር" } }
+  explanation: { am: "ቱቦ ሲቀየር አየር ወደ መሪ መስመሩ ስለሚገባ በቅደም ተከተል መውጣት አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-085
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F67"
+  text: { am: "ከመሪ መስመር ውስጥ አየር ለማስወጣት የመጀመሪያው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ሁለቱንም የፊት ጎማዎች በክሪክ ማንሳት" }, correct: true }
+    - { text: { am: "ሞተሩን አስነስቶ መሪውን ወደ ግራና ቀኝ ማዞር" } }
+    - { text: { am: "የአየር ማውጫውን መፍታት" } }
+    - { text: { am: "የዘይቱን ክዳን መዝጋት" } }
+  explanation: { am: "ከመሪ መስመር አየር ማስወጣት የሚጀምረው ሁለቱንም የፊት ጎማዎች በክሪክ በማንሳት ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-086
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F67"
+  text: { am: "ከመሪ መስመር ውስጥ አየር ሲወጣ ሁለቱም የፊት ጎማዎች በክሪክ ይነሳሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የመጀመሪያው እርምጃ ሁለቱንም የፊት ጎማዎች በክሪክ ማንሳት ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-087
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F68"
+  text: { am: "ከመሪ መስመር አየር ሲወጣ በመሪ ዘይት ቋቱ ውስጥ ዘይት የሚጨመረው መቼ ነው?" }
+  options:
+    - { text: { am: "ሞተሩ ከመነሳቱ በፊት" }, correct: true }
+    - { text: { am: "ሞተሩ ለረዥም ጊዜ ከሰራ በኋላ ብቻ" } }
+    - { text: { am: "ተሽከርካሪው ከተጓዘ በኋላ" } }
+    - { text: { am: "አየሩ ሙሉ በሙሉ ከወጣ በኋላ ብቻ" } }
+  explanation: { am: "የፊት ጎማዎች ከተነሱ በኋላ ሞተሩ ከመነሳቱ በፊት በመሪ ዘይት ቋቱ ውስጥ ዘይት ይጨመራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-088
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F69"
+  text: { am: "ከመሪ መስመር አየር ሲወጣ ሞተሩ ከተነሳ በኋላ የመሪ መዘውሩ እንዴት ይዞራል?" }
+  options:
+    - { text: { am: "ወደ ግራና ወደ ቀኝ ደጋግሞ" }, correct: true }
+    - { text: { am: "ወደ ቀኝ ብቻ አንድ ጊዜ" } }
+    - { text: { am: "ሳይዞር ቀጥ ብሎ ይቆያል" } }
+    - { text: { am: "ወደ ግራ ብቻ አንድ ጊዜ" } }
+  explanation: { am: "ሞተሩ ከተነሳ በኋላ የመሪ መዘውሩ ወደ ግራና ወደ ቀኝ ደጋግሞ ይዞራል፤ ከዚያ አየሩ በአየር ማውጫው ወይም በዘይት ቋቱ በኩል ይወጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-089
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F70"
+  text: { am: "ከመሪ መስመር አየር ሲወጣ ተሽከርካሪው የአየር ማውጫ ከሌለው አየሩ በየት በኩል እንዲወጣ ይደረጋል?" }
+  options:
+    - { text: { am: "በመሪ ዘይት ቋቱ በኩል" }, correct: true }
+    - { text: { am: "በራዲያተሩ ክዳን በኩል" } }
+    - { text: { am: "በጭስ ማውጫው በኩል" } }
+    - { text: { am: "በፍሬን ዘይት ቋቱ በኩል" } }
+  explanation: { am: "የአየር ማውጫ ያለው ተሽከርካሪ በአየር ማውጫው ይጠቀማል፤ የሌለው ግን አየሩ በመሪ ዘይት ቋቱ በኩል እንዲወጣ ይደረጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-090
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F71"
+  text: { am: "ከመሪ መስመር አየር የማስወጣቱ ሂደት እስከ መቼ ይደጋገማል?" }
+  options:
+    - { text: { am: "የመሪ መዘውሩ እኩልና ቀላል እስኪሆን ድረስ" }, correct: true }
+    - { text: { am: "የመሪ መዘውሩ በጣም እስኪጠነክር ድረስ" } }
+    - { text: { am: "የመሪ ዘይቱ ሙሉ በሙሉ እስኪያልቅ ድረስ" } }
+    - { text: { am: "ሞተሩ እስኪሞቅ ድረስ" } }
+  explanation: { am: "ተጨማሪ ዘይት እየተጨመረ ሂደቱ የሚደጋገመው የመሪ መዘውሩ እኩልና ቀላል እስኪሆን ድረስ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-091
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F72"
+  text: { am: "ከመሪ መስመር አየር ወጥቶ መሪው ትክክለኛው አሰራሩ ላይ ሲደርስ ክሪኩ ከመውረዱ በፊት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "የፊት ጎማዎቹን ቀጥ ማድረግ" }, correct: true }
+    - { text: { am: "የመሪ መዘውሩን ወደ ግራ እስከ መጨረሻው ማዞር" } }
+    - { text: { am: "የመሪ ዘይት ቋቱን ባዶ ማድረግ" } }
+    - { text: { am: "የአየር ማውጫውን ክፍት መተው" } }
+  explanation: { am: "መሪው በትክክል መስራት ሲጀምር ሂደቱ ይቆማል፤ የፊት ጎማዎቹ ቀጥ ተደርገው ክሪኩ ይወርዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-092
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F73"
+  text: { am: "ከመሪ መስመር አየር የማስወጣቱ የመጨረሻ ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የዘይቱን መጠን አስተካክሎ ክዳኑን በትክክል መዝጋት" }, correct: true }
+    - { text: { am: "ሁለቱንም የፊት ጎማዎች በክሪክ ማንሳት" } }
+    - { text: { am: "ሞተሩን አስነስቶ መሪውን ደጋግሞ ማዞር" } }
+    - { text: { am: "የአየር ማውጫውን ፈትቶ በውስጡ ያለውን አየር ማስወጣት" } }
+  explanation: { am: "በመጨረሻ የዘይቱ መጠን ተገቢው ቦታ እስኪደርስ ተሞልቶ ክዳኑ በትክክል ይዘጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-093
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F74"
+  text: { am: "አላግባብ የሚያፈስ የሞተር ጭስ ምን ጉዳት ያስከትላል?" }
+  options:
+    - { text: { am: "ጉልበቱን ይቀንሳል፤ ድምጽና የአየር ብክለትም ያስከትላል" }, correct: true }
+    - { text: { am: "የፍሬኑን ብቃት ይቀንሳል፤ መሪውንም ከመጠን በላይ ያከብዳል" } }
+    - { text: { am: "የባትሪ ውሃ እንዲያልቅ ያደርጋል፤ መብራቶቹንም ያደበዝዛል" } }
+    - { text: { am: "የጎማ ንፋስ እንዲቀንስ ያደርጋል፤ ጎማዎቹንም ቶሎ ያባላል" } }
+  explanation: { am: "የጭስ ፍሳሽ የሞተሩን ጉልበት ከመቀነሱም በላይ ለድምጽና ለአየር ብክለት ምክንያት ስለሚሆን አሽከርካሪዎች ሊጠነቀቁለት ይገባል። (📖 3.5.13)" }
+
+- code: q-3.5.13-094
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F74"
+  text: { am: "የጭስ ማውጫ ፍሳሽ የሚያስከትለው ችግር የድምጽ ብክለት ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የጭስ ፍሳሽ የሞተሩን ጉልበት ይቀንሳል፤ ለድምጽና ለአየር ብክለትም ምክንያት ይሆናል። (📖 3.5.13)" }
+
+- code: q-3.5.13-095
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F75"
+  text: { am: "የጭስ ማውጫ ክፍሎችን ለመጠገን ከሚያስፈልጉት ዋና ዋና እቃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የጭስ ማውጫ ጋስኬት" }, correct: true }
+    - { text: { am: "ቴርሞስታት" } }
+    - { text: { am: "የፍሬን ሸራ" } }
+    - { text: { am: "የግሪስ ማጠጫ ጋን" } }
+  explanation: { am: "ለጭስ ማውጫ ጥገና የጭስ ማውጫ ጋስኬት፣ መፍቻዎች፣ ካቻቢቴ፣ ፒንሳና ንጹህ ጨርቅ ያስፈልጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-096
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F76"
+  text: { am: "የላላ የጭስ ማውጫ ከተጠበቀም በኋላ ጭስ የሚያወጣ ከሆነ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ፈትቶ በአዲስ መቀየር" }, correct: true }
+    - { text: { am: "ደጋግሞ ማጥበቁን መቀጠል" } }
+    - { text: { am: "በፕላስተር መጠቅለል" } }
+    - { text: { am: "ሞተሩን በሚኒሞ ብቻ ማሰራት" } }
+  explanation: { am: "ከተጠበቀም በኋላ ጭስ የሚያወጣ ወይም የተቀደደ የጭስ ማውጫ አካባቢን ስለሚበክል ተፈትቶ በአዲስ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-097
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F77"
+  text: { am: "ጭሱ የሚወጣው ጋስኬቱ በመበላቱ ምክንያት ከሆነ መጀመሪያ የሚደረገው የትኛው ነው?" }
+  options:
+    - { text: { am: "ዙሪያውን አጥብቆ ሞተሩን በማስነሳት ፍሳሹን ማየት" }, correct: true }
+    - { text: { am: "ጋስኬቱን ሳይፈትሹ ወዲያውኑ ማስበየድ" } }
+    - { text: { am: "ሳይፈትሹ የጭስ ማውጫ ቱቦውን በሙሉ በአዲስ መቀየር" } }
+    - { text: { am: "ምንም ሳይፈትሹ ሞተሩን አጥፍቶ ለአንድ ቀን ሙሉ መተው" } }
+  explanation: { am: "በተበላ ጋስኬት የሚወጣ ጭስ ሲያጋጥም መጀመሪያ ዙሪያው ይጠብቃል፤ ሞተሩ ተነስቶ ፍሳሹ ይታያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-098
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F77"
+  text: { am: "በተበላ ጋስኬት ምክንያት የሚወጣ ጭስ ዙሪያው ከተጠበቀም በኋላ ካልቆመ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በተመሳሳይና ትክክለኛ መለዋወጫ በአዲስ መተካት" }, correct: true }
+    - { text: { am: "የተበላውን ጋስኬት በፕላስተርና በሽቦ አጥብቆ መጠቅለል" } }
+    - { text: { am: "ጋስኬቱን አውጥቶ ጥሎ ጭስ ማውጫውን ያለ ጋስኬት መግጠም" } }
+    - { text: { am: "የተበላውን ጋስኬት በሞተር ዘይት ቀብቶ መልሶ መግጠም" } }
+  explanation: { am: "ከተጠበቀም በኋላ ፍሳሹ ካልቆመ ጋስኬቱ በተመሳሳይና ትክክለኛ አዲስ መለዋወጫ ይተካል። (📖 3.5.13)" }
+
+- code: q-3.5.13-099
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F78"
+  text: { am: "የሚያፈሱ የጭስ ማውጫ ቱቦዎች መጀመሪያ እንዴት ይጠገናሉ?" }
+  options:
+    - { text: { am: "ፈትቶ በማስበየድ" }, correct: true }
+    - { text: { am: "በፕላስተር በመጠቅለል" } }
+    - { text: { am: "በግሪስ በመቀባት" } }
+    - { text: { am: "በዱቄት ሳሙና በማጠብ" } }
+  explanation: { am: "የሚያፈሱ የጭስ ማውጫ ቱቦዎች ተፈትተው ይበየዳሉ፤ በብየዳ ካልቆሙ በአዲስ ቱቦ ይቀየራሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-100
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F78"
+  text: { am: "የጭስ ማውጫ ቱቦን ፍሳሽ በብየዳ ማቆም ካልተቻለ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በአዲስ ቱቦ መቀየር" }, correct: true }
+    - { text: { am: "ያለ ጭስ ማውጫ ቱቦ መንዳት" } }
+    - { text: { am: "ደጋግሞ ማስበየዱን መቀጠል" } }
+    - { text: { am: "በላስቲክ ቱቦ ማያያዝ" } }
+  explanation: { am: "በብየዳ ሊቆም ያልቻለ የጭስ ማውጫ ፍሳሽ ቱቦውን በአዲስ በመቀየር ይወገዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-101
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F79"
+  text: { am: "የፍሬን ክፍሎችን ለመጠገን ከሚያስፈልጉት ዋና ዋና ግብዓቶች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ስፔሲሚትር" }, correct: true }
+    - { text: { am: "ቴርሞስታት" } }
+    - { text: { am: "የጭስ ማውጫ ጋስኬት" } }
+    - { text: { am: "የግሪስ ጡት" } }
+  explanation: { am: "ለፍሬን ጥገና የፍሬን ዘይት፣ የፍሬን ሸራ፣ መፍቻዎች፣ ፒንሳ፣ ካቻቢቴ፣ መዶሻ፣ ስፔሲሚትር፣ ዱቄት ሳሙና (ኦሞ) እና ንጹህ ጨርቅ ያስፈልጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-102
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F80"
+  text: { am: "በዘይት የሚሰራ ፍሬን ቱቦ ሲያፈስ መጀመሪያ የሚደረገው ምንድን ነው?" }
+  options:
+    - { text: { am: "በተገቢው መፍቻ ማጥበቅ" }, correct: true }
+    - { text: { am: "ቱቦውን በፕላስተር መጠቅለል" } }
+    - { text: { am: "ቱቦውን ማስበየድ" } }
+    - { text: { am: "በፍሬን ዘይት ፋንታ ውሃ መሙላት" } }
+  explanation: { am: "የሚያፈስ የፍሬን ቱቦ መጀመሪያ በተገቢው መፍቻ ይጠብቃል፤ አሁንም የሚያፈስ ከሆነ በአዲስ መለዋወጫ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-103
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F80"
+  text: { am: "የፍሬን ቱቦ ከተጠበቀም በኋላ ማፍሰሱን ከቀጠለ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ፈትቶ በአዲስ መለዋወጫ መቀየር" }, correct: true }
+    - { text: { am: "በፕላስተር ጠቅልሎ ጉዞ መቀጠል" } }
+    - { text: { am: "የፍሬን ዘይት እየሞሉ ጉዞ መቀጠል" } }
+    - { text: { am: "ቱቦውን ዘግቶ ያለ ፍሬን መንዳት" } }
+  explanation: { am: "ከተጠበቀም በኋላ የሚያፈስ የፍሬን ቱቦ ተፈትቶ በአዲስ መለዋወጫ ይቀየራል፤ በቦታውም አጥብቆ ይታሰራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-104
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F82"
+  text: { am: "ከፍሬን መስመር ውስጥ አየር ለማስወጣት በመጀመሪያ የሚደረገው ምንድን ነው?" }
+  options:
+    - { text: { am: "የፍሬን ዘይቱን እስከ ትክክለኛው መጠን መሙላት" }, correct: true }
+    - { text: { am: "የአየር ማስተንፈሻውን መፍታት" } }
+    - { text: { am: "ተሽከርካሪውን አንቀሳቅሶ ፍሬኑን መሞከር" } }
+    - { text: { am: "የፍሬን ፔዳሉን ረግጦ መያዝ" } }
+  explanation: { am: "ከፍሬን መስመር አየር ማስወጣት የሚጀምረው የፍሬን ዘይቱን እስከ ትክክለኛው መጠን በመሙላት ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-105
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F83"
+  text: { am: "ከፍሬን መስመር አየር ሲወጣ ፍሬኑ በሞተር ኃይል የሚታገዝ ከሆነ ሞተሩ የሚነሳው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ፔዳሉን በሞተሩ ኃይል እገዛ በትንሽ ጉልበት ለመርገጥ" }, correct: true }
+    - { text: { am: "የፍሬን ዘይቱ ቶሎ እንዲሞቅ ለማድረግ" } }
+    - { text: { am: "የፍሬን ሸራው በሞተሩ ሙቀት ቶሎ እንዲደርቅና እንዲጠነክር ለማድረግ" } }
+    - { text: { am: "ተሽከርካሪውን ወደ ፊት በፍጥነት ለማንቀሳቀስና ለመሞከር" } }
+  explanation: { am: "በሞተር ኃይል የሚታገዝ ፍሬን ሲሆን ሞተሩ ሲነሳ ከሞተሩ በሚገኘው ኃይል በመታገዝ ፔዳሉ በትንሽ ጉልበት ይረገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-106
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F84"
+  text: { am: "ከፍሬን መስመር አየር ሲወጣ የአየር ማስተንፈሻው የሚፈታው የፍሬን ፔዳሉ በምን ሁኔታ ላይ እያለ ነው?" }
+  options:
+    - { text: { am: "እስከ መጨረሻው ተረግጦ ተይዞ" }, correct: true }
+    - { text: { am: "ሙሉ በሙሉ ተለቆ ቆሞ" } }
+    - { text: { am: "በግማሽ ተረግጦ እየተወዛወዘ" } }
+    - { text: { am: "ፔዳሉ ከቦታው ተፈትቶ" } }
+  explanation: { am: "ፔዳሉ ደጋግሞ ይረገጣል፤ ከዚያ እስከ መጨረሻው ረግጦ ተይዞ የአየር ማስተንፈሻው ይፈታል፤ ከአየር ጋር የተቀላቀለው የፍሬን ዘይትም ይወጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-107
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F86"
+  text: { am: "ከፍሬን መስመር አየር የማስወጣቱ ሂደት እስከ መቼ ይደጋገማል?" }
+  options:
+    - { text: { am: "የፍሬን ፔዳሉ ጥሩ ደረጃ ላይ መድረሱ እስኪረጋገጥ ድረስ" }, correct: true }
+    - { text: { am: "የፍሬን ፔዳሉ ሲረገጥ እስከ ወለሉ ድረስ እስኪወርድ ድረስ" } }
+    - { text: { am: "በቋቱ ውስጥ ያለው የፍሬን ዘይት ሙሉ በሙሉ እስኪያልቅ ድረስ" } }
+    - { text: { am: "ሞተሩ እስኪሞቅ ድረስ" } }
+  explanation: { am: "ሂደቱ በቅደም ተከተል የሚደጋገመው የፍሬን ፔዳሉ ጥሩ ደረጃ ላይ መድረሱ እስኪረጋገጥ ድረስ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-108
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F87"
+  text: { am: "ከፍሬን መስመር አየር ወጥቶ ቋቱ ተሞልቶ ክዳኑ ከተጠበቀ በኋላ የመጨረሻው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን አንቀሳቅሶ የፍሬኑን ብቃት ማረጋገጥ" }, correct: true }
+    - { text: { am: "የፍሬን ሸራውን ፈትቶ በአዲስና በወፍራም ሸራ መቀየር" } }
+    - { text: { am: "የአየር ማስተንፈሻውን እንደገና ፈትቶ ዘይት ማስወጣት" } }
+    - { text: { am: "የሞተሩን ዘይት መቀየር" } }
+  explanation: { am: "አየር የማስወጣቱ ሂደት የሚጠናቀቀው ተሽከርካሪውን አንቀሳቅሶ የፍሬኑን ብቃት በማረጋገጥ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-109
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F82 fact:3.5.13-F84 fact:3.5.13-F87"
+  text: { am: "ከፍሬን መስመር አየር ሲወጣ ከሚከተሉት ውስጥ ትክክለኛው ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "ዘይቱን መሙላት → ፔዳሉን ረግጦ ይዞ ማስተንፈሻውን መፍታት → ተሽከርካሪውን አንቀሳቅሶ ፍሬኑን መሞከር" }, correct: true }
+    - { text: { am: "ማስተንፈሻውን መፍታት → ዘይቱን መሙላት → ተሽከርካሪውን አንቀሳቅሶ ፍሬኑን መሞከር" } }
+    - { text: { am: "ተሽከርካሪውን አንቀሳቅሶ ፍሬኑን መሞከር → ዘይቱን መሙላት → ፔዳሉን ረግጦ ይዞ ማስተንፈሻውን መፍታት" } }
+    - { text: { am: "ፔዳሉን ረግጦ ይዞ ማስተንፈሻውን መፍታት → ተሽከርካሪውን አንቀሳቅሶ ፍሬኑን መሞከር → ዘይቱን መሙላት" } }
+  explanation: { am: "መጀመሪያ የፍሬን ዘይቱ ይሞላል፤ ከዚያ ፔዳሉ ተረግጦ ተይዞ ማስተንፈሻው ይፈታል፤ ፍሬኑ የሚሞከረው በመጨረሻ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-110
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F88"
+  text: { am: "የፍሬን ሸራ ለረዥም ጊዜ በማገልገሉ እየተበላ ሲሄድ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "በሸራውና በድራሙ መካከል ያለው ክፍተት ይጨምራል፤ የፍሬኑ ብቃትም ይቀንሳል" }, correct: true }
+    - { text: { am: "በሸራውና በድራሙ መካከል ያለው ክፍተት ይጠባል፤ ፍሬኑም ታምቡሩን ይዞ ይቀራል" } }
+    - { text: { am: "የፍሬን ዘይቱ መጠን በቋቱ ውስጥ ይጨምራል፤ ፔዳሉም ከመጠን በላይ ይጠነክራል" } }
+    - { text: { am: "ድራሙ ይቀዘቅዛል፤ ፍሬኑም ከበፊቱ ይበልጥ አጥብቆ ታምቡሩን ይይዛል" } }
+  explanation: { am: "ሸራው ሲበላ ከድራሙ (ከፍሬን ታምቡሩ) ጋር ያለው ክፍተት ይጨምራል፤ ይህም የፍሬን ብቃት እንዲቀንስ ከሚያደርጉ ምክንያቶች አንዱ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-111
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F88"
+  text: { am: "የፍሬን ሸራ እየተበላ ሲሄድ በሸራውና በድራሙ መካከል ያለው ክፍተት ይቀንሳል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሸራው እየተበላ ሲሄድ ክፍተቱ ይጨምራል፤ የፍሬን ብቃትም ይቀንሳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-112
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F89"
+  text: { am: "የተበላ የፍሬን ሸራን ለማስተካከል ተሽከርካሪው ከቆመ በኋላ ከስሩ ከመግባት በፊት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ታኮ አድርጎ ማርሽ አስገብቶ የእጅ ፍሬኑን መልቀቅ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬኑን አጥብቆ ይዞ ሞተሩን አስነስቶ መተው" } }
+    - { text: { am: "ሁለቱንም የፊት ጎማዎች በክሪክ ማንሳት" } }
+    - { text: { am: "የፍሬን ዘይቱን ሙሉ በሙሉ አፍስሶ መተው" } }
+  explanation: { am: "ተሽከርካሪው ተገቢ ቦታ ላይ ከቆመ በኋላ ታኮ ይደረጋል፤ ማርሽ ገብቶ የእጅ ፍሬኑ ይለቀቃል፤ ከዚያ የደህንነት መሳሪያ ይዞ ከስሩ መግባት ይቻላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-113
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F89"
+  text: { am: "የፍሬን ሸራ ሲስተካከል የእጅ ፍሬኑ ይለቀቃል። በዚህ ጊዜ ተሽከርካሪው እንዳይንቀሳቀስ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ታኮ ይደረጋል፤ ማርሽም ይገባል" }, correct: true }
+    - { text: { am: "ሞተሩ በሚኒሞ እንዲሰራ ይደረጋል" } }
+    - { text: { am: "የፍሬን ፔዳሉ በእንጨት ተጭኖ ይያዛል" } }
+    - { text: { am: "የጎማዎቹ ንፋስ እንዲወጣ ይደረጋል" } }
+  explanation: { am: "የእጅ ፍሬኑ ከመለቀቁ በፊት ጎማዎቹ ታኮ ይደረጋሉ፤ ማርሽም ይገባል፤ ይህም ተሽከርካሪው እንዳይንቀሳቀስ ይከላከላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-114
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F90"
+  text: { am: "የፍሬን ሸራው ያለበት ሁኔታ የሚታየው በየት በኩል ነው?" }
+  options:
+    - { text: { am: "በኢንስፔክሽን ሆል (ቀዳዳ)" }, correct: true }
+    - { text: { am: "በፍሬን ዘይት ቋቱ ክዳን" } }
+    - { text: { am: "በአየር ማስተንፈሻው" } }
+    - { text: { am: "በዳሽቦርዱ ጌጅ" } }
+  explanation: { am: "አሽከርካሪው የደህንነት መሳሪያውን ይዞ ከተሽከርካሪው ስር ገብቶ የፍሬን ሸራውን ሁኔታ በኢንስፔክሽን ሆል ይመለከታል። (📖 3.5.13)" }
+
+- code: q-3.5.13-115
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F91"
+  text: { am: "በተበላ የፍሬን ሸራና በድራሙ መካከል ያለውን ክፍተት ለማጥበብ የሚጠቀሙበት መሳሪያ የትኛው ነው?" }
+  options:
+    - { text: { am: "ስፔሲሚትር" }, correct: true }
+    - { text: { am: "የግሪስ ማጠጫ ጋን" } }
+    - { text: { am: "ቶርክ ሬንች" } }
+    - { text: { am: "የአየር ግፊት መለኪያ" } }
+  explanation: { am: "ክፍተቱ በማስተካከያ ቀዳዳው በኩል ተገቢውን ስፔሲሚትር በመጠቀም ይጠባል። (📖 3.5.13)" }
+
+- code: q-3.5.13-116
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F91"
+  text: { am: "በፍሬን ሸራና በድራሙ መካከል ያለው ክፍተት ምን ያህል መጥበብ እንዳለበት የሚወሰነው በምንድን ነው?" }
+  options:
+    - { text: { am: "በማንዋሉ በተቀመጠው መስፈርት" }, correct: true }
+    - { text: { am: "በአሽከርካሪው ግምት" } }
+    - { text: { am: "ፍሬኑ ጨርሶ እስኪይዝ በማጥበብ" } }
+    - { text: { am: "በፍሬን ዘይቱ መጠን" } }
+  explanation: { am: "ክፍተቱ የሚጠበው በማንዋሉ በተቀመጠው መስፈርት መሰረት ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-117
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F92 fact:3.5.13-F94"
+  text: { am: "የፍሬን ሸራ ከተስተካከለ በኋላ የፍሬኑ ብቃት በመጀመሪያ የሚፈተሸው የት ነው?" }
+  options:
+    - { text: { am: "የትራፊክ መጨናነቅ በሌለበት አጭርና ሜዳማ መንገድ ላይ" }, correct: true }
+    - { text: { am: "ብዙ ትራፊክ ባለበት ጠባብና የተጨናነቀ የከተማ መንገድ ላይ" } }
+    - { text: { am: "ቁልቁለታማና ጠመዝማዛ በሆነ ረዥም የገጠር ወይም የተራራ መንገድ ላይ" } }
+    - { text: { am: "በፍጥነት መንገድ ላይ በከፍተኛ ፍጥነት እየነዱ በድንገት" } }
+  explanation: { am: "የፍሬን ብቃት በመጀመሪያ የትራፊክ መጨናነቅ በሌለበት አጭርና ሜዳማ መንገድ ላይ ይፈተሻል። (📖 3.5.13)" }
+
+- code: q-3.5.13-118
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F94"
+  text: { am: "የፍሬን ብቃት ፍተሻ ትክክለኛ ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "በአጭርና ሜዳማ መንገድ፣ ከዚያ ቀስ በቀስ በተለያየ ሁኔታ" }, correct: true }
+    - { text: { am: "መጀመሪያ በከፍተኛ ፍጥነት፣ ከዚያ በአጭርና ሜዳማ መንገድ" } }
+    - { text: { am: "መጀመሪያ በቁልቁለት መንገድ፣ ከዚያ በሜዳማ መንገድ በዝግታ" } }
+    - { text: { am: "በአንድ ጊዜ በተለያየ የመንገድ ሁኔታና በከፍተኛ ፍጥነት" } }
+  explanation: { am: "ፍሬን የሚፈተሸው መጀመሪያ ትራፊክ በሌለበት አጭርና ሜዳማ መንገድ ነው፤ ከዚያ ቀስ በቀስ በፍጥነትና በተለያየ የመንገድ ሁኔታ ይፈተሻል። (📖 3.5.13)" }
+
+- code: q-3.5.13-119
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F93"
+  text: { am: "የፍሬን ሸራ በማንዋሉ መሰረት ከተስተካከለም በኋላ የፍሬኑ ችግር ካልተወገደ ምክንያቱ ምን ሊሆን ይችላል?" }
+  options:
+    - { text: { am: "ሸራው በጣም ተበልቶ ወይም በዘይትና በግሪስ ርጥቦ" }, correct: true }
+    - { text: { am: "የጎማዎቹ ንፋስ በማንዋሉ ከተቀመጠው መጠን በላይ በዝቶ" } }
+    - { text: { am: "የሞተሩ ዘይት በረዥም ጊዜ አገልግሎት ምክንያት ቀጥኖ" } }
+    - { text: { am: "የራዲያተሩ ውሃ ከሚገባው መጠን በታች ጎድሎና ፈልቶ" } }
+  explanation: { am: "ከማስተካከያው በኋላም ፍሬኑ ካልያዘ ሸራው ከመጠን በላይ ተበልቶ ወይም በዙሪያው የፍሬን ዘይት ወይም የግሪስ እርጥበት ኖሮ ሊሆን ስለሚችል ለባለሙያ መታየት አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-120
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F93"
+  text: { am: "የፍሬን ሸራ ከተስተካከለም በኋላ የፍሬኑ ችግር ካልተወገደ አሽከርካሪው ለባለሙያ ማሳየት ይገባዋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ችግሩ ሸራው ከመጠን በላይ በመበላቱ ወይም በዘይት ወይም በግሪስ እርጥበት ሊሆን ስለሚችል ለባለሙያ ይታያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-121
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F95"
+  text: { am: "ፍሬን ይዞ ሲቀር ተሽከርካሪውን አቁሞ ጥገና ከመጀመሩ በፊት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ታኮ አድርጎ ማርሽ አስገብቶ የእጅ ፍሬኑን መልቀቅ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬኑን አጥብቆ ይዞ ሞተሩን አጥፍቶ መተው" } }
+    - { text: { am: "ሞተሩን አስነስቶ በከፍተኛ ፍጥነት ማሰራት" } }
+    - { text: { am: "የፍሬን ዘይቱን ሙሉ በሙሉ አፍስሶ መተው" } }
+  explanation: { am: "ፍሬን ይዞ ሲቀር ተሽከርካሪው በተገቢው ሁኔታ ይቆማል፤ ታኮ ተደርጎ ማርሽ ይገባል፤ የእጅ ፍሬኑም ይለቀቃል። (📖 3.5.13)" }
+
+- code: q-3.5.13-122
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F96"
+  text: { am: "በዘይት የሚሰራ ፍሬን ይዞ ሲቀር አሽከርካሪው ሊያደርገው የሚችለው ቀላል ጥገና የትኛው ነው?" }
+  options:
+    - { text: { am: "ማስተንፈሻውን ፈትቶ ጥቂት ዘይት ማስወጣት" }, correct: true }
+    - { text: { am: "ተጨማሪ የፍሬን ዘይት እስከ ቋቱ ጫፍ ድረስ መሙላት" } }
+    - { text: { am: "የፍሬን ፔዳሉን ደጋግሞ በኃይል እየረገጡ መንዳት" } }
+    - { text: { am: "የእጅ ፍሬኑን አጥብቆ ይዞ መንዳት" } }
+  explanation: { am: "በዘይት የሚሰራ ፍሬን ይዞ ሲቀር የዘይት ማስተንፈሻ ጡቱ ተፈትቶ ጥቂት ዘይት ይወጣል፤ ወይም የፍሬን ሬጅስትሮው ይቀነሳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-123
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F96"
+  text: { am: "ፍሬን ይዞ ሲቀር የፍሬን ሬጅስትሮው ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ይቀነሳል" }, correct: true }
+    - { text: { am: "ይጨመራል" } }
+    - { text: { am: "ይወገዳል" } }
+    - { text: { am: "በግሪስ ይቀባል" } }
+  explanation: { am: "ፍሬን ይዞ ሲቀር ሸራው ታምቡሩን እንዲለቅ የፍሬን ሬጅስትሮው ይቀነሳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-124
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F97"
+  text: { am: "ፍሬን ይዞ በቀረ ጊዜ ቀላል ጥገና ከተደረገ በኋላ ምን ይረጋገጣል?" }
+  options:
+    - { text: { am: "የፍሬን ሸራው ታምቡሩን መልቀቁና ክፍተት መኖሩ" }, correct: true }
+    - { text: { am: "የፍሬን ሸራው ታምቡሩን አጥብቆ ይዞ መቆየቱ" } }
+    - { text: { am: "የፍሬን ዘይት ቋቱ ባዶ መሆኑ" } }
+    - { text: { am: "የእጅ ፍሬኑ ተይዞ መቆየቱ" } }
+  explanation: { am: "ከጥገናው በኋላ ሸራው ታምቡሩን መልቀቁና በመካከላቸው ክፍተት መኖሩ ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-125
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F97"
+  text: { am: "ፍሬን ይዞ ሲቀር ቀላል ጥገና ተደርጎ ተሽከርካሪው ሲንቀሳቀስም ችግሩ ካልተፈታ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን አቁሞ ባለሙያ ማማከር" }, correct: true }
+    - { text: { am: "ፍሬኑ እስኪለቅ በፍጥነት መንዳት" } }
+    - { text: { am: "የፍሬን ዘይቱን በሙሉ አፍስሶ መንዳት" } }
+    - { text: { am: "የእጅ ፍሬኑን ይዞ መንዳት" } }
+  explanation: { am: "ቀላሉ ጥገና መፍትሄ ካላመጣ ተሽከርካሪው ቆሞ ባለሙያ መማከር አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-126
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F98"
+  text: { am: "በመካኒካል የሚሰራ የሞተር ፍሬን ተዘግቶ ቢቀር ምክንያቱ ምን ሊሆን ይችላል?" }
+  options:
+    - { text: { am: "መገጣጠሚያዎቹ ላይ ተወጥሮ መቅረቱ" }, correct: true }
+    - { text: { am: "የፊውዙ መቃጠል" } }
+    - { text: { am: "የንፋስ ማስተላለፊያ ቫልቩ ይዞ መቅረቱ" } }
+    - { text: { am: "የፍሬን ሸራው መበላት" } }
+  explanation: { am: "በመካኒካል የሚሰራ የሞተር ፍሬን ተዘግቶ የሚቀረው መገጣጠሚያዎቹ ላይ ተወጥሮ በመቅረቱ ሊሆን ይችላል። የፊውዝ ችግር የኤሌክትሪክ፣ የቫልቭ ችግር ደግሞ የንፋስ ሞተር ፍሬን ችግር ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-127
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F98"
+  text: { am: "ተዘግቶ የሚቀር በመካኒካል የሚሰራ የሞተር ፍሬን በቀላል ጥገና እንዴት ይስተካከላል?" }
+  options:
+    - { text: { am: "መገጣጠሚያዎቹን በማለስለሻ በማለስለስ" }, correct: true }
+    - { text: { am: "የንፋስ ቱቦውን ፈትቶ አየሩን በማስወጣት" } }
+    - { text: { am: "ፊውዙን በተመሳሳይ ፊውዝ በመቀየር" } }
+    - { text: { am: "የፍሬን ዘይት እስከ ጫፉ በመጨመር" } }
+  explanation: { am: "መገጣጠሚያዎቹ በማለስለሻ ይለሰልሳሉ፤ ይህ ካልሰራ ፍሬኑ ተላቅቆ ለጊዜው ክፍት ሆኖ ወደ ባለሙያ ይወሰዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-128
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F99"
+  text: { am: "በንፋስ የሚሰራ የሞተር ፍሬን ስራውን ከጨረሰ በኋላ ንፋሱን ይዞ ቢቀር መንስኤው ምንድን ነው?" }
+  options:
+    - { text: { am: "የንፋስ ማስተላለፊያ ቫልቩ ይዞ መቅረት" }, correct: true }
+    - { text: { am: "የኤሌክትሪክ ፊውዙ መቃጠል" } }
+    - { text: { am: "የመገጣጠሚያዎቹ በግሪስ እጥረት መድረቅ" } }
+    - { text: { am: "የኤሌክትሪክ ገመዱ መበጠስ" } }
+  explanation: { am: "ንፋሱ መውጣት ሲገባው ይዞ የሚቀረው የንፋስ ማስተላለፊያ ቫልቩ ይዞ በመቅረቱ ስለሆነ ለባለሙያ መታየት አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-129
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F99"
+  text: { am: "በንፋስ የሚሰራ የሞተር ፍሬን ንፋሱን ይዞ ሲቀር አሽከርካሪው ለጊዜው ምን ያደርጋል?" }
+  options:
+    - { text: { am: "የንፋስ ቱቦውን ፈትቶ አየሩ እንዲወጣ ያደርጋል" }, correct: true }
+    - { text: { am: "መገጣጠሚያዎቹን በማለስለሻ ቀብቶ በደንብ ያለሰልሳል" } }
+    - { text: { am: "ፊውዙን በአዲስ ይቀይራል" } }
+    - { text: { am: "የፍሬን ዘይት ይጨምራል" } }
+  explanation: { am: "የንፋስ ቱቦው ተፈትቶ አየሩ እንዲወጣ ይደረጋል፤ የቫልቩ ችግር ግን ለባለሙያ ይታያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-130
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F100"
+  text: { am: "በንፋስ ፍሳሽ ምክንያት የሞተር ፍሬኑ መስራት ካልቻለና ቱቦው የተቀደደ ሆኖ ከተገኘ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "አላቅቆ በባለሙያ እንዲጠገን ማድረግ" }, correct: true }
+    - { text: { am: "የሚያፈስበትን ቦታ አጽድቶ ማጥበቅ ብቻ" } }
+    - { text: { am: "ቱቦውን በፕላስተር መጠቅለል" } }
+    - { text: { am: "ቱቦውን ዘግቶ ያለ ሞተር ፍሬን መንዳት" } }
+  explanation: { am: "የሚያፈስበት ቦታ ይጸዳል፤ ይጠብቃልም፤ ቱቦው የተቀደደ ወይም የተሰነጠቀ ከሆነ ግን ተላቅቆ በባለሙያ ይጠገናል። (📖 3.5.13)" }
+
+- code: q-3.5.13-131
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F102"
+  text: { am: "በኤሌክትሪክ ኃይል የሚሰራ የሞተር ፍሬን ሲበላሽ ሊሆን የሚችለው መንስኤ የትኛው ነው?" }
+  options:
+    - { text: { am: "የገመድ መበጠስ ወይም የፊውዝ መቃጠል" }, correct: true }
+    - { text: { am: "የንፋስ ማስተላለፊያ ቫልቭ ይዞ መቅረት" } }
+    - { text: { am: "የመገጣጠሚያዎች ተወጥሮ መቅረት" } }
+    - { text: { am: "የፍሬን ሸራ መበላት" } }
+  explanation: { am: "የኤሌክትሪክ ሞተር ፍሬን ብልሽት መንስኤው የገመድ መበጠስ፣ መላላት፣ መቆራረጥ ወይም የፊውዝ መቃጠል ሊሆን ይችላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-132
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F102"
+  text: { am: "በኤሌክትሪክ የሚሰራ የሞተር ፍሬን ገመዱ ተቆርጦ ቢገኝ በአዲስ ገመድ ይቀየራል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የተበጠሰው ይቀጠላል፤ የላላው ይጠብቃል፤ የተቆረጠው በአዲስ ገመድ ይቀየራል፤ የተቃጠለው ፊውዝ በተመሳሳይ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-133
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F103"
+  text: { am: "የሞተር ዘይት ለመቀየር ከሚዘጋጁት ነገሮች ውስጥ የሚገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሞተር ዘይትና የዘይት ፊልትሮ" }, correct: true }
+    - { text: { am: "የፍሬን ሸራና የፍሬን ስፔሲሚትር" } }
+    - { text: { am: "ቴርሞስታትና አዲስ የራዲያተር ክዳን" } }
+    - { text: { am: "የጭስ ማውጫ ጋስኬትና ትልቅ መዶሻ" } }
+  explanation: { am: "ለሞተር ዘይት ቅያሪ የስራ አልባሳት፣ የፊልትሮና የማፍሰሻ መፍቻዎች፣ ነጭ ጋዝ፣ ጨርቅ፣ የዘይት ማጠራቀሚያ እቃ፣ ደረጃውን የጠበቀ የሞተር ዘይትና የዘይት ፊልትሮ ይዘጋጃሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-134
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F104"
+  text: { am: "የሞተር ዘይት ሲቀየር አሮጌው ዘይት የሚፈሰው ወዴት ነው?" }
+  options:
+    - { text: { am: "በተዘጋጀው የዘይት ማጠራቀሚያ እቃ ውስጥ" }, correct: true }
+    - { text: { am: "በተሽከርካሪው ስር በቀጥታ መሬት ላይ" } }
+    - { text: { am: "ወደ አቅራቢያው የፍሳሽ ማስወገጃ ቦይ" } }
+    - { text: { am: "ወደ ተሽከርካሪው ነዳጅ ጋን ውስጥ" } }
+  explanation: { am: "የማፍሰሻ ብሎኑ በትክክለኛው መፍቻ ተፈትቶ አሮጌው ዘይት በተዘጋጀው ማጠራቀሚያ እቃ ውስጥ ይፈሳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-135
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F105"
+  text: { am: "ሞተሩ ሲሰራ ያልነበረ ተሽከርካሪ ዘይቱ ከመፍሰሱ በፊት በሚኒሞ ለምን ያህል ጊዜ ይሰራል?" }
+  options:
+    - { text: { am: "ከ10–15 ደቂቃ ያህል" }, correct: true }
+    - { text: { am: "ከ1–2 ደቂቃ ያህል" } }
+    - { text: { am: "ከ30–40 ደቂቃ ያህል" } }
+    - { text: { am: "ከ1–2 ሰዓት ያህል" } }
+  explanation: { am: "ሞተሩ ሲሰራ ያልነበረ ከሆነ ዘይቱ ከመፍሰሱ በፊት ከ10–15 ደቂቃ ያህል በሚኒሞ ይሰራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-136
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F104 fact:3.5.13-F105"
+  text: { am: "የሞተር ዘይት ከመፍሰሱ በፊት ሞተሩ ሲሰራ ያልነበረ ከሆነ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ለ10–15 ደቂቃ ያህል በሚኒሞ ማሰራት" }, correct: true }
+    - { text: { am: "ሞተሩ ሙሉ በሙሉ እስኪቀዘቅዝ መጠበቅ" } }
+    - { text: { am: "ሞተሩን ሳያስነሱ ወዲያውኑ ማፍሰስ" } }
+    - { text: { am: "ለአንድ ሰዓት በከፍተኛ ፍጥነት ማሰራት" } }
+  explanation: { am: "ዘይቱ የሚፈሰው ሲሰራ ከነበረ ሞተር ነው፤ ሲሰራ ያልነበረ ከሆነ ግን አስቀድሞ ለ10–15 ደቂቃ ያህል በሚኒሞ ይሰራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-137
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F106"
+  text: { am: "የሞተር ዘይት ሲቀየር የዘይት ፊልትሮ የሚፈታው በምን ነው?" }
+  options:
+    - { text: { am: "በፊልትሮ መፍቻ" }, correct: true }
+    - { text: { am: "በመዶሻና በካቻቢቴ" } }
+    - { text: { am: "በፍሬን ስፔሲሚትር" } }
+    - { text: { am: "በብሎን ቶርክ ሬንች" } }
+  explanation: { am: "የዘይት ፊልትሮው በትክክለኛው የፊልትሮ መፍቻ ይፈታል። (📖 3.5.13)" }
+
+- code: q-3.5.13-138
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F107"
+  text: { am: "የሞተር ዘይት ሲቀየር የማፍሰሻ ብሎኑ መልሶ የሚገጠመው መቼ ነው?" }
+  options:
+    - { text: { am: "ዘይቱ ሙሉ በሙሉ ተንጠፍጥፎ ካለቀ በኋላ" }, correct: true }
+    - { text: { am: "አዲሱ ዘይት ከተጨመረ በኋላ" } }
+    - { text: { am: "አሮጌው ዘይት መፍሰስ እንደጀመረ ወዲያውኑ" } }
+    - { text: { am: "ሞተሩ ከተነሳ በኋላ" } }
+  explanation: { am: "አሮጌው ዘይት ሙሉ በሙሉ ተንጠፍጥፎ ካለቀ በኋላ የማፍሰሻ ብሎኑ ጸድቶ ይገጠማል፤ ከዚያ አዲሱ ዘይት ይጨመራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-139
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F108"
+  text: { am: "የተጨመረው የሞተር ዘይት መጠን የሚረጋገጠው በምን ነው?" }
+  options:
+    - { text: { am: "በዲፕስቲክ (ሴቤሎ)" }, correct: true }
+    - { text: { am: "በስፔሲሚትር" } }
+    - { text: { am: "በቶርክ ሬንች" } }
+    - { text: { am: "በአየር ግፊት መለኪያ" } }
+  explanation: { am: "የተጨመረው ዘይት ትክክለኛ መጠን ላይ መሆኑ በዲፕስቲክ (ሴቤሎ) ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-140
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F109"
+  text: { am: "አዲስ የሞተር ዘይት ተጨምሮ ሞተሩ ሲነሳ በዳሽቦርዱ ላይ ምን ይረጋገጣል?" }
+  options:
+    - { text: { am: "የዘይት ግፊት ጌጁ ግፊት ማሳየቱ ወይም የማስጠንቀቂያ መብራቱ መጥፋቱ" }, correct: true }
+    - { text: { am: "የነዳጅ ጌጁ ሙሉ ጋን ማሳየቱ ወይም የነዳጅ ማስጠንቀቂያ መብራቱ መጥፋቱ" } }
+    - { text: { am: "የሙቀት ጌጁ ከፍተኛ ማሳየቱ ወይም የሙቀት ማስጠንቀቂያ መብራቱ መብራቱ" } }
+    - { text: { am: "የዘይት ማስጠንቀቂያ መብራቱ ሳይጠፋ በርቶ መቆየቱ" } }
+  explanation: { am: "ሞተሩ ሲነሳ የዘይት ግፊት ጌጁ ግፊት ማሳየቱ ወይም የዘይት ማስጠንቀቂያ መብራቱ መጥፋቱ ዘይቱ በሚገባ እየተዘዋወረ መሆኑን ያሳያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-141
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F110"
+  text: { am: "የሞተር ዘይት ከተቀየረ በኋላ የመጨረሻው የዘይት መጠን ፍተሻ እንዴት ይከናወናል?" }
+  options:
+    - { text: { am: "ሞተሩን አጥፍቶ ከጠበቁ በኋላ ዲፕስቲኩን ጠርገው መልሰው በማስገባት" }, correct: true }
+    - { text: { am: "ሞተሩ በሚኒሞ እየሰራ እያለ ዲፕስቲኩን ሳይጠርጉ በማውጣትና በማንበብ" } }
+    - { text: { am: "ሞተሩ እንደጠፋ ሳይጠብቁ ወዲያውኑ ዲፕስቲኩን ሳይጠርጉ በማውጣትና በማንበብ" } }
+    - { text: { am: "ሞተሩ እንደሰራ የዘይት ፊልትሮውን ፈትተው ውስጡን በማየትና ዘይቱን በመዳሰስ" } }
+  explanation: { am: "በመጨረሻ ሞተሩ ጠፍቶ ለተወሰነ ጊዜ ይጠበቃል፤ ዲፕስቲኩ ወጥቶ ይጠረጋል፤ እስከ መጨረሻው ተመልሶ ገብቶ መጠኑ ይታያል፤ ካነሰ ዘይት ይጨመራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-142
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F104 fact:3.5.13-F106 fact:3.5.13-F107 fact:3.5.13-F108"
+  text: { am: "የሞተር ዘይት ሲቀየር ከሚከተሉት ተግባራት ውስጥ ቀድሞ የሚከናወነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የማፍሰሻ ብሎኑን ፈትቶ አሮጌውን ዘይት ማፍሰስ" }, correct: true }
+    - { text: { am: "አዲሱን የሞተር ዘይት መጨመር" } }
+    - { text: { am: "የዘይቱን መጠን በዲፕስቲክ ማረጋገጥ" } }
+    - { text: { am: "ሞተሩን አስነስቶ የዘይት ግፊት ጌጁን ማየት" } }
+  explanation: { am: "መጀመሪያ አሮጌው ዘይት ይፈሳል፤ ፊልትሮው ይፈታል፤ ከዚያ አዲስ ዘይት ተጨምሮ መጠኑ በዲፕስቲክ ይታያል፤ በመጨረሻ ሞተሩ ተነስቶ ጌጁ ይታያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-143
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F111"
+  text: { am: "በቂ የሞተር ዘይት እያለ የዘይት ግፊት ጌጁና የማስጠንቀቂያ መብራቱ በአግባቡ ካልሰሩ ምክንያቱ ምን ሊሆን ይችላል?" }
+  options:
+    - { text: { am: "የገመድ መላላት ወይም የፊውዝ መቃጠል" }, correct: true }
+    - { text: { am: "የሞተሩ ዘይት ከሚገባው መጠን በላይ መብዛት" } }
+    - { text: { am: "የአየር ማጣሪያው በአቧራና በቆሻሻ መደፈን" } }
+    - { text: { am: "የራዲያተሩ ውሃ በዝገት መቆሸሽ" } }
+  explanation: { am: "ዘይቱ በቂ ሆኖ ጌጁና መብራቱ ካልሰሩ ችግሩ የኤሌክትሪክ ገመድ ወይም የፊውዝ ሊሆን ስለሚችል ለባለሙያ ታይቶ ይጠገናል። (📖 3.5.13)" }
+
+- code: q-3.5.13-144
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F112"
+  text: { am: "ለአረግራጊ (ሰስፔንሽን) ክፍሎች ጥገና ከሚያስፈልጉት እቃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የግሪስ ማጠጫ ጋን" }, correct: true }
+    - { text: { am: "ቴርሞስታት" } }
+    - { text: { am: "ስፔሲሚትር" } }
+    - { text: { am: "የጭስ ማውጫ ጋስኬት" } }
+  explanation: { am: "ለአረግራጊ ክፍሎች መፍቻዎች፣ ፒንሳ፣ ክሪክ፣ ግሪስ፣ የግሪስ ማጠጫ ጋን፣ የግሪስ ጡት፣ ንጹህ ጨርቅና መዶሻ ያስፈልጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-145
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F113"
+  text: { am: "አረግራጊ ክፍሎች በቂ ግሪስ ካላገኙ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "መገጣጠሚያዎቻቸው ይደርቃሉ፣ ይበላሉ፤ ያልተለመደ ድምጽም ያወጣሉ" }, correct: true }
+    - { text: { am: "የሞተሩ ሙቀት ከመጠን በላይ ይጨምራል፤ የራዲያተሩ ውሃም ፈልቶ ይገነፍላል" } }
+    - { text: { am: "የፍሬን ዘይቱ መጠን ይቀንሳል፤ ፔዳሉም እስከ ወለሉ ድረስ ይወርዳል" } }
+    - { text: { am: "የባትሪው ውሃ ቶሎ ያልቃል፤ የፊትና የኋላ መብራቶቹም ይደበዝዛሉ" } }
+  explanation: { am: "በቂ ግሪስ ያላገኙ የአረግራጊ መገጣጠሚያዎች ይደርቃሉ፣ ይበላሉ፣ ይሰበራሉ፤ ያልተለመደ ድምጽም ያወጣሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-146
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F113"
+  text: { am: "ከተሽከርካሪው አረግራጊ ክፍሎች ያልተለመደ ድምጽ ቢሰማ ከሚከተሉት ውስጥ ሊሆን የሚችለው ምክንያት የትኛው ነው?" }
+  options:
+    - { text: { am: "መገጣጠሚያዎቹ በቂ ግሪስ አለማግኘታቸው" }, correct: true }
+    - { text: { am: "የሞተሩ ዘይት ከዲፕስቲኩ ምልክት በላይ መብዛቱ" } }
+    - { text: { am: "የራዲያተሩ ውሃ ከሚገባው መጠን በታች መጉደሉ" } }
+    - { text: { am: "የነዳጅ ፊልትሮው በቆሻሻና በውሃ መደፈኑ" } }
+  explanation: { am: "በቂ ግሪስ ያላገኙ የአረግራጊ መገጣጠሚያዎች ይደርቃሉ፤ ይበላሉ፤ ያልተለመደ ድምጽም ያወጣሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-147
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F114"
+  text: { am: "የግሪስ ጡት ያለባቸው የአረግራጊ ክፍሎች ቦታዎች ምን ይደረጋሉ?" }
+  options:
+    - { text: { am: "ግሪስ ይጠጣሉ" }, correct: true }
+    - { text: { am: "በውሃና በሳሙና ይታጠባሉ" } }
+    - { text: { am: "በፍሬን ዘይት ይቀባሉ" } }
+    - { text: { am: "በፕላስተር ይጠቀለላሉ" } }
+  explanation: { am: "የግሪስ ማጠጫ ጋኑ በግሪስ ተሞልቶ የግሪስ ጡት ያለባቸው ቦታዎች በበቂ ሁኔታ ይጠጣሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-148
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F115"
+  text: { am: "በአረግራጊ ክፍሎች ላይ የተደፈኑ፣ የተሰበሩ ወይም የጎደሉ ክፍሎች ሲያጋጥሙ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በተገቢው መፍቻ ፈትቶ ማጽዳት ወይም መቀየር" }, correct: true }
+    - { text: { am: "ተጨማሪ ግሪስ ብቻ ደጋግሞ ማጠጣት" } }
+    - { text: { am: "ክፍሎቹን እንዳሉ ትቶ ማሽከርከሩን መቀጠል" } }
+    - { text: { am: "በፕላስተር ጠቅልሎ አጥብቆ ማሰር" } }
+  explanation: { am: "የተደፈኑ፣ የተሰበሩ ወይም የጎደሉ ክፍሎች በተገቢው መፍቻ ተፈትተው ይጸዳሉ ወይም ይቀየራሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-149
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F116"
+  text: { am: "ግሪስ ሲጠጣ በቂ ግሪስ ወደ ውስጥ መግባቱ እንዴት ይረጋገጣል?" }
+  options:
+    - { text: { am: "ግሪሱ ወደ ውጭ እስኪወጣ ድረስ በማጠጣት" }, correct: true }
+    - { text: { am: "የግሪስ ማጠጫ ጋኑ እስኪቀልል ድረስ በማጠጣት" } }
+    - { text: { am: "ተሽከርካሪው ድምጽ እስኪያወጣ ድረስ በማጠጣት" } }
+    - { text: { am: "ለአንድ ደቂቃ ብቻ በማጠጣት" } }
+  explanation: { am: "ግሪሱ ወደ ውጭ መውጣት እስኪጀምር ድረስ ማጠጣት በቂ ግሪስ ወደ ውስጥ መግባቱን ያረጋግጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-150
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F117"
+  text: { am: "የግሪስ ጡት ሲጠጣ ግሪሱ ወደ ውስጥ ሳይገባ ወደ ውጭ የሚተፋ ከሆነ ምን ማለት ሊሆን ይችላል?" }
+  options:
+    - { text: { am: "መተላለፊያው ተዘግቶ ስለሆነ ለባለሙያ ማሳየት ያስፈልጋል" }, correct: true }
+    - { text: { am: "መገጣጠሚያው በቂ ግሪስ ስለጠገበ ማጠጣቱን ወዲያውኑ ማቆም ይቻላል" } }
+    - { text: { am: "ግሪሱ ከመጠን በላይ ወፍራም ስለሆነ በሞተር ዘይት መተካት ያስፈልጋል" } }
+    - { text: { am: "የግሪስ ጡቱ ስለማያስፈልግ ማውጣት ይቻላል" } }
+  explanation: { am: "ግሪሱ ወደ ውስጥ ሳይገባ ወደ ውጭ የሚተፋ ከሆነ የውስጥ መተላለፊያው ተዘግቶ ሊሆን ስለሚችል ለባለሙያ መታየት አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-151
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F117"
+  text: { am: "ግሪስ ሲጠጣ ግሪሱ ወደ ውስጥ ሳይገባ ወደ ውጭ ከተፋ የውስጥ መተላለፊያው ተዘግቶ ሊሆን ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በዚህ ጊዜ ችግሩ የተዘጋ የውስጥ መተላለፊያ ሊሆን ስለሚችል ለባለሙያ ይታያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-152
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F118"
+  text: { am: "የሾክ አብዞርበር መበላሸት በዋናነት ምንን ይቀንሳል?" }
+  options:
+    - { text: { am: "የአሽከርካሪውንና የተሳፋሪዎችን ምቾት" }, correct: true }
+    - { text: { am: "የሞተሩን የስራ ሙቀትና የዘይቱን ግፊት" } }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ ፍጆታና የሞተር ጉልበት" } }
+    - { text: { am: "የባትሪውን የመሙላትና ሞተሩን የማስነሳት አቅም" } }
+  explanation: { am: "የተበላሸ ሾክ አብዞርበር የአሽከርካሪውንና የተሳፋሪዎችን ምቾት ይቀንሳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-153
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F119"
+  text: { am: "በሾክ አብዞርበር ዙሪያ የዘይት ፍሳሽ ከታየ ምን ማለት ነው?" }
+  options:
+    - { text: { am: "የሾክ አብዞርበሩ አገልግሎት አብቅቷል" }, correct: true }
+    - { text: { am: "ተጨማሪ ዘይት መሙላት ያስፈልገዋል" } }
+    - { text: { am: "ማሰሪያ ብሎኖቹ መጥበቅ ብቻ ያስፈልጋቸዋል" } }
+    - { text: { am: "ሾክ አብዞርበሩ በትክክል እየሰራ ነው" } }
+  explanation: { am: "በሾክ አብዞርበር ዙሪያ የሚታይ የዘይት ፍሳሽ አገልግሎቱ ማብቃቱን ያሳያል፤ ስለዚህ በተመሳሳይ አዲስ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-154
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F119"
+  text: { am: "ዘይት የሚያፈስ ሾክ አብዞርበር ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ፈትቶ በተመሳሳይ አዲስ መቀየር" }, correct: true }
+    - { text: { am: "ዘይት ሞልቶ መልሶ በቦታው መግጠም" } }
+    - { text: { am: "የግሪስ ጡቶቹን በግሪስ ማጠጣት" } }
+    - { text: { am: "የሚያፈስበትን ቦታ በብየዳ መዝጋት" } }
+  explanation: { am: "ዘይት የሚያፈስ ሾክ አብዞርበር አገልግሎቱ ስላበቃ ተፈትቶ በተመሳሳይ አዲስ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-155
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F119"
+  text: { am: "በሾክ አብዞርበር ዙሪያ የሚታይ የዘይት ፍሳሽ ተጨማሪ ዘይት በመሙላት ይስተካከላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የዘይት ፍሳሽ የሾክ አብዞርበሩ አገልግሎት ማብቃቱን ስለሚያሳይ በተመሳሳይ አዲስ መቀየር አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-156
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F120"
+  text: { am: "የሾክ አብዞርበሩን ከላይና ከታች የሚያገናኙት ጎሚኒዎች ከተቀደዱ ወይም ከላሉ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በተመሳሳይ አዲስ ጎሚኒ መቀየር" }, correct: true }
+    - { text: { am: "በግሪስ መቀባት" } }
+    - { text: { am: "በፕላስተር መጠቅለል" } }
+    - { text: { am: "ሾክ አብዞርበሩን አውጥቶ መንዳት" } }
+  explanation: { am: "የተቀደዱ ወይም የላሉ ጎሚኒዎች በተመሳሳይ አዲስ ጎሚኒ ይቀየራሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-157
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F121"
+  text: { am: "የሾክ አብዞርበር ማሰሪያ ብሎኖች ቢላሉ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በተገቢው መፍቻ አጥብቆ ማሰር" }, correct: true }
+    - { text: { am: "ሾክ አብዞርበሩን በሙሉ መቀየር" } }
+    - { text: { am: "በግሪስ ማጠጣት" } }
+    - { text: { am: "ብሎኖቹን አውጥቶ መንዳት" } }
+  explanation: { am: "የላሉ የሾክ አብዞርበር ማሰሪያ ብሎኖች በተገቢው መፍቻ ይጠብቃሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-158
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F122"
+  text: { am: "ለኃይል አስተላላፊ ክፍሎች ጥገና ከሚያስፈልጉት እቃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የፍሪሲዮን ዘይት" }, correct: true }
+    - { text: { am: "ቴርሞስታት" } }
+    - { text: { am: "የጭስ ማውጫ ጋስኬት" } }
+    - { text: { am: "የራዲያተር ማጠቢያ (ፍላሸር)" } }
+  explanation: { am: "ለኃይል አስተላላፊ ክፍሎች የፍሪሲዮን ዘይት፣ የጥርስ ለጥርስ (የጊር) ዘይት፣ የዘይት መጨመሪያና መቀበያ፣ መፍቻዎች፣ ግሪስና ንጹህ ጨርቅ ያስፈልጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-159
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F123"
+  text: { am: "በመካኒካል የሚሰራ የፍሪሲዮን ፔዳል እንቅስቃሴ ከመጠን በላይ ሲሰፋና ሲላላ ምን ችግር ይፈጠራል?" }
+  options:
+    - { text: { am: "ኃይል ማስተላለፍና ማቋረጥ አይችልም" }, correct: true }
+    - { text: { am: "የሞተሩ ሙቀት ከመጠን በላይ ይጨምራል" } }
+    - { text: { am: "የመሪ መዘውሩ ለማዞር ከባድ ይሆናል" } }
+    - { text: { am: "የፍሬን ዘይቱ ይቀንሳል፤ ፍሬኑም አይዝም" } }
+  explanation: { am: "የፔዳሉ እንቅስቃሴ ከመጠን በላይ ሲሰፋና ሲላላ ፍሪሲዮኑ ኃይል ማስተላለፍና ማቋረጥ ስለማይችል ስራውን በአግባቡ አያከናውንም። (📖 3.5.13)" }
+
+- code: q-3.5.13-160
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F123"
+  text: { am: "በመካኒካል የሚሰራ የፍሪሲዮን ፔዳል እንቅስቃሴ ከመጠን በላይ ለመስፋቱ መንስኤው ምንድን ነው?" }
+  options:
+    - { text: { am: "የማገናኛ ካቦው (ገመዱ) ወይም የዘንጉ መርዘምና ማጠር" }, correct: true }
+    - { text: { am: "የፍሪሲዮን ዘይት ቱቦ መቀደድና ዘይቱ ከመስመሩ ወደ ውጭ ማፍሰሱ" } }
+    - { text: { am: "የጊርቦክስ ዘይት መወፈርና መቆሸሽ" } }
+    - { text: { am: "የፕሮፔለር ሻፍት ስፓይደር (መስቀለኛ) መበላትና መላላት" } }
+  explanation: { am: "በመካኒካል ፍሪሲዮን ላይ የፔዳሉ እንቅስቃሴ የሚሰፋው የማገናኛ ካቦው ወይም የዘንጉ በመርዘሙና በማጠሩ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-161
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F124"
+  text: { am: "የፍሪሲዮን ካቦ በመርዘሙ የፔዳሉ እንቅስቃሴ ሲሰፋ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በማስተካከያ ዘንጉ ካቦውን ማሳጠር" }, correct: true }
+    - { text: { am: "በማስተካከያ ዘንጉ ካቦውን ማርዘም" } }
+    - { text: { am: "ካቦውን ቆርጦ በሽቦ ማያያዝ" } }
+    - { text: { am: "የፍሪሲዮን ዘይት መሙላት" } }
+  explanation: { am: "የረዘመ ካቦ በላዩ ባለው ማስተካከያ ዘንግ በቂና ነጻ እንቅስቃሴ እስኪኖረው ድረስ ያጥራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-162
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F125"
+  text: { am: "የመካኒካል ፍሪሲዮን የመገናኛ ቦታዎች ቢላሉ እንዴት ይጠበቃሉ?" }
+  options:
+    - { text: { am: "በቂ እንቅስቃሴ እንዲኖራቸው አድርጎ" }, correct: true }
+    - { text: { am: "ምንም እንቅስቃሴ እንዳይኖራቸው አድርጎ" } }
+    - { text: { am: "በብየዳ አያይዞ" } }
+    - { text: { am: "በፕላስተር ጠቅልሎ" } }
+  explanation: { am: "የላሉ የመገናኛ ቦታዎች ይጠብቃሉ፤ ነገር ግን በቂ እንቅስቃሴ እንዲኖራቸው መደረግ አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-163
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F126"
+  text: { am: "በመካኒካል ፍሪሲዮን መታጠፊያና መገጣጠሚያ ቦታዎች ላይ የመድረቅ ሁኔታ ቢታይ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ማለስለሻ በማድረግ ችግሩን ማስወገድ" }, correct: true }
+    - { text: { am: "የፍሪሲዮን ካቦውን ማሳጠር" } }
+    - { text: { am: "ቦታዎቹን በብየዳ ማያያዝ" } }
+    - { text: { am: "የፍሪሲዮን ፔዳሉን በአዲስ ፔዳል መቀየር" } }
+  explanation: { am: "የደረቁ መታጠፊያና መገጣጠሚያ ቦታዎች ማለስለሻ በማድረግ ይስተካከላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-164
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F127"
+  text: { am: "የፍሪሲዮን ፔዳል ካቦ ወይም ዘንግ ተሰብሮ ወይም ተበጥሶ ቢገኝ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ማስጠገን ወይም በተመሳሳይ መቀየር" }, correct: true }
+    - { text: { am: "በገመድ አስሮ ጉዞውን መቀጠል" } }
+    - { text: { am: "በማለስለሻ አለስልሶ እንዳለ መተው" } }
+    - { text: { am: "በፕላስተር ጠቅልሎ እንዳለ መተው" } }
+  explanation: { am: "የተሰበረ፣ የተበጠሰ ወይም የወለቀ ካቦ ወይም ዘንግ ተፈትቶ በባለሙያ ይጠገናል፤ መጠገን ካልተቻለ ተመሳሳይ አዲስ ተገዝቶ በትክክል ይገጠማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-165
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F128"
+  text: { am: "በዘይት የሚሰራ የፍሪሲዮን ፔዳል እንቅስቃሴ ከመጠን በላይ የሰፋ ወይም የጠበበ ከሆነ ምክንያቱ ምን ሊሆን ይችላል?" }
+  options:
+    - { text: { am: "የፔዳሉ ዘንግ መጣመም፣ መላላት ወይም ጥርሱ መበላት" }, correct: true }
+    - { text: { am: "የራዲያተሩ የማቀዝቀዣ ውሃ ከሚገባው መጠን በታች መጉደል" } }
+    - { text: { am: "የሾክ አብዞርበሩ ዘይት ማፍሰስና የላስቲክ ጎሚኒዎቹ መቀደድ" } }
+    - { text: { am: "የአየር ማጣሪያው በአቧራ መደፈን" } }
+  explanation: { am: "የፔዳሉ ዘንግ ሲጣመም፣ ሲላላ ወይም ጥርሱ ሲበላ እንቅስቃሴው ይሰፋል ወይም ይጠባል፤ በማጠባበቅ ካልተስተካከለ በባለሙያ በተመሳሳይ እቃ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-166
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F129"
+  text: { am: "የፍሪሲዮን ዘይት ቱቦ ሲያፈስ መጀመሪያ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "አካባቢውን አጽድቶ የሚያፈስበትን ቦታ መለየት" }, correct: true }
+    - { text: { am: "ቱቦውን ሳይመረምሩ ወዲያውኑ ማስበየድ" } }
+    - { text: { am: "በፍሪሲዮን ዘይቱ ፋንታ ውሃ መጨመር" } }
+    - { text: { am: "ፔዳሉን ደጋግሞ በኃይል እየረገጡ መሞከር" } }
+  explanation: { am: "ፍሳሹ በመላላት ወይም በመቀደድ ሊሆን ስለሚችል አካባቢው ጸድቶ የሚያፈስበት ቦታ ይለያል፤ የላላ ከሆነ ይጠብቃል። (📖 3.5.13)" }
+
+- code: q-3.5.13-167
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F130"
+  text: { am: "የሚያፈሰው የፍሪሲዮን ዘይት ቱቦ ብረት ከሆነ እንዴት ይጠገናል?" }
+  options:
+    - { text: { am: "በማስበየድ" }, correct: true }
+    - { text: { am: "በፕላስተር በመጠቅለል" } }
+    - { text: { am: "በግሪስ በመቀባት" } }
+    - { text: { am: "በሽቦ በማሰር" } }
+  explanation: { am: "የሚያፈስ የብረት ቱቦ ይበየዳል፤ የላስቲክ ቱቦ ግን በተመሳሳይ አዲስ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-168
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F130"
+  text: { am: "የሚያፈሰው የፍሪሲዮን ዘይት ቱቦ የላስቲክ ከሆነ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በተመሳሳይ አዲስ ቱቦ መቀየር" }, correct: true }
+    - { text: { am: "ቱቦውን ማስበየድ" } }
+    - { text: { am: "በፕላስተር አጥብቆ መጠቅለል" } }
+    - { text: { am: "በሽቦ አጥብቆ ማሰር" } }
+  explanation: { am: "የሚያፈስ የላስቲክ የፍሪሲዮን ቱቦ በተመሳሳይ አዲስ ቱቦ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-169
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F130"
+  text: { am: "የፍሪሲዮን ዘይት ቱቦ ከተቀየረ በኋላ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "የፈሰሰውን ዘይት መሙላትና አየሩን ማስወጣት" }, correct: true }
+    - { text: { am: "ፔዳሉን ሳይረግጡ ለአንድ ቀን መተው" } }
+    - { text: { am: "የጊርቦክስ ዘይት ሙሉ በሙሉ መቀየር" } }
+    - { text: { am: "የፍሪሲዮኑን ማስተካከያ ሙሉ በሙሉ ማላላት" } }
+  explanation: { am: "ቱቦ ሲቀየር ዘይት ስለሚፈስና አየር ወደ መስመሩ ስለሚገባ የፈሰሰው ዘይት ይሞላል፤ አየሩም ይወጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-170
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F131"
+  text: { am: "ከፍሪሲዮን መስመር አየር ለማስወጣት የመጀመሪያው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "በዘይት ቋቱ ውስጥ በቂ የፍሪሲዮን ዘይት መጨመር" }, correct: true }
+    - { text: { am: "የፍሪሲዮን ፔዳሉን እስከ መጨረሻው ረግጦ መያዝ" } }
+    - { text: { am: "ዘይቱ የነካውን ክፍል በውሃ ማጽዳት" } }
+    - { text: { am: "ሞተሩን አስነስቶ ማርሽ እያስገቡ መሞከር" } }
+  explanation: { am: "አየር ማስወጣቱ የሚጀምረው በዘይት ቋቱ ውስጥ በቂ የፍሪሲዮን ዘይት በመጨመር ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-171
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F132"
+  text: { am: "ከፍሪሲዮን መስመር አየር ሲወጣ ዘይት ከተጨመረ በኋላ ፔዳሉ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ሙሉ በሙሉ ደጋግሞ ይረገጣል፤ ይለቀቃልም" }, correct: true }
+    - { text: { am: "አንድ ጊዜ ብቻ በግማሽ ተረግጦ ይያዛል" } }
+    - { text: { am: "ሳይነካ ለአንድ ሰዓት ይቆያል" } }
+    - { text: { am: "ከቦታው ተፈትቶ ይወጣል" } }
+  explanation: { am: "ዘይት ከተጨመረ በኋላ የፍሪሲዮን ፔዳሉ ሙሉ በሙሉ ደጋግሞ ይረገጣል፤ ይለቀቃልም። (📖 3.5.13)" }
+
+- code: q-3.5.13-172
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F134"
+  text: { am: "ከፍሪሲዮን መስመር አየር የማስወጣቱ ሂደት መቼ ይቆማል?" }
+  options:
+    - { text: { am: "የፔዳሉ እንቅስቃሴ መጠንከር ሲጀምር" }, correct: true }
+    - { text: { am: "ፔዳሉ እስከ ወለሉ ሲወርድ" } }
+    - { text: { am: "የዘይት ቋቱ ሙሉ በሙሉ ባዶ ሲሆን" } }
+    - { text: { am: "የፔዳሉ እንቅስቃሴ ይበልጥ ሲላላ" } }
+  explanation: { am: "አየሩ ሲወጣ ቀደም ሲል ለስላሳና ነጻ የነበረው የፔዳሉ እንቅስቃሴ መጠንከር ይጀምራል፤ ያኔ ሂደቱ ይቆማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-173
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F135"
+  text: { am: "ከፍሪሲዮን መስመር አየር ከወጣ በኋላ የፍሪሲዮን ዘይቱ የነካው የተሽከርካሪ ክፍል በምን ይጸዳል?" }
+  options:
+    - { text: { am: "በውሃ" }, correct: true }
+    - { text: { am: "በነጭ ጋዝ" } }
+    - { text: { am: "በፍሬን ዘይት" } }
+    - { text: { am: "በሞተር ዘይት" } }
+  explanation: { am: "በመጨረሻ የጎደለው የፍሪሲዮን ዘይት ይሞላል፤ ዘይቱ የነካው የተሽከርካሪው ክፍልም በውሃ ይጸዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-174
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F136"
+  text: { am: "በዘይትና በንፋስ ቅንብር የሚሰራ ፍሪሲዮን የንፋስ መስመር ተቀዶ ቢያፈስና መጠገን ባይቻል ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በአዲስ መቀየር" }, correct: true }
+    - { text: { am: "ማጥበቅ ብቻ" } }
+    - { text: { am: "በፕላስተር መጠቅለል" } }
+    - { text: { am: "ማስበየድ" } }
+  explanation: { am: "የፍሳሹ ቦታ ይለያል፤ መስመሩ የላላ ከሆነ ይጠብቃል፤ የተቀደደና የማይጠገን ከሆነ ግን በአዲስ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-175
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F137"
+  text: { am: "በዘይትና በንፋስ ቅንብር የሚሰራ ፍሪሲዮን ፔዳል ተረግጦም ማርሽ የማይገባ ከሆነ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በውጫዊ ማስተካከያው ቦታ ከመጠን በላይ የሆነውን ነጻ እንቅስቃሴ ማጥበብ" }, correct: true }
+    - { text: { am: "በውጫዊ ማስተካከያው ቦታ ያለውን ነጻ እንቅስቃሴ ከበፊቱ ይበልጥ ማስፋት" } }
+    - { text: { am: "የጊርቦክስ ዘይቱን ሙሉ በሙሉ ማፍሰስ" } }
+    - { text: { am: "ማርሹን በኃይል ገፍቶ ማስገባት" } }
+  explanation: { am: "ማርሽ የማይገባው ከመጠን በላይ ነጻ እንቅስቃሴ ስላለ ነው፤ በፍሪሲዮኑ ውጫዊ ማስተካከያ ቦታ ይህ ነጻ እንቅስቃሴ ይጠባል። (📖 3.5.13)" }
+
+- code: q-3.5.13-176
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F138"
+  text: { am: "የማርሽ እጀታ መገጣጠሚያዎች በመበላት ሲሰፉ ወይም ግሪስ ሲያንሳቸው ምን ሊፈጠር ይችላል?" }
+  options:
+    - { text: { am: "የማርሽ ጥርስ ድምጽ" }, correct: true }
+    - { text: { am: "የሞተር መሞቅ" } }
+    - { text: { am: "የፍሬን ይዞ መቅረት" } }
+    - { text: { am: "የመሪ መክበድ" } }
+  explanation: { am: "የተበሉ ወይም የደረቁ የማርሽ እጀታ መገጣጠሚያዎች የማርሽ ጥርስ ድምጽ ሊፈጥሩ ይችላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-177
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F138"
+  text: { am: "ከማርሽ እጀታ የሚመጣ የጥርስ ድምጽን ለመቀነስ መጀመሪያ የሚደረገው የትኛው ነው?" }
+  options:
+    - { text: { am: "የላሉትን አጥብቆ የደረቁትን ማለስለስ" }, correct: true }
+    - { text: { am: "ጊርቦክሱን በክሪክ አውርዶ መፍታት" } }
+    - { text: { am: "ማርሽ ሳይቀይሩ መንዳት" } }
+    - { text: { am: "የፍሪሲዮን ካቦውን ማሳጠር" } }
+  explanation: { am: "መጀመሪያ የላሉት ቦታዎች ይጠብቃሉ፤ የደረቁት ይለሰልሳሉ፤ በዚህም እጀታው በነጻ ይንቀሳቀሳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-178
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F139"
+  text: { am: "የማርሽ እጀታው ተጠብቆና ተለስልሶም የጥርስ ድምጹ ካልቀነሰ ምክንያቱ ምን ሊሆን ይችላል?" }
+  options:
+    - { text: { am: "የጊርቦክስ ዘይት ማነስ ወይም መወፈርና መቆሸሽ" }, correct: true }
+    - { text: { am: "የሞተር ዘይቱ አዲስና ንጹህ መሆኑ" } }
+    - { text: { am: "በራዲያተሩ ውስጥ ያለው ውሃ ከመጠን በላይ መብዛቱ" } }
+    - { text: { am: "የጎማዎቹ የአየር ግፊት እኩልና በማንዋሉ መሰረት መሆኑ" } }
+  explanation: { am: "ችግሩ ካልተወገደ የጊርቦክስ ዘይት ማነስ ወይም መወፈርና መቆሸሽ ሊሆን ስለሚችል ዘይቱ ይስተካከላል ወይም ይቀየራል፤ ካልሆነ ለባለሙያ ይታያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-179
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F140"
+  text: { am: "የጊርቦክስ ተሸካሚ (ቤሪንግ) ወይም ቡሽንግ (ቢኮላ) ሲሰበር ወይም ሲበላ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "ማርሽ በአግባቡ አይገባም፤ አላስፈላጊ ንቅናቄም ይፈጠራል" }, correct: true }
+    - { text: { am: "ሞተሩ ከመጠን በላይ ይሞቃል፤ የራዲያተሩ ውሃም ፈልቶ ይገነፍላል" } }
+    - { text: { am: "የፍሬን ፔዳሉ እስከ ወለሉ ይወርዳል፤ ፍሬኑም በፍጹም አይዝም" } }
+    - { text: { am: "መሪው ከመጠን በላይ ይከብዳል፤ የፊት ጎማዎቹም እኩል አይበሉም" } }
+  explanation: { am: "የተሰበረ ወይም የተበላ የጊርቦክስ ቤሪንግ ወይም ቡሽንግ ማርሽ በአግባቡ እንዳይገባና ተሽከርካሪው ሲንቀሳቀስ አላስፈላጊ ንቅናቄ እንዲፈጠር ያደርጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-180
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F141"
+  text: { am: "የጊርቦክስ ጥገና ከመጀመሩ በፊት ተሽከርካሪው እንዴት ይቆማል?" }
+  options:
+    - { text: { am: "በተገቢው ቦታ ላይ በጥንቃቄ ታኮ ተደርጎ" }, correct: true }
+    - { text: { am: "ቁልቁለት ላይ ማርሽ ሳይገባና ታኮ ሳይደረግ" } }
+    - { text: { am: "ሞተሩ እየሰራ እንዳለ ተትቶ" } }
+    - { text: { am: "በአንድ ክሪክ ብቻ ተነስቶ" } }
+  explanation: { am: "የጊርቦክስ ጥገና የሚጀምረው ተሽከርካሪውን በተገቢው ቦታ ላይ በጥንቃቄ ታኮ አድርጎ በማቆም ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-181
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F141"
+  text: { am: "ጊርቦክስ ለጥገና ሲፈታ ትክክለኛ ቦታው ላይ እንዲቆይ በምን ይደገፋል?" }
+  options:
+    - { text: { am: "በክሪክ" }, correct: true }
+    - { text: { am: "በእጅ" } }
+    - { text: { am: "በገመድ ታስሮ" } }
+    - { text: { am: "በፍሪሲዮን ፔዳሉ" } }
+  explanation: { am: "ጊርቦክሱ ትክክለኛ ቦታው ላይ እስኪደርስ በክሪክ ይደገፋል፤ ከዚያ ክፍሎቹ አንድ በአንድ ይፈታሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-182
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F141 fact:3.5.13-F142"
+  text: { am: "በጊርቦክስ ጥገና ወቅት የተበሉ ወይም የተሰበሩ ክፍሎች ሲያጋጥሙ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ይሞላሉ ወይም ይበየዳሉ፤ ካልሆነ በተመሳሳይ ይቀየራሉ" }, correct: true }
+    - { text: { am: "ሳይጠገኑ በግሪስ ብቻ ተቀብተው እንዳሉ መልሰው ይገጠማሉ" } }
+    - { text: { am: "ተወግደው ጊርቦክሱ ያለ ቤሪንግና ቡሽንግ መልሶ ይገጠማል" } }
+    - { text: { am: "ሳይጠገኑ በፕላስተርና በሽቦ ተጠቅልለው መልሰው ይገጠማሉ" } }
+  explanation: { am: "የተበሉና የተሰበሩ ክፍሎች ይሞላሉ ወይም ይበየዳሉ፤ በዚህ መንገድ ሊጠገኑ የማይችሉ ከሆነ በተመሳሳይ እቃ ይቀየራሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-183
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F142"
+  text: { am: "የጊርቦክስ ጥገና ከተከናወነ በኋላ ክሪኩ እንዴት ይወርዳል?" }
+  options:
+    - { text: { am: "ክፍሎቹ በቅደም ተከተል ከተገጠሙ በኋላ ቀስ በቀስ" }, correct: true }
+    - { text: { am: "ክፍሎቹ ከመገጠማቸው በፊት በፍጥነት" } }
+    - { text: { am: "ጥገናው እንደተጀመረ ወዲያውኑ በፍጥነት" } }
+    - { text: { am: "ተሽከርካሪው እየተንቀሳቀሰ እያለ ቀስ በቀስ" } }
+  explanation: { am: "ጥገናው ሲያልቅ ክፍሎቹ በቅደም ተከተል ተመልሰው ይገጠማሉ፤ ክሪኩም ቀስ በቀስ ይወርዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-184
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F143"
+  text: { am: "የጊርቦክስ ዘይት ለመቀየር የሚዘጋጀው ዘይት በምን መሰረት ይመረጣል?" }
+  options:
+    - { text: { am: "በማንዋሉ መሰረት በቂና ደረጃውን የጠበቀ" }, correct: true }
+    - { text: { am: "ደረጃው ምንም ቢሆን በዋጋው ርካሽነት ብቻ" } }
+    - { text: { am: "ከሞተር ዘይት የተረፈ ማንኛውም ዓይነት ዘይት" } }
+    - { text: { am: "ደረጃው ሳይታይ በዘይቱ ቀለምና ጠረን ብቻ" } }
+  explanation: { am: "ለጊርቦክስ የሚዘጋጀው ዘይት በማንዋሉ መሰረት በቂና ደረጃውን የጠበቀ መሆን አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-185
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F144"
+  text: { am: "የጊርቦክስ ዘይት ሲቀየር የማፍሰሻ ብሎኑ መልሶ የሚጠበቀው መቼ ነው?" }
+  options:
+    - { text: { am: "ዘይቱ ሙሉ በሙሉ ተንጠፍጥፎ ካለቀ በኋላ" }, correct: true }
+    - { text: { am: "አዲሱ ዘይት ሙሉ በሙሉ ከተጨመረ በኋላ" } }
+    - { text: { am: "ዘይቱ ግማሽ ያህል ሲፈስ" } }
+    - { text: { am: "ዘይቱ መፍሰስ ከመጀመሩ በፊት" } }
+  explanation: { am: "አሮጌው ዘይት ሙሉ በሙሉ ተንጠፍጥፎ እስኪያልቅ ይጠበቃል፤ ከዚያ የማፍሰሻ ብሎኑ መልሶ ይጠብቃል። (📖 3.5.13)" }
+
+- code: q-3.5.13-186
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F145"
+  text: { am: "አዲሱ የጊርቦክስ ዘይት በየት በኩል ይጨመራል?" }
+  options:
+    - { text: { am: "በዘይት መጨመሪያ ክዳኑ በኩል" }, correct: true }
+    - { text: { am: "በማፍሰሻ ብሎኑ ቀዳዳ በኩል" } }
+    - { text: { am: "በሞተር ዘይት መጨመሪያ በኩል" } }
+    - { text: { am: "በፍሪሲዮን ዘይት ቋቱ በኩል" } }
+  explanation: { am: "የዘይት መጨመሪያ ክዳኑ ተፈትቶ አዲሱ ዘይት በእሱ በኩል በጥንቃቄና በንጽህና ይጨመራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-187
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F146"
+  text: { am: "የጊርቦክስ ዘይት ሲቀየር የተዘጋጀው የፊልትሮ ጋስኬት ወይም ጎሚኒ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ትክክለኛ ቦታው ላይ አርፎ ይገጠማል" }, correct: true }
+    - { text: { am: "ተጥሎ ጊርቦክሱ ያለ ጋስኬት ይዘጋል" } }
+    - { text: { am: "በዘይቱ ውስጥ ይጨመራል" } }
+    - { text: { am: "በማፍሰሻ ብሎኑ ፋንታ ይገባል" } }
+  explanation: { am: "የተዘጋጀው የፊልትሮ ጋስኬት ወይም ጎሚኒ ትክክለኛ ቦታው ላይ አርፎ ይገጠማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-188
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F147"
+  text: { am: "የጊርቦክስ ዘይት ሲቀየር ትክክለኛው የዘይት መጠን የሚወሰነው በምንድን ነው?" }
+  options:
+    - { text: { am: "ማንዋሉ በሚያዘው መሰረት" }, correct: true }
+    - { text: { am: "ጋኑ ሞልቶ እስኪፈስ በመሙላት" } }
+    - { text: { am: "በአሽከርካሪው ግምት" } }
+    - { text: { am: "በአሮጌው ዘይት ቀለም" } }
+  explanation: { am: "ማንዋሉ በሚያዘው መሰረት ትክክለኛው መጠን መሞላቱ ይረጋገጣል፤ ክዳኑም አጥብቆ ይታሰራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-189
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F148"
+  text: { am: "ተሽከርካሪው በሚጓዝበት ጊዜ ከፍተኛ መንቀጥቀጥና ድምጽ ቢፈጥር ከሚከተሉት ውስጥ ሊሆን የሚችለው ምክንያት የትኛው ነው?" }
+  options:
+    - { text: { am: "የፕሮፔለር ሻፍት ስፓይደር መበላት" }, correct: true }
+    - { text: { am: "የአየር ማጣሪያው በአቧራና በዘይት መደፈን" } }
+    - { text: { am: "የባትሪ ውሃ ከምልክቱ በታች መጉደል" } }
+    - { text: { am: "የዝናብ መጥረጊያ ላስቲክ መበላትና መሰንጠቅ" } }
+  explanation: { am: "የፕሮፔለር ሻፍት ጥርሶች ሲበሉ፣ ብሎኖቹ ሲላሉ፣ ስፓይደሩ ሲበላ ወይም ሲላላ ወይም ቤሪንጉ ሲረግፍ ተሽከርካሪው ሲጓዝ ከፍተኛ መንቀጥቀጥና ድምጽ ይፈጠራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-190
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F148"
+  text: { am: "የፕሮፔለር ሻፍት የውስጥ ቤሪንግ (ኩሽኔት) ሲረግፍ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "ከፍተኛ መንቀጥቀጥና ድምጽ ይፈጠራል" }, correct: true }
+    - { text: { am: "ሞተሩ በማስነሻ ቁልፍ ፈጽሞ አይነሳም" } }
+    - { text: { am: "የፍሬን ዘይት ከመስመሩና ከቋቱ ያፈሳል" } }
+    - { text: { am: "የፊትና የኋላ መብራቶቹ በአንድ ጊዜ ይጠፋሉ" } }
+  explanation: { am: "የረገፈ የውስጥ ቤሪንግ የፕሮፔለር ሻፍቱ እንዲንቀጠቀጥና ድምጽ እንዲፈጥር ያደርጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-191
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F149"
+  text: { am: "ለፕሮፔለር ሻፍት አሽከርካሪው ሊያደርገው የሚችለው ቀላል ጥገና የትኛው ነው?" }
+  options:
+    - { text: { am: "ብሎኖችን ማጥበቅና ግሪስ ማጠጣት" }, correct: true }
+    - { text: { am: "ሻፍቱን ቆርጦ ማሳጠርና ማስበየድ" } }
+    - { text: { am: "ሻፍቱን በፍሬን ዘይት አጥቦ መመለስ" } }
+    - { text: { am: "ስፓይደሩን አውጥቶ ያለ እሱ መንዳት" } }
+  explanation: { am: "በዙሪያው የላሉ ብሎኖች ጸድተው ይጠብቃሉ፤ የግሪስ ጡቶቹም ደረጃውን በጠበቀ ግሪስ ይጠጣሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-192
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F150"
+  text: { am: "በፕሮፔለር ሻፍት ቤሪንግና ጥርሶች መካከል ከፍተኛ ንቅናቄ ቢኖር ምን ይደረጋል?" }
+  options:
+    - { text: { am: "አውርዶ በባለሙያ ማስጠገንና በነበረበት አቅጣጫ መግጠም" }, correct: true }
+    - { text: { am: "አውርዶ በባለሙያ ማስጠገንና በተቃራኒ አቅጣጫ መግጠም" } }
+    - { text: { am: "ብሎኖቹን ብቻ አጥብቆ ጉዞ መቀጠል" } }
+    - { text: { am: "ተጨማሪ ግሪስ ብቻ አጠጥቶ መቀጠል" } }
+  explanation: { am: "ከፍተኛ ንቅናቄ ሲኖር ሻፍቱ ሙሉ በሙሉ ወርዶ በባለሙያ ይጠገናል፤ ከዚያ በነበረበት አቅጣጫ መልሶ ይገጠማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-193
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F151"
+  text: { am: "የዲፈረንሻል የዘይት ፍሳሽ ሊከሰት ከሚችልባቸው ምክንያቶች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የዲፈረንሻል ሃውሲንግ መሰንጠቅ" }, correct: true }
+    - { text: { am: "የራዲያተር ፊንሶች መጨፍለቅና መጣመም" } }
+    - { text: { am: "የፊውዝ መቃጠል" } }
+    - { text: { am: "የአየር ማጣሪያ መደፈን" } }
+  explanation: { am: "የዲፈረንሻል ዘይት ፍሳሽ በብሎኖች መላላት፣ በጋስኬት መቀደድ፣ በጎሚኒ መበላት ወይም በሃውሲንጉ መሰንጠቅ ሊከሰት ይችላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-194
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F152"
+  text: { am: "በዲፈረንሻል ዙሪያ የላሉ ብሎኖች ሲገኙ መልሰው ከመታሰራቸው በፊት ምን ይደረጋሉ?" }
+  options:
+    - { text: { am: "በቀላሉ እንዳይላሉ ቀለም ይቀባሉ" }, correct: true }
+    - { text: { am: "በግሪስ በደንብ ተቀብተው ይታሰራሉ" } }
+    - { text: { am: "በፍሬን ዘይት ታጥበው ደርቀው ይታሰራሉ" } }
+    - { text: { am: "በፕላስተር በደንብ ተጠቅልለው ይታሰራሉ" } }
+  explanation: { am: "የላሉት ብሎኖች ይጸዳሉ፤ በቀላሉ እንዳይላሉ የሚያደርግ ቀለም ተቀብተው መልሰው ይታሰራሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-195
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F152"
+  text: { am: "የዲፈረንሻል ፍሳሽ ብልሽቱ ከአሽከርካሪው አቅም በላይ ከሆነ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ለባለሙያ አሳይቶ ትክክለኛ ጥገና እንዲያገኝ መከታተል" }, correct: true }
+    - { text: { am: "የፈሰሰውን ዘይት በየቀኑ እየሞሉ መንዳቱን እንደነበረ መቀጠል" } }
+    - { text: { am: "የተሰነጠቀውን ሃውሲንግ በፕላስተርና በሽቦ አጥብቆ መጠቅለል" } }
+    - { text: { am: "የላሉትን ብሎኖች በሙሉ አውጥቶ መንዳት" } }
+  explanation: { am: "ብልሽቱ ከአሽከርካሪው አቅም በላይ ከሆነ ለባለሙያ ታይቶ ትክክለኛ ጥገና እንዲያገኝ መከታተል ያስፈልጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-196
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F153"
+  text: { am: "በአክስሉ ዙሪያ ያሉ ብሎኖች በመላላታቸው ወይም በመሰበራቸው ዘይት ወይም ግሪስ ሲያፈስ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "የላላውን ማጥበቅና የተሰበረውን ቀይሮ መግጠም" }, correct: true }
+    - { text: { am: "አክስሉን በውሃ አጥቦ እንዳለ መተው" } }
+    - { text: { am: "ተጨማሪ ግሪስ በየቀኑ እየጨመሩ መንዳት" } }
+    - { text: { am: "ብሎኖቹን በፕላስተር ጠቅልሎ መተው" } }
+  explanation: { am: "የላሉ ብሎኖች ይጠብቃሉ፤ የተሰበሩት ተቀይረው ይገጠማሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-197
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F153"
+  text: { am: "በአክስል ላይ ጥገና ሲደረግ የተሽከርካሪው አሰራርና የአሽከርካሪው አቅምና ችሎታ ግምት ውስጥ መግባት አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የአክስል ብሎኖች የሚጠብቁት ወይም የሚቀየሩት የተሽከርካሪውን አሰራርና የአሽከርካሪውን አቅም ግምት ውስጥ በማስገባት ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-198
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F155"
+  text: { am: "የጎማ ንፋስ ሲያንስ ወይም ሲበዛ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "ጎማዎቹ እኩል አይበሉም" }, correct: true }
+    - { text: { am: "ጎማዎቹ ይበልጥ ረዥም ጊዜ ያገለግላሉ" } }
+    - { text: { am: "የሞተሩ ጉልበት ይጨምራል" } }
+    - { text: { am: "ፍሬኑ ይዞ ይቀራል" } }
+  explanation: { am: "የጎማ ንፋስ ከሚገባው ሲያንስም ሲበዛም ጎማዎቹ እኩል አይበሉም፤ ስለዚህ ሁሉም ጎማዎች እኩል የአየር ግፊት እንዲኖራቸው ይስተካከላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-199
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F155"
+  text: { am: "ሁሉም ጎማዎች እኩል የአየር ግፊት እንዲኖራቸው ለማስተካከል የሚጠቀሙበት መሳሪያ የትኛው ነው?" }
+  options:
+    - { text: { am: "የግፊት መለኪያ መሳሪያ" }, correct: true }
+    - { text: { am: "የፍሬን ስፔሲሚትር" } }
+    - { text: { am: "የብሎን ቶርክ ሬንች" } }
+    - { text: { am: "የሞተር ዘይት ዲፕስቲክ" } }
+  explanation: { am: "የጎማዎች የአየር ግፊት የሚለካውና የሚስተካከለው በግፊት መለኪያ መሳሪያ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-200
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F156"
+  text: { am: "የጎማ ብሎኖች ሲታሰሩ እንዴት ይጠበቃሉ?" }
+  options:
+    - { text: { am: "በግራና በቀኝ እያፈራረቁ ቀስ በቀስ በማንዋሉ መሰረት" }, correct: true }
+    - { text: { am: "አንዱን ሙሉ በሙሉ አጥብቆ ወደ ጎኑ ባለው እየዞሩ" } }
+    - { text: { am: "ሁሉንም በአንድ ጊዜ በተቻለ መጠን በኃይል" } }
+    - { text: { am: "አንዱን ብቻ አጥብቆ ሌሎቹን ላላ አድርጎ" } }
+  explanation: { am: "የጎማ ብሎኖች በግራና በቀኝ እያፈራረቁ ቀስ በቀስ በማንዋሉ መሰረት ይጠብቃሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-201
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F157"
+  text: { am: "የሚያዳልጡ ወይም የተሰበሩ የጎማ ብሎኖች ሲገኙ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ጎማውን በክሪክ አንስቶ ፈትቶ መቀየር" }, correct: true }
+    - { text: { am: "ሌሎቹን ብሎኖች ይበልጥ አጥብቆ ማለፍ" } }
+    - { text: { am: "በብየዳ ማያያዝ" } }
+    - { text: { am: "በፕላስተር መጠቅለል" } }
+  explanation: { am: "የሚያዳልጡ ወይም የተሰበሩ የጎማ ብሎኖች ጎማው በክሪክ ተነስቶ ተፈትተው ይቀየራሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-202
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F158"
+  text: { am: "በአንድ እግር ላይ ጎን ለጎን በሚገጠሙ ጥንድ ጎማዎች መካከል ድንጋይ ቢገባ በምን ይወጣል?" }
+  options:
+    - { text: { am: "በሌባ ጎማ" }, correct: true }
+    - { text: { am: "በስፔሲሚትር" } }
+    - { text: { am: "በዲፕስቲክ" } }
+    - { text: { am: "በቶርክ ሬንች" } }
+  explanation: { am: "በጥንድ ጎማዎች መካከል የገባ ድንጋይ ወይም ባዕድ ነገር በሌባ ጎማ ይወጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-203
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F159 fact:3.5.13-F215"
+  text: { am: "ጎማዎችን ቦታቸውን እያቀያየሩ መግጠም ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "የአገልግሎት ዘመናቸውን ያራዝማል" }, correct: true }
+    - { text: { am: "የአየር ግፊታቸውን በእኩል ይጨምራል" } }
+    - { text: { am: "የፍሬን ሸራውን ቶሎ ከመበላት ያድናል" } }
+    - { text: { am: "የሞተሩን ጉልበትና ፍጥነት ይጨምራል" } }
+  explanation: { am: "ጎማዎች በተለያዩ ምክንያቶች እኩል ስለማይበሉ ቦታቸውን እያቀያየሩ መግጠም ያልተመጣጠነ አበላልን ያስቀራል፤ የአገልግሎት ዘመናቸውንም ያራዝማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-204
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F160"
+  text: { am: "የፊት ጎማዎች እኩል የማይበሉት የመሪ መገጣጠሚያ ክፍሎች በመበላታቸው ወይም በመጣመማቸው ከሆነ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "የላላውን ማጥበቅና የተጣመመውን ማቃናት" }, correct: true }
+    - { text: { am: "ጎማዎቹን ብቻ ደጋግሞ ማቀያየር" } }
+    - { text: { am: "የጎማዎቹን ንፋስ ከመጠን በላይ መጨመር" } }
+    - { text: { am: "የፊት ጎማዎቹን ወደ ኋላ ብቻ ማዛወር" } }
+  explanation: { am: "የመሪ መገጣጠሚያ ችግር በማቀያየር አይስተካከልም፤ የላላው ይጠብቃል፤ የተጣመመው ይቃናል፤ ከአቅም በላይ ከሆነ ለባለሙያ ይነገራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-205
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F161"
+  text: { am: "ለጎማ አነስተኛ ጥገና ከሚያስፈልጉት መሳሪያዎች ውስጥ የሚገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "የንፋስ ኮምፕሬሰር" }, correct: true }
+    - { text: { am: "ቴርሞስታት" } }
+    - { text: { am: "ስፔሲሚትር" } }
+    - { text: { am: "የጭስ ማውጫ ጋስኬት" } }
+  explanation: { am: "ለጎማ ጥገና ክሪክ፣ የክሪክ ማንሻ፣ ጎማ፣ የጎማ መፍቻ፣ ከለመንዳሪ፣ የንፋስ ኮምፕሬሰር፣ መፍቻዎች፣ ካቻቢቴ፣ ውሃና ንጹህ ጨርቅ ያስፈልጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-206
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F162"
+  text: { am: "የጎማ ንፋስ ከሚገባው በታች ሲሆን መሪው ወደ የትኛው ጎን ይጎተታል?" }
+  options:
+    - { text: { am: "ንፋስ ወዳነሰበት ጎን" }, correct: true }
+    - { text: { am: "ንፋስ ወደበዛበት ጎን" } }
+    - { text: { am: "ወደ መንገዱ መሀል" } }
+    - { text: { am: "ሁልጊዜ ወደ ግራ" } }
+  explanation: { am: "የጎማ ንፋስ ሲያንስ መሪው ንፋስ ወዳነሰበት ጎን ይጎተታል፤ ይህም ተሽከርካሪውን ለአደጋ ያጋልጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-207
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F162"
+  text: { am: "ከሚገባው በታች የሆነ የጎማ ንፋስ ከሚያስከትላቸው ችግሮች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የጎማው ጥርስ ቶሎ ያልቃል" }, correct: true }
+    - { text: { am: "የሞተሩ ሙቀት ይቀንሳል" } }
+    - { text: { am: "የፍሬን ዘይት ይጨምራል" } }
+    - { text: { am: "ጎማው ረዥም ጊዜ ያገለግላል" } }
+  explanation: { am: "ንፋሱ ያነሰ ጎማ ጥርሱ ቶሎ ያልቃል፤ መሪውም ወደዚያ ጎን ይጎተታል። (📖 3.5.13)" }
+
+- code: q-3.5.13-208
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F162"
+  text: { am: "አንድ አሽከርካሪ በሚያሽከረክርበት ጊዜ መሪው ወደ አንድ ጎን እንደሚጎተት ቢሰማው ከሚከተሉት ውስጥ ሊሆን የሚችለው ምክንያት የትኛው ነው?" }
+  options:
+    - { text: { am: "የዚያ ጎን ጎማ ንፋስ ማነሱ" }, correct: true }
+    - { text: { am: "የአየር ማጣሪያው በአቧራ መደፈኑ" } }
+    - { text: { am: "የሞተሩ ዘይት በአገልግሎት መቆሸሹ" } }
+    - { text: { am: "የባትሪ ተርሚናሎቹ ላልተው መገኘታቸው" } }
+  explanation: { am: "የጎማ ንፋስ ሲያንስ መሪው ንፋስ ወዳነሰበት ጎን ይጎተታል፤ ስለዚህ ጎማው በማንዋሉ መሰረት መሞላት አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-209
+  type: TRUE_FALSE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F162"
+  text: { am: "የጎማ ንፋስ ከሚገባው በታች ሲሆን መሪው ንፋስ ወዳነሰበት ጎን ይጎተታል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ንፋሱ ያነሰ ጎማ መሪውን ወደ ራሱ ጎን ስለሚጎትት ተሽከርካሪውን ለአደጋ ያጋልጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-210
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F163"
+  text: { am: "ንፋሱ ከሚገባው በታች የሆነ ጎማ እስከ ምን ያህል ግፊት መሞላት አለበት?" }
+  options:
+    - { text: { am: "በማንዋሉ የተቀመጠው ትክክለኛ ግፊት እስኪደርስ" }, correct: true }
+    - { text: { am: "ከማንዋሉ እጥፍ የሆነ ግፊት በጌጁ ላይ እስኪደርስ" } }
+    - { text: { am: "ጎማው በእጅ ሲነካ እስኪጠነክር ድረስ በግምት ብቻ" } }
+    - { text: { am: "ከሌሎቹ ጎማዎች ያነሰ ግፊት እስኪደርስ" } }
+  explanation: { am: "ጎማው ወደ ጎማ ሰራተኛ ተወስዶ በማንዋሉ መሰረት ትክክለኛው ግፊት እስኪደርስ ይሞላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-211
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F164"
+  text: { am: "በአየር የሚሰራ ፍሬን ያለው ተሽከርካሪ ጎማውን በምን መሙላት ይችላል?" }
+  options:
+    - { text: { am: "በአየር መስመር ማስረዘሚያ ቱቦና በግፊት መለኪያ በመታገዝ" }, correct: true }
+    - { text: { am: "በፍሬን ዘይት መስመሩና በስፔሲሚትር በመታገዝ" } }
+    - { text: { am: "በራዲያተሩ ውሃ ፓምፕና በዲፕስቲክ በመታገዝ" } }
+    - { text: { am: "በናፍጣው የእጅ ፓምፕና በብሎን ቶርክ ሬንች በመታገዝ" } }
+  explanation: { am: "በአየር የሚሰራ ፍሬን ያለው ተሽከርካሪ የአየር መስመር ማስረዘሚያ ቱቦ በመጠቀምና በግፊት መለኪያ በመታገዝ ጎማውን በቂ አየር መሙላት ይችላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-212
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F165"
+  text: { am: "ንፋስ ከተሞላ በኋላም አየር የሚያስወጣ ጎማ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በሌላ ጎማ መቀየርና የተነፈሰውን ማስጠገን" }, correct: true }
+    - { text: { am: "በየቀኑ እየሞሉ መንዳት መቀጠል" } }
+    - { text: { am: "የጎማ ብሎኖቹን አጥብቆ ማለፍ" } }
+    - { text: { am: "ከሌላው ጎን ካለው ጎማ ጋር ማቀያየር" } }
+  explanation: { am: "ከተሞላ በኋላም አየር የሚያስወጣ ጎማ ተቀዶ ሊሆን ስለሚችል በሌላ ጎማ ይቀየራል፤ የተነፈሰውም ይጠገናል። (📖 3.5.13)" }
+
+- code: q-3.5.13-213
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F166"
+  text: { am: "የጎማ ማሰሪያ ብሎኖች (ኮሎኔቶች) የጎደሉ ወይም የላሉ ከሆኑ ተጠብቀው ወይም ተቀይረው በምን ሁኔታ መጥበቅ አለባቸው?" }
+  options:
+    - { text: { am: "ሁሉም በትክክለኛው ቶርክ እኩል" }, correct: true }
+    - { text: { am: "አንዳንዶቹ ብቻ በጣም አጥብቀው" } }
+    - { text: { am: "ሁሉም ከቶርኩ በላይ በተቻለ መጠን" } }
+    - { text: { am: "ሁሉም ትንሽ ላላ ብለው" } }
+  explanation: { am: "የጎደሉ፣ የላሉ ወይም የተበላሹ ኮሎኔቶች ይጠብቃሉ ወይም ይቀየራሉ፤ ሁሉም በትክክለኛው ቶርክ እኩል መጥበቅ አለባቸው። (📖 3.5.13)" }
+
+- code: q-3.5.13-214
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F167"
+  text: { am: "የፍሬን ሰርቪስ ማድረግ የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የፍሬን ሸራ እያለቀ ሲሄድ የፍሬን ብቃት ስለሚቀንስ" }, correct: true }
+    - { text: { am: "የፍሬን ዘይት ቀለሙ በጊዜ ብዛት ስለሚቀየርና ስለሚጠቁር" } }
+    - { text: { am: "ጎማዎች በተለያዩ ምክንያቶች እኩል ስለማይበሉና ስለሚያልቁ" } }
+    - { text: { am: "ሞተሩ ከመጠን በላይ ቶሎ ስለሚሞቅ" } }
+  explanation: { am: "የፍሬን ሸራ እያለቀ ሲሄድ የፍሬን ብቃት ስለሚቀንስ የፍሬን ክፍሉ በቅደም ተከተል ሰርቪስ ይደረጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-215
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F168"
+  text: { am: "በፍሬን ሰርቪስ ወቅት ሁሉም የጎማ ብሎኖች በትንሹ የሚላሉት መቼ ነው?" }
+  options:
+    - { text: { am: "ጎማው በክሪክ ከመነሳቱ በፊት" }, correct: true }
+    - { text: { am: "ጎማው ከመሬት ሙሉ በሙሉ ከተነሳ በኋላ" } }
+    - { text: { am: "ታምቡሩ ከወጣ በኋላ" } }
+    - { text: { am: "ተሽከርካሪው በስታንድ ላይ ከቆመ በኋላ" } }
+  explanation: { am: "ተሽከርካሪው ትክክለኛ ቦታ ላይ ከቆመ በኋላ ሁሉም የጎማ ብሎኖች በትንሹ ይላላሉ፤ ከዚያ ጎማው በክሪክ ተነስቶ ይፈታል። (📖 3.5.13)" }
+
+- code: q-3.5.13-216
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F169"
+  text: { am: "በፍሬን ሰርቪስ ወቅት ጎማው ከተፈታ በኋላ የተሽከርካሪው እግሮች በምን ላይ እንዲቆሙ ይደረጋል?" }
+  options:
+    - { text: { am: "በስታንድ ላይ" }, correct: true }
+    - { text: { am: "በክሪኩ ላይ ብቻ" } }
+    - { text: { am: "በድንጋይ ላይ" } }
+    - { text: { am: "በተፈታው ጎማ ላይ" } }
+  explanation: { am: "ጎማው በክሪክ ተነስቶ ከተፈታ በኋላ የተሽከርካሪው እግሮች በስታንድ ላይ እንዲቆሙ ይደረጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-217
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F170"
+  text: { am: "በፍሬን ሰርቪስ ወቅት ታምቡሩን ከማውጣት በፊት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "የእጅ ፍሬኑን ለቆ ሬጅስትሮውን ዜሮ ማድረግ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬኑን አጥብቆ ይዞ መቆየት" } }
+    - { text: { am: "የፍሬን ፔዳሉን እስከ መጨረሻው ረግጦ መያዝ" } }
+    - { text: { am: "የፍሬን ሬጅስትሮውን እስከ መጨረሻው ማጥበቅ" } }
+  explanation: { am: "ታምቡሩ በቀላሉ እንዲወጣ የእጅ ፍሬኑ መለቀቁ ይረጋገጣል፤ የፍሬን ሬጅስትሮውም ዜሮ ይደረጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-218
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F171"
+  text: { am: "በፍሬን ሰርቪስ ወቅት የፍሬን ጫማ ከመውጣቱ በፊት የትኛው ክፍል ይለቀቃል?" }
+  options:
+    - { text: { am: "የፍሬን መላሽ ስፕሪንጉ" }, correct: true }
+    - { text: { am: "የፍሬን ዘይት ቋቱ ክዳን" } }
+    - { text: { am: "የሾክ አብዞርበሩ ብሎን" } }
+    - { text: { am: "የመሪ ዘይት ፓምፕ ቺንጋ" } }
+  explanation: { am: "ታምቡሩ ከወጣ በኋላ የፍሬን መላሽ ስፕሪንጉ ይለቀቃል፤ ከዚያ የፍሬን ጫማው ይወጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-219
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F172"
+  text: { am: "በፍሬን ሰርቪስ ወቅት የፍሬን ክፍሎች በምን ይታጠባሉ?" }
+  options:
+    - { text: { am: "በነጭ ጋዝ ወይም በውሃና በዱቄት ሳሙና" }, correct: true }
+    - { text: { am: "በአዲስ የሞተር ዘይት ወይም በጊርቦክስ ዘይት" } }
+    - { text: { am: "በግሪስ ወይም በፍሬን ዘይት" } }
+    - { text: { am: "በናፍጣ ወይም በአገልግሎት ላይ በዋለ የሞተር ዘይት" } }
+  explanation: { am: "የፍሬን ክፍሎች በነጭ ጋዝ ወይም በውሃና በዱቄት ሳሙና ይታጠባሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-220
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F173"
+  text: { am: "በፍሬን ሰርቪስ ወቅት የወጣው የፍሬን ጫማ መልሶ የሚገጠመው መቼ ነው?" }
+  options:
+    - { text: { am: "ተጠግኖ ከመጣ በኋላ" }, correct: true }
+    - { text: { am: "ሳይታጠብ ወዲያውኑ" } }
+    - { text: { am: "ጎማው ከተገጠመ በኋላ" } }
+    - { text: { am: "ተሽከርካሪው ከተሞከረ በኋላ" } }
+  explanation: { am: "የፍሬን ጫማው ተጠግኖ ከመጣ በኋላ በጥንቃቄ መልሶ ይገጠማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-221
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F174"
+  text: { am: "የፍሬን ጫማ ተጠግኖ ከተገጠመ በኋላ ድራሙ (ታምቡሩ) በቀላሉ የማይገባ ከሆነ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ሬጅስትሮውን መልሶ አላልቶ እንደገና ማስገባት" }, correct: true }
+    - { text: { am: "ታምቡሩን በመዶሻ እየመቱ በኃይል ማስገባት" } }
+    - { text: { am: "የፍሬን ሸራውን ፈቅፍቆ ማሳሳት" } }
+    - { text: { am: "ታምቡሩን ሳይገጥሙ ጎማውን መግጠም" } }
+  explanation: { am: "ድራሙ በቀላሉ ካልገባ የፍሬን ሬጅስትሮ ማስተካከያው መልሶ ይላላል፤ ከዚያ ድራሙ እንደገና ይገባል። (📖 3.5.13)" }
+
+- code: q-3.5.13-222
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F175"
+  text: { am: "በፍሬን ሰርቪስ ወቅት ሁሉም የፍሬን ሸራዎች የሚስተካከሉት እንዴት ነው?" }
+  options:
+    - { text: { am: "ማንዋሉ በሚያዘው መሰረት ስፔሲሚትር በመጠቀም" }, correct: true }
+    - { text: { am: "በአሽከርካሪው ግምት ብቻ በመዶሻ እየመቱ በማስተካከል" } }
+    - { text: { am: "የጎማዎችን የአየር ግፊት መለኪያ መሳሪያ በመጠቀም" } }
+    - { text: { am: "ዲፕስቲክ በመጠቀም" } }
+  explanation: { am: "ሁሉም የፍሬን ሸራዎች ማንዋሉ በሚያዘው መሰረት ስፔሲሚትር በመጠቀም ይስተካከላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-223
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F168 fact:3.5.13-F169 fact:3.5.13-F170 fact:3.5.13-F176"
+  text: { am: "በፍሬን ሰርቪስ ሂደት ውስጥ ከሚከተሉት ተግባራት መካከል ቀድሞ የሚከናወነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሁሉንም የጎማ ብሎኖች በትንሹ ማላላት" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን እግሮች በስታንድ ላይ ማቆም" } }
+    - { text: { am: "የፍሬን ሬጅስትሮውን ዜሮ አድርጎ ታምቡሩን ማውጣት" } }
+    - { text: { am: "እግሮቹን በክሪክ እያነሱ ጎማዎቹን መግጠም" } }
+  explanation: { am: "የጎማ ብሎኖች የሚላሉት ጎማው ከመነሳቱ በፊት ነው፤ ከዚያ እግሮቹ በስታንድ ላይ ይቆማሉ፤ ታምቡሩ ይወጣል፤ ጎማዎቹ የሚገጠሙት በመጨረሻ ላይ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-224
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F171 fact:3.5.13-F172 fact:3.5.13-F175 fact:3.5.13-F177"
+  text: { am: "በፍሬን ሰርቪስ ሂደት ውስጥ ከሚከተሉት ተግባራት መካከል በመጨረሻ የሚከናወነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከትራፊክ ነጻ በሆነ ቦታ የፍሬኑን ብቃት መፈተሽ" }, correct: true }
+    - { text: { am: "የፍሬን መላሽ ስፕሪንጉን አስለቅቆ ጫማውን ማውጣት" } }
+    - { text: { am: "ክፍሎቹን በነጭ ጋዝ ወይም በውሃና በዱቄት ሳሙና ማጠብ" } }
+    - { text: { am: "ሁሉንም የፍሬን ሸራዎች በስፔሲሚትር ማስተካከል" } }
+  explanation: { am: "የፍሬን ብቃት የሚፈተሸው ጫማው ወጥቶ፣ ታጥቦ፣ ተገጥሞ፣ ሸራዎቹ ተስተካክለውና ጎማዎቹ ከተገጠሙ በኋላ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-225
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F177"
+  text: { am: "የፍሬን ሰርቪስ ከተጠናቀቀ በኋላ የፍሬኑ ብቃት የሚፈተሸው የት ነው?" }
+  options:
+    - { text: { am: "ከትራፊክ እንቅስቃሴ ነጻ በሆነ ቦታ" }, correct: true }
+    - { text: { am: "ብዙ ትራፊክ ባለበት መስቀለኛ መንገድ" } }
+    - { text: { am: "በቁልቁለት መንገድ በከፍተኛ ፍጥነት" } }
+    - { text: { am: "እግረኞች በሚበዙበት መንገድ" } }
+  explanation: { am: "የፍሬኑ ብቃት የሚፈተሸው ከትራፊክ እንቅስቃሴ ነጻ በሆነ ቦታ ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-226
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F178"
+  text: { am: "ከፍሬን ሰርቪስ በኋላ በሚደረገው ፍተሻ የፍሬኑ ድራም ከመጠን በላይ ቢሞቅ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ክፍተቱን በማንዋሉ መሰረት እንደገና ማስተካከል" }, correct: true }
+    - { text: { am: "ድራሙን በቀዝቃዛ ውሃ አፍስሶ ማቀዝቀዝ" } }
+    - { text: { am: "ፍተሻውን አቋርጦ ጉዞውን መቀጠል" } }
+    - { text: { am: "ተጨማሪ የፍሬን ዘይት እስከ ጫፉ መጨመር" } }
+  explanation: { am: "በፍተሻው ወቅት የፍሬኑ ብቃት አነስተኛ ከሆነ ወይም ድራሙ ከመጠን በላይ ከሞቀ ክፍተቱ በማንዋሉ መሰረት እንደገና ይስተካከላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-227
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F179"
+  text: { am: "የቬንቲሌተር ቺንጋ ሲቀየር አዲሱ ቺንጋ መዘጋጀት ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "አሮጌውን ቺንጋ ከማላቀቅ በፊት" }, correct: true }
+    - { text: { am: "አሮጌው ቺንጋ ከሞተሩ ከወጣ በኋላ" } }
+    - { text: { am: "ሞተሩ ተነስቶ ከሞቀ በኋላ" } }
+    - { text: { am: "መወጠሪያው ተመልሶ ከተወጠረ በኋላ" } }
+  explanation: { am: "የተበላው ቺንጋ ከሞተሩ ከመላቀቁ በፊት ተመሳሳይ አዲስ ቺንጋ ይዘጋጃል። (📖 3.5.13)" }
+
+- code: q-3.5.13-228
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F180"
+  text: { am: "የቬንቲሌተር ቺንጋ ከመቀየሩ በፊት ሞተሩ በምን ሁኔታ ላይ መሆን አለበት?" }
+  options:
+    - { text: { am: "ጠፍቶ በደንብ የቀዘቀዘ" }, correct: true }
+    - { text: { am: "በሚኒሞ እየሰራ ያለ" } }
+    - { text: { am: "በከፍተኛ ሙቀት ላይ ያለ" } }
+    - { text: { am: "ገና የተነሳ" } }
+  explanation: { am: "ቺንጋውን ለመቀየር ሞተሩ ይጠፋል፤ በደንብ እንዲቀዘቅዝም ይደረጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-229
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F181"
+  text: { am: "የተበላሸውን የቬንቲሌተር ቺንጋ ለማውጣት ኮፈኑ ከተከፈተ በኋላ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "የመወጠሪያ ብሎኑን አላልቶ መወጠሪያውን ማርገብ" }, correct: true }
+    - { text: { am: "ቺንጋውን በቢላ ቆርጦ ከሞተሩ ፑሊ ላይ በኃይል ማውጣት" } }
+    - { text: { am: "ሞተሩን አስነስቶ ቺንጋውን ማውለቅ" } }
+    - { text: { am: "የውሃ ፓምፑን ከሞተሩ ላይ ሙሉ በሙሉ ፈትቶ ማውጣት" } }
+  explanation: { am: "የቺንጋ መወጠሪያ ብሎኑ ይላላል፤ መወጠሪያው ይረግባል፤ ከዚያ የላላው ቺንጋ ቀስ ብሎ ይወጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-230
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F182"
+  text: { am: "አዲስ የቬንቲሌተር ቺንጋ ከመገጠሙ በፊት ምን ይረጋገጣል?" }
+  options:
+    - { text: { am: "ለዚሁ ሞተር የተዘጋጀና ትክክለኛ መሆኑ" }, correct: true }
+    - { text: { am: "ከአሮጌው ቺንጋ የበለጠ ረዥምና ሰፊ መሆኑ" } }
+    - { text: { am: "ቀለሙ ከአሮጌው ቺንጋ ቀለም ጋር መመሳሰሉ" } }
+    - { text: { am: "እንዳይንሸራተት በሞተር ዘይት የተቀባ መሆኑ" } }
+  explanation: { am: "የሚገጠመው ቺንጋ ለዚሁ ሞተር የተዘጋጀና ትክክለኛ መሆኑ መረጋገጥ አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-231
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F183"
+  text: { am: "አዲሱ የቬንቲሌተር ቺንጋ በፑሊው ላይ ከገባ በኋላ ምን ይረጋገጣል?" }
+  options:
+    - { text: { am: "በትክክል መቀመጡ" }, correct: true }
+    - { text: { am: "በዘይት መቀባቱ" } }
+    - { text: { am: "ላላ ብሎ መቆየቱ" } }
+    - { text: { am: "ከፑሊው በከፊል መውጣቱ" } }
+  explanation: { am: "አዲሱ ቺንጋ ቀስ ብሎ ፑሊው ላይ ይገባል፤ በትክክል መቀመጡም ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-232
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F184"
+  text: { am: "የቬንቲሌተር ቺንጋ ውጥረት ትክክል መሆኑ እንዴት ይረጋገጣል?" }
+  options:
+    - { text: { am: "በእጅ ጫን ጫን በማድረግ ወይም በመሳሪያ" }, correct: true }
+    - { text: { am: "ሞተሩን አስነስቶ በከፍተኛ ፍጥነት በማሰራት ብቻ" } }
+    - { text: { am: "ቺንጋውን ሳይነኩ ከርቀት በዓይን በማየት ብቻ" } }
+    - { text: { am: "የራዲያተሩን ውሃ በመለካት" } }
+  explanation: { am: "ቺንጋው በሚፈለገው መጠን ከተወጠረ በኋላ ውጥረቱ በእጅ ጫን ጫን በማድረግ ወይም በመሳሪያ ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-233
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F185"
+  text: { am: "የቬንቲሌተር ቺንጋ ተቀይሮ ከተወጠረ በኋላ የመጨረሻው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ሞተሩን አስነስቶ የቺንጋውን ድምጽ ማዳመጥ" }, correct: true }
+    - { text: { am: "የቺንጋ መወጠሪያ ብሎኑን ማላላት" } }
+    - { text: { am: "አዲስ ቺንጋ ማዘጋጀት" } }
+    - { text: { am: "ሞተሩን አጥፍቶ በደንብ እንዲቀዘቅዝ ማድረግ" } }
+  explanation: { am: "በመጨረሻ ሞተሩ ተነስቶ የቺንጋው ድምጽ ይደመጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-234
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F186"
+  text: { am: "ብሎኖችን የማጠባበቅ ሂደት የሚጀምረው በምንድን ነው?" }
+  options:
+    - { text: { am: "የላሉትን ብሎኖች በደንብ በመለየት" }, correct: true }
+    - { text: { am: "ሁሉንም ብሎኖች በኃይል በማጥበቅ" } }
+    - { text: { am: "ብሎኖቹን በሙሉ በአዲስ በመቀየር" } }
+    - { text: { am: "ብሎኖቹን በግሪስ በመቀባት" } }
+  explanation: { am: "መጀመሪያ የላሉት ብሎኖች በደንብ ይለያሉ፤ ከዚያ ለብሎኖቹ ተስማሚ መፍቻ ይመረጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-235
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F187"
+  text: { am: "ብሎኖች በትክክለኛው መጠን መጥበቃቸውን ለማረጋገጥ የሚጠቀሙበት መሳሪያ የትኛው ነው?" }
+  options:
+    - { text: { am: "ቶርክ ሬንች" }, correct: true }
+    - { text: { am: "ስፔሲሚትር" } }
+    - { text: { am: "የግፊት መለኪያ መሳሪያ" } }
+    - { text: { am: "ዲፕስቲክ" } }
+  explanation: { am: "ብሎኖች ቀስ ብለው ይጠብቃሉ፤ በትክክለኛው መጠን መጥበቃቸው በቶርክ ሬንች ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-236
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F188"
+  text: { am: "ጥርሱ የተበላ ወይም የላሸቀ ብሎን ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ተመሳሳይ ጥርስ ባለው ብሎን ይቀየራል" }, correct: true }
+    - { text: { am: "በኃይል ደጋግሞ ይጠብቃል" } }
+    - { text: { am: "በፕላስተር ተጠቅልሎ ይታሰራል" } }
+    - { text: { am: "በብየዳ ከቦታው ጋር በቋሚነት ይያያዛል" } }
+  explanation: { am: "የላሸቀ ወይም ጥርሱ የተበላ ብሎን ተመሳሳይ ጥርስ ባለው ሌላ ብሎን ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-237
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F189"
+  text: { am: "የብሎን ጥርስ ማውጣት ወይም መጥረግ ሲያስፈልግ የሚጠቀሙበት ምንድን ነው?" }
+  options:
+    - { text: { am: "የብሎን ጥርስ ማውጫ መሳሪያ" }, correct: true }
+    - { text: { am: "መዶሻና የብረት ዘንግ" } }
+    - { text: { am: "የብርጭቆ ወረቀትና ንጹህ ውሃ" } }
+    - { text: { am: "ፒንሳና ካቻቢቴ" } }
+  explanation: { am: "ጥርስ ማውጣት ሲያስፈልግ በተመሳሳይ የብሎን ጥርስ ማውጫ መሳሪያ ጥርሱ ይወጣል ወይም ይጠረጋል፤ ከዚያ ብሎኑ በሚፈለገው መጠን ይጠብቃል። (📖 3.5.13)" }
+
+- code: q-3.5.13-238
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F190"
+  text: { am: "አዲስ ብሎን አሮጌውን ሲተካ በምን በምን ተመሳሳይ መሆን አለበት?" }
+  options:
+    - { text: { am: "በቅርጽ፣ በመጠንና በቁመት" }, correct: true }
+    - { text: { am: "በቀለም፣ በዋጋና በክብደት" } }
+    - { text: { am: "በክብደትና በቀለም ብቻ" } }
+    - { text: { am: "በአምራቹ፣ በቀለሙና በዋጋው" } }
+  explanation: { am: "አዲስ ብሎን ከአሮጌው ጋር በዲዛይን (በቅርጽ)፣ በመጠንና በቁመት ተመሳሳይ መሆን አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-239
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F190"
+  text: { am: "አዲስ ብሎን ከአሮጌው ጋር በቁመት እስከተመሳሰለ ድረስ በመጠን ቢለያይ ችግር የለውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አዲሱ ብሎን ከአሮጌው ጋር በዲዛይን፣ በመጠንና በቁመት ተመሳሳይ መሆን አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-240
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F191"
+  text: { am: "ጎማ ከመቀየሩ በፊት ተሽከርካሪው የት መቆም አለበት?" }
+  options:
+    - { text: { am: "ቀጥ ያለ ቦታ ላይ" }, correct: true }
+    - { text: { am: "ቁልቁለታማ ቦታ ላይ" } }
+    - { text: { am: "ለስላሳ አፈር ላይ" } }
+    - { text: { am: "በመንገዱ መሀል ላይ" } }
+  explanation: { am: "ጎማ ለመቀየር ተሽከርካሪው ቀጥ ያለ ቦታ ላይ ተስተካክሎ ይቆማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-241
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F192"
+  text: { am: "ጎማ ሲቀየር ታኮ የሚደረገው በየትኛው ጎማ ላይ ነው?" }
+  options:
+    - { text: { am: "ከሚቀየረው ጎማ በተቃራኒ ባለው ጎማ ከፊትና ከኋላ" }, correct: true }
+    - { text: { am: "በሚቀየረው ጎማ ላይ ብቻ" } }
+    - { text: { am: "በሚቀየረው ጎማ ፊት ለፊት ብቻ፣ በዚያው ጎን" } }
+    - { text: { am: "ታኮ ማድረግ አያስፈልግም" } }
+  explanation: { am: "ተሽከርካሪው እንዳይንቀሳቀስ ከሚቀየረው ጎማ በተቃራኒ ያለው ጎማ ከፊትና ከኋላ ታኮ ይደረጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-242
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F192"
+  text: { am: "ጎማ ከመቀየሩ በፊት የእጅ ፍሬኑና ማርሹ በምን ሁኔታ ላይ መሆን አለባቸው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬኑ ተይዞ ማርሽ (ከባድ ማርሽ) ገብቶ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬኑ ተለቆ ማርሹ ነጻ ሆኖ" } }
+    - { text: { am: "የእጅ ፍሬኑ ተለቆ ማርሽ (ከባድ ማርሽ) ገብቶ" } }
+    - { text: { am: "የእጅ ፍሬኑ ተይዞ ማርሹ ነጻ ሆኖ" } }
+  explanation: { am: "ጎማ ከመቀየሩ በፊት የእጅ ፍሬኑ መያዙና ማርሽ (ከባድ ማርሽ) መግባቱ ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-243
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F193"
+  text: { am: "ጎማ ሲቀየር ክሪኩ የት ይያዛል?" }
+  options:
+    - { text: { am: "ከሻንሲው ስር የማይንሸራተት ቦታ" }, correct: true }
+    - { text: { am: "ከጎማው ብሎኖች ላይ በቀጥታ" } }
+    - { text: { am: "ከጭስ ማውጫ ቱቦው ስር ማንኛውም ቦታ" } }
+    - { text: { am: "ከማንኛውም የሰውነት ክፍል ስር" } }
+  explanation: { am: "ክሪኩ ከሻንሲው ስር ትክክለኛና የማይንሸራተት ቦታ ላይ ተስተካክሎ ይያዛል። (📖 3.5.13)" }
+
+- code: q-3.5.13-244
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F194"
+  text: { am: "የጎማ ብሎኖችን ለመፍታት የሚመረጠው መፍቻ ምን ዓይነት መሆን አለበት?" }
+  options:
+    - { text: { am: "ከጎማው ብሎኖች መጠን ጋር የሚስማማ" }, correct: true }
+    - { text: { am: "ከብሎኖቹ መጠን ትንሽ የሚበልጥና የሚላላ" } }
+    - { text: { am: "በእጅ ያለ ማንኛውም የሚገኝ መፍቻ ወይም ፒንሳ" } }
+    - { text: { am: "ከብሎኖቹ መጠን ትንሽ የሚያንስና የሚጠብቅ" } }
+  explanation: { am: "ብሎኖቹ እንዳይጎዱ ከጎማው ብሎኖች መጠን ጋር የሚስማማ መፍቻ ይመረጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-245
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F195"
+  text: { am: "ጎማ ሲቀየር የጎማው ብሎኖች የሚላሉት መቼ ነው?" }
+  options:
+    - { text: { am: "ጎማው በክሪክ ከመሬት ከመነሳቱ በፊት" }, correct: true }
+    - { text: { am: "ጎማው ከመሬት ሙሉ በሙሉ ከተነሳ በኋላ" } }
+    - { text: { am: "ታኮ ከመደረጉ በፊት" } }
+    - { text: { am: "ተቀያሪው ጎማ ከተገጠመ በኋላ" } }
+  explanation: { am: "ክሪኩ ከተያዘ በኋላ ብሎኖቹ ይላላሉ፤ ሁሉም ብሎኖች ከላሉ በኋላ ክሪኩ ጎማውን ከመሬት ያነሳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-246
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F195"
+  text: { am: "ጎማ ሲቀየር የጎማው ብሎኖች የሚላሉት በምን ዓይነት ቅደም ተከተል ነው?" }
+  options:
+    - { text: { am: "ተራ በተራ በመስቀለኛ አቅጣጫ" }, correct: true }
+    - { text: { am: "ሁሉንም በአንድ ጊዜ" } }
+    - { text: { am: "አንዱን ብቻ ሙሉ በሙሉ አውልቆ" } }
+    - { text: { am: "በዘፈቀደ ቅደም ተከተል" } }
+  explanation: { am: "የጎማው ብሎኖች በጎማ መፍቻው ተራ በተራ በመስቀለኛ አቅጣጫ ይላላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-247
+  type: TRUE_FALSE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F195 fact:3.5.13-F196"
+  text: { am: "ጎማ ሲቀየር የጎማው ብሎኖች መላላት ያለባቸው ጎማው ከመሬት ሙሉ በሙሉ ከተነሳ በኋላ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ብሎኖቹ የሚላሉት ጎማው ገና መሬት ላይ እያለ ነው፤ ሁሉም ከላሉ በኋላ ክሪኩ ይነሳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-248
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F196"
+  text: { am: "ጎማውን ለመቀየር ክሪኩ እስከ ምን ድረስ ይነሳል?" }
+  options:
+    - { text: { am: "ጎማው ከመሬቱ ሙሉ በሙሉ እስኪላቀቅ ድረስ" }, correct: true }
+    - { text: { am: "ክሪኩ የሚደርስበት የመጨረሻ ከፍታ ድረስ" } }
+    - { text: { am: "ተሽከርካሪው ወደ ጎን እስኪያጋድል ድረስ" } }
+    - { text: { am: "ጎማው ግማሽ ክብደቱን እስኪያጣ ድረስ" } }
+  explanation: { am: "ሁሉም ብሎኖች ከላሉ በኋላ ክሪኩ ይነሳል፤ ጎማው ከመሬቱ ሙሉ በሙሉ እንደተላቀቀ ይቆማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-249
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F197"
+  text: { am: "ጎማ ሲቀየር የወለቁት ብሎኖች የት ይቀመጣሉ?" }
+  options:
+    - { text: { am: "ንጹህ ቦታ ላይ" }, correct: true }
+    - { text: { am: "ከተሽከርካሪው ስር" } }
+    - { text: { am: "በመንገዱ ዳር አፈር ላይ" } }
+    - { text: { am: "በክሪኩ ላይ" } }
+  explanation: { am: "የላሉት ብሎኖች ተራ በተራ ወልቀው ንጹህ ቦታ ላይ ይቀመጣሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-250
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F198"
+  text: { am: "ጎማውን ከፍ አድርጎ ወደ ውጭ ሲያወጡ ምን ላይ መጠንቀቅ ያስፈልጋል?" }
+  options:
+    - { text: { am: "የጎማው ቀዳዳዎች የብሎኖቹን ጥርስ እንዳይጎዱ" }, correct: true }
+    - { text: { am: "ጎማው በውስጡ ያለውን ንፋስ እንዳይለቅ" } }
+    - { text: { am: "የጎማው ቀለም እንዳይላጥና እንዳይቆሽሽ" } }
+    - { text: { am: "ጎማው ከመሬት በላይ ከፍ እንዳይል" } }
+  explanation: { am: "ጎማው ሲወጣ የጎማው ቀዳዳዎች የብሎኖቹን ጥርስ እንዳይጎዱ መጠንቀቅ ያስፈልጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-251
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F199"
+  text: { am: "ተቀያሪው ጎማ ከገባ በኋላ ብሎኖቹ መጀመሪያ እንዴት ይታሰራሉ?" }
+  options:
+    - { text: { am: "ተራ በተራ በእጅ ተስጠግተው" }, correct: true }
+    - { text: { am: "በመፍቻ በሙሉ ኃይል" } }
+    - { text: { am: "በቶርክ ሬንች እስከ መጨረሻው" } }
+    - { text: { am: "አንዱ ብቻ አጥብቆ" } }
+  explanation: { am: "ተቀያሪው ጎማ ሲገባ ብሎኖቹ መጀመሪያ ተራ በተራ በእጅ ተስጠግተው ይታሰራሉ፤ ከዚያ በመፍቻ በመስቀለኛ ቅርጽ ይስጠጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-252
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F200"
+  text: { am: "ተቀያሪው ጎማ ላይ ብሎኖቹ በመፍቻ የሚስጠጉት በምን ቅርጽ ነው?" }
+  options:
+    - { text: { am: "በመስቀለኛ ቅርጽ" }, correct: true }
+    - { text: { am: "በክብ ቅርጽ በአንድ አቅጣጫ" } }
+    - { text: { am: "ከላይ ወደ ታች በቀጥታ" } }
+    - { text: { am: "በዘፈቀደ" } }
+  explanation: { am: "ብሎኖቹ በመስቀለኛ ቅርጽ ቀስ ብለው በመፍቻ ይስጠጋሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-253
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F201 fact:3.5.13-F202"
+  text: { am: "አዲሱ ጎማ ከተገጠመ በኋላ ብሎኖቹ በቶርኩ መሰረት በደንብ የሚጠበቁት መቼ ነው?" }
+  options:
+    - { text: { am: "ጎማው መሬት ከነካ በኋላ" }, correct: true }
+    - { text: { am: "ጎማው ገና ከመሬት ከፍ ብሎ እያለ" } }
+    - { text: { am: "ታኮው ከተነሳና ጉዞ ከተጀመረ በኋላ" } }
+    - { text: { am: "ብሎኖቹ በእጅ ከመስጠጋታቸው በፊት" } }
+  explanation: { am: "ብሎኖቹ በእጅና በመፍቻ ከተስጠጉ በኋላ ክሪኩ ትንሽ ዝቅ ብሎ ጎማው መሬት ይነካል፤ ያኔ በቶርኩ መሰረት በደንብ ይጠብቃሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-254
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F203"
+  text: { am: "ጎማ ከተቀየረ በኋላ ጉዞ ከመጀመሩ በፊት የመጨረሻው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ክሪኩን ሙሉ በሙሉ አውርዶ ታኮውን ማንሳት" }, correct: true }
+    - { text: { am: "ብሎኖቹን በእጅ ተራ በተራ ማስጠጋት" } }
+    - { text: { am: "ክሪኩን ከሻንሲው ስር አስተካክሎ ማስያዝ" } }
+    - { text: { am: "የጎማውን ብሎኖች በመስቀለኛ ማላላት" } }
+  explanation: { am: "ጎማ ከተቀየረ በኋላ ክሪኩ ሙሉ በሙሉ ይወርዳል፤ ታኮውም ከጎማው ስር ይነሳል፤ ከዚያ ጉዞ ይጀመራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-255
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F193 fact:3.5.13-F195 fact:3.5.13-F196 fact:3.5.13-F197"
+  text: { am: "ጎማ ሲቀየር ትክክለኛው ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "ክሪኩን ማስያዝ → ብሎኖቹን ማላላት → ክሪኩን ማንሳት → ብሎኖቹን ማውለቅ" }, correct: true }
+    - { text: { am: "ክሪኩን ማንሳት → ብሎኖቹን ማላላት → ክሪኩን ማስያዝ → ብሎኖቹን ማውለቅ" } }
+    - { text: { am: "ብሎኖቹን ማውለቅ → ክሪኩን ማስያዝ → ብሎኖቹን ማላላት → ክሪኩን ማንሳት" } }
+    - { text: { am: "ክሪኩን ማስያዝ → ክሪኩን ማንሳት → ብሎኖቹን ማውለቅ → ብሎኖቹን ማላላት" } }
+  explanation: { am: "ክሪኩ ከሻንሲው ስር ይያዛል፤ ጎማው መሬት ላይ እያለ ብሎኖቹ ይላላሉ፤ ከዚያ ክሪኩ ይነሳል፤ ብሎኖቹም ይወልቃሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-256
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F204"
+  text: { am: "የጎማ ንፋስ ለመሙላት በመጀመሪያ የሚደረገው ምንድን ነው?" }
+  options:
+    - { text: { am: "የቀነሰውን ጎማ በግፊት መለኪያ መለየት" }, correct: true }
+    - { text: { am: "የቫልቩን ክዳን መልሶ መግጠም" } }
+    - { text: { am: "በቫልቩ ጫፍ ላይ አረፋ አድርጎ መመልከት" } }
+    - { text: { am: "የመሳሪያውን ቃታ መሳብ" } }
+  explanation: { am: "መጀመሪያ የትኛው ጎማ ንፋስ እንደቀነሰ በአየር ግፊት መለኪያ ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-257
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F205"
+  text: { am: "የጎማ ንፋስ መሙያ መሳሪያ ከቫልቩ ጋር ከመገናኘቱ በፊት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "የንፋስ መሙያ ቫልቩ ክዳን ይከፈታል" }, correct: true }
+    - { text: { am: "በቫልቩ ጫፍ ላይ አረፋ ይደረጋል" } }
+    - { text: { am: "ጎማው በክሪክ ይነሳል" } }
+    - { text: { am: "የጎማው ብሎኖች ይላላሉ" } }
+  explanation: { am: "የቫልቩ ክዳን ተከፍቶ የንፋስ መሙያ መሳሪያው ይሰካል። (📖 3.5.13)" }
+
+- code: q-3.5.13-258
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F206"
+  text: { am: "ጎማ በንፋስ ሲሞላ የመሳሪያው ቃታ በመሀል የሚለቀቀው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የጌጁ ቀስት የሚያሳየውን መጠን ለማረጋገጥ" }, correct: true }
+    - { text: { am: "የንፋስ መሙያ መሳሪያው ከመጠን በላይ እንዳይሞቅ" } }
+    - { text: { am: "ጎማው በውስጡ እንዲቀዘቅዝ" } }
+    - { text: { am: "ቫልቩ በግፊት እንዳይዘጋ" } }
+  explanation: { am: "ቃታው ተስቦ አየር ይገባል፤ በመሀል ቃታው እየተለቀቀ የጌጁ ቀስት የሚያሳየው መጠን ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-259
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F207"
+  text: { am: "ጎማ ሲሞላ የንፋስ መሙያ መሳሪያው ከቫልቩ ላይ የሚነቀለው መቼ ነው?" }
+  options:
+    - { text: { am: "ማንዋሉ የሚያዘው መጠን ላይ ሲደርስ" }, correct: true }
+    - { text: { am: "ጎማው በእጅ ሲጫን ጠንካራ መሆኑ ሲሰማ" } }
+    - { text: { am: "መሙላት ከተጀመረ ከአምስት ደቂቃ በኋላ" } }
+    - { text: { am: "ጎማው ከቫልቩ የፉጨት ድምጽ ማሰማት ሲጀምር" } }
+  explanation: { am: "የአየር ግፊቱ ማንዋሉ የሚያዘው መጠን ላይ ሲደርስ መሳሪያው ከቫልቩ ይነቀላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-260
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F208"
+  text: { am: "ጎማ ከተሞላ በኋላ በቫልቩ ጫፍ ላይ አረፋ (ወይም ምራቅ) የሚደረገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ጎማው ንፋስ እንደማያስወጣ ለማረጋገጥ" }, correct: true }
+    - { text: { am: "የቫልቩን ጥርስ ለማለስለስና ለመቀባት" } }
+    - { text: { am: "የቫልቩን ጫፍ ለማጽዳት" } }
+    - { text: { am: "የጎማውን ሙቀት ለመለካት" } }
+  explanation: { am: "በቫልቩ ጫፍ ላይ የሚደረግ አረፋ አየር ቢወጣ ስለሚታይ ጎማው ንፋስ እንደማያስወጣ ያረጋግጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-261
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F209"
+  text: { am: "የጎማ ንፋስ አሞላል የመጨረሻው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የቫልቩን ክዳን በትክክል መግጠም" }, correct: true }
+    - { text: { am: "የትኛው ጎማ ንፋስ እንደቀነሰ መለካት" } }
+    - { text: { am: "የንፋስ መሙያ መሳሪያውን መሰካት" } }
+    - { text: { am: "የቫልቩን ክዳን መክፈት" } }
+  explanation: { am: "ንፋሱ ተሞልቶ ፍሳሽ አለመኖሩ ከተረጋገጠ በኋላ የቫልቩ ክዳን በትክክል ይገጠማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-262
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F210"
+  text: { am: "የጎማ ማቀያየር የሚከናወነው በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪው ባለቤት ማንዋል በሚያዘው ንድፍ" }, correct: true }
+    - { text: { am: "አሽከርካሪው በራሱ ምርጫ በፈለገው ማንኛውም ንድፍ" } }
+    - { text: { am: "በጎማ ሰራተኛው ግምት ብቻ" } }
+    - { text: { am: "ጎማዎቹ በበሉ ቁጥር በዘፈቀደ" } }
+  explanation: { am: "የጎማ ማቀያየር የተሽከርካሪው ባለቤት ማንዋል በሚያዘው ንድፍ መሰረት በቋሚነት መከናወን አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-263
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F211"
+  text: { am: "ጎማዎችን በየጊዜው ማቀያየር ዋና ዓላማው ምንድን ነው?" }
+  options:
+    - { text: { am: "ሁሉም ጎማዎች በተመሳሳይ ፍጥነት እንዲበሉ ማድረግ" }, correct: true }
+    - { text: { am: "የፊት ጎማዎች ብቻ እንዲበሉ ማድረግ" } }
+    - { text: { am: "የሁሉንም ጎማዎች የአየር ግፊት ከማንዋሉ በላይ መጨመር" } }
+    - { text: { am: "የፍሬኑን ብቃትና ጥንካሬ ከበፊቱ በከፍተኛ ደረጃ መጨመር" } }
+  explanation: { am: "በየጊዜው ማቀያየር ከፊት እስከ ኋላና ከጎን እስከ ጎን ያሉት ጎማዎች በተመሳሳይ ፍጥነት እንዲበሉ ያደርጋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-264
+  type: TRUE_FALSE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F211"
+  text: { am: "ጎማዎችን በየጊዜው ማቀያየር የጎማ የመከላከል ጥገና አካል ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በየጊዜው ማቀያየር ጎማዎች በተመሳሳይ ፍጥነት እንዲበሉ የሚያደርግ የመከላከል ጥገና ነው። (📖 3.5.13)" }
+
+- code: q-3.5.13-265
+  type: TRUE_FALSE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F213"
+  text: { am: "ጎማዎች መቀያየር ያለባቸው የመበላት ምልክት ሲታይባቸው ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በጎማዎቹ ላይ ምንም የመበላት ምልክት ባይታይም በየጊዜው ማቀያየር ይመከራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-266
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F214"
+  text: { am: "ጎማዎችን ለማቀያየር ብዙውን ጊዜ ተመራጩ ወቅት መቼ ነው?" }
+  options:
+    - { text: { am: "የሞተር ዘይት በሚቀየርበት ወቅት" }, correct: true }
+    - { text: { am: "የፍሬን ሸራ በሚቀየርበት ወቅት ብቻ" } }
+    - { text: { am: "የዝናብ ወቅት ሲገባ" } }
+    - { text: { am: "ጎማ ሲፈነዳ ብቻ" } }
+  explanation: { am: "አብዛኛውን ጊዜ ጎማዎችን የሞተር ዘይት በሚቀየርበት ወቅት ማቀያየር ይመረጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-267
+  type: TRUE_FALSE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F215"
+  text: { am: "ወቅቱን ጠብቆ ጎማዎችን ማቀያየር ያልተመጣጠነ የጎማ አበላልን በማስቀረት ጎማዎቹ ለረዥም ጊዜ እንዲያገለግሉ ያደርጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጎማዎቹ እኩል ስለሚበሉ የአገልግሎት ዘመናቸው ይረዝማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-268
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F216"
+  text: { am: "የጎማ ማቀያየር ሊያስተካክለው የማይችለው የጎማ መበላት የትኛው ነው?" }
+  options:
+    - { text: { am: "በተሽከርካሪው የቴክኒክ ችግር ወይም በንፋስ ማነስና መብዛት የሚመጣ" }, correct: true }
+    - { text: { am: "በፊትና በኋላ ጎማዎች መካከል የሚፈጠር ያልተመጣጠነ መበላት" } }
+    - { text: { am: "በግራና በቀኝ ጎማዎች መካከል የሚፈጠር ያልተመጣጠነ መበላት" } }
+    - { text: { am: "ጎማዎቹ በያዙት ቦታ ምክንያት የሚፈጠር የተለያየ የመበላት ፍጥነት" } }
+  explanation: { am: "ማቀያየር በቦታ ምክንያት የሚመጣውን ያልተመጣጠነ መበላት ያስተካክላል፤ በቴክኒክ ችግር ወይም በንፋስ ማነስና መብዛት የሚመጣውን መበላት ግን አያስተካክልም። (📖 3.5.13)" }
+
+- code: q-3.5.13-269
+  type: TRUE_FALSE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F216"
+  text: { am: "የጎማ ንፋስ በማነሱ ምክንያት የሚመጣን የጎማ መበላት ጎማዎችን በማቀያየር ማስተካከል ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በንፋስ ማነስና መብዛት ወይም በተሽከርካሪው የቴክኒክ ችግር የሚመጣ መበላት በማቀያየር አይስተካከልም። (📖 3.5.13)" }
+
+- code: q-3.5.13-270
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F217"
+  text: { am: "የጎማ ማቀያየሪያ ንድፎቹ የሚያገለግሉት ምን ያህል ጎማ ላላቸው ተሽከርካሪዎች ነው?" }
+  options:
+    - { text: { am: "አራት ጎማ፣ ወይም አራት ጎማና አንድ ስኳርት ጎማ" }, correct: true }
+    - { text: { am: "ሁለት ጎማ ብቻ" } }
+    - { text: { am: "ስድስት ጎማ፣ ወይም ስድስት ጎማና ሁለት ስኳርት" } }
+    - { text: { am: "አስር ጎማና ከዚያ በላይ" } }
+  explanation: { am: "የማቀያየሪያ ንድፎቹ አራት ጎማ ወይም አራት ጎማና አንድ ስኳርት (መለዋወጫ) ጎማ ላላቸው ተሽከርካሪዎች የተዘጋጁ ናቸው። (📖 3.5.13)" }
+
+- code: q-3.5.13-271
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F218"
+  text: { am: "በጎማ ማቀያየሪያ ንድፎች ውስጥ “ተሻግሮ” ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ጎማው ወደ ሌላኛው ጎን ይዛወራል" }, correct: true }
+    - { text: { am: "ጎማው በዚያው ጎን ይቆያል" } }
+    - { text: { am: "ጎማው መለዋወጫ (ስኳርት) ይሆናል" } }
+    - { text: { am: "ጎማው በአዲስ ጎማ ይቀየራል" } }
+  explanation: { am: "በማቀያየሪያ ንድፎቹ “ተሻግሮ” ማለት ጎማው ጎኑን መቀየሩን ያሳያል፤ “ቀጥታ” ደግሞ በዚያው ጎን መቆየቱን ያሳያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-272
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F218"
+  text: { am: "በጎማ ማቀያየሪያ ንድፎች ውስጥ “ቀጥታ” ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ጎማው በዚያው ጎን ይቆያል" }, correct: true }
+    - { text: { am: "ጎማው ጎኑን ይቀይራል" } }
+    - { text: { am: "ጎማው ቦታውን አይቀይርም" } }
+    - { text: { am: "ጎማው ወደ ስኳርት ቦታ ይገባል" } }
+  explanation: { am: "“ቀጥታ” ማለት ጎማው ከፊት ወደ ኋላ ወይም ከኋላ ወደ ፊት ቢዛወርም በዚያው ጎን መቆየቱን ያሳያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-273
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F219"
+  text: { am: "በ“ወደ ኋላ ማሻገር” ንድፍ የፊት ጎማዎች ወዴት ይሄዳሉ?" }
+  options:
+    - { text: { am: "ተሻግረው ወደ ኋላ" }, correct: true }
+    - { text: { am: "በዚያው ጎን ቀጥታ ወደ ኋላ" } }
+    - { text: { am: "ተሻግረው በፊት በኩል ይቆያሉ" } }
+    - { text: { am: "ወደ ስኳርት ቦታ" } }
+  explanation: { am: "በወደ ኋላ ማሻገር ንድፍ የፊት ጎማዎች ተሻግረው ወደ ኋላ ይሄዳሉ፤ የኋላ ጎማዎች ደግሞ በዚያው ጎን ቀጥታ ወደ ፊት ይሄዳሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-274
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F219"
+  text: { am: "በ“ወደ ኋላ ማሻገር” ንድፍ የኋላ ጎማዎች ወዴት ይሄዳሉ?" }
+  options:
+    - { text: { am: "በዚያው ጎን ቀጥታ ወደ ፊት" }, correct: true }
+    - { text: { am: "ተሻግረው ወደ ፊት" } }
+    - { text: { am: "ተሻግረው በኋላ በኩል ይቆያሉ" } }
+    - { text: { am: "ወደ ስኳርት ቦታ" } }
+  explanation: { am: "በወደ ኋላ ማሻገር ንድፍ የኋላ ጎማዎች በዚያው ጎን ቀጥታ ወደ ፊት ይሄዳሉ፤ የፊት ጎማዎች ደግሞ ተሻግረው ወደ ኋላ ይሄዳሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-275
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F219"
+  text: { am: "“ወደ ኋላ ማሻገር” ንድፍ ለየትኞቹ ተሽከርካሪዎች ያገለግላል?" }
+  options:
+    - { text: { am: "ለኋላ ጎማ ነጂና ለአራቱም ጎማ ነጂ ተሽከርካሪዎች" }, correct: true }
+    - { text: { am: "ለፊት ጎማ ነጂ ተሽከርካሪዎች ብቻ" } }
+    - { text: { am: "መጠናቸው የተለያየ ጎማ ላላቸው ተሽከርካሪዎች ብቻ" } }
+    - { text: { am: "ለፊት ጎማ ነጂና ስኳርት ላላቸው ተሽከርካሪዎች ብቻ" } }
+  explanation: { am: "ወደ ኋላ ማሻገር ለኋላ ጎማ ነጂና ለአራቱም ጎማ ነጂ ተሽከርካሪዎች ያገለግላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-276
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F220"
+  text: { am: "በ“X ንድፍ” የጎማ ማቀያየር የፊት ግራ ጎማ ወዴት ይሄዳል?" }
+  options:
+    - { text: { am: "ወደ ኋላ ቀኝ ቦታ" }, correct: true }
+    - { text: { am: "ወደ ኋላ ግራ ቦታ" } }
+    - { text: { am: "ወደ ፊት ቀኝ ቦታ" } }
+    - { text: { am: "ወደ ስኳርት ቦታ" } }
+  explanation: { am: "በX ንድፍ አራቱም ጎማዎች ተሻግረው ይዛወራሉ፤ የፊት ጎማዎች ወደ ተቃራኒው ጎን የኋላ ቦታ፣ የኋላ ጎማዎችም ወደ ተቃራኒው ጎን የፊት ቦታ ይሄዳሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-277
+  type: TRUE_FALSE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F220"
+  text: { am: "በX ንድፍ የጎማ ማቀያየር አራቱም ጎማዎች ጎናቸውን ቀይረው ይዛወራሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በX ንድፍ አራቱም ጎማዎች ተሻግረው ይዛወራሉ፤ ይህ ንድፍ ለኋላ ጎማ ነጂና ለአራቱም ጎማ ነጂ ተሽከርካሪዎች ያገለግላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-278
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F221"
+  text: { am: "ለፊት ጎማ ነጂ ተሽከርካሪዎች የሚያገለግለው የጎማ ማቀያየሪያ ንድፍ የትኛው ነው?" }
+  options:
+    - { text: { am: "ወደ ፊት ማሻገር" }, correct: true }
+    - { text: { am: "ወደ ኋላ ማሻገር" } }
+    - { text: { am: "የX ንድፍ" } }
+    - { text: { am: "ወደ ኋላ ማሻገር (ከስኳርት ጋር)" } }
+  explanation: { am: "ወደ ፊት ማሻገር ለፊት ጎማ ነጂ ተሽከርካሪዎች ያገለግላል፤ ወደ ኋላ ማሻገርና የX ንድፍ ግን ለኋላ ጎማ ነጂና ለአራቱም ጎማ ነጂ ተሽከርካሪዎች ናቸው። (📖 3.5.13)" }
+
+- code: q-3.5.13-279
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F221"
+  text: { am: "በ“ወደ ፊት ማሻገር” ንድፍ የፊት ጎማዎች ወዴት ይሄዳሉ?" }
+  options:
+    - { text: { am: "በዚያው ጎን ቀጥታ ወደ ኋላ" }, correct: true }
+    - { text: { am: "ተሻግረው ወደ ኋላ" } }
+    - { text: { am: "ተሻግረው በፊት በኩል ይቆያሉ" } }
+    - { text: { am: "ወደ ስኳርት ቦታ" } }
+  explanation: { am: "በወደ ፊት ማሻገር ንድፍ የፊት ጎማዎች በዚያው ጎን ቀጥታ ወደ ኋላ ይሄዳሉ፤ የኋላ ጎማዎች ደግሞ ተሻግረው ወደ ፊት ይሄዳሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-280
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F221"
+  text: { am: "የፊት ጎማ ነጂ ተሽከርካሪ ጎማዎቹን በ“ወደ ፊት ማሻገር” ንድፍ ሲያቀያይር የኋላ ቀኝ ጎማ ወዴት ይሄዳል?" }
+  options:
+    - { text: { am: "ወደ ፊት ግራ ቦታ" }, correct: true }
+    - { text: { am: "ወደ ፊት ቀኝ ቦታ" } }
+    - { text: { am: "ወደ ኋላ ግራ ቦታ" } }
+    - { text: { am: "በዚያው ቦታ ይቆያል" } }
+  explanation: { am: "በወደ ፊት ማሻገር ንድፍ የኋላ ጎማዎች ተሻግረው ወደ ፊት ስለሚሄዱ የኋላ ቀኝ ጎማ ወደ ፊት ግራ ቦታ ይሄዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-281
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F222"
+  text: { am: "መጠናቸውና የመሽከርከሪያ አቅጣጫቸው ተመሳሳይ ለሆኑ ጎማዎች የሚያገለግለው የማቀያየሪያ ዘዴ የትኛው ነው?" }
+  options:
+    - { text: { am: "ከፊት ወደ ኋላ፣ በዚያው ጎን" }, correct: true }
+    - { text: { am: "ከጎን ወደ ጎን፣ በዚያው ዘንግ" } }
+    - { text: { am: "ስኳርቱን ወደ ፊት በማስገባት ብቻ" } }
+    - { text: { am: "ጎማዎቹን ፈጽሞ ባለማቀያየር" } }
+  explanation: { am: "መጠናቸውና የመሽከርከሪያ አቅጣጫቸው ተመሳሳይ የሆኑ ጎማዎች በአንድ ጎን ያሉት የፊትና የኋላ ጎማዎች ቦታ በመለዋወጥ ይቀያየራሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-282
+  type: TRUE_FALSE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F222"
+  text: { am: "ከፊት ወደ ኋላ በሚደረግ ማቀያየር የፊትና የኋላ ጎማዎች ቦታ ሲለዋወጡ ጎማዎቹ ከግራ ወደ ቀኝ ጎን ይዛወራሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከፊት ወደ ኋላ በሚደረግ ማቀያየር ጎማዎቹ በዚያው ጎን ይቆያሉ፤ ጎን አይቀይሩም። (📖 3.5.13)" }
+
+- code: q-3.5.13-283
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F223"
+  text: { am: "መጠናቸው የተለያየና የተወሰነ የመሽከርከሪያ አቅጣጫ የሌላቸው ጎማዎች እንዴት ይቀያየራሉ?" }
+  options:
+    - { text: { am: "ከጎን ወደ ጎን፣ ግራና ቀኝ በመለዋወጥ" }, correct: true }
+    - { text: { am: "ከፊት ወደ ኋላ፣ በዚያው ጎን በመለዋወጥ" } }
+    - { text: { am: "የፊት ጎማዎችን ስኳርት በማድረግ ብቻ" } }
+    - { text: { am: "ጎማዎቹን ፈጽሞ ባለማቀያየር" } }
+  explanation: { am: "መጠናቸው የተለያየና አቅጣጫ የሌላቸው ጎማዎች ከጎን ወደ ጎን ይቀያየራሉ፤ ከፊት ወደ ኋላ አይዛወሩም። (📖 3.5.13)" }
+
+- code: q-3.5.13-284
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F224"
+  text: { am: "ስኳርት ጎማ ያለው ተሽከርካሪ ጎማዎቹን ሲያቀያይር ስኳርቱ ጎማ ወደ የትኛው ቦታ ይገባል?" }
+  options:
+    - { text: { am: "ወደ ኋላ ቀኝ ጎማ ቦታ" }, correct: true }
+    - { text: { am: "ወደ ፊት ግራ ጎማ ቦታ" } }
+    - { text: { am: "ወደ ኋላ ግራ ጎማ ቦታ" } }
+    - { text: { am: "ወደ ፊት ቀኝ ጎማ ቦታ" } }
+  explanation: { am: "ስኳርት ጎማ ያላቸው ተሽከርካሪዎች ሲያቀያይሩ ስኳርቱ ወደ ኋላ ቀኝ ቦታ ይገባል፤ ከፊት ጎማዎቹ አንዱ ደግሞ ስኳርት ይሆናል። (📖 3.5.13)" }
+
+- code: q-3.5.13-285
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F224"
+  text: { am: "ስኳርት ጎማን ባካተተ የጎማ ማቀያየር አዲሱ ስኳርት የሚሆነው የትኛው ጎማ ነው?" }
+  options:
+    - { text: { am: "ከፊት ጎማዎቹ አንዱ" }, correct: true }
+    - { text: { am: "ከኋላ ጎማዎቹ አንዱ" } }
+    - { text: { am: "ቀድሞ ስኳርት የነበረው ጎማ" } }
+    - { text: { am: "አዲስ የተገዛ ጎማ" } }
+  explanation: { am: "ስኳርቱ ጎማ ወደ ኋላ ቀኝ ቦታ ሲገባ ከፊት ጎማዎቹ አንዱ ስኳርት ይሆናል። (📖 3.5.13)" }
+
+- code: q-3.5.13-286
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F225"
+  text: { am: "የኋላ ጎማ ነጂ የሆነና ስኳርት ጎማ ያለው ተሽከርካሪ የትኛውን የማቀያየሪያ ንድፍ ይጠቀማል?" }
+  options:
+    - { text: { am: "ወደ ኋላ ማሻገር (ከስኳርት ጋር)" }, correct: true }
+    - { text: { am: "ወደ ፊት ማሻገር (ከስኳርት ጋር)" } }
+    - { text: { am: "ወደ ፊት ማሻገር (ያለ ስኳርት)" } }
+    - { text: { am: "ከጎን ወደ ጎን" } }
+  explanation: { am: "ወደ ኋላ ማሻገር ከስኳርት ጋር ለኋላ ጎማ ነጂና ለአራቱም ጎማ ነጂ ሆነው ስኳርት ላላቸው ተሽከርካሪዎች ያገለግላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-287
+  type: SINGLE_CHOICE
+  topic: technology.tyres
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F225"
+  text: { am: "ለፊት ጎማ ነጂና ስኳርት ጎማ ላላቸው ተሽከርካሪዎች የሚያገለግለው የማቀያየሪያ ንድፍ የትኛው ነው?" }
+  options:
+    - { text: { am: "ወደ ፊት ማሻገር (ከስኳርት ጋር)" }, correct: true }
+    - { text: { am: "ወደ ኋላ ማሻገር (ከስኳርት ጋር)" } }
+    - { text: { am: "የX ንድፍ" } }
+    - { text: { am: "ወደ ኋላ ማሻገር (ያለ ስኳርት)" } }
+  explanation: { am: "ወደ ፊት ማሻገር ከስኳርት ጋር ለፊት ጎማ ነጂና ስኳርት ጎማ ላላቸው ተሽከርካሪዎች ያገለግላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-288
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F227"
+  text: { am: "የዝናብ መጥረጊያ ማስተካከል ወይም መቀየር ከሚያስፈልግባቸው ሁኔታዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ላስቲኩ ተበልቶ መስታወቱን ሲጭር" }, correct: true }
+    - { text: { am: "መስታወቱ በዝናብ ውሃ ሲረጥብና ሲቀዘቅዝ" } }
+    - { text: { am: "ሞተሩ በረዥም ጉዞ ከመጠን በላይ ሲሞቅ" } }
+    - { text: { am: "የፊት መብራቶቹ በምሽት ጉዞ ሲበሩ" } }
+  explanation: { am: "መጥረጊያው በትክክል ካልሰራ፣ ከቦታው ከሌለ፣ ሁሉም እኩል ካልጠረጉ ወይም ላስቲኩ ተበልቶ መስታወቱን ከጫረ ይስተካከላል ወይም ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-289
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F228"
+  text: { am: "ችግር ያለበት የዝናብ መጥረጊያ እንዴት ይለያል?" }
+  options:
+    - { text: { am: "መስታወቱ ላይ ውሃ በማፍሰስ" }, correct: true }
+    - { text: { am: "መጥረጊያውን በእጅ በመጎተት" } }
+    - { text: { am: "ሞተሩን በማጥፋት" } }
+    - { text: { am: "ፊውዙን በማውጣት" } }
+  explanation: { am: "መጀመሪያ መስታወቱ ላይ ውሃ ፈሶ ችግር ያለበት መጥረጊያ ይለያል። (📖 3.5.13)" }
+
+- code: q-3.5.13-290
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F229"
+  text: { am: "ትክክል ያልሆነ የዝናብ መጥረጊያ ከሞተሩ ጥርስ ላይ ተላቅቆ እንዴት ይገጠማል?" }
+  options:
+    - { text: { am: "ከሚሰራው መጥረጊያ ጋር እኩል ተደርጎ" }, correct: true }
+    - { text: { am: "ከሌላው መጥረጊያ ዝቅ ብሎ ተደርጎ" } }
+    - { text: { am: "ላስቲኩ ወደ ላይ ተገልብጦ" } }
+    - { text: { am: "ላስቲኩ ተነቅሎ ያለ ላስቲክ" } }
+  explanation: { am: "ችግር ያለበት መጥረጊያ ከሞተሩ ጥርስ ላይ ተላቅቆ በትክክል ከሚሰራው ጋር እኩል ተደርጎ ይገጠማል፤ መስራቱም ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-291
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F230"
+  text: { am: "የዝናብ መጥረጊያው ተገጥሞም ካልተስተካከለ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ጥርሱን እያቀያየሩ ደጋግሞ መሞከር" }, correct: true }
+    - { text: { am: "የመጥረጊያውን ሞተር በአዲስ መቀየር" } }
+    - { text: { am: "ላስቲኩን ቆርጦ ማሳጠር" } }
+    - { text: { am: "መጥረጊያውን ሳይጠቀሙ ማሽከርከር" } }
+  explanation: { am: "ትክክል ከሆነ ይታሰራል፤ ካልተስተካከለ ጥርሱን እያቀያየሩ በመግጠም ትክክል እስኪሆን ደጋግሞ ይሞከራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-292
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F231"
+  text: { am: "የዝናብ መጥረጊያው ላስቲክ ተበልቶ ከተሸራረፈ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በአዲስ መቀየር" }, correct: true }
+    - { text: { am: "በግሪስ መቀባት" } }
+    - { text: { am: "በውሃ ማጠብ" } }
+    - { text: { am: "በፕላስተር መጠቅለል" } }
+  explanation: { am: "ከቦታው የሌለ ወይም ተበልቶ የተሸራረፈ የመጥረጊያ ላስቲክ በአዲስ ይቀየራል። (📖 3.5.13)" }
+
+- code: q-3.5.13-293
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F232"
+  text: { am: "የተቃጠለ አምፖል ወይም ፊውዝ ከመቀየሩ በፊት መጀመሪያ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "የሞተር ቁልፉን ማጥፋት" }, correct: true }
+    - { text: { am: "መብራቱን አብርቶ መተው" } }
+    - { text: { am: "ሞተሩን አስነስቶ ማሞቅ" } }
+    - { text: { am: "የባትሪ ውሃ መሙላት" } }
+  explanation: { am: "በኤሌክትሪክ የሚሰራ ክፍል ከመቀየሩ በፊት የሞተሩ ቁልፍ ይጠፋል። (📖 3.5.13)" }
+
+- code: q-3.5.13-294
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F232"
+  text: { am: "የተቃጠለ አምፖል የሚቀየረው የሞተሩ ቁልፍ በርቶ እያለ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የተቃጠለውን ክፍል ከመቀየር በፊት የሞተሩ ቁልፍ መጥፋት አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-295
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F233"
+  text: { am: "የተቃጠለ አምፖል ለመቀየር ሌሎች ክፍሎችን መፍታት የሚቻለው መቼ ነው?" }
+  options:
+    - { text: { am: "ለስራ እንዲመች አስፈላጊ ሲሆን" }, correct: true }
+    - { text: { am: "በፍጹም አይፈቀድም" } }
+    - { text: { am: "ሞተሩ እየሰራ ሲሆን ብቻ" } }
+    - { text: { am: "አምፖሉ ከተገጠመ በኋላ ብቻ" } }
+  explanation: { am: "ለስራ እንዲመች አስፈላጊ ከሆነ ሌሎች ክፍሎች ሊፈቱ ይችላሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-296
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F234"
+  text: { am: "የተቃጠለው አምፖል ከቦታው የሚወጣው እንዴት ነው?" }
+  options:
+    - { text: { am: "ቀስ ብሎ ተላቅቆ" }, correct: true }
+    - { text: { am: "በመዶሻ ተሰብሮ" } }
+    - { text: { am: "በፒንሳ በኃይል ተጎትቶ" } }
+    - { text: { am: "ሞተሩ እየሰራ እያለ" } }
+  explanation: { am: "የተቃጠለው አምፖል ቀስ ብሎ ተላቅቆ ይወጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-297
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F235"
+  text: { am: "አዲስ አምፖል ሲገጠም የሚመረጠው በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "በአምፖሉ ላይ በተጻፈው የኃይል መጠን ልክ" }, correct: true }
+    - { text: { am: "ይበልጥ እንዲያበራ ከተጻፈው ከፍ ባለ ኃይል" } }
+    - { text: { am: "በቀለሙ ብቻ" } }
+    - { text: { am: "በዋጋው ብቻ" } }
+  explanation: { am: "አዲሱ አምፖል በአሮጌው አምፖል ላይ በተጻፈው የኃይል መጠን ልክ ይመረጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-298
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F236"
+  text: { am: "አዲሱ አምፖል ከተገጠመ በኋላ ሽፋኑ መልሶ የሚገጠመው መቼ ነው?" }
+  options:
+    - { text: { am: "አምፖሉ በርቶ በደንብ መስራቱ ከተረጋገጠ በኋላ" }, correct: true }
+    - { text: { am: "አምፖሉ ገና ከመገጠሙ በፊት" } }
+    - { text: { am: "አዲሱ አምፖል ሳይበራ እንደተገጠመ ወዲያውኑ" } }
+    - { text: { am: "ሞተሩ ከተነሳ በኋላ ሳይሞከር" } }
+  explanation: { am: "አዲሱ አምፖል በርቶ በደንብ መስራቱ ከተረጋገጠ በኋላ ሽፋኑ ይገጠማል። (📖 3.5.13)" }
+
+- code: q-3.5.13-299
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F238"
+  text: { am: "የሚያፈስ የሞተር ውሃ ቱቦ ለመጠገን ሞተሩ ሲሰራ የነበረ ከሆነ መጀመሪያ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ሞተሩ እስኪቀዘቅዝ መጠበቅ" }, correct: true }
+    - { text: { am: "የራዲያተሩን ክዳን ወዲያውኑ መክፈት" } }
+    - { text: { am: "ቱቦውን ወዲያውኑ መፍታት" } }
+    - { text: { am: "ሞተሩን በሚኒሞ ማሰራት" } }
+  explanation: { am: "ሲሰራ የነበረ ሞተር ቱቦው ከመጠገኑ በፊት እስኪቀዘቅዝ መጠበቅ አለበት። (📖 3.5.13)" }
+
+- code: q-3.5.13-300
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F239 fact:3.5.13-F240"
+  text: { am: "የተቀደደውን የሞተር ውሃ ቱቦ ከማውጣት በፊት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ውሃውን በማፍሰሻው በኩል ማፍሰስና ክላምፖቹን መፍታት" }, correct: true }
+    - { text: { am: "ራዲያተሩን በውሃ ሞልቶ ሞተሩን ማስነሳት" } }
+    - { text: { am: "የራዲያተሩን ክዳን በደንብ አጥብቆ መዝጋት" } }
+    - { text: { am: "አዲሱን ቱቦ ከአሮጌው ቱቦ ጎን አስቀድሞ መግጠም" } }
+  explanation: { am: "ሞተሩ ከቀዘቀዘ በኋላ ውሃው በማፍሰሻው በኩል ይፈሳል፤ የቱቦ ማሰሪያ ክላምፖቹ ሙሉ በሙሉ ይፈታሉ፤ ከዚያ ቱቦው በጥንቃቄ ይወጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-301
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F241"
+  text: { am: "የወጣው የውሃ ቱቦ መልሶ ሊያገለግል የማይችል ከሆነ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ትክክለኛውን መለዋወጫ ማዘጋጀት" }, correct: true }
+    - { text: { am: "በፕላስተር ጠቅልሎ መመለስ" } }
+    - { text: { am: "ያለ ቱቦ ማሽከርከር" } }
+    - { text: { am: "ማንኛውንም የሚገኝ ቱቦ መጠቀም" } }
+  explanation: { am: "ቱቦው መልሶ ሊያገለግል የማይችል ከሆነ ትክክለኛው መለዋወጫ ይዘጋጃል። (📖 3.5.13)" }
+
+- code: q-3.5.13-302
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F242"
+  text: { am: "አዲሱ የውሃ ቱቦ እንዴት ይገጠማል?" }
+  options:
+    - { text: { am: "በትክክል ተገጥሞ ቀለበቶቹ ይታሰራሉ" }, correct: true }
+    - { text: { am: "ቀለበቶቹ ሳይታሰሩ ዝም ብሎ ይቀመጣል" } }
+    - { text: { am: "ተገልብጦ በተቃራኒ አቀማመጥ ይገጠማል" } }
+    - { text: { am: "በፕላስተር ብቻ ተጠቅልሎ ይያያዛል" } }
+  explanation: { am: "አዲሱ ቱቦ በትክክለኛው አቀማመጥ ይገጠማል፤ ቀለበቶቹም ይታሰራሉ። (📖 3.5.13)" }
+
+- code: q-3.5.13-303
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F243 fact:3.5.13-F244"
+  text: { am: "አዲሱ የውሃ ቱቦ ተገጥሞ ራዲያተሩ በውሃ ከሞላ በኋላ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ሞተሩን አስነስቶ ፍሳሽ አለመኖሩን ማረጋገጥ" }, correct: true }
+    - { text: { am: "የሞላውን ውሃ እንደገና ማፍሰስ" } }
+    - { text: { am: "የቱቦ ማሰሪያ ክላምፖቹን መልሶ ሙሉ በሙሉ ማላላት" } }
+    - { text: { am: "አዲሱን ቱቦ ማስበየድ" } }
+  explanation: { am: "ራዲያተሩ እስኪሞላ ውሃ ይጨመራል፤ ከዚያ ሞተሩ ተነስቶ ፍሳሽ አለመኖሩ ይረጋገጣል። (📖 3.5.13)" }
+
+- code: q-3.5.13-304
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F245"
+  text: { am: "የውሃ ቱቦ ከተቀየረ በኋላ ሞተሩ ሲሰራ የራዲያተሩ ክዳን ለጊዜው ክፍት የሚቆየው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የገባው አየር እንዲወጣና መጠኑ እንዲስተካከል" }, correct: true }
+    - { text: { am: "ሞተሩ ከሚገባው በላይ በፍጥነት ቶሎ እንዲቀዘቅዝ" } }
+    - { text: { am: "ውሃው በእንፋሎት ተኖ እንዲቀንስ" } }
+    - { text: { am: "ቴርሞስታቱ ቀድሞ እንዲከፈት" } }
+  explanation: { am: "ቱቦ ሲቀየር አየር ወደ ውሃ መስመሩ ስለሚገባ አየሩ እስኪወጣ የራዲያተሩ ክዳን ክፍት ሆኖ የውሃው መጠን ይስተካከላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-305
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F246"
+  text: { am: "የሚያፈስ የውሃ ቱቦ ጥገና የመጨረሻው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የራዲያተሩን ወይም የታንኩን ክዳን ማጥበቅ" }, correct: true }
+    - { text: { am: "የሞተሩን ውሃ በማፍሰሻው በኩል ማፍሰስ" } }
+    - { text: { am: "የቱቦ ማሰሪያ ክላምፖችን መፍታት" } }
+    - { text: { am: "ሞተሩ እስኪቀዘቅዝ መጠበቅ" } }
+  explanation: { am: "በመጨረሻ የራዲያተሩ ወይም የኤክስፓንሽን ታንኩ ክዳን በደንብ ይጠብቃል። (📖 3.5.13)" }
+
+- code: q-3.5.13-306
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F238 fact:3.5.13-F239 fact:3.5.13-F243 fact:3.5.13-F246"
+  text: { am: "የሚያፈስ የሞተር ውሃ ቱቦ ሲጠገን ትክክለኛው ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "ሞተሩ እስኪቀዘቅዝ መጠበቅ → ውሃውን ማፍሰስ → ራዲያተሩን በውሃ መሙላት → ክዳኑን ማጥበቅ" }, correct: true }
+    - { text: { am: "ውሃውን ማፍሰስ → ሞተሩ እስኪቀዘቅዝ መጠበቅ → ክዳኑን ማጥበቅ → ራዲያተሩን በውሃ መሙላት" } }
+    - { text: { am: "ራዲያተሩን በውሃ መሙላት → ውሃውን ማፍሰስ → ሞተሩ እስኪቀዘቅዝ መጠበቅ → ክዳኑን ማጥበቅ" } }
+    - { text: { am: "ክዳኑን ማጥበቅ → ሞተሩ እስኪቀዘቅዝ መጠበቅ → ውሃውን ማፍሰስ → ራዲያተሩን በውሃ መሙላት" } }
+  explanation: { am: "መጀመሪያ ሞተሩ ይቀዘቅዛል፤ ውሃው ይፈሳል፤ ቱቦው ተቀይሮ ራዲያተሩ ይሞላል፤ በመጨረሻ ክዳኑ ይጠብቃል። (📖 3.5.13)" }
+
+- code: q-3.5.13-307
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F247"
+  text: { am: "በጉዞ ላይ ሳይታሰብ የሚደርስ የተሽከርካሪ ብልሽትን ለመመዝገብ አሽከርካሪዎች ምን ሊኖራቸው ይገባል?" }
+  options:
+    - { text: { am: "የብልሽት መመዝገቢያና ሪፖርት ማድረጊያ ቅጽ" }, correct: true }
+    - { text: { am: "የተሽከርካሪው የባለቤትነት ደብተር ብቻ" } }
+    - { text: { am: "የነዳጅ ደረሰኝ" } }
+    - { text: { am: "የመንጃ ፈቃድ ቅጂ" } }
+  explanation: { am: "አሽከርካሪዎች በጉዞ ላይ የሚያጋጥማቸውን ብልሽት የሚመዘግቡበት የብልሽት መመዝገቢያና ሪፖርት ማድረጊያ ቅጽ ሊኖራቸው ይገባል። (📖 3.5.13)" }
+
+- code: q-3.5.13-308
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.13-F248"
+  text: { am: "የብልሽት መመዝገቢያ ቅጽ አሽከርካሪዎች በጉዞ ላይ የሚያጋጥማቸውን ብልሽት በጥንቃቄ መዝግበው እንዲይዙ ይረዳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ቅጹ ብልሽቱን በጥንቃቄ ለመመዝገብ፣ ለጥገና ክፍሉ በዝርዝር ለማቅረብና ጥገናውን ለመከታተል ይረዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-309
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F249"
+  text: { am: "የብልሽት መመዝገቢያና ሪፖርት ማድረጊያ ቅጽ ከሚሰጣቸው ጥቅሞች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ብልሽቱን ለጥገና ክፍሉ በዝርዝር ለማቅረብ ይረዳል" }, correct: true }
+    - { text: { am: "በጉዞ ላይ የተሽከርካሪውን ፍጥነት ለመጨመር ይረዳል" } }
+    - { text: { am: "የመንጃ ፈቃድ ለማሳደስ እንደ ዋና ማስረጃ ሆኖ ያገለግላል" } }
+    - { text: { am: "የነዳጅ ወጪን ለመቀነስ ይረዳል" } }
+  explanation: { am: "ቅጹ የደረሰውን ብልሽት ለሚመለከተው አካል (ለጥገና ክፍሉ) በዝርዝር ለማቅረብ ይረዳል። (📖 3.5.13)" }
+
+- code: q-3.5.13-310
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F250"
+  text: { am: "ጥገናው ከተጠናቀቀ በኋላ የብልሽት ሪፖርት ቅጹ ምን ጥቅም ይሰጣል?" }
+  options:
+    - { text: { am: "በቀረበው ሪፖርት መሰረት ጥገናውን ለመከታተል ይረዳል" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ለመሸጥ እንደ ዋና ማስረጃ ሆኖ ያገለግላል" } }
+    - { text: { am: "የትራፊክ ቅጣትን ለማሰረዝ ይረዳል" } }
+    - { text: { am: "አሽከርካሪውን ከጥገና ወጪና ከማንኛውም ኃላፊነት ነጻ ያደርጋል" } }
+  explanation: { am: "ጥገናው ሲጠናቀቅ በቀረበው ሪፖርት መሰረት የተሰራውን ጥገና መከታተል ይቻላል። (📖 3.5.13)" }
+
+- code: q-3.5.13-311
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F251"
+  text: { am: "በብልሽት መመዝገቢያ ቅጹ ራስጌ ላይ ከሚሞሉት መረጃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው የተጓዘው ኪሎ ሜትር" }, correct: true }
+    - { text: { am: "የአሽከርካሪው የትውልድ ቦታና ዕድሜ" } }
+    - { text: { am: "የነዳጅ ዋጋ በሊትር ስንት እንደሆነ" } }
+    - { text: { am: "የተሳፋሪዎች ሙሉ ስምና አድራሻ ዝርዝር" } }
+  explanation: { am: "የቅጹ ራስጌ የድርጅቱን ስም፣ የተሽከርካሪውን የሰሌዳ (የጎን) ቁጥርና ተሽከርካሪው የተጓዘውን ኪሎ ሜትር ይይዛል። (📖 3.5.13)" }
+
+- code: q-3.5.13-312
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F252"
+  text: { am: "በብልሽት መመዝገቢያ ቅጹ ሰንጠረዥ ውስጥ ከሚገኙት ዓምዶች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው አስተያየት" }, correct: true }
+    - { text: { am: "የጥገናው ጠቅላላ የገንዘብ ወጪ" } }
+    - { text: { am: "የመለዋወጫው የግዢ ዋጋ" } }
+    - { text: { am: "የነዳጅ ፍጆታ መጠን በሊትር" } }
+  explanation: { am: "የቅጹ ሰንጠረዥ ተራ ቁጥር፣ የተበላሸው የተሽከርካሪ ክፍል፣ የብልሽቱ ዓይነትና የአሽከርካሪው አስተያየት የሚሉ ዓምዶች አሉት። (📖 3.5.13)" }
+
+- code: q-3.5.13-313
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.13"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.13-F253"
+  text: { am: "በብልሽት መመዝገቢያ ቅጹ ግርጌ ላይ የሚሞላው የትኛው ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው ስም፣ ፊርማና ቀን" }, correct: true }
+    - { text: { am: "የጥገና ባለሙያው ስም፣ ፊርማና ማህተም" } }
+    - { text: { am: "የተሽከርካሪው ባለቤት ሙሉ አድራሻ" } }
+    - { text: { am: "ነዳጅ የተቀዳበት ማደያ ስምና ቦታ" } }
+  explanation: { am: "የቅጹ ግርጌ የአሽከርካሪውን ስም፣ ፊርማና ቀን ይይዛል። (📖 3.5.13)" }

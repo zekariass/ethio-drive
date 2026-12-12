@@ -1,0 +1,285 @@
+# Questions whose primary book section is 3.1.1 (the engine and its three basic parts).
+# Written in our own words against the checklist facts/3.1.1.md. Upserted by code.
+
+- code: q-3.1.1-001
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F01"
+  text: { am: "ሞተር ምን ዓይነት ኃይልን ወደ ምን ዓይነት ኃይል ይቀይራል?" }
+  options:
+    - { text: { am: "የሙቀት ኃይልን ወደ ሜካኒካል ኃይል" }, correct: true }
+    - { text: { am: "ሜካኒካል ኃይልን ወደ ሙቀት ኃይል" } }
+    - { text: { am: "የኬሚካል ኃይልን ወደ ኤሌክትሪክ ኃይል" } }
+    - { text: { am: "የኤሌክትሪክ ኃይልን ወደ ኬሚካል ኃይል" } }
+  explanation: { am: "ሞተር የሙቀት ኃይልን ወደ ሜካኒካል ኃይል በመቀየር ተሽከርካሪውን የሚያንቀሳቅሰውን ጉልበት ያመነጫል። የኬሚካል ኃይልን ወደ ኤሌክትሪክ የሚቀይረው ባትሪ ነው። (📖 3.1.1)" }
+
+- code: q-3.1.1-002
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1-F01"
+  text: { am: "ሞተር የሙቀት ኃይልን ወደ ሜካኒካል ኃይል በመቀየር ተሽከርካሪውን የሚያንቀሳቅሰውን ጉልበት ያመነጫል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በማቀጣጠያ ስፍራው የተፈጠረውን የሙቀት ኃይል ሞተሩ ወደ ሜካኒካል ኃይል ይለውጣል። (📖 3.1.1)" }
+
+- code: q-3.1.1-003
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F02"
+  text: { am: "በአብዛኛዎቹ ተሽከርካሪዎች ላይ ሞተሩ የሚገኘው የት ነው?" }
+  options:
+    - { text: { am: "ከፊት ለፊት" }, correct: true }
+    - { text: { am: "ከኋላ በኩል" } }
+    - { text: { am: "ከተሳፋሪዎች ወንበር ስር" } }
+    - { text: { am: "ከጣሪያው ስር" } }
+  explanation: { am: "በአብዛኛዎቹ ተሽከርካሪዎች ላይ ሞተሩ የሚገኘው ከፊት ለፊት ነው። (📖 3.1.1)" }
+
+- code: q-3.1.1-004
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F03"
+  text: { am: "ሞተሩ ወደ ማቀጣጠያ ስፍራው የሚያስገባው ምንድነው?" }
+  options:
+    - { text: { am: "አየርን ብቻውን ወይም የአየርና የነዳጅ ድብልቅን" }, correct: true }
+    - { text: { am: "ውሃን ብቻውን ወይም የውሃና የነዳጅ ድብልቅን" } }
+    - { text: { am: "ዘይትን ብቻውን ወይም የዘይትና የነዳጅ ድብልቅን" } }
+    - { text: { am: "ነዳጅን ብቻውን ወይም የነዳጅና የውሃ ድብልቅን" } }
+  explanation: { am: "ሞተሩ አየርን ብቻውን ወይም የአየርና የነዳጅ ድብልቅን ወደ ማቀጣጠያ ስፍራው ያስገባል፤ ይህ ሲቀጣጠል ኃይል ይፈጠራል። (📖 3.1.1)" }
+
+- code: q-3.1.1-005
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F04"
+  text: { am: "በሞተሩ ማቀጣጠያ ስፍራ ውስጥ ያለው ድብልቅ የሚቀጣጠለው በምንድነው?" }
+  options:
+    - { text: { am: "በኤሌክትሪክ ብልጭታ ወይም በሙቀት" }, correct: true }
+    - { text: { am: "በውሃ ግፊት ወይም በአየር ፍሰት" } }
+    - { text: { am: "በዘይት ሰበቃ ወይም በጎማዎቹ ዙር ብቻ" } }
+    - { text: { am: "በራዲያተሩ ውሃ ወይም በቬንትሌተሩ አየር" } }
+  explanation: { am: "ድብልቁ በኤሌክትሪክ ብልጭታ ወይም በሙቀት ሲቀጣጠል ኃይል ይፈጠራል፤ ሞተሩም ይህን የሙቀት ኃይል ወደ ሜካኒካል ኃይል ይለውጣል። (📖 3.1.1)" }
+
+- code: q-3.1.1-006
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F05"
+  text: { am: "ሞተር የተዋቀረባቸው ሶስቱ መሰረታዊ ክፍሎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ሲሊንደር ሄድ፣ ሲሊንደር ብሎክ እና ኦይል ፓን" }, correct: true }
+    - { text: { am: "ራዲያተር፣ የውሃ ፓምፕ እና ቬንትሌተር" } }
+    - { text: { am: "ባትሪ፣ ኢግኒሽን ኮይል እና ዲስትሪቢውተር" } }
+    - { text: { am: "ፍሪሲዮን፣ ካምቢዮ እና ዲፈረንሻል" } }
+  explanation: { am: "ሞተር ተግባሩን የሚያከናውነው በሶስት መሰረታዊ ክፍሎች ተዋቅሮ ነው፦ ሲሊንደር ሄድ (ላይ)፣ ሲሊንደር ብሎክ (መካከል) እና ኦይል ፓን ወይም ሶቶኮፓ (ታች)። (📖 3.1.1)" }
+
+- code: q-3.1.1-007
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.1/01.png
+  status: published
+  sourceRef: "fact:3.1.1-F05"
+  text: { am: "በስዕሉ ላይ እንደሚታየው ዓይነት ሞተር የላይኛው ክፍል ምን ይባላል?" }
+  options:
+    - { text: { am: "ሲሊንደር ሄድ" }, correct: true }
+    - { text: { am: "ሲሊንደር ብሎክ" } }
+    - { text: { am: "ኦይል ፓን (ሶቶኮፓ)" } }
+    - { text: { am: "ራዲያተር" } }
+  explanation: { am: "የሞተሩ የላይኛው ክፍል ሲሊንደር ሄድ ነው፤ ሲሊንደር ብሎክ መካከል፣ ኦይል ፓን (ሶቶኮፓ) ደግሞ ከታች ይገኛሉ። (📖 3.1.1)" }
+
+- code: q-3.1.1-008
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F05"
+  text: { am: "የሞተሩ መካከለኛ ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "ሲሊንደር ብሎክ" }, correct: true }
+    - { text: { am: "ሲሊንደር ሄድ" } }
+    - { text: { am: "ኦይል ፓን (ሶቶኮፓ)" } }
+    - { text: { am: "ካርቡሬተር" } }
+  explanation: { am: "ሲሊንደር ብሎክ የሞተሩ መካከለኛ ክፍል ነው፤ ከላይ ሲሊንደር ሄድ፣ ከታች ኦይል ፓን ይገኛሉ። (📖 3.1.1)" }
+
+- code: q-3.1.1-009
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F06"
+  text: { am: "የአስገቢና የአስወጪ ቫልቮች የሚገኙት በየትኛው የሞተር ክፍል ውስጥ ነው?" }
+  options:
+    - { text: { am: "በሲሊንደር ሄድ" }, correct: true }
+    - { text: { am: "በሲሊንደር ብሎክ" } }
+    - { text: { am: "በኦይል ፓን (ሶቶኮፓ)" } }
+    - { text: { am: "በራዲያተር" } }
+  explanation: { am: "ሲሊንደር ሄድ የአስገቢና የአስወጪ ቫልቮችን ይይዛል። (📖 3.1.1)" }
+
+- code: q-3.1.1-010
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F07"
+  text: { am: "በቤንዚን ሞተር ላይ ካንዴላ (ስፓርክ ፕለግ) የሚገጠመው በየትኛው የሞተር ክፍል ላይ ነው?" }
+  options:
+    - { text: { am: "በሲሊንደር ሄድ" }, correct: true }
+    - { text: { am: "በሲሊንደር ብሎክ" } }
+    - { text: { am: "በኦይል ፓን (ሶቶኮፓ)" } }
+    - { text: { am: "በነዳጅ ማጠራቀሚያ ጋን" } }
+  explanation: { am: "በቤንዚን ሞተር ላይ ካንዴላ (ስፓርክ ፕለግ) የሚገኘው በሞተሩ የላይኛው ክፍል፣ በሲሊንደር ሄድ ላይ ነው። (📖 3.1.1)" }
+
+- code: q-3.1.1-011
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F08"
+  text: { am: "በናፍጣ ሞተር ላይ ሲሊንደር ሄዱ ከሚይዛቸው ክፍሎች ውስጥ የትኞቹ ይገኙበታል?" }
+  options:
+    - { text: { am: "ኢንጀክተር ኖዝልና ግሎ ፕለግ" }, correct: true }
+    - { text: { am: "ክራንክ ሻፍትና ኮኔክቲንግ ሮድ" } }
+    - { text: { am: "ፒስተንና ሲሊንደር" } }
+    - { text: { am: "ዲፕስቲክና የሞተር ዘይት" } }
+  explanation: { am: "በናፍጣ ሞተር ላይ ሲሊንደር ሄዱ ኢንጀክተር ኖዝልና ግሎ ፕለግ ይይዛል። ክራንክ ሻፍት፣ ኮኔክቲንግ ሮድ፣ ፒስተንና ሲሊንደር በሲሊንደር ብሎክ፣ ዘይቱና ዲፕስቲኩ ደግሞ በኦይል ፓን ውስጥ ናቸው። (📖 3.1.1)" }
+
+- code: q-3.1.1-012
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1-F07 fact:3.1.1-F08"
+  text: { am: "ካንዴላ (ስፓርክ ፕለግ) በናፍጣ ሞተር ሲሊንደር ሄድ ላይ የሚገጠም ክፍል ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ካንዴላ የሚገኘው በቤንዚን ሞተር ላይ ነው፤ በናፍጣ ሞተር ሲሊንደር ሄድ ላይ የሚገኙት ኢንጀክተር ኖዝልና ግሎ ፕለግ ናቸው። (📖 3.1.1)" }
+
+- code: q-3.1.1-013
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F09"
+  text: { am: "ከሚከተሉት ውስጥ በሲሊንደር ብሎክ ውስጥ የሚገኘው የቱ ነው?" }
+  options:
+    - { text: { am: "ክራንክ ሻፍት" }, correct: true }
+    - { text: { am: "ኢንጀክተር ኖዝል" } }
+    - { text: { am: "ግሎ ፕለግ" } }
+    - { text: { am: "የአስወጪ ቫልቭ" } }
+  explanation: { am: "ክራንክ ሻፍት በሲሊንደር ብሎክ ውስጥ ይገኛል። ኢንጀክተር ኖዝል፣ ግሎ ፕለግና ቫልቮቹ የሚገኙት በሲሊንደር ሄድ ላይ ነው። (📖 3.1.1)" }
+
+- code: q-3.1.1-014
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F09"
+  text: { am: "ከሚከተሉት ውስጥ ሲሊንደር ብሎክ ከሚይዛቸው ክፍሎች መካከል የማይመደበው የቱ ነው?" }
+  options:
+    - { text: { am: "የአስገቢ ቫልቭ" }, correct: true }
+    - { text: { am: "ፒስተን" } }
+    - { text: { am: "ኮኔክቲንግ ሮድ" } }
+    - { text: { am: "ሲሊንደር" } }
+  explanation: { am: "ሲሊንደር ብሎክ ሲሊንደር፣ ፒስተን፣ ኮኔክቲንግ ሮድ፣ ክራንክ ሻፍትና ካም ሻፍት ይይዛል። የአስገቢና የአስወጪ ቫልቮች ግን በሲሊንደር ሄድ ላይ ናቸው። (📖 3.1.1)" }
+
+- code: q-3.1.1-015
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F09"
+  text: { am: "ፒስተን፣ ኮኔክቲንግ ሮድ፣ ክራንክ ሻፍትና ካም ሻፍት የሚገኙት በየትኛው የሞተር ክፍል ውስጥ ነው?" }
+  options:
+    - { text: { am: "በሲሊንደር ብሎክ" }, correct: true }
+    - { text: { am: "በሲሊንደር ሄድ" } }
+    - { text: { am: "በኦይል ፓን (ሶቶኮፓ)" } }
+    - { text: { am: "በካርቡሬተር" } }
+  explanation: { am: "እነዚህ ክፍሎች በሞተሩ መካከለኛ ክፍል፣ በሲሊንደር ብሎክ ውስጥ ይገኛሉ። (📖 3.1.1)" }
+
+- code: q-3.1.1-016
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F10"
+  text: { am: "ሞተሩን ለማለስለስ የሚያገለግለው ዘይት የሚጠራቀመው በየትኛው ክፍል ውስጥ ነው?" }
+  options:
+    - { text: { am: "በኦይል ፓን (ሶቶኮፓ)" }, correct: true }
+    - { text: { am: "በሲሊንደር ሄድ (የሲሊንደር እናት)" } }
+    - { text: { am: "በራዲያተር" } }
+    - { text: { am: "በነዳጅ ማጠራቀሚያ ጋን (ሰልትዮ)" } }
+  explanation: { am: "ኦይል ፓን (ሶቶኮፓ) የሞተሩን የታችኛው ክፍል የሚሸፍን ሲሆን ሞተሩን የሚያለሰልሰውን ዘይት አጠራቅሞ ይይዛል። (📖 3.1.1)" }
+
+- code: q-3.1.1-017
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1-F10 fact:3.1.1-F05"
+  text: { am: "ኦይል ፓን (ሶቶኮፓ) የሞተሩን የታችኛው ክፍል ይሸፍናል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ኦይል ፓን የሞተሩ የታችኛው ክፍል ሲሆን የማለስለሻውን ዘይት ይይዛል። (📖 3.1.1)" }
+
+- code: q-3.1.1-018
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1-F11"
+  text: { am: "የሞተሩን የዘይት መጠን ለመለካት የሚያገለግለው ዲፕስቲክ የሚገባው በየትኛው ክፍል ውስጥ ነው?" }
+  options:
+    - { text: { am: "በኦይል ፓን (ሶቶኮፓ)" }, correct: true }
+    - { text: { am: "በራዲያተር" } }
+    - { text: { am: "በሲሊንደር ሄድ" } }
+    - { text: { am: "በነዳጅ ማጠራቀሚያ ጋን (ሰልትዮ)" } }
+  explanation: { am: "ዘይቱ የሚጠራቀመው በኦይል ፓን ውስጥ በመሆኑ መጠኑን የሚለካው ዲፕስቲክም የሚገባው በዚሁ ክፍል ውስጥ ነው። (📖 3.1.1)" }

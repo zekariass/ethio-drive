@@ -1,0 +1,158 @@
+# Questions whose primary book section is 7.2.1 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.2.1.md. Upserted by code.
+
+- code: q-7.2.1-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.1-F01"
+  text: { am: "የፈሳሽ ማጠራቀሚያ ጋኖች አሰራርና አወቃቀር የሚለያየው በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "እንደ ፈሳሹ ዓይነትና የጭነቱ መጠን" }, correct: true }
+    - { text: { am: "እንደ አሽከርካሪውና እንደ ባለቤቱ ፍላጎት" } }
+    - { text: { am: "እንደ ተሽከርካሪው ቀለምና የምርት ዘመን" } }
+    - { text: { am: "እንደ ጉዞው ርቀትና የመንገዱ ሁኔታ ብቻ" } }
+  explanation: { am: "የፈሳሽ ማጠራቀሚያ ጋኖች አሰራርና አወቃቀር እንደ ፈሳሹ ዓይነትና እንደ ጭነቱ መጠን በተለያየ ደረጃ ይሰራል። (📖 7.2.1)" }
+
+- code: q-7.2.1-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.1-F02"
+  text: { am: "በነዳጅ ማደያ ጣቢያዎች የሚገኙት የማጠራቀሚያ ጋኖች እንዴት ይቀመጣሉ?" }
+  options:
+    - { text: { am: "መሬት ውስጥ ይቀበራሉ" }, correct: true }
+    - { text: { am: "በበርሜል ታሽገው ይቀመጣሉ" } }
+    - { text: { am: "በቦቴ ላይ ይገጠማሉ" } }
+    - { text: { am: "በህንጻ ጣሪያ ላይ ይሰቀላሉ" } }
+  explanation: { am: "ከጋን ዓይነቶች መካከል በነዳጅ ማደያ ጣቢያዎች ያሉት ጋኖች መሬት ውስጥ የሚቀበሩ ናቸው። በቦቴ ላይ የሚገጠሙና በበርሜል የሚታሸጉ ሌሎች ዓይነቶች ናቸው። (📖 7.2.1)" }
+
+- code: q-7.2.1-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.1-F02"
+  text: { am: "ከሚከተሉት ውስጥ በማጠራቀሚያ ጋን ዓይነቶች ምሳሌነት ያልተጠቀሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "በተሳፋሪ አውቶቡስ ጣሪያ ላይ የሚታሰሩ ጋኖች" }, correct: true }
+    - { text: { am: "በነዳጅ ማመላለሻ ቦቴዎች ላይ የሚገጠሙ ጋኖች" } }
+    - { text: { am: "በጋዝ ማመላለሻ ተሽከርካሪዎች ላይ የሚገጠሙ ጋኖች" } }
+    - { text: { am: "ለውሃ ማመላለሻ የሚያገለግሉ ጋኖች" } }
+  explanation: { am: "የጋን ዓይነቶች ምሳሌዎች በቦቴዎች፣ በጋዝ ማመላለሻ ተሽከርካሪዎች፣ በማደያ ጣቢያ መሬት ውስጥ፣ በበርሜልና ለውሃ ማመላለሻ የሚውሉ ናቸው። በአውቶቡስ ጣሪያ ላይ የሚታሰር ጋን አልተጠቀሰም። (📖 7.2.1)" }
+
+- code: q-7.2.1-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.1-F03"
+  text: { am: "የጋን ዓይነቶች የተለያዩ በመሆናቸው የፈሳሽ ጭነት ከመጫኑ በፊት ምን ማረጋገጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ትክክለኛው የማጠራቀሚያ ጋን መሆኑን" }, correct: true }
+    - { text: { am: "የጋኑ ቀለም ማራኪ መሆኑን" } }
+    - { text: { am: "ጋኑ ከፊል ነዳጅ መያዙን" } }
+    - { text: { am: "የጋኑ ክዳኖች በሙሉ ክፍት መሆናቸውን" } }
+  explanation: { am: "ጋኖች ለተለያዩ አገልግሎቶች ስለሚሰሩ የፈሳሽ ጭነት ከመጫኑ በፊት ትክክለኛው የማጠራቀሚያ ጋን መሆኑን አስቀድሞ ማረጋገጥ ያስፈልጋል። (📖 7.2.1)" }
+
+- code: q-7.2.1-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.1-F04"
+  text: { am: "የማጠራቀሚያ ጋን ዝገትን በተመለከተ ምን ዓይነት ባህሪ ሊኖረው ይገባል?" }
+  options:
+    - { text: { am: "ዝገትን በከፍተኛ ደረጃ የሚከላከል" }, correct: true }
+    - { text: { am: "በቀላሉ የሚዝግ" } }
+    - { text: { am: "ዝገት ቢኖረውም ችግር የሌለው" } }
+    - { text: { am: "ዝገትን የሚከላከለው ባዶ ሲሆን ብቻ" } }
+  explanation: { am: "የማጠራቀሚያ ጋን በውስጡ ያለውን ፈሳሽ በአግባቡ እንዲይዝ ዝገትን በከፍተኛ ደረጃ የሚከላከል መሆን አለበት። (📖 7.2.1)" }
+
+- code: q-7.2.1-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.1-F05"
+  text: { am: "ከሚከተሉት ውስጥ የማጠራቀሚያ ጋን ሊያሟላው የሚገባ ባህሪ የትኛው ነው?" }
+  options:
+    - { text: { am: "በቀላሉ የማይቀደድና የማይበሳ" }, correct: true }
+    - { text: { am: "ሙቀትን በቀላሉ ወደ ውስጥ የሚያስተላልፍ" } }
+    - { text: { am: "ምንም ዓይነት ማስተንፈሻ የሌለው" } }
+    - { text: { am: "ቀጭንና በቀላሉ የሚታጠፍ" } }
+  explanation: { am: "ጋኑ በቀላሉ የማይቀደድና የማይበሳ መሆን አለበት። ሙቀትን መከላከልና የሙቀት ማስተንፈሻ ክፍል መኖርም ከጋን ባህሪያት መካከል ናቸው። (📖 7.2.1)" }
+
+- code: q-7.2.1-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.1-F06 fact:7.2.1-F07 fact:7.2.1-F10 fact:7.2.1-F11"
+  text: { am: "ከሚከተሉት ውስጥ የማጠራቀሚያ ጋን ሊያሟላው ከሚገባው ባህሪ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሙቀትን በቀላሉ የሚያስተላልፍ" }, correct: true }
+    - { text: { am: "ብክለት የማያስከትል" } }
+    - { text: { am: "የጭነቱን ሚዛን የሚጠብቅ" } }
+    - { text: { am: "የማያፈስና የማያንጠባጥብ" } }
+  explanation: { am: "ጋኑ ሙቀትን የሚከላከል መሆን አለበት እንጂ ሙቀትን በቀላሉ የሚያስተላልፍ መሆን የለበትም። ብክለት አለማስከተል፣ የጭነቱን ሚዛን መጠበቅና አለማፍሰስ የጋን ባህሪያት ናቸው። (📖 7.2.1)" }
+
+- code: q-7.2.1-008
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.1-F08"
+  text: { am: "የፈሳሽ ማጠራቀሚያ ጋን የሙቀት ማስተንፈሻ ክፍል ሊኖረው ይገባል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የሙቀት ማስተንፈሻ ክፍል መኖር የማጠራቀሚያ ጋን ሊያሟላቸው ከሚገቡ ባህሪያት አንዱ ነው። (📖 7.2.1)" }
+
+- code: q-7.2.1-009
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.1-F09 fact:7.2.1-F11"
+  text: { am: "ከሚከተሉት ውስጥ የማጠራቀሚያ ጋን ሊያሟላቸው የሚገቡ ሁለት ባህሪያት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ባዕድ ነገሮችን የሚከላከልና ሙቀትን የሚከላከል" }, correct: true }
+    - { text: { am: "ባዕድ ነገሮችን የሚያስገባና ሙቀትን የሚከላከል" } }
+    - { text: { am: "ባዕድ ነገሮችን የሚከላከልና ሙቀትን የሚያስተላልፍ" } }
+    - { text: { am: "ባዕድ ነገሮችን የሚያስገባና ሙቀትን የሚያስተላልፍ" } }
+  explanation: { am: "ጋኑ ከውጭ የሚመጡ ባዕድ ነገሮችን መከላከልና ሙቀትን መከላከል አለበት፤ ይህም የተጫነው ፈሳሽ እንዳይበከልና እንዳይሞቅ ይረዳል። (📖 7.2.1)" }
+
+- code: q-7.2.1-010
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.1-F10"
+  text: { am: "የማጠራቀሚያ ጋን ትንሽ ቢያንጠባጥብም የጋን ባህሪ መስፈርቱን ያሟላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የማጠራቀሚያ ጋን የማያፈስና የማያንጠባጥብ መሆን አለበት። (📖 7.2.1)" }

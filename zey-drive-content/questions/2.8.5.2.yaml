@@ -1,0 +1,128 @@
+# Questions whose primary book section is 2.8.5.2 (external causes of traffic accidents).
+# Written in our own words against facts/2.8.5.2.md. Upserted by code.
+
+- code: q-2.8.5.2-001
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.2-F01"
+  text: { am: "ከሚከተሉት ውስጥ ከትራፊክ አደጋ ውጫዊ ምክንያቶች ውስጥ የማይመደበው የቱ ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው ጤና" }, correct: true }
+    - { text: { am: "የአካባቢ ሁኔታ" } }
+    - { text: { am: "የተሽከርካሪ ሁኔታ" } }
+    - { text: { am: "የእግረኞች የግንዛቤ እጥረት" } }
+  explanation: { am: "ውጫዊ ምክንያቶች ከአሽከርካሪው ቁጥጥር ውጭ ያሉት የአካባቢ፣ የተሽከርካሪ፣ የእግረኞችና የህግ አስፈጻሚ አካላት ሁኔታዎች ናቸው፤ የአሽከርካሪው ጤና ውስጣዊ ምክንያት ነው። (📖 2.8.5.2)" }
+
+- code: q-2.8.5.2-002
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.2-F02"
+  text: { am: "የመንገዱ፣ የአየሩና የትራፊኩ ሁኔታ ከውጫዊ የአደጋ ምክንያቶች ውስጥ በየትኛው ስር ይመደባሉ?" }
+  options:
+    - { text: { am: "የአካባቢ ሁኔታ" }, correct: true }
+    - { text: { am: "የተሽከርካሪ ሁኔታ" } }
+    - { text: { am: "የእግረኞች ሁኔታ" } }
+    - { text: { am: "የህግ አስፈጻሚ አካላት ሁኔታ" } }
+  explanation: { am: "የመንገድ፣ የአየርና የትራፊክ ሁኔታ የአካባቢ ሁኔታ ምሳሌዎች ናቸው። (📖 2.8.5.2)" }
+
+- code: q-2.8.5.2-003
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.8.5.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.5.2-F02"
+  text: { am: "የአየር ሁኔታ ከትራፊክ አደጋ ውጫዊ ምክንያቶች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የአየሩ ሁኔታ ከመንገዱና ከትራፊኩ ሁኔታ ጋር የአካባቢ ሁኔታ ተብሎ ከውጫዊ ምክንያቶች ውስጥ ይመደባል። (📖 2.8.5.2)" }
+
+- code: q-2.8.5.2-004
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.2-F03"
+  text: { am: "የተሽከርካሪ ሁኔታ እንደ ውጫዊ የአደጋ ምክንያት ሲጠቀስ ምንን ያመለክታል?" }
+  options:
+    - { text: { am: "የተለያዩ የተሽከርካሪ ክፍሎች የቴክኒክ ችግሮችን" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ቀለም፣ ቅርጽና ውጫዊ ዲዛይን" } }
+    - { text: { am: "ተሽከርካሪው የተመረተበትን አገርና የአምራቹን ስም" } }
+    - { text: { am: "የተሽከርካሪውን የገበያ ዋጋና የመድን ሽፋን" } }
+  explanation: { am: "የተሽከርካሪ ሁኔታ ሲባል የተለያዩ የተሽከርካሪ ክፍሎች የቴክኒክ ችግሮች ማለት ነው። (📖 2.8.5.2)" }
+
+- code: q-2.8.5.2-005
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.2-F03"
+  text: { am: "የተሽከርካሪው ፍሬን በቴክኒክ ብልሽት ምክንያት ባለመስራቱ አደጋ ደረሰ። ይህ የአደጋ ምክንያት በየትኛው ይመደባል?" }
+  options:
+    - { text: { am: "የተሽከርካሪ ሁኔታ (ውጫዊ ምክንያት)" }, correct: true }
+    - { text: { am: "የአካባቢ ሁኔታ (ውጫዊ ምክንያት)" } }
+    - { text: { am: "የአሽከርካሪው ጤና (ውስጣዊ ምክንያት)" } }
+    - { text: { am: "የአሽከርካሪው ድካም (ውስጣዊ ምክንያት)" } }
+  explanation: { am: "የተሽከርካሪ ክፍሎች የቴክኒክ ችግር የተሽከርካሪ ሁኔታ ተብሎ ከውጫዊ ምክንያቶች ውስጥ ይመደባል። (📖 2.8.5.2)" }
+
+- code: q-2.8.5.2-006
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.2-F04"
+  text: { am: "ከእግረኞች ጋር በተያያዘ የሚጠቀሰው ውጫዊ የአደጋ ምክንያት የቱ ነው?" }
+  options:
+    - { text: { am: "የእግረኞች የግንዛቤ እጥረት" }, correct: true }
+    - { text: { am: "የእግረኛ መሻገሪያዎች መብዛት" } }
+    - { text: { am: "የእግረኞች ቁጥር መቀነስ" } }
+    - { text: { am: "የእግረኛ መሄጃዎች መስፋት" } }
+  explanation: { am: "የእግረኞች የትራፊክ ግንዛቤ እጥረት ከአሽከርካሪው ቁጥጥር ውጭ የሆነ ውጫዊ የአደጋ ምክንያት ነው። (📖 2.8.5.2)" }
+
+- code: q-2.8.5.2-007
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.2-F05"
+  text: { am: "ከህግ አስፈጻሚ አካላት ጋር በተያያዘ ለትራፊክ አደጋ መንስኤ የሚሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ህግን የማስፈጸም አቅም ማነስ" }, correct: true }
+    - { text: { am: "ህግን በጥብቅ ማስፈጸም" } }
+    - { text: { am: "የትራፊክ ምልክቶችን መትከል" } }
+    - { text: { am: "ለአሽከርካሪዎች ስልጠና መስጠት" } }
+  explanation: { am: "የህግ አስፈጻሚ አካላት ህግን የማስፈጸም አቅም ሲያንሳቸው ለትራፊክ አደጋ መንስኤ ይሆናል። (📖 2.8.5.2)" }
+
+- code: q-2.8.5.2-008
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.2-F04"
+  text: { am: "ስለ ትራፊክ ደህንነት ግንዛቤ የሌለው እግረኛ ሳያይ በድንገት መንገድ አቋርጦ አደጋ ደረሰ። ይህ የአደጋ ምክንያት በየትኛው ይመደባል?" }
+  options:
+    - { text: { am: "የእግረኞች የግንዛቤ እጥረት (ውጫዊ ምክንያት)" }, correct: true }
+    - { text: { am: "የተሽከርካሪ ሁኔታ (ውጫዊ ምክንያት)" } }
+    - { text: { am: "የአሽከርካሪው ዕድሜ (ውስጣዊ ምክንያት)" } }
+    - { text: { am: "የአሽከርካሪው ጤና (ውስጣዊ ምክንያት)" } }
+  explanation: { am: "የእግረኞች የግንዛቤ እጥረት ከአሽከርካሪው ቁጥጥር ውጭ ስለሆነ ከውጫዊ የአደጋ ምክንያቶች ውስጥ ይመደባል። (📖 2.8.5.2)" }

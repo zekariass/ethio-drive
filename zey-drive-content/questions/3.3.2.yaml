@@ -1,0 +1,113 @@
+# Questions whose primary book section is 3.3.2 (light trailer for a car).
+# Written in our own words against the checklist facts/3.3.2.md. Upserted by code.
+# F06 (the trailer's name) is [CONFIRM] (ch03 review item 6) and is not asked.
+
+- code: q-3.3.2-001
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.2-F01"
+  text: { am: "አውቶሞቢል ቀላል ተሳቢ የሚቀጠልለት መቼ ነው?" }
+  options:
+    - { text: { am: "ተጨማሪ ጭነት መጫን ሲያስፈልገው" }, correct: true }
+    - { text: { am: "ተጨማሪ ተሳፋሪዎችን በጎኑ ለመያዝ ሲፈልግ" } }
+    - { text: { am: "ከባድ ማሽነሪዎችን ማጓጓዝ ሲያስፈልገው" } }
+    - { text: { am: "በቁልቁለት መንገድ ላይ ፍሬኑን ለማገዝ" } }
+  explanation: { am: "አውቶሞቢል ተጨማሪ ጭነት መጫን ሲያስፈልገው ቀላል ተሳቢ ሊቀጠልለት ይችላል። (📖 3.3.2)" }
+
+- code: q-3.3.2-002
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.2-F02"
+  text: { am: "የአውቶሞቢል ቀላል ተሳቢ ስንት እግር አለው?" }
+  options:
+    - { text: { am: "ሁለት" }, correct: true }
+    - { text: { am: "አንድ" } }
+    - { text: { am: "አራት" } }
+    - { text: { am: "ስድስት" } }
+  explanation: { am: "የአውቶሞቢል ቀላል ተሳቢ ባለሁለት እግር ነው። (📖 3.3.2)" }
+
+- code: q-3.3.2-003
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.2-F02"
+  text: { am: "የአውቶሞቢል ቀላል ተሳቢ ምን ዓይነት ጭነት መሸከም ይችላል?" }
+  options:
+    - { text: { am: "ቀላል የፈሳሽ ጋን፣ ሻንጣዎችና ሌሎች የተለያዩ ዕቃዎች" }, correct: true }
+    - { text: { am: "ከባድ ማሽነሪዎችና ወጥ የሆኑ ከባድ የግንባታ ጭነቶች" } }
+    - { text: { am: "ተጨማሪ ተሳፋሪዎች ብቻ" } }
+    - { text: { am: "በሌላ ተሽከርካሪ ሊጫኑ የማይችሉ ከባድና ወጥ የሆኑ ጭነቶች" } }
+  explanation: { am: "የአውቶሞቢል ቀላል ተሳቢ ቀላል የፈሳሽ ጋን፣ ሻንጣዎችንና ሌሎች የተለያዩ ዕቃዎችን መሸከም ይችላል። ከባድ ማሽነሪዎችን የሚያጓጉዘው ሎው ቤድ ተሳቢ ነው። (📖 3.3.2)" }
+
+- code: q-3.3.2-004
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.3.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.3.2-F03"
+  text: { am: "አብዛኞቹ አውቶሞቢሎች ቀላል ተሳቢ መቀጠል እንዲችሉ ከኋላ በኩል ተሳቢ የሚገጠምበት ክፍል አላቸው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አብዛኞቹ አውቶሞቢሎች ከኋላ በኩል ተሳቢ የሚገጠምበት ክፍል አላቸው። (📖 3.3.2)" }
+
+- code: q-3.3.2-005
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.2-F04"
+  text: { am: "የአውቶሞቢል ቀላል ተሳቢ ከተሽከርካሪው የኤሌክትሪክ ኃይል የሚያገኝበት መገናኛ መስመር የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ከኋላው አስፈላጊ መብራቶች ሊኖሩት ስለሚገባ" }, correct: true }
+    - { text: { am: "የተሳቢው ፍሬን በኤሌክትሪክ ስለሚሰራ" } }
+    - { text: { am: "የተሳቢው ጎማዎች በሞተር ስለሚሽከረከሩ" } }
+    - { text: { am: "የተሳቢው የፊት እግሮች ከመሪው ጋር ስለሚዞሩ" } }
+  explanation: { am: "የሚቀጠሉት ተሳቢዎች ከኋላቸው አስፈላጊ መብራቶች ሊኖሯቸው ይገባል፤ ስለዚህ ከተሽከርካሪው የኤሌክትሪክ ኃይል የሚያገኙበት መገናኛ መስመር አላቸው። (📖 3.3.2)" }
+
+- code: q-3.3.2-006
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.2-F05"
+  text: { am: "የአውቶሞቢል ቀላል ተሳቢ የትኛው መስመር የለውም?" }
+  options:
+    - { text: { am: "የፍሬን መስመር" }, correct: true }
+    - { text: { am: "የመብራት (የኤሌክትሪክ) መስመር" } }
+    - { text: { am: "ከአውቶሞቢሉ ጋር የሚገናኝበት ክፍል" } }
+    - { text: { am: "የኋላ መብራቶች" } }
+  explanation: { am: "የአውቶሞቢል ቀላል ተሳቢዎች የመብራት ኃይል ቢኖራቸውም የፍሬን መስመር የላቸውም። (📖 3.3.2)" }
+
+- code: q-3.3.2-007
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.2-F04 fact:3.3.2-F05"
+  text: { am: "አንድ አሽከርካሪ በአውቶሞቢሉ ላይ ቀላል ተሳቢ ቀጠለ። ከተሽከርካሪው ጋር ማገናኘት ያለበት የተሳቢው መስመር የቱ ነው?" }
+  options:
+    - { text: { am: "የኋላ መብራቶቹን የሚያበራው የኤሌክትሪክ መስመር ብቻ" }, correct: true }
+    - { text: { am: "የአየር (የንፋስ) የፍሬን መስመርና የኤሌክትሪክ መስመር" } }
+    - { text: { am: "የፍሬን ዘይት መስመር ብቻ" } }
+    - { text: { am: "የአየር (የንፋስ) የፍሬን መስመር ብቻ" } }
+  explanation: { am: "የአውቶሞቢል ቀላል ተሳቢ ለኋላ መብራቶቹ የኤሌክትሪክ መገናኛ መስመር አለው፤ የፍሬን መስመር ግን የለውም። (📖 3.3.2)" }

@@ -1,0 +1,204 @@
+# Questions whose primary book section is 9.3 (obeying riding rules, motorcycle).
+# Written in our own words against facts/9.3.md. Upserted by code.
+
+- code: q-9.3-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.3-F03"
+  text: { am: "የሞተር ሳይክል አሽከርካሪ ከማሽከርከሩ በፊትና በሚያሽከረክርበት ጊዜ ምን መልበስ አለበት?" }
+  options:
+    - { text: { am: "የሞተር ሳይክል አልባሳትንና የራስ ቆብን" }, correct: true }
+    - { text: { am: "ቀላል የስፖርት ልብስና የጨርቅ ኮፍያን" } }
+    - { text: { am: "የዝናብ ልብስን ብቻ" } }
+    - { text: { am: "ማንኛውንም የዕለት ተዕለት ልብስና ጫማ" } }
+  explanation: { am: "ሞተረኛው ከማሽከርከሩ በፊትም ሆነ በሚያሽከረክርበት ጊዜ የሞተር ሳይክል አልባሳትን መልበስና የራስ ቆብ ማድረግ አለበት። (📖 9.3)" }
+
+- code: q-9.3-002
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.3-F04"
+  text: { am: "ሞተረኛ በሚያሽከረክርበት ጊዜ ቢያንስ አንድ እጁ በእጀታው ላይ መሆን አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሞተረኛው ቢያንስ አንድ እጁን በእጀታው ላይ ማድረግ አለበት፤ ሌላው እጅ ለምሳሌ የእጅ ምልክት ለመስጠት ሊነሳ ይችላል። (📖 9.3)" }
+
+- code: q-9.3-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.3-F04 fact:9.3-F07"
+  text: { am: "አንድ ሞተረኛ ረድፍ ለመቀየር በግራ እጁ የእጅ ምልክት እየሰጠ ነው። በዚህ ጊዜ ቀኝ እጁ የት መሆን አለበት?" }
+  options:
+    - { text: { am: "በእጀታው ላይ" }, correct: true }
+    - { text: { am: "ምልክቱን ለማጠናከር ወደ ላይ የተነሳ" } }
+    - { text: { am: "የራስ ቆቡን በማስተካከል ላይ" } }
+    - { text: { am: "በጉልበቱ ላይ ያረፈ" } }
+  explanation: { am: "በሚያሽከረክርበት ጊዜ ቢያንስ አንድ እጅ በእጀታው ላይ መሆን አለበት፤ አንዱ እጅ ምልክት ሲሰጥ ሌላው እጀታውን ይይዛል። (📖 9.3)" }
+
+- code: q-9.3-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.3-F05"
+  text: { am: "ሞተር ሳይክሉ በሚነዳበት ወቅት ሞተረኛው እግሮቹን የት ማሳረፍ አለበት?" }
+  options:
+    - { text: { am: "ሁለቱንም የእግር ጣቶቹን በመርገጫዎቹ ላይ" }, correct: true }
+    - { text: { am: "አንዱን በመርገጫው ላይ፣ ሌላውን መሬት ላይ" } }
+    - { text: { am: "ሚዛን ለመጠበቅ ሁለቱንም መሬት እያስነካ" } }
+    - { text: { am: "ከሞተሩ ጎን ወደ ታች ዘና አድርጎ አንጠልጥሎ" } }
+  explanation: { am: "ሞተር ሳይክሉ በሚነዳበት ጊዜ ሁለቱም የእግር ጣቶች በመርገጫዎቹ ላይ ማረፍ አለባቸው፤ ይህም ሚዛንንና ቁጥጥርን ይጠብቃል። (📖 9.3)" }
+
+- code: q-9.3-005
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.3-F02"
+  text: { am: "የሞተር ሳይክል አሽከርካሪ ከማሽከርከሩ በፊት ሁለቱንም እግሮቹን በትክክል ማስቀመጥ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሁለቱንም እግሮች በትክክል ማስቀመጥ ከመነሳት በፊት ከሚጠበቁት ደንቦች አንዱ ነው። (📖 9.3)" }
+
+- code: q-9.3-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.3-F06"
+  text: { am: "ደህንነቱ የተረጋገጠ የራስ ቆብ ማድረግ ለሞተረኛው ዋናው ጥቅሙ ምንድን ነው?" }
+  options:
+    - { text: { am: "አደጋ ሲደርስ የጭንቅላት ጉዳትን ይቀንሳል" }, correct: true }
+    - { text: { am: "ሞተር ሳይክሉን በፍጥነት ለማሽከርከር ያስችለዋል" } }
+    - { text: { am: "የእጅ ምልክት መስጠትን አላስፈላጊ ያደርገዋል" } }
+    - { text: { am: "በምሽት ያለ ግንባር መብራት እንዲጓዝ ያስችለዋል" } }
+  explanation: { am: "ደህንነቱ የተረጋገጠ የራስ ቆብ አደጋ ሲደርስ በጭንቅላት ላይ የሚደርሰውን ጉዳት ይቀንሳል። (📖 9.3)" }
+
+- code: q-9.3-007
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.3-F07"
+  text: { am: "ሞተረኛ ሲያቆም፣ ረድፍ ሲቀይር ወይም ሲቀድም በእጅ ምልክት ማሳወቅ ያለበት ለማን ነው?" }
+  options:
+    - { text: { am: "ከኋላው ላሉ የመንገድ ተጠቃሚዎች" }, correct: true }
+    - { text: { am: "ከፊቱ ለሚመጡ እግረኞች ብቻ" } }
+    - { text: { am: "በመንገዱ ዳር ለቆሙ ሰዎችና ፖሊሶች ብቻ" } }
+    - { text: { am: "ከኋላው በሞተሩ ላይ ለተቀመጠው ተሳፋሪ ብቻ" } }
+  explanation: { am: "የእጅ ምልክቱ ለኋላ ተከታዮች ነው፤ ሞተረኛው ምን ሊያደርግ እንደሆነ አውቀው እንዲዘጋጁ ከኋላው ላሉ የመንገድ ተጠቃሚዎች ያሳውቃል። (📖 9.3)" }
+
+- code: q-9.3-008
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.3-F07"
+  text: { am: "ሞተረኛ በእጅ ምልክት ማሳወቅ ከሚገባው ሁኔታዎች ውስጥ ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ቀጥታ በረድፉ ውስጥ ሲጓዝ" }, correct: true }
+    - { text: { am: "ከአንዱ ረድፍ ወደ ሌላው ሲቀይር" } }
+    - { text: { am: "ሌላውን ተሽከርካሪ ሲቀድም" } }
+    - { text: { am: "ከቆመበት ቦታ ሲነሳ" } }
+  explanation: { am: "የእጅ ምልክት የሚያስፈልገው ሲያቆም፣ ከቆመበት ሲነሳ፣ ረድፍ ሲቀይር፣ ሲቀድምና መንገድ ማቋረጥ ሲፈልግ ነው፤ ቀጥታ ሲጓዝ ምልክት አያስፈልግም። (📖 9.3)" }
+
+- code: q-9.3-009
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.3-F08"
+  text: { am: "በምሽት ማሽከርከር ለሞተር ሳይክል በጣም አደገኛ የሚሆንበት ምክንያት የትኛው ነው?" }
+  options:
+    - { text: { am: "እንስሳትን መግጨትና ኩርባዎችን መሳት ስለሚያጋጥም" }, correct: true }
+    - { text: { am: "ሞተሩ በምሽት ቅዝቃዜ በቀላሉ ስለሚበላሽ" } }
+    - { text: { am: "በምሽት የፍጥነት ወሰን ደንብ ስለማይሰራ" } }
+    - { text: { am: "በምሽት የእጅ ምልክት መስጠት በህግ ስለተከለከለ" } }
+  explanation: { am: "በምሽት በመንገድ ላይ እንስሳትን የመግጨት፣ ኩርባዎችን የመሳትና የመንገዱን ችግሮች ያለማየት አደጋዎች ስለሚያጋጥሙ ማሽከርከሩ በጣም አደገኛ ነው። (📖 9.3)" }
+
+- code: q-9.3-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.3-F11"
+  text: { am: "መንታ ባልሆነ መንገድ ላይ ሁሉም አሽከርካሪዎች የትኛውን የመንገዱን ጠርዝ ይዘው ማሽከርከር አለባቸው?" }
+  options:
+    - { text: { am: "የቀኝ ጠርዙን" }, correct: true }
+    - { text: { am: "የግራ ጠርዙን" } }
+    - { text: { am: "የመንገዱን መሀል" } }
+    - { text: { am: "ትራፊኩ ያነሰበትን ማንኛውንም ጠርዝ" } }
+  explanation: { am: "መንታ ባልሆነ መንገድ ላይ ሁሉም አሽከርካሪዎች የመንገዱን የቀኝ ጠርዝ ይዘው ይጓዛሉ። (📖 9.3)" }
+
+- code: q-9.3-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.3-F12"
+  text: { am: "የሞተር ሳይክል አሽከርካሪ የመንገዱን የቀኝ ጠርዝ ይዞ ከማሽከርከር ሊወጣ የሚችለው መቼ ነው?" }
+  options:
+    - { text: { am: "አስገዳጅ ሁኔታ ሲያጋጥመው" }, correct: true }
+    - { text: { am: "ሞተር ሳይክል ስለሆነ በፈለገው ጊዜ" } }
+    - { text: { am: "በምሽት ሰዓት ሲጓዝ" } }
+    - { text: { am: "ከሌሎች ፈጥኖ መሄድ ሲፈልግ" } }
+  explanation: { am: "ሞተረኛው ከሌሎች አሽከርካሪዎች ሳይለይ አስገዳጅ ሁኔታ ካላጋጠመው በስተቀር በማንኛውም ሰዓት የመንገዱን የቀኝ ጠርዝ ይዞ መጓዝ አለበት። (📖 9.3)" }
+
+- code: q-9.3-012
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.3-F11 fact:9.3-F12"
+  text: { am: "ሞተር ሳይክል አነስተኛ ስለሆነ፣ መንታ ባልሆነ መንገድ ላይ ሞተረኛው የመንገዱን ግራ ጠርዝ ይዞ መሄድ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሞተረኛውም ከሌሎች አሽከርካሪዎች ሳይለይ የመንገዱን የቀኝ ጠርዝ ይዞ መጓዝ አለበት። (📖 9.3)" }
+
+- code: q-9.3-013
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.3-F13"
+  text: { am: "ሞተረኛ አንጸባራቂ ቀለም ያለው ልብስና አንጸባራቂ የራስ ቆብ የሚጠቀመው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በሌሎች መንገድ ተጠቃሚዎች በቀላሉ እንዲታይ" }, correct: true }
+    - { text: { am: "የትራፊክ ፖሊስ አባል መሆኑን ለማሳየት" } }
+    - { text: { am: "የሰውነቱን ሙቀት በብርድ ለመጠበቅ" } }
+    - { text: { am: "ከመንገዱ አቧራና ጭቃ ልብሱን ለመጠበቅ" } }
+  explanation: { am: "አንጸባራቂ ልብስና የራስ ቆብ ሞተረኛውን በሌሎች ዘንድ በቀላሉ እንዲታይ በማድረግ ራሱንም ሆነ ሌሎችን ከድንገተኛ አደጋ ይጠብቃሉ። (📖 9.3)" }

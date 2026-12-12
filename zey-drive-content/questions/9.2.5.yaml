@@ -1,0 +1,288 @@
+# Questions whose primary book section is 9.2.5 (speed and following distance, motorcycle).
+# Written in our own words against facts/9.2.5.md. Upserted by code.
+
+- code: q-9.2.5-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F02"
+  text: { am: "ሞተረኛ ከሌሎች ተሽከርካሪዎች ጋር በጣም ተጠጋግቶ ማሽከርከሩ ምን ያስከትላል?" }
+  options:
+    - { text: { am: "ለአደጋ ዋነኛ ምክንያት ሆኖ ግጭቶችን ያበዛል" }, correct: true }
+    - { text: { am: "የትራፊኩን ፍሰት በማፋጠን አደጋን ይቀንሳል" } }
+    - { text: { am: "ሌሎች አሽከርካሪዎች በቀላሉ እንዲያዩት ያደርጋል" } }
+    - { text: { am: "ድንገት ፍሬን የመያዝን አስፈላጊነት ያስቀራል" } }
+  explanation: { am: "በጣም ተጠጋግቶ ማሽከርከር ከፊት ያለው ድንገት ሲቆም ለማሰብና ለመወሰን ጊዜ ስለማይሰጥ ለአደጋ ዋነኛ ምክንያት ሲሆን ግጭቶችንም ያበዛል። (📖 9.2.5)" }
+
+- code: q-9.2.5-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F01"
+  text: { am: "የሞተር ሳይክል አሽከርካሪ በሚጓዝበት ጊዜ እንዴት ማሽከርከር አለበት?" }
+  options:
+    - { text: { am: "ፍጥነቱን ተቆጣጥሮና የመንገዱን አቅጣጫ ጠብቆ" }, correct: true }
+    - { text: { am: "ከፊቱ ያለውን ተሽከርካሪ ተጠግቶ እየተከተለ" } }
+    - { text: { am: "ረድፉን በተደጋጋሚ እየቀያየረ" } }
+    - { text: { am: "ፍጥነቱን እንደ ስሜቱና ፍላጎቱ እየቀያየረ" } }
+  explanation: { am: "ሞተረኛው ፍጥነቱን ተቆጣጥሮና የመንገዱን አቅጣጫ ጠብቆ መጓዝ አለበት፤ መጠጋጋትና መስመር መቀያየር ለአደጋ ያጋልጣሉ። (📖 9.2.5)" }
+
+- code: q-9.2.5-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F06"
+  text: { am: "ሞተረኛ በሚጓዝበት ጊዜ የአየሩን ሁኔታ በተመለከተ በዋናነት ምን ማስተዋል አለበት?" }
+  options:
+    - { text: { am: "ምን ያህል ርቀት ድረስ ለማየት እንደሚያስችል" }, correct: true }
+    - { text: { am: "የሚቀጥለው ቀን የአየር ትንበያ ምን እንደሚል" } }
+    - { text: { am: "የአካባቢው የአየር ሙቀት በዲግሪ ስንት እንደሆነ" } }
+    - { text: { am: "የአየሩ ሁኔታ የሞተሩን ቀለም ምን ያህል እንደሚያደበዝዝ" } }
+  explanation: { am: "ዝናብ፣ ጭጋግ ወይም ጨለማ እይታን ያሳጥራሉ፤ ስለዚህ ሞተረኛው የአየሩ ሁኔታ ምን ያህል ርቀት ድረስ ለማየት እንደሚያስችል አስተውሎ ፍጥነቱንና ርቀቱን ማስተካከል አለበት። (📖 9.2.5)" }
+
+- code: q-9.2.5-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F08"
+  text: { am: "ሞተረኛው በሚጓዝበት ጊዜ የራሱን ንቃትና ቅልጥፍና ማስተዋል አለበት። ይህ ምንን ያመለክታል?" }
+  options:
+    - { text: { am: "አደጋን ፈጥኖ የመከላከል ችሎታውን" }, correct: true }
+    - { text: { am: "ሞተር ሳይክሉን ፈጥኖ የማስነሳት ችሎታውን" } }
+    - { text: { am: "ሌሎችን ፈጥኖ የመቅደም ችሎታውን" } }
+    - { text: { am: "ሳያርፍ ረጅም ርቀት የመጓዝ ችሎታውን" } }
+  explanation: { am: "ንቃትና ቅልጥፍና ማለት አደጋን ፈጥኖ የመከላከል ችሎታ ነው፤ ሞተረኛው ይህ ችሎታው በዚያ ሰዓት ምን ያህል እንደሆነ ማወቅ አለበት። (📖 9.2.5)" }
+
+- code: q-9.2.5-005
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F03 fact:9.2.5-F04 fact:9.2.5-F05 fact:9.2.5-F07"
+  text: { am: "ሞተረኛ በሚጓዝበት ጊዜ ማስተዋል ከሚገባው ነገሮች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሌሎች ተሽከርካሪዎችን የሰሌዳ ቁጥር" }, correct: true }
+    - { text: { am: "የራሱን ፍጥነትና የመንገዱን አጠቃላይ ሁኔታ" } }
+    - { text: { am: "በመንገዱ ላይ ያለውን የትራፊክ ብዛት" } }
+    - { text: { am: "የሞተር ሳይክሉን የቴክኒክ ሁኔታ" } }
+  explanation: { am: "ሞተረኛው የራሱን ፍጥነት፣ የመንገዱን ሁኔታ፣ የትራፊኩን ብዛትና የተሽከርካሪውን የቴክኒክ ሁኔታ ማስተዋል አለበት፤ የሌሎች ሰሌዳ ቁጥር ከዚህ ውስጥ አይደለም። (📖 9.2.5)" }
+
+- code: q-9.2.5-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F09"
+  text: { am: "ሞተረኛ በሚጓዝበት ጊዜ ስለራሱ ማስተዋል ከሚገባው ነገሮች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የጤንነቱን ሁኔታ" }, correct: true }
+    - { text: { am: "የለበሰውን ልብስ ፋሽን" } }
+    - { text: { am: "የስልኩን የባትሪ መጠን" } }
+    - { text: { am: "በኪሱ የያዘውን ገንዘብ" } }
+  explanation: { am: "ከመንገዱና ከተሽከርካሪው ሁኔታ በተጨማሪ ሞተረኛው የራሱን የጤንነት ሁኔታና ከዚህ ጋር የተያያዙ ነገሮችን ማስተዋል አለበት። (📖 9.2.5)" }
+
+- code: q-9.2.5-007
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F11"
+  text: { am: "አንድ ሞተረኛ በደረቅና ጥሩ የአየር ሁኔታ በከፍተኛው የተፈቀደ ፍጥነት እየተጓዘ ነው። ከፊቱ ካለው ተሽከርካሪ የሚጠብቀው ርቀት ቢያንስ ስንት ሰከንድ ጉዞ የሚያህል መሆን አለበት?" }
+  options:
+    - { text: { am: "3 ሰከንድ" }, correct: true }
+    - { text: { am: "1 ሰከንድ" } }
+    - { text: { am: "2 ሰከንድ" } }
+    - { text: { am: "ግማሽ ሰከንድ" } }
+  explanation: { am: "በየትኛውም ፍጥነት ቢሆን ከፊት ካለው ተሽከርካሪ ቢያንስ የ3 ሰከንድ ጉዞ የሚያህል ርቀት መጠበቅ ያስፈልጋል። (📖 9.2.5)" }
+
+- code: q-9.2.5-008
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.5-F11"
+  text: { am: "ሞተረኛ ከፊቱ ካለው ተሽከርካሪ የ3 ሰከንድ ርቀት መጠበቅ የሚያስፈልገው በዝቅተኛ ፍጥነት ሲጓዝ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የ3 ሰከንድ ርቀት በየትኛውም ፍጥነት የሚያስፈልግ ዝቅተኛው ርቀት ነው። (📖 9.2.5)" }
+
+- code: q-9.2.5-009
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F14"
+  text: { am: "ዝናብ እየዘነበ ወይም ሲጨልም ሞተረኛው ከፊቱ ካለው ተሽከርካሪ ምን ያህል ርቀት መጠበቅ አለበት?" }
+  options:
+    - { text: { am: "የ4 ሰከንድ ርቀት" }, correct: true }
+    - { text: { am: "የ3 ሰከንድ ርቀት" } }
+    - { text: { am: "የ2 ሰከንድ ርቀት" } }
+    - { text: { am: "የ1 ሰከንድ ርቀት" } }
+  explanation: { am: "በዝናብ፣ በጨለማ ወይም የመንገዱ እንቅስቃሴ በግልጽ በማይታይበት ጊዜ ርቀቱ ከ3 ወደ 4 ሰከንድ ይጨምራል። (📖 9.2.5)" }
+
+- code: q-9.2.5-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F11 fact:9.2.5-F14"
+  text: { am: "አንድ ሞተረኛ ጭጋግ በሸፈነውና የመንገዱ እንቅስቃሴ በግልጽ በማይታይበት መንገድ ላይ ይጓዛል። ከተለመደው ሁኔታ ጋር ሲነጻጸር ከፊቱ ካለው ተሽከርካሪ የሚጠብቀውን ርቀት እንዴት ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ከ3 ሰከንድ ወደ 4 ሰከንድ ማሳደግ" }, correct: true }
+    - { text: { am: "ከ3 ሰከንድ ወደ 2 ሰከንድ መቀነስ" } }
+    - { text: { am: "ያንኑ የ3 ሰከንድ ርቀት መያዝ" } }
+    - { text: { am: "የፊቱን መብራት ለማየት ተጠግቶ መከተል" } }
+  explanation: { am: "በተለመደ ሁኔታ ቢያንስ የ3 ሰከንድ ርቀት ይበቃል፤ የመንገዱ እንቅስቃሴ በግልጽ በማይታይበት ጊዜ ግን ርቀቱ ወደ 4 ሰከንድ መጨመር አለበት። (📖 9.2.5)" }
+
+- code: q-9.2.5-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F12"
+  text: { am: "ሞተረኛ ከፊቱ ካለው ተሽከርካሪ በቂ ርቀት መጠበቅ ያለበት ዋናው ምክንያት ምንድን ነው?" }
+  options:
+    - { text: { am: "ከፊት ያለው ድንገት ቢቆም ወይም ቢታጠፍ ለመወሰን ጊዜ እንዲያገኝ" }, correct: true }
+    - { text: { am: "ከኋላው የሚመጡ ተሽከርካሪዎች በቀላሉ እንዲቀድሙት ቦታ ለመተው" } }
+    - { text: { am: "የመንገዱን የፍጥነት ወሰን በስህተት እንዳያልፍ ራሱን ለመገደብ" } }
+    - { text: { am: "ከፊት ያለው አሽከርካሪ በስፖኪዮው እየተከተለው መሆኑን እንዳያውቅ" } }
+  explanation: { am: "ከፊት ያለው አሽከርካሪ በድንገት አቅጣጫ ሊቀይር ወይም ሊቆም ይችላል፤ በቂ ርቀት ሞተረኛው እንቅስቃሴውን አይቶ ውሳኔውን እንዲቀይር ጊዜ ይሰጠዋል። (📖 9.2.5)" }
+
+- code: q-9.2.5-012
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F13"
+  text: { am: "ከፊት ያለው ተሽከርካሪ በድንገት ሲቆም ሞተረኛው ሞተር ሳይክሉን ከግጭት ለማዳን ምን ማድረግ ግድ ይሆንበታል?" }
+  options:
+    - { text: { am: "ፈጥኖ ማሰብ፣ መወሰንና ፍጥነትን መቀነስ" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ በቀኝ በኩል ሾልኮ ማለፍ" } }
+    - { text: { am: "ጡሩንባ እያሰሙ በዚያው ፍጥነት መቀጠል" } }
+    - { text: { am: "ሞተሩን አጥፍቶ በነጻ መንሸራተት" } }
+  explanation: { am: "እንዲህ ባለ ጊዜ ፈጥኖ ማሰብ፣ መወሰንና ፍጥነትን መቀነስ ግድ ነው፤ ይህ እንዲቻል አስቀድሞ በቂ ርቀት መጠበቅ ያስፈልጋል። (📖 9.2.5)" }
+
+- code: q-9.2.5-013
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F15"
+  text: { am: "ሞተረኛ ሌሎችን ግራ በማጋባት ለአደጋ ምክንያት እንዳይሆን በምንም አይነት ሁኔታ ማድረግ የሌለበት የትኛውን ነው?" }
+  options:
+    - { text: { am: "አቅጣጫን እየቀያየሩ እየተሹለከለኩ መቅደም" }, correct: true }
+    - { text: { am: "ከፊት ካለው የ3 ሰከንድ ርቀት ጠብቆ መከተል" } }
+    - { text: { am: "የቀኝ መስመሩን ጠብቆ መጓዝ" } }
+    - { text: { am: "ፍጥነቱን ከሌሎች አሽከርካሪዎች ጋር ማጣጣም" } }
+  explanation: { am: "አቅጣጫ እየቀያየሩና እየተሹለከለኩ መቅደም ሌሎች አሽከርካሪዎችን ግራ ያጋባል፤ በምንም አይነት ሁኔታ መደረግ የለበትም። (📖 9.2.5)" }
+
+- code: q-9.2.5-014
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F17"
+  text: { am: "ሞተረኛ በማሽከርከር ላይ እያለ ከኋላው ከተቀመጠው ሰው ጋር ማውራቱ እንዴት ይታያል?" }
+  options:
+    - { text: { am: "ደህንነትን የሚጻረር፣ መቆጠብ ያለበት ድርጊት ነው" }, correct: true }
+    - { text: { am: "መንገዱ ባዶ ከሆነ የሚፈቀድ ድርጊት ነው" } }
+    - { text: { am: "ፍጥነቱ ዝቅተኛ ከሆነና መንገዱ ቀጥ ከሆነ የሚፈቀድ ድርጊት ነው" } }
+    - { text: { am: "እንቅልፍ እንዳይወስደው ንቃቱን ስለሚጠብቅለት የሚመከር ድርጊት ነው" } }
+  explanation: { am: "ከኋላ ከተቀመጠ ሰው ጋር ማውራት የሞተረኛውን ትኩረት ስለሚከፋፍል የትራፊክ ደህንነትን ይጻረራል፤ መቆጠብ ያስፈልጋል። (📖 9.2.5)" }
+
+- code: q-9.2.5-015
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F16 fact:9.2.5-F19"
+  text: { am: "በማሽከርከር ወቅት መወገድ ካለባቸው ድርጊቶች መካከል የትኛው ይገኛል?" }
+  options:
+    - { text: { am: "መኩራራትና ያለአግባብ መሽቀዳደም" }, correct: true }
+    - { text: { am: "ፍጥነትን ከሌሎች አሽከርካሪዎች ጋር ማጣጣም" } }
+    - { text: { am: "የአካባቢውን ትራፊክ በጥንቃቄ መከታተል" } }
+    - { text: { am: "ሁልጊዜ የቀኝ መስመሩን ጠብቆ መጓዝ" } }
+  explanation: { am: "መኩራራትና ያለአግባብ መሽቀዳደም የትራፊክ ደህንነትን የሚጻረሩ ድርጊቶች ናቸው፤ የተቀሩት የብቁ አሽከርካሪ መገለጫዎች ናቸው። (📖 9.2.5)" }
+
+- code: q-9.2.5-016
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F18"
+  text: { am: "ሞተረኛ ያለምክንያት መስመሩን እየቀያየረ መዘበራረቁ ምን አይነት ድርጊት ነው?" }
+  options:
+    - { text: { am: "የትራፊክ ደህንነትን ስለሚጻረር መወገድ ያለበት" }, correct: true }
+    - { text: { am: "የትራፊክ ፍሰትን ስለሚያፋጥንና ጊዜ ስለሚቆጥብ የሚመከር" } }
+    - { text: { am: "መንገዱ ሰፊና ትራፊኩ ቀላል ሲሆን ብቻ የሚፈቀድ" } }
+    - { text: { am: "ለሞተር ሳይክሎች ብቻ የተፈቀደ" } }
+  explanation: { am: "ያለምክንያት መስመር እየቀያየሩ መዘበራረቅ ሌሎችን ግራ ስለሚያጋባ የትራፊክ ደህንነትን ይጻረራል፤ ሞተረኛውም ከዚህ የተለየ መብት የለውም። (📖 9.2.5)" }
+
+- code: q-9.2.5-017
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F20"
+  text: { am: "ብቁና መልካም ስነ ምግባር ያለው ሞተረኛ ሁልጊዜ የትኛውን መስመር ይጠብቃል?" }
+  options:
+    - { text: { am: "የቀኝ መስመሩን" }, correct: true }
+    - { text: { am: "የግራ መስመሩን" } }
+    - { text: { am: "የመንገዱን መሀል መስመር" } }
+    - { text: { am: "ትራፊኩ ያነሰበትን ማንኛውንም መስመር" } }
+  explanation: { am: "ብቁ አሽከርካሪ የቀኝ መስመሩን ይጠብቃል፤ ፍጥነቱን ከሌሎች ጋር እያጣጣመ ትራፊኩን በጥንቃቄ ይከታተላል። (📖 9.2.5)" }
+
+- code: q-9.2.5-018
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.5-F20"
+  text: { am: "ብቁና መልካም ስነ ምግባር ያለው አሽከርካሪ ፍጥነቱን እንዴት ይወስናል?" }
+  options:
+    - { text: { am: "በመንገዱ ላይ ከሚጓዙ ሌሎች አሽከርካሪዎች ጋር በማጣጣም" }, correct: true }
+    - { text: { am: "በመንገዱ ላይ ያሉትን ሁሉ ለመቅደም በሚያስችል መጠን" } }
+    - { text: { am: "የሞተር ሳይክሉ ሞተር በሚፈቅደው ከፍተኛ መጠን" } }
+    - { text: { am: "በዚያን ቀን በሚሰማው ስሜትና በቀጠሮው መሰረት" } }
+  explanation: { am: "ብቁ አሽከርካሪ ፍጥነቱን ከሌሎች አሽከርካሪዎች ጋር ያጣጥማል፤ ይህም መጠጋጋትንና አላስፈላጊ መቅደምን ይቀንሳል። (📖 9.2.5)" }

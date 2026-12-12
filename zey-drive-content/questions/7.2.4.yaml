@@ -1,0 +1,326 @@
+# Questions whose primary book section is 7.2.4 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.2.4.md. Upserted by code.
+
+- code: q-7.2.4-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F02"
+  text: { am: "የማራገፊያ ሆዝ ምን አገልግሎት ይሰጣል?" }
+  options:
+    - { text: { am: "ከጋኑ ማፍሰሻ መስመር ጋር ተገናኝቶ ነዳጁን ወደ ማከማቻ ዴፖ ለማራገፍ" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ሲንቀሳቀስ በጋኑ ውስጥ የሚፈጠረውን ግፊት ለማስተንፈስ" } }
+    - { text: { am: "በዴፖ ውስጥ ከጭስ ማውጫው የሚወጣውን የእሳት ብልጭታ ለመከላከል" } }
+    - { text: { am: "ተሽከርካሪውን ከመሬት ጋር በኤሌክትሪክ ለማገናኘት" } }
+  explanation: { am: "የማራገፊያ ሆዝ ከጋኑ ማፍሰሻ መስመር ጋር ተገናኝቶ ነዳጁን ወደ ማከማቻ ዴፖዎች ለማራገፍ ያገለግላል። ግፊት ማስተንፈስ የሪሊፍ ቫልቭ፣ ብልጭታ መከላከል ደግሞ የጭስ ማፈኛ ክዳን ስራ ነው። (📖 7.2.4)" }
+
+- code: q-7.2.4-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F03"
+  text: { am: "የማራገፊያ ሆዝ ከጉዳት እንዲጠበቅ ከምን ጋር በአግባቡ መቀመጥ አለበት?" }
+  options:
+    - { text: { am: "ከአገናኝ አዳብተሮቹ ጋር" }, correct: true }
+    - { text: { am: "ከእሳት ማጥፊያው ጋር" } }
+    - { text: { am: "ከጎማ ታኮዎቹ ጋር" } }
+    - { text: { am: "ከመለዋወጫ ጎማውና ከመፍቻው ጋር" } }
+  explanation: { am: "የማራገፊያ ሆዝ ከአገናኝ አዳብተሮቹ ጋር በአግባቡ ተቀምጦ ከጉዳት መጠበቅ አለበት። (📖 7.2.4)" }
+
+- code: q-7.2.4-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F04"
+  text: { am: "የማራገፊያ ሆዝ ስራ ላይ ሳይውል ሲቀመጥ እንዴት መያዝ አለበት?" }
+  options:
+    - { text: { am: "ከጸሐይና ከዝናብ በሚከላከል ቱቦ ውስጥ ንጹህና ዘርጋ ብሎ" }, correct: true }
+    - { text: { am: "በተሽከርካሪው ጣሪያ ላይ ተጠቅልሎ ለጸሐይና ለዝናብ ተጋልጦ" } }
+    - { text: { am: "መሬት ላይ ተጠቅልሎ ከአፈር ጋር" } }
+    - { text: { am: "ከጋኑ ማፍሰሻ መስመር ጋር እንደተገናኘ ተንጠልጥሎ" } }
+  explanation: { am: "የማራገፊያ ሆዝ ከጸሐይና ከዝናብ በሚከላከል የማስቀመጫ ቱቦ ውስጥ ንጽህናውን ጠብቆ ዘርጋ ብሎ መቀመጥ አለበት። (📖 7.2.4)" }
+
+- code: q-7.2.4-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F05"
+  text: { am: "በነዳጅ ጭነት ተሽከርካሪ ላይ ድንገት እሳት ሊነሳ የሚችለው መቼ ነው?" }
+  options:
+    - { text: { am: "በመጫን፣ በማራገፍና በጉዞ ወቅት" }, correct: true }
+    - { text: { am: "በመጫን ወቅት ብቻ" } }
+    - { text: { am: "በማራገፍ ወቅት ብቻ" } }
+    - { text: { am: "ተሽከርካሪው ጭኖ ሳይሆን ባዶ ሲሆን ብቻ" } }
+  explanation: { am: "ነዳጅ በቀላሉ ስለሚቀጣጠል በመጫንና በማራገፍ ወቅት እንዲሁም በጉዞ ላይ ድንገት እሳት ሊነሳ ይችላል። (📖 7.2.4)" }
+
+- code: q-7.2.4-005
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.4-F05"
+  text: { am: "በነዳጅ ጭነት ተሽከርካሪ ላይ እሳት ሲነሳ አሽከርካሪው እሳቱን ወዲያው አጥፍቶ አደጋውን መከላከል አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አሽከርካሪዎች የተነሳውን እሳት ወዲያው አጥፍተው ሊደርስ የሚችለውን አደጋ መከላከል አለባቸው፤ ለዚህም የእሳት ማጥፊያው ዝግጁ መሆን አለበት። (📖 7.2.4)" }
+
+- code: q-7.2.4-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F06"
+  text: { am: "በእሳት ማጥፊያው ውስጥ ያለውን ኬሚካል በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ጊዜው ያላለፈበትና ሙሉ መሆኑ" }, correct: true }
+    - { text: { am: "ግማሽ መሆኑ በቂ መሆኑ" } }
+    - { text: { am: "ጊዜው ቢያልፍም በውስጡ መኖሩ ብቻ" } }
+    - { text: { am: "ከውሃ ጋር መቀላቀሉ" } }
+  explanation: { am: "በእሳት ማጥፊያው ውስጥ ያለው ኬሚካል ጊዜው ያላለፈበትና ሙሉ መሆኑ መረጋገጥ አለበት። (📖 7.2.4)" }
+
+- code: q-7.2.4-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F07"
+  text: { am: "ለእሳት ማጥፊያ መሳሪያ ከሚደረጉ ጥንቃቄዎች ውስጥ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ክዳኑ የተቆለፈ መሆኑን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ክዳኑን ሁልጊዜ ክፍት አድርጎ መያዝ" } }
+    - { text: { am: "ክዳኑን ፈትቶ ለብቻው ማስቀመጥ" } }
+    - { text: { am: "ማጥፊያውን በማጠራቀሚያ ጋኑ ውስጥ ማስቀመጥ" } }
+  explanation: { am: "ለእሳት ማጥፊያው ከሚደረጉ ጥንቃቄዎች አንዱ የማጥፊያው ክዳን የተቆለፈ መሆኑን ማረጋገጥ ነው። (📖 7.2.4)" }
+
+- code: q-7.2.4-008
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.4-F08"
+  text: { am: "አሽከርካሪው የእሳት ማጥፊያውን አጠቃቀም በደንብ ማወቅ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። እሳት ሲነሳ ወዲያው ለማጥፋት አሽከርካሪው ማጥፊያውን እንዴት እንደሚጠቀምበት በደንብ ማወቅ አለበት። (📖 7.2.4)" }
+
+- code: q-7.2.4-009
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F09"
+  text: { am: "የእሳት ማጥፊያ መሳሪያ በተሽከርካሪው ላይ የት መቀመጥ አለበት?" }
+  options:
+    - { text: { am: "በቅርብ ቦታና በማይነቃነቅ ስፍራ" }, correct: true }
+    - { text: { am: "በቅርብ ቦታ፣ ሳይታሰር በነጻ" } }
+    - { text: { am: "በጋኑ አናት ላይ፣ ከእጅ በማይደርስ ቦታ" } }
+    - { text: { am: "በተቆለፈ ሳጥን ውስጥ በሩቅ ስፍራ" } }
+  explanation: { am: "የእሳት ማጥፊያው ሲያስፈልግ ወዲያው እንዲገኝ በቅርብ ቦታ፣ በጉዞ ላይ እንዳይወድቅ ደግሞ በማይነቃነቅ ስፍራ መቀመጥ አለበት። (📖 7.2.4)" }
+
+- code: q-7.2.4-010
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F10"
+  text: { am: "የነዳጅ ማፍሰሻ ቫልቭ ክዳን ዋና አገልግሎቱ ምንድን ነው?" }
+  options:
+    - { text: { am: "ባዕድ ነገርና ሕገወጥ ማራገፍን ለመከላከል ቫልቩን ማሸግ" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ሲንቀሳቀስ በጋኑ ውስጥ የሚፈጠረውን ግፊት ማስተንፈስ" } }
+    - { text: { am: "ነዳጅ ወደ ጋኑ የሚገባበት መግቢያ መሆን" } }
+    - { text: { am: "በዴፖ ውስጥ ከጭስ ማውጫው የሚወጣውን የእሳት ብልጭታ መከላከል" } }
+  explanation: { am: "የነዳጅ ማፍሰሻ ቫልቭ ክዳን ተሽከርካሪው ከጫነ በኋላ ቫልቩን ያሽጋል፤ ባዕድ ነገር እንዳይገባና ነዳጅ በሕገወጥ መንገድ እንዳይራገፍ ይከላከላል። (📖 7.2.4)" }
+
+- code: q-7.2.4-011
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.4-F10"
+  text: { am: "የነዳጅ ማፍሰሻ ቫልቭ ክዳን ነዳጅ በሕገወጥ መንገድ እንዳይራገፍ ለመከላከልም ያገለግላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ይህ ክዳን ቫልቩን በማሸግ ባዕድ ነገር እንዳይገባና ነዳጅ በሕገወጥ መንገድ እንዳይራገፍ ይከላከላል። (📖 7.2.4)" }
+
+- code: q-7.2.4-012
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F11"
+  text: { am: "የነዳጅ ማፍሰሻ ቫልቭ ክዳን እንዴት መያዝ አለበት?" }
+  options:
+    - { text: { am: "ንጹህ ሆኖ፣ ጥርሱ ሳይበላና በቀላሉ የሚታሰርና የሚፈታ" }, correct: true }
+    - { text: { am: "ጥርሱ ቢበላም እንዳይወድቅ በብረት ሽቦ ጠብቆ ታስሮ" } }
+    - { text: { am: "ማንም እንዳይፈታው በብየዳ ተጣብቆና ተቆልፎ" } }
+    - { text: { am: "ዝገት እንዳይዘው በወፍራም ቅባትና በአቧራ ተሸፍኖ" } }
+  explanation: { am: "የማፍሰሻ ቫልቭ ክዳን ንጽህናው ሊጠበቅ፣ ጥርሱ እንዳይበላ ጥንቃቄ ሊደረግለትና በቀላሉ የሚታሰርና የሚፈታ ሊሆን ይገባል። (📖 7.2.4)" }
+
+- code: q-7.2.4-013
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F12"
+  text: { am: "በነዳጅ ማፍሰሻ ቫልቭ ክዳን ውስጥ ያለው ጎሚኒ (የማሸጊያ ላስቲክ) ምን ያደርጋል?" }
+  options:
+    - { text: { am: "የሚያመልጥ ነዳጅ ወደ ውጭ እንዳይንጠባጠብ ይከላከላል" }, correct: true }
+    - { text: { am: "በጉዞ ወቅት በጋኑ ውስጥ የሚፈጠረውን ግፊት ያስተነፍሳል" } }
+    - { text: { am: "በዴፖ ውስጥ ከጭስ ማውጫው የሚወጣውን የእሳት ብልጭታ ያፍናል" } }
+    - { text: { am: "በሚጫንበት ጊዜ የጋኑን የነዳጅ መጠን ለመለካት ያገለግላል" } }
+  explanation: { am: "በማፍሰሻ ቫልቭ ክዳን ውስጥ ያለው ጎሚኒ ከማፍሰሻ ጌት ቫልቭ የሚያመልጠው ነዳጅ ወደ ውጭ እንዳይንጠባጠብ በመከላከል ፍሳሽ እንዳይኖር ያደርጋል። (📖 7.2.4)" }
+
+- code: q-7.2.4-014
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F13"
+  text: { am: "ነዳጅ ወደ ማጠራቀሚያ ጋኑ የሚገባው በየትኛው ክፍል በኩል ነው?" }
+  options:
+    - { text: { am: "በነዳጅ ማስገቢያ ክዳን" }, correct: true }
+    - { text: { am: "በነዳጅ ማፍሰሻ ቫልቭ ክዳን" } }
+    - { text: { am: "በጭስ ማፈኛ ክዳን" } }
+    - { text: { am: "በማራገፊያ ሆዝ" } }
+  explanation: { am: "ነዳጅ ወደ ጋኑ የሚገባው በነዳጅ ማስገቢያ ክዳን በኩል ነው፤ ከተጫነ በኋላም ይህ ክዳን ፍሳሽ እንዳይወጣና ባዕድ ነገር እንዳይገባ ይከላከላል። (📖 7.2.4)" }
+
+- code: q-7.2.4-015
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F14"
+  text: { am: "ቦቴው ነዳጅ ጭኖ ሲንቀሳቀስ በጋኑ ውስጥ ግፊት ይፈጠራል። ይህን ግፊት የሚያስተነፍሰው የትኛው ክፍል ነው?" }
+  options:
+    - { text: { am: "በነዳጅ ማስገቢያ ክዳኑ ላይ ያለው ሪሊፍ ቫልቭ" }, correct: true }
+    - { text: { am: "በማፍሰሻ ቫልቭ ክዳኑ ውስጥ ያለው ጎሚኒ" } }
+    - { text: { am: "በጭስ ማውጫው ላይ ያለው የጭስ ማፈኛ ክዳን" } }
+    - { text: { am: "ከማፍሰሻ መስመሩ ጋር የሚገናኘው ማራገፊያ ሆዝ" } }
+  explanation: { am: "የነዳጅ ማስገቢያ ክዳን ተሽከርካሪው ጭኖ ሲንቀሳቀስ በጋኑ ውስጥ የሚፈጠረውን ግፊት የሚያስተነፍስ ሪሊፍ ቫልቭ ተገጥሞለታል። (📖 7.2.4)" }
+
+- code: q-7.2.4-016
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.4-F14"
+  text: { am: "በነዳጅ ማስገቢያ ክዳን ላይ ያለው ሪሊፍ ቫልቭ ጭነት ይዞ በሚንቀሳቀስ ተሽከርካሪ ጋን ውስጥ የሚፈጠረውን ግፊት ያስተነፍሳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የሪሊፍ ቫልቩ ስራ በጭነት ወቅት ተሽከርካሪው ሲንቀሳቀስ በጋኑ ውስጥ የሚፈጠረውን ግፊት ማስተንፈስ ነው። (📖 7.2.4)" }
+
+- code: q-7.2.4-017
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F15"
+  text: { am: "በነዳጅ ጋኑ ክዳን ላይ ያለው ጎሚኒ ማፍሰስ ቢጀምር አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በሌላ ጎሚኒ መተካት" }, correct: true }
+    - { text: { am: "በጨርቅ ጠቅልሎ መጓዝ" } }
+    - { text: { am: "ክዳኑን ፈትቶ መጓዝ" } }
+    - { text: { am: "እስከ ዓመታዊ ምርመራ ድረስ መጠበቅ" } }
+  explanation: { am: "አሽከርካሪዎች በጋኑ ክዳን ላይ ያለውን ጎሚኒ ማጽዳትና በሚያፈስበት ጊዜ በሌላ መተካት አለባቸው። (📖 7.2.4)" }
+
+- code: q-7.2.4-018
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.4-F15"
+  text: { am: "አሽከርካሪዎች በነዳጅ ጋኑ ክዳን ላይ ያለውን ጎሚኒ ማጽዳትና መከታተል አለባቸው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጎሚኒውን ማጽዳት፣ ሲያፈስ ደግሞ በሌላ መተካት የአሽከርካሪው ኃላፊነት ነው። (📖 7.2.4)" }
+
+- code: q-7.2.4-019
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F16"
+  text: { am: "የጭስ ማፈኛ ክዳን የሚያገለግለው ምንድን ነው?" }
+  options:
+    - { text: { am: "ከተሽከርካሪው ጭስ ማውጫ የሚወጣውን የእሳት ብልጭታ ለመከላከል" }, correct: true }
+    - { text: { am: "ነዳጅ ወደ ጋኑ እንዲገባ ለማድረግ" } }
+    - { text: { am: "በጉዞ ወቅት በጋኑ ውስጥ የሚፈጠረውን ግፊት ለማስተንፈስ" } }
+    - { text: { am: "የማራገፊያ ሆዙን ከጸሐይና ከዝናብ ለመከላከል" } }
+  explanation: { am: "የጭስ ማፈኛ ክዳን ተሽከርካሪው በዴፖ ለመጫን ሲዘጋጅ ከጭስ ማውጫው የሚወጣውን የእሳት ብልጭታ በመከላከል እሳት እንዳይነሳ ያደርጋል። (📖 7.2.4)" }
+
+- code: q-7.2.4-020
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.4-F17"
+  text: { am: "የነዳጅ ጭነት ተሽከርካሪ የጭስ ማፈኛ ክዳኑን መጠቀም ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ወደ ነዳጅ ዴፖ ሲገባና ሲወጣ" }, correct: true }
+    - { text: { am: "በአውራ ጎዳና ላይ ሲጓዝ ብቻ" } }
+    - { text: { am: "ሌሊት ሲያሽከረክር ብቻ" } }
+    - { text: { am: "ጋኑ ባዶ ሲሆን ብቻ" } }
+  explanation: { am: "ተሽከርካሪዎች ወደ ዴፖ ሲገቡና ሲወጡ የጭስ ማፈኛ ክዳኑን መጠቀም አለባቸው፤ በዴፖ ውስጥ የሚወጣ ብልጭታ እሳት ሊያስነሳ ይችላል። (📖 7.2.4)" }
+
+- code: q-7.2.4-021
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.4-F16 fact:7.2.4-F17"
+  text: { am: "የጭስ ማፈኛ ክዳን የሚያስፈልገው ተሽከርካሪው ከዴፖ ወጥቶ በጉዞ ላይ ሲሆን ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የጭስ ማፈኛ ክዳን የሚያገለግለው በዴፖ ውስጥ ብልጭታን ለመከላከል ነው፤ ተሽከርካሪዎች ወደ ዴፖ ሲገቡና ሲወጡ ሊጠቀሙበት ይገባል። (📖 7.2.4)" }

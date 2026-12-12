@@ -1,0 +1,80 @@
+# Questions whose primary book section is 5.3 (road condition information).
+# Written in our own words against facts/5.3.md. Upserted by code.
+
+- code: q-5.3-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3-F01"
+  text: { am: "በሀገራችን መንገዶች በተለያየ መልክ የሚሰሩት በዋናነት በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "እንደ መልክዓ ምድሩና የአየር ንብረቱ" }, correct: true }
+    - { text: { am: "እንደ አካባቢው የነዳጅ ማደያዎች ብዛት" } }
+    - { text: { am: "በመንገዱ በሚጓዙ ተሽከርካሪዎች ብዛትና ቀለም" } }
+    - { text: { am: "በአካባቢው በሚገኙ ሆቴሎችና ሱቆች ብዛት" } }
+  explanation: { am: "መንገዶች እንደየአካባቢው መልክዓ ምድርና የአየር ንብረት ሁኔታ በተለያየ መልክ ይሰራሉ፤ ስለዚህ የሚጓዙበትን መንገድ ሁኔታ አስቀድሞ ማወቅ ያስፈልጋል። (📖 5.3)" }
+
+- code: q-5.3-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3-F02"
+  text: { am: "ጉዞ የሚደረግበትን መንገድ ተፈጥሯዊና የምህንድስና ይዞታ አስቀድሞ ማወቅ ለአሽከርካሪው ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ምን ጥንቃቄ መውሰድ እንዳለበት ቀድሞ እንዲገነዘብ ያደርጋል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የቴክኒክ ምርመራ እንዳያስፈልገው ያደርጋል" } }
+    - { text: { am: "በመንገዱ ላይ ከተፈቀደው የፍጥነት ወሰን በላይ እንዲነዳ ይፈቅድለታል" } }
+    - { text: { am: "የጉዞ ሰነዶችን ይዞ እንዳይጓዝ ያስችለዋል" } }
+  explanation: { am: "የመንገዱን ተፈጥሯዊና የምህንድስና ሁኔታ አስቀድሞ የሚያውቅ አሽከርካሪ በጉዞው ላይ ምን ጥንቃቄ እንደሚያስፈልግ ቀድሞ ይረዳል። (📖 5.3)" }
+
+- code: q-5.3-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3-F03"
+  text: { am: "መንገዱ አደገኛ ቁልቁለት፣ ጠባብ ድልድይ ወይም መሿለኪያ ያለበት መሆኑን አስቀድሞ ለይቶ ማወቅ አሽከርካሪውን ምን ይረዳዋል?" }
+  options:
+    - { text: { am: "የሚስማማ የማሽከርከር ስልት ለመጠቀም" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ አደገኛ ቦታዎቹን ቶሎ ለማለፍ" } }
+    - { text: { am: "ከጉዞ በኋላ የጉዞ ሪፖርት ቅጽ ላለመሙላት" } }
+    - { text: { am: "በዳገቱ ላይ ከተፈቀደው በላይ ጭነት ለመጫን" } }
+  explanation: { am: "አደገኛ ቁልቁለትና ዳገት፣ ጠመዝማዛ ክፍል፣ ጠባብ ድልድይ ወይም መሿለኪያ መኖሩን ቀድሞ ማወቅ ለሁኔታው የሚስማማ የአነዳድ ስልት ለመምረጥ ይረዳል። (📖 5.3)" }
+
+- code: q-5.3-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3-F03"
+  text: { am: "የሚስማማ የማሽከርከር ስልት ለመምረጥ አሽከርካሪው ከጉዞ በፊት በመንገዱ ላይ መኖሩን ለይቶ ማወቅ ያለበት የቱን ነው?" }
+  options:
+    - { text: { am: "ጠመዝማዛ የመንገድ ክፍል" }, correct: true }
+    - { text: { am: "የሆቴሎችን የአልጋ ዋጋ" } }
+    - { text: { am: "የተሳፋሪዎችን የትውልድ ቦታ" } }
+    - { text: { am: "የነዳጅ ዋጋ ለውጥ" } }
+  explanation: { am: "አሽከርካሪው መንገዱ አደገኛ ቁልቁለትና ዳገት፣ ጠመዝማዛ ክፍል፣ ጠባብ ድልድይ ወይም መሿለኪያ ያለበት መሆኑን ለይቶ ካወቀ ለሁኔታው የሚስማማ አነዳድ ይጠቀማል። (📖 5.3)" }
+
+- code: q-5.3-005
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.3-F02"
+  text: { am: "የመንገዱን ተፈጥሯዊና የምህንድስና ይዞታ ማወቅ የሚጠቅመው ጉዞ ካለቀ በኋላ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የመንገዱን ሁኔታ አስቀድሞ ማወቅ አሽከርካሪው ከጉዞው በፊት የሚያስፈልገውን ጥንቃቄ እንዲረዳ ያደርጋል። (📖 5.3)" }

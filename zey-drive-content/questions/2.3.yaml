@@ -1,0 +1,364 @@
+# Questions whose primary book section is 2.3 (gathering and interpreting information).
+# Written in our own words against facts/2.3.md. Upserted by code.
+
+- code: q-2.3-001
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F01"
+  text: { am: "አሽከርካሪው መረጃን የሚሰበስብበትና የሚተረጉምበት ሂደት ደረጃዎች በትክክለኛው ቅደም ተከተል የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ስሜት፣ ትኩረት፣ ማስተዋል" }, correct: true }
+    - { text: { am: "ማስተዋል፣ ትኩረት፣ ስሜት" } }
+    - { text: { am: "ትኩረት፣ ማስተዋል፣ ስሜት" } }
+    - { text: { am: "ስሜት፣ ማስተዋል፣ ትኩረት" } }
+  explanation: { am: "መረጃው መጀመሪያ በስሜት ህዋሳት ይደርሳል (ስሜት)፤ ከዚያ ዋናው ይመረጣል (ትኩረት)፤ በመጨረሻ ተቀናብሮ ትርጉም ይሰጠውና ውሳኔ ላይ ይደረሳል (ማስተዋል)። (📖 2.3)" }
+
+- code: q-2.3-002
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F01"
+  text: { am: "መረጃን ከመሰብሰብና ከመተርጎም ሂደት ደረጃዎች ውስጥ ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ዝግጁነት" }, correct: true }
+    - { text: { am: "ስሜት" } }
+    - { text: { am: "ትኩረት" } }
+    - { text: { am: "ማስተዋል" } }
+  explanation: { am: "መረጃን የመሰብሰብና የመተርጎም ሂደት ሶስት ደረጃዎች ስሜት፣ ትኩረትና ማስተዋል ናቸው። ዝግጁነት ከማሽከርከር በፊት የሚታይ ሌላ ጉዳይ ነው። (📖 2.3)" }
+
+- code: q-2.3-003
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F02"
+  text: { am: "ስሜት (Sensation) የሚባለው ምንድን ነው?" }
+  options:
+    - { text: { am: "የስሜት ህዋሳት ከቀስቃሽ ነገሮች ጋር የሚያደርጉት የመጀመሪያ ግንኙነት" }, correct: true }
+    - { text: { am: "በስሜት ህዋሳት ከሚደርሱ መረጃዎች መካከል ዋናውንና ተፈላጊውን የመምረጥ ሂደት" } }
+    - { text: { am: "መረጃን አቀናብሮ ትርጉም በመስጠት ውሳኔ ላይ የመድረስ ሂደት" } }
+    - { text: { am: "ባህሪን አነሳስቶ ወደ አንድ ግብ የሚያንቀሳቅስ ውስጣዊ ሂደት" } }
+  explanation: { am: "ስሜት (Sensation) የስሜት ህዋሳት ከአካባቢ ቀስቃሽ ነገሮች ጋር የሚያደርጉት የመጀመሪያ ግንኙነት ነው። መምረጥ ትኩረት፣ ማቀናበርና መወሰን ደግሞ ማስተዋል ነው። (📖 2.3)" }
+
+- code: q-2.3-004
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F03"
+  text: { am: "አካባቢን ለማወቅ ከፍተኛ ሚና ከሚጫወቱ የስሜት ህዋሳት አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ዓይን" }, correct: true }
+    - { text: { am: "አፍንጫ" } }
+    - { text: { am: "ምላስ" } }
+    - { text: { am: "የቆዳ የመዳሰስ ስሜት" } }
+  explanation: { am: "ዓይን አካባቢን ለማወቅ ከፍተኛ ሚና ከሚጫወቱ የስሜት ህዋሳት አንዱ ነው፤ ስለዚህ ለማሽከርከር የዓይን ጤንነት ወሳኝ ነው። (📖 2.3)" }
+
+- code: q-2.3-005
+  type: TRUE_FALSE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.3-F05"
+  text: { am: "በማየት ሂደት ውስጥ የዓይን ብሌን ከፍተኛ ሚና አለው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በማየት ሂደት የዓይን ብሌን ከፍተኛ ሚና ይጫወታል። (📖 2.3)" }
+
+- code: q-2.3-006
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F03 fact:2.3-F06"
+  text: { am: "ለማሽከርከር የዓይን ጤናማ መሆን አስፈላጊ የሆነው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ዓይን አካባቢን ለማወቅ ከፍተኛ ሚና ከሚጫወቱ የስሜት ህዋሳት አንዱ ስለሆነ" }, correct: true }
+    - { text: { am: "ዓይን ከአካባቢ የሚመጣውን የትራፊክ ድምጽ ለመከታተል ዋና መሳሪያ ስለሆነ" } }
+    - { text: { am: "ዓይን መረጃን ከእውቀትና ልምድ ጋር አቀናጅቶ ውሳኔ የሚሰጥ ክፍል ስለሆነ" } }
+    - { text: { am: "ዓይን የአካል ቅልጥፍናን የሚቆጣጠር ክፍል ስለሆነ" } }
+  explanation: { am: "ዓይን አካባቢን ለማወቅ ከፍተኛ ሚና ስላለው ለማሽከርከር ጤናማ መሆኑ አያከራክርም። ድምጽን የሚከታተለው ጆሮ፣ ውሳኔ የሚሰጠው ደግሞ አዕምሮ ነው። (📖 2.3)" }
+
+- code: q-2.3-007
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F07"
+  text: { am: "በቂ ብርሃን በሌለበት ቦታ ስለ ማሽከርከር የተሰጠው ምክር የትኛው ነው?" }
+  options:
+    - { text: { am: "የማየት ብቃት ስለሚቀንስ ከማሽከርከር መቆጠብ" }, correct: true }
+    - { text: { am: "ጆሮ የዓይንን ጉድለት ስለሚሸፍን እንደተለመደው ማሽከርከር" } }
+    - { text: { am: "ከጨለማው ቦታ በቶሎ ለመውጣት ፍጥነት መጨመር" } }
+    - { text: { am: "መንገዱን በማስታወስ ላይ ብቻ ተመስርቶ ማሽከርከር" } }
+  explanation: { am: "በቂ ብርሃን በሌለበት ቦታ የማየት ብቃት ስለሚቀንስ አሽከርካሪዎች ከማሽከርከር መቆጠብ እንዳለባቸው ሊገነዘቡ ይገባል። (📖 2.3)" }
+
+- code: q-2.3-008
+  type: TRUE_FALSE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.3-F07"
+  text: { am: "በቂ ብርሃን በሌለበት ቦታ የአሽከርካሪው የማየት ብቃት ይቀንሳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የብርሃን እጥረት የማየት ብቃትን ይቀንሳል፤ ስለዚህ በእንዲህ ዓይነት ቦታ ከማሽከርከር መቆጠብ ይገባል። (📖 2.3)" }
+
+- code: q-2.3-009
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F08"
+  text: { am: "ከዓይን ቀጥሎ አካባቢን ለማወቅ ተገቢ ሚና የሚጫወተው የስሜት ህዋስ የትኛው ነው?" }
+  options:
+    - { text: { am: "ጆሮ" }, correct: true }
+    - { text: { am: "አፍንጫ" } }
+    - { text: { am: "ምላስ" } }
+    - { text: { am: "የቆዳ የመዳሰስ ስሜት" } }
+  explanation: { am: "ጆሮ ከዓይን ቀጥሎ አካባቢን ለማወቅ ተገቢ ሚና የሚጫወት የስሜት ህዋስ ነው፤ ከአካባቢ የሚመጣን ድምጽ እንድንሰማ ያስችላል። (📖 2.3)" }
+
+- code: q-2.3-010
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F09"
+  text: { am: "አሽከርካሪ ድምጽን በአግባቡ የመስማት ብቃት ሊኖረው የሚገባው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በትራፊክ ፍሰት ውስጥ ያለውን እንቅስቃሴ ለመከታተል" }, correct: true }
+    - { text: { am: "በጉዞ ላይ ሬዲዮና ሙዚቃ በደንብ ለማዳመጥ" } }
+    - { text: { am: "ከተሳፋሪዎች ጋር በቀላሉ ለመወያየትና ለመጫወት" } }
+    - { text: { am: "በማሽከርከር ላይ እያለ የስልክ ጥሪ እንዳያመልጠው" } }
+  explanation: { am: "ድምጽን በአግባቡ መስማት በትራፊክ ፍሰት ውስጥ ያለውን እንቅስቃሴ ለመከታተል አሽከርካሪው ሊኖረው የሚገባ አካላዊ ሁኔታ ነው፤ ስለዚህ የጆሮ ጤንነት በጣም አስፈላጊ ነው። (📖 2.3)" }
+
+- code: q-2.3-011
+  type: TRUE_FALSE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.3-F09"
+  text: { am: "ለአሽከርካሪ አስፈላጊው የዓይን ጤንነት ብቻ ነው፤ የጆሮ ጤንነት ብዙም አያስፈልገውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በትራፊክ ፍሰት ውስጥ ያለውን እንቅስቃሴ ለመከታተል ድምጽን በአግባቡ መስማት ያስፈልጋል፤ ስለዚህ የጆሮ ጤንነትም በጣም አስፈላጊ ነው። (📖 2.3)" }
+
+- code: q-2.3-012
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F10"
+  text: { am: "ትኩረት (Attention) የሚባለው ምንድን ነው?" }
+  options:
+    - { text: { am: "በስሜት ህዋሳት ከሚደርሱ መረጃዎች መካከል ዋናውንና ተፈላጊውን የመምረጥ ሂደት" }, correct: true }
+    - { text: { am: "የስሜት ህዋሳት ከአካባቢ ቀስቃሽ ነገሮች ጋር የሚያደርጉት የመጀመሪያ ግንኙነት" } }
+    - { text: { am: "መረጃን አቀናብሮ ትርጉም በመስጠት ውሳኔ ላይ የመድረስ ሂደት" } }
+    - { text: { am: "የብስለት፣ የችሎታ፣ የትምህርትና የመነሳሳት የጋራ ውጤት" } }
+  explanation: { am: "ትኩረት በስሜት ህዋሳት ከሚደርሱ ብዙ መረጃዎች መካከል ዋናውንና ተፈላጊውን የመምረጥ ሂደት ነው። (📖 2.3)" }
+
+- code: q-2.3-013
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F10 fact:2.3-F11"
+  text: { am: "አንድ አሽከርካሪ በተጨናነቀ መገናኛ ላይ የማስታወቂያ ሰሌዳዎች፣ የጥሩምባ ድምጾችና የሰዎች ጫጫታ እያሉ ለማሽከርከሩ የሚያስፈልጉትን የትራፊክ መብራትና እግረኞችን ብቻ መርጦ ይከታተላል። ይህ የየትኛው ሂደት ምሳሌ ነው?" }
+  options:
+    - { text: { am: "የትኩረት" }, correct: true }
+    - { text: { am: "የስሜት (Sensation)" } }
+    - { text: { am: "የዝግጁነት" } }
+    - { text: { am: "የመነቃቃት" } }
+  explanation: { am: "ከሚደርሱት ብዙ መረጃዎች መካከል ዋናውንና ለማሽከርከር ተፈላጊውን መምረጥ ትኩረት ይባላል። (📖 2.3)" }
+
+- code: q-2.3-014
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F11"
+  text: { am: "አሽከርካሪዎች በትኩረት ረገድ ምን ዓይነት ልምድ ማዳበር አለባቸው?" }
+  options:
+    - { text: { am: "ለማሽከርከር በሚረዳቸው መረጃ ላይ የማተኮር ልምድ" }, correct: true }
+    - { text: { am: "ለሚሰሙትና ለሚያዩት ነገር ሁሉ እኩል ትኩረት የመስጠት ልምድ" } }
+    - { text: { am: "በተሳፋሪዎች ጨዋታ ላይ የማተኮር ልምድ" } }
+    - { text: { am: "በመንገድ ዳር ባሉ ማስታወቂያዎች ላይ የማተኮር ልምድ" } }
+  explanation: { am: "ትኩረት ዋናውንና ተፈላጊውን መረጃ መምረጥ ስለሆነ አሽከርካሪዎች ለማሽከርከር በሚረዳቸው መረጃ ላይ የማተኮር ልምድ ማዳበር አለባቸው። (📖 2.3)" }
+
+- code: q-2.3-015
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F12"
+  text: { am: "ማስተዋል (Perception) የሚያካትተው የትኞቹን ነው?" }
+  options:
+    - { text: { am: "መረጃን ማቀናበርን፣ ትርጉም መስጠትንና ውሳኔ ላይ መድረስን" }, correct: true }
+    - { text: { am: "የስሜት ህዋሳት ከቀስቃሽ ነገሮች ጋር የሚያደርጉትን የመጀመሪያ ግንኙነት ብቻ" } }
+    - { text: { am: "ከመረጃዎች መካከል ዋናውን መምረጥን ብቻ" } }
+    - { text: { am: "ባህሪን ወደ ግብ ማንቀሳቀስን ብቻ" } }
+  explanation: { am: "ማስተዋል በስሜት ህዋሳት የመጣን መረጃ ማቀናበርን፣ ትርጉም መስጠትንና ውሳኔ ላይ መድረስን ያካትታል። (📖 2.3)" }
+
+- code: q-2.3-016
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F12"
+  text: { am: "መረጃን የመሰብሰብና የመተርጎም ሂደት ውስጥ ውሳኔ ላይ መድረስን የሚያካትተው ደረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ማስተዋል" }, correct: true }
+    - { text: { am: "ስሜት (Sensation)" } }
+    - { text: { am: "ትኩረት" } }
+    - { text: { am: "መነቃቃት" } }
+  explanation: { am: "ማስተዋል መረጃን አቀናብሮ ትርጉም በመስጠት ውሳኔ ላይ መድረስን ያካትታል፤ ስሜት የመጀመሪያ ግንኙነት፣ ትኩረት ደግሞ መምረጥ ነው። (📖 2.3)" }
+
+- code: q-2.3-017
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F13"
+  text: { am: "ከማስተዋል አንጻር አሽከርካሪዎች ማዳበር ያለባቸው ብቃት የትኛው ነው?" }
+  options:
+    - { text: { am: "በአግባቡ የማስተዋልና ውሳኔ የመወሰን ብቃት" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነት የማሽከርከር ብቃት" } }
+    - { text: { am: "ብዙ ስራዎችን በአንድ ጊዜ የመስራት ብቃት" } }
+    - { text: { am: "ከሌሎች አሽከርካሪዎች ጋር የመከራከር ብቃት" } }
+  explanation: { am: "ማስተዋል ውሳኔ ላይ መድረስን ስለሚያካትት አሽከርካሪዎች በአግባቡ የማስተዋልና ውሳኔ የመወሰን ብቃትን ማዳበር አለባቸው። (📖 2.3)" }
+
+- code: q-2.3-018
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F14"
+  text: { am: "አሽከርካሪ በሚያሽከረክርበት ወቅት አዕምሮው በምን ይመሰላል?" }
+  options:
+    - { text: { am: "በሚሰራ ኮምፒውተር" }, correct: true }
+    - { text: { am: "በፎቶ ካሜራ" } }
+    - { text: { am: "በድምጽ መቅረጫ መሳሪያ" } }
+    - { text: { am: "በመስታወት" } }
+  explanation: { am: "በማሽከርከር ጊዜ አዕምሮ እንደሚሰራ ኮምፒውተር ነው፤ መረጃ ይሰበስባል፣ ከእውቀትና ልምድ ጋር አቀናጅቶ ውሳኔ ይሰጣል። (📖 2.3)" }
+
+- code: q-2.3-019
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F14"
+  text: { am: "በማሽከርከር ወቅት አዕምሮ የሰበሰበውን መረጃ ከምን ጋር አቀናጅቶ ውሳኔ ይሰጣል?" }
+  options:
+    - { text: { am: "ካለው እውቀትና ልምድ ጋር" }, correct: true }
+    - { text: { am: "ከተሳፋሪዎች አስተያየት ጋር" } }
+    - { text: { am: "ከፍጥነት መለኪያው ንባብ ጋር ብቻ" } }
+    - { text: { am: "ከቀደመው ቀን ስሜቱ ጋር" } }
+  explanation: { am: "አዕምሮ መረጃ ከሰበሰበ በኋላ ያለውን እውቀትና ልምድ አቀናጅቶ ስለሚወሰደው እርምጃ ውሳኔ ይሰጣል። (📖 2.3)" }
+
+- code: q-2.3-020
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F15"
+  text: { am: "በማሽከርከር ወቅት አዕምሮ የሚሰጠው ውሳኔ ውጤታማ እንዲሆን ምን ያስፈልጋል?" }
+  options:
+    - { text: { am: "ሙሉ ትኩረትን ወደ ማሽከርከር ተግባር ብቻ ማድረግ" }, correct: true }
+    - { text: { am: "ትኩረትን በስልክና በመንገዱ መካከል መከፋፈል" } }
+    - { text: { am: "ቅድሚያ ትኩረትን ለተሳፋሪዎች ፍላጎት መስጠት" } }
+    - { text: { am: "ትኩረትን በፍጥነት መለኪያው ላይ ብቻ ማድረግ" } }
+  explanation: { am: "ውሳኔው ውጤታማ እንዲሆን ሙሉ ትኩረት ወደ ማሽከርከር ተግባር ብቻ መደረግ አለበት። (📖 2.3)" }
+
+- code: q-2.3-021
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F16"
+  text: { am: "ለማሽከርከር ትልቁና ዋነኛው የጥንቃቄ መጀመሪያ ምንድን ነው?" }
+  options:
+    - { text: { am: "ሀሳብን መሰብሰብ" }, correct: true }
+    - { text: { am: "ከፍተኛ የመስማት ብቃት መያዝ" } }
+    - { text: { am: "ተሽከርካሪውን በየቀኑ ማጠብ" } }
+    - { text: { am: "ረጅም የማሽከርከር ልምድ መያዝ" } }
+  explanation: { am: "ሀሳብን መሰብሰብ ለማሽከርከር ትልቁና ዋነኛው የጥንቃቄ መጀመሪያ ነው፤ ውሳኔ ውጤታማ የሚሆነው ሙሉ ትኩረት በማሽከርከሩ ላይ ሲሆን ነው። (📖 2.3)" }
+
+- code: q-2.3-022
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F15 fact:2.3-F16"
+  text: { am: "አንድ አሽከርካሪ በከተማ ውስጥ እያሽከረከረ በስልክ ረጅም ውይይት ያደርጋል። ይህ አሽከርካሪ የትኛውን የጥንቃቄ መርህ እየጣሰ ነው?" }
+  options:
+    - { text: { am: "ሙሉ ትኩረትን ወደ ማሽከርከር ብቻ የማድረግ መርህ" }, correct: true }
+    - { text: { am: "ከማሽከርከር በፊት ተሽከርካሪውን የመፈተሽ መርህ" } }
+    - { text: { am: "በቂ ብርሃን በሌለበት ቦታ ያለማሽከርከር መርህ" } }
+    - { text: { am: "ከጉዞ በፊት ጤንነትን የማረጋገጥ መርህ" } }
+  explanation: { am: "ውሳኔ ውጤታማ እንዲሆን ሙሉ ትኩረት ወደ ማሽከርከር ተግባር ብቻ መደረግ አለበት፤ ሀሳብን መሰብሰብ ትልቁና ዋነኛው የጥንቃቄ መጀመሪያ ነው። በስልክ መወያየት ትኩረትን ይከፋፍላል። (📖 2.3)" }
+
+- code: q-2.3-023
+  type: SINGLE_CHOICE
+  topic: behaviour.information
+  sections: ["2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.3-F08 fact:2.3-F09"
+  text: { am: "አንድ አሽከርካሪ በተጨናነቀ ትራፊክ ውስጥ እያለ ገና በዓይን ያልታየ አምቡላንስ ከኋላ ሳይረን እያሰማ ይመጣል። ይህንን አስቀድሞ እንዲያውቅ የሚረዳው የስሜት ህዋስና ጠቀሜታው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጆሮ፤ ድምጽን መስማት የትራፊኩን እንቅስቃሴ ለመከታተል ያስችላል" }, correct: true }
+    - { text: { am: "ዓይን፤ ከኋላ የሚመጣን ያልታየ ነገር በቀጥታ ለማየት ያስችላል" } }
+    - { text: { am: "ጆሮ፤ ዋና ጥቅሙ በጉዞ ላይ ሬዲዮና ሙዚቃ ለማዳመጥ ነው" } }
+    - { text: { am: "ዓይን፤ በቂ ብርሃን በሌለበት ቦታም የማየት ብቃቱ አይቀንስም" } }
+  explanation: { am: "ጆሮ ከአካባቢ የሚመጣን ድምጽ እንድንሰማ ያስችላል፤ ድምጽን በአግባቡ መስማት በትራፊክ ፍሰት ውስጥ ያለውን እንቅስቃሴ ለመከታተል አሽከርካሪው ሊኖረው የሚገባ አካላዊ ሁኔታ ነው። (📖 2.3)" }

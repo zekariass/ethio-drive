@@ -1,0 +1,112 @@
+# Questions whose primary book section is 9.1.2 (knowing the motorcycle's controls).
+# Written in our own words against the checklist facts/9.1.2.md. Upserted by code.
+
+- code: q-9.1.2-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.2-F01"
+  text: { am: "ሞተር ሳይክል ማሽከርከር ከመጀመሩ በፊት አሽከርካሪው የመቆጣጠሪያ ክፍሎቹን በተመለከተ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "እያንዳንዱ ክፍል የት እንዳለና ምን እንደሚሰራ አይቶ በእጅ እየነካ መለማመድ" }, correct: true }
+    - { text: { am: "የክፍሎቹን ስም ብቻ ከመጽሐፍ ላይ አንብቦ በቃል መሸምደድ" } }
+    - { text: { am: "ክፍሎቹን በትራፊክ መካከል በጉዞ ላይ እያለ አንድ በአንድ እየሞከረ መማር" } }
+    - { text: { am: "ክፍሎቹን ማወቅ የመካኒኩ ስራ ስለሆነ ለእሱ መተው" } }
+  explanation: { am: "ማሽከርከር ከመጀመሩ በፊት አሽከርካሪው እያንዳንዱ መቆጣጠሪያ ክፍል የት እንደሚገኝና ምን እንደሚሰራ በአካል አይቶ በእጅ እየነካ መለማመድ አለበት። (📖 9.1.2)" }
+
+- code: q-9.1.2-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.2-F02"
+  text: { am: "በክፍል ውስጥ የተማሩትን የንድፈ ሀሳብ እውቀት የሚያጠናክረውና የአሽከርካሪውን ግንዛቤ የሚያሰፋው ምንድን ነው?" }
+  options:
+    - { text: { am: "የሞተር ሳይክሉን ክፍሎች በቦታው ተገኝቶ በአካል ማየት" }, correct: true }
+    - { text: { am: "ሌሎች አሽከርካሪዎች በመንገድ ላይ ሲያሽከረክሩ ከሩቅ መመልከት" } }
+    - { text: { am: "ያለፉ ዓመታት የፈተና ጥያቄዎችንና መልሶቻቸውን በቃል መያዝ" } }
+    - { text: { am: "ስለ ሞተር ሳይክል ውድድር የሚያሳይ ፊልም ማየት" } }
+  explanation: { am: "የሞተር ሳይክሉን ክፍሎች በቦታው ተገኝቶ በአካል ማየት በክፍል ውስጥ የተማሩትን እውቀት ያጠናክራል፤ ግንዛቤንም ያሰፋል። (📖 9.1.2)" }
+
+- code: q-9.1.2-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.2-F03"
+  text: { am: "መጽሐፉ እንደሚለው የአሽከርካሪ የዕለት ተዕለት ዋና ስራ ምንድን ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን ተቆጣጥሮ ከአንድ ቦታ ወደ ሌላ ያለ እንከን በሰላም ማድረስ" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን በየቀኑ መፍታት፣ ማጽዳትና የተበላሹ ክፍሎቹን ፈልጎ በጥንቃቄ መጠገን" } }
+    - { text: { am: "በቀን ውስጥ በተቻለ መጠን ብዙ ርቀት መጓዝ" } }
+    - { text: { am: "ተሽከርካሪውን በከፍተኛ ፍጥነት ከአንድ ቦታ ወደ ሌላ በተቻለ መጠን በአጭር ጊዜ ማድረስ" } }
+  explanation: { am: "የአሽከርካሪ ዋና ስራ ተሽከርካሪውን ተቆጣጥሮ ያለ እንከን በሰላም ማድረስ ነው፤ ለዚህም የመቆጣጠሪያ ክፍሎቹን ቦታና ተግባር ማወቅና መለማመድ ያስፈልጋል። (📖 9.1.2)" }
+
+- code: q-9.1.2-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.2-F04"
+  text: { am: "የሞተር ሳይክሉን መቆጣጠሪያ ክፍሎች ቦታ፣ አሰራርና ተግባር ለይቶ መለማመድ ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "የንድፈ ሀሳብ ትምህርቱን ጨርሶ ተግባራዊ ማሽከርከር ከመጀመሩ በፊት" }, correct: true }
+    - { text: { am: "የተግባር ፈተናውን አልፎ መንጃ ፈቃዱን ከትራንስፖርት ቢሮ ከወሰደ በኋላ" } }
+    - { text: { am: "ብቻውን የመጀመሪያ ረጅም ጉዞውን በሰላም ካደረገ በኋላ" } }
+    - { text: { am: "ሞተር ሳይክሉ በጉዞ ላይ ሲበላሽና ለጥገና ወደ መካኒክ ጋራዥ ሲወስደው ብቻ" } }
+  explanation: { am: "አሽከርካሪው የንድፈ ሀሳብ ትምህርቱን ጨርሶ ወደ ተግባራዊ ማሽከርከር ከመሸጋገሩ በፊት የመቆጣጠሪያ ክፍሎቹን ቦታ፣ አሰራርና ተግባር ለይቶ በእጅ እየነካ መለማመድ አለበት። (📖 9.1.2)" }
+
+- code: q-9.1.2-005
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.2-F05"
+  text: { am: "አሽከርካሪ ወደ ተግባራዊ ማሽከርከር ከመሸጋገሩ በፊት ሊለማመዳቸው ከሚገቡ የሞተር ሳይክል መቆጣጠሪያ ክፍሎች መካከል ያልተዘረዘረው የትኛው ነው?" }
+  options:
+    - { text: { am: "ኦዶ ሜትር (ርቀት መለኪያ)" }, correct: true }
+    - { text: { am: "ፍሪሲዮን (ክላች)" } }
+    - { text: { am: "ነዳጅ መስጫ (አክስለሬተር)" } }
+    - { text: { am: "የሞተር ማስነሻ (ስታርተር ቁልፍ)" } }
+  explanation: { am: "የተዘረዘሩት መቆጣጠሪያ ክፍሎች የሞተር ማስነሻ፣ ነዳጅ መስጫ፣ ፍሬን፣ ማርሽ፣ ፍሪሲዮንና መሪ ናቸው። ኦዶ ሜትር የዳሽ ቦርድ መለኪያ እንጂ መቆጣጠሪያ ክፍል አይደለም። (📖 9.1.2)" }
+
+- code: q-9.1.2-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.2-F05"
+  text: { am: "ከሚከተሉት ውስጥ መጽሐፉ ከዘረዘራቸው የሞተር ሳይክል መቆጣጠሪያ ክፍሎች አንዱ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ማርሽ" }, correct: true }
+    - { text: { am: "የኋላ መመልከቻ መስታወት" } }
+    - { text: { am: "ታኮ ሜትር" } }
+    - { text: { am: "የእግር ማስቀመጫ" } }
+  explanation: { am: "መጽሐፉ የሞተር ማስነሻን፣ ነዳጅ መስጫን፣ ፍሬንን፣ ማርሽን፣ ፍሪሲዮንንና መሪን እንደ መቆጣጠሪያ ክፍሎች ይዘረዝራል። (📖 9.1.2)" }
+
+- code: q-9.1.2-007
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.1.2-F01 fact:9.1.2-F04"
+  text: { am: "የሞተር ሳይክል መቆጣጠሪያ ክፍሎችን በአካል አይቶ መለማመድ የሚያስፈልገው ተግባራዊ ማሽከርከር ከተጀመረ በኋላ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የመቆጣጠሪያ ክፍሎቹን ቦታና ተግባር አይቶ በእጅ እየነካ መለማመድ ያለበት ወደ ተግባራዊ ማሽከርከር ከመሸጋገሩ በፊት ነው። (📖 9.1.2)" }

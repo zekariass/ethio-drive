@@ -1,0 +1,1990 @@
+# Questions whose primary book section is 3.1.1.1 (engine support systems: fuel, cooling,
+# lubrication, ignition, and the care of each).
+# Written in our own words against the checklist facts/3.1.1.1.md. Upserted by code.
+# Not tested (waiting for confirmation): F29 (heat damage list), F89 (battery connect/disconnect order).
+
+# ---- Overview ----
+
+- code: q-3.1.1.1-001
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F01"
+  text: { am: "ሞተሩ ኃይል እንዲያመነጭና መደበኛ ስራውን እንዲያከናውን የሚደግፉት ክፍሎች በጋራ ምን ይባላሉ?" }
+  options:
+    - { text: { am: "የሞተር አጋዥ ክፍሎች" }, correct: true }
+    - { text: { am: "የኃይል አስተላላፊ ክፍሎች" } }
+    - { text: { am: "የተሸካሚ ክፍሎች" } }
+    - { text: { am: "የቦዲ ክፍሎች" } }
+  explanation: { am: "ሞተሩ ኃይል እንዲያመነጭና መደበኛ ስራውን እንዲሰራ የሚደግፉት ክፍሎች የሞተር አጋዥ ክፍሎች ይባላሉ። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-002
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F02"
+  text: { am: "የሞተር አጋዥ ክፍሎች በስንት ዓይነት ይመደባሉ?" }
+  options:
+    - { text: { am: "በአራት" }, correct: true }
+    - { text: { am: "በሶስት" } }
+    - { text: { am: "በአምስት" } }
+    - { text: { am: "በሁለት" } }
+  explanation: { am: "የሞተር አጋዥ ክፍሎች አራት ናቸው፦ የነዳጅ አስተላላፊ፣ የማቀዝቀዣ፣ የማለስለሻ እና የእሳት አቀጣጣይ ክፍሎች። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-003
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F02"
+  text: { am: "ከሚከተሉት ውስጥ ከሞተር አጋዥ ክፍሎች አንዱ ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የኃይል አስተላላፊ ክፍሎች" }, correct: true }
+    - { text: { am: "የማቀዝቀዣ ክፍሎች" } }
+    - { text: { am: "የማለስለሻ ክፍሎች" } }
+    - { text: { am: "የእሳት አቀጣጣይ ክፍሎች" } }
+  explanation: { am: "የሞተር አጋዥ ክፍሎች የነዳጅ አስተላላፊ፣ የማቀዝቀዣ፣ የማለስለሻ እና የእሳት አቀጣጣይ ክፍሎች ናቸው። የኃይል አስተላላፊ ክፍሎች ከተሽከርካሪው አምስት ዋና ዋና ክፍሎች አንዱ እንጂ የሞተር አጋዥ ክፍል አይደሉም። (📖 3.1.1.1)" }
+
+# ---- Fuel-supply parts ----
+
+- code: q-3.1.1.1-004
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F03"
+  text: { am: "ነዳጅ የየትኞቹ ንጥረ ነገሮች ውህድ ነው?" }
+  options:
+    - { text: { am: "የሃይድሮጅንና የካርቦን" }, correct: true }
+    - { text: { am: "የውሃና የአሲድ" } }
+    - { text: { am: "የኦክስጅንና የናይትሮጅን" } }
+    - { text: { am: "የካርቦንና የብረት" } }
+  explanation: { am: "ነዳጅ የሃይድሮጅንና የካርቦን ውህድ ነው። የውሃና የአሲድ ድብልቅ የሚገኘው በባትሪ ውስጥ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-005
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F04"
+  text: { am: "ነዳጅ በሞተሩ ውስጥ ኃይል የሚፈጥረው እንዴት ነው?" }
+  options:
+    - { text: { am: "ከአየር ጋር ተቀላቅሎ በሲሊንደር ውስጥ ሲቀጣጠል" }, correct: true }
+    - { text: { am: "ከዘይት ጋር ተቀላቅሎ በሶቶኮፓ ውስጥ ሲሞቅ" } }
+    - { text: { am: "ከውሃ ጋር ተቀላቅሎ በራዲያተር ውስጥ ሲዘዋወር" } }
+    - { text: { am: "በነዳጅ ማጠራቀሚያ ጋኑ ውስጥ ሲታመቅ" } }
+  explanation: { am: "ነዳጅ ከአየር ጋር ተቀላቅሎ በሲሊንደር ውስጥ ሲቀጣጠል ኃይል ይፈጥራል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-006
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F05"
+  text: { am: "ሞተሮች በሚጠቀሙት የነዳጅ ዓይነት በየትኞቹ ሁለት ይከፈላሉ?" }
+  options:
+    - { text: { am: "የቤንዚን ሞተርና የናፍጣ ሞተር" }, correct: true }
+    - { text: { am: "በውሃ የሚቀዘቅዝና በአየር የሚቀዘቅዝ ሞተር" } }
+    - { text: { am: "ባለ ካርቡሬተርና ባለ ቱርቦ ቻርጀር ሞተር" } }
+    - { text: { am: "የፊት ሞተርና የኋላ ሞተር" } }
+  explanation: { am: "በሚጠቀሙት የነዳጅ ዓይነት ሞተሮች የቤንዚን ሞተርና የናፍጣ ሞተር ተብለው በሁለት ይከፈላሉ። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-007
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F06"
+  text: { am: "በቤንዚን ሞተር ላይ የነዳጅ አስተላላፊ ክፍሎች የሚባሉት ከየት እስከ የት ያሉት ናቸው?" }
+  options:
+    - { text: { am: "ከነዳጅ ማጠራቀሚያ ጋን እስከ ካርቡሬተር" }, correct: true }
+    - { text: { am: "ከነዳጅ ማጠራቀሚያ ጋን እስከ ኢንጀክተር ኖዝል" } }
+    - { text: { am: "ከባትሪ እስከ ካንዴላ" } }
+    - { text: { am: "ከራዲያተር እስከ ወተር ጃኬት" } }
+  explanation: { am: "በቤንዚን ሞተር ላይ የነዳጅ አስተላላፊ ክፍሎች ከነዳጅ ማጠራቀሚያ ጋን እስከ ካርቡሬተር ያሉት ናቸው። እስከ ኢንጀክተር ኖዝል የሚዘልቀው የናፍጣ ሞተር ሲሆን፣ ከባትሪ እስከ ካንዴላ ያሉት የእሳት አቀጣጣይ ክፍሎች ናቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-008
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F07"
+  text: { am: "ሰልትዮ በመባልም የሚታወቀው የነዳጅ ማጠራቀሚያ ጋን ተግባር ምንድነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው የሚጠቀምበትን ነዳጅ ማስቀመጥ" }, correct: true }
+    - { text: { am: "ሞተሩን የሚያለሰልሰውን ዘይት ማስቀመጥ" } }
+    - { text: { am: "ሞተሩን የሚያቀዘቅዘውን ውሃ መያዝ" } }
+    - { text: { am: "በትነት የሚወጣውን ትርፍ ውሃ መያዝ" } }
+  explanation: { am: "የነዳጅ ማጠራቀሚያ ጋን (ሰልትዮ) ተሽከርካሪው የሚጠቀምበት ነዳጅ የሚቀመጥበት ክፍል ነው። ዘይቱን ሶቶኮፓ፣ ውሃውን ራዲያተር፣ ትርፍ ውሃውን ኤክስፓንሽን ታንክ ይይዛሉ። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-009
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F07"
+  text: { am: "የነዳጅ ማጠራቀሚያ ጋን (ሰልትዮ) የሚገኘው በቤንዚን ሞተር ላይ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የነዳጅ ማጠራቀሚያ ጋን በቤንዚንም ሆነ በናፍጣ ሞተር ላይ ይገኛል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-010
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F08"
+  text: { am: "በናፍጣ ሞተር ላይ የነዳጅ ማስተላለፊያ መስመሩ ነዳጁን ከማጠራቀሚያው እስከ የት ድረስ ያደርሳል?" }
+  options:
+    - { text: { am: "እስከ ኢንጀክተር ኖዝል" }, correct: true }
+    - { text: { am: "እስከ ካርቡሬተር" } }
+    - { text: { am: "እስከ ዲስትሪቢውተር" } }
+    - { text: { am: "እስከ ራዲያተር" } }
+  explanation: { am: "የነዳጅ ማስተላለፊያ መስመር በናፍጣ ሞተር ላይ እስከ ኢንጀክተር ኖዝል፣ በቤንዚን ሞተር ላይ ደግሞ እስከ ካርቡሬተር ይዘልቃል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-011
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F09"
+  text: { am: "የነዳጅ ማጣሪያ (ፊውል ፊልተር) ተግባር ምንድነው?" }
+  options:
+    - { text: { am: "ነዳጁን ከቆሻሻ፣ ከውሃና ከባዕድ ነገሮች ማጣራት" }, correct: true }
+    - { text: { am: "ወደ ሲሊንደር የሚገባውን አየር ማጣራት" } }
+    - { text: { am: "የማለስለሻውን ዘይት በሁለት ደረጃ ማጣራት" } }
+    - { text: { am: "የነዳጁን ግፊት ከአነስተኛ ወደ ከፍተኛ መቀየር" } }
+  explanation: { am: "የነዳጅ ማጣሪያ ነዳጁን ከቆሻሻ፣ ከውሃና ከሌሎች ባዕድ ነገሮች ያጣራል። አየርን የሚያጣራው የአየር ማጣሪያ፣ ዘይትን የዘይት ማጣሪያ ሲሆን ግፊትን የሚጨምረው ኢንጀክሽን ፓምፕ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-012
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F09"
+  text: { am: "የነዳጅ ማጣሪያ (ፊውል ፊልተር) የሚገኘው በየትኛው የሞተር ዓይነት ላይ ነው?" }
+  options:
+    - { text: { am: "በቤንዚንም በናፍጣም ሞተር ላይ" }, correct: true }
+    - { text: { am: "በቤንዚን ሞተር ላይ ብቻ" } }
+    - { text: { am: "በናፍጣ ሞተር ላይ ብቻ" } }
+    - { text: { am: "ቱርቦ ቻርጀር ባለው ሞተር ላይ ብቻ" } }
+  explanation: { am: "የነዳጅ ማጣሪያ በሁለቱም የሞተር ዓይነቶች ላይ ይገኛል፤ ነዳጁ ከቆሻሻና ከውሃ ተጣርቶ መግባት አለበት። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-013
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F10"
+  text: { am: "በናፍጣ ሞተር ላይ ጥቅም ላይ ሳይውል የተረፈውን ነዳጅ ከኢንጀክሽን ፓምፑና ከኢንጀክተር ኖዝሉ ወደ ማጠራቀሚያ ጋኑ የሚመልሰው የቱ ነው?" }
+  options:
+    - { text: { am: "መላሽ ቱቦ (ሪተርን ላይን)" }, correct: true }
+    - { text: { am: "የመጀመሪያ ፓምፕ (ፊድ ፓምፕ)" } }
+    - { text: { am: "የነዳጅ ማጣሪያ (ፊውል ፊልተር)" } }
+    - { text: { am: "መላሽ ሆዝ" } }
+  explanation: { am: "መላሽ ቱቦ (ሪተርን ላይን) ጥቅም ላይ ያልዋለውን ትርፍ ነዳጅ ወደ ጋኑ ይመልሳል። መላሽ ሆዝ ግን የሞቀውን ውሃ ከሞተሩ ወደ ራዲያተሩ የሚመልስ የማቀዝቀዣ ቱቦ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-014
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  media: figures/3.1/02.png
+  status: published
+  sourceRef: "fact:3.1.1.1-F10"
+  text: { am: "ስዕሉ የናፍጣ ሞተርን የነዳጅ ስርዓት ያሳያል። ከኢንጀክተር ኖዝሎቹ ተነስቶ ወደ ነዳጅ ጋኑ የሚመለሰው መስመር ተግባር ምንድነው?" }
+  options:
+    - { text: { am: "ጥቅም ላይ ያልዋለውን ትርፍ ነዳጅ ወደ ጋኑ መመለስ" }, correct: true }
+    - { text: { am: "ነዳጁን ከጋኑ ወደ ኢንጀክሽን ፓምፑ ማድረስ" } }
+    - { text: { am: "ነዳጁን በከፍተኛ ግፊት ወደ ኖዝሎቹ ማድረስ" } }
+    - { text: { am: "ከጋኑ የሚወጣውን ነዳጅ ከቆሻሻ ማጣራት" } }
+  explanation: { am: "ከኖዝሎቹና ከኢንጀክሽን ፓምፑ ወደ ጋኑ የሚሄደው መስመር መላሽ ቱቦ (ሪተርን ላይን) ሲሆን ጥቅም ላይ ያልዋለውን ነዳጅ ይመልሳል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-015
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F11"
+  text: { am: "በቤንዚን ሞተር ላይ መላሽ ቱቦ (ሪተርን ላይን) ነዳጅ በየትኞቹ ክፍሎች መካከል የሚመላለስበት መስመር ነው?" }
+  options:
+    - { text: { am: "በፊውል ፓምፑና በነዳጅ ማጠራቀሚያ ጋኑ መካከል" }, correct: true }
+    - { text: { am: "በካርቡሬተሩና በሲሊንደሩ የማቀጣጠያ ስፍራ መካከል" } }
+    - { text: { am: "በራዲያተሩና በሞተሩ መካከል" } }
+    - { text: { am: "በዘይት ፓምፑና በዘይት መያዣው (ሶቶኮፓ) መካከል" } }
+  explanation: { am: "በቤንዚን ሞተር ላይ መላሽ ቱቦ ነዳጅ ከፊውል ፓምፑ ወደ ማጠራቀሚያ ጋኑ የሚመላለስበት መስመር ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-016
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F12"
+  text: { am: "የነዳጅ ፓምፕ የሚንቀሳቀሰው በምን ኃይል ነው?" }
+  options:
+    - { text: { am: "በሞተር ኃይል ወይም በኤሌክትሪክ ኃይል" }, correct: true }
+    - { text: { am: "ከሞተሩ በሚወጣው ጭስ ኃይል ብቻ" } }
+    - { text: { am: "በራዲያተሩ ውሃ ግፊት ብቻ" } }
+    - { text: { am: "በአሽከርካሪው እግር ኃይል ብቻ" } }
+  explanation: { am: "የነዳጅ ፓምፕ በሞተር ኃይል ወይም በኤሌክትሪክ ኃይል እየተንቀሳቀሰ ይሰራል። በጭስ ኃይል የሚሽከረከረው ቱርቦ ቻርጀር ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-017
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F13"
+  text: { am: "የነዳጅ ፓምፕ ዋና ተግባር ምንድነው?" }
+  options:
+    - { text: { am: "ነዳጁን ከጋኑ ስቦ ወደ ካርቡሬተር ወይም ወደ ኢንጀክሽን ፓምፕ ማድረስ" }, correct: true }
+    - { text: { am: "አየርና ነዳጅን አቀላቅሎና አመጣጥኖ ወደ ሲሊንደሩ ማቀጣጠያ ስፍራ ማስተላለፍ" } }
+    - { text: { am: "ዘይቱን ከሶቶኮፓ ስቦና ገፍቶ ወደ ተለያዩ የሞተሩ ክፍሎች ማሰራጨት" } }
+    - { text: { am: "ውሃውን ከራዲያተሩ በግፊት ወደ ሞተሩ ዙሪያ መግፋት" } }
+  explanation: { am: "የነዳጅ ፓምፕ ነዳጁን ከማጠራቀሚያ ጋኑ ስቦ ወደ ካርቡሬተር ወይም ወደ ኢንጀክሽን ፓምፕ ያደርሳል። አየርና ነዳጅን የሚያቀላቅለው ካርቡሬተር፣ ዘይትን የሚያሰራጨው የዘይት ፓምፕ፣ ውሃን የሚገፋው የውሃ ፓምፕ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-018
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F14"
+  text: { am: "ካርቡሬተር የሚገኘው በቤንዚን ሞተር ላይ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ካርቡሬተር የቤንዚን ሞተር ብቻ የሆነ የነዳጅ አስተላላፊ ክፍል ነው፤ በናፍጣ ሞተር ላይ ነዳጁ በኢንጀክተር ኖዝል ይረጫል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-019
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F14"
+  text: { am: "ከሚከተሉት የነዳጅ አስተላላፊ ክፍሎች ውስጥ በቤንዚን ሞተር ላይ ብቻ የሚገኘው የቱ ነው?" }
+  options:
+    - { text: { am: "ካርቡሬተር" }, correct: true }
+    - { text: { am: "የነዳጅ ማጣሪያ" } }
+    - { text: { am: "የነዳጅ ፓምፕ" } }
+    - { text: { am: "የነዳጅ ማጠራቀሚያ ጋን" } }
+  explanation: { am: "የነዳጅ ማጠራቀሚያ ጋን፣ ማጣሪያና ፓምፕ በሁለቱም የሞተር ዓይነቶች ላይ ይገኛሉ፤ ካርቡሬተር ግን በቤንዚን ሞተር ላይ ብቻ ነው ያለው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-020
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F15"
+  text: { am: "በቤንዚን ሞተር ላይ ወደ ውስጡ የገቡትን አየርና ነዳጅ አቀላቅሎና አመጣጥኖ ወደ ሲሊንደር የሚያስተላልፈው የቱ ነው?" }
+  options:
+    - { text: { am: "ካርቡሬተር" }, correct: true }
+    - { text: { am: "ኢንጀክሽን ፓምፕ" } }
+    - { text: { am: "የነዳጅ ማጣሪያ" } }
+    - { text: { am: "ዲስትሪቢውተር" } }
+  explanation: { am: "ካርቡሬተር አየርና ነዳጅን አቀላቅሎና አመጣጥኖ ወደ ሲሊንደር (ማቀጣጠያ ስፍራ) ያስተላልፋል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-021
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F16"
+  text: { am: "በናፍጣ ሞተር ላይ የነዳጅ አስተላላፊ ክፍሎች ከየት እስከ የት ያሉትን ያጠቃልላሉ?" }
+  options:
+    - { text: { am: "ከነዳጅ ማጠራቀሚያ ጋን እስከ ኢንጀክተር ኖዝል" }, correct: true }
+    - { text: { am: "ከነዳጅ ማጠራቀሚያ ጋን እስከ ካርቡሬተር" } }
+    - { text: { am: "ከባትሪ እስከ ስፓርክ ፕለግ" } }
+    - { text: { am: "ከሶቶኮፓ እስከ ሲሊንደር ሄድ" } }
+  explanation: { am: "በናፍጣ ሞተር ላይ የነዳጅ አስተላላፊ ክፍሎች ከነዳጅ ማጠራቀሚያ ጋን እስከ ኢንጀክተር ኖዝል ያሉት ናቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-022
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F17"
+  text: { am: "በናፍጣ ሞተር ላይ ናፍጣውን በአነስተኛ ግፊት ከማጠራቀሚያ ጋኑ ወደ ኢንጀክሽን ፓምፑ የሚያደርሰው የቱ ነው?" }
+  options:
+    - { text: { am: "የመጀመሪያ ፓምፕ (ፊድ ፓምፕ)" }, correct: true }
+    - { text: { am: "ኢንጀክተር ኖዝል" } }
+    - { text: { am: "ቱርቦ ቻርጀር" } }
+    - { text: { am: "መላሽ ቱቦ (ሪተርን ላይን)" } }
+  explanation: { am: "የመጀመሪያ ፓምፕ (ፊድ ፓምፕ) ናፍጣውን በአነስተኛ ግፊት ከጋኑ ወደ ኢንጀክሽን ፓምፑ ያደርሳል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-023
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F18"
+  text: { am: "በናፍጣ ሞተር ላይ ከመጀመሪያ ፓምፑ የመጣውን አነስተኛ ግፊት ያለው ነዳጅ ወደ ከፍተኛ ግፊት የሚቀይረው የቱ ነው?" }
+  options:
+    - { text: { am: "ኢንጀክሽን ፓምፕ" }, correct: true }
+    - { text: { am: "የመጀመሪያ ፓምፕ (ፊድ ፓምፕ)" } }
+    - { text: { am: "የነዳጅ ማጣሪያ" } }
+    - { text: { am: "ካርቡሬተር" } }
+  explanation: { am: "ኢንጀክሽን ፓምፕ ከመጀመሪያ ፓምፑ የመጣለትን አነስተኛ ግፊት ያለው ነዳጅ ወደ ከፍተኛ ግፊት ይቀይራል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-024
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F18"
+  text: { am: "ኢንጀክሽን ፓምፕ የሚንቀሳቀሰው በምን ኃይል ነው?" }
+  options:
+    - { text: { am: "በሞተር ኃይል" }, correct: true }
+    - { text: { am: "ከሞተሩ በሚወጣው ጭስ ኃይል" } }
+    - { text: { am: "በራዲያተሩ ውሃ ግፊት" } }
+    - { text: { am: "በአሽከርካሪው እግር ኃይል" } }
+  explanation: { am: "ኢንጀክሽን ፓምፕ በሞተር ኃይል እየተንቀሳቀሰ የነዳጁን ግፊት ከፍ ያደርጋል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-025
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F19"
+  text: { am: "ኢንጀክሽን ፓምፕ ነዳጁን ለኢንጀክተር ኖዝሎቹ የሚያከፋፍለው በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "በሲሊንደሮቹ የማቀጣጠል ቅደም ተከተል መሰረት" }, correct: true }
+    - { text: { am: "ለሁሉም ኖዝሎች በአንድ ጊዜ በእኩል መጠን" } }
+    - { text: { am: "አሽከርካሪው ቁልፉን በከፈተ ቁጥር ብቻ" } }
+    - { text: { am: "በጋኑ ውስጥ ባለው የነዳጅ መጠን መሰረት" } }
+  explanation: { am: "ኢንጀክሽን ፓምፕ ከፍተኛ ግፊት ያለውን ነዳጅ በሲሊንደሮቹ የማቀጣጠል ቅደም ተከተል መሰረት ለኢንጀክተር ኖዝሎች ያከፋፍላል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-026
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F20"
+  text: { am: "ከሚከተሉት ውስጥ የኢንጀክሽን ፓምፕ ተግባር ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "አየርና ነዳጅን አቀላቅሎ ወደ ሲሊንደር መላክ" }, correct: true }
+    - { text: { am: "ወደ እያንዳንዱ ኖዝል የሚሄደውን ነዳጅ መለካት" } }
+    - { text: { am: "የሚፈለገውን የነዳጅ ግፊት መጠበቅ" } }
+    - { text: { am: "የነዳጁን መጠን እንደ ሞተሩ ዙር ማመጣጠን" } }
+  explanation: { am: "ኢንጀክሽን ፓምፕ ወደ እያንዳንዱ ኖዝል የሚሄደውን ነዳጅ ይለካል፣ ግፊቱን ይጠብቃል፣ መጠኑንም እንደ ሞተሩ ዙር ያመጣጥናል። አየርና ነዳጅን አቀላቅሎ የሚልከው የቤንዚን ሞተሩ ካርቡሬተር ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-027
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F20"
+  text: { am: "ኢንጀክሽን ፓምፕ ወደ ኖዝሎቹ የሚሄደውን የነዳጅ መጠን እንደ ሞተሩ ዙር (ፍጥነት) ያመጣጥናል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ኢንጀክሽን ፓምፕ የነዳጁን መጠን ይለካል፣ ግፊቱን ይጠብቃል፣ መጠኑንም ከሞተሩ ዙር ጋር ያመጣጥናል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-028
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F21"
+  text: { am: "ኢንጀክተር ኖዝል የሚገጠመው በየትኛው የሞተር ክፍል ላይ ነው?" }
+  options:
+    - { text: { am: "በሲሊንደር ሄድ (የሲሊንደር እናት)" }, correct: true }
+    - { text: { am: "በሲሊንደር ብሎክ የውሃ መተላለፊያ ላይ" } }
+    - { text: { am: "በኦይል ፓን (ሶቶኮፓ) የታችኛው ክፍል ላይ" } }
+    - { text: { am: "በነዳጅ ማጠራቀሚያ ጋን" } }
+  explanation: { am: "ኢንጀክተር ኖዝል በሲሊንደር ሄድ (የሲሊንደር እናት) ላይ ይገጠማል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-029
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F21"
+  text: { am: "ኢንጀክተር ኖዝል ከኢንጀክሽን ፓምፑ ጋር የሚገናኘው በምን ዓይነት መስመር ነው?" }
+  options:
+    - { text: { am: "ከፍተኛ ግፊት በሚቋቋም ጠባብና ጠንካራ መስመር" }, correct: true }
+    - { text: { am: "አነስተኛ ግፊት በሚያሳልፍ ሰፊና ለስላሳ የጎማ ቱቦ" } }
+    - { text: { am: "በሞተሩ ውስጥ ለውስጥ በሚያልፍ የዘይት መስመር" } }
+    - { text: { am: "ከራዲያተሩ ስር በሚወጣ ሰፊ የውሃ ሆዝ በኩል" } }
+  explanation: { am: "ኖዝሉ ከፍተኛ ግፊት ያለው ነዳጅ ስለሚቀበል ከኢንጀክሽን ፓምፑ ጋር የሚገናኘው ከፍተኛ ግፊትን መቋቋም በሚችል ጠባብና ጠንካራ የነዳጅ መስመር ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-030
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F22"
+  text: { am: "ኢንጀክተር ኖዝል ነዳጁን የሚረጨው መቼና ወዴት ነው?" }
+  options:
+    - { text: { am: "በእመቃ ወቅት ወደ ታመቀው አየር" }, correct: true }
+    - { text: { am: "ሞተሩ ከመነሳቱ በፊት ወደ ካርቡሬተሩ" } }
+    - { text: { am: "ሞተሩ ሲጠፋ ወደ ማጠራቀሚያ ጋኑ" } }
+    - { text: { am: "ሞተሩ ሲሞቅ ወደ ራዲያተሩ" } }
+  explanation: { am: "ኢንጀክተር ኖዝል በእመቃ ወቅት ነዳጁን በሲሊንደሩ ውስጥ ወደ ታመቀው አየር ይረጫል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-031
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F23"
+  text: { am: "በናፍጣ ሞተር ውስጥ ኢንጀክተር ኖዝሉ የረጨው ነዳጅ የሚቀጣጠለው በምንድነው?" }
+  options:
+    - { text: { am: "በእመቃው በተፈጠረው ሙቀት" }, correct: true }
+    - { text: { am: "በካንዴላ (ስፓርክ ፕለግ) ብልጭታ" } }
+    - { text: { am: "በዲስትሪቢውተር በሚላክ ኤሌክትሪክ" } }
+    - { text: { am: "በኢግኒሽን ኮይል በሚፈጠር ብልጭታ" } }
+  explanation: { am: "በናፍጣ ሞተር ውስጥ የተረጨው ነዳጅ በእመቃው በተፈጠረው ሙቀት በቀላሉ ይቀጣጠላል። ካንዴላ፣ ዲስትሪቢውተርና ኢግኒሽን ኮይል የቤንዚን ሞተሩ የእሳት አቀጣጣይ ክፍሎች ናቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-032
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F23"
+  text: { am: "በናፍጣ ሞተር ውስጥ የሚረጨው ነዳጅ የሚቀጣጠለው በካንዴላ (ስፓርክ ፕለግ) ብልጭታ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በናፍጣ ሞተር ውስጥ ነዳጁ የሚቀጣጠለው በእመቃው በተፈጠረው ሙቀት ነው፤ ካንዴላ የሚገኘው በቤንዚን ሞተር ላይ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-033
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F24"
+  text: { am: "በናፍጣ ሞተር ላይ የሚገኘው ቱርቦ ቻርጀር የሚሽከረከረው በምን ኃይል ነው?" }
+  options:
+    - { text: { am: "ከሞተሩ በሚወጣው ጭስ ኃይል" }, correct: true }
+    - { text: { am: "በባትሪው የኤሌክትሪክ ኃይል ብቻ" } }
+    - { text: { am: "በራዲያተሩ ውሃ ግፊት" } }
+    - { text: { am: "በዘይት ፓምፑ ግፊት" } }
+  explanation: { am: "ቱርቦ ቻርጀር ከሞተሩ በሚወጣው ጭስ ኃይል ይሽከረከራል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-034
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F25"
+  text: { am: "ቱርቦ ቻርጀር የሞተሩን ጉልበት የሚጨምረው እንዴት ነው?" }
+  options:
+    - { text: { am: "የሚገባውን የአየር መጠን፣ ፍጥነትና ግፊት በመጨመር" }, correct: true }
+    - { text: { am: "የሚገባውን የዘይት መጠንና ግፊት በመጨመር" } }
+    - { text: { am: "የራዲያተሩን ውሃ በፍጥነት በማዘዋወር" } }
+    - { text: { am: "የባትሪውን ኃይል ወደ ከፍተኛ ኃይል በመቀየር" } }
+  explanation: { am: "ቱርቦ ቻርጀር ወደ ሲሊንደር የሚገባውን የአየር መጠን፣ ፍጥነትና ግፊት ይጨምራል፤ ከፍተኛ እመቃ ስለሚፈጠር የሞተሩ ጉልበት ይጨምራል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-035
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F25"
+  text: { am: "ቱርቦ ቻርጀር ባለው የናፍጣ ሞተር ሲሊንደር ውስጥ ከፍተኛ እመቃ የሚፈጠረው ለምንድነው?" }
+  options:
+    - { text: { am: "ብዙ አየር በከፍተኛ ግፊት ወደ ሲሊንደሩ ስለሚገባ" }, correct: true }
+    - { text: { am: "ነዳጁ በካርቡሬተር ከአየር ጋር ተቀላቅሎ በብዛት ስለሚገባ" } }
+    - { text: { am: "የሞተሩ ዘይት መጠን ስለሚጨምር" } }
+    - { text: { am: "የማቀዝቀዣው ውሃ ስለሚሞቅ" } }
+  explanation: { am: "ቱርቦ ቻርጀሩ ብዙ አየር በከፍተኛ ፍጥነትና ግፊት ወደ ሲሊንደሩ ስለሚያስገባ ከፍተኛ እመቃ ይፈጠራል፤ በዚህም የሞተሩ ጉልበት ይጨምራል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-036
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F27"
+  text: { am: "የአየር ማጣሪያ ተግባር ምንድነው?" }
+  options:
+    - { text: { am: "የተበከለ አየር ወደ ሲሊንደር እንዳይገባ ማጣራት" }, correct: true }
+    - { text: { am: "ነዳጁን ከውሃና ከቆሻሻ ማጣራት" } }
+    - { text: { am: "ዘይቱን በመጀመሪያና በሁለተኛ ደረጃ ማጣራት" } }
+    - { text: { am: "ከሞተሩ የሚወጣውን ጭስ ማጣራት" } }
+  explanation: { am: "ፒስተኑ አየር በሚስብበት ጊዜ የአየር ማጣሪያው የተበከለ አየር ወደ ሲሊንደር እንዳይገባ ያጣራል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-037
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F26"
+  text: { am: "የአየር ማጣሪያ የሚገጠመው የት ነው?" }
+  options:
+    - { text: { am: "በሞተሩ የአየር መግቢያ መስመር ላይ" }, correct: true }
+    - { text: { am: "በነዳጅ ማስተላለፊያ መስመር ላይ" } }
+    - { text: { am: "ከራዲያተሩ ስር ባለው ሆዝ ላይ" } }
+    - { text: { am: "በኦይል ፓኑ (ሶቶኮፓ) ውስጥ" } }
+  explanation: { am: "የአየር ማጣሪያ የተለያዩ ዓይነቶች ያሉት ሲሆን የሚገጠመው በሞተሩ የአየር መግቢያ መስመር ላይ ነው። (📖 3.1.1.1)" }
+
+# ---- Cooling parts ----
+
+- code: q-3.1.1.1-038
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F28 fact:3.1.1.1-F30"
+  text: { am: "ሞተሩ ኃይል በሚያመነጭበት ጊዜ የሚፈጠረውን ከፍተኛ ሙቀት የሚቀንሱት የትኞቹ የሞተር አጋዥ ክፍሎች ናቸው?" }
+  options:
+    - { text: { am: "የማቀዝቀዣ ክፍሎች" }, correct: true }
+    - { text: { am: "የእሳት አቀጣጣይ ክፍሎች" } }
+    - { text: { am: "የነዳጅ አስተላላፊ ክፍሎች" } }
+    - { text: { am: "የኃይል አስተላላፊ ክፍሎች" } }
+  explanation: { am: "ሞተሩ ኃይል ሲያመነጭ ከፍተኛ ሙቀት ይፈጠራል፤ ይህን ሙቀት የሚቀንሱት የማቀዝቀዣ ክፍሎች ናቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-039
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F30"
+  text: { am: "የማቀዝቀዣ ክፍሎች የሞተሩን ሙቀት በአግባቡ ሲቀንሱ ለሞተሩ የሚያስገኙት ጥቅም የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተሩ ጤናማ አገልግሎት እንዲሰጥና እድሜው እንዲረዝም ያደርጋሉ" }, correct: true }
+    - { text: { am: "ሞተሩ ያለ ዘይትና ያለ ማለስለሻ ክፍሎች ለረጅም ጊዜ እንዲሰራ ያስችላሉ" } }
+    - { text: { am: "ባትሪውን በኤሌክትሪክ ኃይል በመሙላት እንዳይደክም ያደርጋሉ" } }
+    - { text: { am: "ነዳጁን ከቆሻሻና ከውሃ ያጣራሉ" } }
+  explanation: { am: "የማቀዝቀዣ ክፍሎች የሞተሩን ሙቀት በመቀነስ ጉዳትን ይከላከላሉ፤ ሞተሩ ጤናማ አገልግሎት እንዲሰጥና እድሜው እንዲረዝም ትልቅ ድርሻ አላቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-040
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F31"
+  text: { am: "የተሽከርካሪ ሞተር በምን ሊቀዘቅዝ ይችላል?" }
+  options:
+    - { text: { am: "በውሃ ወይም በአየር" }, correct: true }
+    - { text: { am: "በራዲያተር ውሃ ብቻ" } }
+    - { text: { am: "በውጭ አየር ብቻ" } }
+    - { text: { am: "በነዳጅና በዘይት ብቻ" } }
+  explanation: { am: "የተሽከርካሪ ሞተር በውሃ ማቀዝቀዣ ወይም በአየር ማቀዝቀዣ ዘዴ ሊቀዘቅዝ ይችላል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-041
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F32"
+  text: { am: "ሞተሩን የሚያቀዘቅዘውን ውሃ የሚይዘውና ከሞተሩ ዙሪያ ተመልሶ የሚመጣው የሞቀ ውሃ የሚቀዘቅዝበት ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "ራዲያተር" }, correct: true }
+    - { text: { am: "ኤክስፓንሽን ታንክ" } }
+    - { text: { am: "የውሃ ፓምፕ" } }
+    - { text: { am: "ሽራውድ" } }
+  explanation: { am: "ራዲያተር ሞተሩን የሚያቀዘቅዘውን ውሃ ይይዛል፤ በሞተሩ ዙሪያ ተዘዋውሮ የሚመለሰው የሞቀ ውሃም የሚቀዘቅዘው በውስጡ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-042
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.1/03.png
+  status: published
+  sourceRef: "fact:3.1.1.1-F31 fact:3.1.1.1-F32"
+  text: { am: "ስዕሉ ራዲያተር፣ ቬንትሌተርና በሞተሩ ዙሪያ የሚዘዋወር ውሃ ያሳያል። ይህ የትኛው የሞተር አጋዥ ስርዓት ነው?" }
+  options:
+    - { text: { am: "የውሃ ማቀዝቀዣ ስርዓት" }, correct: true }
+    - { text: { am: "የማለስለሻ ስርዓት" } }
+    - { text: { am: "የእሳት አቀጣጣይ ስርዓት" } }
+    - { text: { am: "የነዳጅ አስተላላፊ ስርዓት" } }
+  explanation: { am: "ራዲያተር፣ የውሃ ፓምፕ፣ ቬንትሌተርና ሆዞች የውሃ ማቀዝቀዣ ዋና ዋና ክፍሎች ናቸው፤ ውሃው በሞተሩ ዙሪያ ተዘዋውሮ ሙቀቱን ይወስዳል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-043
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F33"
+  text: { am: "የራዲያተር ክዳን ተግባር ምንድነው?" }
+  options:
+    - { text: { am: "ውሃው እንዳይፈስና በአነስተኛ ሙቀት እንዳይፈላ ማድረግ" }, correct: true }
+    - { text: { am: "ውሃውን ከራዲያተሩ በከፍተኛ ግፊት ወደ ሞተሩ ዙሪያ መግፋት" } }
+    - { text: { am: "በትነት መልክ የሚወጣውን ትርፍ ውሃ አጠራቅሞ መያዝ" } }
+    - { text: { am: "ቬንትሌተሩ የቀዘፈውን አየር መሰብሰብ" } }
+  explanation: { am: "የራዲያተር ክዳን በራዲያተሩ ውስጥ ያለው ውሃ እንዳይፈስና በአነስተኛ ሙቀት እንዳይፈላ ያደርጋል። ውሃውን የሚገፋው የውሃ ፓምፕ፣ ትነቱን የሚያጠራቅመው ኤክስፓንሽን ታንክ፣ አየሩን የሚሰበስበው ሽራውድ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-044
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F33"
+  text: { am: "የራዲያተር ክዳን በራዲያተሩ ውስጥ ያለው ውሃ በአነስተኛ ሙቀት እንዳይፈላ ያደርጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የራዲያተር ክዳን ውሃው እንዳይፈስም ሆነ በአነስተኛ ሙቀት እንዳይፈላ ያደርጋል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-045
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F34"
+  text: { am: "በራዲያተሩ ውስጥ ያለውን ውሃ በግፊት ወደ ሞተሩ ዙሪያ የሚገፋው የቱ ነው?" }
+  options:
+    - { text: { am: "የውሃ ፓምፕ" }, correct: true }
+    - { text: { am: "የራዲያተር ክዳን" } }
+    - { text: { am: "ሽራውድ" } }
+    - { text: { am: "ቬንትሌተር (ፋን)" } }
+  explanation: { am: "የውሃ ፓምፕ በራዲያተሩ ውስጥ ያለውን ውሃ በግፊት ወደ ሞተሩ ዙሪያ ይገፋል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-046
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F35"
+  text: { am: "ከራዲያተሩ ስር የሚገኘውና ውሃው ከራዲያተሩ ወደ ሞተሩ የውሃ መተላለፊያ (ወተር ጃኬት) የሚሄድበት ቱቦ ምን ይባላል?" }
+  options:
+    - { text: { am: "ወሳጅ ሆዝ" }, correct: true }
+    - { text: { am: "መላሽ ሆዝ" } }
+    - { text: { am: "መላሽ ቱቦ (ሪተርን ላይን)" } }
+    - { text: { am: "የዘይት መስመር" } }
+  explanation: { am: "ወሳጅ ሆዝ ከራዲያተሩ ስር የሚገኝ ሲሆን ውሃው ከራዲያተሩ ወደ ወተር ጃኬት የሚሄድበት ቱቦ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-047
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F36"
+  text: { am: "ከሞተሩ ዙሪያ የሞቀው ውሃ ወደ ራዲያተሩ የሚመለስበት ቱቦ ምን ይባላል?" }
+  options:
+    - { text: { am: "መላሽ ሆዝ" }, correct: true }
+    - { text: { am: "ወሳጅ ሆዝ" } }
+    - { text: { am: "የነዳጅ ማስተላለፊያ መስመር" } }
+    - { text: { am: "ኤክስፓንሽን ታንክ" } }
+  explanation: { am: "መላሽ ሆዝ ከሞተሩ ዙሪያ የሞቀው ውሃ ወደ ራዲያተሩ የሚመለስበት ቱቦ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-048
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F35 fact:3.1.1.1-F36"
+  text: { am: "በውሃ ማቀዝቀዣ ስርዓት ውስጥ ውሃው የሚዘዋወርበት ትክክለኛ መንገድ የቱ ነው?" }
+  options:
+    - { text: { am: "ከራዲያተሩ በወሳጅ ሆዝ ወደ ሞተሩ፣ ከሞተሩ በመላሽ ሆዝ ወደ ራዲያተሩ" }, correct: true }
+    - { text: { am: "ከራዲያተሩ በመላሽ ሆዝ ወደ ሞተሩ፣ ከሞተሩ በወሳጅ ሆዝ ወደ ራዲያተሩ" } }
+    - { text: { am: "ከራዲያተሩ በሽራውድ ወደ ሞተሩ፣ ከሞተሩ በቬንትሌተሩ በኩል ወደ ራዲያተሩ" } }
+    - { text: { am: "ከኤክስፓንሽን ታንኩ በወሳጅ ሆዝ ወደ ሞተሩ፣ ከሞተሩ ወደ ውጭ" } }
+  explanation: { am: "ውሃው ከራዲያተሩ ስር ባለው ወሳጅ ሆዝ ወደ ሞተሩ ወተር ጃኬት ይሄዳል፤ በሞተሩ ዙሪያ የሞቀው ውሃ ደግሞ በመላሽ ሆዝ ወደ ራዲያተሩ ይመለሳል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-049
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F37"
+  text: { am: "የውጭ አየርን እየቀዘፈ ራዲያተሩንና የሞተሩን ዙሪያ በቀጥታ የሚያቀዘቅዘው የቱ ነው?" }
+  options:
+    - { text: { am: "ቬንትሌተር (ፋን)" }, correct: true }
+    - { text: { am: "ሽራውድ (የአየር መሰብሰቢያ)" } }
+    - { text: { am: "የውሃ ፓምፕ (ወተር ፓምፕ)" } }
+    - { text: { am: "ቱርቦ ቻርጀር" } }
+  explanation: { am: "ቬንትሌተር (ፋን) የውጭ አየርን እየቀዘፈ ራዲያተሩንና የሞተሩን ዙሪያ በቀጥታ ያቀዘቅዛል። ሽራውድ ደግሞ ፋኑ የቀዘፈው አየር እንዳይበተን ይሰበስባል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-050
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F38"
+  text: { am: "ቬንትሌተር (ፋን) በምን ኃይል ሊሰራ ይችላል?" }
+  options:
+    - { text: { am: "በሜካኒካል ወይም በኤሌክትሪክ ኃይል" }, correct: true }
+    - { text: { am: "ከሞተሩ በሚወጣው የጭስ ግፊት ኃይል ብቻ" } }
+    - { text: { am: "በራዲያተሩ ውስጥ በሚዘዋወረው ውሃ ግፊት ብቻ" } }
+    - { text: { am: "በዘይት ፓምፑ በሚፈጠረው ግፊት ብቻ" } }
+  explanation: { am: "ቬንትሌተር እንደ ሞተሩ ሞዴል በሜካኒካል ወይም በኤሌክትሪክ ኃይል ሊሰራ ይችላል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-051
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F39"
+  text: { am: "ኤክስፓንሽን ታንክ የሚገኘው በየትኞቹ ተሽከርካሪዎች ላይ ነው?" }
+  options:
+    - { text: { am: "ክዳኑ በማይከፈት ራዲያተር በተገጠመላቸው" }, correct: true }
+    - { text: { am: "በአየር ብቻ በሚቀዘቅዝ ሞተር በተገጠመላቸው" } }
+    - { text: { am: "ቱርቦ ቻርጀር ባለው ሞተር በተገጠመላቸው" } }
+    - { text: { am: "ካርቡሬተር ባለው የቤንዚን ሞተር በተገጠመላቸው" } }
+  explanation: { am: "ኤክስፓንሽን ታንክ ክዳኑ በማይከፈት ራዲያተር በተገጠመላቸው ተሽከርካሪዎች ላይ የሚገኝ ሲሆን ትርፍ ውሃ ይይዛል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-052
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F40"
+  text: { am: "ሞተሩ ሲሞቅ በትነት መልክ የሚወጣውን ውሃ አጠራቅሞ የራዲያተሩ ውሃ ቶሎ እንዳይጎድል የሚከላከለው የቱ ነው?" }
+  options:
+    - { text: { am: "ኤክስፓንሽን ታንክ" }, correct: true }
+    - { text: { am: "ሽራውድ" } }
+    - { text: { am: "የውሃ ፓምፕ" } }
+    - { text: { am: "ወሳጅ ሆዝ (የራዲያተር ቱቦ)" } }
+  explanation: { am: "ኤክስፓንሽን ታንክ በትነት መልክ የሚወጣውን ውሃ በማጠራቀም በራዲያተሩ ውስጥ ያለው ውሃ ቶሎ እንዳይጎድል ይከላከላል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-053
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F39"
+  text: { am: "ኤክስፓንሽን ታንክ ትርፍ ውሃ የሚይዝ የማቀዝቀዣ ክፍል ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ኤክስፓንሽን ታንክ ትርፍ ውሃ ይይዛል፤ ሞተሩ ሲሞቅ በትነት የሚወጣውንም ውሃ ያጠራቅማል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-054
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F41"
+  text: { am: "ሽራውድ ለማቀዝቀዣው ስርዓት ምን ጥቅም ይሰጣል?" }
+  options:
+    - { text: { am: "የፋኑ አየር እንዳይበተን ሰብስቦ የማቀዝቀዙን ብቃት ይጨምራል" }, correct: true }
+    - { text: { am: "ውሃውን ከራዲያተሩ በግፊት ወደ ሞተሩ ዙሪያ ይገፋል" } }
+    - { text: { am: "ውሃው ከራዲያተሩ እንዳይፈስና በአነስተኛ ሙቀት እንዳይፈላ ያደርጋል" } }
+    - { text: { am: "ሞተሩ ሲሞቅ በትነት የሚወጣውን ውሃ ያጠራቅማል" } }
+  explanation: { am: "ሽራውድ ቬንትሌተሩ የቀዘፈው አየር ወደተለያየ አቅጣጫ እንዳይበተን ይሰበስባል፤ በዚህም የማቀዝቀዙ ብቃት ይጨምራል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-055
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F42"
+  text: { am: "በአየር ማቀዝቀዣ ዘዴ ሞተሩ የሚቀዘቅዘው እንዴት ነው?" }
+  options:
+    - { text: { am: "ቬንትሌተሩ የውጭ አየርን በብሎኩ ፊንሶች ላይ በማሳለፍ" }, correct: true }
+    - { text: { am: "የውሃ ፓምፑ ውሃን በወተር ጃኬት ውስጥ በማዘዋወር" } }
+    - { text: { am: "ቱርቦ ቻርጀሩ ጭስን ወደ ሲሊንደር በመመለስ" } }
+    - { text: { am: "ኤክስፓንሽን ታንኩ ትነትን በማጠራቀም" } }
+  explanation: { am: "በአየር ማቀዝቀዣ ዘዴ ቬንትሌተሩ የውጭ አየርን ስቦ ወደ ሞተሩ ይነፋል፤ አየሩም በብሎኩ ላይ ያሉትን ፊንሶች እያለፈ ሞተሩን ያቀዘቅዛል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-056
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F43"
+  text: { am: "በአየር በሚቀዘቅዝ ሞተር ብሎክ ላይ የሚገኙት ስስና የተሸነሸኑ ብረቶች ምን ይባላሉ?" }
+  options:
+    - { text: { am: "ፊንስ" }, correct: true }
+    - { text: { am: "ሽራውድ" } }
+    - { text: { am: "ወተር ጃኬት" } }
+    - { text: { am: "ቬንትሌተር" } }
+  explanation: { am: "ፊንስ በኢንጂን ብሎኩ ላይ የሚገኙ ስስና የተሸነሸኑ ብረቶች ሲሆኑ ቬንትሌተሩ የቀዘፈውን አየር ወደ ብሎኩ በማድረስ ሞተሩ እንዲቀዘቅዝ ያግዛሉ። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-057
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F43"
+  text: { am: "ፊንስ ውሃ ከራዲያተሩ ወደ ሞተሩ የሚሄድበት ቱቦ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ፊንስ በአየር በሚቀዘቅዝ ሞተር ብሎክ ላይ ያሉ ስስ ብረቶች ናቸው፤ ውሃ ከራዲያተሩ ወደ ሞተሩ የሚሄድበት ቱቦ ወሳጅ ሆዝ ነው። (📖 3.1.1.1)" }
+
+# ---- Lubrication parts ----
+
+- code: q-3.1.1.1-058
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F44"
+  text: { am: "የማለስለሻ ክፍሎች ዋና ተግባር ምንድነው?" }
+  options:
+    - { text: { am: "በተንቀሳቃሽ ክፍሎች መካከል የሚፈጠረውን ደረቅ ሰበቃ መቀነስ" }, correct: true }
+    - { text: { am: "ሞተሩን በራዲያተሩ ውሃና በቬንትሌተሩ አየር ማቀዝቀዝ" } }
+    - { text: { am: "ከባትሪው የሚመጣውን የኤሌክትሪክ ኃይል ለካንዴላዎቹ በሙሉ ማድረስ" } }
+    - { text: { am: "ነዳጁን ከቆሻሻ፣ ከውሃና ከባዕድ ነገሮች አጣርቶ ማሳለፍ" } }
+  explanation: { am: "ሞተሩ ሲሰራ ተንቀሳቃሽ ክፍሎቹ እርስ በርሳቸው ይፋጫሉ፤ የማለስለሻ ክፍሎች ዋና ተግባር ይህንን ደረቅ ሰበቃ መቀነስ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-059
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.1/04.png
+  status: published
+  sourceRef: "fact:3.1.1.1-F44"
+  text: { am: "ስዕሉ የዘይት ፓምፕ፣ የዘይት ማጣሪያ፣ የዘይት መስመሮችና የክራንክ ሻፍት ቤሪንጎችን ያሳያል። የዚህ ስርዓት ዋና ተግባር ምንድነው?" }
+  options:
+    - { text: { am: "ተንቀሳቃሽ ክፍሎችን አለስልሶ ሰበቃን መቀነስ" }, correct: true }
+    - { text: { am: "ሞተሩን በውሃ ዝውውር ማቀዝቀዝ" } }
+    - { text: { am: "ለስፓርክ ፕለጎቹ ኤሌክትሪክ ማድረስ" } }
+    - { text: { am: "ነዳጁን ወደ ኢንጀክተር ኖዝሎቹ ማድረስ" } }
+  explanation: { am: "ስዕሉ የሞተሩን የማለስለሻ (የዘይት) ስርዓት ያሳያል፤ ዘይቱ ወደ ተንቀሳቃሽ ክፍሎቹ ተሰራጭቶ ደረቅ ሰበቃን ይቀንሳል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-060
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F45"
+  text: { am: "ከሚከተሉት ውስጥ የሞተር ዘይት ሰበቃን ከመቀነስ በተጨማሪ የሚያከናውነው ተግባር ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ነዳጁን ማቀጣጠል" }, correct: true }
+    - { text: { am: "የሞተሩን ድምጽ መቀነስ" } }
+    - { text: { am: "ቆሻሻን ማጽዳት" } }
+    - { text: { am: "ከክፍሎቹ ሙቀትን ማስወገድ" } }
+  explanation: { am: "ዘይቱ በሞተሩ ውስጥ ለውስጥ ሲዘዋወር ሰበቃን ከመቀነሱ በተጨማሪ ድምጽን ይቀንሳል፣ ቆሻሻን ያጸዳል፣ ሙቀትንም ያስወግዳል። ነዳጅን ማቀጣጠል የዘይት ተግባር አይደለም። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-061
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F45"
+  text: { am: "የሞተር ዘይት ሰበቃን ከመቀነስ በተጨማሪ ከሞተሩ ሙቀትን ለማስወገድ ይረዳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የሚዘዋወረው ዘይት ሰበቃን ከመቀነሱ ጋር ድምጽን ይቀንሳል፣ ቆሻሻን ያጸዳል፣ ሙቀትንም ያስወግዳል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-062
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F46"
+  text: { am: "በሶቶኮፓ ውስጥ ያለው ዘይት መጠኑ፣ ውፍረቱ ወይም ቅጥነቱ እና መቆሸሹ የሚታየው በምንድነው?" }
+  options:
+    - { text: { am: "በዲፕስቲክ" }, correct: true }
+    - { text: { am: "በዘይት ማጣሪያ" } }
+    - { text: { am: "በዘይት ፓምፕ" } }
+    - { text: { am: "በዳሽ ቦርዱ የሞተር ዙር ጌጅ" } }
+  explanation: { am: "ዲፕስቲክ በሶቶኮፓ ውስጥ ያለው ዘይት መጠኑ፣ ውፍረቱ ወይም ቅጥነቱ እና መቆሸሹ የሚታይበት መለኪያ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-063
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F46"
+  text: { am: "ከሚከተሉት ውስጥ ዲፕስቲክን በመጠቀም ስለ ሞተሩ ዘይት የማይታወቀው የቱ ነው?" }
+  options:
+    - { text: { am: "ዘይቱ የሚሰራጭበት ግፊት" }, correct: true }
+    - { text: { am: "የዘይቱ መጠን" } }
+    - { text: { am: "የዘይቱ ውፍረት ወይም ቅጥነት" } }
+    - { text: { am: "የዘይቱ መቆሸሽ" } }
+  explanation: { am: "ዲፕስቲክ የዘይቱን መጠን፣ ውፍረቱን ወይም ቅጥነቱን እና መቆሸሹን ያሳያል፤ ዘይቱ የሚሰራጭበትን ግፊት አያሳይም። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-064
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F47"
+  text: { am: "ዘይቱን ከዘይት መያዣው ስቦና ገፍቶ ወደ ተለያዩ የሞተሩ ክፍሎች የሚያሰራጨው የቱ ነው?" }
+  options:
+    - { text: { am: "የዘይት ፓምፕ (ኦይል ፓምፕ)" }, correct: true }
+    - { text: { am: "የዘይት ማጣሪያ (ኦይል ፊልተር)" } }
+    - { text: { am: "ዲፕስቲክ" } }
+    - { text: { am: "የውሃ ፓምፕ (የራዲያተር ፓምፕ)" } }
+  explanation: { am: "የዘይት ፓምፕ ዘይቱን ከዘይት መያዣው (ሶቶኮፓ) ስቦና ገፍቶ ወደ ተለያዩ የሞተሩ ክፍሎች ያሰራጫል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-065
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F47"
+  text: { am: "የዘይት ፓምፕ የሚንቀሳቀሰው በምን ኃይል ነው?" }
+  options:
+    - { text: { am: "በሞተር ኃይል" }, correct: true }
+    - { text: { am: "ከሞተሩ በሚወጣው ጭስ ኃይል" } }
+    - { text: { am: "በራዲያተሩ ውሃ ግፊት" } }
+    - { text: { am: "በቬንትሌተሩ አየር" } }
+  explanation: { am: "የዘይት ፓምፕ በሞተር ኃይል እየተንቀሳቀሰ ዘይቱን ያሰራጫል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-066
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F48"
+  text: { am: "ለማለስለሻ የሚውለውን ዘይት በመጀመሪያና በሁለተኛ ደረጃ አጣርቶ ንጹህ ዘይት ብቻ እንዲያልፍ የሚያደርገው የቱ ነው?" }
+  options:
+    - { text: { am: "የዘይት ማጣሪያ" }, correct: true }
+    - { text: { am: "የነዳጅ ማጣሪያ (ፊውል ፊልተር)" } }
+    - { text: { am: "የአየር ማጣሪያ (ኤር ፊልተር)" } }
+    - { text: { am: "ዲፕስቲክ" } }
+  explanation: { am: "የዘይት ማጣሪያ ዘይቱን በመጀመሪያና በሁለተኛ ደረጃ በማጣራት ቆሻሻውን ያስቀራል፤ ንጹህ ዘይት ብቻ እንዲያልፍ ያደርጋል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-067
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F49"
+  text: { am: "ዘይት ወደ ተለያዩ የሞተሩ ክፍሎች የሚጓጓዝባቸው የዘይት መስመሮች የሚገኙት የት ነው?" }
+  options:
+    - { text: { am: "በሲሊንደር ሄድ፣ በብሎክና በሌሎች ክፍሎች ውስጥ ለውስጥ" }, correct: true }
+    - { text: { am: "ከሞተሩ ውጭ በራዲያተሩና በወሳጅና መላሽ ሆዞቹ ዙሪያ ብቻ" } }
+    - { text: { am: "በነዳጅ ማጠራቀሚያ ጋኑና በነዳጅ መስመሩ ውስጥ ብቻ" } }
+    - { text: { am: "በቦዲውና በቻንሲው ላይ ብቻ" } }
+  explanation: { am: "የዘይት መስመሮች በሲሊንደር ሄድ፣ በሲሊንደር ብሎክና በሌሎች ክፍሎች ውስጥ ለውስጥ ይገኛሉ፤ ዘይቱ በእነርሱ በኩል ወደ ሞተሩ ክፍሎች ይደርሳል። (📖 3.1.1.1)" }
+
+# ---- Ignition parts ----
+
+- code: q-3.1.1.1-068
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F50"
+  text: { am: "የእሳት አቀጣጣይ ክፍሎች የሚገኙት በየትኛው ሞተር ላይ ነው?" }
+  options:
+    - { text: { am: "በቤንዚን ሞተር ላይ ብቻ" }, correct: true }
+    - { text: { am: "በናፍጣ ሞተር ላይ ብቻ" } }
+    - { text: { am: "በቤንዚንም በናፍጣም ሞተር ላይ" } }
+    - { text: { am: "ቱርቦ ቻርጀር ባለው ሞተር ላይ ብቻ" } }
+  explanation: { am: "የእሳት አቀጣጣይ ክፍሎች የሚገኙት በቤንዚን ሞተር ላይ ብቻ ነው። በናፍጣ ሞተር ውስጥ ነዳጁ የሚቀጣጠለው በእመቃው ሙቀት ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-069
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.1/05.png
+  status: published
+  sourceRef: "fact:3.1.1.1-F50"
+  text: { am: "ስዕሉ ባትሪ፣ የማስነሻ ቁልፍ፣ ኢግኒሽን ኮይል፣ ዲስትሪቢውተርና አራት ስፓርክ ፕለጎችን ያሳያል። ይህ ስርዓት የሚገኘው በየትኛው ሞተር ላይ ነው?" }
+  options:
+    - { text: { am: "በቤንዚን ሞተር ላይ ብቻ" }, correct: true }
+    - { text: { am: "በናፍጣ ሞተር ላይ ብቻ" } }
+    - { text: { am: "በቤንዚንም በናፍጣም ሞተር ላይ" } }
+    - { text: { am: "በአየር በሚቀዘቅዝ ሞተር ላይ ብቻ" } }
+  explanation: { am: "ስዕሉ የእሳት አቀጣጣይ ስርዓትን ያሳያል፤ ይህ ስርዓት ከባትሪ እስከ ስፓርክ ፕለግ ያሉትን ክፍሎች የሚያጠቃልል ሲሆን የሚገኘው በቤንዚን ሞተር ላይ ብቻ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-070
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F50"
+  text: { am: "የእሳት አቀጣጣይ ክፍሎች ከየት እስከ የት ያሉትን ክፍሎች ያጠቃልላሉ?" }
+  options:
+    - { text: { am: "ከባትሪ እስከ ካንዴላ (ስፓርክ ፕለግ)" }, correct: true }
+    - { text: { am: "ከነዳጅ ጋን እስከ ካርቡሬተር" } }
+    - { text: { am: "ከነዳጅ ጋን እስከ ኢንጀክተር ኖዝል" } }
+    - { text: { am: "ከራዲያተር እስከ ወተር ጃኬት" } }
+  explanation: { am: "የእሳት አቀጣጣይ ክፍሎች ከባትሪ ጀምሮ እስከ ካንዴላ (ስፓርክ ፕለግ) ያሉትን ክፍሎች ያጠቃልላሉ። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-071
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F51"
+  text: { am: "ባትሪ ምን ዓይነት ኃይልን ወደ ምን ዓይነት ኃይል ይቀይራል?" }
+  options:
+    - { text: { am: "የኬሚካል ኃይልን ወደ ኤሌክትሪክ ኃይል" }, correct: true }
+    - { text: { am: "የሙቀት ኃይልን ወደ ሜካኒካል ኃይል" } }
+    - { text: { am: "ሜካኒካል ኃይልን ወደ ኬሚካል ኃይል" } }
+    - { text: { am: "የኤሌክትሪክ ኃይልን ወደ ሙቀት ኃይል" } }
+  explanation: { am: "ባትሪ የኬሚካል ኃይልን ወደ ኤሌክትሪክ ኃይል ይቀይራል። የሙቀት ኃይልን ወደ ሜካኒካል ኃይል የሚቀይረው ሞተሩ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-072
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F51"
+  text: { am: "ባትሪ በውስጡ የሚይዘው ምንድነው?" }
+  options:
+    - { text: { am: "የውሃና የአሲድ ድብልቅ" }, correct: true }
+    - { text: { am: "የውሃና የዘይት ድብልቅ" } }
+    - { text: { am: "የአየርና የነዳጅ ድብልቅ" } }
+    - { text: { am: "የሃይድሮጅንና የካርቦን ውህድ" } }
+  explanation: { am: "ባትሪ በውስጡ የውሃና የአሲድ ድብልቅ ይይዛል። የሃይድሮጅንና የካርቦን ውህድ ነዳጅ ሲሆን የአየርና የነዳጅ ድብልቅ በሲሊንደር ውስጥ ይቀጣጠላል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-073
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F52"
+  text: { am: "ባትሪ ያጠራቀመውን ኃይል ለተለያዩ ክፍሎች የሚያቀርበው ሞተሩ በየትኛው ሁኔታ ላይ እያለ ነው?" }
+  options:
+    - { text: { am: "ሞተሩ ከመነሳቱ በፊት" }, correct: true }
+    - { text: { am: "ሞተሩ ከፍተኛ ሙቀት ላይ ሲደርስ ብቻ" } }
+    - { text: { am: "ተሽከርካሪው ቁልቁለት ሲወርድ ብቻ" } }
+    - { text: { am: "ነዳጅ በሚቀዳበት ጊዜ ብቻ" } }
+  explanation: { am: "ባትሪ ያጠራቀመውን የኤሌክትሪክ ኃይል ሞተሩ ከመነሳቱ በፊት ለተለያዩ ክፍሎች ያቀርባል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-074
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F53"
+  text: { am: "የባትሪን ፖዘቲቭ (+) እና ኔጋቲቭ (−) ተርሚናሎች ለመለየት የሚያስችለው የቱ ነው?" }
+  options:
+    - { text: { am: "ምልክታቸው፣ ጽሁፋቸው ወይም ውፍረታቸው" }, correct: true }
+    - { text: { am: "የገመዶቹ ርዝመትና ቀለም ብቻ" } }
+    - { text: { am: "የባትሪው ክብደትና ዋጋ" } }
+    - { text: { am: "በባትሪው ውስጥ ያለው የውሃና የአሲድ መጠን" } }
+  explanation: { am: "የባትሪ ተርሚናሎች በባትሪው የላይኛው አካል ላይ ሲሆኑ በምልክታቸው፣ በጽሁፋቸው ወይም በመጠናቸው (ውፍረትና ቅጥነት) ይለያሉ። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-075
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F53"
+  text: { am: "የባትሪ ፖዘቲቭ (+) እና ኔጋቲቭ (−) ተርሚናሎች የሚገኙት በባትሪው የላይኛው አካል ላይ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ባትሪ በላይኛው አካሉ ላይ ፖዘቲቭ (+) እና ኔጋቲቭ (−) ተርሚናሎች አሉት። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-076
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F54"
+  text: { am: "የሞተር ማስነሻ ቁልፍ (ኢግኒሽን ኪይ) ሲከፈት ምን ይከናወናል?" }
+  options:
+    - { text: { am: "የባትሪው ኃይል ለስታርተር ሞተርና ለኢግኒሽን ኮይል ይደርሳል" }, correct: true }
+    - { text: { am: "የነዳጅ ፓምፑ ነዳጁን ወደ ማጠራቀሚያ ጋኑ ይመልሳል" } }
+    - { text: { am: "የውሃ ፓምፑ ውሃውን ወደ ኤክስፓንሽን ታንክ ይገፋል" } }
+    - { text: { am: "ባትሪው ከዲስትሪቢውተሩ ኃይል ተቀብሎ ይሞላል" } }
+  explanation: { am: "ቁልፉ ሲከፈት ባትሪው ያጠራቀመውን ኃይል ለስታርተር ሞተር፣ ለኢግኒሽን ኮይል (ቦቢና) እና ለሌሎች ክፍሎች ያስተላልፋል፤ በዚህም ሞተሩ እንዲነሳ ያስችላል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-077
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F55"
+  text: { am: "በአንዳንድ ዘመናዊ ተሽከርካሪዎች ላይ ሞተሩ የሚነሳው በየትኛው ሁኔታ ብቻ ነው?" }
+  options:
+    - { text: { am: "ማርሹ ዜሮ ሲሆን ወይም የፍሪሲዮን ፔዳሉ ሲረገጥ" }, correct: true }
+    - { text: { am: "ማርሹ አንደኛ ላይ ሲሆንና የእጅ ፍሬኑ ሲለቀቅ" } }
+    - { text: { am: "የነዳጅ ፔዳሉ እስከ መጨረሻ ሲረገጥ" } }
+    - { text: { am: "የፊት መብራቶቹ ሲበሩ ብቻ" } }
+  explanation: { am: "በአንዳንድ ዘመናዊ ተሽከርካሪዎች ላይ ማርሹ ዜሮ ካልሆነ ወይም የፍሪሲዮን ፔዳሉ ካልተረገጠ ሞተሩ አይነሳም። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-078
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F55"
+  text: { am: "አንዳንድ ዘመናዊ ተሽከርካሪዎች ማርሹ ዜሮ ካልሆነ ወይም የፍሪሲዮን ፔዳሉ ካልተረገጠ ሞተሩ እንዳይነሳ የተደረጉት ለምንድነው?" }
+  options:
+    - { text: { am: "በማርሽ ላይ እያለ ሲነሳ ወደፊት ዘሎ አደጋ እንዳያደርስ" }, correct: true }
+    - { text: { am: "ባትሪው ቶሎ እንዳያልቅና እንዳይደክም" } }
+    - { text: { am: "ኢግኒሽን ኮይሉ (ቦቢናው) በከፍተኛ ኃይል እንዳይቃጠል" } }
+    - { text: { am: "ነዳጅ በካርቡሬተሩ በኩል በከንቱ እንዳይባክንና እንዳይፈስ" } }
+  explanation: { am: "ተሽከርካሪው በማርሽ ላይ እያለ ሞተሩ ቢነሳ ወደፊት ዘሎ አደጋ ሊያደርስ ይችላል፤ ይህ ዘዴ ያንን ለመከላከል ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-079
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F56"
+  text: { am: "ከባትሪው በቁልፉ በኩል የሚመጣውን አነስተኛ የኤሌክትሪክ ኃይል ወደ ከፍተኛ የኤሌክትሪክ ኃይል የሚቀይረው የቱ ነው?" }
+  options:
+    - { text: { am: "ኢግኒሽን ኮይል (ቦቢና)" }, correct: true }
+    - { text: { am: "ዲስትሪቢውተር (አከፋፋይ)" } }
+    - { text: { am: "ስፓርክ ፕለግ (ካንዴላ)" } }
+    - { text: { am: "ስታርተር ሞተር (ማስነሻ)" } }
+  explanation: { am: "ኢግኒሽን ኮይል ከባትሪው በቁልፉ በኩል የሚመጣውን አነስተኛ የኤሌክትሪክ ኃይል ወደ ከፍተኛ የኤሌክትሪክ ኃይል ይቀይራል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-080
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F56"
+  text: { am: "ኢግኒሽን ኮይል ከፍተኛውን የኤሌክትሪክ ኃይል ወደ አነስተኛ ኃይል ይቀንሳል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ኢግኒሽን ኮይል አነስተኛውን የባትሪ ኃይል ወደ ከፍተኛ የኤሌክትሪክ ኃይል ይቀይራል እንጂ አይቀንሰውም። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-081
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F57"
+  text: { am: "ከኢግኒሽን ኮይል የመጣውን ከፍተኛ የኤሌክትሪክ ኃይል በትክክለኛው ጊዜ ለእያንዳንዱ ስፓርክ ፕለግ የሚያደርሰው የቱ ነው?" }
+  options:
+    - { text: { am: "ዲስትሪቢውተር" }, correct: true }
+    - { text: { am: "ባትሪ" } }
+    - { text: { am: "የሞተር ማስነሻ ቁልፍ" } }
+    - { text: { am: "ስታርተር ሞተር" } }
+  explanation: { am: "ዲስትሪቢውተር ከኢግኒሽን ኮይል ተባዝቶ የመጣውን ኃይል በገመድ በኩል በትክክለኛው ጊዜ ለእያንዳንዱ ስፓርክ ፕለግ ያደርሳል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-082
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F57"
+  text: { am: "ዲስትሪቢውተር ኃይሉን ለስፓርክ ፕለጎቹ የሚያደርሰው በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "በሲሊንደሮቹ የማቀጣጠል ቅደም ተከተል መሰረት" }, correct: true }
+    - { text: { am: "ለሁሉም ስፓርክ ፕለጎች በአንድ ጊዜ" } }
+    - { text: { am: "አሽከርካሪው ቁልፉን በመታ ቁጥር ብቻ" } }
+    - { text: { am: "ለባትሪው ቅርብ ከሆነው ፕለግ ጀምሮ" } }
+  explanation: { am: "ዲስትሪቢውተር በሞተር ኃይል እየተንቀሳቀሰ ኃይሉን በማቀጣጠል ቅደም ተከተሉ መሰረት ለስፓርክ ፕለጎቹ ያደርሳል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-083
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F58"
+  text: { am: "በቤንዚን ሞተር ውስጥ በታመቀው የአየርና የቤንዚን ድብልቅ ውስጥ የእሳት ብልጭታ የሚፈጥረው የቱ ነው?" }
+  options:
+    - { text: { am: "ስፓርክ ፕለግ (ካንዴላ)" }, correct: true }
+    - { text: { am: "ኢንጀክተር ኖዝል" } }
+    - { text: { am: "ኢግኒሽን ኮይል (ቦቢናው)" } }
+    - { text: { am: "ዲስትሪቢውተር (አከፋፋይ)" } }
+  explanation: { am: "ስፓርክ ፕለግ ከዲስትሪቢውተሩ ኃይል ተቀብሎ በታመቀው ድብልቅ ውስጥ የእሳት ብልጭታ ይፈጥራል፤ ድብልቁ ሲቀጣጠል ኃይል ይፈጠራል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-084
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F54 fact:3.1.1.1-F56 fact:3.1.1.1-F57 fact:3.1.1.1-F58"
+  text: { am: "በቤንዚን ሞተር የእሳት አቀጣጣይ ስርዓት ውስጥ የኤሌክትሪክ ኃይሉ የሚያልፍበት ትክክለኛ ቅደም ተከተል የቱ ነው?" }
+  options:
+    - { text: { am: "ባትሪ፣ ቁልፍ፣ ኢግኒሽን ኮይል፣ ዲስትሪቢውተር፣ ስፓርክ ፕለግ" }, correct: true }
+    - { text: { am: "ባትሪ፣ ቁልፍ፣ ዲስትሪቢውተር፣ ኢግኒሽን ኮይል፣ ስፓርክ ፕለግ" } }
+    - { text: { am: "ባትሪ፣ ዲስትሪቢውተር፣ ቁልፍ፣ ኢግኒሽን ኮይል፣ ስፓርክ ፕለግ" } }
+    - { text: { am: "ቁልፍ፣ ባትሪ፣ ስፓርክ ፕለግ፣ ኢግኒሽን ኮይል፣ ዲስትሪቢውተር" } }
+  explanation: { am: "ቁልፉ ሲከፈት የባትሪው ኃይል ወደ ኢግኒሽን ኮይል ይሄዳል፤ ኮይሉ ኃይሉን ከፍ ያደርጋል፤ ዲስትሪቢውተሩ በትክክለኛው ጊዜ ለስፓርክ ፕለጎቹ ያደርሳል፤ ፕለጉም ብልጭታ ይፈጥራል። (📖 3.1.1.1)" }
+
+# ---- Care: engine ----
+
+- code: q-3.1.1.1-085
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F59"
+  text: { am: "ሞተሩን ለመጠበቅ አሽከርካሪው ማድረግ የሌለበት የቱ ነው?" }
+  options:
+    - { text: { am: "የውሃውና የዘይቱ መጠን አነስተኛ ሆኖ ማሽከርከር" }, correct: true }
+    - { text: { am: "እንደ ጭነቱና እንደ መንገዱ ሁኔታ ተገቢውን ማርሽ መጠቀም" } }
+    - { text: { am: "ሞተሩን በማንዋሉ መሰረት በወቅቱ ሰርቪስ ማድረግ" } }
+    - { text: { am: "የሞተሩን ዙር በዳሽ ቦርዱ ጌጅ መከታተል" } }
+  explanation: { am: "የውሃውና የዘይቱ መጠን አነስተኛ ሆኖ ማሽከርከር ሞተሩን ይጎዳል። ተገቢ ማርሽ መጠቀም፣ በወቅቱ ሰርቪስ ማድረግና የሞተሩን ዙር መከታተል ግን ለሞተሩ የሚደረጉ ጥንቃቄዎች ናቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-086
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F60 fact:3.1.1.1-F85"
+  text: { am: "አንድ አሽከርካሪ ጉዞ ከመጀመሩ በፊት ከሞተሩ ስር ዘይት ሲንጠባጠብ አየ። ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተሩን አለማስነሳትና ፍሳሹን ማስጠገን" }, correct: true }
+    - { text: { am: "ጉዞውን ጀምሮ በሚቀጥለው ሰርቪስ ማሳየት" } }
+    - { text: { am: "ዘይት ጨምሮ ጉዞውን ወዲያውኑ መጀመር" } }
+    - { text: { am: "ሞተሩን አስነስቶ በሚኒሞ ማሰራት" } }
+  explanation: { am: "ሞተሩ ዘይት እያንጠባጠበ ማሽከርከር አይገባም፤ የዘይት ፍሳሽ ሲያጋጥም ሞተሩን አለማስነሳትና ማስጠገን ያስፈልጋል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-087
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F61"
+  text: { am: "ጠዋት ሞተሩ እንደተነሳ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በማንዋሉ መሰረት ሞተሩን በሚኒሞ ማሰራት" }, correct: true }
+    - { text: { am: "ወዲያውኑ በከፍተኛ ዙር እያሰራ ማሽከርከር" } }
+    - { text: { am: "ነዳጁን በብዛት እየሰጠ ሞተሩን ማሞቅ" } }
+    - { text: { am: "ሞተሩን አጥፍቶ ቀዝቃዛ ውሃ መጨመር" } }
+  explanation: { am: "ጠዋት ሞተሩ እንደተነሳ ማንዋሉ በሚያዘው መሰረት በሚኒሞ ማሰራት ለሞተሩ ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-088
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F62"
+  text: { am: "ሞተሩን ለመጠበቅ አሽከርካሪው ማርሽ መምረጥ ያለበት በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "እንደ ጭነቱ ሁኔታ" }, correct: true }
+    - { text: { am: "በጋኑ ውስጥ ባለው ነዳጅ መጠን" } }
+    - { text: { am: "በባትሪው የኃይል መጠን" } }
+    - { text: { am: "በሞተሩ ዘይት ቀለም" } }
+  explanation: { am: "ሞተሩ እንዳይጎዳ አሽከርካሪው እንደ ጭነቱ ሁኔታ ተገቢውን ማርሽ መጠቀም አለበት። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-089
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F63"
+  text: { am: "ሞተሩን ለመጠበቅ አሽከርካሪው በከባድ ማርሽ ለረጅም ጊዜ ማሽከርከር የለበትም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በከባድ ማርሽ ለረጅም ጊዜ አለማሽከርከር ለሞተሩ ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-090
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F64"
+  text: { am: "አሽከርካሪው የሞተሩን ዙር በየጊዜው መከታተል የሚችለው በምንድነው?" }
+  options:
+    - { text: { am: "በዳሽ ቦርዱ ላይ ባለው ጌጅ" }, correct: true }
+    - { text: { am: "በዲፕስቲክ" } }
+    - { text: { am: "በራዲያተሩ ክዳን ላይ ባለው ምልክት" } }
+    - { text: { am: "በኤክስፓንሽን ታንኩ የውሃ ምልክት" } }
+  explanation: { am: "የሞተሩን ዙር በዳሽ ቦርዱ ላይ ባለው ጌጅ በየጊዜው መከታተል ለሞተሩ ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-091
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F65"
+  text: { am: "ሞተሩን ለመጠበቅ አሽከርካሪው ነዳጅ (የነዳጅ ፔዳሉን) መስጠት ያለበት እንዴት ነው?" }
+  options:
+    - { text: { am: "እንደ መንገዱ ሁኔታ" }, correct: true }
+    - { text: { am: "በማንኛውም መንገድ ላይ በእኩል መጠን" } }
+    - { text: { am: "ሁልጊዜ እስከ መጨረሻ ረግጦ" } }
+    - { text: { am: "ሞተሩ ሲቀዘቅዝ ብቻ" } }
+  explanation: { am: "ነዳጅ እንደ መንገዱ ሁኔታ መሰጠት አለበት፤ ይህ ለሞተሩ ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-092
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F66"
+  text: { am: "የሞተር ሰርቪስ መደረግ ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ማንዋሉ በሚያዘው መሰረት በወቅቱ" }, correct: true }
+    - { text: { am: "ሞተሩ ሙሉ በሙሉ ሲበላሽ ብቻ" } }
+    - { text: { am: "አሽከርካሪው ጊዜ ሲያገኝ ብቻ" } }
+    - { text: { am: "ተሽከርካሪው ሲሸጥ ብቻ" } }
+  explanation: { am: "ሞተሩ ማንዋሉ በሚያዘው መሰረት በወቅቱ ሰርቪስ መደረግ አለበት። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-093
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F67"
+  text: { am: "ለረጅም ጊዜ በመስራቱ በጣም የሞቀን ሞተር በተመለከተ ትክክለኛው ጥንቃቄ የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተሩን ወዲያውኑ አለማጥፋት" }, correct: true }
+    - { text: { am: "ሞተሩን አጥፍቶ ወዲያውኑ ቀዝቃዛ ውሃ መጨመር" } }
+    - { text: { am: "ሞተሩን አጥፍቶ ወዲያውኑ የራዲያተሩን ክዳን መክፈት" } }
+    - { text: { am: "ነዳጅ በብዛት እየሰጡ ሞተሩን ማሰራት" } }
+  explanation: { am: "ለረጅም ጊዜ በመስራቱ በጣም የሞቀን ሞተር ወዲያውኑ ማጥፋት አይገባም። ቀዝቃዛ ውሃ መጨመርና ክዳኑን ወዲያውኑ መክፈትም አደገኛ ናቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-094
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F67"
+  text: { am: "ለረጅም ጊዜ በመስራቱ በጣም የሞቀ ሞተር ተሽከርካሪው እንደቆመ ወዲያውኑ መጥፋት አለበት።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ለረጅም ጊዜ በመስራቱ በጣም የሞቀን ሞተር ወዲያውኑ አለማጥፋት ለሞተሩ ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.1.1)" }
+
+# ---- Care: fuel-supply parts ----
+
+- code: q-3.1.1.1-095
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F68"
+  text: { am: "ለነዳጅ አስተላላፊ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ የቱ ነው?" }
+  options:
+    - { text: { am: "በነዳጅ ጋኑ ውስጥ በቂ ነዳጅ እንዲኖር ማድረግ" }, correct: true }
+    - { text: { am: "የነዳጅ ጋኑን ክዳን ከሞላ በኋላ ሳይከድኑ መተው" } }
+    - { text: { am: "ከማደያ ውጪ በርካሽ ዋጋ የተገኘ ነዳጅ መጠቀም" } }
+    - { text: { am: "ነዳጅ ከማደያ ሲቀዳ ሞተሩን እንደበራ ትቶ መጠበቅ" } }
+  explanation: { am: "በነዳጅ ጋኑ ውስጥ በቂ ነዳጅ እንዲኖር ማድረግ ለነዳጅ አስተላላፊ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። ጋኑን በራሱ ክዳን መክደን፣ የማደያ ነዳጅ መጠቀምና ነዳጅ ሲቀዳ ሞተሩን ማጥፋትም ያስፈልጋል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-096
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F69"
+  text: { am: "አሽከርካሪው የነዳጅ ማስተላለፊያ ቱቦ ሲያንጠባጥብ ቢያገኝ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የሚያንጠባጥበውን ቱቦ ማስተካከል" }, correct: true }
+    - { text: { am: "ፍሳሹን ችላ ብሎ ማሽከርከሩን መቀጠል" } }
+    - { text: { am: "ጋኑን ሞልቶ ጉዞውን መቀጠል" } }
+    - { text: { am: "ሞተሩን በከፍተኛ ዙር ማሰራት" } }
+  explanation: { am: "የነዳጅ ማስተላለፊያ ቱቦዎች የሚያፈሱ ወይም የሚያንጠባጥቡ ከሆነ መስተካከል አለባቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-097
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F70"
+  text: { am: "ለተሽከርካሪው መጠቀም የሚገባው የቱን ነዳጅ ነው?" }
+  options:
+    - { text: { am: "ከነዳጅ ማደያ የተቀዳ ነዳጅ" }, correct: true }
+    - { text: { am: "ከመንገድ ዳር በርሜል የተቀዳ ነዳጅ" } }
+    - { text: { am: "ከሌላ ተሽከርካሪ ጋን የተመጠጠ ነዳጅ" } }
+    - { text: { am: "በማንኛውም ዕቃ ተቀምጦ የቆየ ነዳጅ" } }
+  explanation: { am: "ከነዳጅ ማደያ ውጪ የተገኘ ነዳጅ መጠቀም አይገባም፤ ይህ ለነዳጅ አስተላላፊ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-098
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F71"
+  text: { am: "በነዳጅ ማጠራቀሚያ ጋኑ ውስጥ ባዕድ ነገር እንዳይገባ መጠንቀቅ ለነዳጅ አስተላላፊ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በነዳጅ ጋኑ ውስጥ ባዕድ ነገር እንዳይገባ መጠንቀቅ ያስፈልጋል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-099
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F72"
+  text: { am: "አንድ አሽከርካሪ በጋኑ ውስጥ ያለውን የነዳጅ መጠን ለማወቅ የብረት ዘንግ ወደ ጋኑ ሊያስገባ ነው። ይህን ድርጊት እንዴት ይገመግሙታል?" }
+  options:
+    - { text: { am: "መደረግ የሌለበት ስህተት ነው" }, correct: true }
+    - { text: { am: "ትክክለኛ የመለኪያ ዘዴ ነው" } }
+    - { text: { am: "ሞተሩ ሲሰራ ብቻ ተገቢ ነው" } }
+    - { text: { am: "በናፍጣ ሞተር ላይ ብቻ ተገቢ ነው" } }
+  explanation: { am: "በጋኑ ውስጥ ያለውን የነዳጅ መጠን ለማወቅ እንጨት፣ የብረት ዘንግና የመሳሰሉትን መጠቀም አይገባም። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-100
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F73"
+  text: { am: "ከማደያ ነዳጅ በሚቀዳበት ጊዜ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሞተሩን ማጥፋት" }, correct: true }
+    - { text: { am: "ሞተሩን በሚኒሞ ማሰራት" } }
+    - { text: { am: "የሞተሩን ዙር መጨመር" } }
+    - { text: { am: "የራዲያተሩን ክዳን መክፈት" } }
+  explanation: { am: "ከማደያ ነዳጅ በሚቀዳበት ጊዜ ሞተሩን ማጥፋት ለነዳጅ አስተላላፊ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-101
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F73"
+  text: { am: "ከማደያ ነዳጅ በሚቀዳበት ጊዜ ሞተሩ እንደበራ ሊቆይ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከማደያ ነዳጅ በሚቀዳበት ጊዜ ሞተሩ መጥፋት አለበት። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-102
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F74"
+  text: { am: "የነዳጅ ጋኑ መከደን ያለበት በምንድነው?" }
+  options:
+    - { text: { am: "በራሱ ክዳን" }, correct: true }
+    - { text: { am: "በማንኛውም ጨርቅ" } }
+    - { text: { am: "በፕላስቲክ ከረጢት" } }
+    - { text: { am: "በሌላ ተሽከርካሪ ጋን ክዳን" } }
+  explanation: { am: "የነዳጅ ጋኑ በራሱ ክዳን መከደን አለበት። (📖 3.1.1.1)" }
+
+# ---- Care: cooling parts ----
+
+- code: q-3.1.1.1-103
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F75"
+  text: { am: "በጣም የሞቀ ሞተር እንደጠፋ ወዲያውኑ ቀዝቃዛ ውሃ ቢጨመርበት ምን ሊከሰት ይችላል?" }
+  options:
+    - { text: { am: "ሲሊንደር ሄዱና ኢንጂን ብሎኩ ሊሰነጠቁ ይችላሉ" }, correct: true }
+    - { text: { am: "ኢግኒሽን ኮይሉ (ቦቢናው) ሊቃጠል ይችላል" } }
+    - { text: { am: "የባትሪው ውሃ በፍጥነት ሊቀንስ ይችላል" } }
+    - { text: { am: "የነዳጅ ማጣሪያው በቆሻሻ ሊደፈን ይችላል" } }
+  explanation: { am: "የሞቀ ሞተርን አጥፍቶ ወዲያውኑ ቀዝቃዛ ውሃ መጨመር አይገባም፤ ሲሊንደር ሄዱ (ቴስታታ) እና ኢንጂን ብሎኩ ሊሰነጠቁ ይችላሉ። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-104
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F75"
+  text: { am: "የሞቀ ሞተርን አጥፍቶ ወዲያውኑ ቀዝቃዛ ውሃ መጨመር ሞተሩን በፍጥነት ለማቀዝቀዝ የሚመከር ዘዴ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በሞቀ ሞተር ላይ ወዲያውኑ ቀዝቃዛ ውሃ ቢጨመር ሲሊንደር ሄዱ (ቴስታታ) እና ኢንጂን ብሎኩ ሊሰነጠቁ ይችላሉ። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-105
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F77"
+  text: { am: "አንድ አሽከርካሪ ረጅም ዳገት ሲወጣ የሞተሩ ሙቀት ከፍተኛ ደረጃ ላይ ደረሰ። ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን አቁሞ ሞተሩ እስኪቀዘቅዝ በሚኒሞ ማሰራት" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን አቁሞ ሞተሩን አጥፍቶ ቀዝቃዛ ውሃ መጨመር" } }
+    - { text: { am: "ተሽከርካሪውን አቁሞ የራዲያተሩን ክዳን ወዲያውኑ መክፈት" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ዳገቱን ቶሎ ለመጨረስ መሞከር" } }
+  explanation: { am: "ሞተሩ ከፍተኛ የሙቀት ደረጃ ላይ ከደረሰ ተሽከርካሪውን አቁሞ እስኪቀዘቅዝ በሚኒሞ ማሰራት ያስፈልጋል። ቀዝቃዛ ውሃ መጨመር ሲሊንደር ሄዱንና ብሎኩን ሊሰነጥቅ ይችላል፤ የሞቀው ውሃ ግፊት ስላለው ክዳኑን ወዲያውኑ መክፈትም በአካል ላይ ጉዳት ሊያደርስ ይችላል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-106
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F76"
+  text: { am: "በራዲያተሩ ወይም በሞተሩ አካባቢ ውሃ ሲያፈስ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "ወዲያውኑ በጥገና ማስተካከል" }, correct: true }
+    - { text: { am: "ውሃ እየጨመሩ ለወራት ማሽከርከር" } }
+    - { text: { am: "ቀጣዩ ዓመታዊ ምርመራ እስኪደርስ መጠበቅ" } }
+    - { text: { am: "የራዲያተሩን ክዳን አንስቶ ማሽከርከር" } }
+  explanation: { am: "በራዲያተሩ ወይም በሞተሩ አካባቢ የሚያፈስ ውሃ ካለ ወዲያውኑ በጥገና መስተካከል አለበት። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-107
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F78"
+  text: { am: "የሞቀ ሞተር ከቀዘቀዘ በኋላም የራዲያተሩን ክዳን ቀስ ብሎ መክፈት ያስፈለገው ለምንድነው?" }
+  options:
+    - { text: { am: "የሞቀው ውሃ ግፊት ስላለው በአካል ላይ ጉዳት እንዳያደርስ" }, correct: true }
+    - { text: { am: "የራዲያተሩ ክዳን ፈንድቶ እንዳይሰበርና እንዳይጠፋ ለማድረግ" } }
+    - { text: { am: "ውሃው ቶሎ እንዲቀዘቅዝና በትነት እንዳይቀንስ" } }
+    - { text: { am: "ዘይቱ ከውሃው ጋር እንዳይቀላቀል" } }
+  explanation: { am: "የሞቀው ውሃ ግፊት ስላለው ክዳኑ በድንገት ቢከፈት በአካል ላይ ጉዳት ሊያደርስ ይችላል፤ ስለዚህ ክዳኑ ቀስ ብሎ ይከፈታል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-108
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F77 fact:3.1.1.1-F78"
+  text: { am: "ሞተሩ ከፍተኛ ሙቀት ላይ ሲደርስ የራዲያተሩ ክዳን መከፈት ያለበት ሞተሩ ከቀዘቀዘ በኋላ ቀስ ብሎ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሞተሩ በሚኒሞ ሰርቶ እስኪቀዘቅዝ ይጠበቃል፤ ከዚያም የሞቀው ውሃ ግፊት ስላለው ክዳኑ ቀስ ብሎ ይከፈታል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-109
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F79"
+  text: { am: "የሞተሩ ቺንጋ (ቤልት) የላላ ወይም የተሰነጠቀ ሆኖ ሲገኝ ትክክለኛው ጥንቃቄ የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተሩን አለማስነሳት" }, correct: true }
+    - { text: { am: "ሞተሩን አስነስቶ በሚኒሞ ማሰራት" } }
+    - { text: { am: "ሞተሩን አስነስቶ በዝግታ ማሽከርከር" } }
+    - { text: { am: "ውሃ ጨምሮ ማሽከርከር" } }
+  explanation: { am: "የላላ ወይም የተሰነጠቀ ቺንጋ (ቤልት) እያለ ሞተሩን ማስነሳት አይገባም። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-110
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F80"
+  text: { am: "ለማቀዝቀዣ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ የቱ ነው?" }
+  options:
+    - { text: { am: "ትክክለኛውን የራዲያተር ክዳን መጠቀም" }, correct: true }
+    - { text: { am: "የተሸራረፈ ቬንትሌተር (ፋን) መጠቀም" } }
+    - { text: { am: "የላላ ቺንጋ እያለ ሞተሩን ማስነሳት" } }
+    - { text: { am: "የሞቀ ሞተር ላይ ወዲያውኑ ቀዝቃዛ ውሃ መጨመር" } }
+  explanation: { am: "ትክክለኛውን የራዲያተር ክዳን መጠቀም ለማቀዝቀዣ ክፍሎች የሚደረግ ጥንቃቄ ነው። የተሸራረፈ ቬንትሌተር፣ የላላ ቺንጋና በሞቀ ሞተር ላይ ቀዝቃዛ ውሃ መጨመር ግን መወገድ አለባቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-111
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F81"
+  text: { am: "የተሸራረፈ ቬንትሌተር (ፋን) መጠቀም አይገባም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የተሸራረፈ ቬንትሌተር (ፋን) አለመጠቀም ለማቀዝቀዣ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.1.1)" }
+
+# ---- Care: lubrication parts ----
+
+- code: q-3.1.1.1-112
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F82"
+  text: { am: "የማለስለሻ ክፍሎችን ለመጠበቅ የሰርቪስ ጊዜ የሚከበረው በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "በማንዋሉ መሰረት" }, correct: true }
+    - { text: { am: "ዘይቱ ሙሉ በሙሉ ሲያልቅ" } }
+    - { text: { am: "በአሽከርካሪው ግምት ብቻ" } }
+    - { text: { am: "ሞተሩ ድምጽ ማሰማት ሲጀምር" } }
+  explanation: { am: "ለማለስለሻ ክፍሎች የሰርቪስ ጊዜ በማንዋሉ መሰረት ተጠብቆ መከታተል አለበት። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-113
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F83"
+  text: { am: "ለሞተሩ መጠቀም የሚገባው ምን ዓይነት ዘይት ነው?" }
+  options:
+    - { text: { am: "ለሞተሩ ዓይነት የሚስማማ፣ ንጹህና ደረጃውን የጠበቀ" }, correct: true }
+    - { text: { am: "በገበያ ላይ በዝቅተኛ ዋጋ የሚገኝ ማንኛውም ዘይት" } }
+    - { text: { am: "ከሌላ ሞተር የወጣ ያገለገለ ዘይት" } }
+    - { text: { am: "የትኛውም ዓይነት፣ ልዩነት የለውም" } }
+  explanation: { am: "ለሞተሩ ዓይነት የሚስማማ፣ ንጹህና ደረጃውን የጠበቀ ዘይት መጠቀም ለማለስለሻ ክፍሎች የሚደረግ ጥንቃቄ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-114
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F84"
+  text: { am: "አሽከርካሪው ከማሽከርከሩ በፊት ስለ ሞተሩ ዘይት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የዘይቱን መጠን መፈተሽ" }, correct: true }
+    - { text: { am: "ዘይቱን በውሃ መበረዝ" } }
+    - { text: { am: "የዘይት ማጣሪያውን ማንሳት" } }
+    - { text: { am: "ዲፕስቲኩን አውጥቶ መተው" } }
+  explanation: { am: "የዘይቱን መጠን ሳይፈትሹ ማሽከርከር አይገባም፤ ይህ ለማለስለሻ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-115
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F85"
+  text: { am: "አሽከርካሪው ሞተሩ እየሰራ እያለ የዘይት ፍሳሽ ቢያጋጥመው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሞተሩን ወዲያውኑ ማጥፋት" }, correct: true }
+    - { text: { am: "ዘይት እየጨመረ ጉዞውን መቀጠል" } }
+    - { text: { am: "ሞተሩን በሚኒሞ ማሰራቱን መቀጠል" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ጋራዥ መድረስ" } }
+  explanation: { am: "የዘይት ፍሳሽ ሲያጋጥም ሞተሩን ማስነሳት አይገባም፤ ሞተሩ ተነስቶ ከሆነም ወዲያውኑ መጥፋት አለበት። (📖 3.1.1.1)" }
+
+# ---- Care: ignition parts ----
+
+- code: q-3.1.1.1-116
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F86"
+  text: { am: "ከሚከተሉት ሁኔታዎች ውስጥ ሞተሩን ለማስነሳት መሞከር የሌለበት በየትኛው ነው?" }
+  options:
+    - { text: { am: "የባትሪው ተርሚናሎች ሲላሉ" }, correct: true }
+    - { text: { am: "የነዳጅ ጋኑ ሙሉ ሲሆን" } }
+    - { text: { am: "ማርሹ ዜሮ ላይ ሲሆን" } }
+    - { text: { am: "የካንዴላ ገመዶች በቦታቸው ሲሰኩ" } }
+  explanation: { am: "የባትሪ ተርሚናሎች ከላሉ፣ ባትሪው ከተሰነጠቀ ወይም ውሃው ከቀነሰ ሞተሩን ለማስነሳት መሞከር አይገባም። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-117
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F86"
+  text: { am: "ባትሪው የተሰነጠቀ ወይም ውሃው የቀነሰ ከሆነ ሞተሩን ለማስነሳት መሞከር አይገባም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተርሚናሎቹ የላሉ፣ ባትሪው የተሰነጠቀ ወይም ውሃው የቀነሰ ከሆነ ሞተሩን ለማስነሳት አይሞከርም። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-118
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F87"
+  text: { am: "ባትሪን በተመለከተ ማድረግ የሌለበት የቱ ነው?" }
+  options:
+    - { text: { am: "ባትሪውን በፕላስቲክ ሙሉ ለሙሉ መሸፈን" }, correct: true }
+    - { text: { am: "የሴሎቹ ክዳኖች በቆሻሻ አለመደፈናቸውን ማየት" } }
+    - { text: { am: "ለመጠባበቂያ የሚሆን የባትሪ ውሃ መያዝ" } }
+    - { text: { am: "የባትሪው ውሃ ሲጎድል መሙላት" } }
+  explanation: { am: "ባትሪውን በፕላስቲክ ሙሉ ለሙሉ መሸፈን አይገባም። የሴሎቹን ክዳኖች መፈተሽ፣ መጠባበቂያ ውሃ መያዝና ሲጎድል መሙላት ግን የሚደረጉ ጥንቃቄዎች ናቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-119
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F88"
+  text: { am: "የተሽከርካሪው የኤሌክትሪክ ገመዶች ተላጠው ወይም ብልጭታ ሲያሳዩ ትክክለኛው ጥንቃቄ የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተሩን አለማስነሳት" }, correct: true }
+    - { text: { am: "ሞተሩን አስነስቶ ገመዶቹን መከታተል" } }
+    - { text: { am: "ቁልፉን በተደጋጋሚ መምታት" } }
+    - { text: { am: "ገመዶቹን በውሃ ማቀዝቀዝ" } }
+  explanation: { am: "የኤሌክትሪክ ገመዶች ንክኪ፣ ብልጭታ፣ መላጥ ወይም መላላት ካለባቸው ሞተሩን ማስነሳት አይገባም። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-120
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F90"
+  text: { am: "ሞተሩን በሚያስነሳበት ጊዜ አሽከርካሪው ማድረግ የሌለበት የቱ ነው?" }
+  options:
+    - { text: { am: "ቁልፉን በተደጋጋሚ መምታት" }, correct: true }
+    - { text: { am: "የካንዴላ ገመዶች መሰካታቸውን ማረጋገጥ" } }
+    - { text: { am: "የባትሪ ተርሚናሎች ያልላሉ መሆናቸውን ማየት" } }
+    - { text: { am: "በጋኑ ውስጥ በቂ ነዳጅ መኖሩን ማረጋገጥ" } }
+  explanation: { am: "ሞተሩ በሚነሳበት ጊዜ ቁልፉን በተደጋጋሚ መምታት አይገባም። ገመዶችን፣ ተርሚናሎችንና ነዳጅን መፈተሽ ግን ተገቢ ጥንቃቄዎች ናቸው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-121
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F91 fact:3.1.1.1-F92"
+  text: { am: "ሞተሩ ሳይሰራ የማስነሻ ቁልፉ ለረጅም ሰዓት ክፍት (ON) ሆኖ ቢቆይ ምን ሊከሰት ይችላል?" }
+  options:
+    - { text: { am: "ባትሪው ያልቃል፣ ቦቢናውም ሊቃጠል ይችላል" }, correct: true }
+    - { text: { am: "ቴስታታውና ብሎኩ ሊሰነጠቁ ይችላሉ" } }
+    - { text: { am: "የራዲያተሩ ውሃ በአነስተኛ ሙቀት ይፈላል" } }
+    - { text: { am: "የሞተሩ ዘይት ይወፍርና ይቆሽሻል" } }
+  explanation: { am: "ቁልፉ ክፍት (ON) ሆኖ ከቆየ ባትሪውን ከመጨረሱም በላይ ቦቢናው (ኢግኒሽን ኮይል) እንዲቃጠል ምክንያት ይሆናል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-122
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.1.1-F91"
+  text: { am: "ሞተሩ በማይሰራበት ጊዜ የማስነሻ ቁልፉን ለረጅም ሰዓት ክፍት (ON) መተው ምንም ጉዳት የለውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቁልፉ ለረጅም ሰዓት ክፍት ከቆየ ባትሪው ያልቃል፤ ኢግኒሽን ኮይሉም (ቦቢና) ሊቃጠል ይችላል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-123
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F93"
+  text: { am: "ሞተሩን ከማስነሳት በፊት በእሳት አቀጣጣይ ክፍሎች ላይ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "የካንዴላ ገመዶች በቦታቸው በአግባቡ መሰካታቸው" }, correct: true }
+    - { text: { am: "የራዲያተሩ ክዳን ተከፍቶ መቀመጡ" } }
+    - { text: { am: "የነዳጅ ጋኑ ክዳን ተከፍቶ መቀመጡ" } }
+    - { text: { am: "ባትሪው ከአቧራ እንዲጠበቅ በፕላስቲክ ሙሉ ለሙሉ መሸፈኑ" } }
+  explanation: { am: "ሞተሩን ከማስነሳት በፊት የካንዴላ ገመዶች በቦታቸው በአግባቡ መሰካታቸውን ማረጋገጥ ያስፈልጋል። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-124
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F94"
+  text: { am: "የባትሪ ሴሎች ክዳኖችን በተመለከተ ዘወትር ምን መታየት አለበት?" }
+  options:
+    - { text: { am: "በቆሻሻ አለመደፈናቸው" }, correct: true }
+    - { text: { am: "ሙሉ ለሙሉ በፕላስቲክ መሸፈናቸው" } }
+    - { text: { am: "በዘይት መቀባታቸው" } }
+    - { text: { am: "ተነቅለው ለብቻ መቀመጣቸው" } }
+  explanation: { am: "የባትሪ ሴሎች ክዳኖች በቆሻሻ አለመደፈናቸውን ዘወትር ማየት ለእሳት አቀጣጣይ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.1.1)" }
+
+- code: q-3.1.1.1-125
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.1.1-F95"
+  text: { am: "የባትሪ ውሃን በተመለከተ ትክክለኛው ጥንቃቄ የቱ ነው?" }
+  options:
+    - { text: { am: "ለመጠባበቂያ የባትሪ ውሃ መያዝና ሲጎድል መሙላት" }, correct: true }
+    - { text: { am: "ውሃው ቢጎድልም ሞተሩን ማስነሳቱን መቀጠል" } }
+    - { text: { am: "ውሃው እንዳይተን ባትሪውን በፕላስቲክ መሸፈን" } }
+    - { text: { am: "የሴሎቹን ክዳኖች በቆሻሻ ደፍኖ መተው" } }
+  explanation: { am: "ለመጠባበቂያ የሚሆን የባትሪ ውሃ መያዝና ሲጎድል መሙላት ያስፈልጋል። ውሃው የቀነሰ ባትሪ ይዞ ሞተሩን ማስነሳት፣ ባትሪውን በፕላስቲክ መሸፈንና ክዳኖቹ እንዲደፈኑ መተው አይገባም። (📖 3.1.1.1)" }

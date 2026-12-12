@@ -1,0 +1,350 @@
+# Questions whose primary book section is 10.7 (coupling and uncoupling a trailer).
+# Written in our own words against facts/10.7.md. Upserted by code.
+
+- code: q-10.7-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F01"
+  text: { am: "ተሳቢን ከዋናው ተሽከርካሪ ጋር ሲያገናኙ የመጀመሪያው ደረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሳቢው እንዳይንሸራተት ከፊትና ከኋላ ታኮ ማድረግ" }, correct: true }
+    - { text: { am: "በተሽከርካሪውና በተሳቢው መካከል ያሉትን ማገናኛ ክፍሎች ግሪስ ማድረግ" } }
+    - { text: { am: "የንፋስና የኤሌክትሪክ መስመሮችን በጥንቃቄ ማገናኘት" } }
+    - { text: { am: "በፒን አገናኝቶ መቆለፍ" } }
+  explanation: { am: "ተሳቢን የማገናኘት የመጀመሪያው ደረጃ ተሳቢው ወደፊትም ሆነ ወደ ኋላ እንዳይንሸራተት ከፊትና ከኋላ ታኮ ማድረግ ነው። (📖 10.7)" }
+
+- code: q-10.7-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F01"
+  text: { am: "ተሳቢን ሲያገናኙ ከፊትና ከኋላ ታኮ የሚደረገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ተሳቢው ወደፊትም ሆነ ወደ ኋላ እንዳይንሸራተት" }, correct: true }
+    - { text: { am: "የተሳቢው የፊት ከፍታ ከማገናኛ ክፍሎቹ ጋር እንዲስተካከል" } }
+    - { text: { am: "የተሳቢው የፊት ጎማዎች ቀጥ እንዲሉ" } }
+    - { text: { am: "የማገናኛው ፒን በቀላሉና ያለ ምንም ችግር እንዲገባ" } }
+  explanation: { am: "በሚገናኝበት ጊዜ ተሳቢው ወደፊትም ሆነ ወደ ኋላ እንዳይንሸራተት ከፊትና ከኋላ ታኮ ይደረጋል። (📖 10.7)" }
+
+- code: q-10.7-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F02"
+  text: { am: "ተሳቢን ሲያገናኙ ታኮ ካደረጉ በኋላ የሚቀጥለው ደረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ማገናኛ ክፍሎቹን ግሪስ ማድረግ" }, correct: true }
+    - { text: { am: "የኋላ ማርሽ አስገብቶ ማስጠጋት" } }
+    - { text: { am: "በፒን አገናኝቶ መቆለፍ" } }
+    - { text: { am: "የንፋስና የኤሌክትሪክ መስመሮችን ማገናኘት" } }
+  explanation: { am: "ከታኮ ቀጥሎ በተሽከርካሪውና በተሳቢው መካከል ያሉትን ማገናኛ ክፍሎች ግሪስ ማድረግ ይከተላል። (📖 10.7)" }
+
+- code: q-10.7-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F03"
+  text: { am: "ሙሉ ተሳቢ ከሆነ ከማገናኘቱ በፊት የፊት ጎማዎቹ እንዴት መሆን አለባቸው?" }
+  options:
+    - { text: { am: "ቀጥ ባለ አቅጣጫ" }, correct: true }
+    - { text: { am: "ወደ ቀኝ የታጠፉ" } }
+    - { text: { am: "ወደ ግራ የታጠፉ" } }
+    - { text: { am: "ከመሬት የተነሱ" } }
+  explanation: { am: "ሙሉ ተሳቢ ከሆነ የፊት ጎማዎቹን ቀጥ ባለ አቅጣጫ ማድረግ ያስፈልጋል። (📖 10.7)" }
+
+- code: q-10.7-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F04"
+  text: { am: "ግማሽ ተሳቢ ከሆነ ከማገናኘቱ በፊት ምን ማስተካከል ያስፈልጋል?" }
+  options:
+    - { text: { am: "የፊት ከፍታውን ከማገናኛ ክፍሎቹ ጋር እኩል ማድረግ" }, correct: true }
+    - { text: { am: "የተሳቢውን የፊት ጎማዎች ቀጥ ባለ አቅጣጫ ማድረግ" } }
+    - { text: { am: "የተሳቢውን የኋላ ጎማዎች በጃክ ከመሬት ከፍ አድርጎ ማቆየት" } }
+    - { text: { am: "የንፋስና የኤሌክትሪክ መስመሮችን ከሁሉም ቀድሞ ማገናኘት" } }
+  explanation: { am: "ግማሽ ተሳቢ ከሆነ የፊት ለፊቱ ከፍታ ከተሽከርካሪው ማገናኛ ክፍሎች ጋር እኩል እንዲሆን ማድረግ ያስፈልጋል። (📖 10.7)" }
+
+- code: q-10.7-006
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 3
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.7-F03 fact:10.7-F04"
+  text: { am: "ሙሉ ተሳቢ ሲገናኝ የፊት ለፊቱን ከፍታ ማስተካከል፣ ግማሽ ተሳቢ ሲገናኝ ደግሞ የፊት ጎማዎቹን ቀጥ ማድረግ ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ተገላቢጦሽ ነው፤ ሙሉ ተሳቢ የፊት ጎማዎቹ ቀጥ ይደረጋሉ፤ ግማሽ ተሳቢ ደግሞ የፊት ለፊቱ ከፍታ ከማገናኛ ክፍሎቹ ጋር እኩል ይደረጋል። (📖 10.7)" }
+
+- code: q-10.7-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F05"
+  text: { am: "ተሳቢን ለማገናኘት ዋናውን ተሽከርካሪ ወደ ኋላ ሲያስጠጉ የትኛውን መስታወት ይከታተላሉ?" }
+  options:
+    - { text: { am: "የግራ የኋላ መመልከቻ መስታወት" }, correct: true }
+    - { text: { am: "የቀኝ የኋላ መመልከቻ መስታወት" } }
+    - { text: { am: "የመሃል መስታወት ብቻ" } }
+    - { text: { am: "መስታወት ሳይሆን ዞሮ በማየት" } }
+  explanation: { am: "የኋላ ማርሽ አስገብቶ ቀጥ ብሎ ወደ ኋላ ሲነዱ የግራ የኋላ መመልከቻ መስታወትን መከታተል ያስፈልጋል። (📖 10.7)" }
+
+- code: q-10.7-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F05"
+  text: { am: "ተሳቢን ለማገናኘት ዋናውን ተሽከርካሪ ወደ ኋላ ሲያስጠጉ በምን ዓይነት ፍጥነትና አሰላለፍ ይሆናል?" }
+  options:
+    - { text: { am: "በዝቅተኛ ፍጥነት፣ የሁለቱን ጠርዞች በአንድ ቀጥተኛ መስመር አድርጎ" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነት፣ ተሳቢውን በኃይል ገፍቶ ማገናኛው በራሱ እንዲገጥም አድርጎ" } }
+    - { text: { am: "በዝቅተኛ ፍጥነት፣ ተሽከርካሪውን ከተሳቢው ጋር በሰያፍ መስመር አጣምሞ አድርጎ" } }
+    - { text: { am: "በመካከለኛ ፍጥነት፣ መሪውን ወደ ግራና ወደ ቀኝ ደጋግሞ እያዞሩ" } }
+  explanation: { am: "የተሽከርካሪውና የተሳቢው የግራና የቀኝ ጠርዞች በአንድ ቀጥተኛ መስመር ላይ እንዲሆኑ አስተካክሎ በዝቅተኛ ፍጥነት ማስጠጋት ያስፈልጋል። (📖 10.7)" }
+
+- code: q-10.7-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F06"
+  text: { am: "ተሽከርካሪውና ተሳቢው ከተገናኙ በኋላ ወዲያውኑ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በፒን አገናኝቶ ፒኑ እንዳይወጣ መቆለፍ" }, correct: true }
+    - { text: { am: "ታኮውን አንስቶ ሳይቆልፉ ወዲያውኑ መንቀሳቀስ" } }
+    - { text: { am: "ማገናኛ ክፍሎቹን ግሪስ ማድረግ" } }
+    - { text: { am: "የተሳቢውን የፊት ጎማዎች ቀጥ ባለ አቅጣጫ ማድረግ" } }
+  explanation: { am: "ተሽከርካሪውና ተሳቢው ከተገናኙ በኋላ በፒን ማገናኘትና በጉዞ ወቅት ፒኑ እንዳይወጣ መቆለፍ ያስፈልጋል። (📖 10.7)" }
+
+- code: q-10.7-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F06"
+  text: { am: "በማገናኛው ፒን ላይ መቆለፊያ የሚደረገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በጉዞ ወቅት ፒኑ እንዳይወጣ" }, correct: true }
+    - { text: { am: "ፒኑ በቀላሉ እንዲወጣ" } }
+    - { text: { am: "ግሪሱ እንዳይፈስ" } }
+    - { text: { am: "የንፋስ መስመሩ እንዳይላቀቅ" } }
+  explanation: { am: "ፒኑ የሚቆለፈው በጉዞ ወቅት እንዳይወጣ ነው። (📖 10.7)" }
+
+- code: q-10.7-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F07"
+  text: { am: "ተሳቢን የማገናኘት የመጨረሻው ደረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "የንፋስና የኤሌክትሪክ መስመሮችን ማገናኘት" }, correct: true }
+    - { text: { am: "ተሳቢውን ከፊትና ከኋላ በታኮ ማገድ" } }
+    - { text: { am: "በመካከል ያሉትን ማገናኛ ክፍሎች ግሪስ ማድረግ" } }
+    - { text: { am: "በፒን አገናኝቶ ፒኑን መቆለፍ" } }
+  explanation: { am: "ተሳቢን የማገናኘት የመጨረሻው ደረጃ የንፋስ (አየር) እና የኤሌክትሪክ መስመሮችን በጥንቃቄ ማገናኘት ነው። (📖 10.7)" }
+
+- code: q-10.7-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F01 fact:10.7-F02 fact:10.7-F05 fact:10.7-F06 fact:10.7-F07"
+  text: { am: "ተሳቢን ከዋናው ተሽከርካሪ ጋር የማገናኘት ትክክለኛው ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "ታኮ፣ ግሪስ፣ ወደ ኋላ ማስጠጋት፣ በፒን መቆለፍ፣ መስመሮችን ማገናኘት" }, correct: true }
+    - { text: { am: "ግሪስ፣ ታኮ፣ መስመሮችን ማገናኘት፣ ወደ ኋላ ማስጠጋት፣ በፒን መቆለፍ" } }
+    - { text: { am: "ወደ ኋላ ማስጠጋት፣ ታኮ፣ በፒን መቆለፍ፣ ግሪስ፣ መስመሮችን ማገናኘት" } }
+    - { text: { am: "ታኮ፣ መስመሮችን ማገናኘት፣ ግሪስ፣ ወደ ኋላ ማስጠጋት፣ በፒን መቆለፍ" } }
+  explanation: { am: "ቅደም ተከተሉ ታኮ ማድረግ፣ ማገናኛ ክፍሎችን ግሪስ ማድረግ፣ (ጎማዎቹን ወይም ከፍታውን ካስተካከሉ በኋላ) ወደ ኋላ ማስጠጋት፣ በፒን አገናኝቶ መቆለፍና በመጨረሻ መስመሮችን ማገናኘት ነው። (📖 10.7)" }
+
+- code: q-10.7-013
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F08"
+  text: { am: "የተጫነ ግማሽ ተሳቢን ከማላቀቅ በፊት ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ጭነቱን ማራገፍ" }, correct: true }
+    - { text: { am: "ጭነቱን ወደ ፊት ማሸጋሸግ" } }
+    - { text: { am: "የፊት ጎማዎቹን ቀጥ ማድረግ" } }
+    - { text: { am: "የንፋስ መስመሩን ብቻ ማላቀቅ" } }
+  explanation: { am: "የተጫነ ግማሽ ተሳቢን ማላቀቅ የመገልበጥ አደጋ ሊያስከትል ስለሚችል ከማላቀቅ በፊት ጭነቱን ማራገፍ ያስፈልጋል። (📖 10.7)" }
+
+- code: q-10.7-014
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F08"
+  text: { am: "የተጫነ ግማሽ ተሳቢን ማላቀቅ ምን አደጋ ሊያስከትል ይችላል?" }
+  options:
+    - { text: { am: "የመገልበጥ አደጋ" }, correct: true }
+    - { text: { am: "የጎማ መፈንዳት" } }
+    - { text: { am: "የፍሬን መበላሸት" } }
+    - { text: { am: "የሞተር መሞቅ" } }
+  explanation: { am: "የተጫነ ግማሽ ተሳቢን ማላቀቅ የመገልበጥ አደጋ ሊያስከትል ይችላል፤ ስለዚህ ጭነቱ ቀድሞ ይራገፋል። (📖 10.7)" }
+
+- code: q-10.7-015
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F09"
+  text: { am: "ተሳቢን ከዋናው ተሽከርካሪ ሲያላቅቁ የመጀመሪያው ደረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሳቢውን ከኋላና ከፊት በታኮ ማገድ" }, correct: true }
+    - { text: { am: "የማገናኛ ፒኑን ማውጣት" } }
+    - { text: { am: "ተሽከርካሪውን ወደፊት ማንቀሳቀስ" } }
+    - { text: { am: "የኤሌክትሪክና የንፋስ መስመሮችን ማላቀቅ" } }
+  explanation: { am: "ተሳቢን የማላቀቅ የመጀመሪያው ደረጃ ተሳቢውን ከኋላና ከፊት በታኮ ማገድ ነው። (📖 10.7)" }
+
+- code: q-10.7-016
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F10"
+  text: { am: "ተሳቢን ሲያላቅቁ ታኮ ካደረጉ በኋላ፣ የማገናኛ ፒኑን ከማውጣትዎ በፊት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "የኤሌክትሪክና የንፋስ መስመሮችን ማላቀቅ" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን በዝቅተኛ ፍጥነት ወደፊት ማንቀሳቀስ" } }
+    - { text: { am: "ፒኑንና መቆለፊያውን ወደ ቦታቸው መልሶ መግጠም" } }
+    - { text: { am: "ማገናኛ ክፍሎቹን ግሪስ ማድረግ" } }
+  explanation: { am: "ከታኮ ቀጥሎ የኤሌክትሪክና የንፋስ መስመሮች ይላቀቃሉ፤ ከዚያ በኋላ ነው ፒኑ የሚወጣው። (📖 10.7)" }
+
+- code: q-10.7-017
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F11"
+  text: { am: "የማገናኛ ፒኑን ከማውጣትዎ በፊት ምን መፍታት ያስፈልጋል?" }
+  options:
+    - { text: { am: "የፒኑን መቆለፊያ" }, correct: true }
+    - { text: { am: "የፊት ጎማዎቹን" } }
+    - { text: { am: "የሞተር ፍሬኑን" } }
+    - { text: { am: "የጭነቱን ማሰሪያ" } }
+  explanation: { am: "የማገናኛ ፒኑ ከመውጣቱ በፊት መቆለፊያው ይፈታል። (📖 10.7)" }
+
+- code: q-10.7-018
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F12"
+  text: { am: "ተሳቢን ሲያላቅቁ ፒኑን ካወጡ በኋላ ተሽከርካሪውን እንዴት ያንቀሳቅሳሉ?" }
+  options:
+    - { text: { am: "በዝቅተኛ ፍጥነት ወደፊት" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነት ወደፊት" } }
+    - { text: { am: "በዝቅተኛ ፍጥነት ወደ ኋላ" } }
+    - { text: { am: "ወደ ጎን እየታጠፉ በፍጥነት" } }
+  explanation: { am: "ፒኑ ከወጣ በኋላ ተሽከርካሪው በዝቅተኛ ፍጥነት ወደፊት ይንቀሳቀሳል። (📖 10.7)" }
+
+- code: q-10.7-019
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F13"
+  text: { am: "ተሳቢን የማላቀቅ የመጨረሻው ደረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ፒኑንና መቆለፊያውን ወደ ቦታቸው መልሶ መግጠም" }, correct: true }
+    - { text: { am: "ተሳቢውን ከኋላና ከፊት በታኮ ማገድ" } }
+    - { text: { am: "የኤሌክትሪክና የንፋስ መስመሮችን ማላቀቅ" } }
+    - { text: { am: "የማገናኛ ፒኑን መቆለፊያ ፈትቶ ፒኑን ማውጣት" } }
+  explanation: { am: "ተሽከርካሪው ከተለየ በኋላ የማገናኛ ፒኑንና መቆለፊያውን ወደ ቦታቸው መልሶ መግጠም የመጨረሻው ደረጃ ነው። (📖 10.7)" }
+
+- code: q-10.7-020
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F09 fact:10.7-F10 fact:10.7-F11 fact:10.7-F12 fact:10.7-F13"
+  text: { am: "ተሳቢን የማላቀቅ ትክክለኛው ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "ታኮ፣ መስመሮችን ማላቀቅ፣ ፒኑን ማውጣት፣ ወደፊት ማንቀሳቀስ፣ ፒኑን መልሶ መግጠም" }, correct: true }
+    - { text: { am: "መስመሮችን ማላቀቅ፣ ፒኑን ማውጣት፣ ወደፊት ማንቀሳቀስ፣ ታኮ፣ ፒኑን መልሶ መግጠም" } }
+    - { text: { am: "ታኮ፣ ፒኑን ማውጣት፣ ወደፊት ማንቀሳቀስ፣ መስመሮችን ማላቀቅ፣ ፒኑን መልሶ መግጠም" } }
+    - { text: { am: "ፒኑን ማውጣት፣ ታኮ፣ መስመሮችን ማላቀቅ፣ ፒኑን መልሶ መግጠም፣ ወደፊት ማንቀሳቀስ" } }
+  explanation: { am: "ተሳቢ የሚላቀቀው በታኮ አግዶ፣ መስመሮችን አላቅቆ፣ የፒኑን መቆለፊያ ፈትቶ ፒኑን አውጥቶ፣ ተሽከርካሪውን በዝቅተኛ ፍጥነት ወደፊት አንቀሳቅሶና ፒኑን መልሶ በመግጠም ነው። (📖 10.7)" }
+
+- code: q-10.7-021
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 3
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.7-F10 fact:10.7-F12"
+  text: { am: "ተሳቢን ሲያላቅቁ የኤሌክትሪክና የንፋስ መስመሮችን የሚያላቅቁት ተሽከርካሪውን ወደፊት ካንቀሳቀሱ በኋላ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መስመሮቹ የሚላቀቁት ከታኮ ቀጥሎ፣ ፒኑ ከመውጣቱና ተሽከርካሪው ወደፊት ከመንቀሳቀሱ በፊት ነው። (📖 10.7)" }
+
+- code: q-10.7-022
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.7-F01 fact:10.7-F09"
+  text: { am: "ተሳቢን በማገናኘትም ሆነ በማላቀቅ ሂደት የመጀመሪያው ደረጃ ምንድን ነው?" }
+  options:
+    - { text: { am: "ተሳቢውን ከፊትና ከኋላ በታኮ ማገድ" }, correct: true }
+    - { text: { am: "የማገናኛ ፒኑን መቆለፊያ መፍታት" } }
+    - { text: { am: "ዋናውን ተሽከርካሪ በዝቅተኛ ፍጥነት ማንቀሳቀስ" } }
+    - { text: { am: "ማገናኛ ክፍሎቹን ግሪስ ማድረግ" } }
+  explanation: { am: "በማገናኘትም ሆነ በማላቀቅ ጊዜ ተሳቢው እንዳይንሸራተት መጀመሪያ ከፊትና ከኋላ በታኮ ይታገዳል። (📖 10.7)" }

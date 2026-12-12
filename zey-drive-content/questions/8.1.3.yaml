@@ -1,0 +1,192 @@
+# Questions whose primary book section is 8.1.3 (trip information).
+# Written in our own words against facts/8.1.3.md. Upserted by code.
+
+- code: q-8.1.3-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F01"
+  text: { am: "አሽከርካሪው ጉዞ ከመጀመሩ በፊት ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "ጠቃሚ መረጃዎችን ሰብስቦ በቂ ዝግጅት በማድረግ ማቀድ" }, correct: true }
+    - { text: { am: "መረጃ ሳይሰበስብ በቀደመው ልምዱ ብቻ ተማምኖ መጓዝ" } }
+    - { text: { am: "ጉዞውን ከጀመረ በኋላ በመንገድ ላይ መረጃ መፈለግ" } }
+    - { text: { am: "ተሳፋሪዎች መንገዱን እንዲመሩት መጠበቅ" } }
+  explanation: { am: "አሽከርካሪው ጉዞ ከመጀመሩ በፊት ጠቃሚ መረጃዎችን በአግባቡ ሰብስቦና በቂ ዝግጅት አድርጎ ማቀድ ይገባዋል። (📖 8.1.3)" }
+
+- code: q-8.1.3-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F02"
+  text: { am: "ጉዞን አስቀድሞ መረጃ ሰብስቦ ማቀድ ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "በጉዞ ላይ ከአላስፈላጊ እንግልትና የጊዜ ብክነት ይታደጋል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የመጫን አቅም ይጨምራል" } }
+    - { text: { am: "ተሽከርካሪውን የፍጥነት ወሰን እንዳይመለከተው ያደርጋል" } }
+    - { text: { am: "የተሳፋሪዎችን የትኬትና የእቃ ታሪፍ ክፍያ ይቀንሳል" } }
+  explanation: { am: "ጉዞን አስቀድሞ በመረጃ ላይ ተመስርቶ ማቀድ በጉዞ ላይ ሊደርስ ከሚችል አላስፈላጊ እንግልትና የጊዜ ብክነት ይታደጋል። (📖 8.1.3)" }
+
+- code: q-8.1.3-003
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F03"
+  text: { am: "ከሚከተሉት ውስጥ ከጉዞ መረጃዎች መካከል የሚካተተው የትኛው ነው?" }
+  options:
+    - { text: { am: "የጉዞ እቅድና የጉዞ መስመር ካርታ" }, correct: true }
+    - { text: { am: "የሰራተኞች ደመወዝ ክፍያ" } }
+    - { text: { am: "በሰራተኞች ላይ የዲሲፕሊን እርምጃ አወሳሰድ" } }
+    - { text: { am: "የሰራተኞች ቅጥር ሁኔታ" } }
+  explanation: { am: "የጉዞ እቅድ፣ መረጃና የጉዞ መስመር ካርታ ከጉዞ መረጃዎች ናቸው፤ ሌሎቹ በድርጅቱ ደንብ የሚካተቱ ጉዳዮች ናቸው። (📖 8.1.3)" }
+
+- code: q-8.1.3-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F04"
+  text: { am: "አሽከርካሪው ስለሚጓዝበት መንገድ ባህሪና ስለ አካባቢው የደህንነትና የጸጥታ ሁኔታ ማጣራት ያለበት ከማን ነው?" }
+  options:
+    - { text: { am: "ከሚመለከታቸው አካላት" }, correct: true }
+    - { text: { am: "ከተሳፋሪዎች የሚሰማ ወሬ ብቻ" } }
+    - { text: { am: "በመንገድ ላይ ከሚያገኛቸው ሰዎች ብቻ" } }
+    - { text: { am: "ከራሱ ግምት ብቻ" } }
+  explanation: { am: "የመንገዱ ባህሪና የአካባቢው የደህንነትና የጸጥታ ሁኔታ ከሚመለከታቸው አካላት መጣራት አለበት። (📖 8.1.3)" }
+
+- code: q-8.1.3-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F05"
+  text: { am: "አሽከርካሪው አደጋ ቢያጋጥም ለመጠቀም ጉዞ ከመጀመሩ በፊት መያዝ ያለበት መረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "መረጃ የሚሰጣቸውን አካላት ስምና አድራሻ" }, correct: true }
+    - { text: { am: "የተሳፋሪዎችን የትውልድ ቀን" } }
+    - { text: { am: "በመንገዱ የሚያልፉ ተሽከርካሪዎችን የታርጋ ቁጥር" } }
+    - { text: { am: "በመንገዱ ዳር ያሉ ሱቆችን ዝርዝር" } }
+  explanation: { am: "አደጋ ሲያጋጥም መረጃ የሚሰጣቸውን አካላት ስምና አድራሻ አስቀድሞ መያዝ ከጉዞ መረጃዎች አንዱ ነው። (📖 8.1.3)" }
+
+- code: q-8.1.3-006
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F06"
+  text: { am: "አሽከርካሪው ከጉዞ በፊት ከተሳፋሪዎች መካከል አስቀድሞ ማወቅ ያለበት የትኞቹን ነው?" }
+  options:
+    - { text: { am: "የጤና ችግር ያለባቸውን ሰዎች" }, correct: true }
+    - { text: { am: "ብዙ ሻንጣ የያዙትን ብቻ" } }
+    - { text: { am: "ቀድመው ትኬት የቆረጡትን ብቻ" } }
+    - { text: { am: "ከሌሎች ከተሞች የመጡትን ብቻ" } }
+  explanation: { am: "ከተሳፋሪዎች መካከል የጤና ችግር ያለባቸውን ሰዎች አስቀድሞ ማወቅ ከጉዞ መረጃዎች አንዱ ነው። (📖 8.1.3)" }
+
+- code: q-8.1.3-007
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F06"
+  text: { am: "በረጅም ጉዞ ላይ አንድ ተሳፋሪ ድንገት ታመመ። አሽከርካሪው ይህን ሁኔታ ለማስተናገድ አስቀድሞ ሊይዘው ይገባ የነበረው የትኛው የጉዞ መረጃ ነው?" }
+  options:
+    - { text: { am: "ከተሳፋሪዎች መካከል የጤና ችግር ያለባቸውን ማወቅ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የቴክኒክ ብቃትና የጥገና መዝገብ" } }
+    - { text: { am: "የሌሎች ተመሳሳይ ማህበራት ስምና አድራሻ" } }
+    - { text: { am: "የጉዞ መስመሩን የታሪፍ ተመን" } }
+  explanation: { am: "ከተሳፋሪዎች መካከል የጤና ችግር ያለባቸውን አስቀድሞ ማወቅ በጉዞ ላይ የሚያጋጥም የጤና ችግርን ለማስተናገድ ይረዳል። (📖 8.1.3)" }
+
+- code: q-8.1.3-008
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F07"
+  text: { am: "ከጉዞ መረጃዎች መካከል ስማቸውና አድራሻቸው እንዲያዝ የተጠቀሱት እነማን ናቸው?" }
+  options:
+    - { text: { am: "ሌሎች ተመሳሳይ ማህበራት፣ ድርጅቶችና ግለሰቦች" }, correct: true }
+    - { text: { am: "የሁሉም ተሳፋሪዎች ዘመዶችና ጎረቤቶች" } }
+    - { text: { am: "በጉዞ መስመሩ ዳር ያሉ ሱቆችና ሆቴሎች ባለቤቶች" } }
+    - { text: { am: "የተሽከርካሪው የቀድሞ ባለቤቶች" } }
+  explanation: { am: "የሌሎች ተመሳሳይ ማህበራት፣ ድርጅቶችና ግለሰቦች ስምና አድራሻ ከጉዞ መረጃዎች ውስጥ ይካተታል። (📖 8.1.3)" }
+
+- code: q-8.1.3-009
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F08"
+  text: { am: "አሽከርካሪው የሚያልፍባቸውን አካባቢዎች በተመለከተ በሚገባ መረዳት ያለበት ምንድን ነው?" }
+  options:
+    - { text: { am: "የማህበረሰቡን ባህል፣ ወግና እምነት" }, correct: true }
+    - { text: { am: "የአካባቢውን የቤት ኪራይ ዋጋ" } }
+    - { text: { am: "የአካባቢውን የቅርብ ጊዜ የህዝብ ቆጠራ ውጤት" } }
+    - { text: { am: "የአካባቢውን የገበያ ዋጋ" } }
+  explanation: { am: "አሽከርካሪው የሚያልፍባቸውን አካባቢዎች ማህበረሰብ ባህል፣ ወግና እምነት በሚገባ መረዳት አለበት። (📖 8.1.3)" }
+
+- code: q-8.1.3-010
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F09"
+  text: { am: "አሽከርካሪው ስለ ተሽከርካሪው ከጉዞ በፊት ማወቅና መዝግቦ መያዝ ያለበት ምንድን ነው?" }
+  options:
+    - { text: { am: "የቴክኒክ ብቃቱንና ጥገናዎቹን" }, correct: true }
+    - { text: { am: "የተሰራበትን ፋብሪካ ስምና አገር" } }
+    - { text: { am: "የአካሉን ቀለም ዓይነትና የቀለም ኮድ" } }
+    - { text: { am: "የተገዛበትን ዋጋና ቀን" } }
+  explanation: { am: "የተሽከርካሪውን የቴክኒክ ብቃትና የተደረጉለትን ጥገናዎች ማወቅና መዝግቦ መያዝ ከጉዞ መረጃዎች አንዱ ነው። (📖 8.1.3)" }
+
+- code: q-8.1.3-011
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.1.3-F09"
+  text: { am: "የተሽከርካሪውን የቴክኒክ ብቃትና የተደረጉለትን ጥገናዎች ማወቅና መዝግቦ መያዝ ከጉዞ መረጃዎች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አሽከርካሪው ከጉዞ በፊት የተሽከርካሪውን የቴክኒክ ብቃትና የጥገና ታሪክ አውቆ መዝግቦ መያዝ አለበት። (📖 8.1.3)" }
+
+- code: q-8.1.3-012
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.3-F03 fact:8.1.3-F06 fact:8.1.3-F09"
+  text: { am: "ከሚከተሉት ውስጥ የጉዞ መረጃ ከሚያካትታቸው ነጥቦች መካከል የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሰራተኞች የዲሲፕሊን እርምጃ አወሳሰድ" }, correct: true }
+    - { text: { am: "የጉዞ መስመር ካርታ" } }
+    - { text: { am: "የጤና ችግር ያለባቸውን ተሳፋሪዎች ማወቅ" } }
+    - { text: { am: "የተሽከርካሪውን የጥገና ታሪክ መዝግቦ መያዝ" } }
+  explanation: { am: "የመስመር ካርታ፣ የተሳፋሪዎች የጤና ሁኔታና የተሽከርካሪው የጥገና መዝገብ የጉዞ መረጃዎች ናቸው፤ የዲሲፕሊን እርምጃ ግን በድርጅቱ ደንብ የሚካተት ጉዳይ ነው። (📖 8.1.3)" }

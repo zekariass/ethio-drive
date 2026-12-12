@@ -1,0 +1,48 @@
+# Questions whose primary book section is 7.1 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.1.md. Upserted by code.
+
+- code: q-7.1-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1-F01"
+  text: { am: "የፈሳሽ ጭነቶች በሁለት ዓይነት ይመደባሉ። እነዚህ ሁለት ዓይነቶች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የማይቀጣጠል ፈሳሽና የሚቀጣጠል ፈሳሽ" }, correct: true }
+    - { text: { am: "ቀላል የሚተን ፈሳሽና ከባድ የማይተን ፈሳሽ" } }
+    - { text: { am: "ቤንዚንና ጥቁር ወይም ነጭ ናፍጣ" } }
+    - { text: { am: "የታመቀ የጋዝ ጭነትና የነዳጅ ምርት ጭነት" } }
+  explanation: { am: "የፈሳሽ ጭነቶች በዓይነትና በባህሪ የማይቀጣጠል ፈሳሽና የሚቀጣጠል ፈሳሽ ተብለው በሁለት ይመደባሉ። ቤንዚንና ናፍጣ የሚቀጣጠል ፈሳሽ ምሳሌዎች ብቻ ናቸው። (📖 7.1)" }
+
+- code: q-7.1-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1-F02"
+  text: { am: "ከማይቀጣጠልና ከሚቀጣጠል ፈሳሽ ጭነቶች በተጨማሪ ለየት ያለ ጥንቃቄ የሚፈልገው የጭነት ዓይነት የትኛው ነው?" }
+  options:
+    - { text: { am: "የጋዝ ጭነት" }, correct: true }
+    - { text: { am: "የወተት ጭነት" } }
+    - { text: { am: "የውሃ ጭነት" } }
+    - { text: { am: "የሽንት ቤት ፍሳሽ ጭነት" } }
+  explanation: { am: "ከሁለቱ የፈሳሽ ጭነት ዓይነቶች በተጨማሪ የጋዝ ጭነት አለ፤ ጋዝ በትንሽ ቀዳዳ ሊያመልጥ ስለሚችል ለየት ያለ ጥንቃቄ ይፈልጋል። ወተት፣ ውሃና የሽንት ቤት ፍሳሽ የማይቀጣጠሉ ፈሳሾች ናቸው። (📖 7.1)" }
+
+- code: q-7.1-003
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.1-F02"
+  text: { am: "የጋዝ ጭነት ከሁለቱ የፈሳሽ ጭነት ዓይነቶች በተጨማሪ ለየት ያለ ጥንቃቄ የሚፈልግ ጭነት ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ከማይቀጣጠልና ከሚቀጣጠል ፈሳሽ በተጨማሪ የጋዝ ጭነት አለ፤ እሱም ለየት ያለ ጥንቃቄ ይፈልጋል። (📖 7.1)" }

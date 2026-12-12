@@ -1,0 +1,80 @@
+# Questions whose primary book section is 9.2.9 (parking a motorcycle).
+# Written in our own words against facts/9.2.9.md. Upserted by code.
+
+- code: q-9.2.9-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.9-F01"
+  text: { am: "ሞተረኛ ሞተር ሳይክሉን መንገድ ላይ አቁሞ ከመሄዱ በፊት ምን ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "እሱ በሌለበት እንዳይነሳ ወይም እንዳይንቀሳቀስ" }, correct: true }
+    - { text: { am: "ሲመለስ ቶሎ እንዲነሳ ሞተሩ እየሰራ ሞቆ እንዲቆይ ማድረጉን" } }
+    - { text: { am: "የነዳጅ ታንኩ ሙሉ መሆኑንና ክዳኑ በደንብ መዘጋቱን" } }
+    - { text: { am: "የግንባር መብራቱ በርቶ እንዲቆይ ማድረጉን" } }
+  explanation: { am: "ማንኛውም ሞተረኛ ሞተር ሳይክሉ እሱ በሌለበት ከቆመበት እንዳይነሳ ወይም እንዳይንቀሳቀስ አስፈላጊውን ጥንቃቄ ሳያደርግ አቁሞ መሄድ የለበትም። (📖 9.2.9)" }
+
+- code: q-9.2.9-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.9-F02"
+  text: { am: "ሞተረኛ ሞተር ሳይክሉን አቁሞ ትቶ ሲሄድ ከሚከተሉት የትኛውን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሞተሩን አጥፍቶ፣ ማስነሻውን ቆልፎ ቁልፉን ማውጣት" }, correct: true }
+    - { text: { am: "ሞተሩን ሳያጠፋ ቁልፉን ማስነሻው ላይ መተው" } }
+    - { text: { am: "ሞተሩን ብቻ አጥፍቶ ቁልፉን ማስነሻው ላይ መተው" } }
+    - { text: { am: "ቶሎ ስለሚመለስ ሞተሩ እየሰራ እንዲቆይ መተው" } }
+  explanation: { am: "ሞተረኛው ሞተሩን ሳያጠፋ፣ ማስነሻውን ሳይቆልፍና ቁልፉን ሳያወጣ፣ እንዲሁም ሞተር ሳይክሉ እንዳይንቀሳቀስ የሚያደርገውን መሳሪያ ሳያጠብቅ ትቶ መሄድ የለበትም። (📖 9.2.9)" }
+
+- code: q-9.2.9-003
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.9"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.9-F02"
+  text: { am: "ሞተረኛ ለጥቂት ደቂቃዎች ብቻ የሚርቅ ከሆነ ሞተሩን ሳያጠፋ ቁልፉን ትቶ መሄድ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ለአጭር ጊዜም ቢሆን ሞተሩን አጥፍቶ፣ ማስነሻውን ቆልፎና ቁልፉን አውጥቶ ብቻ ነው ትቶ መሄድ የሚችለው። (📖 9.2.9)" }
+
+- code: q-9.2.9-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.9-F04"
+  text: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ሞተር ሳይክል የሚያቆም ሰው ሞተር ሳይክሉን እንዴት ማቆም አለበት?" }
+  options:
+    - { text: { am: "ከድንጋዩ ጠርዝ ጋር ትይዩ አድርጎ" }, correct: true }
+    - { text: { am: "ከድንጋዩ ጠርዝ ጋር ቀጥ ያለ ማዕዘን ሰርቶ" } }
+    - { text: { am: "ከድንጋዩ ጠርዝ አንድ ሜትር ርቆ በሰያፍ" } }
+    - { text: { am: "ሌሎች እንዲያዩት በመንገዱ መሀል ላይ" } }
+  explanation: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ለአጭርም ሆነ ለረጅም ጊዜ የሚቆም ሞተር ሳይክል ከድንጋዩ ጠርዝ ጋር ትይዩ ሆኖ መቆም አለበት። (📖 9.2.9)" }
+
+- code: q-9.2.9-005
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.9-F04"
+  text: { am: "አንድ ሞተረኛ የድንጋይ ጠርዝ ባለበት መንገድ ዳር ለጥቂት ደቂቃዎች ብቻ ቆሞ ዕቃ መግዛት ይፈልጋል። ሞተር ሳይክሉን እንዴት ማቆም አለበት?" }
+  options:
+    - { text: { am: "ከድንጋዩ ጠርዝ ጋር ትይዩ አድርጎ" }, correct: true }
+    - { text: { am: "ለአጭር ጊዜ ስለሆነ በፈለገው አቅጣጫ" } }
+    - { text: { am: "ከጠርዙ ርቆ በመንገዱ ላይ" } }
+    - { text: { am: "ከጠርዙ ጋር ቀጥ ያለ ማዕዘን ሰርቶ" } }
+  explanation: { am: "ከድንጋይ ጠርዝ ጋር ትይዩ የማቆሙ ደንብ ለአጭርም ሆነ ለረጅም ጊዜ የሚያቆሙትን ሁሉ ይመለከታል። (📖 9.2.9)" }

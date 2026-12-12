@@ -1,0 +1,96 @@
+# Questions whose primary book section is 6.5 (pre-load inspection).
+# Written in our own words against facts/6.5.md. Upserted by code.
+
+- code: q-6.5-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5-F01"
+  text: { am: "ጭነትን ከመጫን በፊት መመርመር ምን ለማረጋገጥ ይረዳል?" }
+  options:
+    - { text: { am: "ጭነቱ ህጉ የፈቀደውን ከፍታ፣ ስፋትና ርዝመት መጠበቁን" }, correct: true }
+    - { text: { am: "ጭነቱ በገበያ ላይ የሚሸጥበትን ትክክለኛ ዋጋ" } }
+    - { text: { am: "የጭነቱ ባለቤት ሙሉ ክፍያውን መፈጸሙን" } }
+    - { text: { am: "ጭነቱ የተመረተበትን ሀገርና የተመረተበትን ትክክለኛ ዘመን" } }
+  explanation: { am: "የቅድመ ጭነት ምርመራ ጭነቱ ህጉ ለተሽከርካሪው የፈቀደውን አጠቃላይ ከፍታ፣ ስፋትና ርዝመት ጠብቆ መጫኑን ለማረጋገጥ ይረዳል። (📖 6.5)" }
+
+- code: q-6.5-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5-F02"
+  text: { am: "ተሽከርካሪው ከነጭነቱ ያለው አጠቃላይ ስፋት፣ ከፍታና ርዝመት በተፈቀደው ልክ መሆኑን የማረጋገጥ ኃላፊነት የማን ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው" }, correct: true }
+    - { text: { am: "የጫኚ ሰራተኞቹ ብቻ" } }
+    - { text: { am: "የሚዛን ተቆጣጣሪው ብቻ" } }
+    - { text: { am: "የጭነቱ ባለቤት ብቻ" } }
+  explanation: { am: "ጭነቱ በተፈቀደው ስፋት፣ ከፍታና ርዝመት ልክ መሆኑን ማረጋገጥ የአሽከርካሪው ኃላፊነት ነው። (📖 6.5)" }
+
+- code: q-6.5-003
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.5-F02"
+  text: { am: "ጭነቱ የተፈቀደውን ከፍታ፣ ስፋትና ርዝመት መጠበቁን ማረጋገጥ የአሽከርካሪው ሳይሆን የጫኚዎቹ ብቻ ኃላፊነት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጭነቱ በተፈቀደው ልክ መሆኑን ማረጋገጥ የአሽከርካሪው ኃላፊነት ነው። (📖 6.5)" }
+
+- code: q-6.5-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5-F02"
+  text: { am: "በቅድመ ጭነት ምርመራ የተሽከርካሪው ከነጭነቱ ከፍታ የሚታየው ከየት እስከ የት ነው?" }
+  options:
+    - { text: { am: "ከመሬት እስከ ጭነቱ ጫፍ" }, correct: true }
+    - { text: { am: "ከመጫኛ ወለሉ እስከ ጭነቱ ጫፍ" } }
+    - { text: { am: "ከመሬት እስከ ካቢኑ ጣሪያ" } }
+    - { text: { am: "ከጎማው መሀል እስከ ጭነቱ መሀል" } }
+  explanation: { am: "የሚረጋገጠው ከመሬት እስከ ጭነቱ ጫፍ ያለው ከፍታ በተፈቀደው ልክ መሆኑ ነው። (📖 6.5)" }
+
+- code: q-6.5-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5-F03"
+  text: { am: "የደረቅ ጭነት አሽከርካሪ ጭነቱ የሚጓዝበትን መንገድ ያገናዘበ መሆኑን ሲያረጋግጥ ከመንገዱ ምን ማገናዘብ አለበት?" }
+  options:
+    - { text: { am: "የመንገዱን ስፋትና ኩርባዎቹን" }, correct: true }
+    - { text: { am: "የመንገዱን ስምና ቁጥር" } }
+    - { text: { am: "በመንገዱ ዳር ያሉ ሱቆችን" } }
+    - { text: { am: "መንገዱ የተሰራበትን ዓመት" } }
+  explanation: { am: "አሽከርካሪዎች ጭነታቸው የሚጓዙበትን መንገድ ስፋትና ኩርባ መንገዶችን ያገናዘበ መሆኑን ማረጋገጥ አለባቸው። (📖 6.5)" }
+
+- code: q-6.5-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5-F01 fact:6.5-F03"
+  text: { am: "አንድ አሽከርካሪ ሰፊ ጭነት ጭኖ ጠባብና ብዙ ኩርባ ባለው መንገድ ሊጓዝ ነው። ከመጫኑ በፊት ምን ማድረግ ነበረበት?" }
+  options:
+    - { text: { am: "ጭነቱ የመንገዱን ስፋትና ኩርባዎች ማገናዘቡን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ጭነቱን ወደ ጎን በማስፋት የጭነቱን ከፍታ ብቻ ዝቅ ማድረግ" } }
+    - { text: { am: "መንገዱን ሳያገናዝብ የተገኘውን ጭነት ሁሉ በአንድ ጊዜ ጭኖ መነሳት" } }
+    - { text: { am: "ፍጥነትን በመጨመር የጉዞውን ጊዜ ማሳጠር ብቻ" } }
+  explanation: { am: "ከመጫን በፊት የሚደረግ ምርመራ ጭነቱ የተፈቀደውን ልክ መጠበቁንና የመንገዱን ስፋትና ኩርባዎች ማገናዘቡን ለማረጋገጥ ነው። (📖 6.5)" }

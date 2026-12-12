@@ -183,7 +183,7 @@
     - code: behaviour.accidents
       name: { am: "የትራፊክ አደጋ መንስኤዎች እና ውጤቶች" }
       sort: 60
-      sections: ["2.8.5", "2.9"]
+      sections: ["2.8.5", "2.8.5.1", "2.8.5.2", "2.9"]
 
 - code: technology
   name: { am: "የተሽከርካሪ ቴክኒክ" }
@@ -220,7 +220,7 @@
 
 - code: safety
   name: { am: "የስራ ላይ ደህንነት እና የመጀመሪያ እርዳታ" }
-  description: { am: "የአደጋ ዓይነቶች፣ የደህንነት መሣሪያዎች፣ የእርዳታ አሰጣጥ እና የድካም አያያዝ" }
+  description: { am: "የአደጋ ዓይነቶች፣ የደህንነት መሳሪያዎች፣ የእርዳታ አሰጣጥ እና የድካም አያያዝ" }
   sort: 80
   isFree: true   # TEMP (testing): all topics free. Revert to false before release; only "signs" should be free.
   icon: shield-plus

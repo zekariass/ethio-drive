@@ -1,0 +1,126 @@
+# Questions whose primary book section is 7.5.1 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.5.1.md. Upserted by code.
+
+- code: q-7.5.1-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.1-F01"
+  text: { am: "በማጠራቀሚያ ጋን ውስጥ የሚጓጓዝ ነዳጅ በጉዞ ላይ ምን ዓይነት ባህሪ አለው?" }
+  options:
+    - { text: { am: "በቀላሉ ከአንድ ክፍል ወደ ሌላው ይንቀሳቀሳል" }, correct: true }
+    - { text: { am: "በጋኑ ክፍሎች ውስጥ ታፍኖ ፈጽሞ አይንቀሳቀስም" } }
+    - { text: { am: "ወደ ጠጣር ነገር ይቀየራል" } }
+    - { text: { am: "ነዳጁ የሚንቀሳቀሰው ተሽከርካሪው ሲቆም ብቻ ነው" } }
+  explanation: { am: "በጋኑ ውስጥ ያለ ነዳጅ በቀላሉ ከአንድ ክፍል ወደ ሌላው ስለሚንቀሳቀስ አሽከርካሪው የጭነቱን እንቅስቃሴ መቆጣጠር አለበት። (📖 7.5.1)" }
+
+- code: q-7.5.1-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.1-F02"
+  text: { am: "የነዳጅ ጭነት እንቅስቃሴን ለመቆጣጠር አሽከርካሪው የትኞቹን አመጣጥኖ መጠቀም አለበት?" }
+  options:
+    - { text: { am: "ማርሽ፣ ፍሪሲዮን (ክላች)፣ ነዳጅና ፍሬን" }, correct: true }
+    - { text: { am: "የዝናብ መጥረጊያ፣ ኤር ኮንዲሽነርና መብራት" } }
+    - { text: { am: "ጥሩንባ፣ የፊት መብራትና መስታወት" } }
+    - { text: { am: "ሬዲዮ፣ ስልክና ጥሩንባ" } }
+  explanation: { am: "አሽከርካሪው የማርሽ፣ የፍሪሲዮን (ክላች)፣ የነዳጅና የፍሬን አጠቃቀሙን በማመጣጠን የጭነቱን እንቅስቃሴ መቆጣጠር አለበት። (📖 7.5.1)" }
+
+- code: q-7.5.1-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.1-F03"
+  text: { am: "ነዳጅ የጫነ ቦቴ ቁልቁለት ሲወርድ በጋኑ ውስጥ ያለው ነዳጅ ምን ይሆናል?" }
+  options:
+    - { text: { am: "ወደ ፊት ዘንበል ብሎ በተሽከርካሪው ላይ ግፊት ይፈጥራል" }, correct: true }
+    - { text: { am: "ወደ ኋላ ተመልሶ የኋላ ጎማዎችንና ተሳቢውን ብቻ ይጫናል" } }
+    - { text: { am: "ምንም ሳይንቀሳቀስ ይረጋጋል" } }
+    - { text: { am: "ወደ ትነት ተቀይሮ በሪሊፍ ቫልቩ በኩል ከጋኑ ይወጣል" } }
+  explanation: { am: "በቁልቁለት መንገድ በጋኑ ውስጥ ያለው ነዳጅ ወደ ፊት ዘንበል ብሎ በተሽከርካሪው ላይ ግፊት ይፈጥራል። (📖 7.5.1)" }
+
+- code: q-7.5.1-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.1-F03 fact:7.5.1-F04"
+  text: { am: "ነዳጅ የጫነ ቦቴ ረጅም ቁልቁለት መውረድ ጀምሯል። ነዳጁ ወደ ፊት ስለሚገፋ አሽከርካሪው ማድረግ ያለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍሬኑን ቀስ በቀስ እየያዘና እየለቀቀ በረጋ መንፈስ መንዳት" }, correct: true }
+    - { text: { am: "ፍጥነቱን ለመቀነስ ፍሬኑን በድንገትና ያለማቋረጥ አጥብቆ መያዝ" } }
+    - { text: { am: "ነዳጅ ለመቆጠብ ማርሹን ገለልተኛ አድርጎ በነጻ መውረድ" } }
+    - { text: { am: "ጭነቱ እንዳይገፋ ፍጥነቱን መጨመር" } }
+  explanation: { am: "በቁልቁለት ነዳጁ ወደ ፊት ዘንበል ብሎ ግፊት ስለሚፈጥር ፍሬንን ቀስ በቀስ በመያዝና በመልቀቅ በረጋ መንፈስ ማሽከርከር ያስፈልጋል። (📖 7.5.1)" }
+
+- code: q-7.5.1-005
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.1-F04"
+  text: { am: "ነዳጅ የጫነ ተሽከርካሪ በቁልቁለት መንገድ ሲጓዝ ፍሬኑን በድንገት አጥብቆ መያዝ ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በቁልቁለት መንገድ ፍሬንን ቀስ በቀስ በመያዝና በመልቀቅ በረጋ መንፈስ ማሽከርከር ያስፈልጋል። (📖 7.5.1)" }
+
+- code: q-7.5.1-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.1-F05"
+  text: { am: "ነዳጅ የጫነ ተሽከርካሪ በኩርባና በጠመዝማዛ መንገድ ላይ እንዴት መነዳት አለበት?" }
+  options:
+    - { text: { am: "ፍጥነትን ቀንሶ መሪውን ቀስ በቀስ ሰፋ አድርጎ በመያዝ" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ መሪውን በፍጥነት በማዞር" } }
+    - { text: { am: "ፍጥነቱን ሳይቀንስ መሪውን ጠበብ አድርጎ በፍጥነት በማዞር" } }
+    - { text: { am: "በኩርባው መሀል ድንገት ፍሬን በመያዝ" } }
+  explanation: { am: "በኩርባና በጠመዝማዛ መንገድ ፍጥነትን በመቀነስ መሪውን ቀስ በቀስ ሰፋ አድርጎ መያዝ ይመረጣል። (📖 7.5.1)" }
+
+- code: q-7.5.1-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.1-F06"
+  text: { am: "ነዳጅ የጫነ ተሽከርካሪን በኩርባ መንገድ ላይ በፍጥነት ማሽከርከር ምን አደጋ ያስከትላል?" }
+  options:
+    - { text: { am: "ጭነቱ ወደ አንድ ጎን ዘንብሎ ተሽከርካሪው ሊገለበጥ ይችላል" }, correct: true }
+    - { text: { am: "ነዳጁ በግጭት ሞቆ ወደ ትነት ተቀይሮ ያልቃል" } }
+    - { text: { am: "ጎማዎቹ በፍጥነት ይቀዘቅዛሉ" } }
+    - { text: { am: "ጋኑ ዝግና ጠንካራ ስለሆነ ምንም ዓይነት አደጋ የለውም" } }
+  explanation: { am: "በኩርባ መንገድ በፍጥነት ማሽከርከር ጭነቱን ወደ አንድ ጎን በማዘንበል የመገልበጥ አደጋ ሊያስከትል ይችላል። (📖 7.5.1)" }
+
+- code: q-7.5.1-008
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.1-F06"
+  text: { am: "በኩርባ መንገድ ላይ በፍጥነት መንዳት የፈሳሽ ጭነቱን ወደ አንድ ጎን በማዘንበል የመገልበጥ አደጋ ሊያስከትል ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ስለዚህ በኩርባ መንገድ ፍጥነትን ቀንሶ ከፍተኛ ጥንቃቄ ማድረግ ያስፈልጋል። (📖 7.5.1)" }

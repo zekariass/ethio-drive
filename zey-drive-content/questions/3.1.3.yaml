@@ -1,0 +1,1220 @@
+# Questions whose primary book section is 3.1.3 (electrical parts and their functions).
+# Written in our own words against facts/3.1.3.md. Upserted by code.
+
+- code: q-3.1.3-001
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F02"
+  text: { am: "ከሚከተሉት ውስጥ ከተሽከርካሪው መብራቶችና የኤሌክትሪክ ክፍሎች የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ፕሮፔለር ሻፍት" }, correct: true }
+    - { text: { am: "የሰሌዳ መብራት" } }
+    - { text: { am: "የዝናብ መጥረጊያ" } }
+    - { text: { am: "ጥሩምባ" } }
+  explanation: { am: "ፕሮፔለር ሻፍት የኃይል አስተላላፊ ክፍል ነው። የሰሌዳ መብራት፣ የዝናብ መጥረጊያና ጥሩምባ ግን በኤሌክትሪክ ከሚሰሩ የተሽከርካሪ ክፍሎች ውስጥ ይመደባሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-002
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F03"
+  text: { am: "የግንባር መብራቶች በምን በምን ስም ይታወቃሉ?" }
+  options:
+    - { text: { am: "አጭርና ረጅም መብራት" }, correct: true }
+    - { text: { am: "የፍሬንና የኋላ ማርሽ መብራት" } }
+    - { text: { am: "የጎንና የሰሌዳ መብራት" } }
+    - { text: { am: "የማቆሚያና የማስጠንቀቂያ መብራት" } }
+  explanation: { am: "የግንባር መብራቶች አጭርና ረጅም መብራት በመባል ይታወቃሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-003
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F04"
+  text: { am: "የግንባር መብራቶች ዋና ጥቅም ምንድን ነው?" }
+  options:
+    - { text: { am: "በምሽት ወይም ለእይታ ምቹ ባልሆነ ሁኔታ መንገዱን ለማየት" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ወደኋላ እየሄደ መሆኑን ለሌሎች አሽከርካሪዎች ለማሳወቅ" } }
+    - { text: { am: "የተሽከርካሪው ሰሌዳ በምሽት በጉልህ እንዲታይና እንዲለይ ለማድረግ" } }
+    - { text: { am: "ተሽከርካሪው ፍጥነት እየቀነሰ መሆኑን ከኋላ ለሚከተለው ለማሳወቅ" } }
+  explanation: { am: "የግንባር መብራቶች አሽከርካሪዎች በምሽት ወይም ለእይታ ምቹ ባልሆነ ሁኔታ መንገዱን በግልጽ እንዲያዩ ያስችላሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-004
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F05"
+  text: { am: "ተሽከርካሪው በቀንም ሆነ በምሽት በመንገድ ዳር ሲቆም የሚበራው መብራት የትኛው ነው?" }
+  options:
+    - { text: { am: "የማቆሚያ መብራት" }, correct: true }
+    - { text: { am: "የኋላ ማርሽ መብራት" } }
+    - { text: { am: "የፍሬን መብራት" } }
+    - { text: { am: "የጋቢና ውስጥ መብራት" } }
+  explanation: { am: "የማቆሚያ (ፓርኪንግ) መብራት ተሽከርካሪው በቀንም ሆነ በምሽት በመንገድ ዳር ሲቆም ይበራል። (📖 3.1.3)" }
+
+- code: q-3.1.3-005
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.3-F05"
+  text: { am: "የማቆሚያ (ፓርኪንግ) መብራት የሚበራው ተሽከርካሪው በምሽት በመንገድ ዳር ሲቆም ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የማቆሚያ መብራት ተሽከርካሪው በመንገድ ዳር ሲቆም በቀንም በምሽትም ይበራል። (📖 3.1.3)" }
+
+- code: q-3.1.3-006
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F06"
+  text: { am: "የማቆሚያ (ፓርኪንግ) መብራት ለሌሎች አሽከርካሪዎች ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "የቆመ ተሽከርካሪ መኖሩን አውቀው እንዲጠነቀቁ ያደርጋል" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ወደኋላ እየሄደ መሆኑን ያሳውቃል" } }
+    - { text: { am: "ተሽከርካሪው ሊቀድም መሆኑን ያሳውቃል" } }
+    - { text: { am: "የተሽከርካሪውን የአገልግሎት ዓይነትና ሰሌዳ ቁጥር ያሳውቃል" } }
+  explanation: { am: "በመንገድ ዳር የቆመ ተሽከርካሪ የማቆሚያ መብራቱን ሲያበራ ሌሎች አሽከርካሪዎች የቆመ ተሽከርካሪ መኖሩን አውቀው ይጠነቀቃሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-007
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F07"
+  text: { am: "የፍሬን መብራት የሚበራው መቼ ነው?" }
+  options:
+    - { text: { am: "የፍሬን ፔዳሉ ሲረገጥ" }, correct: true }
+    - { text: { am: "የኋላ ማርሽ ሲገባ" } }
+    - { text: { am: "የእጅ ፍሬኑ ሲያዝ ወይም ሲለቀቅ" } }
+    - { text: { am: "ሞተሩ ሲነሳ" } }
+  explanation: { am: "በተሽከርካሪው የኋላ ክፍል ላይ ያለው የፍሬን መብራት የፍሬን ፔዳሉ ሲረገጥ ይበራል። (📖 3.1.3)" }
+
+- code: q-3.1.3-008
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F07"
+  text: { am: "የፍሬን መብራት ለማን ምን መልእክት ያስተላልፋል?" }
+  options:
+    - { text: { am: "ከኋላ ላለው አሽከርካሪ፣ ተሽከርካሪው ፍጥነት እየቀነሰ ወይም እየቆመ መሆኑን" }, correct: true }
+    - { text: { am: "ከፊት ለፊት ለሚመጣው አሽከርካሪ፣ ተሽከርካሪው ሊቀድም ወይም ወደ ግራ ሊታጠፍ መሆኑን" } }
+    - { text: { am: "ከኋላ ለሚመጡ እግረኞችና አሽከርካሪዎች፣ ተሽከርካሪው ወደኋላ እየሄደ መሆኑን" } }
+    - { text: { am: "ለትራፊክ ፖሊሶች፣ ተሽከርካሪው ምን አገልግሎት እንደሚሰጥ" } }
+  explanation: { am: "የፍሬን መብራት የፍሬን ፔዳሉ ሲረገጥ በርቶ ከኋላ ለሚከተለው አሽከርካሪ ተሽከርካሪው ፍጥነት እየቀነሰ ወይም እየቆመ መሆኑን ያሳውቃል። (📖 3.1.3)" }
+
+- code: q-3.1.3-009
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F08"
+  text: { am: "አሽከርካሪው የኋላ ማርሽ ሲያስገባ የሚበራው መብራት የትኛው ነው?" }
+  options:
+    - { text: { am: "የኋላ ማርሽ መብራት" }, correct: true }
+    - { text: { am: "የፍሬን መብራት" } }
+    - { text: { am: "የሰሌዳ መብራት" } }
+    - { text: { am: "የማቆሚያ (ፓርኪንግ) መብራት" } }
+  explanation: { am: "የኋላ ማርሽ መብራት የኋላ ማርሽ ሲገባ ይበራል። (📖 3.1.3)" }
+
+- code: q-3.1.3-010
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F08"
+  text: { am: "የኋላ ማርሽ መብራት ለሌሎች የመንገድ ተጠቃሚዎች ምን ያሳውቃል?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ወደኋላ እየሄደ መሆኑን" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ፍጥነት እየቀነሰ መሆኑን" } }
+    - { text: { am: "ተሽከርካሪው በብልሽት መቆሙን" } }
+    - { text: { am: "ተሽከርካሪው ረድፍ ሊቀይር መሆኑን" } }
+  explanation: { am: "የኋላ ማርሽ መብራት ተሽከርካሪው ወደኋላ እየሄደ መሆኑን ሌሎች ተገንዝበው እንዲጠነቀቁ ያደርጋል። (📖 3.1.3)" }
+
+- code: q-3.1.3-011
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F09"
+  text: { am: "የሰሌዳ መብራት ዋና ጥቅም ምንድን ነው?" }
+  options:
+    - { text: { am: "በምሽት ሰሌዳው በጉልህ እንዲታይና ተሽከርካሪው እንዲለይ ማድረግ" }, correct: true }
+    - { text: { am: "ወደኋላ ሲሄድ ከተሽከርካሪው ኋላ ያለውን መንገድ ለአሽከርካሪው ማብራት" } }
+    - { text: { am: "ፍጥነት ሲቀንስ ወይም ሲቆም ከኋላ የሚከተለውን አሽከርካሪ ማስጠንቀቅ" } }
+    - { text: { am: "በመስቀለኛ መንገድ ላይ የተሽከርካሪውን ጎን ማሳየት" } }
+  explanation: { am: "የሰሌዳ መብራት የሚንቀሳቀስ ተሽከርካሪ ሰሌዳ በምሽት በጉልህ እንዲታይ ያደርጋል፤ በዚህም የመንገድ ተጠቃሚዎችና የትራፊክ ፖሊሶች ተሽከርካሪው ምን ዓይነትና ለምን አገልግሎት እንደሚውል ማወቅ ይችላሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-012
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F10"
+  text: { am: "በመስቀለኛና በመገናኛ መንገዶች ላይ ሌሎች አሽከርካሪዎች አንድን ተሽከርካሪ ከጎኑ አይተው እንዲጠነቀቁ የሚያስችሉት መብራቶች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የጎን መብራቶች" }, correct: true }
+    - { text: { am: "የሰሌዳ መብራቶች" } }
+    - { text: { am: "የጋቢና መብራቶች" } }
+    - { text: { am: "የኋላ ማርሽ መብራቶች" } }
+  explanation: { am: "በመስቀለኛና በመገናኛ መንገዶች ላይ ሌሎች አሽከርካሪዎች የተሽከርካሪውን የጎን መብራቶች አይተው ይጠነቀቃሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-013
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F11"
+  text: { am: "በምሽት ጉዞ የጎን መብራቶች ሌሎች አሽከርካሪዎችን ምን እንዲገነዘቡ ይረዳሉ?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን ርዝመትና ቁመት" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ፍጥነት" } }
+    - { text: { am: "የተሽከርካሪውን የሰሌዳ ቁጥር" } }
+    - { text: { am: "የተሽከርካሪውን የጭነት ክብደት" } }
+  explanation: { am: "በምሽት ጉዞ የጎን መብራቶች ሌሎች አሽከርካሪዎች የተሽከርካሪውን ርዝመትና ቁመት ተገንዝበው በጥንቃቄ እንዲያሽከረክሩ ይረዳሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-014
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F12"
+  text: { am: "አንድ አሽከርካሪ ረድፍ ሊቀይር ነው። ይህንን ለሌሎች አሽከርካሪዎች ለማሳወቅ የሚጠቀመው መብራት የትኛው ነው?" }
+  options:
+    - { text: { am: "የፍሬቻ መብራት" }, correct: true }
+    - { text: { am: "የማስጠንቀቂያ መብራቶች" } }
+    - { text: { am: "የማቆሚያ መብራት" } }
+    - { text: { am: "የጎን መብራቶች" } }
+  explanation: { am: "አሽከርካሪው ረድፍ ሲቀይር፣ ሲታጠፍ፣ ሲቀድምና በሌሎች ተመሳሳይ ሁኔታዎች የፍሬቻ መብራት አብርቶ ለሌሎች ያሳውቃል። (📖 3.1.3)" }
+
+- code: q-3.1.3-015
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F12"
+  text: { am: "ከሚከተሉት ውስጥ አሽከርካሪው የፍሬቻ መብራት የማያበራበት ሁኔታ የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍጥነት ለመቀነስ የፍሬን ፔዳሉን ሲረግጥ" }, correct: true }
+    - { text: { am: "ከቆመበት ቦታ ተነስቶ ወደ መንገድ ሲገባ" } }
+    - { text: { am: "ከፊቱ በዝግታ የሚሄድን ሌላ ተሽከርካሪ ሲቀድም" } }
+    - { text: { am: "ዞሮ ወደመጣበት አቅጣጫ ሲመለስ" } }
+  explanation: { am: "የፍሬን ፔዳሉ ሲረገጥ የሚበራው የፍሬን መብራት ነው። ፍሬቻ ደግሞ ከቆሙበት ሲነሱ፣ ረድፍ ሲቀይሩ፣ ሲታጠፉ፣ ዞረው ሲመለሱ፣ ሲቀድሙ፣ ሲያስቀድሙና ሲያቆሙ ያገለግላል። (📖 3.1.3)" }
+
+- code: q-3.1.3-016
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.3-F12"
+  text: { am: "የፍሬቻ መብራት የሚያገለግለው ወደ ቀኝ ወይም ወደ ግራ ሲታጠፉ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ፍሬቻ ከቆሙበት ሲነሱ፣ ረድፍ ሲቀይሩ፣ ዞረው ሲመለሱ፣ ሲቀድሙ፣ ሲያስቀድሙና ሲያቆሙም ጭምር ያገለግላል። (📖 3.1.3)" }
+
+- code: q-3.1.3-017
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F13"
+  text: { am: "የማስጠንቀቂያ መብራቶች ሲበሩ ምን ይሆናል?" }
+  options:
+    - { text: { am: "የግራና የቀኝ፣ የፊትና የኋላ ፍሬቻዎች በአንድ ላይ ይበራሉ" }, correct: true }
+    - { text: { am: "የግራ በኩል የፊትና የኋላ ፍሬቻዎች ብቻ ይበራሉ" } }
+    - { text: { am: "የኋላ የፍሬን መብራቶች ብቻ እየጠፉ ይበራሉ" } }
+    - { text: { am: "የግንባር መብራቶች በተከታታይ ከአጭር ወደ ረጅም እየተቀያየሩ ይበራሉ" } }
+  explanation: { am: "የማስጠንቀቂያ መብራቶች ሲበሩ የግራና የቀኝ፣ የፊትና የኋላ የፍሬቻ መብራቶች በሙሉ በአንድ ላይ ይበራሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-018
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F14"
+  text: { am: "አንድ ከባድ ተሽከርካሪ በድንገተኛ ብልሽት ምክንያት በመንገድ ላይ ቆሟል። አሽከርካሪው ለሌሎች ማስጠንቀቂያ ለማስተላለፍ የትኛውን መብራት ማብራት አለበት?" }
+  options:
+    - { text: { am: "የማስጠንቀቂያ መብራቶችን" }, correct: true }
+    - { text: { am: "የኋላ ማርሽ መብራትን" } }
+    - { text: { am: "የጋቢና መብራቶችን" } }
+    - { text: { am: "የግንባር ረጅም መብራትን" } }
+  explanation: { am: "ተሽከርካሪው በድንገተኛ ብልሽት በመንገድ ላይ ሲቆም የማስጠንቀቂያ መብራቶች በርተው ለሌሎች አሽከርካሪዎች ማስጠንቀቂያ ያስተላልፋሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-019
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F14 fact:3.1.3-F12"
+  text: { am: "ከሚከተሉት ውስጥ የማስጠንቀቂያ መብራቶች የማያገለግሉበት ሁኔታ የትኛው ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው ወደ ቀኝ ረድፍ ሲቀይር" }, correct: true }
+    - { text: { am: "ተሽከርካሪው በድንገተኛ ብልሽት በመንገድ ላይ ሲቆም" } }
+    - { text: { am: "በጉዞ ላይ አስቸጋሪ የአየር ጠባይ ሲያጋጥም" } }
+    - { text: { am: "የአደጋ ጊዜ አገልግሎት ሰጪ ተሽከርካሪዎች ስራ ላይ ሲሆኑ" } }
+  explanation: { am: "ረድፍ ሲቀየር የሚበራው የአንድ በኩል ፍሬቻ ብቻ ነው። የማስጠንቀቂያ መብራቶች ለድንገተኛ ብልሽት፣ ለአስቸጋሪ የአየር ጠባይና ስራ ላይ ላሉ የአደጋ ጊዜ አገልግሎት ሰጪ ተሽከርካሪዎች ያገለግላሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-020
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F15"
+  text: { am: "የጋቢና መብራቶች የሚበሩት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ሲገቡና ሲወጡ ወይም በምሽት ውስጡን ለመቆጣጠር" }, correct: true }
+    - { text: { am: "በምሽት ከተሽከርካሪው ፊት ለፊት ያለውን መንገድ ለማብራት" } }
+    - { text: { am: "ተሽከርካሪው በብልሽት መቆሙን ለሌሎች አሽከርካሪዎች ለማሳወቅ" } }
+    - { text: { am: "ተሽከርካሪው ወደኋላ እየሄደ መሆኑን ለእግረኞች ለማሳወቅ" } }
+  explanation: { am: "የጋቢና መብራቶች ወደ ተሽከርካሪው ሲገባና ሲወጣ ወይም በምሽት በተሽከርካሪው ውስጥ ያለውን ነገር ለመቆጣጠር ይበራሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-021
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F16"
+  text: { am: "በተሽከርካሪ ውስጥ ያለው ሬዲዮ (ቴፕ) ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ወቅታዊ ዜና ለመከታተልና በሙዚቃ ዘና ለማለት" }, correct: true }
+    - { text: { am: "ለሌሎች አሽከርካሪዎች በድምጽ ማስጠንቀቂያ ለመስጠት" } }
+    - { text: { am: "የሞተሩን ዙር በድምጽ ለአሽከርካሪው ለማሳወቅ" } }
+    - { text: { am: "በአየር ጋኑ ውስጥ አየር ሲያንስ ለማስጠንቀቅ" } }
+  explanation: { am: "ሬዲዮ (ቴፕ) በጉዞ ላይ ወቅታዊ ዜናዎችን ለመከታተል ወይም ሙዚቃ አዳምጦ አሽከርካሪውንና ተሳፋሪዎችን ዘና ለማድረግ ያገለግላል። ሌሎችን በድምጽ የሚያስጠነቅቀው ጥሩምባ ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-022
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F17"
+  text: { am: "የዝናብ መጥረጊያ ምን ተግባር ያከናውናል?" }
+  options:
+    - { text: { am: "በዝናብ ወቅት የግንባር መስታወቱን ያጸዳል" }, correct: true }
+    - { text: { am: "በኋላ መስታወቱ ላይ ያለውን ጉም ያቀልጣል" } }
+    - { text: { am: "የግንባር መብራቶቹን ከጭቃ ይጠብቃል" } }
+    - { text: { am: "የሞተሩን ክፍል ከዝናብ ውሃና ከጭቃ ይከላከላል" } }
+  explanation: { am: "የዝናብ መጥረጊያ በዝናብ ወቅት የግንባር መስታወቱ በውሃ እንዳይሸፈን አጽድቶ አሽከርካሪው በግልጽ እንዲያይ ያደርጋል። ጉምን የሚያቀልጡት በኋላ መስታወት ላይ ያሉት የኤሌክትሪክ መስመሮች ናቸው። (📖 3.1.3)" }
+
+- code: q-3.1.3-023
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F18"
+  text: { am: "በኋላ መስታወት ላይ ከጥግ እስከ ጥግ የተዘረጉት ቀይ የሚመስሉ የኤሌክትሪክ ገመዶች ምን ያደርጋሉ?" }
+  options:
+    - { text: { am: "ጉምንና በረዶን አቅልጠው መስታወቱን ለእይታ ምቹ ያደርጋሉ" }, correct: true }
+    - { text: { am: "የኋላ ማርሽ ሲገባ የኋላ ማርሽ መብራቱን ያበራሉ" } }
+    - { text: { am: "መስታወቱ በድንገተኛ አደጋ ወይም በድንጋይ እንዳይሰበር ያጠነክራሉ" } }
+    - { text: { am: "የዝናብ መጥረጊያውን ሞተር ኃይል ያቀርባሉ" } }
+  explanation: { am: "በኋላ መስታወት ላይ የተዘረጉት የኤሌክትሪክ ገመዶች ጉምን (ጭጋግን) እና በረዶን እያቀለጡ መስታወቱን ለእይታ ምቹ ያደርጋሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-024
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F19"
+  text: { am: "አሽከርካሪዎች ጥሩምባን የሚጠቀሙበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ሌሎች የመንገድ ተጠቃሚዎችን በድምጽ ለማስጠንቀቅ" }, correct: true }
+    - { text: { am: "በረጅም ጉዞ ላይ ተሳፋሪዎችን በሙዚቃ ዘና ለማድረግ" } }
+    - { text: { am: "ሌሎች አሽከርካሪዎችን ለማዋከብና መንገድ እንዲለቁ ለማስቸኮል" } }
+    - { text: { am: "የሞተሩ ዘይት ግፊት መቀነሱን ለአሽከርካሪው ለማሳወቅ" } }
+  explanation: { am: "ጥሩምባ ሌሎች የመንገድ ተጠቃሚዎችን በድምጽ ለማስጠንቀቅ ያገለግላል፤ ያለ በቂ ምክንያት እያሰሙ ሌሎችን ማወክ ግን የተከለከለ ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-025
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F20"
+  text: { am: "ከሚከተሉት ውስጥ ጥሩምባን በተመለከተ የተከለከለው የትኛው ነው?" }
+  options:
+    - { text: { am: "ያለ በቂ ምክንያት ጥሩምባ እያሰሙ ሌሎችን ማወክ" }, correct: true }
+    - { text: { am: "ሌሎች የመንገድ ተጠቃሚዎችን በድምጽ ለማስጠንቀቅ መጠቀም" } }
+    - { text: { am: "ከከተማ ውጭ መንገዱ በማይታይበት ቦታ ረጅሙን ጥሩምባ መጠቀም" } }
+    - { text: { am: "በከተማ ክልል ውስጥ አጭሩን ጥሩምባ መጠቀም" } }
+  explanation: { am: "ጥሩምባ ማሰማት በተከለከለበት ቦታ ወይም ያለ በቂ ምክንያት እያሰሙ ሌሎችን ማወክ የተከለከለ ነው። ሌሎቹ ሶስቱ የጥሩምባ ትክክለኛ አጠቃቀሞች ናቸው። (📖 3.1.3)" }
+
+- code: q-3.1.3-026
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F21"
+  text: { am: "አጭርና ረጅም ድምጽ የሚያሰሙ ጥሩምባዎች ባሉት ከባድ ተሽከርካሪ ላይ አጭሩ ጥሩምባ የሚያገለግለው የት ነው?" }
+  options:
+    - { text: { am: "በከተማ ክልል ውስጥ" }, correct: true }
+    - { text: { am: "ከከተማ ክልል ውጭ መንገዱ በግልጽ በማይታይበት" } }
+    - { text: { am: "ጥሩምባ ማሰማት በተከለከለበት ቦታ" } }
+    - { text: { am: "በምሽት ጉዞ ላይ ብቻ" } }
+  explanation: { am: "በመካከለኛና በከባድ ተሽከርካሪዎች ላይ አጭሩ ጥሩምባ በከተማ ክልል ውስጥ፣ ረጅሙ ደግሞ ከከተማ ክልል ውጭ መንገዱ በግልጽ በማይታይበት ጊዜ ያገለግላል። (📖 3.1.3)" }
+
+- code: q-3.1.3-027
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F21"
+  text: { am: "አንድ የከባድ ተሽከርካሪ አሽከርካሪ ከከተማ ክልል ውጭ፣ ወደፊት ያለው መንገድ በግልጽ የማይታይበት ቦታ ደርሷል። የትኛውን ጥሩምባ መጠቀም ይገባዋል?" }
+  options:
+    - { text: { am: "ረጅም ድምጽ የሚያሰማውን ጥሩምባ" }, correct: true }
+    - { text: { am: "አጭር ድምጽ የሚያሰማውን ጥሩምባ" } }
+    - { text: { am: "ሁለቱንም ያለማቋረጥ በተከታታይ" } }
+    - { text: { am: "ምንም ዓይነት ጥሩምባ አይጠቀምም" } }
+  explanation: { am: "ረጅሙ ጥሩምባ ከከተማ ክልል ውጭ መንገዱ በግልጽ በማይታይበት ጊዜ ያገለግላል፤ አጭሩ ለከተማ ክልል ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-028
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F22"
+  text: { am: "ዲናሞ ምን ዓይነት ኃይልን ወደ ምን ዓይነት ኃይል ይቀይራል?" }
+  options:
+    - { text: { am: "መካኒካል ኃይልን ወደ ኤሌክትሪክ ኃይል" }, correct: true }
+    - { text: { am: "የኤሌክትሪክ ኃይልን ወደ መካኒካል ኃይል" } }
+    - { text: { am: "የኬሚካል ኃይልን ወደ ኤሌክትሪክ ኃይል" } }
+    - { text: { am: "የሙቀት ኃይልን ወደ መካኒካል ኃይል" } }
+  explanation: { am: "ዲናሞ መካኒካል ኃይልን ወደ ኤሌክትሪክ ኃይል ይቀይራል። የኤሌክትሪክ ኃይልን ወደ መካኒካል የሚቀይረው ደግሞ ስታርተር ሞተሩ (ሞተሪኖ) ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-029
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F22"
+  text: { am: "ዲናሞ የሚሽከረከረው እንዴት ነው?" }
+  options:
+    - { text: { am: "ሞተሩ ከተነሳ በኋላ ከክራንክ ሻፍት በሚመጣ ቺንጋ (ቤልት)" }, correct: true }
+    - { text: { am: "ሞተሩ ከመነሳቱ በፊት ከባትሪው በቁልፉ በኩል በሚመጣ የኤሌክትሪክ ኃይል" } }
+    - { text: { am: "ተሽከርካሪው ሲሄድ ከፕሮፔለር ሻፍቱ በሚመጣ ዙርና ጉልበት" } }
+    - { text: { am: "ቁልፉ \"Start\" ላይ ሲያዝ ከስታርተር ሞተሩ" } }
+  explanation: { am: "ዲናሞ ሞተሩ ከተነሳ በኋላ ከክራንክ ሻፍት በሚመጣ ቺንጋ (ቤልት) እየተሽከረከረ የኤሌክትሪክ ኃይል ያመነጫል። (📖 3.1.3)" }
+
+- code: q-3.1.3-030
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F23"
+  text: { am: "ሞተሩ ከተነሳ በኋላ ባትሪውን የሚሞላውና ኤሌክትሪክ ለሚፈልጉ ክፍሎች ኃይል የሚያቀርበው የትኛው ክፍል ነው?" }
+  options:
+    - { text: { am: "ዲናሞ" }, correct: true }
+    - { text: { am: "ፊውዝ" } }
+    - { text: { am: "ስታርተር ሞተር (ሞተሪኖ)" } }
+    - { text: { am: "የሞተር ማስነሻ ቁልፍ" } }
+  explanation: { am: "ዲናሞ ያመነጨውን የኤሌክትሪክ ኃይል ኤሌክትሪክ ለሚፈልጉ ክፍሎች ያስተላልፋል፤ ባትሪውንም ይሞላል። (📖 3.1.3)" }
+
+- code: q-3.1.3-031
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F24"
+  text: { am: "ሬጉሌተር ምን ተግባር አለው?" }
+  options:
+    - { text: { am: "የዲናሞውን ኃይል ተቆጣጥሮ ባትሪው ከመጠን በላይ እንዳይሞላ ያደርጋል" }, correct: true }
+    - { text: { am: "ከአቅም በላይ ኃይል ሲፈጠር መስመሩን አቋርጦ ክፍሎቹን ይከላከላል" } }
+    - { text: { am: "መካኒካል ኃይልን ወደ ኤሌክትሪክ ኃይል ቀይሮ ባትሪውን ይሞላል" } }
+    - { text: { am: "ከባትሪው የተቀበለውን ኃይል ተጠቅሞ ሞተሩን ያስነሳል" } }
+  explanation: { am: "ሬጉሌተር ዲናሞው የሚያመነጨውን ኃይል በሚፈለገው መጠን ይቆጣጠራል፤ በዚህም ባትሪው ከመጠን በላይ ቻርጅ እንዳይሆን ይከላከላል። (📖 3.1.3)" }
+
+- code: q-3.1.3-032
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F24"
+  text: { am: "ባትሪው ከመጠን በላይ ቻርጅ እንዳይሆን የሚቆጣጠረው የትኛው ክፍል ነው?" }
+  options:
+    - { text: { am: "ሬጉሌተር" }, correct: true }
+    - { text: { am: "ፊውዝ" } }
+    - { text: { am: "ዲናሞ" } }
+    - { text: { am: "ስታርተር ሞተር" } }
+  explanation: { am: "ዲናሞው ባትሪውን ይሞላል፤ ከመጠን በላይ እንዳይሞላ የሚቆጣጠረው ግን ሬጉሌተሩ ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-033
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F25"
+  text: { am: "ከአቅም በላይ የሆነ የኤሌክትሪክ ኃይል ሲፈጠር መስመሩን አቋርጦ የኤሌክትሪክ ክፍሎችን ከጉዳት የሚከላከለው የትኛው ነው?" }
+  options:
+    - { text: { am: "ፊውዝ" }, correct: true }
+    - { text: { am: "ሬጉሌተር" } }
+    - { text: { am: "ዲናሞ" } }
+    - { text: { am: "ባትሪ" } }
+  explanation: { am: "ፊውዝ ከአቅም በላይ የሆነ ኃይል ሲፈጠር መስመሩን በማቋረጥ የኤሌክትሪክ ክፍሎችን ከጉዳት ይከላከላል። (📖 3.1.3)" }
+
+- code: q-3.1.3-034
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F25"
+  text: { am: "በኤሌክትሪክ መስመር ውስጥ ከአቅም በላይ የሆነ ኃይል ሲፈጠር ፊውዝ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "መስመሩን አቋርጦ ክፍሎቹን ከጉዳት ይከላከላል" }, correct: true }
+    - { text: { am: "ትርፉን ኃይል አጠራቅሞ ባትሪውን ይሞላል" } }
+    - { text: { am: "ትርፉን ኃይል ወደ መካኒካል ኃይል ይቀይራል" } }
+    - { text: { am: "ኃይሉን ወደ ሁሉም መብራቶች እኩል ያከፋፍላል" } }
+  explanation: { am: "ፊውዝ ከአቅም በላይ ኃይል ሲፈጠር መስመሩን ያቋርጣል፤ በዚህም የኤሌክትሪክ ክፍሎቹ ከጉዳት ይድናሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-035
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F26"
+  text: { am: "የተሽከርካሪው ዋና የኤሌክትሪክ ምንጭ የሆነውና ሞተሩን ለማስነሳት የሚያገለግለው ክፍል የትኛው ነው?" }
+  options:
+    - { text: { am: "ባትሪ" }, correct: true }
+    - { text: { am: "ሬጉሌተር" } }
+    - { text: { am: "ፊውዝ" } }
+    - { text: { am: "የፍሬቻ መብራት አመልካች" } }
+  explanation: { am: "ባትሪ የተሽከርካሪው ዋና የኤሌክትሪክ ምንጭ ሲሆን የሚያመነጨው ኃይል ሞተሩን ለማስነሳት ያገለግላል። (📖 3.1.3)" }
+
+- code: q-3.1.3-036
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F28"
+  text: { am: "ሞተሩን በማስነሳቱ ምክንያት የቀነሰው የባትሪ ኃይል ተመልሶ የሚሞላው በምን አማካኝነት ነው?" }
+  options:
+    - { text: { am: "በዲናሞ" }, correct: true }
+    - { text: { am: "በስታርተር ሞተር" } }
+    - { text: { am: "በፊውዝ" } }
+    - { text: { am: "በሞተር ማስነሻ ቁልፍ" } }
+  explanation: { am: "ሞተሩን ሲያስነሳ የቀነሰው የባትሪ ኃይል ሞተሩ ከተነሳ በኋላ በዲናሞ አማካኝነት ተመልሶ ይሞላል። (📖 3.1.3)" }
+
+- code: q-3.1.3-037
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F29"
+  text: { am: "በተሽከርካሪዎች ላይ የሚገኙት ሁለቱ የባትሪ ዓይነቶች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "እሽግና ክፍት" }, correct: true }
+    - { text: { am: "ማንዋልና አውቶማቲክ" } }
+    - { text: { am: "አጭርና ረጅም" } }
+    - { text: { am: "ነጂና ተነጂ" } }
+  explanation: { am: "በተሽከርካሪዎች ላይ እሽግና ክፍት የሚባሉ ሁለት ዓይነት ባትሪዎች ይገኛሉ። (📖 3.1.3)" }
+
+- code: q-3.1.3-038
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F30"
+  text: { am: "በዳሽ ቦርድ ላይ ያሉት ጠቋሚ መሳሪያዎች ዋና ጥቅም ምንድን ነው?" }
+  options:
+    - { text: { am: "የሞተሩን ሁኔታ፣ ፍጥነቱንና የኤሌክትሪክ መሳሪያዎችን ሁኔታ አሳውቀው አሽከርካሪው እርምጃ እንዲወስድ ማስቻል" }, correct: true }
+    - { text: { am: "ከአቅም በላይ ኃይል ሲፈጠር የኤሌክትሪክ መስመሩን በራሳቸው አቋርጠው ተሽከርካሪውን ከጉዳት መጠበቅ" } }
+    - { text: { am: "የተሽከርካሪውን እንቅስቃሴ ለሌሎች አሽከርካሪዎች በመብራትና በድምጽ አሳውቀው በጥንቃቄ እንዲያሽከረክሩ ማድረግ" } }
+    - { text: { am: "ሞተሩ ከተነሳ በኋላ ኤሌክትሪክ ለሚፈልጉ ክፍሎች ኃይል አቅርበው ባትሪውን መሙላት" } }
+  explanation: { am: "የዳሽ ቦርድ ጠቋሚዎች የሞተሩን ሁኔታ፣ የተሽከርካሪውን ፍጥነትና የኤሌክትሪክ መሳሪያዎቹ በአግባቡ መስራታቸውን ያሳውቃሉ፤ አሽከርካሪውም የማስተካከያ እርምጃ ወስዶ ጉዳትን ይከላከላል። (📖 3.1.3)" }
+
+- code: q-3.1.3-039
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F31"
+  text: { am: "ተሽከርካሪው ከተሰራበት ጊዜ ጀምሮ የተጓዘውን ጠቅላላ ኪሎ ሜትር የሚመዘግበው መሳሪያ የትኛው ነው?" }
+  options:
+    - { text: { am: "ኦዶ ሜትር" }, correct: true }
+    - { text: { am: "ትሪፕ ሜትር" } }
+    - { text: { am: "ስፒዶ ሜትር" } }
+    - { text: { am: "ታኮ ሜትር" } }
+  explanation: { am: "ኦዶ ሜትር ተሽከርካሪው ከተሰራበት ጊዜ ጀምሮ የተጓዘውን ጠቅላላ ኪሎ ሜትር ይመዘግባል፤ ትሪፕ ሜትር ግን የአንድ ጉዞን ብቻ ይመዘግባል። (📖 3.1.3)" }
+
+- code: q-3.1.3-040
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F31"
+  text: { am: "ኦዶ ሜትር ወደ ቁጥር ቀይሮ የሚመዘግበው መልእክት ከየትኛው ክፍል ይመጣለታል?" }
+  options:
+    - { text: { am: "ከካምቢዮ" }, correct: true }
+    - { text: { am: "ከዲናሞ" } }
+    - { text: { am: "ከባትሪ" } }
+    - { text: { am: "ከነዳጅ ጋኑ" } }
+  explanation: { am: "ኦዶ ሜትር ከካምቢዮ የሚመጣለትን መልእክት ወደ ቁጥር በመቀየር የተጓዘውን ኪሎ ሜትር ይመዘግባል። (📖 3.1.3)" }
+
+- code: q-3.1.3-041
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F32"
+  text: { am: "ተሽከርካሪው በአንድ ጉዞ ብቻ የተጓዘውን ኪሎ ሜትር የሚመዘግበው መሳሪያ የትኛው ነው?" }
+  options:
+    - { text: { am: "ትሪፕ ሜትር" }, correct: true }
+    - { text: { am: "ኦዶ ሜትር" } }
+    - { text: { am: "ስፒዶ ሜትር" } }
+    - { text: { am: "ታኮ ሜትር" } }
+  explanation: { am: "ትሪፕ ሜትር በአንድ ጉዞ ብቻ የተጓዘውን ኪሎ ሜትር ይመዘግባል፤ ቆጣሪውን ወደ ዜሮ መመለስም ይቻላል። (📖 3.1.3)" }
+
+- code: q-3.1.3-042
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F32 fact:3.1.3-F31"
+  text: { am: "አንድ አሽከርካሪ ዛሬ የሚያደርገውን ጉዞ ርቀት ብቻ ለማወቅ ይፈልጋል። ጉዞውን ከመጀመሩ በፊት ምን ማድረግ ይኖርበታል?" }
+  options:
+    - { text: { am: "የትሪፕ ሜትሩን ቆጣሪ ወደ ዜሮ መመለስ" }, correct: true }
+    - { text: { am: "የኦዶ ሜትሩን ቆጣሪ ወደ ዜሮ መመለስ" } }
+    - { text: { am: "የታኮ ሜትሩን ንባብ መመዝገብ" } }
+    - { text: { am: "የስፒዶ ሜትሩን ንባብ መመዝገብ" } }
+  explanation: { am: "የአንድ ጉዞን ርቀት የሚመዘግበው ትሪፕ ሜትር ሲሆን ጉዞው ከመጀመሩ በፊት ወደ ዜሮ ሊመለስ ይችላል። ኦዶ ሜትር ተሽከርካሪው ከተሰራ ጀምሮ ያለውን ጠቅላላ ርቀት ይይዛል። (📖 3.1.3)" }
+
+- code: q-3.1.3-043
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F33"
+  text: { am: "ሞተሩ በደቂቃ ስንት ዙር እየዞረ እንደሆነ የሚያሳየው መሳሪያ የትኛው ነው?" }
+  options:
+    - { text: { am: "ታኮ ሜትር" }, correct: true }
+    - { text: { am: "ስፒዶ ሜትር" } }
+    - { text: { am: "ኦዶ ሜትር" } }
+    - { text: { am: "ትሪፕ ሜትር" } }
+  explanation: { am: "ታኮ ሜትር የሞተሩን ዙር በደቂቃ ያሳያል፤ ስፒዶ ሜትር ደግሞ የተሽከርካሪውን ፍጥነት በሰዓት በኪሎ ሜትር ያሳያል። (📖 3.1.3)" }
+
+- code: q-3.1.3-044
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F34"
+  text: { am: "ስፒዶ ሜትር ምን ያሳያል?" }
+  options:
+    - { text: { am: "ተሽከርካሪው በሰዓት ስንት ኪሎ ሜትር እየተጓዘ እንደሆነ" }, correct: true }
+    - { text: { am: "ሞተሩ በደቂቃ ስንት ዙር እየዞረ እንደሆነ" } }
+    - { text: { am: "ተሽከርካሪው ከተሰራ ጀምሮ የተጓዘውን ጠቅላላ ኪሎ ሜትር" } }
+    - { text: { am: "በነዳጅ ጋኑ ውስጥ የቀረውን የነዳጅ መጠን" } }
+  explanation: { am: "ስፒዶ ሜትር ተሽከርካሪው በሰዓት ስንት ኪሎ ሜትር እየተጓዘ እንደሆነ ያሳያል። (📖 3.1.3)" }
+
+- code: q-3.1.3-045
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.3-F33 fact:3.1.3-F34"
+  text: { am: "ታኮ ሜትር ተሽከርካሪው በሰዓት ስንት ኪሎ ሜትር እየተጓዘ እንደሆነ ያሳያል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ታኮ ሜትር የሞተሩን ዙር በደቂቃ ያሳያል፤ የተሽከርካሪውን ፍጥነት በሰዓት በኪሎ ሜትር የሚያሳየው ስፒዶ ሜትር ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-046
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F35"
+  text: { am: "በነዳጅ ማጠራቀሚያ ጋኑ ውስጥ ያለውን የነዳጅ መጠን የሚያሳየው የትኛው ነው?" }
+  options:
+    - { text: { am: "የነዳጅ መጠን አመልካች" }, correct: true }
+    - { text: { am: "የዘይት ግፊት አመልካች" } }
+    - { text: { am: "የሙቀት መጠን አመልካች" } }
+    - { text: { am: "የንፋስ መጠን ማሳያ" } }
+  explanation: { am: "የነዳጅ መጠን አመልካች በነዳጅ ማጠራቀሚያ ጋኑ ውስጥ ያለውን የነዳጅ መጠን ያሳያል። (📖 3.1.3)" }
+
+- code: q-3.1.3-047
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F36"
+  text: { am: "የሞተሩን የሙቀት ሁኔታ የሚያሳየው የትኛው ጠቋሚ ነው?" }
+  options:
+    - { text: { am: "የሙቀት መጠን አመልካች" }, correct: true }
+    - { text: { am: "የማሞቂያ መሳሪያ አመልካች" } }
+    - { text: { am: "የዘይት ግፊት አመልካች" } }
+    - { text: { am: "ታኮ ሜትር" } }
+  explanation: { am: "የሞተሩን የሙቀት ሁኔታ የሚያሳየው የሙቀት መጠን አመልካች ነው። የማሞቂያ መሳሪያ አመልካች ግን የናፍጣ ሞተር ሲነሳ የማሞቂያ መሳሪያው በበቂ ሁኔታ ማሞቁን ያሳያል። (📖 3.1.3)" }
+
+- code: q-3.1.3-048
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F37"
+  text: { am: "የዘይት ግፊት አመልካች ለአሽከርካሪው ምን ያሳያል?" }
+  options:
+    - { text: { am: "ሞተሩ ሲሰራ በቂ የዘይት ስርጭትና ዝውውር መኖሩን" }, correct: true }
+    - { text: { am: "በአየር ማጠራቀሚያ ጋኑ ውስጥ በቂ አየር መኖሩን" } }
+    - { text: { am: "በነዳጅ ማጠራቀሚያ ጋኑ ውስጥ ያለውን የነዳጅ መጠን" } }
+    - { text: { am: "ሞተሩ በደቂቃ ስንት ዙር እየዞረ እንደሆነ" } }
+  explanation: { am: "የዘይት ግፊት አመልካች ሞተሩ ተነስቶ መስራት ሲጀምር በቂ የዘይት ስርጭትና ዝውውር መኖሩን ያመለክታል። (📖 3.1.3)" }
+
+- code: q-3.1.3-049
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F37 fact:3.1.3-F39"
+  text: { am: "የዘይት ግፊት አመልካች መልእክቱን የሚያሳየው በምን በምን ነው?" }
+  options:
+    - { text: { am: "በቀስት፣ በቁጥርና በመብራት" }, correct: true }
+    - { text: { am: "በቀስት፣ በመብራትና በድምጽ" } }
+    - { text: { am: "በድምጽ ብቻ" } }
+    - { text: { am: "በቁጥርና በድምጽ ብቻ" } }
+  explanation: { am: "የዘይት ግፊት አመልካች በቀስት፣ በቁጥርና በመብራት ያመለክታል። በቀስት፣ በመብራትና በድምጽ የሚያሳውቀው የንፋስ (የአየር) መጠን ማሳያ ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-050
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F38"
+  text: { am: "የእጅ ፍሬን አመልካች ምን ያሳያል?" }
+  options:
+    - { text: { am: "የእጅ ፍሬኑ መያዙን ወይም መለቀቁን" }, correct: true }
+    - { text: { am: "የፍሬን ፔዳሉ መረገጡን ለኋለኛው አሽከርካሪ" } }
+    - { text: { am: "በአየር ጋኑ ውስጥ በቂ አየር መኖሩን" } }
+    - { text: { am: "ጋቢናው በትክክል መቆለፉን" } }
+  explanation: { am: "የእጅ ፍሬን አመልካች የእጅ ፍሬኑ መያዙን ወይም መለቀቁን ለአሽከርካሪው ያሳያል። (📖 3.1.3)" }
+
+- code: q-3.1.3-051
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F39"
+  text: { am: "የንፋስ (የአየር) መጠን ማሳያ ለአሽከርካሪው ምን ያሳውቃል?" }
+  options:
+    - { text: { am: "በአየር ማጠራቀሚያ ጋኑ ውስጥ በቂ አየር መኖሩን" }, correct: true }
+    - { text: { am: "በጎማዎቹ ውስጥ ያለው ንፋስ በሚመከረው መጠን መሆኑን" } }
+    - { text: { am: "በሞተሩ ውስጥ በቂ ዘይት እየተዘዋወረ መሆኑን" } }
+    - { text: { am: "የሞተሩ ሙቀት ከሚገባው መጠን በላይ መሆኑን" } }
+  explanation: { am: "የንፋስ (የአየር) መጠን ማሳያ በአየር ማጠራቀሚያ ጋኑ ውስጥ በቂ አየር መኖሩን በቀስት፣ በመብራትና በድምጽ ያሳውቃል። (📖 3.1.3)" }
+
+- code: q-3.1.3-052
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.3-F39"
+  text: { am: "የንፋስ (የአየር) መጠን ማሳያ በአየር ጋኑ ውስጥ ስላለው የአየር መጠን በቀስትና በመብራት ብቻ ሳይሆን በድምጽም ያሳውቃል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የንፋስ መጠን ማሳያው በቂ አየር መኖሩን በቀስት፣ በመብራትና በድምጽ ያሳውቃል። (📖 3.1.3)" }
+
+- code: q-3.1.3-053
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F40"
+  text: { am: "በዳሽ ቦርድ ላይ ያለው የፍሬቻ መብራት አመልካች ለአሽከርካሪው ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ፍሬቻው ወደተፈለገው አቅጣጫ መብራቱን ያሳያል፤ ሳያስፈልግ ሲበራም ያስታውሳል" }, correct: true }
+    - { text: { am: "ከኋላ የሚመጣው ተሽከርካሪ ሊቀድም መሆኑን ያሳያል፤ ሲቀርብም ያስጠነቅቃል" } }
+    - { text: { am: "የፍሬቻ አምፖሎቹ የሚቀየሩበትን ጊዜ በኪሎ ሜትር ያሳያል፤ ሲደርስም ያስታውሳል" } }
+    - { text: { am: "ተሽከርካሪው በብልሽት መቆሙን ያሳያል፤ ለሌሎችም ያስተላልፋል" } }
+  explanation: { am: "የፍሬቻ መብራት አመልካች የበራው ፍሬቻ ወደተፈለገው አቅጣጫ መሆኑን ያሳያል፤ በማያስፈልግበት ጊዜም ወዲያውኑ እንዲጠፋ ያስታውሳል። (📖 3.1.3)" }
+
+- code: q-3.1.3-054
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F41"
+  text: { am: "የናፍጣ ሞተር ሲነሳ የማቀጣጠያ ክፍሎቹ በበቂ ሁኔታ መሞቃቸውን ለአሽከርካሪው የሚያሳየው አመልካች የትኛው ነው?" }
+  options:
+    - { text: { am: "የማሞቂያ መሳሪያ አመልካች" }, correct: true }
+    - { text: { am: "የሙቀት መጠን አመልካች" } }
+    - { text: { am: "የዘይት ግፊት አመልካች" } }
+    - { text: { am: "ታኮ ሜትር" } }
+  explanation: { am: "የማሞቂያ መሳሪያ አመልካች የናፍጣ ሞተር ሲነሳ የማሞቂያ መሳሪያው የማቀጣጠያ ክፍሎቹን በበቂ ሁኔታ ማሞቁን ያሳያል። የሙቀት መጠን አመልካች ደግሞ የሞተሩን ሙቀት ያሳያል። (📖 3.1.3)" }
+
+- code: q-3.1.3-055
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.3-F41 fact:3.1.3-F36"
+  text: { am: "የማሞቂያ መሳሪያ አመልካች የሞተሩ ሙቀት ከመጠን በላይ መሆኑን ያስጠነቅቃል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የማሞቂያ መሳሪያ አመልካች የናፍጣ ሞተር ሲነሳ የማሞቂያ መሳሪያው በበቂ ሁኔታ ማሞቁን ያሳያል፤ የሞተሩን ሙቀት የሚያሳየው የሙቀት መጠን አመልካች ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-056
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F42"
+  text: { am: "አሽከርካሪው የደህንነት ቀበቶ አለማሰሩን የሚያስጠነቅቀው አመልካች የትኛው ነው?" }
+  options:
+    - { text: { am: "የደህንነት ቀበቶ አመልካች" }, correct: true }
+    - { text: { am: "የጋቢና ሎክ ማስጠንቀቂያ" } }
+    - { text: { am: "የእጅ ፍሬን አመልካች" } }
+    - { text: { am: "የአክስል ሎክ አመልካች" } }
+  explanation: { am: "የደህንነት ቀበቶ አመልካች አሽከርካሪው የደህንነት ቀበቶ አለማሰሩን ያስጠነቅቃል። (📖 3.1.3)" }
+
+- code: q-3.1.3-057
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F43"
+  text: { am: "የአክስል ሎክ አመልካች የሚበራው መቼ ነው?" }
+  options:
+    - { text: { am: "በሚያንሸራትት መንገድ ላይ አክስል ሎክ ሲገባ" }, correct: true }
+    - { text: { am: "ጋቢናው በትክክል ተመልሶ ሳይዘጋ ሲቀር" } }
+    - { text: { am: "የእጅ ፍሬኑ ሲያዝ" } }
+    - { text: { am: "አሽከርካሪው የደህንነት ቀበቶ ሳያስር ሲቀር" } }
+  explanation: { am: "የአክስል ሎክ አመልካች በሚያንሸራትት መንገድ ላይ አክስል ሎክ ሲገባ ይበራል፤ በዚህም አክስል ሎኩ መግባቱ ይረጋገጣል። (📖 3.1.3)" }
+
+- code: q-3.1.3-058
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F44"
+  text: { am: "በከባድ ተሽከርካሪዎች ላይ ጋቢናው በትክክል ተመልሶ ካልተዘጋ የሚያስጠነቅቀው መብራት የትኛው ነው?" }
+  options:
+    - { text: { am: "የጋቢና ሎክ ማስጠንቀቂያ" }, correct: true }
+    - { text: { am: "የጋቢና መብራት" } }
+    - { text: { am: "የአክስል ሎክ አመልካች" } }
+    - { text: { am: "የደህንነት ቀበቶ አመልካች" } }
+  explanation: { am: "የጋቢና ሎክ ማስጠንቀቂያ በከባድ ተሽከርካሪዎች ላይ ጋቢናው በትክክል ተመልሶ ካልተዘጋ የሚያስጠነቅቅ መብራት ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-059
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F45"
+  text: { am: "የጋቢና ሎክ ከስታርተር ሞተሩ ጋር በተገናኘበት ከባድ ተሽከርካሪ ላይ ጋቢናው በአግባቡ ሳይቆለፍ አሽከርካሪው ሞተሩን ለማስነሳት ቢሞክር ምን ይሆናል?" }
+  options:
+    - { text: { am: "ሞተሩ አይነሳም" }, correct: true }
+    - { text: { am: "ሞተሩ ተነስቶ የማስጠንቀቂያ መብራቶቹ ይበራሉ" } }
+    - { text: { am: "ሞተሩ ተነስቶ ከ30 ሰከንድ በኋላ ይጠፋል" } }
+    - { text: { am: "ጋቢናው በራሱ ተመልሶ ይቆለፋል" } }
+  explanation: { am: "በአንዳንድ ተሽከርካሪዎች ላይ የጋቢና ሎኩ ከስታርተር ሞተሩ ጋር ስለሚገናኝ ጋቢናው በአግባቡ ካልተቆለፈ ሞተሩ አይነሳም። (📖 3.1.3)" }
+
+- code: q-3.1.3-060
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F47 fact:3.1.3-F48"
+  text: { am: "አንድ አሽከርካሪ ከዳሽ ቦርድ ጠቋሚዎቹ አንዱ መበላሸቱን አስተዋለ። ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን ሳያሽከረክር በወቅቱ ለባለሙያ ማሳየት" }, correct: true }
+    - { text: { am: "ሞተሩ እስከሰራ ድረስ ማሽከርከሩን እንደተለመደው መቀጠል" } }
+    - { text: { am: "እስከሚቀጥለው ዓመታዊ የቴክኒክ ምርመራ ድረስ መጠበቅ" } }
+    - { text: { am: "የተበላሸውን ጠቋሚ ፊውዝ አውጥቶ መጓዝ" } }
+  explanation: { am: "ጠቋሚ መሳሪያዎች ሲበላሹ በወቅቱ ለባለሙያ ማሳየት ያስፈልጋል፤ ተበላሽተው እያሉም ተሽከርካሪውን ማሽከርከር አይገባም። (📖 3.1.3)" }
+
+- code: q-3.1.3-061
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F46 fact:3.1.3-F47 fact:3.1.3-F48"
+  text: { am: "ለዳሽ ቦርድ ጠቋሚ መሳሪያዎች ከሚደረጉ ጥንቃቄዎች ውስጥ ትክክል ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጠቋሚዎቹ ተበላሽተው እያሉ በራስ ግምት ጉዞውን መቀጠል" }, correct: true }
+    - { text: { am: "ጠቋሚዎቹ በትክክል እየሰሩ መሆናቸውን በየጊዜው መከታተል" } }
+    - { text: { am: "ጠቋሚዎቹ ሲበላሹ በወቅቱ ለባለሙያ ማሳየት" } }
+    - { text: { am: "ጠቋሚዎቹ የሚያሳዩትን ተገንዝቦ የማስተካከያ እርምጃ መውሰድ" } }
+  explanation: { am: "ጠቋሚ መሳሪያዎቹ ተበላሽተው እያሉ ተሽከርካሪውን ማሽከርከር አይገባም። በየጊዜው መከታተል፣ ሲበላሹ ለባለሙያ ማሳየትና እንደሚያሳዩት እርምጃ መውሰድ ትክክለኛ ጥንቃቄዎች ናቸው። (📖 3.1.3)" }
+
+- code: q-3.1.3-062
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F49"
+  text: { am: "የሞተር ማስነሻ ክፍሎች የሚባሉት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ባትሪ፣ ማስነሻ ቁልፍና ስታርተር ሞተር (ሞተሪኖ)" }, correct: true }
+    - { text: { am: "ዲናሞ፣ ሬጉሌተር፣ ፊውዝና ከክራንክ ሻፍት የሚመጣው ቺንጋ" } }
+    - { text: { am: "ፍሪሲዮን፣ ካምቢዮ፣ ፕሮፔለር ሻፍትና ዲፈረንሻል" } }
+    - { text: { am: "ታኮ ሜትር፣ ስፒዶ ሜትር፣ ኦዶ ሜትርና ትሪፕ ሜትር" } }
+  explanation: { am: "የሞተር ማስነሻ ክፍሎች ባትሪ፣ የሞተር ማስነሻ ቁልፍና ስታርተር ሞተር (ሞተሪኖ) ናቸው። ዲናሞ፣ ሬጉሌተርና ፊውዝ የባትሪ መሙያ ክፍሎች ናቸው። (📖 3.1.3)" }
+
+- code: q-3.1.3-063
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F50"
+  text: { am: "ስታርተር ሞተር (ሞተሪኖ) ሞተሩን የሚያስነሳው እንዴት ነው?" }
+  options:
+    - { text: { am: "ከባትሪው በቁልፉ በኩል የተቀበለውን የኤሌክትሪክ ኃይል ወደ መካኒካል ኃይል ቀይሮ" }, correct: true }
+    - { text: { am: "ከክራንክ ሻፍቱ በቺንጋ የተቀበለውን መካኒካል ኃይል ወደ ኤሌክትሪክ ኃይል ቀይሮ" } }
+    - { text: { am: "ከዲናሞው በሬጉሌተሩ በኩል የተቀበለውን ኃይል በባትሪው ውስጥ አጠራቅሞ" } }
+    - { text: { am: "ከነዳጅ ጋኑ የተቀበለውን ነዳጅ በራሱ አቀጣጥሎ" } }
+  explanation: { am: "ሞተሪኖው ከባትሪው በቁልፉ በኩል የተቀበለውን የኤሌክትሪክ ኃይል ወደ መካኒካል ኃይል በመቀየር ሞተሩን ያስነሳል። መካኒካል ኃይልን ወደ ኤሌክትሪክ የሚቀይረው ዲናሞ ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-064
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F52 fact:3.1.3-F51"
+  text: { am: "አንድ አሽከርካሪ ሞተሩን ለማስነሳት ሞክሮ ሞተሩ አልተነሳም። ቀጥሎ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "10 ሰከንድ ያህል ቆይቶ እንደገና መሞከር" }, correct: true }
+    - { text: { am: "ሳያቋርጥ ደጋግሞ መሞከር" } }
+    - { text: { am: "ቁልፉን \"Start\" ላይ ከ30 ሰከንድ በላይ መያዝ" } }
+    - { text: { am: "በሌላ ተመሳሳይ ቁልፍ መሞከር" } }
+  explanation: { am: "ሞተሩ አልነሳ ብሎ ካስቸገረ 10 ሰከንድ ያህል ቆይቶ እንደገና መሞከር ይገባል። ደጋግሞ መሞከር፣ ቁልፉን ከ30 ሰከንድ በላይ መያዝና በሌላ ቁልፍ መሞከር የተከለከሉ ናቸው። (📖 3.1.3)" }
+
+- code: q-3.1.3-065
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F52"
+  text: { am: "ሞተሩ አልነሳ ብሎ ሲያስቸግር እንደገና ከመሞከር በፊት ምን ያህል ጊዜ መቆየት ይገባል?" }
+  options:
+    - { text: { am: "10 ሰከንድ ያህል" }, correct: true }
+    - { text: { am: "1 ሰከንድ ያህል" } }
+    - { text: { am: "3 ሰከንድ ያህል" } }
+    - { text: { am: "ምንም ሳይቆዩ ወዲያውኑ" } }
+  explanation: { am: "ሞተሩ አልነሳ ካለ 10 ሰከንድ ያህል ቆይቶ እንደገና መሞከር ይገባል፤ ያለ እረፍት ደጋግሞ መሞከር አይገባም። (📖 3.1.3)" }
+
+- code: q-3.1.3-066
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F53"
+  text: { am: "ሞተሩን ለማስነሳት ቁልፉን \"Start\" በሚለው ቦታ ላይ ከስንት ሰከንድ በላይ ይዞ ማቆየት አይገባም?" }
+  options:
+    - { text: { am: "ከ30 ሰከንድ" }, correct: true }
+    - { text: { am: "ከ10 ሰከንድ" } }
+    - { text: { am: "ከ60 ሰከንድ" } }
+    - { text: { am: "ከ90 ሰከንድ" } }
+  explanation: { am: "ቁልፉን \"Start\" ላይ ከ30 ሰከንድ በላይ ይዞ ማቆየት አይገባም። 10 ሰከንድ ደግሞ ሞተሩ ካልተነሳ እንደገና ከመሞከር በፊት የሚጠበቀው ጊዜ ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-067
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.3-F53"
+  text: { am: "ሞተሩ እስኪነሳ ድረስ ቁልፉን \"Start\" ላይ እስከ አንድ ደቂቃ ይዞ ማቆየት ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቁልፉን \"Start\" ላይ ከ30 ሰከንድ በላይ ይዞ ማቆየት አይገባም። (📖 3.1.3)" }
+
+- code: q-3.1.3-068
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F54 fact:3.1.3-F52 fact:3.1.3-F53 fact:3.1.3-F55"
+  text: { am: "ለሞተር ማስነሻ ክፍሎች ከሚደረጉ ጥንቃቄዎች ውስጥ ትክክል ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ቁልፉ ሲጠፋ በሌላ ተመሳሳይ ቁልፍ ሞተሩን ማስነሳት" }, correct: true }
+    - { text: { am: "ሞተሩ ካልተነሳ 10 ሰከንድ ያህል ቆይቶ እንደገና መሞከር" } }
+    - { text: { am: "ቁልፉን \"Start\" ላይ ከ30 ሰከንድ በላይ አለማቆየት" } }
+    - { text: { am: "ሞተሩ ከተነሳ በኋላ ቁልፉን ይዞ አለመቆየት" } }
+  explanation: { am: "በሌላ ተመሳሳይ ቁልፍ ሞተሩን ለማስነሳት መሞከር አይገባም። ሌሎቹ ሶስቱ ለሞተር ማስነሻ ክፍሎች የሚደረጉ ትክክለኛ ጥንቃቄዎች ናቸው። (📖 3.1.3)" }
+
+- code: q-3.1.3-069
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F55"
+  text: { am: "ሞተሩ ከተነሳ በኋላ አሽከርካሪው ቁልፉን በተመለከተ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ቁልፉን ይዞ አለመቆየት" }, correct: true }
+    - { text: { am: "ቁልፉን ለ30 ሰከንድ ይዞ መቆየት" } }
+    - { text: { am: "ሞተሩ እስኪሞቅ ቁልፉን ይዞ መቆየት" } }
+    - { text: { am: "ቁልፉን እንደገና ወደ \"Start\" መመለስ" } }
+  explanation: { am: "ሞተሩ ከተነሳ በኋላ ቁልፉን ይዞ መቆየት አይገባም። (📖 3.1.3)" }
+
+- code: q-3.1.3-070
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F56 fact:3.1.3-F51"
+  text: { am: "ለሞተር ማስነሻ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ሞተሩን ለማስነሳት ቁልፉን ከፍቶ ለረጅም ጊዜ አለማቆየት" }, correct: true }
+    - { text: { am: "ሞተሩ እስኪነሳ ድረስ ቁልፉን ያለማቋረጥ ደጋግሞ ማዞር" } }
+    - { text: { am: "ሞተሩ ከተነሳ በኋላም ቁልፉን ይዞ መቆየት" } }
+    - { text: { am: "ቁልፉን \"Start\" ላይ ከ30 ሰከንድ በላይ ማቆየት" } }
+  explanation: { am: "ሞተሩን ለማስነሳት ቁልፉን ከፍቶ ለረጅም ጊዜ ማቆየት አይገባም። ደጋግሞ መሞከር፣ ከተነሳ በኋላ ቁልፉን መያዝና ከ30 ሰከንድ በላይ \"Start\" ላይ ማቆየትም የተከለከሉ ናቸው። (📖 3.1.3)" }
+
+- code: q-3.1.3-071
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.3-F57"
+  text: { am: "ባትሪውን ከአቧራ ለመጠበቅ አየር እንዳያገኝ አድርጎ ሙሉ በሙሉ መሸፈን ይገባል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ባትሪውን አየር እንዳያገኝ አድርጎ ሙሉ በሙሉ መሸፈን አይገባም። (📖 3.1.3)" }
+
+- code: q-3.1.3-072
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F58"
+  text: { am: "የባትሪውን ውሃ መጠን በተመለከተ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "እየተከታተሉ ሲጎድል መሙላት" }, correct: true }
+    - { text: { am: "ሲጎድል ባትሪውን በአዲስ መቀየር" } }
+    - { text: { am: "ሙሉ በሙሉ እስኪያልቅ መጠበቅ" } }
+    - { text: { am: "ሲጎድል በሞተር ዘይት መሙላት" } }
+  explanation: { am: "የባትሪውን ውሃ መጠን እየተከታተሉ ሲጎድል መሙላት ለኤሌክትሪክ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.3)" }
+
+- code: q-3.1.3-073
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F59"
+  text: { am: "አንድ አሽከርካሪ በተሽከርካሪው ላይ የተላጠ የኤሌክትሪክ ገመድ አየ። ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "ንክኪ እንዳይፈጥር ኤሌክትሪክ በማያስተላልፍ ነገር መጠቅለል" }, correct: true }
+    - { text: { am: "ገመዱ እንዳይላቀቅ በቀጭን የብረት ሽቦ ጠምጥሞ አጥብቆ ማሰር" } }
+    - { text: { am: "ገመዱን በውሃ አጽድቶ ለጊዜው እንዳለ ትቶ ማሽከርከሩን መቀጠል" } }
+    - { text: { am: "በገመዱ ላይ ተጨማሪ ፊውዝ መግጠም" } }
+  explanation: { am: "የተላጡ ገመዶች ንክኪ እንዳይፈጥሩ ኤሌክትሪክ በማያስተላልፍ ነገር መጠቅለል አለባቸው፤ የላሉ የኤሌክትሪክ ክፍሎችም መጥበቅ አለባቸው። (📖 3.1.3)" }
+
+- code: q-3.1.3-074
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F60"
+  text: { am: "በተሽከርካሪው ላይ የተቃጠለ ፊውዝ ሲያጋጥም ምን ማድረግ ይገባል?" }
+  options:
+    - { text: { am: "በተገቢው ፊውዝ መቀየር" }, correct: true }
+    - { text: { am: "በብረት ሽቦ መተካት" } }
+    - { text: { am: "አቅሙ በጣም በበለጠ ፊውዝ መቀየር" } }
+    - { text: { am: "ፊውዙን አውጥቶ ያለ ፊውዝ መሄድ" } }
+  explanation: { am: "የተቃጠለ ፊውዝ በተገቢው ፊውዝ መቀየር አለበት፤ አለበለዚያ ፊውዙ ከአቅም በላይ ኃይል ሲፈጠር መስመሩን አቋርጦ ክፍሎቹን መከላከል አይችልም። (📖 3.1.3)" }
+
+- code: q-3.1.3-075
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F61"
+  text: { am: "ተሽከርካሪው በሚታጠብበት ጊዜ ለኤሌክትሪክ ክፍሎቹ ምን ጥንቃቄ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ውሃ እንዳይገባባቸው መከላከል" }, correct: true }
+    - { text: { am: "በብዙ ውሃ በደንብ ማጠብ" } }
+    - { text: { am: "ሞተሩ እየሰራ በውሃ ማቀዝቀዝ" } }
+    - { text: { am: "ባትሪውን አውጥቶ በውሃ ማጠብ" } }
+  explanation: { am: "ተሽከርካሪው ሲታጠብ በኤሌክትሪክ ክፍሎቹ ላይ ውሃ እንዳይገባ መከላከል ያስፈልጋል። (📖 3.1.3)" }
+
+- code: q-3.1.3-076
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F62"
+  text: { am: "ለባትሪ ማሰሪያ ጫፎች (ተርሚናሎች) ምን ዓይነት እንክብካቤ ያስፈልጋቸዋል?" }
+  options:
+    - { text: { am: "በየጊዜው እየተከታተሉ ማጽዳት" }, correct: true }
+    - { text: { am: "ዝገት እንዳይይዛቸው ፈጽሞ ሳይነኩ መተው" } }
+    - { text: { am: "ሲቆሽሹ ባትሪውን በአዲስ መቀየር" } }
+    - { text: { am: "በዘይት ቀለም ቀብቶ መሸፈን" } }
+  explanation: { am: "የባትሪ ማሰሪያ ጫፎችን (ተርሚናሎችን) በየጊዜው እየተከታተሉ ማጽዳት ያስፈልጋል። (📖 3.1.3)" }
+
+- code: q-3.1.3-077
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.3-F59 fact:3.1.3-F58 fact:3.1.3-F61 fact:3.1.3-F62"
+  text: { am: "ለኤሌክትሪክ ክፍሎች ከሚደረጉ ጥንቃቄዎች ውስጥ ትክክል ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የላሉ የኤሌክትሪክ ክፍሎችን ሳያጠብቁ መተው" }, correct: true }
+    - { text: { am: "የባትሪው ውሃ ሲጎድል መሙላት" } }
+    - { text: { am: "ሲታጠብ በኤሌክትሪክ ክፍሎቹ ላይ ውሃ እንዳይገባ መከላከል" } }
+    - { text: { am: "የባትሪ ተርሚናሎችን በየጊዜው ማጽዳት" } }
+  explanation: { am: "የላሉ የኤሌክትሪክ ክፍሎች መጥበቅ አለባቸው። የባትሪውን ውሃ መሙላት፣ ከውሃ መከላከልና ተርሚናሎችን ማጽዳት ትክክለኛ ጥንቃቄዎች ናቸው። (📖 3.1.3)" }

@@ -1,0 +1,64 @@
+# Questions whose primary book section is 3.2 (vehicle movement control devices).
+# Written in our own words against the checklist facts/3.2.md. Upserted by code.
+
+- code: q-3.2-001
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2-F01"
+  text: { am: "የተሽከርካሪ እንቅስቃሴ መቆጣጠሪያ መሳሪያዎች ዋና አገልግሎት ምንድን ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ሲንቀሳቀስ አቅጣጫውን መምራት፣ ፍጥነቱን መቀነስና ማቆም" }, correct: true }
+    - { text: { am: "ሞተሩን ማቀዝቀዝ፣ የዘይቱን ግፊት መጠበቅና ባትሪውን መሙላት" } }
+    - { text: { am: "ለአሽከርካሪውና ለተሳፋሪዎች በጉዞ ወቅት ምቾት መስጠት ብቻ" } }
+    - { text: { am: "ለሞተሩ ተገቢውን የነዳጅና የአየር ድብልቅ ማቅረብ" } }
+  explanation: { am: "መቆጣጠሪያ መሳሪያዎቹ ተሽከርካሪው በሚንቀሳቀስበት ጊዜ አቅጣጫውን የሚመሩ፣ ፍጥነቱን የሚቀንሱና የሚያቆሙ ናቸው። (📖 3.2)" }
+
+- code: q-3.2-002
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2-F02"
+  text: { am: "ከሚከተሉት ውስጥ የተሽከርካሪ እንቅስቃሴ መቆጣጠሪያ መሳሪያ የሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ፍሪሲዮን" }, correct: true }
+    - { text: { am: "ራዲያተር" } }
+    - { text: { am: "የጭንቅላት መደገፊያ" } }
+    - { text: { am: "የአየር ሁኔታ መቆጣጠሪያ" } }
+  explanation: { am: "የእንቅስቃሴ መቆጣጠሪያ መሳሪያዎች መሪ፣ ፍሬን፣ ፍሪሲዮን፣ ማርሽ እና የነዳጅ መስጫ ፔዳል ናቸው። ራዲያተር የማቀዝቀዣ ክፍል ሲሆን የጭንቅላት መደገፊያና የአየር ሁኔታ መቆጣጠሪያ ደግሞ ምቾትና ደህንነት የሚሰጡ ክፍሎች ናቸው። (📖 3.2)" }
+
+- code: q-3.2-003
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2-F02"
+  text: { am: "ከሚከተሉት ውስጥ ከተሽከርካሪ እንቅስቃሴ መቆጣጠሪያ መሳሪያዎች ውስጥ የማይመደበው የቱ ነው?" }
+  options:
+    - { text: { am: "የደህንነት ቀበቶ" }, correct: true }
+    - { text: { am: "የነዳጅ መስጫ ፔዳል" } }
+    - { text: { am: "ማርሽ" } }
+    - { text: { am: "መሪ" } }
+  explanation: { am: "መሪ፣ ፍሬን፣ ፍሪሲዮን፣ ማርሽ እና የነዳጅ መስጫ ፔዳል የእንቅስቃሴ መቆጣጠሪያ መሳሪያዎች ናቸው። የደህንነት ቀበቶ ግን በግጭት ጊዜ አሽከርካሪውን የሚጠብቅ የደህንነት ክፍል ነው። (📖 3.2)" }
+
+- code: q-3.2-004
+  type: TRUE_FALSE
+  topic: technology.brakes
+  sections: ["3.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.2-F01 fact:3.2-F02"
+  text: { am: "የነዳጅ መስጫ ፔዳል የተሽከርካሪውን እንቅስቃሴ ከሚቆጣጠሩት መሳሪያዎች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የነዳጅ መስጫ ፔዳል ከመሪ፣ ከፍሬን፣ ከፍሪሲዮንና ከማርሽ ጋር የተሽከርካሪውን እንቅስቃሴ ከሚቆጣጠሩት መሳሪያዎች ውስጥ ይመደባል። (📖 3.2)" }

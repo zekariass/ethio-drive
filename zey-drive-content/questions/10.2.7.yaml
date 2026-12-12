@@ -1,0 +1,488 @@
+# Questions whose primary book section is 10.2.7 (keeping speed and distance).
+# Written in our own words against facts/10.2.7.md. Upserted by code.
+
+- code: q-10.2.7-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F01"
+  text: { am: "አሽከርካሪዎች ፍጥነታቸውንና ከሌሎች ተሽከርካሪዎች ያላቸውን ርቀት በምን መሰረት መጠበቅ አለባቸው?" }
+  options:
+    - { text: { am: "እንደ ተሽከርካሪው ባህሪና እንደ መንገዱ ሁኔታ" }, correct: true }
+    - { text: { am: "እንደ ጉዞው መድረሻ ርቀትና እንደ ቀጠሮው ሰዓት ብቻ" } }
+    - { text: { am: "ከኋላ እንደሚከተላቸው ተሽከርካሪ ፍጥነትና ርቀት" } }
+    - { text: { am: "እንደ ቀኑ ሰዓትና እንደ ሳምንቱ ቀን ብቻ" } }
+  explanation: { am: "ፍጥነትና ርቀት የሚጠበቀው እንደ ተሽከርካሪው ባህሪና እንደ መንገዱ ሁኔታ ነው። (📖 10.2.7)" }
+
+- code: q-10.2.7-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F02"
+  text: { am: "የተቀመጠውን የፍጥነት ወሰን ማክበር የሚያስፈልገው የት ነው?" }
+  options:
+    - { text: { am: "በከተማም ሆነ ከከተማ ውጭ" }, correct: true }
+    - { text: { am: "በከተማ ውስጥ ብቻ" } }
+    - { text: { am: "ከከተማ ውጭ ብቻ" } }
+    - { text: { am: "የትራፊክ ፖሊስ ባለበት ቦታ ብቻ" } }
+  explanation: { am: "በከተማም ሆነ ከከተማ ውጭ ለማሽከርከር የተቀመጠውን የፍጥነት ወሰን ማክበር ያስፈልጋል። (📖 10.2.7)" }
+
+- code: q-10.2.7-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F03"
+  text: { am: "እግረኛ በሚበዛበት መንገድ ላይ እንዴት ማሽከርከር ያስፈልጋል?" }
+  options:
+    - { text: { am: "ትኩረት ሰጥቶ በዝቅተኛ ፍጥነት" }, correct: true }
+    - { text: { am: "ጥሩንባ እያሰሙ በተለመደው ፍጥነት" } }
+    - { text: { am: "የመንገዱን መሀል ይዞ በፍጥነት" } }
+    - { text: { am: "ከፍተኛ መብራት አብርቶ በፍጥነት" } }
+  explanation: { am: "እግረኛ በሚበዛበት መንገድ ላይ ትኩረት ሰጥቶ በዝቅተኛ ፍጥነት መጓዝ ያስፈልጋል። (📖 10.2.7)" }
+
+- code: q-10.2.7-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F04"
+  text: { am: "በአደገኛ ቁልቁለትና በጠመዝማዛ መንገዶች ላይ እንዴት ማሽከርከር ይመከራል?" }
+  options:
+    - { text: { am: "በዝቅተኛ ፍጥነት" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነት" } }
+    - { text: { am: "ለመንገዱ በተፈቀደው ከፍተኛ ወሰን" } }
+    - { text: { am: "ከፊት ካለው ተሽከርካሪ በበለጠ ፍጥነት" } }
+  explanation: { am: "በአደገኛ ቁልቁለትና በጠመዝማዛ መንገዶች ላይ በዝቅተኛ ፍጥነት ማሽከርከር ያስፈልጋል። (📖 10.2.7)" }
+
+- code: q-10.2.7-005
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.7-F05"
+  text: { am: "ዝናባማ ወይም ጉም የሸፈነው የአየር ሁኔታ ሲኖር በዝቅተኛ ፍጥነት ማሽከርከር ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ዝናብና ጉም የማየት ርቀትን ስለሚቀንሱ በዝቅተኛ ፍጥነት ማሽከርከር ያስፈልጋል። (📖 10.2.7)" }
+
+- code: q-10.2.7-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F06"
+  text: { am: "ርቀትን ጠብቆ ሲያሽከረክሩ ከተሽከርካሪው ሁኔታ ውስጥ ግምት ውስጥ መግባት ያለባቸው የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የፍሬን ብቃቱና ፍጥነቱ" }, correct: true }
+    - { text: { am: "ቀለሙና ቁመቱ" } }
+    - { text: { am: "የተመረተበት ዓመትና ሀገሩ" } }
+    - { text: { am: "የመቀመጫዎቹ ብዛትና ዓይነት" } }
+  explanation: { am: "ርቀት የሚጠበቀው የተሽከርካሪውን የፍሬን ብቃትና ፍጥነቱን ግምት ውስጥ በማስገባት ነው። (📖 10.2.7)" }
+
+- code: q-10.2.7-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F07"
+  text: { am: "አደገኛ ጭነት የጫነን ተሽከርካሪ በተመለከተ የሚመከረው የትኛው ነው?" }
+  options:
+    - { text: { am: "ተጠግቶ አለማሽከርከር" }, correct: true }
+    - { text: { am: "ተጠግቶ መከተል" } }
+    - { text: { am: "ጎን ለጎን አብሮ መጓዝ" } }
+    - { text: { am: "ከፊቱ ገብቶ መጓዝ" } }
+  explanation: { am: "አደገኛ ጭነት የጫኑ ተሽከርካሪዎችን ተጠግቶ ማሽከርከር አይገባም። (📖 10.2.7)" }
+
+- code: q-10.2.7-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F08"
+  text: { am: "በጣም ተጠግቶ ማሽከርከር ምን ያስከትላል?" }
+  options:
+    - { text: { am: "ለአደጋ መከሰት ምክንያት ይሆናል፤ ግጭቶችንም ያበዛል" }, correct: true }
+    - { text: { am: "የነዳጅ ፍጆታን ብቻ ይጨምራል፤ አደጋ አያመጣም" } }
+    - { text: { am: "የትራፊክ ፍሰትን ያፋጥናል፤ በመንገዱ ላይ ግጭትንም ይቀንሳል" } }
+    - { text: { am: "ችግር የሚያመጣው ለከባድ የጭነት ተሽከርካሪዎች ብቻ ነው" } }
+  explanation: { am: "በጣም ተጠግቶ ማሽከርከር ለአደጋ መከሰት አንዱ ምክንያት ሲሆን ግጭቶችንም ያበዛል። (📖 10.2.7)" }
+
+- code: q-10.2.7-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F09 fact:10.2.7-F10 fact:10.2.7-F11"
+  text: { am: "ርቀትን ጠብቆ ለማሽከርከር አሽከርካሪዎች ከሚያስተውሏቸው ነገሮች ውስጥ የማይካተተው የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሳፋሪዎቹ የመድረሻ ቦታ" }, correct: true }
+    - { text: { am: "የራሳቸው ፍጥነት" } }
+    - { text: { am: "የመንገዱ አጠቃላይ ሁኔታ" } }
+    - { text: { am: "የትራፊኩ ብዛት" } }
+  explanation: { am: "አሽከርካሪዎች የራሳቸውን ፍጥነት፣ የመንገዱን አጠቃላይ ሁኔታና የትራፊኩን ብዛት ማስተዋል አለባቸው፤ የተሳፋሪዎች መድረሻ ርቀትን ከመጠበቅ ጋር አይገናኝም። (📖 10.2.7)" }
+
+- code: q-10.2.7-010
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.7-F11"
+  text: { am: "ርቀትን ለመጠበቅ አሽከርካሪዎች የትራፊኩን (የሚንቀሳቀሰውን) ብዛት ማስተዋል አያስፈልጋቸውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የትራፊኩ ብዛት አሽከርካሪዎች ሊያስተውሏቸው ከሚገቡ ነገሮች አንዱ ነው። (📖 10.2.7)" }
+
+- code: q-10.2.7-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F12"
+  text: { am: "አየሩ ምን ያህል ርቀት ማሳየት እንደሚያስችል ሲታሰብ እንደ ምሳሌ የሚጠቀሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጉም፣ ኃይለኛ ዝናብና አቧራ" }, correct: true }
+    - { text: { am: "የመንገዱ ስፋትና ኩርባ" } }
+    - { text: { am: "የጎማዎቹ የአየር ግፊት" } }
+    - { text: { am: "የሞተሩ የሙቀት መጠን" } }
+  explanation: { am: "ጉም፣ ኃይለኛ ዝናብ፣ አቧራ፣ ጨለማና ጭጋግ አየሩ ምን ያህል ርቀት ማሳየት እንደሚያስችል የሚወስኑ ናቸው። (📖 10.2.7)" }
+
+- code: q-10.2.7-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F13 fact:10.2.7-F15"
+  text: { am: "ርቀትን ለመጠበቅ አሽከርካሪው ስለራሱና ስለተሽከርካሪው ማስተዋል ያለበት የትኛውን ነው?" }
+  options:
+    - { text: { am: "የጤንነቱን ሁኔታና የተሽከርካሪውን የቴክኒክ ሁኔታ" }, correct: true }
+    - { text: { am: "የመንጃ ፈቃዱን ዓይነትና የተሽከርካሪውን ቀለምና ሞዴል" } }
+    - { text: { am: "የተሳፋሪዎቹን ብዛት፣ ጾታና የመቀመጫቸውን ቦታ" } }
+    - { text: { am: "የሚሰማውን ሙዚቃና የሬዲዮውን ጣቢያ" } }
+  explanation: { am: "አሽከርካሪው የተሽከርካሪውን የቴክኒክ ሁኔታና የራሱን የጤንነት ሁኔታ ማስተዋል አለበት። (📖 10.2.7)" }
+
+- code: q-10.2.7-013
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F14"
+  text: { am: "አሽከርካሪው የራሱን ንቃትና ቅልጥፍና ማስተዋል አለበት ሲባል የትኛውን ችሎታውን ማስተዋል ማለት ነው?" }
+  options:
+    - { text: { am: "አደጋን ፈጥኖ የመከላከል ችሎታውን" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነት የማሽከርከር ችሎታውን" } }
+    - { text: { am: "ሳያርፍ ብዙ ርቀት የመጓዝ ችሎታውን" } }
+    - { text: { am: "ሌሎችን በፍጥነት የመቅደም ችሎታውን" } }
+  explanation: { am: "ንቃትና ቅልጥፍና ማለት አሽከርካሪው አደጋን ፈጥኖ የመከላከል ችሎታው ነው። (📖 10.2.7)" }
+
+- code: q-10.2.7-014
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F16"
+  text: { am: "አንድ አሽከርካሪ በሚያሽከረክርበት ጊዜ ሁሉ በቂ ርቀት ሊኖረው የሚገባው ከየትኛው ተሽከርካሪ ጋር ነው?" }
+  options:
+    - { text: { am: "ከፊቱ ከሚጓዘው ተሽከርካሪ" }, correct: true }
+    - { text: { am: "ከኋላው ከሚከተለው ተሽከርካሪ" } }
+    - { text: { am: "በተቃራኒ አቅጣጫ ከሚመጣው ተሽከርካሪ" } }
+    - { text: { am: "በመንገዱ ዳር ከቆመው ተሽከርካሪ" } }
+  explanation: { am: "አሽከርካሪው ሁልጊዜ ከፊቱ ከሚጓዘው ተሽከርካሪ ጋር በቂ ርቀት ሊኖረው ይገባል። (📖 10.2.7)" }
+
+- code: q-10.2.7-015
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F16"
+  text: { am: "ከፊት ከሚጓዘው ተሽከርካሪ በቂ ርቀት መጠበቅ የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የፊተኛው በድንገት አቅጣጫ ሊቀይር ወይም ሊቆም ስለሚችል" }, correct: true }
+    - { text: { am: "ከኋላ የሚመጡ ተሽከርካሪዎች በመሀል ገብተው በቀላሉ እንዲቀድሙ ቦታ ለመተው" } }
+    - { text: { am: "በምሽት የፊተኛው ተሽከርካሪ የኋላ መብራት ዓይንን እንዳያጥበረብር" } }
+    - { text: { am: "በመንገዱ ላይ ያለውን የፍጥነት ወሰን ለማስጠበቅ" } }
+  explanation: { am: "ከፊት የሚጓዘው አሽከርካሪ በድንገት ወይም በአጋጣሚ አቅጣጫውን ሊቀይር ወይም ሊቆም ስለሚችል በቂ ርቀት ያስፈልጋል። (📖 10.2.7)" }
+
+- code: q-10.2.7-016
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F17"
+  text: { am: "ከፊት ያለው ተሽከርካሪ በድንገት ቢቆም ግጭትን ለማስወገድ ተከታዩ አሽከርካሪ ምን ማድረግ ግድ ይሆንበታል?" }
+  options:
+    - { text: { am: "ፈጥኖ አስቦና ወስኖ ፍጥነቱን መቀነስ" }, correct: true }
+    - { text: { am: "ጥሩንባ አሰምቶ በዚያው ፍጥነት መቀጠል" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ በቀኝ በኩል ማለፍ" } }
+    - { text: { am: "የአደጋ ጊዜ መብራቱን ብቻ ማብራት" } }
+  explanation: { am: "ከፊት ያለው በድንገት ሲቆም ግጭትን ለማስወገድ ፈጥኖ አስቦና ወስኖ ፍጥነትን መቀነስ የግድ ይሆናል፤ ለዚህም በቂ ርቀት ያስፈልጋል። (📖 10.2.7)" }
+
+- code: q-10.2.7-017
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.7-F17"
+  text: { am: "በቂ ርቀት ያልጠበቀ አሽከርካሪ በዚህ ቸልተኝነቱ ምክንያት ያልተጠበቀ ድንገተኛ አደጋ ሊደርስበት ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በቂ ርቀት አለመጠበቅ ቸልተኝነት ነው፤ ከፊት ያለው በድንገት ሲቆም ለማምለጥ ጊዜ ስለማይኖር ድንገተኛ አደጋ ያስከትላል። (📖 10.2.7)" }
+
+- code: q-10.2.7-018
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F18"
+  text: { am: "ለእያንዳንዱ 10 ኪ.ሜ በሰዓት ፍጥነት ከሚከተሉት መኪና ቢያንስ ምን ያህል ርቀው ማሽከርከር ያስፈልጋል?" }
+  options:
+    - { text: { am: "6 ሜትር ወይም የአንድ አውቶሞቢል ርዝመት" }, correct: true }
+    - { text: { am: "3 ሜትር ወይም የግማሽ አውቶሞቢል ርዝመት" } }
+    - { text: { am: "12 ሜትር ወይም የሁለት አውቶሞቢል ርዝመት" } }
+    - { text: { am: "18 ሜትር ወይም የሶስት አውቶሞቢል ርዝመት" } }
+  explanation: { am: "ለእያንዳንዱ 10 ኪ.ሜ በሰዓት ፍጥነት ቢያንስ 6 ሜትር ወይም የአንድ አውቶሞቢል ርዝመት ያህል ወደ ኋላ ርቆ ማሽከርከር ያስፈልጋል። (📖 10.2.7)" }
+
+- code: q-10.2.7-019
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F18"
+  text: { am: "አንድ አሽከርካሪ በሰዓት 40 ኪ.ሜ እየነዳ ነው። ከሚከተለው መኪና ቢያንስ ምን ያህል ርቆ መጓዝ አለበት?" }
+  options:
+    - { text: { am: "24 ሜትር" }, correct: true }
+    - { text: { am: "6 ሜትር" } }
+    - { text: { am: "12 ሜትር" } }
+    - { text: { am: "40 ሜትር" } }
+  explanation: { am: "ለእያንዳንዱ 10 ኪ.ሜ በሰዓት ቢያንስ 6 ሜትር ይጠበቃል፤ ለ40 ኪ.ሜ በሰዓት 4 × 6 = 24 ሜትር ይሆናል። (📖 10.2.7)" }
+
+- code: q-10.2.7-020
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F18"
+  text: { am: "በሰዓት 60 ኪ.ሜ የሚጓዝ አሽከርካሪ ቢያንስ ስንት የአውቶሞቢል ርዝመት ያህል ወደ ኋላ ርቆ መከተል አለበት?" }
+  options:
+    - { text: { am: "6 የአውቶሞቢል ርዝመት" }, correct: true }
+    - { text: { am: "1 የአውቶሞቢል ርዝመት" } }
+    - { text: { am: "3 የአውቶሞቢል ርዝመት" } }
+    - { text: { am: "10 የአውቶሞቢል ርዝመት" } }
+  explanation: { am: "ለእያንዳንዱ 10 ኪ.ሜ በሰዓት የአንድ አውቶሞቢል ርዝመት ይጠበቃል፤ ለ60 ኪ.ሜ በሰዓት ቢያንስ 6 የአውቶሞቢል ርዝመት (36 ሜትር) ይሆናል። (📖 10.2.7)" }
+
+- code: q-10.2.7-021
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 3
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.7-F18"
+  text: { am: "በሰዓት 50 ኪ.ሜ ሲጓዙ ከሚከተሉት መኪና ቢያንስ 30 ሜትር ርቀት መጠበቅ ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ለእያንዳንዱ 10 ኪ.ሜ በሰዓት 6 ሜትር ስለሚያስፈልግ ለ50 ኪ.ሜ በሰዓት 5 × 6 = 30 ሜትር ይሆናል። (📖 10.2.7)" }
+
+- code: q-10.2.7-022
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F05 fact:10.2.7-F18"
+  text: { am: "ጉም በሸፈነው መንገድ ላይ አንድ አሽከርካሪ በሰዓት 30 ኪ.ሜ እየተጓዘ ነው። ከሚከተሉት ውስጥ ትክክለኛው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "በዝቅተኛ ፍጥነት እየሄዱ ቢያንስ 18 ሜትር ርቀት መጠበቅ" }, correct: true }
+    - { text: { am: "ጉሙ እይታን ስለሚያሳጥር የፊተኛውን የኋላ መብራት ተጠግቶ መከተል" } }
+    - { text: { am: "ቢያንስ 6 ሜትር ብቻ ጠብቆ ፍጥነትን ወደ 60 ኪ.ሜ መጨመር" } }
+    - { text: { am: "ፍጥነትን ጨምሮ ከጉሙ አካባቢ በተቻለ መጠን ቶሎ ለመውጣት መሞከር" } }
+  explanation: { am: "በጉም ጊዜ በዝቅተኛ ፍጥነት ማሽከርከር ያስፈልጋል፤ ለ30 ኪ.ሜ በሰዓት ደግሞ ቢያንስ 3 × 6 = 18 ሜትር ርቀት ይጠበቃል። (📖 10.2.7)" }
+
+- code: q-10.2.7-023
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F19"
+  text: { am: "ትራፊክ በበዛበት መንገድ ላይ በምንም ዓይነት ሁኔታ መደረግ የሌለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "እየተሹለከለኩ መቅደም" }, correct: true }
+    - { text: { am: "የቀኝ መስመርን ጠብቆ በጥንቃቄ መጓዝ" } }
+    - { text: { am: "ፍጥነትን ከሌሎች አሽከርካሪዎች ጋር አዋህዶ መጓዝ" } }
+    - { text: { am: "የአካባቢውን ትራፊክ በስፖኪዮ መከታተል" } }
+  explanation: { am: "ትራፊክ በበዛበት መንገድ ላይ አቅጣጫን እየቀያየሩና እየተሹለከለኩ መቅደም ሌሎችን ግራ አጋብቶ ለአደጋ ምክንያት ስለሚሆን አይፈቀድም። (📖 10.2.7)" }
+
+- code: q-10.2.7-024
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F20"
+  text: { am: "ለትራፊክ ደህንነት ጸር ስለሆነ መቆጠብ ከሚገባቸው ድርጊቶች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ከጎን ከተቀመጠ ሰው ጋር የደራ ወሬ ማውራት" }, correct: true }
+    - { text: { am: "የቀኝ መስመርን ጠብቆ በጥንቃቄ መጓዝ" } }
+    - { text: { am: "ተገቢውን ርቀት ጠብቆ ከፊት ያለውን ተሽከርካሪ መከተል" } }
+    - { text: { am: "ከኋላ ያለውን ትራፊክ በየጊዜው በስፖኪዮ መከታተል" } }
+  explanation: { am: "ከጎን ከተቀመጠ ሰው ጋር የደራ ወሬ ማውራት ትኩረትን ስለሚሰርቅ ለትራፊክ ደህንነት ጸር ነው። (📖 10.2.7)" }
+
+- code: q-10.2.7-025
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.7-F20"
+  text: { am: "በማሽከርከር ወቅት መኩራራት ለትራፊክ ደህንነት ጸር ከሆኑ ድርጊቶች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። መኩራራት ከደራ ወሬ፣ ያለ ምክንያት መስመር ከማዘበራረቅና ከመሽቀዳደም ጋር መቆጠብ ያለበት ድርጊት ነው። (📖 10.2.7)" }
+
+- code: q-10.2.7-026
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F21"
+  text: { am: "በሌሎች መስመር ላይ ፍጥነትን ቀንሶ መጓዝ እንዴት ይታያል?" }
+  options:
+    - { text: { am: "ለትራፊክ ደህንነት ጸር የሆነ ድርጊት" }, correct: true }
+    - { text: { am: "ለሌሎች ቅድሚያ የመስጠት ትክክለኛ ምልክት" } }
+    - { text: { am: "ርቀትን ለመጠበቅ የሚመከር ጥሩ ዘዴ" } }
+    - { text: { am: "ትራፊክ ሲበዛ የሚመከር አነዳድ" } }
+  explanation: { am: "በሌሎች መስመር ላይ ፍጥነትን ቀንሶ መጓዝ ሌሎችን ስለሚያስተጓጉል ለትራፊክ ደህንነት ጸር ነው። (📖 10.2.7)" }
+
+- code: q-10.2.7-027
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F21"
+  text: { am: "ከሚከተሉት ውስጥ ለትራፊክ ደህንነት ጸር ስለሆነ መወገድ ያለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "ያለ ምክንያት መስመርን ማዘበራረቅና መሽቀዳደም" }, correct: true }
+    - { text: { am: "ፍጥነትን ከሌሎች አሽከርካሪዎች ጋር ማዋሀድ" } }
+    - { text: { am: "የትራፊኩን ሁኔታ በ180 ዲግሪ ስፋት መከታተል" } }
+    - { text: { am: "ለእያንዳንዱ 10 ኪ.ሜ በሰዓት 6 ሜትር መራቅ" } }
+  explanation: { am: "ያለ ምክንያት መስመርን ማዘበራረቅና አላግባብ መሽቀዳደም ለትራፊክ ደህንነት ጸር ናቸው። (📖 10.2.7)" }
+
+- code: q-10.2.7-028
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F22"
+  text: { am: "አሽከርካሪዎች ሁልጊዜ ፍጥነታቸውን እንዴት መያዝ አለባቸው?" }
+  options:
+    - { text: { am: "ከሌሎች አሽከርካሪዎች ፍጥነት ጋር አዋህደው" }, correct: true }
+    - { text: { am: "ከሌሎቹ አሽከርካሪዎች ሁሉ በልጠው ፈጥነው" } }
+    - { text: { am: "ከሌሎቹ አሽከርካሪዎች ሁሉ በጣም ዘግይተው" } }
+    - { text: { am: "ከኋላ ያለው እንዳይደርስባቸው ፍጥነት ጨምረው" } }
+  explanation: { am: "አሽከርካሪዎች ሁልጊዜ ፍጥነታቸውን በመንገዱ ላይ ከሚጓዙት ሌሎች አሽከርካሪዎች ጋር አዋህደው መጓዝ አለባቸው። (📖 10.2.7)" }
+
+- code: q-10.2.7-029
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F23"
+  text: { am: "አሽከርካሪዎች ፍጥነታቸውን ከሌሎች ጋር አዋህደው ሲጓዙ የትኛውን መስመር ጠብቀው መሄድ አለባቸው?" }
+  options:
+    - { text: { am: "የቀኝ መስመርን" }, correct: true }
+    - { text: { am: "የግራ መስመርን" } }
+    - { text: { am: "የመንገዱን መሀል" } }
+    - { text: { am: "ትራፊኩ ያነሰበትን ማንኛውንም መስመር" } }
+  explanation: { am: "አሽከርካሪዎች የቀኝ መስመርን ጠብቀው ማሽከርከር አለባቸው። (📖 10.2.7)" }
+
+- code: q-10.2.7-030
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F24"
+  text: { am: "አሽከርካሪዎች የአካባቢውን ትራፊክ ቢያንስ በስንት ዲግሪ ስፋት እያዩ ማሽከርከር አለባቸው?" }
+  options:
+    - { text: { am: "በ180 ዲግሪና ከዚያ በላይ" }, correct: true }
+    - { text: { am: "በ30 ዲግሪና ከዚያ በታች" } }
+    - { text: { am: "በ45 ዲግሪና ከዚያ በታች" } }
+    - { text: { am: "በ90 ዲግሪና ከዚያ በታች" } }
+  explanation: { am: "አሽከርካሪዎች የአካባቢውን ትራፊክ በ180 ዲግሪና ከዚያ በላይ ስፋት በጥንቃቄ እያዩ ማሽከርከር አለባቸው። (📖 10.2.7)" }
+
+- code: q-10.2.7-031
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.7-F25"
+  text: { am: "የመኪናዎች ርዝመት አንዱ ከሌላው ስለሚለያይ አሽከርካሪው ወደ ኋላ የሚርቀውን ርቀት ሲወስን ምንን ግምት ውስጥ ማስገባት አለበት?" }
+  options:
+    - { text: { am: "የራሱንና ከፊቱ የሚጓዘውን ተሽከርካሪ ፍጥነት" }, correct: true }
+    - { text: { am: "ከኋላው የሚከተለውን ተሽከርካሪ ፍጥነት ብቻ" } }
+    - { text: { am: "በተቃራኒ አቅጣጫ የሚመጡትን ተሽከርካሪዎች ብዛት" } }
+    - { text: { am: "የሚጓዝበትን የቀኑን ሰዓት ብቻ" } }
+  explanation: { am: "የመኪናዎች ርዝመት ስለሚለያይ አሽከርካሪው የራሱንና ከፊቱ የሚጓዘውን ተሽከርካሪ ፍጥነት ግምት ውስጥ አስገብቶ ወደ ኋላ መራቅ አለበት። (📖 10.2.7)" }

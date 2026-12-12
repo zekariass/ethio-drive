@@ -1,0 +1,222 @@
+# Questions whose primary book section is 4.2.2 (safety equipment).
+# Written in our own words against facts/4.2.2.md. Upserted by code.
+
+- code: q-4.2.2-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F01"
+  text: { am: "የጥንቃቄ መሳሪያዎች ለምን ያገለግላሉ?" }
+  options:
+    - { text: { am: "አደጋ ሲያጋጥም ጉዳትን ለመከላከልና እርዳታ ለማግኘት" }, correct: true }
+    - { text: { am: "በአውራ ጎዳና ላይ የተሽከርካሪውን የመጓዝ ፍጥነት ለመጨመር" } }
+    - { text: { am: "የተሽከርካሪውን ውጫዊ ውበትና ቀለም ከጭረት ጉዳት ለመጠበቅ" } }
+    - { text: { am: "በረጅም ጉዞ ላይ የነዳጅ ፍጆታን ለመቀነስ" } }
+  explanation: { am: "የጥንቃቄ መሳሪያዎች ድንገተኛ አደጋ ሲያጋጥም ወይም ተሽከርካሪው በአስቸጋሪ ሁኔታ ላይ ሲሆን ጉዳትን ለመከላከልና እርዳታ ለማግኘት ያገለግላሉ። (📖 4.2.2)" }
+
+- code: q-4.2.2-002
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F01 fact:4.2.2-F05"
+  text: { am: "ከሚከተሉት ውስጥ ከጥንቃቄ መሳሪያዎች ተርታ የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ታኮ" }, correct: true }
+    - { text: { am: "የደህንነት ጫማ" } }
+    - { text: { am: "ጭንብል" } }
+    - { text: { am: "ሄልሜት" } }
+  explanation: { am: "ታኮ ከጥንቃቄ መሳሪያዎች አንዱ ነው፤ የደህንነት ጫማ፣ ጭንብልና ሄልሜት ግን የግል የደህንነት መጠበቂያ መሳሪያዎች ናቸው። (📖 4.2.2)" }
+
+- code: q-4.2.2-003
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F02"
+  text: { am: "የመጀመሪያ ደረጃ የህክምና እርዳታ ሳጥን ምን መሆን አለበት?" }
+  options:
+    - { text: { am: "አስፈላጊ ነገሮች በሙሉ የተሟሉበት" }, correct: true }
+    - { text: { am: "ባዶ ሆኖ አደጋ ሲደርስ ብቻ በመድሃኒት የሚሞላ" } }
+    - { text: { am: "በተሽከርካሪው ሳይሆን በአሽከርካሪው ቤት የሚቀመጥ" } }
+    - { text: { am: "ለዓመታዊ ምርመራ ጊዜ ብቻ የሚያዝ" } }
+  explanation: { am: "የመጀመሪያ ደረጃ የህክምና እርዳታ ሳጥን አደጋ ሲደርስ እርዳታ ለመስጠት የሚያስፈልጉ ነገሮች በሙሉ የተሟሉበት መሆን አለበት። (📖 4.2.2)" }
+
+- code: q-4.2.2-004
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F03 fact:4.2.2-F04"
+  text: { am: "የእሳት ማጥፊያ መሳሪያ በምን ሁኔታ መያዝ አለበት?" }
+  options:
+    - { text: { am: "ሁልጊዜ በቦታው ሆኖ ወዲያውኑ ሊሰራ በሚችል ሁኔታ" }, correct: true }
+    - { text: { am: "ረጅም ጉዞ ሲኖር ብቻ ተገዝቶ የሚያዝ" } }
+    - { text: { am: "ተቆልፎ በዕቃ መጫኛው ስር ከጭነቱ በታች ተደብቆ" } }
+    - { text: { am: "እሳት ሲነሳ ከአቅራቢያ ማደያ ተፈልጎ የሚመጣ" } }
+  explanation: { am: "የእሳት ማጥፊያ ሁልጊዜ በቦታው መገኘትና እሳት ሲነሳ ወዲያውኑ በቀላሉ ጥቅም ላይ ሊውል በሚችል ሁኔታ ላይ መሆን አለበት። (📖 4.2.2)" }
+
+- code: q-4.2.2-005
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.2-F04"
+  text: { am: "የእሳት ማጥፊያ መሳሪያ በተሽከርካሪው ውስጥ መኖሩ ብቻ በቂ ስለሆነ ወዲያውኑ ጥቅም ላይ ሊውል የሚችል መሆኑን ማረጋገጥ አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የእሳት ማጥፊያ በቦታው መኖሩ ብቻ ሳይሆን እሳት ሲነሳ ወዲያውኑ በቀላሉ ሊሰራ በሚችል ሁኔታ ላይ መሆን አለበት። (📖 4.2.2)" }
+
+- code: q-4.2.2-006
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F05"
+  text: { am: "ታኮ ከሚያገለግልባቸው ሁኔታዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው የሚወጣው አቀበት ከአቅሙ በላይ ሲሆን" }, correct: true }
+    - { text: { am: "ተሽከርካሪው በቀጥተኛና ደረቅ መንገድ በፍጥነት ሲጓዝ" } }
+    - { text: { am: "ተሽከርካሪው በከተማ ውስጥ በዝግታ ሲጓዝ" } }
+    - { text: { am: "ተሽከርካሪው በአውራ ጎዳና ላይ ሌላውን ሲቀድም" } }
+  explanation: { am: "ተሽከርካሪው የሚወጣው አቀበት ከአቅሙ በላይ ሲሆን እንዳይንሸራተት ታኮ ያገለግላል። (📖 4.2.2)" }
+
+- code: q-4.2.2-007
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F06 fact:4.2.2-F07 fact:4.2.2-F05"
+  text: { am: "ከሚከተሉት ውስጥ ታኮ የሚያስፈልግበት ሁኔታ ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው በቀጥተኛ መንገድ እየተጓዘ ሲሆን" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ለረጅም ጊዜ ቆሞ ሲተው" } }
+    - { text: { am: "ተሽከርካሪው ተበላሽቶ በመንገድ ዳር ሲቆም" } }
+    - { text: { am: "የሚወጣው አቀበት ከተሽከርካሪው አቅም በላይ ሲሆን" } }
+  explanation: { am: "ታኮ የሚያገለግለው አቀበቱ ከአቅም በላይ ሲሆን፣ ተሽከርካሪው ለረጅም ጊዜ ቆሞ ሲተውና ተበላሽቶ ሲቆም ነው። (📖 4.2.2)" }
+
+- code: q-4.2.2-008
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F07"
+  text: { am: "አንድ የጭነት ተሽከርካሪ ዳገታማ መንገድ ላይ ተበላሽቶ ቆመ። አሽከርካሪው ለጥንቃቄ ተሽከርካሪው እንዳይንሸራተት ምን መጠቀም አለበት?" }
+  options:
+    - { text: { am: "ታኮ" }, correct: true }
+    - { text: { am: "የእሳት ማጥፊያ መሳሪያ" } }
+    - { text: { am: "አንጸባራቂ ልብስ" } }
+    - { text: { am: "የመገናኛ ሬዲዮ" } }
+  explanation: { am: "ተሽከርካሪው ተበላሽቶ ሲቆም ለጥንቃቄ ታኮ መጠቀም ያስፈልጋል። (📖 4.2.2)" }
+
+- code: q-4.2.2-009
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.2-F06"
+  text: { am: "ተሽከርካሪው ለረጅም ጊዜ ቆሞ ሲተው ታኮ መጠቀም አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ተሽከርካሪው ለረጅም ጊዜ ቆሞ ሲተው ታኮ ለጥንቃቄ ከሚያገለግልባቸው ሁኔታዎች አንዱ ነው። (📖 4.2.2)" }
+
+- code: q-4.2.2-010
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F08"
+  text: { am: "አሽከርካሪዎች ታኮን በተመለከተ ምን ዓይነት ልምድ ማዳበር አለባቸው?" }
+  options:
+    - { text: { am: "ታኮን ዘወትር የመጠቀም ልምድ" }, correct: true }
+    - { text: { am: "ታኮን በዝናብ ወቅት ብቻ የመጠቀም ልምድ" } }
+    - { text: { am: "ታኮን ከአደጋ በኋላ ብቻ የመጠቀም ልምድ" } }
+    - { text: { am: "ታኮን ሳይዙ የመጓዝ ልምድ" } }
+  explanation: { am: "ታኮ በብዙ ሁኔታዎች ለጥንቃቄ ስለሚያገለግል አሽከርካሪዎች ዘወትር የመጠቀም ልምድ ሊያዳብሩ ይገባል። (📖 4.2.2)" }
+
+- code: q-4.2.2-011
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F09"
+  text: { am: "ከሚከተሉት ውስጥ የመገናኛ መሳሪያዎች ተብለው የተጠቀሱት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የመገናኛ ሬዲዮ፣ ሞባይል ስልክና የህዝብ ስልክ" }, correct: true }
+    - { text: { am: "ታኮ፣ የእሳት ማጥፊያና የመጀመሪያ እርዳታ ሳጥን" } }
+    - { text: { am: "ጭንብል፣ የእጅ ጓንትና ሄልሜት" } }
+    - { text: { am: "ካፖርት፣ የደህንነት ጫማና አንጸባራቂ ልብስ" } }
+  explanation: { am: "የመገናኛ መሳሪያዎች የመገናኛ ሬዲዮ፣ ሞባይል ስልክና የህዝብ ስልክ ናቸው። (📖 4.2.2)" }
+
+- code: q-4.2.2-012
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F10"
+  text: { am: "አደጋ ሲደርስ የመገናኛ መሳሪያዎች ለአሽከርካሪው ምን ይጠቅማሉ?" }
+  options:
+    - { text: { am: "ከፖሊስና ከሆስፒታል ጋር ተገናኝቶ እርዳታ ለማግኘት" }, correct: true }
+    - { text: { am: "በጉዞ ወቅት ተሳፋሪዎችን በሙዚቃና በዜና ለማዝናናት" } }
+    - { text: { am: "የተሳፋሪዎችን የጉዞ ታሪፍ ለማስላትና ለመመዝገብ" } }
+    - { text: { am: "የተሽከርካሪውን ፍጥነትና የነዳጅ መጠን ለመለካት" } }
+  explanation: { am: "በመገናኛ መሳሪያዎች አሽከርካሪው ከፖሊስ፣ ከሆስፒታልና ከሌሎች አካላት ጋር በፍጥነት ተገናኝቶ ውጤታማ የመጀመሪያ ደረጃ እርዳታ እንዲገኝ ያደርጋል። (📖 4.2.2)" }
+
+- code: q-4.2.2-013
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F10 fact:4.2.2-F09"
+  text: { am: "አንድ አሽከርካሪ ከከተማ ርቆ በሚገኝ መንገድ ላይ ሰዎች የተጎዱበት አደጋ አጋጠመው። ውጤታማ የመጀመሪያ ደረጃ እርዳታ በፍጥነት እንዲገኝ የሚረዳው የትኛው መሳሪያ ነው?" }
+  options:
+    - { text: { am: "የመገናኛ ሬዲዮ" }, correct: true }
+    - { text: { am: "ታኮ" } }
+    - { text: { am: "አንጸባራቂ ልብስ" } }
+    - { text: { am: "የደህንነት ጫማ" } }
+  explanation: { am: "የመገናኛ ሬዲዮ፣ ሞባይል ወይም የህዝብ ስልክ ፖሊስንና ሆስፒታልን በፍጥነት ለማግኘት ያስችላል። (📖 4.2.2)" }
+
+- code: q-4.2.2-014
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.2-F03 fact:4.2.2-F04"
+  text: { am: "ጉዞ ሊጀምር ያለ አሽከርካሪ የእሳት ማጥፊያው በዕቃ መጫኛው ውስጥ ከከባድ ጭነት ስር እንደተቀመጠ አየ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በቀላሉ ሊደረስበት በሚችል ቦታ ማስቀመጥ" }, correct: true }
+    - { text: { am: "እሳት ቢነሳ ጭነቱን አውርዶ ለማውጣት መተው" } }
+    - { text: { am: "ቦታ ለማስለቀቅ የእሳት ማጥፊያውን ቤት አስቀምጦ መጓዝ" } }
+    - { text: { am: "እሳት አይነሳም ብሎ ችላ በማለት መጓዝ" } }
+  explanation: { am: "የእሳት ማጥፊያ ሁልጊዜ በቦታው ሆኖ እሳት ሲነሳ ወዲያውኑ በቀላሉ ጥቅም ላይ ሊውል በሚችል ሁኔታ ላይ መሆን አለበት። (📖 4.2.2)" }

@@ -1,0 +1,206 @@
+# Questions whose primary book section is 10.2.5 (lane keeping).
+# Written in our own words against facts/10.2.5.md. Upserted by code.
+
+- code: q-10.2.5-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F01"
+  text: { am: "አሽከርካሪዎች ወደሚሄዱበት አቅጣጫ ሲያሽከረክሩ ምን ማድረግ አለባቸው?" }
+  options:
+    - { text: { am: "የመሀል መስመሩን ህግ አክብረው ረድፋቸውን ይዘው መጓዝ" }, correct: true }
+    - { text: { am: "ትራፊኩ ባነሰበት በኩል መሀል መስመሩን እያለፉ በፍጥነት መጓዝ" } }
+    - { text: { am: "ፈጣን በሆነው ረድፍ ላይ በየጊዜው እየቀያየሩ መጓዝ" } }
+    - { text: { am: "የመንገዱን መሀል መስመር ተከትለው በላዩ ላይ መጓዝ" } }
+  explanation: { am: "አሽከርካሪዎች የመንገዱን መሀል መስመር ህግና ደንብ አክብረው የራሳቸውን ረድፍ ይዘው መጓዝ አለባቸው። (📖 10.2.5)" }
+
+- code: q-10.2.5-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F02"
+  text: { am: "ረድፍን ይዞ ለመጓዝ አሽከርካሪው አካባቢውን በሚገባ የሚመለከተውና የሚቆጣጠረው በምንድን ነው?" }
+  options:
+    - { text: { am: "በስፖኪዮ" }, correct: true }
+    - { text: { am: "በጥሩንባ ድምጽ" } }
+    - { text: { am: "በፍሬቻ መብራት" } }
+    - { text: { am: "በዳሽ ቦርዱ ጌጅ" } }
+  explanation: { am: "ረድፍን ይዞ ለመጓዝ አካባቢውን በስፖኪዮ በሚገባ መመልከትና መቆጣጠር ያስፈልጋል። (📖 10.2.5)" }
+
+- code: q-10.2.5-003
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.5-F03"
+  text: { am: "ረድፍን ይዞ ለመጓዝ ከመንገዱ መሀል መስመር ሳይወጡ ማሽከርከር ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ረድፍን መጠበቅ ማለት ከመንገዱ መሀል መስመር ሳይወጡ በራስ ረድፍ ውስጥ ማሽከርከር ነው። (📖 10.2.5)" }
+
+- code: q-10.2.5-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F04"
+  text: { am: "ረድፍ ይዞ ሲጓዙ ፍጥነትን እንደ ትራፊኩ ሁኔታ ተገቢ አድርጎ መያዝ የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "መሪንና ፍሬንን በቀላሉ ለመቆጣጠር እንዲቻል" }, correct: true }
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ ቶሎ ለመቅደም እንዲቻል" } }
+    - { text: { am: "ከኋላ ያሉትን ቶሎ ለማሳለፍ እንዲቻል" } }
+    - { text: { am: "የሞተሩን ሙቀት ለመቀነስ እንዲቻል" } }
+  explanation: { am: "ለትራፊኩ ሁኔታ የሚመጥን ፍጥነት መሪንና ፍሬንን በቀላሉ ለመቆጣጠር ያስችላል፤ ይህም ረድፍን ለመጠበቅ ይረዳል። (📖 10.2.5)" }
+
+- code: q-10.2.5-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F05"
+  text: { am: "ሌላን ተሽከርካሪ ሲከተሉ፣ ሲያስከትሉ ወይም ጎን ለጎን ሲጓዙ በፍጹም የማይመከረው የትኛው ነው?" }
+  options:
+    - { text: { am: "መሪን ማወላወልና ድንገተኛ ፍሬን መያዝ" }, correct: true }
+    - { text: { am: "ተገቢውን ርቀት ጠብቆ በረድፍ መጓዝ" } }
+    - { text: { am: "ለመንገዱ የተሰጠውን የፍጥነት ወሰን ማክበር" } }
+    - { text: { am: "አካባቢውን በስፖኪዮ በሚገባ መከታተል" } }
+  explanation: { am: "ሲከተሉ፣ ሲያስከትሉም ሆነ ጎን ለጎን ሲጓዙ መሪን ማወላወል፣ ድንገተኛ ፍሬን መያዝና ፍጥነትን በከፍተኛ ሁኔታ መጨመር በፍጹም አይመከርም። (📖 10.2.5)" }
+
+- code: q-10.2.5-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F05"
+  text: { am: "አንድ አሽከርካሪ ከጎኑ ሌላ ተሽከርካሪ እየተጓዘ ባለበት ጊዜ ፍጥነቱን በከፍተኛ ሁኔታ ጨምሮ ለመሄድ አሰበ። ይህ ድርጊት እንዴት ይታያል?" }
+  options:
+    - { text: { am: "በፍጹም የማይመከር ድርጊት ነው" }, correct: true }
+    - { text: { am: "ረድፍን ለመጠበቅ የሚረዳ ድርጊት ነው" } }
+    - { text: { am: "ጎን ለጎን ሲጓዙ ብቻ የሚፈቀድ ድርጊት ነው" } }
+    - { text: { am: "ተከታትሎ ለማሽከርከር የሚመከር ድርጊት ነው" } }
+  explanation: { am: "ጎን ለጎን ሲጓዙ ፍጥነትን በከፍተኛ ሁኔታ መጨመር ልክ እንደ መሪ ማወላወልና ድንገተኛ ፍሬን በፍጹም አይመከርም። (📖 10.2.5)" }
+
+- code: q-10.2.5-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F06 fact:10.2.5-F09"
+  text: { am: "ከሚከተሉት ውስጥ ረድፍን ይዞ ለመጓዝ የሚያስፈልገው የትኛው ነው?" }
+  options:
+    - { text: { am: "ተገቢውን ርቀት ጠብቆ ማሽከርከር" }, correct: true }
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ ተጠግቶ መከተል" } }
+    - { text: { am: "በየጊዜው ረድፍ መቀያየር" } }
+    - { text: { am: "ከሌሎች አሽከርካሪዎች ጋር መፎካከር" } }
+  explanation: { am: "ረድፍን ይዞ ለመጓዝ ተገቢውን ርቀት ጠብቆ ማሽከርከርና የፉክክር አነዳድን ማስወገድ ያስፈልጋል። (📖 10.2.5)" }
+
+- code: q-10.2.5-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F07"
+  text: { am: "ረድፍ ይዞ ሲጓዙ ከፊት ከሚጓዘው ተሽከርካሪ ምንን ማስተዋልና መከታተል ያስፈልጋል?" }
+  options:
+    - { text: { am: "የሚሰጣቸውን ምልክቶችና የመገናኛ መሳሪያዎቹን ሁኔታ" }, correct: true }
+    - { text: { am: "የጎማዎቹን ዓይነትና የተሰሩበትን ፋብሪካ" } }
+    - { text: { am: "በውስጡ የተቀመጡትን ተሳፋሪዎች ብዛትና ዕድሜ" } }
+    - { text: { am: "የሰሌዳ ቁጥሩንና የተመዘገበበትን ከተማ ስም" } }
+  explanation: { am: "ከፊት የሚጓዘው ተሽከርካሪ የሚሰጣቸው ምልክቶችና የመገናኛ መሳሪያዎቹ ሁኔታ ምን ሊያደርግ እንደሆነ ስለሚያሳዩ መከታተል ያስፈልጋል። (📖 10.2.5)" }
+
+- code: q-10.2.5-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F08"
+  text: { am: "ረድፍ ይዞ የሚጓዝ አሽከርካሪ በአካባቢው ስለሚያሽከረክሩት ሌሎች አሽከርካሪዎች ምን መረዳት አለበት?" }
+  options:
+    - { text: { am: "የአነዳድ ባህሪያቸውንና የተሽከርካሪዎቻቸውን ቴክኒካዊ ሁኔታ" }, correct: true }
+    - { text: { am: "የመንጃ ፈቃዳቸውን ደረጃና ፈቃዱ የተሰጠበትን ዓመት" } }
+    - { text: { am: "የሚሄዱበትን መድረሻና እዚያ የሚደርሱበትን ሰዓት" } }
+    - { text: { am: "የተሽከርካሪዎቻቸውን የገበያ ዋጋ፣ ሞዴልና የተመረቱበትን ሀገር" } }
+  explanation: { am: "በአካባቢው ያሉ አሽከርካሪዎችን የአነዳድ ባህሪና የተሽከርካሪዎቻቸውን ቴክኒካዊ ሁኔታ መረዳት ለሚያደርጉት እንቅስቃሴ አስቀድሞ ለመዘጋጀት ይረዳል። (📖 10.2.5)" }
+
+- code: q-10.2.5-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F09"
+  text: { am: "ረድፍን ይዞ ለመጓዝ መወገድ ያለበት የአነዳድ ዓይነት የትኛው ነው?" }
+  options:
+    - { text: { am: "የፉክክር አነዳድ" }, correct: true }
+    - { text: { am: "ርቀትን የጠበቀ አነዳድ" } }
+    - { text: { am: "የፍጥነት ወሰንን ያከበረ አነዳድ" } }
+    - { text: { am: "ስፖኪዮን የሚጠቀም አነዳድ" } }
+  explanation: { am: "የፉክክር አነዳድ ረድፍን ይዞ ለመጓዝ እንቅፋት ስለሆነ መወገድ አለበት። (📖 10.2.5)" }
+
+- code: q-10.2.5-011
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.5-F09"
+  text: { am: "ረድፍ ይዞ ሲጓዙ ከጎን ካለ ተሽከርካሪ ጋር መፎካከር ረድፍን ለመጠበቅ ይረዳል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የፉክክር አነዳድ መወገድ ካለባቸው ነገሮች አንዱ ነው። (📖 10.2.5)" }
+
+- code: q-10.2.5-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F10"
+  text: { am: "ረድፍን ይዞ ሲጓዙ የትኛውን የፍጥነት ገደብ ማክበር ያስፈልጋል?" }
+  options:
+    - { text: { am: "ለመንገዱ የተሰጠውን የፍጥነት ወሰን" }, correct: true }
+    - { text: { am: "ከፊት ያለው ተሽከርካሪ የሚሄድበትን ፍጥነት" } }
+    - { text: { am: "ተሽከርካሪው ሊደርስበት የሚችለውን ከፍተኛ ፍጥነት" } }
+    - { text: { am: "አሽከርካሪው ራሱ የሚመርጠውን ፍጥነት" } }
+  explanation: { am: "አሽከርካሪዎች ለመንገዱ የተሰጠውን የፍጥነት ወሰን ማክበር አለባቸው። (📖 10.2.5)" }
+
+- code: q-10.2.5-013
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.5-F02 fact:10.2.5-F03 fact:10.2.5-F07"
+  text: { am: "አንድ የከባድ ተሽከርካሪ አሽከርካሪ ረድፉን ይዞ እየተጓዘ ነው። ከሚከተሉት ውስጥ ረድፍን ለመጠበቅ የማይረዳው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከፊት ያለውን ለማለፍ መሀል መስመሩን ደጋግሞ መሻገር" }, correct: true }
+    - { text: { am: "አካባቢውን በስፖኪዮ በሚገባ መከታተል" } }
+    - { text: { am: "ከመንገዱ መሀል መስመር ሳይወጡ ረድፍ ይዞ ማሽከርከር" } }
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ ምልክቶች በጥንቃቄ መከታተል" } }
+  explanation: { am: "ረድፍን መጠበቅ ማለት ከመሀል መስመሩ ሳይወጡ፣ አካባቢውን በስፖኪዮ እያዩና የፊተኛውን ተሽከርካሪ ምልክቶች እየተከታተሉ መጓዝ ነው፤ መሀል መስመሩን ደጋግሞ መሻገር ግን ተቃራኒው ነው። (📖 10.2.5)" }

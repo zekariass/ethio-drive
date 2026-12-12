@@ -1,0 +1,80 @@
+# Questions whose primary book section is 8.2.2 (gathering local information).
+# Written in our own words against facts/8.2.2.md. Upserted by code.
+
+- code: q-8.2.2-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2.2-F02"
+  text: { am: "ግጭት ሲፈጠር ለጊዜው የሚያስታግስ መፍትሄ በችኮላ ከመፈለግ ይልቅ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ጉዳዩን ጠለቅ ብሎ መመልከት" }, correct: true }
+    - { text: { am: "ውሳኔውን ያለ ገደብ ማዘግየት" } }
+    - { text: { am: "ጉዳዩን ችላ ብሎ መተው" } }
+    - { text: { am: "ወዲያውኑ አንዱን ወገን መቅጣት" } }
+  explanation: { am: "ግጭት ባልታሰበ ጊዜ ሊፈጠር ስለሚችል ለጊዜው የሚያስታግስ መፍትሄ በችኮላ ከመፈለግ ይልቅ ጉዳዩን ጠለቅ ብሎ መመልከት ያስፈልጋል። (📖 8.2.2)" }
+
+- code: q-8.2.2-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2.2-F02"
+  text: { am: "ግጭት መቼ ሊፈጠር እንደሚችል የሚገልጸው ትክክለኛ አባባል የትኛው ነው?" }
+  options:
+    - { text: { am: "ባልታሰበ ጊዜና ወቅት ሊፈጠር ይችላል" }, correct: true }
+    - { text: { am: "ሁልጊዜ አስቀድሞ ታውቆ ይፈጠራል" } }
+    - { text: { am: "የሚፈጠረው በስራ ሰዓት ማብቂያ ላይ ብቻ ነው" } }
+    - { text: { am: "የሚፈጠረው በረጅም ርቀት ጉዞ ላይ ብቻ ነው" } }
+  explanation: { am: "ግጭት ባልታሰበ ጊዜና ወቅት ሊፈጠር ይችላል፤ ስለዚህ ሲፈጠር በችኮላ ሳይሆን ጠለቅ ብሎ መመልከት ያስፈልጋል። (📖 8.2.2)" }
+
+- code: q-8.2.2-003
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.2.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.2.2-F02"
+  text: { am: "ግጭት ሲፈጠር ከሁሉ የተሻለው መንገድ ለጊዜው የሚያስታግስ መፍትሄ በችኮላ መፈለግ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በችኮላ ጊዜያዊ መፍትሄ ከመፈለግ ይልቅ ጉዳዩን ጠለቅ ብሎ መመልከት ያስፈልጋል። (📖 8.2.2)" }
+
+- code: q-8.2.2-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2.2-F03"
+  text: { am: "ግጭትን ጠለቅ ብሎ መመልከት ምን ያስገኛል?" }
+  options:
+    - { text: { am: "ግጭቱ ወደ ከፋ ደረጃ ሳይሸጋገር ቶሎ እንዲቆም ያደርጋል" }, correct: true }
+    - { text: { am: "ግጭቱ ይበልጥ ተካሮ እንዲባባስ ያደርጋል" } }
+    - { text: { am: "ግጭቱ ለረጅም ጊዜ እንዲቆይ ያደርጋል" } }
+    - { text: { am: "ግጭቱን ወደ ሌሎች ሰራተኞችና ተሳፋሪዎች ያሰፋዋል" } }
+  explanation: { am: "ጉዳዩን ጠለቅ ብሎ መመልከት ግጭቱ ወደ ከፋ ደረጃ ሳይሸጋገር ቶሎ እንዲቆም ያደርጋል። (📖 8.2.2)" }
+
+- code: q-8.2.2-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2.2-F02 fact:8.2.2-F03"
+  text: { am: "በአንድ መናኸሪያ በሁለት ረዳቶች መካከል ድንገት ግጭት ተነሳ። ግጭቱ እንዳይባባስ ኃላፊው ምን ማድረግ የተሻለ ነው?" }
+  options:
+    - { text: { am: "ጉዳዩን በችኮላ ሳይሆን ጠለቅ ብሎ መመልከት" }, correct: true }
+    - { text: { am: "ምክንያቱን ሳያጣራ ሁለቱንም ወዲያውኑ ከስራ ማሰናበት" } }
+    - { text: { am: "ግጭቱ በራሱ እስኪበርድ ዝም ማለት" } }
+    - { text: { am: "ለጊዜው ብቻ አረጋግቶ መንስኤውን ሳያይ መርሳት" } }
+  explanation: { am: "በችኮላ ጊዜያዊ መፍትሄ ከመፈለግ ይልቅ ጉዳዩን ጠለቅ ብሎ መመልከት ግጭቱ ወደ ከፋ ደረጃ ሳይሸጋገር ቶሎ እንዲቆም ያደርጋል። (📖 8.2.2)" }

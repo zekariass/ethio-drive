@@ -1,0 +1,48 @@
+# Questions whose primary book section is 10.2 (driving the vehicle: introduction).
+# Written in our own words against facts/10.2.md. Upserted by code.
+
+- code: q-10.2-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2-F01"
+  text: { am: "ለማሽከርከር ራስን ለማዘጋጀት እጅግ አስፈላጊ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪ ክፍሎችን አሰራርና አጠቃቀም ማወቅ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የፋብሪካ ታሪክና የተሰራበትን ዓመት በዝርዝር ማወቅ" } }
+    - { text: { am: "የተሽከርካሪውን የገበያ ዋጋና የመድን መጠን በትክክል ማወቅ" } }
+    - { text: { am: "የተሽከርካሪውን ቀለምና የወንበሩን ጨርቅ ዓይነት ለይቶ ማወቅ" } }
+  explanation: { am: "ለማሽከርከር ለመዘጋጀት የተሽከርካሪ ክፍሎችን አሰራርና አጠቃቀም ማወቅ እጅግ አስፈላጊ ነው። (📖 10.2)" }
+
+- code: q-10.2-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2-F02"
+  text: { am: "የተሽከርካሪውን ውጫዊና ውስጣዊ ክፍሎች ማወቅ አሽከርካሪዎችን በዋናነት የሚጠቅማቸው እንዴት ነው?" }
+  options:
+    - { text: { am: "ደህንነቱን ጠብቀው በንብረትና በሕይወት ላይ ጉዳትን እንዲከላከሉ ያስችላቸዋል" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ያለ ምንም ምርመራና ጥገና ረጅም ርቀት ያለ እረፍት እንዲያሽከረክሩ ያስችላቸዋል" } }
+    - { text: { am: "የትራፊክ ምልክቶችንና የመንገድ ህጎችን ማወቅና ማክበር እንዳያስፈልጋቸው ያደርጋል" } }
+    - { text: { am: "ከተፈቀደው የፍጥነት ገደብ በላይ ያለ ስጋት እንዲነዱ ያስችላቸዋል" } }
+  explanation: { am: "ክፍሎቹን የሚያውቅ አሽከርካሪ የተሽከርካሪውን ደህንነት ጠብቆና አደጋን ተከላክሎ ያሽከረክራል፤ በዚህም በንብረትና በሕይወት ላይ የሚደርስ ጉዳትን ይከላከላል። (📖 10.2)" }
+
+- code: q-10.2-003
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2-F02"
+  text: { am: "የተሽከርካሪውን ውጫዊና ውስጣዊ ክፍሎች ማወቅ በንብረትና በሕይወት ላይ የሚደርስን ጉዳት ለመከላከል ይረዳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ክፍሎቹን ማወቅ አሽከርካሪዎች አደጋን ተከላክለው እንዲያሽከረክሩ፣ በዚህም ጉዳትን እንዲከላከሉ ያስችላቸዋል። (📖 10.2)" }

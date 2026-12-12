@@ -1,0 +1,350 @@
+# Questions whose primary book section is 6.6.4 (precautions while loading).
+# Written in our own words against facts/6.6.4.md. Upserted by code.
+
+- code: q-6.6.4-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F01"
+  text: { am: "ጭነት ከመጫኑ በፊት ተሽከርካሪው እንዳይንቀሳቀስ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ሞተሩ ጠፍቶ የእጅ ፍሬን ተይዞ ታኮ ይደረጋል" }, correct: true }
+    - { text: { am: "ሞተሩ እየሰራ ማርሹ ገለልተኛ ይደረጋል" } }
+    - { text: { am: "ሞተሩ እየሰራ የእግር ፍሬን ብቻ በረዳቱ ይያዛል" } }
+    - { text: { am: "ሞተሩ ጠፍቶ ጎማዎቹ ብቻ ይጠመዘዛሉ" } }
+  explanation: { am: "በመጫን ወቅት ሞተሩ ይጠፋል፣ የእጅ ፍሬኑ በትክክል መያዙ ይረጋገጣል፣ ጎማዎቹ ስርም ታኮ ይደረጋል። (📖 6.6.4)" }
+
+- code: q-6.6.4-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F02"
+  text: { am: "ጭነት በሚጫንበት አካባቢ ምን አለመኖሩ መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "የእሳት ምንጭ ሊሆን የሚችል ነገር" }, correct: true }
+    - { text: { am: "ጎማዎቹን የሚይዝ የእንጨት ታኮ" } }
+    - { text: { am: "ጭነቱን የሚሸፍን የሸራ ጨርቅ" } }
+    - { text: { am: "የጭነቱ መረከቢያ ቅጽና እስክሪብቶ" } }
+  explanation: { am: "በመጫን ወቅት በአካባቢው የእሳት ምንጭ ሊሆን የሚችል ነገር አለመኖሩ መረጋገጥ አለበት፤ ታኮ፣ ሸራና ቅጽ ግን ያስፈልጋሉ። (📖 6.6.4)" }
+
+- code: q-6.6.4-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F03"
+  text: { am: "ጭነት ከመጫኑ በፊት ጭነቱ ራሱ በምን ሁኔታ መሆኑ መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "በደንብ የታሸገና በትክክል የተከደነ" }, correct: true }
+    - { text: { am: "ክፍት ሆኖ ይዘቱ ከውጭ በቀላሉ የሚታይ" } }
+    - { text: { am: "ከፊሉ የታሸገ ከፊሉ ደግሞ ክፍት የሆነ" } }
+    - { text: { am: "ማሸጊያው ተፈቶ የተዘጋጀ" } }
+  explanation: { am: "ጭነቱ በደንብ የታሸገና በትክክል የተከደነ መሆኑ መረጋገጥ አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F04"
+  text: { am: "የሚጫነው ጭነት አደገኛ ከሆነ ምን መለጠፉ መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "አደገኛነቱን የሚገልጽ መግለጫ በሚታይ ቦታ" }, correct: true }
+    - { text: { am: "የጭነቱ ዋጋና ክብደት በሚታይ ቦታ" } }
+    - { text: { am: "የአሽከርካሪው ስም በጭነቱ ላይ" } }
+    - { text: { am: "የደንበኛው ስምና ስልክ በተሽከርካሪው በር ላይ" } }
+  explanation: { am: "አደገኛ ጭነት ሲጫን አደገኛነቱን የሚገልጽ መግለጫ በሚታይ ቦታ ላይ መለጠፉ መረጋገጥ አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F05"
+  text: { am: "የሚጫነው ጭነት ለተሽከርካሪው ከተፈቀደው መጠን እንደማይበልጥ መረጋገጥ ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ከመጫኑ በፊት አስቀድሞ" }, correct: true }
+    - { text: { am: "ሚዛን ጣቢያ ሲደርስ" } }
+    - { text: { am: "ማራገፊያ ቦታ ሲደርስ" } }
+    - { text: { am: "ጭነቱ ከተራገፈ በኋላ" } }
+  explanation: { am: "የሚጫነው ጭነት ከተፈቀደው መጠን እንደማይበልጥ ከመጫኑ በፊት አስቀድሞ መረጋገጥ አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F06"
+  text: { am: "የሚጫነው ጭነት አደገኛ ከሆነ በዙሪያው ምን አለመኖሩ መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ፍሳሽ" }, correct: true }
+    - { text: { am: "ሸራ" } }
+    - { text: { am: "ታኮ" } }
+    - { text: { am: "የማስጠንቀቂያ ምልክት" } }
+  explanation: { am: "አደገኛ ጭነት ሲጫን በዙሪያው ምንም ፍሳሽ አለመኖሩ መረጋገጥ አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F06"
+  text: { am: "አንድ አሽከርካሪ ተቀጣጣይ ኬሚካል ሊጭን ሲል በጭነቱ ዙሪያ ፍሳሽ አየ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ፍሳሽ አለመኖሩ እስኪረጋገጥ መጫኑን ማቆም" }, correct: true }
+    - { text: { am: "ፍሳሹን ችላ ብሎ መጫኑን መቀጠል" } }
+    - { text: { am: "ፍሳሹን በሸራ ወይም በአፈር ሸፍኖ መጫኑን መቀጠል" } }
+    - { text: { am: "በፍጥነት ጭኖ ቶሎ ጉዞ መጀመር" } }
+  explanation: { am: "አደገኛ ጭነት ከመጫኑ በፊት በዙሪያው ፍሳሽ አለመኖሩ መረጋገጥ አለበት፤ ፍሳሽ እያለ መጫን ለአደጋ ያጋልጣል። (📖 6.6.4)" }
+
+- code: q-6.6.4-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F07"
+  text: { am: "ጭነት ከመጫኑ በፊት አሽከርካሪው ስለ አጫጫኑ ምን መረዳት አለበት?" }
+  options:
+    - { text: { am: "ጭነቱ በምንና እንዴት እንደሚጫን" }, correct: true }
+    - { text: { am: "ጭነቱ ለማን እና በስንት እንደሚሸጥ" } }
+    - { text: { am: "ጭነቱ በስንት እንደተገዛ" } }
+    - { text: { am: "ጭነቱ የት፣ መቼና በማን እንደተመረተ" } }
+  explanation: { am: "አሽከርካሪው ጭነቱ በምንና እንዴት እንደሚጫን ተረድቶ በዚያ መሰረት በጥንቃቄ እንዲጫን ማድረግ አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F08"
+  text: { am: "ጭነቱ በሚጫንበት ጊዜ ምን እንዳይሆን መጠንቀቅ ያስፈልጋል?" }
+  options:
+    - { text: { am: "እንዳይንከባለል ወይም እንዳይጋጭ" }, correct: true }
+    - { text: { am: "በሸራ እንዳይሸፈን" } }
+    - { text: { am: "በገመድ እንዳይታሰር" } }
+    - { text: { am: "በደልዳላና በተስተካከለ ቦታ እንዳይጫን" } }
+  explanation: { am: "ጭነቱ እንዳይንከባለል ወይም እንዳይጋጭ በጥንቃቄ መጫን አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-010
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.6.4-F09"
+  text: { am: "አደገኛ ጭነት ሲጫን ከሙቀት አካባቢ አርቆ መጫን ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አደገኛ ጭነት ከሙቀት አካባቢ ርቆ መጫን አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F10"
+  text: { am: "ጭነቱን በተሽከርካሪው ላይ ሲደረድሩ ትክክለኛው መንገድ የቱ ነው?" }
+  options:
+    - { text: { am: "በስርዓት ደርድሮ ክፍተት ሳይተው አጠጋግቶ መጫን" }, correct: true }
+    - { text: { am: "አየር እንዲዘዋወር በጭነቶቹ መካከል ሰፊ ክፍተት ትቶ መጫን" } }
+    - { text: { am: "ያለ ስርዓት ዝም ብሎ ከምሮ መጫን" } }
+    - { text: { am: "ጭነቱን በአንድ ጥግ ብቻ ከምሮ መጫን" } }
+  explanation: { am: "ጭነቱ በስርዓት ተደርድሮ ክፍተት ሳይተው ተጠጋግቶ መጫን አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-012
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F12"
+  text: { am: "ጭነት ከመጫኑ በፊት ከተሽከርካሪው ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "የቴክኒክ ሁኔታው" }, correct: true }
+    - { text: { am: "የተመረተበት ሀገር" } }
+    - { text: { am: "የቀለሙ ዓይነት" } }
+    - { text: { am: "የቀድሞ ባለቤቱ ስም" } }
+  explanation: { am: "ከመጫን በፊት የተሽከርካሪው የቴክኒክ ሁኔታ መረጋገጥ አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-013
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F13"
+  text: { am: "ጭነቱ ሲጫን አሽከርካሪው በመረከቢያ ቅጹ ላይ ምን አረጋግጦ ይፈርማል?" }
+  options:
+    - { text: { am: "የተጫነው እንዲጫን የተፈቀደው ጭነት መሆኑን" }, correct: true }
+    - { text: { am: "ጭነቱ በገበያ ላይ የሚሸጥበትን ዋጋ" } }
+    - { text: { am: "ጭነቱን የጫኑት ሰራተኞች የተከፈላቸውን ደመወዝ" } }
+    - { text: { am: "ጭነቱ የሚራገፍበትን ቀንና ሰዓት ብቻ" } }
+  explanation: { am: "አሽከርካሪው ጭነቱ ሲጫን እየተቆጣጠረ እንዲጫን የተፈቀደው ጭነት መሆኑን በመረከቢያ ቅጹ ላይ አረጋግጦ ተረክቦ ይፈርማል። (📖 6.6.4)" }
+
+- code: q-6.6.4-014
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F13"
+  text: { am: "ጭነት እየተጫነ ሳለ አሽከርካሪው ቦታውን ትቶ ሄደ፤ ሲመለስ ምንም ሳያይ የመረከቢያ ቅጹን ፈረመ። የፈጸመው ስህተት የቱ ነው?" }
+  options:
+    - { text: { am: "ጭነቱን ሳይቆጣጠር የተፈቀደው መሆኑን ሳያረጋግጥ መፈረሙ" }, correct: true }
+    - { text: { am: "ቅጹን ጭነቱ ከመጫኑ በፊት አስቀድሞ አለመፈረሙ" } }
+    - { text: { am: "ቅጹን ፈርሞ ለጫኚዎቹ አለመስጠቱ" } }
+    - { text: { am: "ቅጹን በጥቁር ፋንታ በሰማያዊ ቀለም መፈረሙ" } }
+  explanation: { am: "አሽከርካሪው ጭነቱ ሲጫን እየተቆጣጠረ የተፈቀደው ጭነት መሆኑን አረጋግጦ ነው መረከብና መፈረም ያለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-015
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F14"
+  text: { am: "በተሽከርካሪው ውስጥ ለጭነቱና ለተሽከርካሪው የሚሆን ምን መኖሩ አስቀድሞ መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "የእሳት ማጥፊያ" }, correct: true }
+    - { text: { am: "የሙዚቃ ማጫወቻ መሳሪያ" } }
+    - { text: { am: "ተጨማሪ የተሳፋሪ መቀመጫ" } }
+    - { text: { am: "የምግብ ማብሰያ ምድጃ" } }
+  explanation: { am: "ለጭነቱና ለተሽከርካሪው የሚሆን የእሳት ማጥፊያ በተሽከርካሪው ውስጥ መኖሩ አስቀድሞ መረጋገጥ አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-016
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F15"
+  text: { am: "ጭነት ሲጫን ከታች መቀመጥ ያለባቸው የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ከበድ ያሉትና በቀላሉ የማይሰበሩት" }, correct: true }
+    - { text: { am: "ቀለል ያሉትና በቀላሉ የሚሰበሩት" } }
+    - { text: { am: "በቀላሉ የሚበላሹት" } }
+    - { text: { am: "በካርቶን የታሸጉ ቀላል ዕቃዎች" } }
+  explanation: { am: "ከበድ ያሉትና በቀላሉ የማይሰበሩት ከታች፣ ቀለል ያሉትና በቀላሉ የሚበላሹ ወይም የሚሰበሩት ደግሞ ከላይ ይጫናሉ። (📖 6.6.4)" }
+
+- code: q-6.6.4-017
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F15"
+  text: { am: "በቀላሉ የሚሰበሩ ቀላል ጭነቶች የት መጫን አለባቸው?" }
+  options:
+    - { text: { am: "ከከባዶቹ ጭነቶች በላይ" }, correct: true }
+    - { text: { am: "ከከባዶቹ ጭነቶች በታች" } }
+    - { text: { am: "በከባዶቹ ጭነቶች መካከል ተጨፍልቀው" } }
+    - { text: { am: "ከጭነቱ ክፍል ውጭ ተንጠልጥለው" } }
+  explanation: { am: "ቀላልና በቀላሉ የሚሰበሩ ጭነቶች ከላይ ይጫናሉ፤ ከታች ቢሆኑ በከባዶቹ ተጭነው ይሰበራሉ። (📖 6.6.4)" }
+
+- code: q-6.6.4-018
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.6.4-F15"
+  text: { am: "ጭነት ሲጫን ቀላልና በቀላሉ የሚሰበሩ ዕቃዎች ከታች፣ ከባዶቹ ደግሞ ከላይ መቀመጥ አለባቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ትክክለኛው ተቃራኒው ነው፤ ከባዶቹና የማይሰበሩት ከታች፣ ቀላሎቹና የሚሰበሩት ከላይ ይጫናሉ። (📖 6.6.4)" }
+
+- code: q-6.6.4-019
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F16"
+  text: { am: "ጭነቱ በተሽከርካሪው ጎማዎች ላይ እንዴት መሰራጨት አለበት?" }
+  options:
+    - { text: { am: "በሁሉም ጎማዎች ላይ እኩል" }, correct: true }
+    - { text: { am: "በኋለኛዎቹ ጎማዎች ላይ ብቻ" } }
+    - { text: { am: "በፊተኛዎቹ ጎማዎች ላይ ብቻ" } }
+    - { text: { am: "በአንድ ጎን ጎማዎች ላይ ብቻ" } }
+  explanation: { am: "ጭነቱ በመጫኛ ቦታው ላይ በትክክል ተቀምጦ በሁሉም ጎማዎች ላይ እኩል መሰራጨቱ መረጋገጥ አለበት። (📖 6.6.4)" }
+
+- code: q-6.6.4-020
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F17"
+  text: { am: "የተጫነው ጭነት በሸራ የሚሸፈነውና የሚታሰረው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በጸሀይና በዝናብ እንዳይጎዳና እንዳይወድቅ" }, correct: true }
+    - { text: { am: "በሚዛን ጣቢያ ጭነቱ በተቆጣጣሪ እንዳይታይና እንዳይለካ" } }
+    - { text: { am: "የጭነቱ ክብደት በጉዞ ላይ ቀስ በቀስ እንዲቀንስ" } }
+    - { text: { am: "ጭነቱ በጉዞ ላይ በነፋስ በፍጥነት እንዲደርቅ" } }
+  explanation: { am: "ጭነቱ በጸሀይና በዝናብ እንዳይጎዳና ከተሽከርካሪው ላይ እንዳይወድቅ በሸራ ተሸፍኖ ይታሰራል። (📖 6.6.4)" }
+
+- code: q-6.6.4-021
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F01 fact:6.6.4-F09 fact:6.6.4-F10 fact:6.6.4-F12"
+  text: { am: "በመጫን ወቅት ከሚወሰዱ ጥንቃቄዎች ውስጥ ትክክል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተሩን ሳያጠፉ መጫን" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የቴክኒክ ሁኔታ ማረጋገጥ" } }
+    - { text: { am: "አደገኛ ጭነትን ከሙቀት አካባቢ አርቆ መጫን" } }
+    - { text: { am: "ጭነቱን ክፍተት ሳይተው አጠጋግቶ መጫን" } }
+  explanation: { am: "በመጫን ወቅት ሞተሩ መጥፋት አለበት፤ ሌሎቹ ሶስቱ ትክክለኛ ጥንቃቄዎች ናቸው። (📖 6.6.4)" }
+
+- code: q-6.6.4-022
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.4-F02"
+  text: { am: "ጭነት በሚጫንበት ቦታ አጠገብ ሰራተኞች እሳት አንድደው ሻይ እያፈሉ ነው። አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የእሳት ምንጩ እስኪወገድ መጫኑን አለመጀመር" }, correct: true }
+    - { text: { am: "እሳቱን ችላ ብሎ መጫን መጀመር" } }
+    - { text: { am: "ጭነቱን ከእሳቱ አጠገብ በፍጥነት መጫን" } }
+    - { text: { am: "ውሃ ብቻ አዘጋጅቶ በእሳቱ አጠገብ መጫን" } }
+  explanation: { am: "በመጫን ወቅት በአካባቢው የእሳት ምንጭ ሊሆን የሚችል ነገር አለመኖሩ መረጋገጥ አለበት። (📖 6.6.4)" }

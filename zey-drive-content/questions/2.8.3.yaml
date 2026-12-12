@@ -1,0 +1,160 @@
+# Questions whose primary book section is 2.8.3 (traits of healthy interpersonal relations).
+# Written in our own words against facts/2.8.3.md. Upserted by code.
+
+- code: q-2.8.3-001
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.3-F01"
+  text: { am: "አሽከርካሪዎች ከሌሎች የመንገድ ተጠቃሚዎች ጋር ውጤታማ ግንኙነት ለመፍጠር ያለማቋረጥ ማሳደግ ያለባቸው ክህሎት የቱ ነው?" }
+  options:
+    - { text: { am: "የመግባቢያ ክህሎት" }, correct: true }
+    - { text: { am: "በፍጥነት የማሽከርከር ክህሎት" } }
+    - { text: { am: "የተሽከርካሪ ጥገና ክህሎት" } }
+    - { text: { am: "ተሽከርካሪን የማቆም ክህሎት" } }
+  explanation: { am: "ውጤታማ የእርስ በርስ ግንኙነት ለመፍጠር አሽከርካሪዎች የመግባቢያ ክህሎታቸውን ያለማቋረጥ ማሳደግ አለባቸው። (📖 2.8.3)" }
+
+- code: q-2.8.3-002
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.3-F02"
+  text: { am: "የመግባቢያ ክህሎት አሽከርካሪዎችን በምን ያግዛቸዋል?" }
+  options:
+    - { text: { am: "በመግባባት ላይ የተመሰረተ የመንገድ አጠቃቀም እንዲኖራቸው" }, correct: true }
+    - { text: { am: "ሌሎችን በማሳመን ከሁሉም ቀድመው መድረሻቸው ላይ እንዲደርሱ" } }
+    - { text: { am: "ነዳጅ ቆጥበው እንዲያሽከረክሩ" } }
+    - { text: { am: "የትራፊክ ቅጣትን ከፖሊስ ጋር በመደራደር እንዲያስቀሩ" } }
+  explanation: { am: "የመግባቢያ ክህሎት አሽከርካሪዎች በመግባባት ላይ የተመሰረተ የመንገድ አጠቃቀም እንዲኖራቸው ይረዳል። (📖 2.8.3)" }
+
+- code: q-2.8.3-003
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.3-F03"
+  text: { am: "ለጊዜው ባይፈልጉትም ወይም ባይስማሙበትም ለሌላው ፈቃደኛነትን ማሳየት የትኛው ባህሪ ነው?" }
+  options:
+    - { text: { am: "መቻቻል" }, correct: true }
+    - { text: { am: "ማካፈል" } }
+    - { text: { am: "ሩህሩህነት" } }
+    - { text: { am: "መደራደር" } }
+  explanation: { am: "መቻቻል ማለት ለጊዜው ባይፈልጉትም ወይም ባይስማሙበትም ለሌላው ፈቃደኛ መሆን ነው። (📖 2.8.3)" }
+
+- code: q-2.8.3-004
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.3-F03"
+  text: { am: "መቻቻል ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ባይፈልጉትም ወይም ባይስማሙበትም ለጊዜው ለሌላው ፈቃደኛነትን ማሳየት" }, correct: true }
+    - { text: { am: "የራስን ነገር ሌላው እንዲጠቀምበት መፍቀድ" } }
+    - { text: { am: "የሌሎችን ችግር እንደራስ ችግር በመመልከት ችግሩን በጋራ ለመፍታት መጣር" } }
+    - { text: { am: "ለመግባባት ሲባል የራስን ፍላጎት በመጠኑ መተው" } }
+  explanation: { am: "መቻቻል ባይስማሙበትም እንኳ ለጊዜው ለሌላው ፈቃደኛነትን ማሳየት ነው፤ ሌሎቹ የማካፈል፣ የሩህሩህነትና የመደራደር ትርጉሞች ናቸው። (📖 2.8.3)" }
+
+- code: q-2.8.3-005
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.3-F04"
+  text: { am: "የራስን ነገር ሌላው እንዲጠቀምበት መፍቀድ ምን ይባላል?" }
+  options:
+    - { text: { am: "ማካፈል" }, correct: true }
+    - { text: { am: "መቻቻል" } }
+    - { text: { am: "ሩህሩህነት" } }
+    - { text: { am: "መደራደር" } }
+  explanation: { am: "ማካፈል ማለት የራስን ነገር ሌላው እንዲጠቀምበት መፍቀድ ነው። (📖 2.8.3)" }
+
+- code: q-2.8.3-006
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.3-F04"
+  text: { am: "ማካፈል ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "የራስን ነገር ሌላው እንዲጠቀምበት መፍቀድ" }, correct: true }
+    - { text: { am: "ባይስማሙበትም ለጊዜው ለሌላው ፈቃደኛነትን ማሳየት" } }
+    - { text: { am: "የሌሎችን ችግር እንደራስ ችግር አይቶ በጋራ ለመፍታት መጣር" } }
+    - { text: { am: "ለመግባባት ሲባል የራስን ፍላጎት በመጠኑ መተው" } }
+  explanation: { am: "ማካፈል የራስን ነገር ለሌላው ጥቅም መፍቀድ ነው፤ ሌሎቹ የመቻቻል፣ የሩህሩህነትና የመደራደር ትርጉሞች ናቸው። (📖 2.8.3)" }
+
+- code: q-2.8.3-007
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.3-F05"
+  text: { am: "የሌሎችን ችግር እንደራስ ችግር በመመልከት ችግሩን በጋራ ለመፍታት መጣር ምን ይባላል?" }
+  options:
+    - { text: { am: "ሩህሩህነት" }, correct: true }
+    - { text: { am: "መቻቻል" } }
+    - { text: { am: "ማካፈል" } }
+    - { text: { am: "መደራደር" } }
+  explanation: { am: "ሩህሩህነት የሌሎችን ችግር እንደራስ ችግር አይቶ በጋራ ለመፍታት መጣር ነው። (📖 2.8.3)" }
+
+- code: q-2.8.3-008
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.3-F06"
+  text: { am: "ለመግባባት ሲባል የራስን ፍላጎት በመጠኑ መተው ምን ይባላል?" }
+  options:
+    - { text: { am: "መደራደር" }, correct: true }
+    - { text: { am: "መቻቻል" } }
+    - { text: { am: "ማካፈል" } }
+    - { text: { am: "ሩህሩህነት" } }
+  explanation: { am: "መደራደር ማለት ለመግባባት ሲባል ከራስ ፍላጎት በመጠኑ መተው ነው። (📖 2.8.3)" }
+
+- code: q-2.8.3-009
+  type: TRUE_FALSE
+  topic: behaviour.cooperation
+  sections: ["2.8.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.3-F06"
+  text: { am: "መደራደር ማለት ለመግባባት ሲባል የራስን ፍላጎት ሙሉ በሙሉ ለሌላው አሳልፎ መስጠት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መደራደር ለመግባባት ሲባል የራስን ፍላጎት በመጠኑ መተው ነው እንጂ ሙሉ በሙሉ መተው አይደለም። (📖 2.8.3)" }
+
+- code: q-2.8.3-010
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.3-F07"
+  text: { am: "ከሚከተሉት ውስጥ ጤናማ የእርስ በርስ ግንኙነትን ከሚያሳዩት ባህሪያት መካከል የማይመደበው የቱ ነው?" }
+  options:
+    - { text: { am: "ፉክክር" }, correct: true }
+    - { text: { am: "መቻቻል" } }
+    - { text: { am: "ማካፈል" } }
+    - { text: { am: "መደራደር" } }
+  explanation: { am: "ጤናማ ግንኙነትን የሚያሳዩት መቻቻል፣ ማካፈል፣ ሩህሩህነትና መደራደር ናቸው፤ ፉክክር ከነዚህ ውስጥ አይደለም። (📖 2.8.3)" }

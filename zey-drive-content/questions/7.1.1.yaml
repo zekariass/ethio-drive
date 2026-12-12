@@ -1,0 +1,96 @@
+# Questions whose primary book section is 7.1.1 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.1.1.md. Upserted by code.
+
+- code: q-7.1.1-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.1-F01"
+  text: { am: "የማይቀጣጠሉ ፈሳሾች የሚታወቁት በምን ባህሪያቸው ነው?" }
+  options:
+    - { text: { am: "በትንሽ እሳት በቀላሉ ስለማይያያዙ" }, correct: true }
+    - { text: { am: "በትንሽ እሳት ወዲያው ስለሚያያዙ" } }
+    - { text: { am: "በትነት መልክ ከአየር ጋር በቀላሉ ስለሚቀላቀሉ" } }
+    - { text: { am: "ከሃይድሮካርቦን ንጥረ ነገር ስለሚሰሩ" } }
+  explanation: { am: "የማይቀጣጠሉ ፈሳሾች በትንሽ እሳት በቀላሉ የማይያያዙ ጭነቶች ናቸው። በቀላሉ መያያዝና ከሃይድሮካርቦን መሰራት የነዳጅ ምርቶች ባህሪ ነው። (📖 7.1.1)" }
+
+- code: q-7.1.1-002
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.1.1-F01"
+  text: { am: "የማይቀጣጠሉ ፈሳሾች በትንሽ እሳት በቀላሉ ተያይዘው ይቀጣጠላሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የማይቀጣጠሉ ፈሳሾች በትንሽ እሳት በቀላሉ የማይያያዙ የጭነት ዓይነቶች ናቸው። (📖 7.1.1)" }
+
+- code: q-7.1.1-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.1-F02"
+  text: { am: "ከሚከተሉት ውስጥ የማይቀጣጠል ፈሳሽ ጭነት የትኛው ነው?" }
+  options:
+    - { text: { am: "ውሃ" }, correct: true }
+    - { text: { am: "ቤንዚን" } }
+    - { text: { am: "ኬሮሲን" } }
+    - { text: { am: "ጥቁር ናፍጣ" } }
+  explanation: { am: "ውሃ በትንሽ እሳት በቀላሉ ስለማይያያዝ የማይቀጣጠል ፈሳሽ ጭነት ነው። ቤንዚን፣ ኬሮሲንና ጥቁር ናፍጣ የሚቀጣጠሉ የነዳጅ ምርቶች ናቸው። (📖 7.1.1)" }
+
+- code: q-7.1.1-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.1-F03"
+  text: { am: "ከሚከተሉት ውስጥ በማይቀጣጠል ፈሳሽ ጭነት የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሽንት ቤት ፍሳሽ" }, correct: true }
+    - { text: { am: "የሸንኮራ አገዳ ዝቃጭ ፈሳሽ" } }
+    - { text: { am: "የነዳጅ ዘይት" } }
+    - { text: { am: "ነጭ ናፍጣ" } }
+  explanation: { am: "የሽንት ቤት ፍሳሽ ከማይቀጣጠሉ ፈሳሾች ይመደባል። የሸንኮራ አገዳ ዝቃጭ የአልኮል ባህሪ ስላለው፣ የነዳጅ ዘይትና ነጭ ናፍጣ ደግሞ የነዳጅ ምርቶች ስለሆኑ የሚቀጣጠሉ ናቸው። (📖 7.1.1)" }
+
+- code: q-7.1.1-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.1-F04"
+  text: { am: "ወተት የጫነ ቦቴ የሚያጓጉዘው የትኛውን የጭነት ዓይነት ነው?" }
+  options:
+    - { text: { am: "የማይቀጣጠል ፈሳሽ ጭነት" }, correct: true }
+    - { text: { am: "የሚቀጣጠል ፈሳሽ ጭነት" } }
+    - { text: { am: "የጋዝ ጭነት" } }
+    - { text: { am: "የነዳጅ ምርት ጭነት" } }
+  explanation: { am: "ወተት ከውሃና ከሽንት ቤት ፍሳሽ ጋር በማይቀጣጠል ፈሳሽ ጭነት ይመደባል፤ በትንሽ እሳት በቀላሉ አይያያዝም። (📖 7.1.1)" }
+
+- code: q-7.1.1-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.1-F02 fact:7.1.1-F03 fact:7.1.1-F04 fact:7.1.1-F05"
+  text: { am: "ከሚከተሉት ውስጥ የማይቀጣጠል ፈሳሽ ጭነት ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ኬሮሲን" }, correct: true }
+    - { text: { am: "ወተት" } }
+    - { text: { am: "ውሃ" } }
+    - { text: { am: "ከፋብሪካ የሚወገድ የማይቀጣጠል ፈሳሽ" } }
+  explanation: { am: "ኬሮሲን የነዳጅ ምርት ስለሆነ የሚቀጣጠል ፈሳሽ ነው። ወተት፣ ውሃና ከፋብሪካዎች የሚወገዱ የማይቀጣጠሉ ፈሳሾች የማይቀጣጠል ፈሳሽ ጭነቶች ናቸው። (📖 7.1.1)" }

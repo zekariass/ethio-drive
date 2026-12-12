@@ -1,0 +1,96 @@
+# Questions whose primary book section is 3.1.4 (vehicle body).
+# Written in our own words against facts/3.1.4.md. Upserted by code.
+
+- code: q-3.1.4-001
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.4-F01"
+  text: { am: "የተሽከርካሪ አካል (ቦዲ) ቅርጹና ይዘቱ በምን ይለያያል?" }
+  options:
+    - { text: { am: "ተሽከርካሪው በሚሰጠው አገልግሎት ዓይነት" }, correct: true }
+    - { text: { am: "ተሽከርካሪው በያዘው የሞተር ዓይነትና የሲሊንደር ብዛት" } }
+    - { text: { am: "ተሽከርካሪው ባሉት የጎማዎች ብዛት" } }
+    - { text: { am: "አሽከርካሪው ወይም ባለንብረቱ በሚወደው ቀለም" } }
+  explanation: { am: "የተሽከርካሪ አካል ከዋና ዋና ክፍሎች አንዱ ሲሆን ቅርጹና ይዘቱ ተሽከርካሪው በሚሰጠው አገልግሎት ዓይነት ይለያያል፤ ለምሳሌ የጭነትና የህዝብ ትራንስፖርት ተሽከርካሪ አካል። (📖 3.1.4)" }
+
+- code: q-3.1.4-002
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.4-F02"
+  text: { am: "የጭነት ተሽከርካሪ አካል ዋና ዓላማ ምንድን ነው?" }
+  options:
+    - { text: { am: "ጭነቱ በቦታው ሳይነቃነቅ፣ ሳይንቀሳቀስና ሳይበላሽ እንዲጓጓዝ ማድረግ" }, correct: true }
+    - { text: { am: "ተሳፋሪዎችን ከጸሐይ፣ ከዝናብ፣ ከአቧራና ከንፋስ መከላከል" } }
+    - { text: { am: "በተሽከርካሪው ላይ ያሉትን ክፍሎች በሙሉ በአንድ ላይ አቅፎ መሸከም" } }
+    - { text: { am: "በወጣ ገባ መንገድ ላይ የተሽከርካሪውን እንቅስቃሴ ማለስለስና ንዝረትን መቀነስ" } }
+  explanation: { am: "የጭነት ተሽከርካሪ አካል ጭነት የሚጫንበት ክፍል ሲሆን ጭነቱ በትክክለኛ ቦታው ሳይነቃነቅ፣ ሳይንቀሳቀስና ሳይበላሽ እንዲጓጓዝ ያስችላል። ሁሉንም ክፍሎች የሚሸከመው ቻንሲ፣ እንቅስቃሴውን የሚያለሰልሱት ደግሞ ተሸካሚ ክፍሎች ናቸው። (📖 3.1.4)" }
+
+- code: q-3.1.4-003
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.4-F03"
+  text: { am: "አሽከርካሪውና ተሳፋሪዎች የሚጓዙበት፣ በቂ ስፋትና የመቀመጫ ወንበሮች ያሉት የተሽከርካሪ ክፍል የትኛው ነው?" }
+  options:
+    - { text: { am: "የህዝብ ትራንስፖርት ተሽከርካሪ አካል" }, correct: true }
+    - { text: { am: "የጭነት ተሽከርካሪ አካል (የጭነት መጫኛ ክፍል)" } }
+    - { text: { am: "የተሽከርካሪው ቻንሲ (መሰረት)" } }
+    - { text: { am: "የተሽከርካሪው ተሸካሚ (አረግራጊ) ክፍሎች" } }
+  explanation: { am: "የህዝብ ትራንስፖርት ተሽከርካሪ አካል አሽከርካሪውና ተሳፋሪዎች የሚጓዙበት ክፍል ሲሆን በቂ ስፋትና የመቀመጫ ወንበሮች አሉት። (📖 3.1.4)" }
+
+- code: q-3.1.4-004
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.4-F04"
+  text: { am: "በህዝብ ትራንስፖርት ተሽከርካሪ አካል ላይ በሮች፣ መስኮቶችና መስታወቶች የተገጠሙት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ተሳፋሪዎችን ከጸሐይ፣ ከዝናብ፣ ከአቧራና ከንፋስ ለመከላከል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን አጠቃላይ ክብደት ለመቀነስና ነዳጅ ለመቆጠብ" } }
+    - { text: { am: "የተጫነው ጭነት በጉዞ ላይ እንዳይነቃነቅ ለማድረግ" } }
+    - { text: { am: "የሞተሩን ክፍል ለማቀዝቀዝ" } }
+  explanation: { am: "በሮች፣ መስኮቶችና መስታወቶች ተሳፋሪዎችን ከጸሐይ፣ ከዝናብ፣ ከአቧራ፣ ከንፋስና ከመሳሰሉት ይከላከላሉ። (📖 3.1.4)" }
+
+- code: q-3.1.4-005
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.4-F05"
+  text: { am: "የህዝብ ትራንስፖርት ተሽከርካሪ አካል የተለያየ ጥንካሬ ካላቸው የብረት ዓይነቶች የሚሰራው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ድንገተኛ አደጋ ሲደርስ በተሳፋሪዎች ላይ የሚደርሰውን ጉዳት ለመቀነስ" }, correct: true }
+    - { text: { am: "ተሽከርካሪው በዳገት ላይ በፍጥነት እንዲወጣና በቁልቁለት ላይ እንዲረጋጋ ለማድረግ" } }
+    - { text: { am: "ተሳፋሪዎችን ከአቧራና ከንፋስ ለመከላከል" } }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ ፍጆታና የጥገና ወጪ ለመቀነስ" } }
+  explanation: { am: "የተሳፋሪ ተሽከርካሪ አካል የተለያየ ጥንካሬ ካላቸው ብረቶች የሚሰራው ድንገተኛ አደጋ ሲደርስ በተሳፋሪዎች ላይ የሚደርሰውን ጉዳት ለመቀነስ ነው። ከአቧራና ከንፋስ የሚከላከሉት በሮች፣ መስኮቶችና መስታወቶች ናቸው። (📖 3.1.4)" }
+
+- code: q-3.1.4-006
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.4-F01"
+  text: { am: "የጭነት ተሽከርካሪና የህዝብ ትራንስፖርት ተሽከርካሪ አካል የሚሰጡት አገልግሎት ስለሚለያይ ቅርጻቸውና ይዘታቸውም ይለያያል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የተሽከርካሪ አካል ቅርጹና ይዘቱ ተሽከርካሪው በሚሰጠው አገልግሎት ዓይነት ይለያያል። (📖 3.1.4)" }

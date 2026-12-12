@@ -1,0 +1,160 @@
+# Questions whose primary book section is 5.5 (keeping trip information: the sample information form).
+# Written in our own words against facts/5.5.md. Upserted by code.
+
+- code: q-5.5-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.5-F01"
+  text: { am: "የጉዞ መረጃዎች የሚባሉት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የጉዞውን ሁኔታ የሚያሳዩና ከሌሎች አካላት የተገኙትንም የሚጨምሩ" }, correct: true }
+    - { text: { am: "አሽከርካሪው ራሱ በጉዞ ላይ በአይኑ ያያቸውና የሰማቸው ነገሮች ብቻ" } }
+    - { text: { am: "ከጉዞ በኋላ የሚቀርቡ የተሽከርካሪው የነዳጅና የጥገና ደረሰኞች ብቻ" } }
+    - { text: { am: "የተሳፋሪዎች የስም ዝርዝርና የትኬት ቁጥሮች ብቻ" } }
+  explanation: { am: "የጉዞ መረጃዎች የጉዞውን አጠቃላይ ሁኔታ የሚያሳዩ ሲሆኑ ከሌሎች አካላት የተገኙ መረጃዎችንም ይጨምራሉ። (📖 5.5)" }
+
+- code: q-5.5-002
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.5-F01"
+  text: { am: "የጉዞ መረጃዎች ከሌሎች አካላት የተገኙ መረጃዎችን አያካትቱም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የጉዞ መረጃዎች የጉዞውን አጠቃላይ ሁኔታ ከማሳየታቸውም በላይ ከሌሎች አካላት የተገኙ መረጃዎችንም ይጨምራሉ። (📖 5.5)" }
+
+- code: q-5.5-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.5-F03"
+  text: { am: "በጉዞ መረጃ መመዝገቢያ ቅጽ ላይ ስለሚጓዙበት መንገድ ከሌሎች አካላት የተገኙ መረጃዎች የሚመዘገቡት በየትኛው ክፍል ነው?" }
+  options:
+    - { text: { am: "የመንገዱ አጠቃላይ ሁኔታ" }, correct: true }
+    - { text: { am: "የተሽከርካሪው ሁኔታ" } }
+    - { text: { am: "በመስመሩ ላይ ያሉ ማህበረሰቦች" } }
+    - { text: { am: "አጋር የትራንስፖርት አገልግሎት ሰጪዎች" } }
+  explanation: { am: "ስለሚጓዙበት መንገድ ከሌሎች አካላት የተገኙ መረጃዎች በቅጹ የመንገዱ አጠቃላይ ሁኔታ በሚለው ክፍል ይመዘገባሉ። (📖 5.5)" }
+
+- code: q-5.5-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.5-F02 fact:5.5-F06 fact:5.5-F07"
+  text: { am: "ከሚከተሉት ውስጥ የጉዞ መረጃዎችን በሚመዘግበው ናሙና ቅጽ ላይ የሌለው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው ደሞዝና የስራ ልምድ" }, correct: true }
+    - { text: { am: "የጉዞ መስመር" } }
+    - { text: { am: "በመስመሩ ላይ ያሉ ማህበረሰቦች" } }
+    - { text: { am: "የተሽከርካሪው ሁኔታ" } }
+  explanation: { am: "ቅጹ የጉዞ መስመርን፣ የመንገዱን አጠቃላይ ሁኔታ፣ አደጋ ሲያጋጥም የሚነገራቸውን አካላት፣ አጋር የትራንስፖርት አገልግሎት ሰጪዎችን፣ በመስመሩ ያሉ ማህበረሰቦችንና የተሽከርካሪውን ሁኔታ ይመዘግባል፤ ደሞዝ በቅጹ ላይ የለም። (📖 5.5)" }
+
+- code: q-5.5-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.5-F04"
+  text: { am: "በጉዞ መረጃ ቅጹ «አደጋ ሲያጋጥም መረጃ የሚሰጣቸው አካላት» በሚለው ክፍል ስር የሚመዘገቡት ስልኮች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የፖሊስ ጣቢያ፣ የሆስፒታልና የኢንሹራንስ ስልኮች" }, correct: true }
+    - { text: { am: "የሆቴል፣ የምግብ ቤትና የሻይ ቤት ስልኮች" } }
+    - { text: { am: "የነዳጅ ማደያ፣ የጎማ ቤትና የመኪና ማጠቢያ ስልኮች" } }
+    - { text: { am: "የተሳፋሪዎች ቤተሰቦችና የጓደኞች ስልኮች" } }
+  explanation: { am: "አደጋ ሲያጋጥም መረጃ የሚሰጣቸው አካላት ክፍል የቀጣሪውን ድርጅት ወይም የባለንብረቱን ስም፣ ስልክና የቤት ቁጥር፣ የፖሊስ ጣቢያ፣ የሆስፒታልና የኢንሹራንስ ስልኮችን ይይዛል። (📖 5.5)" }
+
+- code: q-5.5-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.5-F04"
+  text: { am: "አደጋ ሲያጋጥም መረጃ እንዲደርሰው በጉዞ መረጃ ቅጹ ላይ ስለ ቀጣሪው ድርጅት ወይም ስለ ባለንብረቱ የሚመዘገበው የቱ ነው?" }
+  options:
+    - { text: { am: "ስሙ፣ ስልኩና የቤት ቁጥሩ" }, correct: true }
+    - { text: { am: "የባንክ ሂሳብ ቁጥሩና የሀብቱ መጠን" } }
+    - { text: { am: "የትምህርት ደረጃውና የስራ ልምዱ" } }
+    - { text: { am: "የተወለደበት ቀንና ሀይማኖቱ" } }
+  explanation: { am: "አደጋ ሲደርስ በፍጥነት ለማሳወቅ እንዲቻል የቀጣሪው ድርጅት ወይም የባለንብረቱ ስም፣ ስልክና የቤት ቁጥር በቅጹ ላይ ይመዘገባል። (📖 5.5)" }
+
+- code: q-5.5-007
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.5-F05"
+  text: { am: "በጉዞ መረጃ ቅጹ «አጋር የትራንስፖርት አገልግሎት ሰጪዎች» በሚለው ክፍል ስር የሚመዘገበው ምንድን ነው?" }
+  options:
+    - { text: { am: "በመስመሩ ከተሞች ያሉ የትራንስፖርት ድርጅቶችና ማህበራት አድራሻና ስልክ" }, correct: true }
+    - { text: { am: "በመስመሩ ላይ ያሉ ማህበረሰቦች እምነት፣ ቋንቋ፣ ወግና ባህል" } }
+    - { text: { am: "የተሽከርካሪው የቴክኒክ ብቃት ሁኔታና የጎደሉ ክፍሎች" } }
+    - { text: { am: "የቀጣሪው ድርጅት፣ የፖሊስ ጣቢያዎች፣ የሆስፒታሎችና የኢንሹራንስ ስልኮች" } }
+  explanation: { am: "በዚህ ክፍል በሚጓዙባቸው ከተሞች የትራንስፖርት አገልግሎት የሚሰጡ ድርጅቶች፣ ማህበራት ወይም ግለሰቦች አድራሻና ስልክ ይመዘገባል። (📖 5.5)" }
+
+- code: q-5.5-008
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.5-F06"
+  text: { am: "በጉዞ መረጃ ቅጹ ላይ በመስመሩ ስለሚገኙ ማህበረሰቦች የሚያዘው መረጃ ምንን ይመለከታል?" }
+  options:
+    - { text: { am: "የማህበረሰቦቹን እምነት፣ ቋንቋ፣ ወግና ባህል" }, correct: true }
+    - { text: { am: "የማህበረሰቦቹን የገቢ መጠንና ሀብት" } }
+    - { text: { am: "የማህበረሰቦቹን የተሽከርካሪ ብዛት" } }
+    - { text: { am: "የማህበረሰቦቹን የትምህርት ቤቶችና የገበያ ቦታዎች ስም" } }
+  explanation: { am: "ስለ መስመሩ ማህበረሰቦች እምነት፣ ቋንቋ፣ ወግና ባህል በመጠኑ የተገኘ መረጃ በቅጹ ላይ ይያዛል። (📖 5.5)" }
+
+- code: q-5.5-009
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.5-F07"
+  text: { am: "በጉዞ መረጃ ቅጹ «የተሽከርካሪው ሁኔታ» በሚለው ክፍል ስር የሚመዘገበው ምንድን ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪው የቴክኒክ ብቃት ሁኔታ" }, correct: true }
+    - { text: { am: "የተሽከርካሪው የገበያ ዋጋ" } }
+    - { text: { am: "የተሽከርካሪው የቀድሞ ባለቤቶች ስም" } }
+    - { text: { am: "የተሽከርካሪው ቀለምና የውስጥ ማስጌጫ" } }
+  explanation: { am: "የተሽከርካሪው ሁኔታ በሚለው ክፍል የተሽከርካሪው የቴክኒክ ብቃት ሁኔታ ይመዘገባል። (📖 5.5)" }
+
+- code: q-5.5-010
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.5-F04"
+  text: { am: "በጉዞ ላይ አደጋ ደርሶ አሽከርካሪው ወዲያውኑ ፖሊስንና ቀጣሪውን ድርጅት ማሳወቅ አለበት። አስቀድሞ በጉዞ መረጃ ቅጹ የትኛው ክፍል ላይ የተመዘገበ መረጃ ይረዳዋል?" }
+  options:
+    - { text: { am: "አደጋ ሲያጋጥም መረጃ የሚሰጣቸው አካላት" }, correct: true }
+    - { text: { am: "በመስመሩ ላይ ያሉ ማህበረሰቦች" } }
+    - { text: { am: "አጋር የትራንስፖርት አገልግሎት ሰጪዎች" } }
+    - { text: { am: "የተሽከርካሪው ሁኔታ" } }
+  explanation: { am: "የቀጣሪው ድርጅት ወይም የባለንብረቱ፣ የፖሊስ ጣቢያ፣ የሆስፒታልና የኢንሹራንስ ስልኮች አስቀድመው የሚመዘገቡት አደጋ ሲያጋጥም መረጃ የሚሰጣቸው አካላት በሚለው ክፍል ነው። (📖 5.5)" }

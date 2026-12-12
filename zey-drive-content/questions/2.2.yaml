@@ -1,0 +1,188 @@
+# Questions whose primary book section is 2.2 (readiness and arousal).
+# Written in our own words against facts/2.2.md. Upserted by code.
+
+- code: q-2.2-001
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.2-F01"
+  text: { am: "\"የማሽከርከር ስነ-ባህሪያዊ ጉዳዮች\" ተብለው የቀረቡት ሁለቱ ጉዳዮች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ዝግጁነትና መነቃቃት" }, correct: true }
+    - { text: { am: "ትኩረትና ማስተዋል" } }
+    - { text: { am: "እሴቶችና የግል ፍላጎት" } }
+    - { text: { am: "ትዕግስትና ትብብር" } }
+  explanation: { am: "ይህ ክፍል ዝግጁነትና መነቃቃት የተባሉ ሁለት የማሽከርከር ስነ-ባህሪያዊ ጉዳዮችን ያብራራል። (📖 2.2)" }
+
+- code: q-2.2-002
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.2-F02"
+  text: { am: "ዝግጁነት የየትኞቹ የጋራ ውጤት ነው?" }
+  options:
+    - { text: { am: "የብስለት፣ የችሎታ፣ የትምህርትና የመነሳሳት" }, correct: true }
+    - { text: { am: "የስሜት፣ የትኩረት፣ የማስተዋልና የውሳኔ" } }
+    - { text: { am: "የኃላፊነት፣ የደህንነት፣ የብቃትና የትዕግስት" } }
+    - { text: { am: "የትዕግስት፣ የትኩረት፣ የጥንቃቄና የመተባበር" } }
+  explanation: { am: "ዝግጁነት የብስለት፣ የችሎታ፣ የትምህርትና የመነሳሳት የጋራ ውጤት ነው። (📖 2.2)" }
+
+- code: q-2.2-003
+  type: TRUE_FALSE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.2-F02"
+  text: { am: "ዝግጁነት የሚገኘው በችሎታ ብቻ ነው፤ ብስለትና ትምህርት ድርሻ የላቸውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ዝግጁነት የብስለት፣ የችሎታ፣ የትምህርትና የመነሳሳት የጋራ ውጤት ነው። (📖 2.2)" }
+
+- code: q-2.2-004
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.2-F04"
+  text: { am: "ህመም የአሽከርካሪውን የትኞቹን ችሎታዎች ሊቀንስ ይችላል?" }
+  options:
+    - { text: { am: "የማስተዋልና የመወሰን ችሎታን እንዲሁም አካላዊ ቅልጥፍናን" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የፍሬንና የመሪ ብቃት" } }
+    - { text: { am: "የመንገዱን ታይነትና የብርሃን መጠን" } }
+    - { text: { am: "በትምህርት የተገኘውን የመንገድ ምልክቶች ትርጉም የማወቅ እውቀትን ብቻ" } }
+  explanation: { am: "ህመም የማስተዋልና የመወሰን ችሎታን እንዲሁም አካላዊ ቅልጥፍናን ሊቀንስ ስለሚችል የታመመ አሽከርካሪ አደጋን ተከላክሎ ለማሽከርከር ብቁ ላይሆን ይችላል። (📖 2.2)" }
+
+- code: q-2.2-005
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.2-F03 fact:2.2-F04"
+  text: { am: "አንድ አሽከርካሪ ረጅም ጉዞ ሊጀምር ሲል የህመም ስሜት ይሰማዋል። በዝግጁነት መርህ መሰረት ትክክለኛው አስተሳሰብ የትኛው ነው?" }
+  options:
+    - { text: { am: "ህመሙ የማስተዋልና የመወሰን ችሎታን ስለሚቀንስ ብቁ መሆኑን ማጤን" }, correct: true }
+    - { text: { am: "ህመም በማሽከርከር ችሎታ ላይ ምንም ተጽዕኖ ስለሌለው እንደተለመደው መጓዝ" } }
+    - { text: { am: "ህመሙ ሳይባባስ ፍጥነቱን ጨምሮ ጉዞውን በአጭር ጊዜ መጨረስ" } }
+    - { text: { am: "ስለ ህመሙ ለተሳፋሪዎች ብቻ ነግሮ ጉዞውን እንደታቀደው መቀጠል" } }
+  explanation: { am: "ጤነኛ መሆንን ማረጋገጥ የዝግጁነት መገለጫ ነው። ህመም የማስተዋል፣ የመወሰንና የአካል ቅልጥፍናን ስለሚቀንስ የታመመ አሽከርካሪ አደጋን ተከላክሎ ለማሽከርከር ብቁ ላይሆን ይችላል። (📖 2.2)" }
+
+- code: q-2.2-006
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.2-F03 fact:2.2-F05 fact:2.2-F06"
+  text: { am: "ከማሽከርከር በፊት ሊታዩ ከሚገባቸው የዝግጁነት መገለጫዎች ውስጥ የማይካተተው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጉዞውን በተቻለ ፍጥነት ለመጨረስ መወሰን" }, correct: true }
+    - { text: { am: "ጤነኛ መሆንን ማረጋገጥ" } }
+    - { text: { am: "መፈተሽ ያለበትን መፈተሽና መስተካከል ያለበትን ማስተካከል" } }
+    - { text: { am: "የመንገድ፣ የአየርና የትራፊክ ሁኔታ ሊፈጥር የሚችለውን ችግር አስቀድሞ መገመት" } }
+  explanation: { am: "የዝግጁነት መገለጫዎች ጤነኛ መሆንን ማረጋገጥ፣ መፈተሽና ማስተካከል እንዲሁም የመንገድ፣ የአየርና የትራፊክ ችግሮችን አስቀድሞ መገመት ናቸው። በፍጥነት ለመጨረስ መወሰን ከነዚህ ውስጥ የለም። (📖 2.2)" }
+
+- code: q-2.2-007
+  type: TRUE_FALSE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.2-F05"
+  text: { am: "ከማሽከርከር በፊት መፈተሽ ያለበትን መፈተሽና መስተካከል ያለበትን ማስተካከል የዝግጁነት መገለጫ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። መፈተሽና ማስተካከል ከማሽከርከር በፊት ከሚታዩ የዝግጁነት መገለጫዎች አንዱ ነው። (📖 2.2)" }
+
+- code: q-2.2-008
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.2-F06"
+  text: { am: "አንድ አሽከርካሪ ከጉዞ በፊት መንገዱ፣ የአየሩ ሁኔታና ትራፊኩ በጉዞው ላይ ሊፈጥሩ የሚችሉትን ችግር ያስባል። ይህ የየትኛው መገለጫ ነው?" }
+  options:
+    - { text: { am: "የዝግጁነት" }, correct: true }
+    - { text: { am: "የመነቃቃት" } }
+    - { text: { am: "የስሜት ባህሪ" } }
+    - { text: { am: "የክህሎት ባህሪ" } }
+  explanation: { am: "የመንገድ፣ የአየርና የትራፊክ ሁኔታ ሊፈጥር የሚችለውን ችግር አስቀድሞ መገመት ከማሽከርከር በፊት ከሚታዩ የዝግጁነት መገለጫዎች አንዱ ነው። (📖 2.2)" }
+
+- code: q-2.2-009
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.2-F07"
+  text: { am: "መነቃቃት ምንድን ነው?" }
+  options:
+    - { text: { am: "ባህሪን ወደ ግብ የሚያንቀሳቅስ ውስጣዊ ሂደት" }, correct: true }
+    - { text: { am: "የብስለት፣ የችሎታ፣ የትምህርትና የመነሳሳት የጋራ ውጤት" } }
+    - { text: { am: "ከሚደርሱ መረጃዎች መካከል ዋናውን የመምረጥ ሂደት" } }
+    - { text: { am: "የስሜት ህዋሳት ከአካባቢ ቀስቃሽ ነገሮች ጋር የሚያደርጉት የመጀመሪያ ግንኙነት" } }
+  explanation: { am: "መነቃቃት በሰዎች ውስጥ ያለ ሁኔታ ሆኖ ባህሪን ወደ ግብ የሚያንቀሳቅስ ሂደት ነው። የጋራ ውጤቱ ዝግጁነት፣ መረጃ መምረጥ ደግሞ ትኩረት ነው። (📖 2.2)" }
+
+- code: q-2.2-010
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.2-F08"
+  text: { am: "መነቃቃት ለባህሪ ምን ያስችላል?" }
+  options:
+    - { text: { am: "ባህሪ እንዲመራና ተጠናክሮ እንዲቀጥል" }, correct: true }
+    - { text: { am: "ስሜት ህዋሳት መረጃ እንዲሰበስቡ" } }
+    - { text: { am: "ተሽከርካሪው ከጉዞ በፊት እንዲፈተሽ" } }
+    - { text: { am: "የመጣ መረጃ ትርጉም እንዲሰጠው" } }
+  explanation: { am: "መነቃቃት ባህሪ እንዲመራና ተጠናክሮ እንዲቀጥል ያስችላል፤ ባህሪን ወደ ግብ የሚያንቀሳቅስ ሂደት ነው። (📖 2.2)" }
+
+- code: q-2.2-011
+  type: TRUE_FALSE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.2-F07"
+  text: { am: "መነቃቃት ከሰው ውጭ ባለ ነገር ብቻ የሚፈጠር እንጂ በሰው ውስጥ ያለ ሁኔታ አይደለም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መነቃቃት በሰዎች ውስጥ ያለ ሁኔታ ሆኖ ባህሪን ወደ ግብ የሚያንቀሳቅስ ሂደት ነው። (📖 2.2)" }
+
+- code: q-2.2-012
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.2-F03 fact:2.2-F05 fact:2.2-F06"
+  text: { am: "አንድ አሽከርካሪ ጤነኛ መሆኑን አረጋግጧል፤ ተሽከርካሪውንም ፈትሾ አስተካክሏል። ነገር ግን በተራራማው መንገድ ላይ ከባድ ዝናብ እንደሚጠበቅ አላሰበም። ይህ አሽከርካሪ ያላሟላው የዝግጁነት መገለጫ የትኛው ነው?" }
+  options:
+    - { text: { am: "የመንገድ፣ የአየርና የትራፊክ ችግሮችን አስቀድሞ መገመት" }, correct: true }
+    - { text: { am: "ከማሽከርከር በፊት ጤነኛ መሆንን በሚገባ ማረጋገጥ" } }
+    - { text: { am: "መፈተሽ ያለበትን መፈተሽና መስተካከል ያለበትን ማስተካከል" } }
+    - { text: { am: "ባህሪን ወደ ግብ የሚያንቀሳቅስ መነቃቃት እንዲኖር ማድረግ" } }
+  explanation: { am: "ጤንነትን ማረጋገጥና መፈተሽ ተሟልተዋል፤ የጎደለው የመንገድ፣ የአየርና የትራፊክ ሁኔታ በአነዳድ ላይ ሊፈጥር የሚችለውን ችግር አስቀድሞ መገመት ነው። (📖 2.2)" }

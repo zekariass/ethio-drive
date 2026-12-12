@@ -1,0 +1,48 @@
+# Questions whose primary book section is 6.0 (chapter 6 introduction).
+# Written in our own words against facts/6.0.md. Upserted by code.
+
+- code: q-6.0-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.0-F01"
+  text: { am: "የደረቅ ጭነት አሽከርካሪዎች ጭነትን ከቦታ ወደ ቦታ ሲያጓጉዙ በቂ መረጃ ሊኖራቸው የሚገባው ስለ ምን ነው?" }
+  options:
+    - { text: { am: "ስለሚጭኑት ጭነት ዓይነትና ስለሚያደርጉት ጉዞ" }, correct: true }
+    - { text: { am: "ስለ ተሽከርካሪው የፋብሪካ ታሪክና የገበያ ዋጋ" } }
+    - { text: { am: "ስለ ሌሎች አሽከርካሪዎች የጉዞ እቅድና መዳረሻ" } }
+    - { text: { am: "ስለ ጭነቱ ባለቤት የግል ገቢ" } }
+  explanation: { am: "ጭነትን በደህና ለማጓጓዝ አሽከርካሪው የሚጭነውን ጭነት ዓይነትና የሚያደርገውን ጉዞ በሚገባ ማወቅ አለበት። (📖 6.0)" }
+
+- code: q-6.0-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.0-F02"
+  text: { am: "ደረቅ ጭነት የሚያጓጉዝ አሽከርካሪ በጉዞ ላይ አደጋ እንዳይደርስ የመከላከል ኃላፊነቱ በማን ወይም በምን ላይ ነው?" }
+  options:
+    - { text: { am: "በራሱ፣ በተሽከርካሪው፣ በጭነቱና በሌሎች ሰዎች ላይ" }, correct: true }
+    - { text: { am: "በጭነቱና በጭነቱ ባለቤት ንብረትና ገንዘብ ላይ ብቻ" } }
+    - { text: { am: "በተሽከርካሪውና በሚጓዝበት መንገድ ላይ ብቻ" } }
+    - { text: { am: "በራሱ፣ በረዳቱ፣ በተሳፋሪዎቹና በቤተሰቡ ላይ ብቻ" } }
+  explanation: { am: "አሽከርካሪው ከጉዞው በፊት በራሱ፣ በተሽከርካሪው፣ በጭነቱና በሌሎች ሰዎች ላይ አደጋ እንዳይደርስ የመከላከል ኃላፊነት እንዳለበት ማወቅ አለበት። (📖 6.0)" }
+
+- code: q-6.0-003
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.0"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.0-F02"
+  text: { am: "የደረቅ ጭነት አሽከርካሪ ለጭነቱ ደህንነት ብቻ እንጂ በሌሎች ሰዎች ላይ ለሚደርስ አደጋ የመከላከል ኃላፊነት የለበትም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የአሽከርካሪው ኃላፊነት ጭነቱን ብቻ ሳይሆን ራሱን፣ ተሽከርካሪውንና ሌሎች ሰዎችን ከአደጋ መጠበቅንም ያካትታል። (📖 6.0)" }

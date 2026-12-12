@@ -1,0 +1,66 @@
+# Questions whose primary book section is 5.8.1 (main junctions and well-known places).
+# Written in our own words against facts/5.8.1.md. Upserted by code.
+
+- code: q-5.8.1-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.1-F01"
+  text: { am: "የጉዞ መስመር ሲመረጥ በተቻለ መጠን ግምት ውስጥ መግባት ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "ከሌሎች መንገዶች ጋር ያለው ግንኙነት" }, correct: true }
+    - { text: { am: "መስመሩ የተሰየመበት ስምና ታሪኩ" } }
+    - { text: { am: "በመስመሩ ዳር ያሉ ቤቶችና ህንጻዎች ቀለም" } }
+    - { text: { am: "መስመሩ የተሰራበት ዓመትና ተቋራጩ" } }
+  explanation: { am: "የጉዞ መስመር ሲመረጥ መስመሩ ከሌሎች መንገዶች ጋር ያለው ግንኙነት በተቻለ መጠን ግምት ውስጥ ይገባል። (📖 5.8.1)" }
+
+- code: q-5.8.1-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.1-F02"
+  text: { am: "ከሌሎች መንገዶች ጋር በደንብ የተገናኘ መስመር መምረጥ አሽከርካሪውን ምን ያግዘዋል?" }
+  options:
+    - { text: { am: "በቀላሉ አቅጣጫ ለመቀየር" }, correct: true }
+    - { text: { am: "የፍጥነት ወሰንን ለማለፍ" } }
+    - { text: { am: "የጉዞ ሰነዶችን ላለመያዝ" } }
+    - { text: { am: "ከአቅም በላይ ለመጫን" } }
+  explanation: { am: "ከሌሎች መንገዶች ጋር የተገናኘ መስመር አስፈላጊ ሲሆን በቀላሉ አቅጣጫ ለመቀየር ያስችላል። (📖 5.8.1)" }
+
+- code: q-5.8.1-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.1-F03"
+  text: { am: "ከሌሎች መንገዶች ጋር ግንኙነት ያለው መስመር ከአቅጣጫ ለውጥ በተጨማሪ ምን ያስችላል?" }
+  options:
+    - { text: { am: "የተለያዩ ድጋፎችንና አገልግሎቶችን ለመምረጥ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ጥገናና ምርመራ ሙሉ በሙሉ ለማስቀረት" } }
+    - { text: { am: "ረጅም ጉዞውን ያለ ተጨማሪ ነዳጅ ለማጠናቀቅ" } }
+    - { text: { am: "ከጉዞ በኋላ የጉዞ ሪፖርት ቅጽ ላለመሙላት" } }
+  explanation: { am: "ከሌሎች መንገዶች ጋር የተገናኘ መስመር የተለያዩ ድጋፎችን፣ እርዳታዎችንና አገልግሎቶችን ለመምረጥ ያስችላል። (📖 5.8.1)" }
+
+- code: q-5.8.1-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.1-F04"
+  text: { am: "የተለያዩ አገልግሎቶች የሚገኙበትን መንገድ በተመለከተ የትኛው አባባል ትክክል ነው?" }
+  options:
+    - { text: { am: "በደረጃው ከፍ ያለ መንገድ ነው" }, correct: true }
+    - { text: { am: "በደረጃው ዝቅተኛ መንገድ ነው" } }
+    - { text: { am: "ሁልጊዜ ኮረኮንች መንገድ ነው" } }
+    - { text: { am: "ከሌሎች መንገዶች ጋር ግንኙነት የሌለው ነው" } }
+  explanation: { am: "የተለያዩ አገልግሎቶች የሚገኙበት መንገድ በደረጃው ከፍ ያለ ነው፤ ለዚህም ነው ከሌሎች መንገዶች ጋር የተገናኘ መስመር አገልግሎቶችን ለመምረጥ የሚያስችለው። (📖 5.8.1)" }

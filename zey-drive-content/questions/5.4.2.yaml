@@ -1,0 +1,112 @@
+# Questions whose primary book section is 5.4.2 (work-related documents).
+# Written in our own words against facts/5.4.2.md. Upserted by code.
+
+- code: q-5.4.2-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.2-F01"
+  text: { am: "ከስራ ጋር ግንኙነት ያላቸው ሰነዶች በዋናነት የሚገልጹት ምንን ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው የሚያጓጉዘውን ጭነት ሁኔታ" }, correct: true }
+    - { text: { am: "የአሽከርካሪውን የግል ማንነት" } }
+    - { text: { am: "በመስመሩ ላይ ያለውን የአየር ሁኔታ" } }
+    - { text: { am: "በመስመሩ ላይ የሚኖረውን ማህበረሰብ ባህል" } }
+  explanation: { am: "ከስራ ጋር ግንኙነት ያላቸው ሰነዶች አሽከርካሪው የሚያጓጉዘውን ጭነት ሁኔታ የሚገልጹ ማስረጃዎች ናቸው፤ የግል ማንነትን የሚገልጹት የግል መገለጫ ማስረጃዎች ናቸው። (📖 5.4.2)" }
+
+- code: q-5.4.2-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.2-F02"
+  text: { am: "ከሚከተሉት ውስጥ ከስራ ጋር ግንኙነት ካላቸው ሰነዶች መካከል የሚመደበው የቱ ነው?" }
+  options:
+    - { text: { am: "የጭነቱ የይለፍ (የመውጫ) ፈቃድ" }, correct: true }
+    - { text: { am: "የአሽከርካሪው ፓስፖርት" } }
+    - { text: { am: "የአሽከርካሪው መታወቂያ ካርድ" } }
+    - { text: { am: "የአሽከርካሪው መንጃ ፈቃድ" } }
+  explanation: { am: "ለጭነቱ የተሰጠ የይለፍ (የመውጫ) ፈቃድ ስለ ጭነቱ የሚገልጽ ከስራ ጋር የተያያዘ ሰነድ ነው፤ ፓስፖርት፣ መታወቂያና መንጃ ፈቃድ የግል መገለጫ ማስረጃዎች ናቸው። (📖 5.4.2)" }
+
+- code: q-5.4.2-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.2-F03"
+  text: { am: "ጭነቱ ፍተሻ እንደማያስፈልገው የሚገልጽ ደብዳቤ ከየትኛው የሰነድ ዓይነት ይመደባል?" }
+  options:
+    - { text: { am: "ከስራ ጋር ግንኙነት ካላቸው ሰነዶች" }, correct: true }
+    - { text: { am: "ከአሽከርካሪው የግል መገለጫ ማስረጃዎች" } }
+    - { text: { am: "ከአሰሪው ድርጅት የስራ መመሪያዎች" } }
+    - { text: { am: "ከጉዞ መስመሩ የመንገድ ካርታ ምልክቶች" } }
+  explanation: { am: "ጭነቱ ፍተሻ እንደማያስፈልገው የሚገልጸው ደብዳቤ ስለ ጭነቱ ሁኔታ ስለሚገልጽ ከስራ ጋር ግንኙነት ካላቸው ሰነዶች አንዱ ነው። (📖 5.4.2)" }
+
+- code: q-5.4.2-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.2-F04 fact:5.4.2-F05 fact:5.4.2-F06"
+  text: { am: "ከሚከተሉት ውስጥ ከስራ ጋር ግንኙነት ካላቸው ሰነዶች መካከል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው ፓስፖርት" }, correct: true }
+    - { text: { am: "የጭነት ዓይነት መግለጫ" } }
+    - { text: { am: "የኢንሹራንስ ምስክር ወረቀት" } }
+    - { text: { am: "የስራ ሁኔታ መግለጫ" } }
+  explanation: { am: "የጭነት ዓይነት መግለጫ፣ የኢንሹራንስ ምስክር ወረቀትና የስራ ሁኔታ መግለጫ ከስራ ጋር የተያያዙ ሰነዶች ናቸው፤ ፓስፖርት ግን የግል መገለጫ ማስረጃ ነው። (📖 5.4.2)" }
+
+- code: q-5.4.2-005
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.4.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.4.2-F05"
+  text: { am: "የኢንሹራንስ ምስክር ወረቀት ከስራ ጋር ግንኙነት ካላቸው ሰነዶች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የኢንሹራንስ ምስክር ወረቀት ከይለፍ ፈቃድ፣ ከጭነት ዓይነት መግለጫና ከስራ ሁኔታ መግለጫ ጋር ከስራ ጋር ግንኙነት ካላቸው ሰነዶች ይመደባል። (📖 5.4.2)" }
+
+- code: q-5.4.2-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.2-F07"
+  text: { am: "አሽከርካሪዎች ከስራ ጋር ግንኙነት ያላቸውን ሰነዶች በትክክል ይዘው መገኘት ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውንና የጭነቱን ህጋዊነት ስለሚያሳዩ" }, correct: true }
+    - { text: { am: "የአሽከርካሪውን የትምህርት ደረጃና የስራ ልምድ ስለሚያሳዩ" } }
+    - { text: { am: "በመስመሩ ያለውን የመንገድና የአየር ሁኔታ ስለሚገልጹ" } }
+    - { text: { am: "የነዳጅ ማደያዎችን መገኛ ስለሚያሳዩ" } }
+  explanation: { am: "እነዚህ ሰነዶች ተሽከርካሪውና የተጫነው ጭነት ህጋዊ መሆናቸውን ስለሚያሳዩ አሽከርካሪዎች በትክክል ይዘዋቸው መገኘት አለባቸው። (📖 5.4.2)" }
+
+- code: q-5.4.2-007
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.2-F08"
+  text: { am: "ጭነት የጫነ አሽከርካሪ በመንገድ ላይ በህግ አስከባሪ ተጠይቆ ስለ ጭነቱ በቂ ምላሽ እንዲሰጥ የሚረዳው የቱ ነው?" }
+  options:
+    - { text: { am: "ከስራ ጋር ግንኙነት ያላቸውን ሰነዶች መያዙ" }, correct: true }
+    - { text: { am: "የመስመሩን ዝርዝር የመንገድ ካርታ ይዞ መገኘቱ" } }
+    - { text: { am: "በመስመሩ ያሉ የሆቴሎችን ስልክ ቁጥር መያዙ" } }
+    - { text: { am: "የማስታወሻ ደብተሩን መያዙ" } }
+  explanation: { am: "ስለ ጭነቱ የሚገልጹት ከስራ ጋር የተያያዙ ሰነዶች በመንገድ ላይ ህግ አስከባሪ አካላት ለሚያቀርቡት ጥያቄ በቂ ምላሽ ለመስጠት ይረዳሉ። (📖 5.4.2)" }

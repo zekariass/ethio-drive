@@ -1,0 +1,144 @@
+# Questions whose primary book section is 3.5.11 (preventing breakdowns and minor repair).
+# Written in our own words against the checklist facts/3.5.11.md. Upserted by code.
+
+- code: q-3.5.11-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.11"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.11-F01"
+  text: { am: "አነስተኛ ጥገና ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው ቀላል የቴክኒክ ብልሽቶችን በራሱ እውቀት ማስተካከሉ" }, correct: true }
+    - { text: { am: "ሞተሩን ሙሉ በሙሉ ፈትቶ በጋራዥ ውስጥ በባለሙያ እንዲታደስ ማድረግ" } }
+    - { text: { am: "ተሽከርካሪውን በየዓመቱ ለቴክኒክ ምርመራ አቅርቦ ማሳለፍና ማስመዝገብ" } }
+    - { text: { am: "ማንኛውንም ብልሽት ትንሽም ቢሆን ለባለሙያ ብቻ መተው" } }
+  explanation: { am: "አነስተኛ ጥገና አሽከርካሪው ስለ ተሽከርካሪው ባለው መጠነኛ የጥገና እውቀት ቀላል የቴክኒክ ብልሽቶችን ራሱ ማስተካከሉ ነው። (📖 3.5.11)" }
+
+- code: q-3.5.11-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.11"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.11-F02"
+  text: { am: "የአነስተኛ ጥገና ዓላማ ምንድን ነው?" }
+  options:
+    - { text: { am: "ብልሽቱ ወደ ከፋ ደረጃ ከመድረሱ በፊት መከላከል" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ለሽያጭ ማዘጋጀት" } }
+    - { text: { am: "የተሽከርካሪውን ቀለም ማሳመር" } }
+    - { text: { am: "ከባድ ብልሽቶችን በሙሉ አሽከርካሪው እንዲጠግን ማድረግ" } }
+  explanation: { am: "የአነስተኛ ጥገና ዓላማ ብልሽቱ ወደ ከፋ ደረጃ ከመድረሱ በፊት መከላከል ነው። (📖 3.5.11)" }
+
+- code: q-3.5.11-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.11"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.11-F04"
+  text: { am: "አነስተኛ ጥገና በወቅቱ በአሽከርካሪው አቅም ሲከናወን ከሚያስገኛቸው ጥቅሞች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ሊደርስ የሚችልን የትራፊክ አደጋ አስቀድሞ ይከላከላል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የመጫን አቅም ከተፈቀደው በላይ ያሳድጋል" } }
+    - { text: { am: "የተሽከርካሪውን ሰርቪስ ጊዜ አላስፈላጊ ያደርጋል" } }
+    - { text: { am: "አሽከርካሪውን ከቴክኒክ ምርመራ ነጻ ያደርገዋል" } }
+  explanation: { am: "በወቅቱ የሚደረግ አነስተኛ ጥገና ሊደርስ የሚችልን የትራፊክ አደጋ አስቀድሞ ይከላከላል፤ ወጪንም ይቀንሳል። (📖 3.5.11)" }
+
+- code: q-3.5.11-004
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.11"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.11-F03"
+  text: { am: "በወቅቱ የሚደረግ አነስተኛ ጥገና አላስፈላጊ የገንዘብ፣ የጉልበት እና የጊዜ ወጪን ይቀንሳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ቀላል ብልሽት በወቅቱ ሲስተካከል ወደ ውድ ብልሽት አያድግም፤ ገንዘብ፣ ጉልበት እና ጊዜ ይቆጠባል። (📖 3.5.11)" }
+
+- code: q-3.5.11-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.11"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.11-F05"
+  text: { am: "ወቅታዊ የመከላከያ ጥገና የሚከናወነው በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "በተሽከርካሪው ማንዋል ላይ በተቀመጠው መሰረት" }, correct: true }
+    - { text: { am: "ብልሽት ባጋጠመ ቁጥር ብቻ፤ ሳይበላሽ አይደረግም" } }
+    - { text: { am: "በአሽከርካሪው ግምትና ፍላጎት ብቻ" } }
+    - { text: { am: "በትራፊክ ፖሊስ ወይም በመንገድ ተቆጣጣሪ ትዕዛዝ" } }
+  explanation: { am: "ወቅታዊ የመከላከያ ጥገና በተሽከርካሪው ማንዋል ላይ በተቀመጠው መሰረት የሚከናወን ጥገና ነው። (📖 3.5.11)" }
+
+- code: q-3.5.11-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.11"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.11-F06"
+  text: { am: "ወቅታዊ የመከላከያ ጥገና ለተሽከርካሪው ክፍሎች ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ደህንነታቸው ተጠብቆ ያለ እንከን ለረጅም ጊዜ እንዲያገለግሉ ያደርጋል" }, correct: true }
+    - { text: { am: "ቶሎ አርጅተው ከአገልግሎት ውጭ ሆነው በየጊዜው በአዲስ እንዲቀየሩ ያደርጋል" } }
+    - { text: { am: "ከማንዋሉ ውጭ በሆነ መንገድ በከፍተኛ ኃይል እንዲሰሩ ያስችላል" } }
+    - { text: { am: "ክብደታቸው እንዲጨምርና ከመጠን በላይ እንዲጠነክሩ ያደርጋል" } }
+  explanation: { am: "ወቅታዊ የመከላከያ ጥገና ክፍሎቹ ደህንነታቸው ተጠብቆ ያለ እንከን ለረጅም ጊዜ የሚጠበቅባቸውን አገልግሎት እንዲሰጡ ያደርጋል። (📖 3.5.11)" }
+
+- code: q-3.5.11-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.11"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.11-F07"
+  text: { am: "ወቅታዊ የመከላከያ ጥገና ለተሽከርካሪው ባለቤት ምን ጥቅም ያስገኛል?" }
+  options:
+    - { text: { am: "ለብልሽት ጥገና የሚወጣውን ወጪ ይቆጥባል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ዓመታዊ ግብር ያስቀራል" } }
+    - { text: { am: "የመድን ክፍያን ያስቀራል" } }
+    - { text: { am: "ተሽከርካሪውን ከቴክኒክ ምርመራ ነጻ ያደርጋል" } }
+  explanation: { am: "ወቅታዊ የመከላከያ ጥገና አሽከርካሪው ወይም ባለቤቱ ለብልሽት ጥገና የሚያወጣውን ወጪ ይቆጥባል። (📖 3.5.11)" }
+
+- code: q-3.5.11-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.11"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.11-F08"
+  text: { am: "ወቅታዊ የመከላከያ ጥገና አሽከርካሪውን ምን ይረዳዋል?" }
+  options:
+    - { text: { am: "የሚጠበቅበትን ተግባር በአግባቡ እንዲያከናውን" }, correct: true }
+    - { text: { am: "ከትራፊክ ህጎችና ከቴክኒክ ምርመራ ነጻ እንዲሆን" } }
+    - { text: { am: "ጉዞ ከመጀመሩ በፊት ፍተሻ ማድረግ እንዳያስፈልገው" } }
+    - { text: { am: "ከተፈቀደው በላይ እንዲጭንና እንዲፈጥን" } }
+  explanation: { am: "ተሽከርካሪው ያለ እንከን ሲሰራ አሽከርካሪው የሚጠበቅበትን ተግባር በአግባቡ ያከናውናል። (📖 3.5.11)" }
+
+- code: q-3.5.11-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.11"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.11-F01 fact:3.5.11-F05"
+  text: { am: "አንድ አሽከርካሪ በጉዞ ላይ የተቃጠለ አምፖል በራሱ ቀየረ፤ ሌላው አሽከርካሪ ደግሞ ማንዋሉ ባስቀመጠው ኪሎ ሜትር የሞተር ዘይቱን አስቀየረ። እነዚህ ሁለት ተግባራት በቅደም ተከተል ምን ይባላሉ?" }
+  options:
+    - { text: { am: "አነስተኛ ጥገና እና ወቅታዊ የመከላከያ ጥገና" }, correct: true }
+    - { text: { am: "ወቅታዊ የመከላከያ ጥገና እና አነስተኛ ጥገና" } }
+    - { text: { am: "የእይታ ምርመራ እና አነስተኛ ጥገና" } }
+    - { text: { am: "ወቅታዊ የመከላከያ ጥገና እና የእይታ ምርመራ" } }
+  explanation: { am: "ቀላል ብልሽትን አሽከርካሪው ራሱ ማስተካከሉ አነስተኛ ጥገና ነው፤ በማንዋሉ መሰረት በተወሰነ ጊዜ የሚደረገው ጥገና ደግሞ ወቅታዊ የመከላከያ ጥገና ነው። (📖 3.5.11)" }

@@ -1,0 +1,459 @@
+# Questions whose primary book section is 3.1.5 (chassis, suspension and tyres).
+# Written in our own words against facts/3.1.5.md. Upserted by code.
+# No questions on F07-F09 (spring types) or F18 (better tyre on the front): [CONFIRM].
+
+- code: q-3.1.5-001
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F01"
+  text: { am: "ከወፍራም ብረቶች የተሰራና በተሽከርካሪው ላይ ያሉትን ክፍሎች በሙሉ የሚሸከም ዋና ክፍል የትኛው ነው?" }
+  options:
+    - { text: { am: "ቻንሲ" }, correct: true }
+    - { text: { am: "የተሽከርካሪ አካል (ቦዲ)" } }
+    - { text: { am: "ሾክ አብዞርበር" } }
+    - { text: { am: "ፕሮፔለር ሻፍት" } }
+  explanation: { am: "ቻንሲ ከወፍራም ብረቶች የተሰራ ዋና የተሽከርካሪ ክፍል ሲሆን በተሽከርካሪው ላይ ያሉትን ክፍሎች በሙሉ ይሸከማል። (📖 3.1.5)" }
+
+- code: q-3.1.5-002
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.5-F01"
+  text: { am: "ቻንሲ ከቀጭን ብረቶች የተሰራና የሞተሩን ክፍል ብቻ የሚሸከም ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቻንሲ ከወፍራም ብረቶች የተሰራ ሲሆን በተሽከርካሪው ላይ ያሉትን ክፍሎች በሙሉ ይሸከማል። (📖 3.1.5)" }
+
+- code: q-3.1.5-003
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F02"
+  text: { am: "የተሽከርካሪ ተሸካሚ (አረግራጊ) ክፍሎች የሚባሉት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የተለያዩ ስፕሪንጎችና ሾክ አብዞርበሮች" }, correct: true }
+    - { text: { am: "ፍሪሲዮን (ክለች) እና ካምቢዮ (ጊርቦክስ)" } }
+    - { text: { am: "ዲናሞና ሬጉሌተር" } }
+    - { text: { am: "ፕሮፔለር ሻፍት፣ ዲፈረንሻልና አክስሎች" } }
+  explanation: { am: "የተሽከርካሪ ተሸካሚ (አረግራጊ) ክፍሎች የተለያዩ ዓይነት ስፕሪንጎችና ሾክ አብዞርበሮች ናቸው። (📖 3.1.5)" }
+
+- code: q-3.1.5-004
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F03"
+  text: { am: "በተሽከርካሪው አካል ላይ የሚያርፈውን ጭነት የሚሸከሙት የትኞቹ ክፍሎች ናቸው?" }
+  options:
+    - { text: { am: "ተሸካሚ (አረግራጊ) ክፍሎች" }, correct: true }
+    - { text: { am: "የኃይል አስተላላፊ ክፍሎች" } }
+    - { text: { am: "የባትሪ መሙያ ክፍሎች" } }
+    - { text: { am: "የሞተር ማስነሻ ክፍሎች" } }
+  explanation: { am: "ስፕሪንጎችና ሾክ አብዞርበሮች (ተሸካሚ ክፍሎች) በተሽከርካሪው አካል ላይ የሚያርፈውን ጭነት ይሸከማሉ። (📖 3.1.5)" }
+
+- code: q-3.1.5-005
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F04"
+  text: { am: "ስፕሪንጎችና ሾክ አብዞርበሮች ተሽከርካሪው በወጣ ገባ መንገድ ላይ ሲሄድ ምን ያደርጋሉ?" }
+  options:
+    - { text: { am: "እንቅስቃሴውን ያለሰልሳሉ" }, correct: true }
+    - { text: { am: "ፍጥነቱን ይጨምራሉ" } }
+    - { text: { am: "ዙሩን ወደ ጎማዎች ያስተላልፋሉ" } }
+    - { text: { am: "ሞተሩን ያቀዘቅዛሉ" } }
+  explanation: { am: "ተሸካሚ ክፍሎች በወጣ ገባ መንገድ ላይ የተሽከርካሪውን እንቅስቃሴ ያለሰልሳሉ። ዙሩን ወደ ጎማዎች የሚያደርሱት የኃይል አስተላላፊ ክፍሎች ናቸው። (📖 3.1.5)" }
+
+- code: q-3.1.5-006
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F05"
+  text: { am: "ከሚከተሉት ውስጥ የተሸካሚ (አረግራጊ) ክፍሎች ተግባር የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን ቻንሲ ከጎማዎቹ ጋር ማገናኘት" }, correct: true }
+    - { text: { am: "ማርሽ ለማስገባት የሞተሩን ኃይል ለጊዜው ማቋረጥ" } }
+    - { text: { am: "ሞተሩ ከተነሳ በኋላ ባትሪውን በኤሌክትሪክ መሙላት" } }
+    - { text: { am: "የዙሩን አቅጣጫ በ90° ማዕዘን ቀይሮ ማስተላለፍ" } }
+  explanation: { am: "ተሸካሚ ክፍሎች የተሽከርካሪውን ቻንሲ ከጎማዎቹ ጋር ያገናኛሉ። ኃይል ማቋረጥ የፍሪሲዮን፣ ባትሪ መሙላት የዲናሞ፣ ዙርን በ90° ማዞር ደግሞ የዲፈረንሻል ተግባር ነው። (📖 3.1.5)" }
+
+- code: q-3.1.5-007
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F06"
+  text: { am: "ተሸካሚ (አረግራጊ) ክፍሎች የተሽከርካሪውን ሌሎች ክፍሎች ከምን ይከላከላሉ?" }
+  options:
+    - { text: { am: "ከመሰበርና ከመሰንጠቅ" }, correct: true }
+    - { text: { am: "ከዝገትና ከቆሻሻ" } }
+    - { text: { am: "ከሙቀትና ከቅዝቃዜ" } }
+    - { text: { am: "ከአቧራና ከዝናብ" } }
+  explanation: { am: "ተሸካሚ ክፍሎች የተሽከርካሪውን ክፍሎች ከመሰበርና ከመሰንጠቅ ይከላከላሉ። (📖 3.1.5)" }
+
+- code: q-3.1.5-008
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F03 fact:3.1.5-F04 fact:3.1.5-F05"
+  text: { am: "ከሚከተሉት ውስጥ የተሸካሚ (አረግራጊ) ክፍሎች ተግባር የማይሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ኩርባ ሲዞር በጎማዎቹ መካከል የዙር ልዩነት መፍጠር" }, correct: true }
+    - { text: { am: "በተሽከርካሪው አካል ላይ የሚያርፈውን ጭነት ተቀብሎ መሸከም" } }
+    - { text: { am: "በወጣ ገባ መንገድ ላይ እንቅስቃሴውን ማለስለስ" } }
+    - { text: { am: "የተሽከርካሪውን ቻንሲ ከጎማዎቹ ጋር ማገናኘት" } }
+  explanation: { am: "በኩርባ ላይ በጎማዎቹ መካከል የዙር ልዩነት የሚፈጥረው ዲፈረንሻል (የኃይል አስተላላፊ ክፍል) ነው። ጭነት መሸከም፣ እንቅስቃሴን ማለስለስና ቻንሲውን ከጎማዎች ማገናኘት የተሸካሚ ክፍሎች ተግባራት ናቸው። (📖 3.1.5)" }
+
+- code: q-3.1.5-009
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F10"
+  text: { am: "ሾክ አብዞርበር በወጣ ገባ መንገድ ላይ ምን ተግባር ያከናውናል?" }
+  options:
+    - { text: { am: "የስፕሪንጎችን ቶሎ የመጨቆንና የማስፈንጠር ባህሪ ይቀንሳል" }, correct: true }
+    - { text: { am: "የፕሮፔለር ሻፍቱ እንዳይጣመምና እንዳይሰበር ይከላከላል" } }
+    - { text: { am: "የጎማዎቹን የንፋስ ግፊት በራሱ ይቆጣጠራል" } }
+    - { text: { am: "ፍጥነትን ቀንሶ የተሽከርካሪውን ጉልበት ይጨምራል" } }
+  explanation: { am: "ሾክ አብዞርበር በወጣ ገባ መንገድ ላይ ስፕሪንጎቹ ቶሎ የመጨቆንና የማስፈንጠር ባህሪያቸውን ይቀንሳል። ሻፍቱን የሚከላከለው ዩኒቨርሳል ጆይንት፣ ጉልበት የሚጨምረው ደግሞ ሬዱታ ነው። (📖 3.1.5)" }
+
+- code: q-3.1.5-010
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F10"
+  text: { am: "ሾክ አብዞርበር በተሽከርካሪው ላይ የሚገጠመው የት ነው?" }
+  options:
+    - { text: { am: "ስፕሪንጎቹ ባሉበት ቦታ" }, correct: true }
+    - { text: { am: "በፕሮፔለር ሻፍቱ ሁለት ጫፎች ላይ" } }
+    - { text: { am: "በሞተሩና በካምቢዮው መካከል" } }
+    - { text: { am: "በዳሽ ቦርዱ ጀርባ" } }
+  explanation: { am: "ሾክ አብዞርበር ስፕሪንጎቹ ባሉበት ቦታ ይገጠማል፤ የስፕሪንጎቹን ቶሎ የመጨቆንና የማስፈንጠር ባህሪ ይቀንሳል። (📖 3.1.5)" }
+
+- code: q-3.1.5-011
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.5-F10"
+  text: { am: "ሾክ አብዞርበር በወጣ ገባ መንገድ ላይ ስፕሪንጎቹ ቶሎ የመጨቆንና የማስፈንጠር ባህሪያቸውን እንዲጨምሩ ያደርጋል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሾክ አብዞርበር የስፕሪንጎቹን ቶሎ የመጨቆንና የማስፈንጠር ባህሪ ይቀንሳል እንጂ አይጨምርም። (📖 3.1.5)" }
+
+- code: q-3.1.5-012
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F11"
+  text: { am: "ከሚከተሉት ውስጥ የተሽከርካሪ ጎማ ተግባር የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "በተሽከርካሪው ላይ የሚያርፈውን ጭነትና አጠቃላይ ክብደቱን መሸከም" }, correct: true }
+    - { text: { am: "ከካምቢዮ የመጣውን ፍጥነት ቀንሶ የተሽከርካሪውን ጉልበት መጨመር" } }
+    - { text: { am: "ሞተሩ በደቂቃ የሚዞረውን ዙር በዳሽ ቦርዱ ላይ ለአሽከርካሪው ማሳየት" } }
+    - { text: { am: "ማርሽ ለማስገባት የሞተሩን ኃይል ለጊዜው ከካምቢዮ ማቋረጥ" } }
+  explanation: { am: "ጎማ በተሽከርካሪው ላይ የሚያርፈውን ጭነትና የተሽከርካሪውን አጠቃላይ ክብደት ይሸከማል። ሌሎቹ የሬዱታ፣ የታኮ ሜትርና የፍሪሲዮን ተግባራት ናቸው። (📖 3.1.5)" }
+
+- code: q-3.1.5-013
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F12"
+  text: { am: "ጎማ በወጣ ገባ መንገድ ላይ በሚፈጠረው ንቅናቄ ላይ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ንቅናቄውን ይቀንሳል" }, correct: true }
+    - { text: { am: "ንቅናቄውን ይጨምራል" } }
+    - { text: { am: "ንቅናቄውን ወደ ሞተሩ ያስተላልፋል" } }
+    - { text: { am: "በንቅናቄው ላይ ምንም ለውጥ አያመጣም" } }
+  explanation: { am: "ጎማ በወጣ ገባ መንገድ ላይ የሚፈጠረውን ንቅናቄ ይቀንሳል። (📖 3.1.5)" }
+
+- code: q-3.1.5-014
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F13"
+  text: { am: "ጎማ መሬቱን ቆንጥጦ በመያዝ ተሽከርካሪው እንዲንቀሳቀስ የሚያስችለውን ምን ይፈጥራል?" }
+  options:
+    - { text: { am: "ሰበቃ" }, correct: true }
+    - { text: { am: "የኤሌክትሪክ ኃይል" } }
+    - { text: { am: "የአየር ግፊት" } }
+    - { text: { am: "የዙር ልዩነት" } }
+  explanation: { am: "ጎማ መሬቱን ቆንጥጦ በመያዝ ሰበቃ ይፈጥራል፤ ይህም ተሽከርካሪው እንዲንቀሳቀስ ያደርጋል። (📖 3.1.5)" }
+
+- code: q-3.1.5-015
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.5-F13"
+  text: { am: "ጎማ መሬቱን ቆንጥጦ ይዞ በሚፈጥረው ሰበቃ አማካኝነት ተሽከርካሪው እንዲንቀሳቀስ ያደርጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጎማ መሬቱን ቆንጥጦ በመያዝ ሰበቃ ይፈጥራል፤ በዚህም ተሽከርካሪው ይንቀሳቀሳል። (📖 3.1.5)" }
+
+- code: q-3.1.5-016
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F14"
+  text: { am: "ከሚከተሉት ውስጥ ለጎማ መደረግ ያለበት ጥንቃቄ የትኛው ነው?" }
+  options:
+    - { text: { am: "የጎማ ጥርሶች በጥሩ ሁኔታ ላይ መሆናቸውን መከታተል" }, correct: true }
+    - { text: { am: "ጎማውን በላዩ ያለው ቀስት ወደኋላ እንዲያመለክት መግጠም" } }
+    - { text: { am: "ከጎማ ብሎኖቹ አንዱን አጉድሎ ማሰር" } }
+    - { text: { am: "ጎማዎቹን ከቦታቸው ፈጽሞ አለማዟዟር" } }
+  explanation: { am: "የጎማ ጥርሶች በጥሩ ሁኔታ ላይ መሆናቸውን መከታተል ያስፈልጋል። ቀስቱ ወደፊት መሆን፣ ብሎኖቹ ሳይጎድሉ መጥበቅ፣ ጎማዎችም መዟዟር አለባቸው። (📖 3.1.5)" }
+
+- code: q-3.1.5-017
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F15"
+  text: { am: "የጎማ ንፋስ መጠን በምን መሰረት መሞላት አለበት?" }
+  options:
+    - { text: { am: "በማንዋሉ መሰረት በቂ እንዲሆን" }, correct: true }
+    - { text: { am: "በተቻለ መጠን ከፍ ብሎ እንዲሆን" } }
+    - { text: { am: "በአሽከርካሪው የዓይን ግምት" } }
+    - { text: { am: "ጎማው እንዲለሰልስ ዝቅ ብሎ እንዲሆን" } }
+  explanation: { am: "ጎማ በተሽከርካሪው ማንዋል መሰረት በቂ ንፋስ እንዲኖረው ማድረግ ያስፈልጋል። (📖 3.1.5)" }
+
+- code: q-3.1.5-018
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F16"
+  text: { am: "ቀስት ያለበት ጎማ ሲገጠም ቀስቱ ወደየት አቅጣጫ መሆን አለበት?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ወደሚሄድበት ወደፊት አቅጣጫ" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ወደሚቀለበስበት ወደኋላ አቅጣጫ" } }
+    - { text: { am: "ወደ ተሽከርካሪው ውስጥ" } }
+    - { text: { am: "አቅጣጫው ግምት ውስጥ አይገባም" } }
+  explanation: { am: "ጎማ ሲገጠም በላዩ ላይ ያለውን ቀስት ወደፊት አቅጣጫ አድርጎ መግጠም ያስፈልጋል። (📖 3.1.5)" }
+
+- code: q-3.1.5-019
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F17"
+  text: { am: "ጎማ ሲገጠም የጎማ ብሎኖቹ እንዴት መታሰር አለባቸው?" }
+  options:
+    - { text: { am: "አንዱንም ሳያጎድሉ አጥብቆ" }, correct: true }
+    - { text: { am: "አንዱን አጉድሎ አጥብቆ" } }
+    - { text: { am: "ሁሉንም ላላ አድርጎ" } }
+    - { text: { am: "ግማሾቹን ብቻ አጥብቆ" } }
+  explanation: { am: "የጎማ ብሎኖች አንዱም ሳይጎድል አጥብቀው መታሰር አለባቸው። (📖 3.1.5)" }
+
+- code: q-3.1.5-020
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F19"
+  text: { am: "ለጎማ ጥንቃቄ ሲባል አሽከርካሪው ሊያዳብረው የሚገባው ልምድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ጎማዎችን የማዟዟር ልምድ" }, correct: true }
+    - { text: { am: "ጎማዎችን ከቦታቸው ፈጽሞ ያለማንቀሳቀስ ልምድ" } }
+    - { text: { am: "ንፋሱን ሁልጊዜ ከማንዋሉ በላይ የመሙላት ልምድ" } }
+    - { text: { am: "የጎማ ብሎኖችን ላላ አድርጎ የማሰር ልምድ" } }
+  explanation: { am: "ጎማዎችን የማዟዟር ልምድ ማዳበር ለጎማ ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.5)" }
+
+- code: q-3.1.5-021
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F16 fact:3.1.5-F14 fact:3.1.5-F15 fact:3.1.5-F19"
+  text: { am: "ለጎማ ከሚደረጉ ጥንቃቄዎች ውስጥ ትክክል ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጎማውን ቀስቱ ወደኋላ እንዲያመለክት አድርጎ መግጠም" }, correct: true }
+    - { text: { am: "የጎማ ጥርሶች በጥሩ ሁኔታ ላይ መሆናቸውን በየጊዜው መከታተል" } }
+    - { text: { am: "በአምራቹ ማንዋል መሰረት በቂ ንፋስ እንዲኖር ማድረግ" } }
+    - { text: { am: "ጎማዎችን በየጊዜው የማዟዟር ልምድ ማዳበር" } }
+  explanation: { am: "ጎማ ሲገጠም ቀስቱ ወደፊት አቅጣጫ መሆን አለበት። ጥርሶችን መከታተል፣ በማንዋሉ መሰረት ንፋስ መሙላትና ጎማዎችን ማዟዟር ትክክለኛ ጥንቃቄዎች ናቸው። (📖 3.1.5)" }
+
+- code: q-3.1.5-022
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F20"
+  text: { am: "ከሚከተሉት ውስጥ ለተሸካሚ ክፍሎች መደረግ ያለበት ጥንቃቄ የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ሊጭን ከሚችለው በላይ አለመጫን" }, correct: true }
+    - { text: { am: "ጭነቱን በአንድ በኩል ብቻ ማከማቸት" } }
+    - { text: { am: "በኮረኮንች መንገድ ላይ ፍጥነት መጨመር" } }
+    - { text: { am: "ሾክ አብዞርበሩን ፈጽሞ አለመመርመር" } }
+  explanation: { am: "ተሽከርካሪው ሊጭን ከሚችለው በላይ አለመጫን ለተሸካሚ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። ጭነትን በአንድ በኩል ማከማቸት፣ በኮረኮንች መፍጠንና ሾክ አብዞርበሩን አለመመርመር ግን ትክክል አይደሉም። (📖 3.1.5)" }
+
+- code: q-3.1.5-023
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F21"
+  text: { am: "ለተሸካሚ ክፍሎች ጥንቃቄ ሲባል ጭነቱን ማደላደል ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ሁሉም የተሸካሚ ክፍሎች እኩል ጭነት እንዲያገኙ ማድረግ" }, correct: true }
+    - { text: { am: "ከባዱን ጭነት በሙሉ በተሽከርካሪው ፊት ለፊት ማከማቸት" } }
+    - { text: { am: "ከባዱን ጭነት በሙሉ በተሽከርካሪው የኋላ ክፍል ማከማቸት" } }
+    - { text: { am: "ጭነቱን በተሽከርካሪው አንድ ጎን ማከማቸት" } }
+  explanation: { am: "ጭነቱን ማደላደል ማለት ሁሉም ክፍሎች እኩል ጭነት እንዲያገኙ ጭነቱን ማሰራጨት ነው። (📖 3.1.5)" }
+
+- code: q-3.1.5-024
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F22"
+  text: { am: "አንድ አሽከርካሪ ወደ ወጣ ገባና ኮረኮንች መንገድ ገብቷል። ተሸካሚ ክፍሎችን ለመጠበቅ ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "በፍጥነት አለማሽከርከር" }, correct: true }
+    - { text: { am: "ፍጥነት ጨምሮ ቶሎ ማለፍ" } }
+    - { text: { am: "ተጨማሪ ጭነት መጫን" } }
+    - { text: { am: "ጭነቱን ወደ አንድ ጎን ማዛወር" } }
+  explanation: { am: "በወጣ ገባና በኮረኮንች መንገዶች ላይ በፍጥነት አለማሽከርከር ተሸካሚ ክፍሎችን ከጉዳት ለመጠበቅ ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.5)" }
+
+- code: q-3.1.5-025
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.5-F23"
+  text: { am: "የተሸካሚ ክፍሎችን ማጽዳትና በቂ ማለስለሻ እንዲያገኙ ማድረግ ለተሸካሚ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተሸካሚ ክፍሎች መጽዳትና በቂ ማለስለሻ ማግኘት አለባቸው። (📖 3.1.5)" }
+
+- code: q-3.1.5-026
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F24 fact:3.1.5-F26"
+  text: { am: "በተሸካሚ ክፍሎች ላይ የላላ ክፍል ወይም ብልሽት ሲገኝ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "የላላውን ማጥበቅና ብልሽቱን በወቅቱ ለጥገና ማቅረብ" }, correct: true }
+    - { text: { am: "ክፍሉ ሙሉ በሙሉ እስኪሰበር ድረስ ማሽከርከሩን መቀጠል" } }
+    - { text: { am: "ተጨማሪ ጭነት በመጫን ክፍሉን ማረጋጋት" } }
+    - { text: { am: "ጥገናውን እስከሚቀጥለው ዓመታዊ ምርመራ ድረስ ማዘግየት" } }
+  explanation: { am: "የላሉ ክፍሎች መጥበቅ አለባቸው፤ በተሸካሚ ክፍሎች ላይ ብልሽት ካለም በወቅቱ ለጥገና መቅረብ አለበት። (📖 3.1.5)" }
+
+- code: q-3.1.5-027
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F25"
+  text: { am: "ሾክ አብዞርበርን በተመለከተ አሽከርካሪው ዘወትር ምን ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ያልላሸቀ መሆኑን" }, correct: true }
+    - { text: { am: "ቀለሙ ያልደበዘዘ መሆኑን" } }
+    - { text: { am: "ከስፕሪንጎቹ ርቆ መገጠሙን" } }
+    - { text: { am: "ከቻንሲው መለየቱን" } }
+  explanation: { am: "ሾክ አብዞርበሩ ያልላሸቀ መሆኑን ዘወትር ማየት ለተሸካሚ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። ሾክ አብዞርበር የሚገጠመው ስፕሪንጎቹ ባሉበት ቦታ ነው። (📖 3.1.5)" }
+
+- code: q-3.1.5-028
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F27"
+  text: { am: "የተሸካሚ መገጣጠሚያዎችና ተንቀሳቃሽ ክፍሎች በምን መለስለስ አለባቸው?" }
+  options:
+    - { text: { am: "በግራሶ" }, correct: true }
+    - { text: { am: "በውሃ" } }
+    - { text: { am: "በነዳጅ" } }
+    - { text: { am: "በባትሪ ውሃ" } }
+  explanation: { am: "የተሸካሚ መገጣጠሚያዎችና ተንቀሳቃሽ ክፍሎች በግራሶ መለስለስ አለባቸው። (📖 3.1.5)" }
+
+- code: q-3.1.5-029
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.5-F21 fact:3.1.5-F20 fact:3.1.5-F27 fact:3.1.5-F25"
+  text: { am: "ለተሸካሚ ክፍሎች ከሚደረጉ ጥንቃቄዎች ውስጥ ትክክል ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጭነቱን በተሽከርካሪው አንድ በኩል ብቻ ማከማቸት" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ሊጭን ከሚችለው በላይ አለመጫን" } }
+    - { text: { am: "መገጣጠሚያዎችንና ተንቀሳቃሽ ክፍሎችን በግራሶ ማለስለስ" } }
+    - { text: { am: "ሾክ አብዞርበሩ ያልላሸቀ መሆኑን ዘወትር ማየት" } }
+  explanation: { am: "ጭነቱ ሁሉም ክፍሎች እኩል ጭነት እንዲያገኙ መደላደል አለበት፤ በአንድ በኩል ማከማቸት ትክክል አይደለም። ሌሎቹ ሶስቱ ትክክለኛ ጥንቃቄዎች ናቸው። (📖 3.1.5)" }

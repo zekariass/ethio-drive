@@ -1,0 +1,160 @@
+# Questions whose primary book section is 6.1.2 (bulk loads).
+# Written in our own words against facts/6.1.2.md. Upserted by code.
+
+- code: q-6.1.2-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.2-F01"
+  text: { am: "ጥቅል ወይም ጅምላ ጭነት ማለት ምን ዓይነት ጭነት ነው?" }
+  options:
+    - { text: { am: "ሳይታሸግ በብዛት የሚጓጓዝ ጭነት" }, correct: true }
+    - { text: { am: "በካርቶን ታሽጎ የሚጓጓዝ ጭነት" } }
+    - { text: { am: "በኮንቴነር ተቆልፎ የሚጓጓዝ ጭነት" } }
+    - { text: { am: "ርዝመቱ ከተፈቀደው በላይ የሆነ ጭነት" } }
+  explanation: { am: "ጥቅል ወይም ጅምላ ጭነት ሳይታሸግ በብዛት የሚጓጓዝ የጭነት ዓይነት ነው። (📖 6.1.2)" }
+
+- code: q-6.1.2-002
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.1.2-F01"
+  text: { am: "ጥቅል (ጅምላ) ጭነት በካርቶን ተለይቶ ታሽጎ የሚጓጓዝ ጭነት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጥቅል ጭነት ሳይታሸግ በብዛት የሚጓጓዝ ጭነት ነው። (📖 6.1.2)" }
+
+- code: q-6.1.2-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.2-F02"
+  text: { am: "ከሚከተሉት ውስጥ የደረቅ ጥቅል ጭነት ምሳሌ የሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ከሰል" }, correct: true }
+    - { text: { am: "ዘይት" } }
+    - { text: { am: "ናይትሮጅን" } }
+    - { text: { am: "ቅባት" } }
+  explanation: { am: "ከሰል፣ ጥራጥሬና የዘር ማዳበሪያ የደረቅ ጥቅል ጭነት ምሳሌዎች ናቸው። ዘይትና ቅባት ፈሳሽ፣ ናይትሮጅን ደግሞ ጋዝ ነው። (📖 6.1.2)" }
+
+- code: q-6.1.2-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.2-F02"
+  text: { am: "ጥራጥሬና የዘር ማዳበሪያ በጅምላ ሲጓጓዙ በየትኛው የጥቅል ጭነት ዓይነት ይመደባሉ?" }
+  options:
+    - { text: { am: "በደረቅ ጥቅል ጭነት" }, correct: true }
+    - { text: { am: "በፈሳሽ ጥቅል ጭነት" } }
+    - { text: { am: "በጋዝ ጥቅል ጭነት" } }
+    - { text: { am: "በአደገኛ የታሸገ ጭነት" } }
+  explanation: { am: "ከሰል፣ ጥራጥሬና የዘር ማዳበሪያ ከደረቅ ጥቅል ጭነቶች ይመደባሉ። (📖 6.1.2)" }
+
+- code: q-6.1.2-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.2-F03"
+  text: { am: "ከሚከተሉት ውስጥ የፈሳሽ ጥቅል ጭነት ምሳሌ የሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ዘይት" }, correct: true }
+    - { text: { am: "ጥራጥሬ" } }
+    - { text: { am: "ኦክስጅን" } }
+    - { text: { am: "የዘር ማዳበሪያ" } }
+  explanation: { am: "ዘይትና ቅባት የፈሳሽ ጥቅል ጭነት ምሳሌዎች ናቸው። (📖 6.1.2)" }
+
+- code: q-6.1.2-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.2-F04"
+  text: { am: "ኦክስጅንና ናይትሮጅን በጅምላ ሲጓጓዙ በየትኛው የጥቅል ጭነት ዓይነት ይመደባሉ?" }
+  options:
+    - { text: { am: "በጋዝ ጥቅል ጭነት" }, correct: true }
+    - { text: { am: "በደረቅ ጥቅል ጭነት" } }
+    - { text: { am: "በፈሳሽ ጥቅል ጭነት" } }
+    - { text: { am: "በታሸገ የካርቶን ጭነት" } }
+  explanation: { am: "ኦክስጅንና ናይትሮጅን የጋዝ ጥቅል ጭነት ምሳሌዎች ናቸው። (📖 6.1.2)" }
+
+- code: q-6.1.2-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.2-F05"
+  text: { am: "ጥቅል ጭነት የሚያጓጉዙ አሽከርካሪዎች በቂ እውቀት ሊኖራቸው የሚገባው ስለ ምን ነው?" }
+  options:
+    - { text: { am: "ስለሚያጓጉዙት ጭነት ባህሪ" }, correct: true }
+    - { text: { am: "ስለ ጭነቱ የገበያ ዋጋ" } }
+    - { text: { am: "ስለ ጭነቱ አምራች ድርጅት ታሪክ" } }
+    - { text: { am: "ስለ ደንበኛው የክፍያ ሁኔታ" } }
+  explanation: { am: "ጥቅል ጭነት የሚያጓጉዙ አሽከርካሪዎች ጭነቱን በደህና ለማጓጓዝ ስለ ጭነቱ ባህሪ በቂ እውቀት ሊኖራቸው ይገባል። (📖 6.1.2)" }
+
+- code: q-6.1.2-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.2-F06"
+  text: { am: "ጥቅል ጭነቶች በጉዞ ወቅት በቀላሉ ለአደጋ ሊያጋልጡ የሚችሉት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ያልታሸጉና በመጠናቸው ብዙ ስለሆኑ" }, correct: true }
+    - { text: { am: "ሁልጊዜ በጣም ቀላል ስለሆኑ" } }
+    - { text: { am: "በኮንቴነር ታሽገውና ተቆልፈው ስለሚጓጓዙ" } }
+    - { text: { am: "በምሽት ብቻ ስለሚጓጓዙ" } }
+  explanation: { am: "ጥቅል ጭነቶች ያልታሸጉና በመጠናቸው ብዙ ስለሆኑ ተገቢው ጥንቃቄ ካልተደረገላቸው በቀላሉ ለአደጋ ያጋልጣሉ። (📖 6.1.2)" }
+
+- code: q-6.1.2-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.2-F07"
+  text: { am: "ጥቅል ጭነት የሚያጓጉዝ አሽከርካሪ የጭነቱን ሁኔታ መከታተል ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ጉዞ ከመጀመሩ በፊትም ሆነ በጉዞ ወቅት" }, correct: true }
+    - { text: { am: "ጉዞ ከመጀመሩ በፊት ብቻ አንድ ጊዜ" } }
+    - { text: { am: "መድረሻው ላይ ከደረሰ በኋላ ብቻ" } }
+    - { text: { am: "ሌሎች ችግር ሲነግሩት ብቻ" } }
+  explanation: { am: "አሽከርካሪው ጉዞ ከመጀመሩ በፊትም ሆነ በጉዞ ወቅት የጭነቱን ሁኔታ መከታተል አለበት። (📖 6.1.2)" }
+
+- code: q-6.1.2-010
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.2-F07"
+  text: { am: "ጥራጥሬ በጅምላ ጭኖ የሚጓዝ አሽከርካሪ በጉዞ ላይ ጭነቱ መፍሰስ መጀመሩን አየ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ወዲያውኑ አቁሞ ችግሩን ማስተካከል" }, correct: true }
+    - { text: { am: "መድረሻ እስኪደርስ ጉዞውን መቀጠል" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ቶሎ መድረስ" } }
+    - { text: { am: "ሲደርስ ለደንበኛው ብቻ መንገር" } }
+  explanation: { am: "መስተካከል ያለበት ነገር ሲገኝ አሽከርካሪው ወዲያውኑ ማስተካከል አለበት፤ ችግሩን ይዞ መጓዝ ለአደጋ ያጋልጣል። (📖 6.1.2)" }

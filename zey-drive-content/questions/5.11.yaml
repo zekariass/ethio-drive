@@ -1,0 +1,81 @@
+# Questions whose primary book section is 5.11 (the trip situation: learning from good and bad events).
+# Written in our own words against facts/5.11.md. Upserted by code.
+# F05 (what the trip-situation report covers, review item 3) is [CONFIRM]: no question uses it.
+
+- code: q-5.11-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.11"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.11-F01"
+  text: { am: "«የጉዞ ሁኔታ» ሲባል ምን ማለት ነው?" }
+  options:
+    - { text: { am: "በጉዞ ወቅት የሚያጋጥሙ መጥፎም ሆኑ መልካም ክስተቶች" }, correct: true }
+    - { text: { am: "በጉዞ ወቅት የሚያጋጥሙ አደጋዎችና መጥፎ ክስተቶች ብቻ" } }
+    - { text: { am: "ተሽከርካሪው በጉዞ ላይ የፈጀው የነዳጅ መጠን ብቻ" } }
+    - { text: { am: "የጉዞው መነሻና መድረሻ ከተሞች ስምና ርቀት" } }
+  explanation: { am: "የጉዞ ሁኔታ አሽከርካሪዎች በጉዟቸው ወቅት የሚያጋጥሟቸው መጥፎም ሆኑ መልካም ክስተቶች (አጋጣሚዎች) ናቸው። (📖 5.11)" }
+
+- code: q-5.11-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.11"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.11-F02"
+  text: { am: "በጉዞ ወቅት ካጋጠሙ ክስተቶች ትምህርት መውሰድ ለአሽከርካሪው ምን ይጠቅማል?" }
+  options:
+    - { text: { am: "የስራ አፈጻጸሙን ለማሻሻልና ባህሪውን ለመለወጥ" }, correct: true }
+    - { text: { am: "ለደረሰው ችግር ሌሎች አሽከርካሪዎችን ለመውቀስ" } }
+    - { text: { am: "ከጉዞ በኋላ የጉዞ ሪፖርት ከመሙላት ለመዳን" } }
+    - { text: { am: "የተሽከርካሪውን ጥገናና ምርመራ ለማዘግየት" } }
+  explanation: { am: "ከጉዞ ክስተቶች ትምህርት በመውሰድ ወደፊት የስራ አፈጻጸምን ማሻሻልና የባህሪ ለውጥ ማምጣት ይቻላል። (📖 5.11)" }
+
+- code: q-5.11-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.11"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.11-F03 fact:5.11-F04"
+  text: { am: "አሽከርካሪዎች በጉዞ ወቅት ያጋጠሟቸውን መልካምና መጥፎ ክስተቶች እንዴት መጠቀም አለባቸው?" }
+  options:
+    - { text: { am: "መልካሙን እንደ ተሞክሮ፣ መጥፎውን እንደ ትምህርት" }, correct: true }
+    - { text: { am: "መልካሞቹን ወዲያው መርሳት፣ መጥፎዎቹን ከድርጅቱ መደበቅ" } }
+    - { text: { am: "መልካሙንም መጥፎውንም ትኩረት ሳይሰጡ ማለፍ" } }
+    - { text: { am: "መጥፎዎቹን ብቻ ለሌሎች አሽከርካሪዎች ማውራት" } }
+  explanation: { am: "መልካም ክስተቶች እንደ ተሞክሮ ይወሰዳሉ፤ መጥፎ አጋጣሚዎች ደግሞ ለወደፊት ትምህርት ይሆናሉ። (📖 5.11)" }
+
+- code: q-5.11-004
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.11"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.11-F01"
+  text: { am: "የጉዞ ሁኔታ የሚባለው በጉዞ ወቅት የሚያጋጥሙ መጥፎ ክስተቶች ብቻ ናቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የጉዞ ሁኔታ መጥፎም ሆኑ መልካም ክስተቶችን ያካትታል። (📖 5.11)" }
+
+- code: q-5.11-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.11"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.11-F04"
+  text: { am: "አንድ አሽከርካሪ በጉዞ ላይ ዳገት ሲወጣ ለመቅደም ሞክሮ ለጥቂት ከአደጋ ተረፈ። በመጽሐፉ መሰረት ይህን አጋጣሚ እንዴት ሊጠቀምበት ይገባል?" }
+  options:
+    - { text: { am: "ለወደፊት እንደ ትምህርት በመጠቀም" }, correct: true }
+    - { text: { am: "ምንም ጉዳት ስላልደረሰ በመርሳት" } }
+    - { text: { am: "እንደ መልካም ተሞክሮ ቆጥሮ በመድገም" } }
+    - { text: { am: "ድርጅቱም ሆነ ማንም እንዳያውቅ በመደበቅ" } }
+  explanation: { am: "መጥፎ አጋጣሚዎች ለወደፊት ትምህርት እንዲሆኑ ይጠቅማሉ፤ ይህም የስራ አፈጻጸምን ለማሻሻልና የባህሪ ለውጥ ለማምጣት ይረዳል። (📖 5.11)" }

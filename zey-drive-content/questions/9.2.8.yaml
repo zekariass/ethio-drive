@@ -1,0 +1,206 @@
+# Questions whose primary book section is 9.2.8 (riding on different terrain and road types, motorcycle).
+# Written in our own words against facts/9.2.8.md. Upserted by code.
+
+- code: q-9.2.8-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F02"
+  text: { am: "አስቸጋሪ መልክዓ ምድር ባለበት አካባቢ ለመጓዝ ያሰበ ሞተረኛ ጉዞ ከመጀመሩ በፊት ምን ሊኖረው ይገባል?" }
+  options:
+    - { text: { am: "ስለመንገዱ ሁኔታ በቂ መረጃ" }, correct: true }
+    - { text: { am: "አብሮት የሚጓዝ ተሳፋሪ" } }
+    - { text: { am: "ከፍተኛ ፍጥነት ያለው ሞተር ሳይክል" } }
+    - { text: { am: "የምሽት ጉዞ እቅድ" } }
+  explanation: { am: "ኩርባ፣ ጠባብ ድልድይና ወጣ ገባ መንገድ ሊያጋጥሙ ስለሚችሉ ሞተረኛው ጉዞ ከመጀመሩ በፊት ስለመንገዱ ሁኔታ በቂ መረጃ ሊኖረው ይገባል። (📖 9.2.8)" }
+
+- code: q-9.2.8-002
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.8-F01"
+  text: { am: "ኩርባዎች፣ ጠባብ ድልድዮችና ወጣ ገባ መንገዶች ባሉበት አካባቢ ሞተር ሳይክል ሲነዳ በቂ ጥንቃቄ ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አስቸጋሪ መልክዓ ምድርና የመንገድ ሁኔታ ባለበት አካባቢ ሞተር ሳይክል ሲነዳ በቂ ጥንቃቄ ያስፈልጋል። (📖 9.2.8)" }
+
+- code: q-9.2.8-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F03"
+  text: { am: "ኩርባ በበዛበት መንገድ ላይ ሞተረኛው እንዴት ማሽከርከር አለበት?" }
+  options:
+    - { text: { am: "በዝቅተኛ ፍጥነት፣ የቀኝ ረድፍን ይዞና በንቃት" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነት፣ የመንገዱን መሀል መስመር ይዞ" } }
+    - { text: { am: "በመካከለኛ ፍጥነት፣ ኩርባዎቹን እያቋረጠ በንቃት" } }
+    - { text: { am: "በዝቅተኛ ፍጥነት፣ የግራ ረድፍን ይዞና በንቃት" } }
+  explanation: { am: "ኩርባ በበዛበት መንገድ ላይ ዝቅተኛ ፍጥነት፣ ሁልጊዜ የቀኝ ረድፍን መያዝና ንቃት ያስፈልጋሉ። (📖 9.2.8)" }
+
+- code: q-9.2.8-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F03"
+  text: { am: "አንድ ሞተረኛ ብዙ ኩርባዎች ባሉት ተራራማ መንገድ ላይ ይጓዛል፤ ስለዘገየ ቶሎ መድረስ ይፈልጋል። ከሚከተሉት ትክክለኛው አነዳድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍጥነቱን ዝቅ አድርጎ የቀኝ ረድፉን ይዞ በንቃት መጓዝ" }, correct: true }
+    - { text: { am: "ኩርባዎቹን ለማቅናት ወደ መንገዱ መሀል እየተጠጋ መጓዝ" } }
+    - { text: { am: "ቀጥ ያለ ቦታ ሲያገኝ ፍጥነቱን በእጅጉ ጨምሮ የዘገየበትን ማካካስ" } }
+    - { text: { am: "ከፊቱ ያሉትን ተሽከርካሪዎች በኩርባዎቹ ላይ እየቀደመ መጓዝ" } }
+  explanation: { am: "መዘግየት ደንቡን አይቀይረውም፤ ኩርባ በበዛበት መንገድ ላይ በዝቅተኛ ፍጥነት፣ ሁልጊዜ የቀኝ ረድፍን ይዞና በንቃት ማሽከርከር ያስፈልጋል። (📖 9.2.8)" }
+
+- code: q-9.2.8-005
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F04"
+  text: { am: "ጠባብ ድልድይ አካባቢ ሞተረኛው የትኛውን ልምድ ማዳበር አለበት?" }
+  options:
+    - { text: { am: "ቅድሚያ የመስጠትን ልምድ" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ ቀድሞ የማለፍን ልምድ" } }
+    - { text: { am: "ጡሩንባ እያሰሙ የመግባትን ልምድ" } }
+    - { text: { am: "ድልድዩ ላይ የመቅደምን ልምድ" } }
+  explanation: { am: "ጠባብ ድልድይ ለሁለት ተሽከርካሪዎች ላይበቃ ስለሚችል ሞተረኛው ቅድሚያ የመስጠትን ልምድ ማዳበር አለበት። (📖 9.2.8)" }
+
+- code: q-9.2.8-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F07"
+  text: { am: "ለእይታ አመቺ ባልሆነ ቦታ ሞተረኛ በተለይ ከየትኛው ድርጊት መቆጠብ አለበት?" }
+  options:
+    - { text: { am: "ለመቅደም ከመሞከር" }, correct: true }
+    - { text: { am: "ፍጥነትን ከመቀነስ" } }
+    - { text: { am: "የቀኝ ረድፍን ከመያዝ" } }
+    - { text: { am: "በንቃት ከማሽከርከር" } }
+  explanation: { am: "እይታ በተገደበበት ቦታ ከፊት የሚመጣውን ማየት ስለማይቻል በተለይ ለመቅደም ባለመሞከር አደጋን መከላከል ይገባል። (📖 9.2.8)" }
+
+- code: q-9.2.8-007
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F05"
+  text: { am: "አስቸጋሪ መልክዓ ምድር ባለበት መንገድ ላይ ሞተረኛ እንዴት መጓዝ አለበት?" }
+  options:
+    - { text: { am: "ህጎችን አክብሮ፣ በዝግታና በአግባቡ ብቻ እየቀደመ" }, correct: true }
+    - { text: { am: "ጊዜ ለመቆጠብ ባገኘው አጋጣሚ ሁሉ በፍጥነት እየቀደመ" } }
+    - { text: { am: "ኩርባዎች ላይ ፍጥነቱን እየጨመረ" } }
+    - { text: { am: "ጡሩንባ እያሰማ በማንኛውም ቦታና ኩርባ ላይ እየቀደመ" } }
+  explanation: { am: "በእንደዚህ ያለ መንገድ ላይ የመንገድ ህጎችን አክብሮ፣ በዝግታ እያሽከረከሩና በአግባቡ ብቻ እየቀደሙ መጓዝ ያስፈልጋል። (📖 9.2.8)" }
+
+- code: q-9.2.8-008
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F06"
+  text: { am: "ቁልቁለትና ዳገት በበዛበት መንገድ ላይ ሞተረኛ በምን አይነት ማርሽ መውጣትና መውረድ አለበት?" }
+  options:
+    - { text: { am: "በከባድ ማርሽ" }, correct: true }
+    - { text: { am: "በመጨረሻው ፈጣን ማርሽ" } }
+    - { text: { am: "ማርሽ ሳያስገቡ በነጻ" } }
+    - { text: { am: "ሞተሩን አጥፍቶ" } }
+  explanation: { am: "ዳገትና ቁልቁለት በበዛበት መንገድ ላይ በከባድ ማርሽ መውጣትና መውረድ ሞተር ሳይክሉን ለመቆጣጠር ይረዳል። (📖 9.2.8)" }
+
+- code: q-9.2.8-009
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.8-F06"
+  text: { am: "ቁልቁለት በበዛበት መንገድ ላይ ሞተረኛ ማርሹን በነጻ አድርጎ መውረዱ ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቁልቁለትና ዳገት በበዛበት መንገድ ላይ በከባድ ማርሽ መውጣትና መውረድ ያስፈልጋል። (📖 9.2.8)" }
+
+- code: q-9.2.8-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F08"
+  text: { am: "መንገዶች አስፋልት፣ ኮረኮንችና የመሳሰሉት ሊሆኑ ይችላሉ። ሞተረኛው የአነዳድ ስልቱን በምን መሰረት መምረጥ አለበት?" }
+  options:
+    - { text: { am: "እንደ መንገዱ አይነት" }, correct: true }
+    - { text: { am: "እንደ ሞተር ሳይክሉ ቀለም" } }
+    - { text: { am: "እንደ ተሳፋሪው ፍላጎት" } }
+    - { text: { am: "እንደ ቀኑ ሰዓት ብቻ" } }
+  explanation: { am: "የተለያዩ መንገዶች የተለያየ የአነዳድ ስልት ይፈልጋሉ፤ ሞተረኛው ስልቱን እንደ መንገዱ አይነት መቀየር አለበት። (📖 9.2.8)" }
+
+- code: q-9.2.8-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F09"
+  text: { am: "ሞተረኛ በየትኛውም መንገድ ላይ ከተፈቀደው የፍጥነት ወሰን በላይ ማሽከርከሩ ምን ያስከትላል?" }
+  options:
+    - { text: { am: "ለአደጋ የመጋለጥ እድልን ይጨምራል" }, correct: true }
+    - { text: { am: "አስፋልት ላይ ከሆነ ምንም ችግር አያስከትልም" } }
+    - { text: { am: "ኮረኮንች መንገድ ላይ ብቻ አደጋ ያመጣል" } }
+    - { text: { am: "የሞተር ሳይክሉን ሚዛን ያሻሽላል" } }
+  explanation: { am: "ከፍጥነት ወሰን በላይ ማሽከርከር በየትኛውም መንገድ ለአደጋ የመጋለጥ እድልን ይጨምራል፤ ስለዚህ ወሰኑን ማክበር ግዴታ ነው። (📖 9.2.8)" }
+
+- code: q-9.2.8-012
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F10"
+  text: { am: "በኮረኮንችና አቧራማ መንገድ ላይ ሞተረኛ የሞተር ሳይክሉን ደህንነት ለመጠበቅ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ፍጥነቱን መቀነስ" }, correct: true }
+    - { text: { am: "ፍጥነቱን መጨመር" } }
+    - { text: { am: "የመንገዱን መሀል ይዞ መሄድ" } }
+    - { text: { am: "ሌሎችን በተደጋጋሚ መቅደም" } }
+  explanation: { am: "ኮረኮንችና አቧራማ መንገድ ሞተር ሳይክሉን ሊያንሸራትት ስለሚችል ፍጥነትን በመቀነስ ደህንነቱን መጠበቅ ያስፈልጋል። (📖 9.2.8)" }
+
+- code: q-9.2.8-013
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.8"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.8-F08 fact:9.2.8-F10"
+  text: { am: "አንድ ሞተረኛ ከአስፋልት ወጥቶ አቧራማ የኮረኮንች መንገድ ውስጥ ገባ። ከሚከተሉት ውስጥ ትክክለኛው አነዳድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍጥነቱን ቀንሶ ለመንገዱ የሚስማማ ስልት መከተል" }, correct: true }
+    - { text: { am: "አስፋልት ላይ የነበረውን ፍጥነት እንደያዘ መቀጠል" } }
+    - { text: { am: "ከአቧራው ለመውጣት ፍጥነቱን መጨመር" } }
+    - { text: { am: "የመንገዱን መሀል ይዞ በፍጥነት መጓዝ" } }
+  explanation: { am: "የአነዳድ ስልት እንደ መንገዱ አይነት ይለወጣል፤ በኮረኮንችና አቧራማ መንገድ ላይ ፍጥነትን በመቀነስ የሞተር ሳይክሉን ደህንነት መጠበቅ ያስፈልጋል። (📖 9.2.8)" }

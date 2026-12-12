@@ -1,0 +1,287 @@
+# Questions whose primary book section is 5.2 (services along the road to include in the trip plan).
+# Written in our own words against facts/5.2.md. Upserted by code.
+# F11 (insurance sentence) is [CONFIRM]: no question until the user confirms it.
+
+- code: q-5.2-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F01"
+  text: { am: "የጉዞ እቅድ የመንገድ ላይ አገልግሎቶችን በቀላሉ ማግኘት በሚያስችል መልኩ ቢዘጋጅ የሚመረጠው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በጉዞ ወቅት አሽከርካሪው፣ ተሳፋሪዎችና ተሽከርካሪው አገልግሎት ስለሚፈልጉ" }, correct: true }
+    - { text: { am: "ነዳጅና ምግብን የመሳሰሉ አገልግሎቶች ከከተማ ውጭ ፈጽሞ ስለማይገኙ" } }
+    - { text: { am: "የመንገድ ላይ አገልግሎቶች ሁሉ ለአሽከርካሪዎችና ለተሳፋሪዎች በነጻ ስለሚሰጡ" } }
+    - { text: { am: "የትራፊክ ፖሊስ የጉዞ እቅዱን በየኬላው ስለሚፈትሽና ስለሚያጸድቅ" } }
+  explanation: { am: "በጉዞ ላይ አሽከርካሪው፣ ተሳፋሪዎችና ተሽከርካሪው ነዳጅ፣ ምግብ፣ ማረፊያና ሌሎች አገልግሎቶችን ይፈልጋሉ፤ ስለዚህ እቅዱ እነዚህን በቀላሉ ማግኘት በሚያስችል መልኩ ቢዘጋጅ ይመረጣል። (📖 5.2)" }
+
+- code: q-5.2-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F02"
+  text: { am: "በጉዞ መስመር ላይ የሚገኙ አገልግሎቶችን ለማቀድ በእጅጉ የሚረዳው የቱ ነው?" }
+  options:
+    - { text: { am: "የመንገድ ካርታ ማንበብ" }, correct: true }
+    - { text: { am: "የጉዞ ሪፖርት ቅጽ መሙላት" } }
+    - { text: { am: "የጭነቱን ክብደት መለካት" } }
+    - { text: { am: "የተሽከርካሪውን ሰሌዳ ቁጥር መመዝገብ" } }
+  explanation: { am: "የመንገድ ካርታ ማንበብ የነዳጅ ማደያዎች፣ ሆቴሎች፣ ሆስፒታሎችና ሌሎች አገልግሎቶች የት እንደሚገኙ ለማወቅና በእቅዱ ውስጥ ለማካተት በእጅጉ ይረዳል። (📖 5.2)" }
+
+- code: q-5.2-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F03"
+  text: { am: "ከሚከተሉት ውስጥ በጉዞ እቅድ ውስጥ ከግምት ሊገቡ ከሚገባቸው የመንገድ ላይ አገልግሎቶች መካከል የተጠቀሰው የቱ ነው?" }
+  options:
+    - { text: { am: "የአውቶቡስ ማቆሚያ ስፍራዎች" }, correct: true }
+    - { text: { am: "የመንጃ ፈቃድ መስጫ ቢሮዎች" } }
+    - { text: { am: "የስፖርት ማዘውተሪያ ስፍራዎች" } }
+    - { text: { am: "የተሽከርካሪ መሸጫ ቦታዎች" } }
+  explanation: { am: "በእቅዱ ውስጥ የሚገቡት አገልግሎቶች የነዳጅ ማደያዎች፣ ሆቴሎች፣ የስልክ አገልግሎት፣ የፖሊስ ስልኮች፣ የባንክና የኢንሹራንስ አገልግሎት፣ ሆስፒታሎችና የአውቶቡስ ማቆሚያ ስፍራዎች ናቸው። (📖 5.2)" }
+
+- code: q-5.2-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F03"
+  text: { am: "ከሚከተሉት ውስጥ በጉዞ እቅድ ውስጥ ከግምት ሊገቡ ከሚገባቸው የመንገድ ላይ አገልግሎቶች መካከል ያልተጠቀሰው የቱ ነው?" }
+  options:
+    - { text: { am: "የሲኒማና የመዝናኛ ቤቶች" }, correct: true }
+    - { text: { am: "ሆቴሎች" } }
+    - { text: { am: "የፖሊስ ስልክ አድራሻዎች" } }
+    - { text: { am: "ሆስፒታሎችና የጤና አገልግሎት መስጫዎች" } }
+  explanation: { am: "ሆቴሎች፣ የፖሊስ ስልኮችና የጤና አገልግሎት መስጫዎች በጉዞ እቅድ ውስጥ መካተት ካለባቸው አገልግሎቶች ናቸው፤ የመዝናኛ ቤቶች ግን በዝርዝሩ ውስጥ የሉም። (📖 5.2)" }
+
+- code: q-5.2-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F04"
+  text: { am: "ከጉዞ በፊት ስለ ነዳጅ ማደያዎች አስቀድሞ ማወቅ የሚጠቅመው በተለይ ምንን ነው?" }
+  options:
+    - { text: { am: "ማደያዎቹ ያሉበትን ቦታና ርቀታቸውን" }, correct: true }
+    - { text: { am: "የማደያዎቹን ባለቤቶችና የስራ አስኪያጆች ስም" } }
+    - { text: { am: "ማደያዎቹ የተገነቡበትን ዘመንና ዲዛይን" } }
+    - { text: { am: "በማደያዎቹ የሚሰሩ ሰራተኞችን ብዛት" } }
+  explanation: { am: "ከጉዞ በፊት ማደያዎቹ የት እንደሚገኙና በምን ያህል ርቀት እንዳሉ ለይቶ ማወቅ ጠቀሜታው ከፍተኛ ነው፤ ነዳጅና ሌሎች የተሽከርካሪ ፍላጎቶች የት እንደሚሟሉ አስቀድሞ ለማቀድ ያስችላል። (📖 5.2)" }
+
+- code: q-5.2-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F05"
+  text: { am: "የነዳጅ ማደያዎችን መገኛና ርቀት አስቀድሞ ማወቅ አሽከርካሪውን ከሚረዳባቸው ነገሮች አንዱ የቱ ነው?" }
+  options:
+    - { text: { am: "የነዳጅ አጠቃቀምን ለማስተካከል" }, correct: true }
+    - { text: { am: "ገንዘብ ለመቀበልና ለመላክ" } }
+    - { text: { am: "ተሳፋሪዎች የሚያድሩበትን ቦታ ለመወሰን" } }
+    - { text: { am: "አደጋ ሲደርስ ህጋዊ ድጋፍ ለማግኘት" } }
+  explanation: { am: "ማደያዎቹ የት እንዳሉ ማወቅ አሽከርካሪው ነዳጁን እንዴት እንደሚጠቀም አስተካክሎ እንዲያቅድ ይረዳዋል። ገንዘብ መላክ የባንክ፣ ማደሪያ የሆቴል፣ ህጋዊ ድጋፍ ደግሞ የፖሊስ ጉዳይ ነው። (📖 5.2)" }
+
+- code: q-5.2-007
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F06"
+  text: { am: "ከነዳጅ በተጨማሪ ተሽከርካሪው የሚፈልጋቸውን የትኞቹን ነገሮች በነዳጅ ማደያ ማሟላት እንደሚቻል ተጠቅሷል?" }
+  options:
+    - { text: { am: "ዘይትና ቅባት፣ የጎማ ንፋስና የራዲያተር ውሃ" }, correct: true }
+    - { text: { am: "የመንጃ ፈቃድ እድሳትና የቴክኒክ ምርመራ ሰርተፊኬት" } }
+    - { text: { am: "የኢንሹራንስ ምስክር ወረቀትና የጭነት የይለፍ ፈቃድ" } }
+    - { text: { am: "አዲስ ሰሌዳ ቁጥርና የባለቤትነት ደብተር" } }
+  explanation: { am: "የነዳጅ ማደያዎች ተሽከርካሪው የሚፈልገውን ዘይትና ቅባት፣ የጎማ ንፋስና የራዲያተር ውሃ ለማሟላትና ክፍሎቹን ለመፈተሽ ይረዳሉ። (📖 5.2)" }
+
+- code: q-5.2-008
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F07"
+  text: { am: "የሆቴሎችን መገኛ አስቀድሞ አውቆ የጉዞ እቅዱ አካል ማድረግ ምን ለመወሰን ይረዳል?" }
+  options:
+    - { text: { am: "ተሳፋሪዎች የሚያርፉበትን፣ የሚያድሩበትንና የሚመገቡበትን ጊዜና ቦታ" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ነዳጅ የሚሞላበትንና ዘይት የሚቀየርበትን ቦታ" } }
+    - { text: { am: "አደጋ ሲደርስ ኢንሹራንስ የሚጠራበትን ጊዜ" } }
+    - { text: { am: "ጭነቱ የሚመዘንበትን፣ የሚፈተሽበትንና የሚራገፍበትን ቦታና ሰዓት" } }
+  explanation: { am: "ሆቴሎች የት እንዳሉ ቀድሞ ማወቅ ተሳፋሪዎች የሚያርፉበትን፣ የሚያድሩበትን፣ ምግብ የሚበሉበትንና ሻይ ቡና የሚሉበትን ጊዜና ቦታ በእቅዱ ውስጥ ለመወሰን ያስችላል። (📖 5.2)" }
+
+- code: q-5.2-009
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F08"
+  text: { am: "በመንገድ ዳር ያሉ የስልክ መደወያ ጣቢያዎች ለአሽከርካሪው የሚጠቅሙት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ለመገናኘት፣ መረጃ ለመለዋወጥና እርዳታ ለማግኘት" }, correct: true }
+    - { text: { am: "የተበላሸውን ተሽከርካሪ በቦታው ለመጠገንና ጎማ ለመቀየር" } }
+    - { text: { am: "ተሳፋሪዎችን በአስተማማኝ ሁኔታ ለመጫንና ለማውረድ" } }
+    - { text: { am: "ለተሽከርካሪው ነዳጅና ዘይት ለመግዛት" } }
+  explanation: { am: "የስልክ አገልግሎት መስጫዎች ከተለያዩ አካላት ጋር ለመገናኘት፣ መረጃ ለመለዋወጥና እርዳታ ሲያስፈልግ በወቅቱ ለማግኘት ስለሚጠቅሙ በጉዞ እቅዱ ውስጥ ይካተታሉ። (📖 5.2)" }
+
+- code: q-5.2-010
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F09"
+  text: { am: "በጉዞ ላይ የጸጥታ ችግር ቢያጋጥም እርዳታና ህጋዊ ድጋፍ ለማግኘት አሽከርካሪው አስቀድሞ መያዝ ያለበት ማስታወሻ የቱ ነው?" }
+  options:
+    - { text: { am: "የፖሊስ ስልክ አድራሻዎች" }, correct: true }
+    - { text: { am: "የሆቴሎች መገኛ ቦታዎች" } }
+    - { text: { am: "የነዳጅ ማደያዎች ርቀት" } }
+    - { text: { am: "የአውቶቡስ ማቆሚያ ስፍራዎች" } }
+  explanation: { am: "የፖሊስ ስልክ አድራሻዎች የጸጥታ ችግር ወይም አደጋ ሲያጋጥም እርዳታና ህጋዊ ድጋፍ ለማግኘት የሚያገለግሉ ጠቃሚ ማስታወሻዎች ናቸው። (📖 5.2)" }
+
+- code: q-5.2-011
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.2-F09"
+  text: { am: "የፖሊስ ስልክ አድራሻዎች የሚጠቅሙት በጉዞ ላይ ለሚያጋጥም ችግር ብቻ ነው፤ ከጉዞ በኋላ ለሚያጋጥም ችግር አይጠቅሙም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የፖሊስ ስልክ አድራሻዎች በጉዞ ላይም ሆነ ከጉዞ በኋላ የጸጥታ ችግር ወይም አደጋ ሲያጋጥም እርዳታና ህጋዊ ድጋፍ ለማግኘት ያገለግላሉ። (📖 5.2)" }
+
+- code: q-5.2-012
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F10"
+  text: { am: "በጉዞ መስመር ላይ የሚገኙ ባንኮች ለአሽከርካሪዎችና ለተሳፋሪዎች የሚጠቅሙት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ገንዘብ ለመቀበልና ለመላክ" }, correct: true }
+    - { text: { am: "ለማደርና ምግብ ለማግኘት" } }
+    - { text: { am: "ድንገተኛ ህመም ሲያጋጥም ህክምና ለማግኘት" } }
+    - { text: { am: "ተሽከርካሪውን ለማሳጠብና ለመፈተሽ" } }
+  explanation: { am: "ባንኮች አሽከርካሪዎችና ተሳፋሪዎች በጉዞ ላይ ገንዘብ ለመቀበልና ለመላክ የሚጠቀሙባቸው አገልግሎት መስጫዎች ናቸው። (📖 5.2)" }
+
+- code: q-5.2-013
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F12"
+  text: { am: "ሆስፒታሎችና የጤና አገልግሎት መስጫዎች የት እንደሚገኙ አስቀድሞ ማወቅ ለምን ያስፈልጋል?" }
+  options:
+    - { text: { am: "ድንገተኛ ህመም ወይም አደጋ ሲያጋጥም ፈጣን እርዳታ ለማግኘት" }, correct: true }
+    - { text: { am: "ተሳፋሪዎች የሚያርፉበትንና ሻይ ቡና የሚሉበትን ቦታ ለመወሰን" } }
+    - { text: { am: "ለተሽከርካሪው የራዲያተር ውሃና የጎማ ንፋስ ለማሟላት" } }
+    - { text: { am: "ሲጫንና ሲወርድ የተሳፋሪዎችን እቃ ከስርቆት ለመጠበቅ" } }
+  explanation: { am: "በጉዞ ላይ ድንገተኛ ህመም ወይም አደጋ ሊያጋጥም ስለሚችል ፈጣን እርዳታ ለማግኘት የጤና ተቋማትን መገኛ ቀድሞ ማወቅ አስፈላጊ ነው። (📖 5.2)" }
+
+- code: q-5.2-014
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F12"
+  text: { am: "አንድ ተሳፋሪ በጉዞ መሀል ድንገት ቢታመም አሽከርካሪው ፈጣን እርዳታ ለማግኘት በእቅዱ ውስጥ አስቀድሞ ሊያካትተው የሚገባው መረጃ የቱ ነው?" }
+  options:
+    - { text: { am: "በመስመሩ ላይ ያሉ ሆስፒታሎችና ጤና ጣቢያዎች" }, correct: true }
+    - { text: { am: "በመስመሩ ላይ ያሉ የነዳጅ ማደያዎችና ርቀታቸው" } }
+    - { text: { am: "በመስመሩ ላይ ያሉ ባንኮችና የኢንሹራንስ ቢሮዎች" } }
+    - { text: { am: "በመስመሩ ላይ ያሉ የአውቶቡስ ማቆሚያ ስፍራዎች" } }
+  explanation: { am: "የጤና ተቋማት የት እንዳሉ በእቅዱ ውስጥ የያዘ አሽከርካሪ ተሳፋሪው ወይም ራሱ ድንገት ሲታመም ቶሎ እርዳታ ማግኘት ይችላል። (📖 5.2)" }
+
+- code: q-5.2-015
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F13"
+  text: { am: "ተሳፋሪዎችና እቃዎች የሚወርዱበትንና የሚጫኑበትን ቦታ (የአውቶቡስ ማቆሚያ) አውቆ የእቅዱ አካል ማድረግ ተሳፋሪዎችን በተመለከተ ምን ይረዳል?" }
+  options:
+    - { text: { am: "ተሳፋሪዎችን በደህንነት ለመጫንና ለማውረድ" }, correct: true }
+    - { text: { am: "ተሳፋሪዎችን በመንገዱ ላይ በፈለጉት ቦታ ሁሉ ለማውረድ" } }
+    - { text: { am: "በማቆሚያው ከተፈቀደው በላይ ተሳፋሪ ለመጫን" } }
+    - { text: { am: "በየማቆሚያው የተሳፋሪዎችን የትኬት ዋጋ ለመጨመር" } }
+  explanation: { am: "የመጫኛና የማውረጃ ቦታዎችን አስቀድሞ ማወቅ ተሳፋሪዎችን በአስተማማኝ ደህንነት ለመጫንና ለማውረድ ይረዳል። (📖 5.2)" }
+
+- code: q-5.2-016
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F14"
+  text: { am: "የተሳፋሪዎችን እቃ በአስተማማኝ ሁኔታ ለመጫንና ለማውረድ እንዲሁም ከስርቆት ለመጠበቅ በእቅዱ ውስጥ መካተት ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "የአውቶቡስ ማቆሚያ ስፍራዎች" }, correct: true }
+    - { text: { am: "የስልክ አገልግሎት መስጫዎች" } }
+    - { text: { am: "የነዳጅ ማደያዎች" } }
+    - { text: { am: "የባንክ አገልግሎት መስጫዎች" } }
+  explanation: { am: "ተሳፋሪዎችና እቃዎች የሚጫኑበትንና የሚወርዱበትን የአውቶቡስ ማቆሚያ ስፍራ ማወቅ እቃዎችን በአስተማማኝ ሁኔታ ለመጫን፣ ለማውረድና ከስርቆት ለመጠበቅ ይረዳል። (📖 5.2)" }
+
+- code: q-5.2-017
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.2-F15"
+  text: { am: "የአውቶቡስ ማቆሚያ ስፍራዎችን አውቆ የእቅዱ አካል ማድረግ የትራፊክ ፍሰትን ላለማስተጓጎል ከፍተኛ ሚና አለው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተሳፋሪዎችን በተወሰኑ የማቆሚያ ስፍራዎች መጫንና ማውረድ በመንገዱ ላይ የሚሄደውን ትራፊክ እንዳያስተጓጉል ይረዳል። (📖 5.2)" }
+
+- code: q-5.2-018
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.2-F13 fact:5.2-F14 fact:5.2-F15"
+  text: { am: "የአውቶቡስ ማቆሚያ ስፍራዎችን በጉዞ እቅድ ውስጥ ማካተት ከሚሰጣቸው ጥቅሞች መካከል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ለተሽከርካሪው ዘይትና ቅባት ለማሟላት" }, correct: true }
+    - { text: { am: "ተሳፋሪዎችን በአስተማማኝ ደህንነት ለመጫንና ለማውረድ" } }
+    - { text: { am: "የተሳፋሪዎችን እቃ ከስርቆት ለመጠበቅ" } }
+    - { text: { am: "የትራፊክ ፍሰትን ላለማስተጓጎል" } }
+  explanation: { am: "የአውቶቡስ ማቆሚያዎች ተሳፋሪዎችንና እቃቸውን በአስተማማኝ ሁኔታ ለመጫንና ለማውረድ እንዲሁም ትራፊክን ላለማስተጓጎል ይረዳሉ፤ ዘይትና ቅባት የሚሟላው በነዳጅ ማደያ ነው። (📖 5.2)" }

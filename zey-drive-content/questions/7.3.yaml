@@ -1,0 +1,204 @@
+# Questions whose primary book section is 7.3 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.3.md. Upserted by code.
+
+- code: q-7.3-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.3-F01"
+  text: { am: "የነዳጅ አምራች ድርጅቶች ለነዳጅ ምርቶቻቸው የተለያዩ ቀለሞችን የሚጠቀሙት ለምንድን ነው?" }
+  options:
+    - { text: { am: "እንዳይቀላቀሉና እንዳይበከሉ፣ በቀላሉም እንዲለዩ" }, correct: true }
+    - { text: { am: "ቦቴዎቹና ማደያዎቹ ለደንበኛ ማራኪ እንዲመስሉ" } }
+    - { text: { am: "ቀለሙ የነዳጁን የመቀጣጠል ባህሪ እንዲቀንስ" } }
+    - { text: { am: "የእያንዳንዱን ነዳጅ ዋጋ ለደንበኞች ለማሳወቅ" } }
+  explanation: { am: "የቀለም መለያዎች የነዳጅ ምርቶች እርስ በርስ እንዳይቀላቀሉና እንዳይበከሉ፣ እንዲሁም በቀላሉ እንዲለዩ ያደርጋሉ። (📖 7.3)" }
+
+- code: q-7.3-002
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.3-F01"
+  text: { am: "የነዳጅ ቀለም መለያዎች ምርቶቹ እርስ በርስ እንዳይቀላቀሉ ለመከላከል ይረዳሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ቀለሞቹ ምርቶቹ እንዳይቀላቀሉና እንዳይበከሉ፣ በቀላሉም እንዲለዩ ያግዛሉ። (📖 7.3)" }
+
+- code: q-7.3-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.3-F01"
+  text: { am: "የነዳጅ አምራቾች ምርቶቻቸውን ለመለየት ከቀለም በተጨማሪ ምን ይጠቀማሉ?" }
+  options:
+    - { text: { am: "የመግለጫ ጽሑፎችን" }, correct: true }
+    - { text: { am: "የተለያየ የጋን መጠንን" } }
+    - { text: { am: "የተለያየ የቦቴ ፍጥነትን" } }
+    - { text: { am: "የተለያየ የጎማ ዓይነትን" } }
+  explanation: { am: "የነዳጅ አምራች ድርጅቶች ምርቶቻቸውን ለመለየት የተለያዩ ቀለሞችን ወይም የመግለጫ ጽሑፎችን ይጠቀማሉ። (📖 7.3)" }
+
+- code: q-7.3-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.3-F02 fact:7.3-F03"
+  text: { am: "በሼል ኩባንያ የነዳጅ ቀለም መለያ ቀይ ቀለም የሚያመለክተው የትኛውን ነዳጅ ነው?" }
+  options:
+    - { text: { am: "ጋዞሊን (ቤንዚን)" }, correct: true }
+    - { text: { am: "ኬሮሲን (ነጭ ጋዝ)" } }
+    - { text: { am: "ዲዝል (ናፍጣ)" } }
+    - { text: { am: "ከባድ የነዳጅ ዘይት" } }
+  explanation: { am: "በሼል ኩባንያ የቀለም መለያ ቀይ ለመደበኛ ጋዞሊን (ቤንዚን)፣ ውሃ ሰማያዊ ለኬሮሲን፣ ግራጫ ደግሞ ለዲዝል (ናፍጣ) ነው። (📖 7.3)" }
+
+- code: q-7.3-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.3-F02 fact:7.3-F04"
+  text: { am: "በሼል ኩባንያ የነዳጅ ቀለም መለያ ውሃ ሰማያዊ ቀለም የሚያመለክተው የትኛውን ነዳጅ ነው?" }
+  options:
+    - { text: { am: "ኬሮሲን (ነጭ ጋዝ)" }, correct: true }
+    - { text: { am: "መደበኛ ጋዞሊን (ቤንዚን)" } }
+    - { text: { am: "ዲዝል (ናፍጣ)" } }
+    - { text: { am: "የነዳጅ ዘይት" } }
+  explanation: { am: "በሼል ኩባንያ የቀለም መለያ ውሃ ሰማያዊ ኬሮሲንን (ነጭ ጋዝን) ያመለክታል። (📖 7.3)" }
+
+- code: q-7.3-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.3-F02 fact:7.3-F05"
+  text: { am: "በሼል ኩባንያ የነዳጅ ቀለም መለያ ግራጫ ቀለም የሚያመለክተው የትኛውን ነዳጅ ነው?" }
+  options:
+    - { text: { am: "ዲዝል (ናፍጣ)" }, correct: true }
+    - { text: { am: "መደበኛ ጋዞሊን (ቤንዚን)" } }
+    - { text: { am: "ኬሮሲን (ነጭ ጋዝ)" } }
+    - { text: { am: "የነዳጅ ዘይት" } }
+  explanation: { am: "በሼል ኩባንያ የቀለም መለያ ግራጫ ዲዝልን (ናፍጣን) ያመለክታል። (📖 7.3)" }
+
+- code: q-7.3-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.3-F03"
+  text: { am: "በሼል ኩባንያ የቀለም መለያ ቤንዚን (መደበኛ ጋዞሊን) በየትኛው ቀለም ይለያል?" }
+  options:
+    - { text: { am: "ቀይ" }, correct: true }
+    - { text: { am: "ውሃ ሰማያዊ" } }
+    - { text: { am: "ግራጫ" } }
+    - { text: { am: "ቢጫ" } }
+  explanation: { am: "በሼል ኩባንያ የቀለም መለያ ቤንዚን በቀይ ቀለም ይለያል። (📖 7.3)" }
+
+- code: q-7.3-008
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.3-F04"
+  text: { am: "በሼል ኩባንያ የቀለም መለያ ኬሮሲን (ነጭ ጋዝ) በየትኛው ቀለም ይለያል?" }
+  options:
+    - { text: { am: "ውሃ ሰማያዊ" }, correct: true }
+    - { text: { am: "ቀይ" } }
+    - { text: { am: "ግራጫ" } }
+    - { text: { am: "ወተት የመሰለ ነጭ" } }
+  explanation: { am: "ኬሮሲን \"ነጭ ጋዝ\" ተብሎ ቢጠራም በሼል የቀለም መለያ የሚለየው በውሃ ሰማያዊ ቀለም ነው። (📖 7.3)" }
+
+- code: q-7.3-009
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.3-F05"
+  text: { am: "በሼል ኩባንያ የቀለም መለያ ዲዝል (ናፍጣ) በየትኛው ቀለም ይለያል?" }
+  options:
+    - { text: { am: "ግራጫ" }, correct: true }
+    - { text: { am: "ቀይ" } }
+    - { text: { am: "ውሃ ሰማያዊ" } }
+    - { text: { am: "ጥቁር" } }
+  explanation: { am: "በሼል ኩባንያ የቀለም መለያ ዲዝል (ናፍጣ) በግራጫ ቀለም ይለያል። (📖 7.3)" }
+
+- code: q-7.3-010
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.3-F03 fact:7.3-F04 fact:7.3-F05"
+  text: { am: "በሼል ኩባንያ የነዳጅ ቀለም መለያ መሰረት ትክክለኛው ተዛምዶ የትኛው ነው?" }
+  options:
+    - { text: { am: "ቀይ ለቤንዚን፣ ውሃ ሰማያዊ ለኬሮሲን፣ ግራጫ ለናፍጣ" }, correct: true }
+    - { text: { am: "ቀይ ለናፍጣ፣ ውሃ ሰማያዊ ለቤንዚን፣ ግራጫ ለኬሮሲን" } }
+    - { text: { am: "ቀይ ለኬሮሲን፣ ውሃ ሰማያዊ ለናፍጣ፣ ግራጫ ለቤንዚን" } }
+    - { text: { am: "ቀይ ለቤንዚን፣ ውሃ ሰማያዊ ለናፍጣ፣ ግራጫ ለኬሮሲን" } }
+  explanation: { am: "በሼል ኩባንያ የቀለም መለያ ቀይ መደበኛ ጋዞሊን (ቤንዚን)፣ ውሃ ሰማያዊ ኬሮሲን (ነጭ ጋዝ)፣ ግራጫ ደግሞ ዲዝል (ናፍጣ) ነው። (📖 7.3)" }
+
+- code: q-7.3-011
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.3-F04"
+  text: { am: "በሼል ኩባንያ የቀለም መለያ ኬሮሲን (ነጭ ጋዝ) በቀይ ቀለም ይለያል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቀይ ቀለም የቤንዚን መለያ ነው፤ ኬሮሲን (ነጭ ጋዝ) በውሃ ሰማያዊ ቀለም ይለያል። (📖 7.3)" }
+
+- code: q-7.3-012
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.3-F05"
+  text: { am: "በሼል ኩባንያ የቀለም መለያ ዲዝል (ናፍጣ) በግራጫ ቀለም ይለያል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በሼል የቀለም መለያ ግራጫ ቀለም ዲዝልን (ናፍጣን) ያመለክታል። (📖 7.3)" }
+
+- code: q-7.3-013
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.3-F01"
+  text: { am: "የነዳጅ ምርቶች በቀለም መለያ ተለይተው መቅረባቸው ነዳጅ የሚያጓጉዝ አሽከርካሪን በምን ይረዳዋል?" }
+  options:
+    - { text: { am: "ምርቶቹን ለይቶ እንዳይቀላቀሉና እንዳይበከሉ ለማድረግ" }, correct: true }
+    - { text: { am: "ከቀለሙ ብቻ የነዳጁን የመቀጣጠል ሙቀት ለማወቅ" } }
+    - { text: { am: "የጋኑን ይዘትና መጠን ያለ መለኪያ ለማወቅ" } }
+    - { text: { am: "ቀለም ያለው ነዳጅ የማይቀጣጠል መሆኑን ለማረጋገጥ" } }
+  explanation: { am: "የቀለም መለያዎች ዓላማ የነዳጅ ምርቶችን በቀላሉ መለየትና እርስ በርስ እንዳይቀላቀሉና እንዳይበከሉ ማድረግ ነው። (📖 7.3)" }

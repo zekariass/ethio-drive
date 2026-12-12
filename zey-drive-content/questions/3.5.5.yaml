@@ -1,0 +1,128 @@
+# Questions whose primary book section is 3.5.5 (faults and unusual behaviour per the manual).
+# Written in our own words against the checklist facts/3.5.5.md. Upserted by code.
+
+- code: q-3.5.5-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.5-F01"
+  text: { am: "ብዙ ተሽከርካሪዎች የተገጠሙላቸው ጠቋሚ መሳሪያዎች ምን ያደርጋሉ?" }
+  options:
+    - { text: { am: "ክፍሎች ሲበላሹ ወይም ያልተለመደ ባህሪ ሲያሳዩ ይጠቁማሉ" }, correct: true }
+    - { text: { am: "ብልሽቶችን በራሳቸው ያለ ምንም ጥገና ወዲያውኑ ያስተካክላሉ" } }
+    - { text: { am: "ተሽከርካሪው የተጓዘበትን መንገድ ካርታ በዝርዝር ይመዘግባሉ" } }
+    - { text: { am: "ሞተሩ ሁልጊዜ በከፍተኛ ዙር እንዲሰራ በራሳቸው ያደርጋሉ" } }
+  explanation: { am: "ብዙ ተሽከርካሪዎች ክፍሎቻቸው ሲበላሹ ወይም ያልተለመደ ባህሪ ሲያሳዩ ችግሩን የሚጠቁሙ መሳሪያዎች ተገጥመውላቸዋል። (📖 3.5.5)" }
+
+- code: q-3.5.5-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.5-F01"
+  text: { am: "ጠቋሚ መሳሪያ የአንድን ክፍል ችግር ሲያሳይ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ምልክቱን ተረድቶ ችግሩ በማንዋሉ መሰረት እንዲስተካከል ማድረግ" }, correct: true }
+    - { text: { am: "ምልክቱ እስኪጠፋ ድረስ ጉዞውን በከፍተኛ ፍጥነት መቀጠል" } }
+    - { text: { am: "የጠቋሚ መሳሪያውን ገመድ ፈትቶ ምልክቱን ማጥፋት" } }
+    - { text: { am: "ምልክቱን ችላ ብሎ ችግሩን በሚቀጥለው ዓመታዊ ምርመራ ወቅት ማሳየት" } }
+  explanation: { am: "አሽከርካሪው ጠቋሚ ምልክቶችን ተረድቶ ችግሩ በማንዋሉ መሰረት እንዲስተካከል ማድረግ አለበት። (📖 3.5.5)" }
+
+- code: q-3.5.5-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.5-F02"
+  text: { am: "በአየር የሚሰራ ፍሬን ያላቸው ተሽከርካሪዎች በቂ ንፋስ በማይኖርበት ጊዜ እንዴት ያስጠነቅቃሉ?" }
+  options:
+    - { text: { am: "በመብራት ወይም በድምጽ" }, correct: true }
+    - { text: { am: "ሞተሩን በማጥፋት ብቻ" } }
+    - { text: { am: "መሪውን በማክበድ ብቻ" } }
+    - { text: { am: "በሮቹን በራሳቸው በመቆለፍ" } }
+  explanation: { am: "በአየር የሚሰራ ፍሬን ያላቸው ተሽከርካሪዎች በቂ ንፋስ ሲጎድል በመብራት ወይም በድምጽ ያስጠነቅቃሉ። (📖 3.5.5)" }
+
+- code: q-3.5.5-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.5-F03"
+  text: { am: "በአየር የሚሰራ ፍሬን ባለው ተሽከርካሪ ላይ የንፋስ ማስጠንቀቂያ መብራቱ እንደበራ ነው። አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "መብራቱ እስኪጠፋ ድረስ ተሽከርካሪውን አለማንቀሳቀስ" }, correct: true }
+    - { text: { am: "በዝቅተኛ ፍጥነት ጉዞ ጀምሮ በመንገድ ላይ ንፋሱ እስኪሞላ መጠበቅ" } }
+    - { text: { am: "የእጅ ፍሬኑን ብቻ ተጠቅሞ ቀስ ብሎ ከቦታው መንቀሳቀስ" } }
+    - { text: { am: "ማስጠንቀቂያውን ችላ ብሎ ወዲያውኑ መንቀሳቀስ" } }
+  explanation: { am: "የንፋስ ማስጠንቀቂያ መብራቱ በቂ ንፋስ አለመኖሩን ያሳያል፤ መብራቱ እስኪጠፋ ድረስ ተሽከርካሪውን ማንቀሳቀስ አይገባም። (📖 3.5.5)" }
+
+- code: q-3.5.5-005
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.5-F03"
+  text: { am: "የንፋስ ማስጠንቀቂያ መብራት እየበራ እያለ ተሽከርካሪውን በዝግታ ማንቀሳቀስ ይፈቀዳል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በቂ ንፋስ እንደሌለ የሚያሳየው መብራት እስኪጠፋ ድረስ ተሽከርካሪው በዝግታም ቢሆን መንቀሳቀስ የለበትም። (📖 3.5.5)" }
+
+- code: q-3.5.5-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.5-F04"
+  text: { am: "አንዳንድ ተሽከርካሪዎች ሞተሩ እንዳይነሳ የሚያደርግ ሲስተም አላቸው። ይህ ሲስተም ሞተሩ እንዳይነሳ የሚያደርገው መቼ ነው?" }
+  options:
+    - { text: { am: "የሞተር ዘይት ወይም ውሃ ሲቀንስ ወይም ሲጎድል" }, correct: true }
+    - { text: { am: "የነዳጅ ጋኑ ሙሉ በሙሉ በነዳጅ ሲሞላ" } }
+    - { text: { am: "የፊት መብራቶቹ ወይም የውስጥ መብራቶቹ ሲበሩ" } }
+    - { text: { am: "የፍሬቻ መብራቱ ወይም የአደጋ ጊዜ መብራቱ ሲበራ" } }
+  explanation: { am: "አንዳንድ ተሽከርካሪዎች የሞተር ዘይት ወይም ውሃ ሲቀንስ ወይም ሲጎድል ሞተሩ እንዳይነሳ የሚያደርግ ሲስተም አላቸው። (📖 3.5.5)" }
+
+- code: q-3.5.5-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.5-F04"
+  text: { am: "የሞተር ዘይት ወይም ውሃ ሲጎድል ሞተሩ እንዳይነሳ የሚያደርግ ሲስተም ያለው ተሽከርካሪ አልነሳ አለ። አሽከርካሪው በመጀመሪያ ምን መፈተሽ አለበት?" }
+  options:
+    - { text: { am: "የሞተር ዘይቱን እና የውሃውን መጠን" }, correct: true }
+    - { text: { am: "የፍሬቻና የፊት መብራቶቹን" } }
+    - { text: { am: "የወንበሩንና የኋላ መመልከቻ መስታወቶቹን አቀማመጥ" } }
+    - { text: { am: "የበሮቹንና የመስኮቶቹን መቆለፍ" } }
+  explanation: { am: "እንዲህ ያለ ሲስተም ሞተሩን የሚያግደው ዘይት ወይም ውሃ ሲጎድል ስለሆነ በመጀመሪያ የዘይቱና የውሃው መጠን መታየት አለበት። (📖 3.5.5)" }
+
+- code: q-3.5.5-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.5-F05"
+  text: { am: "አሽከርካሪዎች ስለሚያሽከረክሩት ተሽከርካሪ ምን ሊኖራቸው ይገባል?" }
+  options:
+    - { text: { am: "ስለ ባህሪው እና አሰራሩ በቂ ግንዛቤ" }, correct: true }
+    - { text: { am: "ስለ ገበያ ዋጋው እና ስለ ሻጩ መረጃ" } }
+    - { text: { am: "ስለ ቀድሞ ባለቤቶቹ ዝርዝር መረጃ" } }
+    - { text: { am: "ስለ ቀለሙ ዓይነት እና ስለ አምራቹ ታሪክ" } }
+  explanation: { am: "አሽከርካሪዎች ስለሚያሽከረክሩት ተሽከርካሪ ባህሪ እና አሰራር በቂ ግንዛቤ ኖሯቸው ያልተለመዱ ባህሪያትን መርምረው ፍተሻ ማከናወን አለባቸው። (📖 3.5.5)" }

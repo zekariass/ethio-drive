@@ -1,0 +1,380 @@
+# Questions whose primary book section is 8.0 (chapter 8 intro: loading and unloading passengers' goods).
+# Written in our own words against facts/8.0.md. Upserted by code.
+
+- code: q-8.0-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F01"
+  text: { am: "የህዝብ ማመላለሻ አሽከርካሪዎች የተሳፋሪዎችን እቃ በተመለከተ ከሚጠበቅባቸው ዋና ተግባራት አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "እቃውን በአግባቡ ጭኖ ሳይሰበርና ሳይበላሽ እስከ መድረሻው ማድረስ" }, correct: true }
+    - { text: { am: "እቃውን ተሳፋሪው ራሱ እንዲጭነውና በመድረሻው እንዲያወርደው መተው" } }
+    - { text: { am: "የእቃውን ደህንነትና አጫጫን ለመናኸሪያ ሰራተኞች ብቻ መተው" } }
+    - { text: { am: "እቃውን ሳይመዘን በተገኘው ቦታ ሁሉ መጫን" } }
+  explanation: { am: "የህዝብ ማመላለሻ አሽከርካሪ የተሳፋሪዎችን እቃ በአግባቡ ጭኖ፣ ደህንነቱን ጠብቆና ሳይበላሽ እስከ መድረሻው የማድረስ ኃላፊነት አለበት። (📖 8.0)" }
+
+- code: q-8.0-002
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.0-F01"
+  text: { am: "እቃው ከተጫነ በኋላ እስከ መድረሻው ደህንነቱን መጠበቅ የአሽከርካሪው ሳይሆን የተሳፋሪው ብቻ ኃላፊነት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የተሳፋሪዎችን እቃ ደህንነቱን ጠብቆ ሳይበላሽ እስከ መድረሻው ማድረስ የአሽከርካሪው ዋና ተግባር ነው። (📖 8.0)" }
+
+- code: q-8.0-003
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F02"
+  text: { am: "አሽከርካሪዎች የተሳፋሪዎችን እቃ በአግባቡ የማድረስ ኃላፊነታቸውን ለመወጣት በተለይ ምን ለይተው ማወቅ አለባቸው?" }
+  options:
+    - { text: { am: "እቃ እንዴት እንደሚጫንና እንዴት እንደሚወርድ" }, correct: true }
+    - { text: { am: "የእያንዳንዱን እቃ የመግዣ ዋጋ" } }
+    - { text: { am: "የእያንዳንዱን ተሳፋሪ የትውልድ ቦታና የስራ ዓይነት" } }
+    - { text: { am: "የሌሎች ማህበራትንና የአውቶቡሶችን የታሪፍ ተመን" } }
+  explanation: { am: "ኃላፊነቱን በአግባቡ ለመወጣት አሽከርካሪው የእቃ አጫጫንና አወራረድ ዘዴዎችን ለይቶ ማወቅ አለበት። (📖 8.0)" }
+
+- code: q-8.0-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F03"
+  text: { am: "አሽከርካሪው የተሳፋሪዎችን እቃዎች ለይቶ የሚያስመዝናቸው በምን ቅደም ተከተል ነው?" }
+  options:
+    - { text: { am: "እቃዎቹ በመጡበት ቅደም ተከተል" }, correct: true }
+    - { text: { am: "ተሳፋሪዎቹ በሚወርዱበት ቅደም ተከተል" } }
+    - { text: { am: "እቃዎቹ ካላቸው ክብደት ከከባዱ ጀምሮ" } }
+    - { text: { am: "ተሳፋሪዎቹ በያዙት የመቀመጫ ቁጥር" } }
+  explanation: { am: "እቃዎቹ የሚመዘኑት በመጡበት ቅደም ተከተል ነው፤ በሚወርዱበት ቅደም ተከተል የሚደረገው መጫኑ ነው። (📖 8.0)" }
+
+- code: q-8.0-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F04"
+  text: { am: "የተሳፋሪዎች እቃ ከተመዘነ በኋላ ተሳፋሪዎቹ ለእቃው የሚከፍሉት በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "በታሪፉ መሰረት" }, correct: true }
+    - { text: { am: "አሽከርካሪው በሚገምተው ዋጋ" } }
+    - { text: { am: "ተሳፋሪው በፈቀደው መጠን" } }
+    - { text: { am: "ረዳቱ በሚጠይቀው ዋጋ" } }
+  explanation: { am: "እቃው ከተመዘነ በኋላ ተሳፋሪዎቹ በታሪፉ መሰረት እንዲከፍሉ ይደረጋል። (📖 8.0)" }
+
+- code: q-8.0-006
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F05"
+  text: { am: "እቃ በሚጫንበት ጊዜ በእያንዳንዱ ሻንጣ ላይ ምን ይለጠፋል?" }
+  options:
+    - { text: { am: "መለያ (ታግ)" }, correct: true }
+    - { text: { am: "የተሳፋሪው ፎቶግራፍ" } }
+    - { text: { am: "የጉዞ መስመር ካርታ" } }
+    - { text: { am: "የተሽከርካሪው ታርጋ ቁጥር" } }
+  explanation: { am: "አሽከርካሪው እቃዎቹን ለመለየት በእያንዳንዱ እቃ (ሻንጣ) ላይ መለያ (ታግ) ይለጥፋል። (📖 8.0)" }
+
+- code: q-8.0-007
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F06"
+  text: { am: "አሽከርካሪው የተሳፋሪዎችን እቃዎች ወደ ተሽከርካሪው የሚጭናቸው በምን ቅደም ተከተል መሰረት ነው?" }
+  options:
+    - { text: { am: "ተሳፋሪዎቹ በሚወርዱበት ቅደም ተከተል" }, correct: true }
+    - { text: { am: "እቃዎቹ በመጡበት ቅደም ተከተል" } }
+    - { text: { am: "እቃዎቹ በሚዛን በተመዘኑበት ቅደም ተከተል" } }
+    - { text: { am: "የጉዞ ትኬቶቹ በተቆረጡበት ቅደም ተከተል" } }
+  explanation: { am: "እቃዎቹ በመጡበት ተራ ቢመዘኑም የሚጫኑት ተሳፋሪዎቹ በሚወርዱበት ቅደም ተከተል መሰረት ነው። (📖 8.0)" }
+
+- code: q-8.0-008
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F06 fact:8.0-F03"
+  text: { am: "ሻንጣውን ከሁሉም በመጨረሻ ያስመዘገበ ተሳፋሪ ከሁሉም ቀድሞ የሚወርድ ከሆነ፣ ሻንጣው በጭነቱ ውስጥ የሚኖረው ቦታ በምን ይወሰናል?" }
+  options:
+    - { text: { am: "ተሳፋሪው በሚወርድበት ተራ" }, correct: true }
+    - { text: { am: "ሻንጣው በተመዘነበት ተራ" } }
+    - { text: { am: "ሻንጣው ባለው ክብደት" } }
+    - { text: { am: "ተሳፋሪው በከፈለው የታሪፍ መጠን" } }
+  explanation: { am: "መመዘኑ በመጡበት ተራ ቢሆንም፣ መጫኑ ተሳፋሪዎቹ በሚወርዱበት ቅደም ተከተል ነው፤ ስለዚህ የሚወስነው የመውረጃው ተራ ነው። (📖 8.0)" }
+
+- code: q-8.0-009
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F03 fact:8.0-F04 fact:8.0-F05 fact:8.0-F06"
+  text: { am: "የተሳፋሪዎችን እቃ የመጫን ሂደት ትክክለኛ ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "ማስመዘን፣ በታሪፍ ማስከፈል፣ ታግ መለጠፍ፣ በአወራረድ ተራ መጫን" }, correct: true }
+    - { text: { am: "ታግ መለጠፍ፣ በአወራረድ ተራ መጫን፣ በመጡበት ተራ ማስመዘን፣ በታሪፍ ማስከፈል" } }
+    - { text: { am: "በታሪፍ ማስከፈል፣ በመጡበት ተራ መጫን፣ ማስመዘን፣ ታግ መለጠፍ" } }
+    - { text: { am: "በአወራረድ ተራ መጫን፣ ታግ መለጠፍ፣ በመጡበት ተራ ማስመዘን፣ በታሪፍ ማስከፈል" } }
+  explanation: { am: "እቃዎቹ በመጡበት ተራ ይመዘናሉ፤ ተሳፋሪዎቹ በታሪፉ ይከፍላሉ፤ በእያንዳንዱ እቃ ላይ ታግ ይለጠፋል፤ በመጨረሻም ተሳፋሪዎቹ በሚወርዱበት ቅደም ተከተል ይጫናሉ። (📖 8.0)" }
+
+- code: q-8.0-010
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F07"
+  text: { am: "እቃ ሲጫን ከሚወሰዱ ጥንቃቄዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "አብረው መጫን የሌለባቸውን እቃዎች ለይቶ ማወቅ" }, correct: true }
+    - { text: { am: "ሁሉንም እቃዎች ሳይለዩ በአንድ ቦታ መጫን" } }
+    - { text: { am: "ከባድ እቃዎችን በተሰባሪ እቃዎች ላይ መደርደር" } }
+    - { text: { am: "ጊዜ ለመቆጠብ እቃዎቹን ሳያስሩ መጫን" } }
+  explanation: { am: "አብረው መጫን የሌለባቸውን እቃዎች አውቆ መለየት እቃ ሲጫን ከሚወሰዱ ጥንቃቄዎች የመጀመሪያው ነው። (📖 8.0)" }
+
+- code: q-8.0-011
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F07"
+  text: { am: "አንድ ተሳፋሪ ከሌሎች እቃዎች ጋር አብሮ መጫን የሌለበት እቃ ይዞ ቢመጣ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "እቃውን ለይቶ ከሌሎቹ እቃዎች ተለይቶ እንዲጫን ማድረግ" }, correct: true }
+    - { text: { am: "ቦታ ለመቆጠብ ከሌሎቹ ተሳፋሪዎች እቃዎች ጋር ቀላቅሎ መጫን" } }
+    - { text: { am: "እቃውን ሳያሸግ በመቀመጫ ስር መደበቅ" } }
+    - { text: { am: "ሳይመዘን ተሳፋሪው በእጁ እንዲይዘው መተው" } }
+  explanation: { am: "አብረው መጫን የሌለባቸውን እቃዎች ማወቅና መለየት የአሽከርካሪው ጥንቃቄ ነው፤ እንዲህ ያለ እቃ ከሌሎቹ ተለይቶ መጫን አለበት። (📖 8.0)" }
+
+- code: q-8.0-012
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F08"
+  text: { am: "እቃ በሚጫንበት ጊዜ አሽከርካሪው ስለ እያንዳንዱ እቃ በሚገባ መረዳት ያለበት ምንድን ነው?" }
+  options:
+    - { text: { am: "እቃው እንዴት መያዝና መቀመጥ እንዳለበት" }, correct: true }
+    - { text: { am: "እቃው የተገዛበትን ዋጋና ቀን" } }
+    - { text: { am: "እቃው የተሰራበትን አገርና ፋብሪካ" } }
+    - { text: { am: "እቃውን የሸጠውን ነጋዴ ስምና አድራሻ" } }
+  explanation: { am: "አሽከርካሪው እቃው በሚጫንበት ጊዜ እንዴት መያዝና መቀመጥ እንዳለበት በሚገባ መረዳት አለበት፤ ይህም እቃው እንዳይበላሽ ይረዳል። (📖 8.0)" }
+
+- code: q-8.0-013
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.0-F09"
+  text: { am: "እቃ ሲጫን እያንዳንዱ እቃ የሚቀመጥበትን ተገቢ ቦታ መለየት ከሚወሰዱ ጥንቃቄዎች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ለእያንዳንዱ እቃ ተገቢውን ቦታ መለየት እቃ ሲጫን ከሚወሰዱ ጥንቃቄዎች አንዱ ነው። (📖 8.0)" }
+
+- code: q-8.0-014
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F10"
+  text: { am: "እቃ ሲጫን ከሚወሰዱ ጥንቃቄዎች መካከል እቃዎቹን በተመለከተ የሚደረገው የትኛው ነው?" }
+  options:
+    - { text: { am: "እቃዎቹን በደንብ ማሸግና ማሰር" }, correct: true }
+    - { text: { am: "እቃዎቹን ሳያስሩ ክፍት አድርጎ መተው" } }
+    - { text: { am: "እቃዎቹን ሳይመዝኑ መጫን" } }
+    - { text: { am: "እቃዎቹን በተሳፋሪዎች መቀመጫ ላይ መደርደር" } }
+  explanation: { am: "እቃዎቹን በደንብ ማሸግና ማሰር እቃ ሲጫን ከሚወሰዱ ጥንቃቄዎች አንዱ ነው። (📖 8.0)" }
+
+- code: q-8.0-015
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F09 fact:8.0-F10 fact:8.0-F11"
+  text: { am: "ከሚከተሉት ውስጥ እቃ ሲጫን ከሚወሰዱ ጥንቃቄዎች መካከል የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ለፍጥነት ሲባል እቃዎቹን ሳያስሩ መጫን" }, correct: true }
+    - { text: { am: "እያንዳንዱ እቃ የሚቀመጥበትን ተገቢ ቦታ መለየት" } }
+    - { text: { am: "እቃዎቹን በደንብ ማሸግና ማሰር" } }
+    - { text: { am: "እቃው ከስርቆት ተጠብቆ መጫኑን ማረጋገጥ" } }
+  explanation: { am: "ተገቢ ቦታ መለየት፣ ማሸግና ማሰር እንዲሁም እቃውን ከስርቆት መጠበቅ ጥንቃቄዎች ናቸው፤ እቃን ሳያስሩ መጫን ግን ከእነዚህ ጥንቃቄዎች ተቃራኒ ነው። (📖 8.0)" }
+
+- code: q-8.0-016
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F11"
+  text: { am: "አሽከርካሪው የተሳፋሪው እቃ ሲጫን ማረጋገጥ ያለበት ምንድን ነው?" }
+  options:
+    - { text: { am: "እቃው ከስርቆት ተጠብቆ መጫኑን" }, correct: true }
+    - { text: { am: "እቃው ከሌሎች እቃዎች ጋር መቀላቀሉን" } }
+    - { text: { am: "እቃው ያለ ታግ መጫኑን" } }
+    - { text: { am: "እቃው ያለ ክፍያ መጫኑን" } }
+  explanation: { am: "አሽከርካሪው የተሳፋሪው እቃ ከስርቆት ተጠብቆ መጫኑን ማረጋገጥ አለበት። (📖 8.0)" }
+
+- code: q-8.0-017
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F12"
+  text: { am: "የተጫነ እቃ ሲወርድ በምን ሁኔታ መሆን አለበት?" }
+  options:
+    - { text: { am: "ልክ እንደተጫነበት ዘዴና በተመሳሳይ ጥንቃቄ" }, correct: true }
+    - { text: { am: "ጊዜ ለመቆጠብ በፍጥነትና ያለ ልዩ ጥንቃቄ" } }
+    - { text: { am: "ተሳፋሪዎች እቃቸውን ራሳቸው እንዲያወርዱ በመተው" } }
+    - { text: { am: "ከባድ እቃዎችን ከላይ ወደ ታች በመወርወር" } }
+  explanation: { am: "እቃ ሲወርድ ልክ እንደተጫነበት ዘዴና በተመሳሳይ ጥንቃቄ መሆን አለበት። (📖 8.0)" }
+
+- code: q-8.0-018
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.0-F12"
+  text: { am: "እቃ ሲወርድ የሚደረገው ጥንቃቄ እቃው ሲጫን ከሚደረገው ጥንቃቄ ያነሰ ቢሆን ችግር የለውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እቃ ሲወርድ ልክ ሲጫን እንደተደረገው በተመሳሳይ ዘዴና ጥንቃቄ መሆን አለበት። (📖 8.0)" }
+
+- code: q-8.0-019
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F13"
+  text: { am: "እቃ ሲወርድ አሽከርካሪው እቃውን ለባለቤቱ ከማስረከቡ በፊት ከተሳፋሪው ምን መረከብ አለበት?" }
+  options:
+    - { text: { am: "እቃው ሲጫን የተሰጠውን ደረሰኝ" }, correct: true }
+    - { text: { am: "የተሳፋሪውን የጉዞ ትኬትና የመቀመጫ ቁጥር" } }
+    - { text: { am: "ለእቃው ተጨማሪ የማውረጃ ክፍያ" } }
+    - { text: { am: "የተሳፋሪውን የስራ ወይም የቀበሌ መታወቂያ" } }
+  explanation: { am: "እቃ ሲወርድ ተሳፋሪው እቃውን ሲያስጭን የተቀበለው ደረሰኝ ተረክቦ እቃው ለባለቤቱ በአግባቡ ይሰጣል። (📖 8.0)" }
+
+- code: q-8.0-020
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F13 fact:8.0-F14"
+  text: { am: "ተሳፋሪዎች በመናኸሪያ ሲወርዱ ብዙ ሰዎች ሻንጣዎቻቸውን ለመውሰድ ይጣደፋሉ። አሽከርካሪው እያንዳንዱን ሻንጣ ማስረከብ ያለበት እንዴት ነው?" }
+  options:
+    - { text: { am: "እቃው ሲጫን የተሰጠውን ደረሰኝ ተረክቦ ለባለቤቱ በማስረከብ" }, correct: true }
+    - { text: { am: "ቀድሞ ለደረሰውና ለጠየቀው ሰው በመስጠት" } }
+    - { text: { am: "ሻንጣዎቹን መሬት ላይ አውርዶ ሁሉም የራሱን እንዲመርጥ በመተው" } }
+    - { text: { am: "ሻንጣውን የሚያውቀው ለሚመስለው ሰው በመስጠት" } }
+  explanation: { am: "በመናኸሪያም ሆነ በመንገድ ላይ እቃ የሚሰጠው በከፍተኛ ጥንቃቄ፣ ሲጫን የተሰጠውን ደረሰኝ ተረክቦ ለትክክለኛው ባለቤት ነው። (📖 8.0)" }
+
+- code: q-8.0-021
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F14"
+  text: { am: "የተሳፋሪዎችን እቃ በጥንቃቄ የማውረድና የማስረከብ ግዴታ የሚፈጸመው የት ነው?" }
+  options:
+    - { text: { am: "በመንገድ ላይም ሆነ በመናኸሪያዎች አካባቢ" }, correct: true }
+    - { text: { am: "በመናኸሪያዎች አካባቢ ብቻ" } }
+    - { text: { am: "በመጨረሻው መድረሻ ላይ ብቻ" } }
+    - { text: { am: "በከተማ ውስጥ ባሉ የተፈቀዱ ፌርማታዎች ብቻ" } }
+  explanation: { am: "እቃን በጥንቃቄ የማውረድና ለባለቤቱ የማስረከብ ግዴታ በመንገድ ላይም ሆነ በመናኸሪያዎች አካባቢ ይፈጸማል። (📖 8.0)" }
+
+- code: q-8.0-022
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F15"
+  text: { am: "የተሳፋሪዎችን እቃ በከፍተኛ ኃላፊነት መጫንና ማውረድ ደንበኞችን እንዴት ይጠቅማቸዋል?" }
+  options:
+    - { text: { am: "ሳይጉላሉ ወደሚፈልጉት ቦታ እንዲጓዙ ይረዳቸዋል" }, correct: true }
+    - { text: { am: "ያለ ትኬት እንዲጓዙ ያስችላቸዋል" } }
+    - { text: { am: "ሻንጣቸውን ሳያስመዝኑና ሳይከፍሉ እንዲጭኑ ያስችላቸዋል" } }
+    - { text: { am: "ከታሪፉ ያነሰ እንዲከፍሉ ያደርጋቸዋል" } }
+  explanation: { am: "እቃን በኃላፊነት መጫንና ማውረድ ደንበኞች ሳይጉላሉ ወደሚፈልጉት ቦታ እንዲጓዙ ይረዳል። (📖 8.0)" }
+
+- code: q-8.0-023
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F16"
+  text: { am: "አሽከርካሪዎች እቃ ሲጭኑና ሲያወርዱ በከፍተኛ ኃላፊነት መቆጣጠራቸው ከሚያስገኘው ጥቅም አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "እቃ በመጥፋቱ የሚነሳን ጭቅጭቅና ንትርክ ያስቀራል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የነዳጅና የጎማ ፍጆታ ይቀንሳል" } }
+    - { text: { am: "የጉዞውን ርቀትና የሚፈጀውን ሰዓት ያሳጥራል" } }
+    - { text: { am: "በጉዞ ላይ ተሽከርካሪው የፍጥነት ወሰንን እንዳይመለከተው ያደርጋል" } }
+  explanation: { am: "እቃን በጥንቃቄ መቆጣጠር እቃ በመጥፋቱ ምክንያት ከተሳፋሪዎች ጋር የሚነሳን ጭቅጭቅና ንትርክ ያስቀራል። (📖 8.0)" }
+
+- code: q-8.0-024
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.0-F17"
+  text: { am: "የተሳፋሪዎችን እቃ በአግባቡ መጫንና ማውረድ የትራንስፖርት ዘርፉን ምን ያደርገዋል?" }
+  options:
+    - { text: { am: "ይበልጥ ተመራጭ፣ ቀልጣፋና ተአማኒ ያደርገዋል" }, correct: true }
+    - { text: { am: "ይበልጥ ውድ፣ ዘገምተኛና ውስብስብ ያደርገዋል" } }
+    - { text: { am: "ለአሽከርካሪዎች ብቻ ትርፋማ ያደርገዋል" } }
+    - { text: { am: "ከደንብና ከመመሪያ ነጻ ያደርገዋል" } }
+  explanation: { am: "እቃን በኃላፊነት መያዝ ደንበኞችን ስለሚያረካ ዘርፉን ይበልጥ ተመራጭ፣ ቀልጣፋና ተአማኒ ያደርገዋል። (📖 8.0)" }

@@ -1,0 +1,142 @@
+# Questions whose primary book section is 10.3 (driving with a trailer or low-bed).
+# Written in our own words against facts/10.3.md. Upserted by code.
+
+- code: q-10.3-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3-F01"
+  text: { am: "ተሳቢ ወይም ሎቤድ የተቀጠለበትን ተሽከርካሪ የሚያሽከረክር አሽከርካሪ የተሳቢውን ሁኔታ በምን ይከታተላል?" }
+  options:
+    - { text: { am: "በጎን መስታወቶች (ስፖኪዮ)" }, correct: true }
+    - { text: { am: "በግንባር መስታወት በኩል" } }
+    - { text: { am: "በዳሽ ቦርዱ ላይ ባለው ጌጅ" } }
+    - { text: { am: "በኋላ ማርሽ ማሳያ መብራት" } }
+  explanation: { am: "የተሳቢው ወይም የሎቤዱ ሁኔታ በጎን መመልከቻ መስታወቶች (ስፖኪዮ) ይከታተላል፤ ወደፊት ደግሞ በግንባር መስታወት ይታያል። (📖 10.3)" }
+
+- code: q-10.3-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3-F01"
+  text: { am: "ተሳቢ ያለው ተሽከርካሪ የሚያሽከረክር አሽከርካሪ ተሳቢውን በስፖኪዮ ምን ያህል ጊዜ መመልከት አለበት?" }
+  options:
+    - { text: { am: "በየጥቂት ሰከንዱ" }, correct: true }
+    - { text: { am: "በየጥቂት ኪሎ ሜትሩ" } }
+    - { text: { am: "ጉዞ ሲጀምርና ሲጨርስ ብቻ" } }
+    - { text: { am: "ሲታጠፍ ብቻ" } }
+  explanation: { am: "ወደፊት በግንባር መስታወት እንደሚመለከቱት ሁሉ የተሳቢውን ሁኔታም በየጥቂት ሰከንዱ በስፖኪዮ እየተመለከቱ መቆጣጠር ያስፈልጋል። (📖 10.3)" }
+
+- code: q-10.3-003
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3-F01"
+  text: { am: "ተሳቢ ያለውን ተሽከርካሪ የሚያሽከረክር አሽከርካሪ ወደፊት በግንባር መስታወት መመልከቱ ብቻ በቂ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ወደፊት ከመመልከት በተጨማሪ የተሳቢውን ሁኔታ በጎን መስታወቶች በየጥቂት ሰከንዱ መከታተል ያስፈልጋል። (📖 10.3)" }
+
+- code: q-10.3-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3-F02"
+  text: { am: "ተሳቢ ያለው ተሽከርካሪ በመታጠፊያ ቦታ ላይ ሲደርስ ወይም አቅጣጫ ሲቀይር አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ፍጥነትን ቀንሶ የመንገዱን ስፋትና መታጠፊያ ማገናዘብ" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ መታጠፊያውን በአጭር ጊዜ በፍጥነት ማለፍ" } }
+    - { text: { am: "ተሳቢውን በስፖኪዮ ሳይመለከት ወደፊት ብቻ ማየት" } }
+    - { text: { am: "የጎን መብራቶችን አብርቶ በተለመደው ፍጥነቱ ሳይቀንስ መቀጠል" } }
+  explanation: { am: "በመታጠፊያና አቅጣጫ በሚቀየርበት ጊዜ ፍጥነትን መቀነስ፣ የመንገዱን ስፋትና መታጠፊያ ማገናዘብና ከፍተኛ ጥንቃቄ ማድረግ ያስፈልጋል። (📖 10.3)" }
+
+- code: q-10.3-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3-F03"
+  text: { am: "ተሳቢ ያለው ተሽከርካሪ ሲታጠፍ አሽከርካሪው በስፖኪዮ ከሚከታተላቸው ውስጥ አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሳቢው ከመንገድ መውጣት አለመውጣቱን" }, correct: true }
+    - { text: { am: "የተሳቢውን ጎማዎች የአየር ግፊት መጠን" } }
+    - { text: { am: "በተሳቢው ላይ የተጫነውን የጭነት ክብደት" } }
+    - { text: { am: "የተሳቢውን የሰሌዳ ቁጥር" } }
+  explanation: { am: "ሲታጠፉ ተሳቢው ወይም ሎቤዱ ከመንገድ መውጣት አለመውጣቱን በስፖኪዮ መከታተል ያስፈልጋል። (📖 10.3)" }
+
+- code: q-10.3-006
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3-F05"
+  text: { am: "ተሳቢ የሚጎትት አሽከርካሪ ሲታጠፍ በተሳቢውና በዋናው ተሽከርካሪ መካከል ያለውን ርቀት በስፖኪዮ መከታተል አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተሳቢው ከዋናው ተሽከርካሪ ጋር ያለው ርቀት በመታጠፊያ ላይ በስፖኪዮ ከሚከታተሉት ነገሮች አንዱ ነው። (📖 10.3)" }
+
+- code: q-10.3-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3-F06"
+  text: { am: "ተሳቢ ያለውን ተሽከርካሪ በጉም፣ በአቧራና በጨለማ ሲያሽከረክሩ ለሌሎች ምልክት ለመስጠት ምን ማብራት ያስፈልጋል?" }
+  options:
+    - { text: { am: "የጎን መብራቶችን" }, correct: true }
+    - { text: { am: "የውስጥ መብራቶችን" } }
+    - { text: { am: "የኋላ ማርሽ መብራትን" } }
+    - { text: { am: "የፍሬቻ መብራትን ያለማቋረጥ" } }
+  explanation: { am: "በጉም፣ በአቧራና በጨለማ የጎን መብራቶችን በማብራት ለሌሎች ምልክት መስጠት ያስፈልጋል። (📖 10.3)" }
+
+- code: q-10.3-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3-F06"
+  text: { am: "ተሳቢ የሚጎትት አሽከርካሪ የጎን መብራቶቹን ማብራት የሚጠበቅበት በየትኛው ሁኔታ ነው?" }
+  options:
+    - { text: { am: "በጉም፣ በአቧራና በጨለማ ሲያሽከረክር" }, correct: true }
+    - { text: { am: "በጠራራ ጸሐይ በገጠር መንገድ ሲያሽከረክር ብቻ" } }
+    - { text: { am: "በከተማ ውስጥ ሲያሽከረክር ብቻ" } }
+    - { text: { am: "ረጅም ቁልቁለት ሲወርድ ብቻ" } }
+  explanation: { am: "የጎን መብራቶች የሚበሩት እይታ በሚቀንስበት በጉም፣ በአቧራና በጨለማ ጊዜ ለሌሎች ምልክት ለመስጠት ነው። (📖 10.3)" }
+
+- code: q-10.3-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3-F02 fact:10.3-F03"
+  text: { am: "አንድ የሎቤድ አሽከርካሪ ጠባብ መንገድ ላይ ወደ ቀኝ እየታጠፈ ነው። ከሚከተሉት ውስጥ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍጥነቱን ቀንሶ ሎቤዱ ከመንገድ እንዳይወጣ በስፖኪዮ መከታተል" }, correct: true }
+    - { text: { am: "ሎቤዱ በራሱ ስለሚከተል ትኩረቱን ወደፊት ብቻ ማድረግ" } }
+    - { text: { am: "መታጠፊያውን ቶሎ ለመጨረስ ፍጥነቱን በድንገት በከፍተኛ ሁኔታ መጨመር" } }
+    - { text: { am: "ስፖኪዮን መታጠፉን ከጨረሰ በኋላ ብቻ መመልከት" } }
+  explanation: { am: "በመታጠፊያ ላይ ፍጥነትን ቀንሶ፣ የመንገዱን ስፋት አገናዝቦ ሎቤዱ ከመንገድ መውጣት አለመውጣቱን በስፖኪዮ መከታተል ያስፈልጋል። (📖 10.3)" }

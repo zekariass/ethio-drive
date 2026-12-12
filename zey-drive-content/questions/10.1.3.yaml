@@ -1,0 +1,192 @@
+# Questions whose primary book section is 10.1.3 (safety devices).
+# Written in our own words against facts/10.1.3.md. Upserted by code.
+
+- code: q-10.1.3-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F01"
+  text: { am: "የደህንነት ቀበቶን በተመለከተ አሽከርካሪዎች በወንበሩ ላይ ተቀምጠው ምን ማየት አለባቸው?" }
+  options:
+    - { text: { am: "ቀበቶው በየትኛው አቅጣጫ እንደሚታሰርና እንዴት እንደሚቆለፍ" }, correct: true }
+    - { text: { am: "ቀበቶው የተሰራበትን ጨርቅ ዓይነት፣ ውፍረቱንና ቀለሙን" } }
+    - { text: { am: "ቀበቶው በስንት ዓመት እንደሚቀየር ብቻ" } }
+    - { text: { am: "ቀበቶውን ከወንበሩ ሙሉ ለሙሉ እንዴት መፍታትና ማውጣት እንደሚቻል ብቻ" } }
+  explanation: { am: "አሽከርካሪዎች በወንበሩ ላይ ተቀምጠው ቀበቶው የሚታሰርበትን አቅጣጫና የሚቆለፍበትን መንገድ ማየት አለባቸው። (📖 10.1.3)" }
+
+- code: q-10.1.3-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F02"
+  text: { am: "ከደህንነት ቀበቶ ጋር በተያያዘ በዳሽ ቦርዱ ላይ ሲበራና ሲጠፋ ታይቶ አጠቃቀሙ እንዲገባ የሚደረገው ምንድን ነው?" }
+  options:
+    - { text: { am: "የቀበቶ ማስጠንቀቂያ መብራትና ምልክት" }, correct: true }
+    - { text: { am: "የሞተር ሙቀት መለኪያ ጌጅ" } }
+    - { text: { am: "የነዳጅ መጠን መለኪያ ጌጅ" } }
+    - { text: { am: "የፍጥነት አመልካች (ስፒዶ ሜትር) ንባብ" } }
+  explanation: { am: "በዳሽ ቦርዱ ላይ ያለው የቀበቶ ማስጠንቀቂያ መብራትና ምልክት ሲበራና ሲጠፋ ታይቶ አጠቃቀሙ ይገለጻል። (📖 10.1.3)" }
+
+- code: q-10.1.3-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F03 fact:10.1.3-F04 fact:10.1.3-F05"
+  text: { am: "በተሽከርካሪው ላይ ስለተገጠመው የእሳት ማጥፊያ አሽከርካሪዎች እንዲያውቁ ከሚደረጉት ነገሮች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የእሳት ማጥፊያውን ሊቬሎ እንዴት ማንበብ እንደሚቻል" }, correct: true }
+    - { text: { am: "ከተቀመጠበት ቦታ እንዴት ማላቀቅ እንደሚቻል" } }
+    - { text: { am: "በውስጡ የያዘውን የማጥፊያ ኬሚካል ዓይነት" } }
+    - { text: { am: "መቆለፊያውን ከፍቶ ኬሚካሉን እንዴት መርጨት እንደሚቻል" } }
+  explanation: { am: "ስለ እሳት ማጥፊያ የሚታወቁት ከቦታው ማላቀቅ፣ የኬሚካሉ ዓይነትና መቆለፊያውን ከፍቶ መርጨት ናቸው፤ ሊቬሎ የሞተር ዘይት መጠን ምልክት ነው። (📖 10.1.3)" }
+
+- code: q-10.1.3-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F04"
+  text: { am: "ስለ እሳት ማጥፊያው በውስጡ ስላለው ነገር አሽከርካሪዎች ምን ማወቅ አለባቸው?" }
+  options:
+    - { text: { am: "የያዘውን የማጥፊያ ኬሚካል ዓይነት" }, correct: true }
+    - { text: { am: "ኬሚካሉ የተመረተበትን ፋብሪካና ሀገር" } }
+    - { text: { am: "የኬሚካሉን የገበያ ዋጋ" } }
+    - { text: { am: "ኬሚካሉ በቅርብ የሚሸጥበትን ቦታና ሱቅ" } }
+  explanation: { am: "እሳት ማጥፊያው የያዘው የማጥፊያ ኬሚካል ዓይነት መታወቅ አለበት። (📖 10.1.3)" }
+
+- code: q-10.1.3-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F05 fact:10.1.3-F03"
+  text: { am: "በተሽከርካሪው ላይ እሳት ቢነሳ አሽከርካሪው የእሳት ማጥፊያውን ለመጠቀም ቀድሞ ሊያውቀው የሚገባው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ከቦታው አላቅቆ መቆለፊያውን መክፈትና ኬሚካሉን መርጨት" }, correct: true }
+    - { text: { am: "የኬሚካሉን ቀለምና መጠን አይቶ መቆለፊያውን ፈጽሞ አለመንካት" } }
+    - { text: { am: "ማጥፊያውን በቦታው እንዳለ ትቶ ሞተሩን አስነስቶ ከቦታው መሄድ" } }
+    - { text: { am: "ኬሚካሉን ቀድሞ ወደ ሌላ ዕቃ ገልብጦ ለመርጨት ማዘጋጀት" } }
+  explanation: { am: "አሽከርካሪዎች ማጥፊያውን ከተቀመጠበት ማላቀቅ፣ መቆለፊያውን መክፈትና ኬሚካሉን መርጨት ቀድመው ማወቅ አለባቸው። (📖 10.1.3)" }
+
+- code: q-10.1.3-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F06"
+  text: { am: "በዘመናዊ ተሽከርካሪዎች ውስጥ የአደጋ መከላከያ የአየር ከረጢት (ኤር ባግ) የሚገጠመው የት ነው?" }
+  options:
+    - { text: { am: "በመሪው ላይ" }, correct: true }
+    - { text: { am: "በማርሽ እጀታው ላይ" } }
+    - { text: { am: "በእጅ ፍሬኑ አጠገብ" } }
+    - { text: { am: "በፍሬን ፔዳሉ ስር" } }
+  explanation: { am: "ኤር ባግ በዘመናዊ ተሽከርካሪዎች ውስጥ በመሪው ላይ የሚገጠም የደህንነት መሳሪያ ነው። (📖 10.1.3)" }
+
+- code: q-10.1.3-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F07"
+  text: { am: "የአደጋ መከላከያ የአየር ከረጢት (ኤር ባግ) ዋና ጥቅም ምንድን ነው?" }
+  options:
+    - { text: { am: "አደጋ ሲደርስ በአሽከርካሪው ላይ የሚደርሰውን ጉዳት መከላከል" }, correct: true }
+    - { text: { am: "ቀዝቃዛ ወይም ሞቃት አየር ወደ ተሽከርካሪው ውስጥ ማስገባት" } }
+    - { text: { am: "የወንበሩን ከፍታና ርቀት ከአሽከርካሪው ቁመት ጋር ማስማማት" } }
+    - { text: { am: "በጎማዎቹ ውስጥ ያለውን የአየር ግፊት መጠበቅ" } }
+  explanation: { am: "ኤር ባግ አደጋ በሚደርስበት ጊዜ በአሽከርካሪው ላይ የሚደርሰውን ጉዳት ይከላከላል። (📖 10.1.3)" }
+
+- code: q-10.1.3-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F08"
+  text: { am: "አሽከርካሪው የሚያሽከረክረው ተሽከርካሪ ኤር ባግ ካለው ከአሽከርካሪው ምን ይጠበቃል?" }
+  options:
+    - { text: { am: "የሚገኝበትን ቦታ ለይቶ ማወቅና ማሳየት" }, correct: true }
+    - { text: { am: "ከጉዞ በፊት በእጅ ከፍቶ መሞከር" } }
+    - { text: { am: "ሁልጊዜ ፈትቶ ማስቀመጥ" } }
+    - { text: { am: "የደህንነት ቀበቶ ማሰር ማቆም" } }
+  explanation: { am: "ተሽከርካሪው ኤር ባግ ካለው የሚገኝበትን ቦታ ለይቶ ማወቅና ማሳየት ከአሽከርካሪዎች የሚጠበቅ ተግባር ነው። (📖 10.1.3)" }
+
+- code: q-10.1.3-009
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.1.3-F06 fact:10.1.3-F07"
+  text: { am: "በዘመናዊ ተሽከርካሪዎች በመሪው ላይ የሚገጠመው የአየር ከረጢት አደጋ ሲደርስ አሽከርካሪውን ከጉዳት ይከላከላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በመሪው ላይ የሚገጠመው ኤር ባግ በአደጋ ጊዜ በአሽከርካሪው ላይ የሚደርሰውን ጉዳት ይከላከላል። (📖 10.1.3)" }
+
+- code: q-10.1.3-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F09"
+  text: { am: "የአየር ሁኔታ መቆጣጠሪያ (ኤር ኮንዲሽነር) ምን ጥቅም ይሰጣል?" }
+  options:
+    - { text: { am: "ተገቢ አየር በማስገባት የአሽከርካሪውንና የተሳፋሪውን ምቾት ይጠብቃል" }, correct: true }
+    - { text: { am: "አደጋ ሲደርስ በአሽከርካሪው ላይ የሚደርሰውን ጉዳት በመከላከል ደህንነቱን ይጠብቃል" } }
+    - { text: { am: "ለፍሬኑ የሚያስፈልገውን የንፋስ ግፊት በመሙላት ፍሬኑን ያጠነክራል" } }
+    - { text: { am: "ወደ ሞተሩ የሚገባውን አየር ከአቧራ በማጣራት ሞተሩን ይጠብቃል" } }
+  explanation: { am: "ኤር ኮንዲሽነር ቀዝቃዛ ወይም ሞቃት አየር ወደ ተሽከርካሪው ውስጥ በማስገባት የአሽከርካሪውንና የተሳፋሪውን ምቾት ይጠብቃል። (📖 10.1.3)" }
+
+- code: q-10.1.3-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F10"
+  text: { am: "ስለ ኤር ኮንዲሽነር አሽከርካሪዎች በተግባር ሊታይላቸው የሚገባው ምንድን ነው?" }
+  options:
+    - { text: { am: "እንዴት እንደሚከፍቱትና እንደሚዘጉት" }, correct: true }
+    - { text: { am: "እንዴት እንደሚፈቱትና እንደሚጠግኑት" } }
+    - { text: { am: "በውስጡ ያለውን ኬሚካል እንዴት እንደሚረጩት" } }
+    - { text: { am: "ከመሪው ላይ እንዴት እንደሚያላቅቁት" } }
+  explanation: { am: "አሽከርካሪዎች ኤር ኮንዲሽነሩን እንዴት እንደሚከፍቱትና እንደሚዘጉት በተግባር ሊታይላቸው ይገባል። (📖 10.1.3)" }
+
+- code: q-10.1.3-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.3-F06 fact:10.1.3-F09"
+  text: { am: "ኤር ባግና ኤር ኮንዲሽነር የሚሰጡትን አገልግሎት በትክክል የሚገልጸው የትኛው ነው?" }
+  options:
+    - { text: { am: "ኤር ባግ በአደጋ ጊዜ ጉዳትን ይከላከላል፤ ኤር ኮንዲሽነር ምቾትን ይጠብቃል" }, correct: true }
+    - { text: { am: "ኤር ባግ ምቾትን ይጠብቃል፤ ኤር ኮንዲሽነር በአደጋ ጊዜ ጉዳትን ይከላከላል" } }
+    - { text: { am: "ኤር ባግ የፍሬን ነፋስ ይሞላል፤ ኤር ኮንዲሽነር ሞተሩን ያቀዘቅዛል" } }
+    - { text: { am: "ኤር ባግ ሞተሩን ያቀዘቅዛል፤ ኤር ኮንዲሽነር የፍሬን ነፋስ ይሞላል" } }
+  explanation: { am: "በመሪው ላይ የሚገጠመው ኤር ባግ በአደጋ ጊዜ ጉዳትን ይከላከላል፤ ኤር ኮንዲሽነር ደግሞ የሙቀት ሁኔታውን በማስተካከል ምቾትን ይጠብቃል። (📖 10.1.3)" }

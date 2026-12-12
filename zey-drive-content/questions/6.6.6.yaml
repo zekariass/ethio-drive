@@ -1,0 +1,176 @@
+# Questions whose primary book section is 6.6.6 (precautions while unloading).
+# Written in our own words against facts/6.6.6.md. Upserted by code.
+
+- code: q-6.6.6-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.6-F01"
+  text: { am: "ጭነት ለማራገፍ ሲደርሱ ተሽከርካሪውን ወደ ማራገፊያው ቦታ እንዴት ማስጠጋት ይገባል?" }
+  options:
+    - { text: { am: "በጥንቃቄ እያዩ ማስጠጋት" }, correct: true }
+    - { text: { am: "በፍጥነት ወደ ኋላ ገፍቶ ማስጠጋት" } }
+    - { text: { am: "ሳያዩ በግምት ማስጠጋት" } }
+    - { text: { am: "ሞተሩን አጥፍቶ በማንሸራተት ማስጠጋት" } }
+  explanation: { am: "ተሽከርካሪው ወደ ማራገፊያው ቦታ በጥንቃቄ መጠጋት አለበት። (📖 6.6.6)" }
+
+- code: q-6.6.6-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.6-F02"
+  text: { am: "ጭነት ከማራገፍ በፊት ስለ ቦታው ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ለማራገፍ ምቹ መሆኑና የሚያሰጋ ነገር አለመኖሩ" }, correct: true }
+    - { text: { am: "የቦታው ባለቤት ማን እንደሆነ" } }
+    - { text: { am: "ቦታው በከተማው መሀል መገኘቱ" } }
+    - { text: { am: "ቦታው ከመጫኛው ቦታ በኪሎ ሜትር ምን ያህል እንደሚርቅ" } }
+  explanation: { am: "ቦታው ለማራገፍ ምቹ መሆኑና በማራገፍ ወቅት ለአደጋ የሚያጋልጥ ነገር በአካባቢው አለመኖሩ መረጋገጥ አለበት። (📖 6.6.6)" }
+
+- code: q-6.6.6-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.6-F03"
+  text: { am: "ጭነት ከመራገፉ በፊት በተሽከርካሪው ላይ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "ሞተሩ ጠፍቶ የእጅ ፍሬን ተይዞ ታኮ መደረግ" }, correct: true }
+    - { text: { am: "ሞተሩ እየሰራ በገለልተኛ ማርሽ መቆም" } }
+    - { text: { am: "ሞተሩ እየሰራ የአደጋ ጊዜ መብራቱን ብቻ ማብራት" } }
+    - { text: { am: "የእጅ ፍሬኑ ተለቆ ጎማዎቹ መጠምዘዝ" } }
+  explanation: { am: "ከማራገፍ በፊት ሞተሩ ይጠፋል፣ የእጅ ፍሬኑ ይያዛል፣ ታኮም ይደረጋል። (📖 6.6.6)" }
+
+- code: q-6.6.6-004
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.6.6-F03"
+  text: { am: "ጭነት በሚራገፍበት ጊዜ ስራው እንዲፈጥን የተሽከርካሪው ሞተር እየሰራ መቆየት አለበት።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በማራገፍ ወቅት ሞተሩ መጥፋት፣ የእጅ ፍሬኑ መያዝና ታኮ መደረግ አለበት። (📖 6.6.6)" }
+
+- code: q-6.6.6-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.6-F04"
+  text: { am: "ጭነቱ የተሸፈነበትን ሸራ ከፈቱ በኋላ ጭነቱ እንዴት መውረድ አለበት?" }
+  options:
+    - { text: { am: "በተጫነበት ቅደም ተከተልና የአጫጫን ስርዓት መሰረት" }, correct: true }
+    - { text: { am: "ከታች ያለውን ጭነት ቀድሞ ወደ ውጭ በመሳብ" } }
+    - { text: { am: "ጊዜ ለመቆጠብ ሁሉንም ጭነት በአንድ ጊዜ ወደ መሬት በመጣል" } }
+    - { text: { am: "ከባዱን ጭነት ቀድሞ በማንከባለል" } }
+  explanation: { am: "ሸራው ከተፈታ በኋላ ጭነቱ በተጫነበት ቅደም ተከተልና የአጫጫን ስርዓት መሰረት በጥንቃቄ መውረድ አለበት። (📖 6.6.6)" }
+
+- code: q-6.6.6-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.6-F05"
+  text: { am: "የወረደው ጭነት የት መቀመጥ አለበት?" }
+  options:
+    - { text: { am: "ለእሱ በተዘጋጀው ቦታ በትክክል" }, correct: true }
+    - { text: { am: "ከተሽከርካሪው አጠገብ በመንገዱ ላይ" } }
+    - { text: { am: "ደንበኛው እስኪመጣ በማንኛውም ቦታ" } }
+    - { text: { am: "በመጋዘኑ መግቢያ በር ላይ" } }
+  explanation: { am: "የወረደው ጭነት ለእሱ በተዘጋጀው ቦታ ላይ በትክክል መቀመጥ አለበት። (📖 6.6.6)" }
+
+- code: q-6.6.6-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.6-F06"
+  text: { am: "ማራገፉ ሲጠናቀቅ በተሽከርካሪው የመጫኛ ክፍል ላይ ፍሳሽ ካለ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "ፍሳሹን ማጽዳት" }, correct: true }
+    - { text: { am: "ፍሳሹን እንዳለ መተው" } }
+    - { text: { am: "ፍሳሹን በሸራ መሸፈን" } }
+    - { text: { am: "በፍሳሹ ላይ አዲስ ጭነት መጫን" } }
+  explanation: { am: "ማራገፉ ሲጠናቀቅ በመጫኛ ክፍሉ ላይ ፍሳሽ ካለ መጽዳት አለበት። (📖 6.6.6)" }
+
+- code: q-6.6.6-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.6-F07"
+  text: { am: "ጭነቱ ከወረደ በኋላ አሽከርካሪው ከተረካቢው ክፍል ጋር ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ጭነቱን ቆጥሮ አስረክቦ ማረጋገጫ መቀበል" }, correct: true }
+    - { text: { am: "ጭነቱን ሳይቆጥር ትቶ መሄድ" } }
+    - { text: { am: "ቆጥሮ ማረጋገጫ ሳይቀበል መሄድ" } }
+    - { text: { am: "የጭነቱን ብዛት ለተረካቢው በቃል ብቻ መናገር" } }
+  explanation: { am: "አሽከርካሪው ጭነቱን ቆጥሮ ለተረካቢው ክፍል ማስረከብና ማረጋገጫ መቀበል አለበት። (📖 6.6.6)" }
+
+- code: q-6.6.6-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.6-F08"
+  text: { am: "ማራገፉ ከተጠናቀቀ በኋላ ተሽከርካሪው ለቀጣይ ስራ ዝግጁ እንዲሆን ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "የተበላሹ ክፍሎች ካሉ ፈትሾ ለሚመለከተው ሪፖርት ማድረግ" }, correct: true }
+    - { text: { am: "ሳይፈትሹ ወዲያውኑ ሌላ ጭነት መጫን" } }
+    - { text: { am: "ብልሽት ቢኖርም ለማንም ሳይናገሩ እስከ ቀጣዩ ጉዞ ዝም ማለት" } }
+    - { text: { am: "ብልሽቱን ለሚመለከተው ሳይሆን ለደንበኛው ብቻ በቃል መንገር" } }
+  explanation: { am: "ተሽከርካሪው ለቀጣይ ስራ ዝግጁ እንዲሆን የተበላሹ ወይም ጥገና የሚያስፈልጋቸው ክፍሎች ተፈትሸው ለሚመለከተው አካል ሪፖርት መደረግ አለባቸው። (📖 6.6.6)" }
+
+- code: q-6.6.6-010
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.6-F03 fact:6.6.6-F04 fact:6.6.6-F05 fact:6.6.6-F06"
+  text: { am: "ጭነት በሚራገፍበት ወቅት ከሚወሰዱ ጥንቃቄዎች ውስጥ የማይመከረው የቱ ነው?" }
+  options:
+    - { text: { am: "ሸራውን ሳይፈቱ ጭነቱን እየጎተቱ ማውረድ" }, correct: true }
+    - { text: { am: "ሞተሩን አጥፍቶ ታኮ ማድረግ" } }
+    - { text: { am: "ጭነቱን በተዘጋጀለት ቦታ ማስቀመጥ" } }
+    - { text: { am: "ፍሳሽ ካለ የመጫኛ ክፍሉን ማጽዳት" } }
+  explanation: { am: "ጭነቱ የሚወርደው ሸራው ተፈቶ በአጫጫኑ ስርዓት መሰረት በጥንቃቄ ነው፤ ሌሎቹ ሶስቱ ትክክለኛ ጥንቃቄዎች ናቸው። (📖 6.6.6)" }
+
+- code: q-6.6.6-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.6-F06 fact:6.6.6-F07"
+  text: { am: "ዘይት የያዙ በርሜሎችን አራግፎ የጨረሰ አሽከርካሪ በመጫኛ ክፍሉ ወለል ላይ የፈሰሰ ዘይት አየ። ከመሄዱ በፊት ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ፍሳሹን አጽድቶ ጭነቱን ቆጥሮ ማረጋገጫ መቀበል" }, correct: true }
+    - { text: { am: "ፍሳሹን ትቶ ማረጋገጫ ሳይቀበል መሄድ" } }
+    - { text: { am: "ፍሳሹን በሸራ ሸፍኖ ቀጣዩን ጭነት መጫን" } }
+    - { text: { am: "ጭነቱን ሳይቆጥር ፍሳሹን ብቻ አጽድቶ መሄድ" } }
+  explanation: { am: "ማራገፉ ሲጠናቀቅ በመጫኛ ክፍሉ ላይ ያለ ፍሳሽ መጽዳት አለበት፤ ጭነቱም ተቆጥሮ ለተረካቢው ተሰጥቶ ማረጋገጫ መቀበል ያስፈልጋል። (📖 6.6.6)" }

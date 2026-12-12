@@ -1,0 +1,81 @@
+# Questions whose primary book section is 5.3.1 (road grade / type).
+# Written in our own words against facts/5.3.1.md. Upserted by code.
+# F02 ("slippery" as a road grade) is [CONFIRM]: no question uses it.
+
+- code: q-5.3.1-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.1-F01"
+  text: { am: "ከሚከተሉት ውስጥ ከአስፋልት ጋር በመንገድ ደረጃ (ዓይነት) የተጠቀሰው የቱ ነው?" }
+  options:
+    - { text: { am: "ኮረኮንች" }, correct: true }
+    - { text: { am: "ጭጋጋማ" } }
+    - { text: { am: "ዝናባማ" } }
+    - { text: { am: "ነፋሻማ" } }
+  explanation: { am: "የመንገድ ደረጃ (ዓይነት) ከሚጠራባቸው ስሞች ውስጥ አስፋልትና ኮረኮንች ይገኙበታል። ጭጋጋማ፣ ዝናባማና ነፋሻማ ግን የአየር ሁኔታ መግለጫዎች ናቸው። (📖 5.3.1)" }
+
+- code: q-5.3.1-002
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.3.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.3.1-F03"
+  text: { am: "በአስፋልትም ሆነ በኮረኮንች መንገድ ላይ የሚደረገው የጉዞ ዝግጅት አንድ ዓይነት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በእያንዳንዱ የመንገድ ዓይነት ላይ የሚደረገው የጉዞ ዝግጅት ይለያያል። (📖 5.3.1)" }
+
+- code: q-5.3.1-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.1-F04"
+  text: { am: "አሽከርካሪዎች ስለ መንገዱ ሁኔታ መረጃ ሰብስበው ተገቢውን ዝግጅት ማድረግ ያለባቸው መቼ ነው?" }
+  options:
+    - { text: { am: "ጉዞ ከማቀዳቸው ወይም ከመጀመራቸው በፊት" }, correct: true }
+    - { text: { am: "መድረሻቸው ከደረሱ በኋላ" } }
+    - { text: { am: "አደጋ ካጋጠማቸው በኋላ ብቻ" } }
+    - { text: { am: "የመጀመሪያውን የነዳጅ ማደያ ካለፉ በኋላ" } }
+  explanation: { am: "ጉዞው እንዲሳካ አሽከርካሪዎች ጉዞ ከማቀዳቸው ወይም ከመጀመራቸው በፊት ስለ መንገዱ ሁኔታ መረጃ ሰብስበው ተገቢውን ዝግጅት ያደርጋሉ። (📖 5.3.1)" }
+
+- code: q-5.3.1-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.1-F05"
+  text: { am: "የጉዞ መስመሩ ከታወቀና ትክክለኛ መረጃ ከተገኘ በኋላ አሽከርካሪው ምን ማድረግ ይጠበቅበታል?" }
+  options:
+    - { text: { am: "በመረጃው መሰረት የተሽከርካሪውን ብቃትና ሌሎች ዝግጅቶች ማሟላት" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ሳይፈትሽና ሳይዘጋጅ ወዲያውኑ ጉዞ መጀመር" } }
+    - { text: { am: "የተገኘውን መረጃ ትቶ ባለፈው ጉዞ በነበረው ዝግጅት ብቻ መጓዝ" } }
+    - { text: { am: "የጉዞ ሪፖርት ቅጹን ከጉዞው በፊት አስቀድሞ ሞልቶ ለድርጅቱ ማስረከብ" } }
+  explanation: { am: "መስመሩና ትክክለኛው መረጃ ከታወቁ በኋላ አሽከርካሪው በዚያው መረጃ መሰረት የተሽከርካሪውን የቴክኒክ ብቃትና ሌሎች አስፈላጊ ዝግጅቶችን ያሟላል። (📖 5.3.1)" }
+
+- code: q-5.3.1-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.1-F03 fact:5.3.1-F05"
+  text: { am: "አንድ አሽከርካሪ ሁልጊዜ በአስፋልት ሲጓዝ ቆይቶ አሁን የሚሄድበት መስመር ኮረኮንች መንገድ መሆኑን አወቀ። ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ለኮረኮንች መንገዱ የሚስማማ ዝግጅትና የተሽከርካሪ ፍተሻ ማድረግ" }, correct: true }
+    - { text: { am: "ለአስፋልት መንገድ ያደረገውን ዝግጅት ሳይቀይር መጓዝ" } }
+    - { text: { am: "ዝግጅቱን ትቶ በጉዞው ላይ ችግር ሲያጋጥም ብቻ በቦታው መፍትሄ መፈለግ" } }
+    - { text: { am: "ጭነቱን ጨምሮ ጉዞውን በአጭር ጊዜ ለመጨረስ መሞከር" } }
+  explanation: { am: "የጉዞ ዝግጅት እንደ መንገዱ ዓይነት ይለያያል፤ ስለዚህ አሽከርካሪው በተገኘው መረጃ መሰረት ተሽከርካሪውንና ሌሎች ዝግጅቶችን ለኮረኮንች መንገዱ በሚስማማ መልኩ ያሟላል። (📖 5.3.1)" }

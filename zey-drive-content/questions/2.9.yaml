@@ -1,0 +1,266 @@
+# Questions whose primary book section is 2.9 (consequences of traffic accidents).
+# Written in our own words against facts/2.9.md. Upserted by code.
+
+- code: q-2.9-001
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F01"
+  text: { am: "የትራፊክ አደጋ ከባድ ጉዳት የሚያደርሰው በየትኞቹ ዘርፎች ላይ ነው?" }
+  options:
+    - { text: { am: "በሰው ሕይወት፣ በኢኮኖሚ፣ በማህበራዊ ኑሮና በስነ-ልቦና ላይ" }, correct: true }
+    - { text: { am: "በተሽከርካሪዎች፣ በመንገዶችና በትራፊክ ምልክቶች ላይ ብቻ" } }
+    - { text: { am: "በአሽከርካሪው ንብረት፣ በተሽከርካሪውና በመድን ድርጅቶች ላይ ብቻ" } }
+    - { text: { am: "በአደጋው ተጎጂዎችና በተሽከርካሪ ባለቤቶች ላይ ብቻ" } }
+  explanation: { am: "የትራፊክ አደጋ በሰው ሕይወት፣ በኢኮኖሚ፣ በማህበራዊ ኑሮና በስነ-ልቦና ላይ ከባድ ጉዳት ያደርሳል። (📖 2.9)" }
+
+- code: q-2.9-002
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F06"
+  text: { am: "የዓለም የጤና ድርጅት (WHO) ዝቅተኛና መካከለኛ ገቢ ያላቸው አገሮች የመንገድ ትራፊክ አደጋን እንዴት ሊመለከቱት ይገባል ይላል?" }
+  options:
+    - { text: { am: "እንደ ኤችአይቪ፣ ወባና ቲቢ ካሉ ገዳይ በሽታዎች እኩል" }, correct: true }
+    - { text: { am: "እንደ ቀላል፣ ጊዜያዊና በራሱ የሚፈታ የትራፊክ ችግር" } }
+    - { text: { am: "የበለጸጉ አገሮችን ብቻ እንደሚመለከት የውጭ አገር ችግር" } }
+    - { text: { am: "ተሽከርካሪ ሲበዛ በራሱ ጊዜ እንደሚቀንስ የኢኮኖሚ ችግር" } }
+  explanation: { am: "የዓለም የጤና ድርጅት እንደሚለው እነዚህ አገሮች የመንገድ ትራፊክ አደጋን እንደ ኤችአይቪ፣ ወባና ቲቢ ካሉ ገዳይ በሽታዎች እኩል ሊመለከቱት ይገባል። (📖 2.9)" }
+
+- code: q-2.9-003
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.9-F08"
+  text: { am: "ተመራማሪዎች እንደሚሉት የመንገድ ትራፊክ አደጋ በኢኮኖሚው ላይ የሚያደርሰው ኪሳራ ቀላል ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በዘርፉ ጥናት የሚያደርጉ ተመራማሪዎች የትራፊክ አደጋ በኢኮኖሚው ላይ የሚያደርሰው ኪሳራ ቀላል አለመሆኑን ይገልጻሉ። (📖 2.9)" }
+
+- code: q-2.9-004
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F09"
+  text: { am: "የትራፊክ አደጋ ልክ እንደ ኤችአይቪ/ኤድስ ትልቅ ኢኮኖሚያዊ ኪሳራ የሚያስከትለው በምን ምክንያት ነው?" }
+  options:
+    - { text: { am: "አምራች ኃይሎችን ለሞትና ለከባድ ጉዳት ስለሚዳርግ" }, correct: true }
+    - { text: { am: "የተሽከርካሪዎችን የገበያ ዋጋ በከፍተኛ ደረጃ ስለሚያንር" } }
+    - { text: { am: "የአገሪቱን የነዳጅ ፍጆታና የውጭ ምንዛሬ ወጪ በእጥፍ ስለሚጨምር" } }
+    - { text: { am: "በአገሪቱ የሚካሄዱ የመንገድ ግንባታ ስራዎችን ሙሉ በሙሉ ስለሚያቋርጥ" } }
+  explanation: { am: "የትራፊክ አደጋ በኢኮኖሚው ውስጥ የሚሳተፉ አምራች ኃይሎችን ስለሚገድልና ከባድ ጉዳት ስለሚያደርስ ትልቅ ኢኮኖሚያዊ ኪሳራ ያስከትላል። (📖 2.9)" }
+
+- code: q-2.9-005
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F10"
+  text: { am: "የትራፊክ አደጋ የሚያስከትለው ኢኮኖሚያዊ ኪሳራ የሚጎዳው ማንን ነው?" }
+  options:
+    - { text: { am: "ተጎጂዎችን፣ አገርንና መላውን ህብረተሰብ" }, correct: true }
+    - { text: { am: "የአደጋውን ተጎጂዎችና ቤተሰቦቻቸውን ብቻ" } }
+    - { text: { am: "ጥፋተኛውን አሽከርካሪና የሚሰራበትን ድርጅት ብቻ" } }
+    - { text: { am: "የተሽከርካሪ ባለቤቶችንና የመድን ድርጅቶችን ብቻ" } }
+  explanation: { am: "ኢኮኖሚያዊ ኪሳራው የአደጋውን ተጎጂዎች ጨምሮ አገርንና መላውን ህብረተሰብ ይጎዳል። (📖 2.9)" }
+
+- code: q-2.9-006
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F11"
+  text: { am: "የትራፊክ አደጋ በመንግስት ላይ ከባድ ጫና የሚፈጥረው በምን ምክንያት ነው?" }
+  options:
+    - { text: { am: "ለተጎጂዎች ሕክምና ለመስጠት ከፍተኛ በጀት ስለሚያስፈልግ" }, correct: true }
+    - { text: { am: "የትራፊክ ፖሊሶችንና የቁጥጥር ጣቢያዎችን ቁጥር እንዲቀንስ ስለሚያስገድድ" } }
+    - { text: { am: "ከመንጃ ፈቃድና ከተሽከርካሪ ምዝገባ ክፍያ የሚገኘውን ገቢ ስለሚያሳጣ" } }
+    - { text: { am: "አዳዲስ መንገዶች እንዳይሰሩ ስለሚከለክል" } }
+  explanation: { am: "ለአደጋ ተጎጂዎች የሕክምና አገልግሎት ለመስጠት ከፍተኛ በጀት ስለሚያስፈልግ የትራፊክ አደጋ በመንግስት ላይ ከባድ ጫና ይፈጥራል። (📖 2.9)" }
+
+- code: q-2.9-007
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.9-F12"
+  text: { am: "የትራፊክ አደጋ ሰለባዎች ከአደጋው በኋላ የስነ-ልቦና ችግር ምልክቶች ሊታዩባቸው ይችላሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የትራፊክ አደጋ ሰለባዎች ለስነ-ልቦና ችግር ይጋለጣሉ፤ ከአደጋው በኋላ የችግሩ ምልክቶች ይታዩባቸዋል። (📖 2.9)" }
+
+- code: q-2.9-008
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F13"
+  text: { am: "ከትራፊክ አደጋ በኋላ የሚከሰት ከባድ የስነ-ልቦና ችግር ምን ይባላል?" }
+  options:
+    - { text: { am: "ፖስት ትራውማቲክ ስትረስ ዲስኦርደር (PTSD)" }, correct: true }
+    - { text: { am: "ሂዩማን ኢሚዩኖዴፊሸንሲ ቫይረስ (HIV/AIDS)" } }
+    - { text: { am: "ሳንባ ነቀርሳ ወይም ቲዩበርክሎሲስ (TB)" } }
+    - { text: { am: "ወባ (Malaria)" } }
+  explanation: { am: "የትራፊክ አደጋ ያስከተለው የስነ-ልቦና ችግር ከባድ ሲሆን ፖስት ትራውማቲክ ስትረስ ዲስኦርደር (PTSD) ይባላል። (📖 2.9)" }
+
+- code: q-2.9-009
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F14"
+  text: { am: "ፖስት ትራውማቲክ ስትረስ ዲስኦርደር (PTSD) ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ያጋጠመን አስጊ ሁኔታ ደጋግሞ በማሰብ በፍርሃትና በጭንቀት ውስጥ መኖር" }, correct: true }
+    - { text: { am: "ከአደጋ በኋላ በሰውነት ላይ የሚከሰት የአጥንት ስብራትና ከባድ የአካል ጉዳት" } }
+    - { text: { am: "አልኮል በመጠጣት የሚከሰት የማሰብና የውሳኔ መዛባት" } }
+    - { text: { am: "ረጅም ሰዓት ያለ እረፍት በማሽከርከር የሚመጣ የድካምና የእንቅልፍ ስሜት" } }
+  explanation: { am: "PTSD አንድ ሰው ሕይወቱን አደጋ ላይ የሚጥል ነገር ካጋጠመው በኋላ ሁኔታውን በአእምሮው ይዞ ደጋግሞ በማሰብ በፍርሃት፣ በውጥረትና በጭንቀት የሚኖርበት ችግር ነው። (📖 2.9)" }
+
+- code: q-2.9-010
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F15"
+  text: { am: "ከትራፊክ አደጋ በኋላ PTSD ያጋጠመው ሰው ምን ችግር ይገጥመዋል?" }
+  options:
+    - { text: { am: "የዕለት ተግባራቱን ለማከናወን ይቸገራል፤ ማህበራዊ ግንኙነቱም ይጎዳል" }, correct: true }
+    - { text: { am: "ማህበራዊ ግንኙነቱ ይጠናከራል፤ የዕለት ስራውንም በቀላሉና በፍጥነት ያከናውናል" } }
+    - { text: { am: "የአካል ጥንካሬው ይጨምራል፤ ድካምም አይሰማውም" } }
+    - { text: { am: "ያጋጠመውን አስጊ ሁኔታ ወዲያውኑ ይረሳል፤ ፍርሃትና ጭንቀትም አይሰማውም" } }
+  explanation: { am: "PTSD ያለበት ሰው የዕለት ተዕለት ተግባራትን ለማከናወን ይቸገራል፤ ከሰዎች ጋር ያለው ማህበራዊ ግንኙነትም ይጎዳል። (📖 2.9)" }
+
+- code: q-2.9-011
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F14 fact:2.9-F15 fact:2.9-F16"
+  text: { am: "ከወራት በፊት ከባድ የትራፊክ አደጋ የደረሰበት ሰው አሁንም አደጋውን ደጋግሞ እያሰበ በፍርሃትና በጭንቀት ይኖራል፤ ስራውንም መስራት ተቸግሯል። ይህ ምን ዓይነት ችግር ሊሆን ይችላል?" }
+  options:
+    - { text: { am: "ፖስት ትራውማቲክ ስትረስ ዲስኦርደር (PTSD)" }, correct: true }
+    - { text: { am: "አልኮል በመጠጣት የሚመጣ የማሰብና የውሳኔ መዛባት" } }
+    - { text: { am: "የማየት አቅም መቀነስ" } }
+    - { text: { am: "ረጅም ሰዓት በማሽከርከር የሚመጣ የድካምና የእንቅልፍ ስሜት" } }
+  explanation: { am: "አስጊ ሁኔታን ደጋግሞ በማሰብ በፍርሃትና በጭንቀት መኖርና የዕለት ስራን መስራት መቸገር የPTSD ምልክቶች ናቸው፤ የትራፊክ አደጋ ደግሞ የዚህ ችግር ዋና መንስኤ ነው። (📖 2.9)" }
+
+- code: q-2.9-012
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.9-F16"
+  text: { am: "ጥናቶች እንደሚያሳዩት የትራፊክ አደጋ ለPTSD ዋና መንስኤ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጥናቶች የትራፊክ አደጋ ፖስት ትራውማቲክ ስትረስ ዲስኦርደር ለተባለው የስነ-ልቦና ችግር ዋና መንስኤ መሆኑን ያሳያሉ። (📖 2.9)" }
+
+- code: q-2.9-013
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F17"
+  text: { am: "ከትራፊክ አደጋ ተጎጂዎች በተጨማሪ ከባድ የስነ-ልቦና ጉዳት የሚደርስባቸው እነማን ናቸው?" }
+  options:
+    - { text: { am: "የተጎጂዎቹ የቅርብ ቤተሰቦች" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ያመረቱ ድርጅቶች" } }
+    - { text: { am: "መንገዱን የገነቡ ድርጅቶች" } }
+    - { text: { am: "የመድን ድርጅት ሰራተኞች" } }
+  explanation: { am: "ከተጎጂዎቹ ባሻገር የቅርብ ቤተሰቦቻቸውም የሚደርስባቸው የስነ-ልቦና ጉዳት ቀላል አይደለም። (📖 2.9)" }
+
+- code: q-2.9-014
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F18"
+  text: { am: "በትራፊክ አደጋ አካላዊና ስነ-ልቦናዊ ጉዳት የደረሰበት ሰው ምን ማህበራዊ ችግር ይገጥመዋል?" }
+  options:
+    - { text: { am: "ማህበራዊ ግንኙነቶቹ ይጎዳሉ፤ ለማህበረሰቡ የሚያበረክተውም ይቀንሳል" }, correct: true }
+    - { text: { am: "ቀድሞ የነበሩት ማህበራዊ ግንኙነቶቹ ይሰፋሉ፤ ከማህበረሰቡ የሚያገኘው ጥቅምም ይጨምራል" } }
+    - { text: { am: "የሚጎዳው ኢኮኖሚው ብቻ ነው፤ ማህበራዊ ህይወቱ አይነካም" } }
+    - { text: { am: "ለማህበረሰቡ የሚያበረክተው ይጨምራል፤ ግንኙነቱም ይጠናከራል" } }
+  explanation: { am: "ጉዳት የደረሰበት ሰው ቀድሞ የነበሩት ማህበራዊ ግንኙነቶቹ ይጎዳሉ፤ ለማህበረሰቡ የሚያበረክተውና ከማህበረሰቡ የሚያገኘው ጥቅምም ይቀንሳል። (📖 2.9)" }
+
+- code: q-2.9-015
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.9-F19"
+  text: { am: "ለአደጋ ተጎጂዎች የሚወጣው የሕክምና ወጪና በአደጋው የሚወድመው ንብረት ኪሳራ የሚጎዳው ተጎጂዎቹን ብቻ ነው፤ ማህበረሰቡን አይነካም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የተጎጂዎች የሕክምና ወጪና በአደጋው የሚወድመው ንብረት ኪሳራ ማህበረሰቡንም ይጎዳል። (📖 2.9)" }
+
+- code: q-2.9-016
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F20"
+  text: { am: "የትራፊክ አደጋ የሚያስከትላቸው ኢኮኖሚያዊ፣ ማህበራዊና ስነ-ልቦናዊ ቀውሶች እንዳይከሰቱ እነማን መስራት አለባቸው?" }
+  options:
+    - { text: { am: "ሁሉም ባለድርሻ አካላት በትብብር" }, correct: true }
+    - { text: { am: "የትራፊክ ፖሊስና የመንገድ ባለስልጣን ብቻ" } }
+    - { text: { am: "የጤና ተቋማትና የአምቡላንስ ሰራተኞች ብቻ" } }
+    - { text: { am: "የመድን ድርጅቶች ብቻቸውን" } }
+  explanation: { am: "ኢኮኖሚያዊ፣ ማህበራዊና ስነ-ልቦናዊ ቀውሶች እንዳይከሰቱ ሁሉም ባለድርሻ አካላት በትብብር መስራት አለባቸው። (📖 2.9)" }
+
+- code: q-2.9-017
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.9-F22"
+  text: { am: "የትራፊክ አደጋን ቀውሶች ለመከላከል ከሁሉም በላይ አሽከርካሪዎች ምን ማድረግ አለባቸው?" }
+  options:
+    - { text: { am: "ባህሪያቸውን መለወጥ" }, correct: true }
+    - { text: { am: "አዳዲስ ተሽከርካሪዎችን መግዛት" } }
+    - { text: { am: "የመድን ሽፋናቸውን መጨመር" } }
+    - { text: { am: "የሚያሽከረክሩበትን ሰዓት መቀየር" } }
+  explanation: { am: "አደጋዎችንና የሚያስከትሏቸውን ቀውሶች ለመከላከል ከሁሉም በላይ አሽከርካሪዎች ባህሪያቸውን መለወጥ ይኖርባቸዋል። (📖 2.9)" }

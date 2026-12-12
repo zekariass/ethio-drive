@@ -1,0 +1,48 @@
+# Questions whose primary book section is 2.8 (physical and psychological facts for a good driver: introduction).
+# Written in our own words against facts/2.8.md. Upserted by code.
+
+- code: q-2.8-001
+  type: SINGLE_CHOICE
+  topic: behaviour
+  sections: ["2.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8-F01"
+  text: { am: "የመንገድ ላይ ትህትና፣ ግጭትን መከላከል፣ የአሽከርካሪ ስነ-ምግባርና የአደጋ መንስኤዎችን ማወቅ በዋናነት አሽከርካሪውን ምን ያግዙታል?" }
+  options:
+    - { text: { am: "መልካም የማሽከርከር ባህሪ እንዲያዳብር" }, correct: true }
+    - { text: { am: "የመንጃ ፈቃድ ፈተናን ብቻ በቀላሉ እንዲያልፍ" } }
+    - { text: { am: "ተሽከርካሪውን ራሱ እንዲጠግንና እንዲንከባከብ" } }
+    - { text: { am: "ነዳጅ ቆጥቦ እንዲያሽከረክር" } }
+  explanation: { am: "እነዚህ ጉዳዮች መልካም አሽከርካሪ ለመሆን የሚያግዙ አካላዊና ስነ-ልቦናዊ እውነታዎች ናቸው፤ ዓላማቸው መልካም የማሽከርከር ባህሪ እንዲዳብር ማድረግ ነው። (📖 2.8)" }
+
+- code: q-2.8-002
+  type: TRUE_FALSE
+  topic: behaviour
+  sections: ["2.8"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8-F01"
+  text: { am: "የአሽከርካሪ ስነ-ምግባርና የትራፊክ አደጋ መንስኤዎችን ማወቅ መልካም የማሽከርከር ባህሪ እንዲዳብር ከሚረዱ አካላዊና ስነ-ልቦናዊ እውነታዎች መካከል ናቸው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ከመንገድ ላይ ትህትና እስከ አደጋ መንስኤዎች ያሉት ጉዳዮች በሙሉ መልካም አሽከርካሪ ለመሆን የሚያግዙ እውነታዎች ተብለው ቀርበዋል። (📖 2.8)" }
+
+- code: q-2.8-003
+  type: SINGLE_CHOICE
+  topic: behaviour
+  sections: ["2.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8-F01"
+  text: { am: "ከሚከተሉት ውስጥ መልካም አሽከርካሪ ለመሆን ከሚያግዙ አካላዊና ስነ-ልቦናዊ እውነታዎች ተርታ የማይመደበው የቱ ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪ ሞተር አሰራር" }, correct: true }
+    - { text: { am: "የመንገድ ላይ ትህትና" } }
+    - { text: { am: "ጤናማ የእርስ በርስ ግንኙነት" } }
+    - { text: { am: "የትራፊክ አደጋ ውስጣዊና ውጫዊ መንስኤዎች" } }
+  explanation: { am: "የመንገድ ላይ ትህትና፣ ጤናማ ግንኙነትና የአደጋ መንስኤዎች የአሽከርካሪውን ባህሪ የሚመለከቱ እውነታዎች ናቸው፤ የሞተር አሰራር ግን የተሽከርካሪ ቴክኖሎጂ ጉዳይ ነው። (📖 2.8)" }

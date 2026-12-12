@@ -1,0 +1,158 @@
+# Questions whose primary book section is 2.7 (stages of defensive driving behaviour).
+# Written in our own words against facts/2.7.md. Upserted by code.
+
+- code: q-2.7-001
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.7-F01"
+  text: { am: "አደጋን ተከላክሎ የማሽከርከር መርሆች ምንድን ናቸው?" }
+  options:
+    - { text: { am: "አሽከርካሪው በራሱ ተነሳሽነት አደጋ ሳያደርስ የሚያሽከረክርባቸው ሂደቶች" }, correct: true }
+    - { text: { am: "በባለስልጣኑ የሚደነገጉና በቅጣት የሚያስፈጽሙ ደንቦች" } }
+    - { text: { am: "በተሽከርካሪ ላይ የሚገጠሙ የደህንነት መሳሪያዎችና ትክክለኛ አጠቃቀማቸው" } }
+    - { text: { am: "በትራፊክ ፖሊስ ቁጥጥር ብቻ የሚተገበሩ ትዕዛዞችና መመሪያዎች" } }
+  explanation: { am: "አደጋን ተከላክሎ የማሽከርከር መርሆች አሽከርካሪው በራሱ ተነሳሽነት አደጋ ሳያደርስ ማሽከርከር የሚችልባቸው ሂደቶች ናቸው። (📖 2.7)" }
+
+- code: q-2.7-002
+  type: TRUE_FALSE
+  topic: behaviour.defensive
+  sections: ["2.7"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.7-F01"
+  text: { am: "አደጋን ተከላክሎ የማሽከርከር መርሆች የሚተገበሩት በትራፊክ ፖሊስ ትዕዛዝ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እነዚህ መርሆች አሽከርካሪው በራሱ ተነሳሽነት አደጋ ሳያደርስ የሚያሽከረክርባቸው ሂደቶች ናቸው። (📖 2.7)" }
+
+- code: q-2.7-003
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.7-F02"
+  text: { am: "በአደጋ መከላከል ላይ በተመሰረተ አካሄድ አሽከርካሪው መልካም የአነዳድ ባህሪ የሚያዳብረው እንዴት ነው?" }
+  options:
+    - { text: { am: "የራሱን አነዳድ ዘወትር እያረመና እየተከታተለ" }, correct: true }
+    - { text: { am: "የሌሎችን አሽከርካሪዎች ስህተት ብቻ እየቆጠረና እየወቀሰ" } }
+    - { text: { am: "ተሽከርካሪውን በየጊዜው በአዲስ እየቀየረ" } }
+    - { text: { am: "ከሚደርስበት ቅጣት ብቻ እየተማረ" } }
+  explanation: { am: "አሽከርካሪው የራሱን አነዳድ ዘወትር እያረመና እየተከታተለ መልካም የአነዳድ ባህሪ ያዳብራል፤ ይህ በደረጃዎች የሚካሄድ አካሄድ ነው። (📖 2.7)" }
+
+- code: q-2.7-004
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.7-F03"
+  text: { am: "በመከላከል ላይ የተመሰረተ የአነዳድ ባህሪ አካሄድ ስንት ደረጃዎች አሉት?" }
+  options:
+    - { text: { am: "ሶስት" }, correct: true }
+    - { text: { am: "ሁለት" } }
+    - { text: { am: "አራት" } }
+    - { text: { am: "አምስት" } }
+  explanation: { am: "መልካም የአነዳድ ባህሪ የሚዳብርበት አካሄድ ሶስት ደረጃዎች አሉት። (📖 2.7)" }
+
+- code: q-2.7-005
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.7-F04"
+  text: { am: "በመከላከል ላይ የተመሰረተ የአነዳድ ባህሪ የመጀመሪያው ደረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "መገንዘብ" }, correct: true }
+    - { text: { am: "ማሻሻል" } }
+    - { text: { am: "ዝግጁነት" } }
+    - { text: { am: "መነቃቃት" } }
+  explanation: { am: "የመጀመሪያው ደረጃ መገንዘብ ነው፤ አሽከርካሪው ያለበትን አሉታዊ የማሽከርከር ልማድ የሚረዳበት ደረጃ ነው። (📖 2.7)" }
+
+- code: q-2.7-006
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.7-F04"
+  text: { am: "አንድ አሽከርካሪ \"ከፊቴ ካለው ተሽከርካሪ በጣም ተጠግቼ የመንዳት ልማድ አለብኝ\" ብሎ የራሱን አነዳድ ተረዳ። ይህ የትኛው ደረጃ ነው?" }
+  options:
+    - { text: { am: "መገንዘብ (ደረጃ አንድ)" }, correct: true }
+    - { text: { am: "ማሻሻል (ደረጃ ሶስት)" } }
+    - { text: { am: "ዝግጁነት" } }
+    - { text: { am: "መነቃቃት" } }
+  explanation: { am: "አሽከርካሪው \"እንዲህ ዓይነት አሉታዊ የማሽከርከር ልማድ አለኝ\" ብሎ የራሱን አነዳድ የሚረዳበት ደረጃ መገንዘብ (ደረጃ አንድ) ነው። (📖 2.7)" }
+
+- code: q-2.7-007
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.7-F06"
+  text: { am: "ሶስተኛው ደረጃ (ማሻሻል) ምንን ያካትታል?" }
+  options:
+    - { text: { am: "አሉታዊ ተግባርን ለማረም የሚወሰድ ተግባራዊ እርምጃንና የሚመጣውን መሻሻል" }, correct: true }
+    - { text: { am: "አሉታዊ የማሽከርከር ልማድ እንዳለ መረዳትን ብቻ ያለ ምንም ተግባራዊ እርምጃ" } }
+    - { text: { am: "ከጉዞ በፊት ተሽከርካሪውን በሚገባ መፈተሽንና ማስተካከልን" } }
+    - { text: { am: "የመንገድ ምልክቶችንና ትርጉማቸውን በቃል አጥንቶ መያዝን" } }
+  explanation: { am: "ማሻሻል አሽከርካሪው አሉታዊ ተግባሩን ለማረም የሚወስደው ተግባራዊ እርምጃና በዚህ የሚመጣው የባህሪ መሻሻል ነው። ልማዱን መረዳት የመጀመሪያው ደረጃ ነው። (📖 2.7)" }
+
+- code: q-2.7-008
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.7-F06"
+  text: { am: "ከተፈቀደው ፍጥነት በላይ የማሽከርከር ልማድ እንዳለበት የተረዳ አሽከርካሪ አሁን ፍጥነቱን ሆን ብሎ ቀንሶ በተፈቀደው ወሰን ውስጥ ማሽከርከር ጀመረ። ይህ የትኛው ደረጃ ነው?" }
+  options:
+    - { text: { am: "ማሻሻል (ደረጃ ሶስት)" }, correct: true }
+    - { text: { am: "መገንዘብ (ደረጃ አንድ)" } }
+    - { text: { am: "ዝግጁነት" } }
+    - { text: { am: "መነቃቃት" } }
+  explanation: { am: "አሉታዊ ተግባርን ለማረም የሚወሰድ ተግባራዊ እርምጃና የሚመጣው የባህሪ መሻሻል ማሻሻል (ደረጃ ሶስት) ነው። (📖 2.7)" }
+
+- code: q-2.7-009
+  type: TRUE_FALSE
+  topic: behaviour.defensive
+  sections: ["2.7"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.7-F04 fact:2.7-F06"
+  text: { am: "በመከላከል ላይ በተመሰረተ የአነዳድ ባህሪ አካሄድ ውስጥ ማሻሻል የመጀመሪያው ደረጃ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የመጀመሪያው ደረጃ መገንዘብ ሲሆን ማሻሻል ሶስተኛው (የመጨረሻው) ደረጃ ነው። (📖 2.7)" }
+
+- code: q-2.7-010
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.7-F04 fact:2.7-F06"
+  text: { am: "አንድ አሽከርካሪ በማሽከርከር ላይ ስልክ የመጠቀም አሉታዊ ልማድ እንዳለበት ተረዳ፤ በኋላም ስልኩን በጉዞ ጊዜ አጥፍቶ ማስቀመጥ ጀመረ፤ ባህሪውም ተሻሻለ። በዚህ ታሪክ ውስጥ የመጀመሪያውና የመጨረሻው ደረጃ የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "መጀመሪያ መገንዘብ፣ በመጨረሻ ማሻሻል" }, correct: true }
+    - { text: { am: "መጀመሪያ ማሻሻል፣ በመጨረሻ መገንዘብ" } }
+    - { text: { am: "መጀመሪያ ዝግጁነት፣ በመጨረሻ መነቃቃት" } }
+    - { text: { am: "መጀመሪያ መነቃቃት፣ በመጨረሻ ዝግጁነት" } }
+  explanation: { am: "ልማዱን መረዳት የመጀመሪያው ደረጃ (መገንዘብ) ሲሆን፣ ለማረም የሚወሰደው ተግባራዊ እርምጃና የሚመጣው የባህሪ መሻሻል ሶስተኛው ደረጃ (ማሻሻል) ነው። (📖 2.7)" }

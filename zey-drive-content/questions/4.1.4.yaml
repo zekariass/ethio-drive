@@ -1,0 +1,188 @@
+# Questions whose primary book section is 4.1.4 (controlling further harm).
+# Written in our own words against facts/4.1.4.md. Upserted by code.
+
+- code: q-4.1.4-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.4-F01"
+  text: { am: "የስራ ላይ ደህንነት ጥንቃቄ መርሆችን መከተል በዋናነት ምን ይጠቅማል?" }
+  options:
+    - { text: { am: "አደጋው ወደ ከፋ ችግር እንዳያድግና በቀላሉ እንዲቆጣጠር" }, correct: true }
+    - { text: { am: "ስራው በፍጥነት እንዲያልቅና የአሰሪው ትርፍ በእጅጉ እንዲጨምር" } }
+    - { text: { am: "በረጅም ጉዞ ላይ የተሽከርካሪው የመጓዝ ፍጥነት እንዲጨምር" } }
+    - { text: { am: "የተሽከርካሪው የጥገና ወጪ ሙሉ በሙሉ እንዲቀር" } }
+  explanation: { am: "የስራ ላይ ደህንነት ጥንቃቄ መርሆችን መከተል አደጋ ወደ ከፋ ችግር እንዳያድግና በቀላሉ እንዲቆጣጠር ያደርጋል። (📖 4.1.4)" }
+
+- code: q-4.1.4-002
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.4-F01"
+  text: { am: "አደጋ ሊደርስ የሚችለው በማሽከርከር ስራ ላይ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በየትኛውም የስራ ዓይነት ውስጥ በተለያዩ ምክንያቶች አደጋ ሊደርስ ይችላል። (📖 4.1.4)" }
+
+- code: q-4.1.4-003
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.4-F02"
+  text: { am: "ከሚከተሉት ውስጥ ከባድ አደጋ ሊያስከትል የሚችለው የትኛው ነው?" }
+  options:
+    - { text: { am: "የጥንቃቄ ጉድለትና ግድየለሽነት" }, correct: true }
+    - { text: { am: "አስፈላጊውን ዝግጅትና ክትትል ማድረግ" } }
+    - { text: { am: "ትክክለኛ የስራ መሳሪያዎችን መጠቀም" } }
+    - { text: { am: "የመጀመሪያ እርዳታ መስጫ ሳጥን መያዝ" } }
+  explanation: { am: "የጥንቃቄ ጉድለትና ግድየለሽነት ከባድ አደጋ ያስከትላሉ፤ ሌሎቹ አደጋን የሚከላከሉና የሚቆጣጠሩ ተግባራት ናቸው። (📖 4.1.4)" }
+
+- code: q-4.1.4-004
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.4-F02"
+  text: { am: "የአሽከርካሪው ግድየለሽነት የሚጎዳው ተሳፋሪዎችንና ሌሎችን እንጂ አሽከርካሪውን ራሱን አይደለም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ግድየለሽነት በተሳፋሪዎች፣ በሌሎች የመንገድ ተጠቃሚዎች፣ በተሽከርካሪውና በአሽከርካሪው ራሱ ላይ ከባድ አደጋ ሊያስከትል ይችላል። (📖 4.1.4)" }
+
+- code: q-4.1.4-005
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.4-F03"
+  text: { am: "አደጋን ለመከላከልና ለመቆጣጠር በማንኛውም ጊዜ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "አስፈላጊውን ዝግጅትና ክትትል ማድረግ" }, correct: true }
+    - { text: { am: "አደጋ ሲደርስ ብቻ መዘጋጀት" } }
+    - { text: { am: "ዝግጅቱንና ክትትሉን ለአሰሪው መተው" } }
+    - { text: { am: "ዝግጅቱን በዓመት አንድ ጊዜ ማድረግ" } }
+  explanation: { am: "አደጋን ለመከላከልና ለመቆጣጠር በማንኛውም ጊዜ አስፈላጊውን ዝግጅትና ክትትል ማድረግ ያስፈልጋል። (📖 4.1.4)" }
+
+- code: q-4.1.4-006
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.4-F04"
+  text: { am: "የስራ መሳሪያዎችንና አልባሳትን በተመለከተ አደጋን ለመከላከል የሚያስፈልገው የትኛው ነው?" }
+  options:
+    - { text: { am: "ትክክለኛዎቹን በተገቢው ሁኔታና ቦታ መጠቀም" }, correct: true }
+    - { text: { am: "ለስራው ባይመጥኑም በእጅ ያሉትን ማንኛውንም መጠቀም" } }
+    - { text: { am: "አደጋ ከደረሰ በኋላ ብቻ ከመጋዘን አውጥቶ መጠቀም" } }
+    - { text: { am: "ለሌሎች ሰራተኞች መተው" } }
+  explanation: { am: "ትክክለኛዎቹን የስራ መሳሪያዎችና አልባሳት በተገቢው ሁኔታና ቦታ መጠቀም አደጋን ለመከላከልና ለመቆጣጠር ይረዳል። (📖 4.1.4)" }
+
+- code: q-4.1.4-007
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.4-F05"
+  text: { am: "አደጋ ሲደርስ የተጎዱ ሰዎችን በተመለከተ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በጉዳታቸው ዓይነት ለይቶ ቅድሚያ ለሚያስፈልጋቸው ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "መጀመሪያ ያገኘውን ሰው ብቻ ረድቶ ሌሎቹን መተው" } }
+    - { text: { am: "የጉዳታቸውን ዓይነት ሳይለይ በቆሙበት ወይም በተኙበት ተራ መርዳት" } }
+    - { text: { am: "ሁሉንም ሳይለይ በአንድ ጊዜ በአንድ ተሽከርካሪ ጭኖ ወደ ሆስፒታል መሄድ" } }
+  explanation: { am: "አደጋ ሲደርስ የተጎዱትን እንደ ጉዳታቸው ዓይነት በመለየት ቅድሚያ ለሚያስፈልጋቸው ቅድሚያ መስጠት ይገባል። (📖 4.1.4)" }
+
+- code: q-4.1.4-008
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.4-F05"
+  text: { am: "በአደጋ ቦታ አንድ ተጎጂ ብዙ ደም እየፈሰሰው ሲሆን ሌላው ቀላል ጭረት ብቻ ደርሶበታል። አሽከርካሪው እርዳታ ሲሰጥ ምን መከተል አለበት?" }
+  options:
+    - { text: { am: "ጉዳቱ የከበደውን ተጎጂ ቅድሚያ መርዳት" }, correct: true }
+    - { text: { am: "በቅርቡ ያለውን ተጎጂ ቅድሚያ መርዳት" } }
+    - { text: { am: "ቀድሞ እርዳታ የጠየቀውን ቅድሚያ መርዳት" } }
+    - { text: { am: "ሁለቱንም ትቶ ፖሊስ እስኪመጣ መጠበቅ" } }
+  explanation: { am: "የተጎዱ ሰዎች እንደ ጉዳታቸው ዓይነት ተለይተው ቅድሚያ ለሚያስፈልገው ቅድሚያ ይሰጣል፤ ከባድ ደም የሚፈሰው ተጎጂ ቅድሚያ ያስፈልገዋል። (📖 4.1.4)" }
+
+- code: q-4.1.4-009
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.4-F06"
+  text: { am: "አደጋ ሲደርስ አሽከርካሪው ከተጎዱት በተጨማሪ የማንን ሁኔታ ከግምት ማስገባት አለበት?" }
+  options:
+    - { text: { am: "የሌሎች ተሳፋሪዎችን" }, correct: true }
+    - { text: { am: "የአካባቢውን ነጋዴዎች" } }
+    - { text: { am: "የመድን ድርጅቱን" } }
+    - { text: { am: "የተሽከርካሪውን አምራች" } }
+  explanation: { am: "አደጋ ሲደርስ አሽከርካሪው ከተጎዱት በተጨማሪ የሌሎች ተሳፋሪዎችን ሁኔታም ከግምት ማስገባት አለበት። (📖 4.1.4)" }
+
+- code: q-4.1.4-010
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.4-F07"
+  text: { am: "አደጋ ሲደርስ አሽከርካሪው ኃላፊነቱን እንዲወጣ ምን በተገቢው ሁኔታ መያዝ አለበት?" }
+  options:
+    - { text: { am: "የመጀመሪያ እርዳታ መስጫ ሳጥን" }, correct: true }
+    - { text: { am: "ለረጅም ጉዞ ተጨማሪ የነዳጅ በርሜል" } }
+    - { text: { am: "ለተሳፋሪዎች የሙዚቃ ማጫወቻ" } }
+    - { text: { am: "የተሳፋሪ ትኬት መቁረጫ ደብተር" } }
+  explanation: { am: "አሽከርካሪው አደጋ ሲደርስ እርዳታ መስጠት እንዲችል የመጀመሪያ ደረጃ የህክምና እርዳታ መስጫ ሳጥንን በተገቢው ሁኔታ መያዝ አለበት። (📖 4.1.4)" }
+
+- code: q-4.1.4-011
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.4-F08"
+  text: { am: "አደጋ ሲደርስ አሽከርካሪው በተቻለ መጠን እርዳታ መስጠት ይኖርበታል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አሽከርካሪው ኃላፊነቱን ለመወጣት በተቻለው መጠን እርዳታ መስጠት አለበት። (📖 4.1.4)" }
+
+- code: q-4.1.4-012
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.4-F05 fact:4.1.4-F06"
+  text: { am: "አንድ አውቶቡስ ተገልብጦ በርካታ ተሳፋሪዎች ቆስለዋል። አሽከርካሪው ኃላፊነቱን ለመወጣት ከሚከተሉት የትኛውን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ተጎጂዎችን በጉዳት ለይቶ ቅድሚያ መስጠትና ሌሎች ተሳፋሪዎችን ማየት" }, correct: true }
+    - { text: { am: "ለተሽከርካሪው ጉዳትና ለጭነቱ ብቻ ትኩረት ሰጥቶ ተሳፋሪዎችን መተው" } }
+    - { text: { am: "ተሳፋሪዎችን ትቶ ተጠያቂነትን ለመሸሽ ከአደጋው ቦታ ርቆ መሄድ" } }
+    - { text: { am: "ያልተጎዱ ተሳፋሪዎችን ብቻ አረጋግቶ የፖሊስን መምጣት መጠበቅ" } }
+  explanation: { am: "አደጋ ሲደርስ ተጎጂዎችን እንደ ጉዳታቸው ዓይነት ለይቶ ቅድሚያ መስጠትና የሌሎች ተሳፋሪዎችን ሁኔታ ከግምት ማስገባት ያስፈልጋል። (📖 4.1.4)" }

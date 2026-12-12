@@ -1,0 +1,176 @@
+# Questions whose primary book section is 6.1.4 (carrying animals).
+# Written in our own words against facts/6.1.4.md. Upserted by code.
+
+- code: q-6.1.4-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.4-F01"
+  text: { am: "እንስሳትን እንዲያጓጉዝ የስምሪት ትዕዛዝ የደረሰው አሽከርካሪ ቅድመ ሁኔታዎች መሟላታቸውን ማረጋገጥ ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ከጉዞው በፊት" }, correct: true }
+    - { text: { am: "ጉዞውን ከጨረሰ በኋላ" } }
+    - { text: { am: "እንስሳቱን ካወረደ በኋላ" } }
+    - { text: { am: "በጉዞው አጋማሽ ላይ" } }
+  explanation: { am: "የስምሪት ትዕዛዝ የደረሰው አሽከርካሪ ቅድመ ሁኔታዎቹ መሟላታቸውን ከጉዞው በፊት ማረጋገጥ አለበት። (📖 6.1.4)" }
+
+- code: q-6.1.4-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.4-F02"
+  text: { am: "እንስሳትን ከማጓጓዝ በፊት ከሚረጋገጡት ነገሮች ውስጥ የቱ ነው?" }
+  options:
+    - { text: { am: "ለመጫንና ለማውረድ የሚመች የተዘጋጀ ቦታ መኖሩ" }, correct: true }
+    - { text: { am: "እንስሳቱ ከተሽከርካሪው የመጫን አቅም በላይ መጫናቸው" } }
+    - { text: { am: "የተሽከርካሪው ወለል ለስላሳና የሚያንሸራትት መሆኑ" } }
+    - { text: { am: "ውሃና ምግብ ለግማሽ ጉዞ ብቻ መዘጋጀቱ" } }
+  explanation: { am: "እንስሳትን ለመጫንና ለማውረድ የሚመች የተዘጋጀ ቦታ መኖሩ ከጉዞ በፊት መረጋገጥ አለበት። (📖 6.1.4)" }
+
+- code: q-6.1.4-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.4-F03"
+  text: { am: "ለሚጓጓዙ እንስሳት የሚዘጋጀው ውሃና ምግብ ምን ያህል መሆን አለበት?" }
+  options:
+    - { text: { am: "ከመነሻ እስከ መድረሻ የሚበቃ" }, correct: true }
+    - { text: { am: "ለመጀመሪያው ቀን ብቻ የሚበቃ" } }
+    - { text: { am: "ለግማሹ ጉዞ ብቻ የሚበቃ" } }
+    - { text: { am: "መድረሻ ላይ ብቻ የሚሰጥ" } }
+  explanation: { am: "ለእንስሳቱ ከመነሻ እስከ መድረሻ የሚበቃ ውሃና ምግብ መዘጋጀት አለበት። (📖 6.1.4)" }
+
+- code: q-6.1.4-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.4-F04"
+  text: { am: "እንስሳት በሚቆሙበት የተሽከርካሪው ወለል ላይ ሳር የሚጎዘጎዘው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ወለሉ እንዳያንሸራትት" }, correct: true }
+    - { text: { am: "የተሽከርካሪው ክብደት እንዲቀንስ" } }
+    - { text: { am: "ወለሉ ቀለም እንዳይለቅ" } }
+    - { text: { am: "የእንስሳቱ ቁጥር እንዲታወቅ" } }
+  explanation: { am: "የተጎዘጎዘ ሳር እንስሳቱ የሚቆሙበትን ወለል እንዳያንሸራትት ያደርጋል። (📖 6.1.4)" }
+
+- code: q-6.1.4-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.4-F05"
+  text: { am: "እንስሳትን የሚያጓጉዝ አሽከርካሪ ስለ እንስሳቱ ብዛት ምን ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ሊጭን ከሚችለው በላይ አለመጫኑን" }, correct: true }
+    - { text: { am: "የመጫኛው ቦታ ሙሉ በሙሉ እስኪሞላ ድረስ መጫኑን" } }
+    - { text: { am: "ብዛታቸው ቢያንስ አስር መድረሱን" } }
+    - { text: { am: "በደንበኛው ፍላጎት ልክ መጫኑን ብቻ" } }
+  explanation: { am: "ተሽከርካሪው ሊጭን ከሚችለው የእንስሳት ብዛት በላይ መጫን የለበትም። (📖 6.1.4)" }
+
+- code: q-6.1.4-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.4-F06"
+  text: { am: "ቅድመ ሁኔታዎቹ ከተሟሉ በኋላ ለእንስሳት ማጓጓዣ ብቻ የሚያገለግል ተሽከርካሪ ምኑ ቢፈተሽ በቂ ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪው የቴክኒክ ብቃት" }, correct: true }
+    - { text: { am: "የተሽከርካሪው ቀለምና ጽዳት" } }
+    - { text: { am: "የአሽከርካሪው የህክምና ሰነድ" } }
+    - { text: { am: "የተሽከርካሪው የሬድዮ መሳሪያ" } }
+  explanation: { am: "ተሽከርካሪው ለእንስሳት ማጓጓዣ ብቻ የሚያገለግል ከሆነ ቅድመ ሁኔታዎቹ ከተሟሉ በኋላ የቴክኒክ ብቃቱን መፈተሽ በቂ ነው። (📖 6.1.4)" }
+
+- code: q-6.1.4-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.4-F07"
+  text: { am: "እንስሳት በልዩ ምክንያት በደረቅ ጭነት ማመላለሻ ተሽከርካሪ እንዲጓጓዙ ከተፈለገ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "እንዳይወድቁ ጊዜያዊ አጥር በተሽከርካሪው ላይ መስራት" }, correct: true }
+    - { text: { am: "እንስሳቱን በገመድ ከተሽከርካሪው ጎማ ጋር አጥብቆ ማሰር" } }
+    - { text: { am: "እንስሳቱ አየር እንዲያገኙ የተሽከርካሪውን የጎን መከለያ ክፍት መተው" } }
+    - { text: { am: "እንስሳቱን ከሌላ ደረቅ ጭነት በላይ መጫን" } }
+  explanation: { am: "የደረቅ ጭነት ተሽከርካሪ ለእንስሳት የተሰራ ስላልሆነ እንስሳቱ እንዳይወድቁ ጊዜያዊ አጥር በተሽከርካሪው አካል ላይ መሰራት አለበት። (📖 6.1.4)" }
+
+- code: q-6.1.4-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.4-F07"
+  text: { am: "ለእንስሳት ማጓጓዣ ያልተሰራ የደረቅ ጭነት ተሽከርካሪ በልዩ ምክንያት ከብቶችን እንዲያጓጉዝ ታዘዘ። ከጉዞው በፊት በተጨማሪ ምን ያስፈልጋል?" }
+  options:
+    - { text: { am: "ከብቶቹ እንዳይወድቁ ጊዜያዊ አጥር መስራት" }, correct: true }
+    - { text: { am: "የቴክኒክ ፍተሻውን ዘሎ ጊዜ ለመቆጠብ በፍጥነት መነሳት" } }
+    - { text: { am: "ውሃና ምግቡን ለቦታ ሲባል ማስቀረት" } }
+    - { text: { am: "ወለሉ ላይ የተጎዘጎዘውን ሳር ማንሳት" } }
+  explanation: { am: "በደረቅ ጭነት ተሽከርካሪ እንስሳት ሲጓጓዙ ከሌሎቹ ቅድመ ሁኔታዎች በተጨማሪ እንዳይወድቁ ጊዜያዊ አጥር መሰራት አለበት። (📖 6.1.4)" }
+
+- code: q-6.1.4-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.4-F08"
+  text: { am: "እንስሳትን ጭኖ የሚጓዝ አሽከርካሪ በምን ፍጥነት ማሽከርከር አለበት?" }
+  options:
+    - { text: { am: "በተፈቀደው የፍጥነት ገደብ ውስጥ" }, correct: true }
+    - { text: { am: "ከተፈቀደው ፍጥነት በላይ" } }
+    - { text: { am: "ተሽከርካሪው በሚችለው ከፍተኛ ፍጥነት" } }
+    - { text: { am: "ባለቤቱ በጠየቀው ማንኛውም ፍጥነት" } }
+  explanation: { am: "እንስሳቱ በጉዞ ወቅት እንዳይጎዱ አሽከርካሪው በተፈቀደው ፍጥነት ማሽከርከር አለበት። (📖 6.1.4)" }
+
+- code: q-6.1.4-010
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.1.4-F08"
+  text: { am: "እንስሳት በጉዞ ላይ ብዙ ሰዓት እንዳይቆዩ ከተፈቀደው ፍጥነት በላይ ማሽከርከር ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እንስሳቱ እንዳይጎዱ በተፈቀደው ፍጥነት ማሽከርከር ያስፈልጋል። (📖 6.1.4)" }
+
+- code: q-6.1.4-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.4-F03 fact:6.1.4-F04 fact:6.1.4-F02"
+  text: { am: "እንስሳትን ለማጓጓዝ ከጉዞ በፊት መረጋገጥ ከሚገባቸው ውስጥ የማይካተተው የቱ ነው?" }
+  options:
+    - { text: { am: "የእንስሳቱ ባለቤት በተሽከርካሪው አብሮ መሳፈሩ" }, correct: true }
+    - { text: { am: "ለእንስሳቱ የሚበቃ ውሃና ምግብ መዘጋጀቱ" } }
+    - { text: { am: "ወለሉ እንዳያንሸራትት ሳር መጎዝጎዙ" } }
+    - { text: { am: "ለመጫንና ለማውረድ የሚመች ቦታ መኖሩ" } }
+  explanation: { am: "ውሃና ምግብ፣ የተጎዘጎዘ ሳርና የሚመች የመጫኛ ቦታ ከሚረጋገጡት ውስጥ ናቸው፤ የባለቤቱ አብሮ መሳፈር ግን ከቅድመ ሁኔታዎቹ ውስጥ የለም። (📖 6.1.4)" }

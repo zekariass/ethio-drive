@@ -1,0 +1,128 @@
+# Questions whose primary book section is 5.7 (reading road indicators and map symbols).
+# Written in our own words against facts/5.7.md. Upserted by code.
+
+- code: q-5.7-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.7-F01"
+  text: { am: "የተዘጋጁ የመንገድ ጠቋሚዎችንና ካርታዎችን ማንበብ መቻል አሽከርካሪውን በዋናነት ምን ያግዘዋል?" }
+  options:
+    - { text: { am: "የመንገዱን አቅጣጫ ለማወቅ" }, correct: true }
+    - { text: { am: "በጉዞ ላይ የተሽከርካሪውን ሞተር ለመጠገን" } }
+    - { text: { am: "የተሳፋሪዎችን ትኬት ለመቁረጥ" } }
+    - { text: { am: "የተጫነውን ጭነት ክብደት ለመለካት" } }
+  explanation: { am: "የመንገድ ጠቋሚዎችንና ካርታዎችን ማንበብ የመንገዱን አቅጣጫ በተለያየ መንገድ ለማወቅ ያግዛል። (📖 5.7)" }
+
+- code: q-5.7-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.7-F02"
+  text: { am: "ካርታና የመንገድ ጠቋሚዎችን በመጠቀም አሽከርካሪው ትክክለኛውን መንገድ መለየት የሚችለው መቼ ነው?" }
+  options:
+    - { text: { am: "ጉዞ ከመጀመሩ በፊት" }, correct: true }
+    - { text: { am: "መንገድ ከሳተ በኋላ ብቻ" } }
+    - { text: { am: "መድረሻው ላይ ከደረሰ በኋላ" } }
+    - { text: { am: "የጉዞ ሪፖርት ቅጹን ሲሞላ" } }
+  explanation: { am: "ጠቋሚዎችንና ካርታዎችን የሚያነብ አሽከርካሪ ጉዞ ከመጀመሩ በፊት ትክክለኛውን መንገድ ለይቶ ማወቅ ይችላል። (📖 5.7)" }
+
+- code: q-5.7-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.7-F03"
+  text: { am: "አስቸጋሪ ያልሆነ የጉዞ መስመር ለመምረጥ በካርታው ላይ መሰረት የሚደረገው ምንድን ነው?" }
+  options:
+    - { text: { am: "በካርታው ላይ ያሉ መደበኛ ምልክቶች" }, correct: true }
+    - { text: { am: "የካርታው ቀለምና የወረቀቱ መጠን" } }
+    - { text: { am: "ካርታው የታተመበት ዓመትና ቦታ" } }
+    - { text: { am: "ካርታውን ያዘጋጀው ሰው ወይም ድርጅት ስም" } }
+  explanation: { am: "በካርታው ላይ ያሉትን መደበኛ ምልክቶች መሰረት በማድረግ አስቸጋሪ ያልሆነ መስመር መምረጥ ይቻላል። (📖 5.7)" }
+
+- code: q-5.7-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.7-F04"
+  text: { am: "በካርታ ተጠቅሞ የሚመረጠው መስመር ምን ግምት ውስጥ ያስገባ መሆን አለበት?" }
+  options:
+    - { text: { am: "ሆስፒታል፣ ሆቴል፣ ነዳጅ ማደያና ጋራዥ መኖራቸውን" }, correct: true }
+    - { text: { am: "በመስመሩ ላይ ምንም ከተማና መንደር አለመኖሩን" } }
+    - { text: { am: "መስመሩ ከሁሉም አማራጭ መንገዶች ረጅሙና ጭር ያለ መሆኑን" } }
+    - { text: { am: "በመስመሩ ላይ ምንም ዓይነት የትራፊክ ምልክት አለመኖሩን" } }
+  explanation: { am: "የሚመረጠው መስመር እንደ ሆስፒታል፣ ሆቴል፣ ነዳጅ ማደያና ጋራዥ ያሉ መሰረተ ልማቶች ሊገኙበት የሚችል መሆኑ ግምት ውስጥ ይገባል። (📖 5.7)" }
+
+- code: q-5.7-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.7-F05"
+  text: { am: "የመንገድ ካርታን ማወቅ ስለ መንገዱ ምን ለመረዳት ያስችላል?" }
+  options:
+    - { text: { am: "የመንገዱን ዓይነትና ባህሪ" }, correct: true }
+    - { text: { am: "መንገዱን የሰራውን ድርጅት" } }
+    - { text: { am: "መንገዱ የተሰራበትን ወጪ" } }
+    - { text: { am: "በመንገዱ የሚጓዙትን ሰዎች ስም" } }
+  explanation: { am: "የመንገድ ካርታን ማወቅ የመንገዱን ዓይነትና ባህሪ ለመረዳት ያስችላል፤ ይህም ጊዜን፣ ነዳጅንና ደህንነትን ለመጠበቅ ይረዳል። (📖 5.7)" }
+
+- code: q-5.7-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.7-F06 fact:5.7-F08 fact:5.7-F09"
+  text: { am: "የመንገድ ካርታን ማወቅ ከሚሰጣቸው ጥቅሞች መካከል ያልተጠቀሰው የቱ ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን የቴክኒክ ምርመራ ለማስቀረት" }, correct: true }
+    - { text: { am: "ጊዜን በአግባቡ ለመጠቀም" } }
+    - { text: { am: "የትራፊክ አደጋ እንዳይደርስ" } }
+    - { text: { am: "አስፈላጊ የአገልግሎት ቦታዎችን በቀላሉ ለማግኘት" } }
+  explanation: { am: "ካርታን ማወቅ ጊዜን በአግባቡ ለመጠቀም፣ አላስፈላጊ የነዳጅ ፍጆታንና ወጪን ለመቀነስ፣ አደጋን ለመከላከልና የአገልግሎት ቦታዎችን ለማግኘት ይጠቅማል፤ የቴክኒክ ምርመራን አያስቀርም። (📖 5.7)" }
+
+- code: q-5.7-007
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.7-F07"
+  text: { am: "የመንገድ ካርታን ማወቅ ከነዳጅና ከወጪ አንጻር ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "አላስፈላጊ የነዳጅ ፍጆታንና ወጪን ይቀንሳል" }, correct: true }
+    - { text: { am: "የነዳጅ ፍጆታን ይጨምራል" } }
+    - { text: { am: "በጉዞ ላይ ነዳጅ መቅዳትን ፈጽሞ አላስፈላጊ ያደርጋል" } }
+    - { text: { am: "ከነዳጅ ጋር ምንም ግንኙነት የለውም" } }
+  explanation: { am: "ካርታውን የሚያውቅ አሽከርካሪ ትክክለኛውን መስመር ስለሚከተል አላስፈላጊ የነዳጅ ፍጆታንና ወጪን ይቀንሳል። (📖 5.7)" }
+
+- code: q-5.7-008
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.7"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.7-F08"
+  text: { am: "የመንገድ ካርታን ማወቅ የትራፊክ አደጋ እንዳይደርስ ከሚረዱ ነገሮች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ካርታው የመንገዱን ዓይነትና ባህሪ ስለሚያሳውቅ አሽከርካሪው አስቀድሞ ተዘጋጅቶ የትራፊክ አደጋን ለመከላከል ይረዳዋል። (📖 5.7)" }

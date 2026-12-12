@@ -1,0 +1,144 @@
+# Questions whose primary book section is 8.1.2 (travel time and time use).
+# Written in our own words against facts/8.1.2.md. Upserted by code.
+
+- code: q-8.1.2-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.2-F01"
+  text: { am: "የተሳፋሪዎችን እቃ በጥንቃቄ ጭኖ ሳይበላሽና ሳይጠፋ በተገቢው ሰዓት መድረሻው ማድረስ የማን ኃላፊነት ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው" }, correct: true }
+    - { text: { am: "የተሳፋሪው ራሱ" } }
+    - { text: { am: "የመናኸሪያው አስተዳደር" } }
+    - { text: { am: "የትራፊክ ፖሊስ" } }
+  explanation: { am: "የተሳፋሪዎችን እቃ በጥንቃቄ ጭኖ ሳይበላሽና ሳይጠፋ በተገቢው ሰዓት ማድረስ የአሽከርካሪው ኃላፊነት ነው። (📖 8.1.2)" }
+
+- code: q-8.1.2-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.2-F02"
+  text: { am: "አሽከርካሪው ለጉዞው የሚያስፈልጉትን የጥንቃቄ እርምጃዎች መቼ መውሰድ አለበት?" }
+  options:
+    - { text: { am: "ጉዞው ከመጀመሩ በፊት አስቀድሞ" }, correct: true }
+    - { text: { am: "ችግር በመንገድ ላይ ካጋጠመው በኋላ ብቻ" } }
+    - { text: { am: "ተሳፋሪዎች ሲያማርሩ ብቻ" } }
+    - { text: { am: "ጉዞው ከተጠናቀቀ በኋላ" } }
+  explanation: { am: "አሽከርካሪው ለጉዞው የሚያስፈልጉትን የጥንቃቄ እርምጃዎች በሙሉ አስቀድሞ መውሰድ አለበት። (📖 8.1.2)" }
+
+- code: q-8.1.2-003
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.2-F03"
+  text: { am: "ከሚከተሉት ውስጥ ጉዞን ከሚያስተጓጉሉ ችግሮች ምሳሌ ሆኖ የተጠቀሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "የነዳጅ ማለቅ" }, correct: true }
+    - { text: { am: "የሬዲዮ መበላሸት" } }
+    - { text: { am: "የመቀመጫ ልብስ መቆሸሽ" } }
+    - { text: { am: "የመስኮት መጋረጃ መቀደድ" } }
+  explanation: { am: "ነዳጅ ማለቅ፣ የጎማ ወይም የተሽከርካሪ ብልሽት ጉዞን ከሚያስተጓጉሉ ችግሮች ምሳሌዎች ናቸው። (📖 8.1.2)" }
+
+- code: q-8.1.2-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.2-F03"
+  text: { am: "በጉዞ ላይ የተሽከርካሪው ነዳጅ ቢያልቅ ወይም ጎማ ቢበላሽ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ተሳፋሪዎች ሳይንገላቱ እንዲደርሱ ፈጣን እርምጃ መውሰድ" }, correct: true }
+    - { text: { am: "ተሳፋሪዎች ሌላ መጓጓዣ ራሳቸው እንዲፈልጉ በመንገድ ላይ መተው" } }
+    - { text: { am: "ችግሩ በራሱ እስኪፈታ ድረስ ያለ ገደብ መጠበቅ" } }
+    - { text: { am: "ጉዞውን ሰርዞ ተሳፋሪዎቹን ይዞ ወደ መነሻው መናኸሪያ መመለስ" } }
+  explanation: { am: "ጉዞውን የሚያስተጓጉል ችግር ሲያጋጥም አሽከርካሪው ፈጣን እርምጃ ወስዶ ተሳፋሪዎች ሳይንገላቱና ጊዜያቸው ሳይባክን እንዲደርሱ ማድረግ አለበት። (📖 8.1.2)" }
+
+- code: q-8.1.2-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.2-F02 fact:8.1.2-F03"
+  text: { am: "አንድ አሽከርካሪ በረጅም ጉዞ ላይ እያለ ጎማ ፈንድቶበታል። ከሚከተሉት ውስጥ ተገቢው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ጎማውን በፍጥነት ቀይሮ ተሳፋሪዎች ብዙ ጊዜ ሳያባክኑ ጉዞውን መቀጠል" }, correct: true }
+    - { text: { am: "ተሳፋሪዎችን ሳያሳውቅ ለረጅም ሰዓታት እረፍት መውሰድ" } }
+    - { text: { am: "ጉዞውን አቋርጦ ተሳፋሪዎች የራሳቸውን የመጓጓዣ መፍትሄ እንዲፈልጉ መተው" } }
+    - { text: { am: "ጉዞውን በሚቀጥለው ቀን ለመቀጠል ተሳፋሪዎችን በመንገድ ዳር ማሳደር" } }
+  explanation: { am: "ብልሽት ሲያጋጥም አሽከርካሪው ፈጣን እርምጃ ወስዶ ተሳፋሪዎች ሳይንገላቱና ጊዜያቸው ሳይባክን እንዲደርሱ ማድረግ አለበት፤ ለዚህም አስቀድሞ መዘጋጀት ይረዳል። (📖 8.1.2)" }
+
+- code: q-8.1.2-006
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.2-F04"
+  text: { am: "የተሳፋሪዎች እቃ በምን ምክንያቶች እንዳይበላሽ መጠበቅ የአሽከርካሪው ኃላፊነት ነው?" }
+  options:
+    - { text: { am: "በአጫጫን ጉድለት ወይም በጸሀይ" }, correct: true }
+    - { text: { am: "በተሳፋሪው የራሱ ደካማ አያያዝ ብቻ" } }
+    - { text: { am: "በመናኸሪያ ሰራተኞች ስህተት ብቻ" } }
+    - { text: { am: "በእቃው እርጅና ብቻ" } }
+  explanation: { am: "የተሳፋሪዎች እቃ በአጫጫን ጉድለት ወይም በጸሀይ ምክንያት እንዳይበላሽ መጠበቅ የአሽከርካሪው ኃላፊነት ነው። (📖 8.1.2)" }
+
+- code: q-8.1.2-007
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.1.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.1.2-F04"
+  text: { am: "የተሳፋሪዎች እቃ በጸሀይ ምክንያት ቢበላሽ ይህን መከላከል የአሽከርካሪው ኃላፊነት አይደለም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እቃው በአጫጫን ጉድለት ወይም በጸሀይ ምክንያት እንዳይበላሽ መጠበቅ የአሽከርካሪው ኃላፊነት ነው። (📖 8.1.2)" }
+
+- code: q-8.1.2-008
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.2-F05"
+  text: { am: "አሽከርካሪው ተሳፋሪዎችን በተመለከተ የሚጠበቅበት ዋና ነገር የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሳፋሪዎችን በጥንቃቄ ይዞ በሰዓቱ መድረሻቸው ማድረስ" }, correct: true }
+    - { text: { am: "ፍጥነቱን ከወሰኑ በላይ በመጨመር ከሰዓቱ ቀድሞ ማድረስ" } }
+    - { text: { am: "ተሽከርካሪው እስኪሞላ ድረስ ያለ ገደብ መጠበቅ" } }
+    - { text: { am: "የተሳፋሪዎችን እቃ ብቻ በሰዓቱ ማድረስ" } }
+  explanation: { am: "አሽከርካሪው ኃላፊነቶቹን ሁሉ ተወጥቶ ተሳፋሪዎችን በጥንቃቄ ይዞ በሰዓቱ መድረሻቸው ማድረስ ይጠበቅበታል። (📖 8.1.2)" }
+
+- code: q-8.1.2-009
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.2-F06"
+  text: { am: "አሽከርካሪው ተሳፋሪዎችንና እቃቸውን በጥንቃቄና በሰዓቱ ማድረሱ ለትራንስፖርት ዘርፉ ምን ያስገኛል?" }
+  options:
+    - { text: { am: "በዘርፉ ላይ እምነትን ይፈጥራል፤ አገልግሎቱንም ቀልጣፋ ያደርጋል" }, correct: true }
+    - { text: { am: "በዘርፉ ላይ ጥርጣሬን ይፈጥራል፤ አገልግሎቱንም አሰልቺና ቀርፋፋ ያደርጋል" } }
+    - { text: { am: "የተሳፋሪዎችን ቁጥር ይቀንሳል፤ ገቢውንም ያሳንሳል" } }
+    - { text: { am: "የታሪፍ ዋጋን ይጨምራል፤ ጉዞውንም ያረዝማል" } }
+  explanation: { am: "ኃላፊነትን በአግባቡ ተወጥቶ በሰዓቱ ማድረስ በትራንስፖርት ዘርፉ ላይ እምነትን ይፈጥራል፤ ለህብረተሰቡ የሚሰጠውንም አገልግሎት ቀልጣፋ ያደርጋል። (📖 8.1.2)" }

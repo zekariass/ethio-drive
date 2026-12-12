@@ -1,0 +1,128 @@
+# Questions whose primary book section is 3.3.4 (truck full trailer).
+# Written in our own words against the checklist facts/3.3.4.md. Upserted by code.
+
+- code: q-3.3.4-001
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.4-F01"
+  text: { am: "ሙሉ ተሳቢ ሙሉ በሙሉ በራሱ ጎማዎች ላይ መሬት ላይ መቆም የሚችለው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የፊትና የኋላ እግሮች ስላሉት" }, correct: true }
+    - { text: { am: "የፊት አካሉ በተሽከርካሪው ላይ ስለሚያርፍ" } }
+    - { text: { am: "ከፊት ለፊቱ ማቆሚያ እግር (ላንዲንግ ጊር) ስላለው" } }
+    - { text: { am: "ጭነት የሚጫንበት ክፍሉ ለመሬት ቅርብ ስለሆነ" } }
+  explanation: { am: "ሙሉ ተሳቢ የፊትና የኋላ እግሮች ስላሉት ሙሉ በሙሉ በራሱ ጎማዎች ላይ መሬት ላይ ይቆማል። (📖 3.3.4)" }
+
+- code: q-3.3.4-002
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.4-F02"
+  text: { am: "የተሽከርካሪው መሪ ወደ ቀኝ ወይም ወደ ግራ ሲዞር የፊት እግሮቹም አቅጣጫቸውን እንዲቀይሩ ተደርጎ የተሰራው የትኛው ተሳቢ ነው?" }
+  options:
+    - { text: { am: "ሙሉ ተሳቢ" }, correct: true }
+    - { text: { am: "ግማሽ ተሳቢ" } }
+    - { text: { am: "ሎው ቤድ ተሳቢ" } }
+    - { text: { am: "የሞተር ሳይክል ቀላል ተሳቢ" } }
+  explanation: { am: "ሙሉ ተሳቢ ከፊት ለፊቱ ከተሽከርካሪው ጋር የሚያገናኘው ክፍል አለው፤ የተሽከርካሪው መሪ ሲዞር የፊት እግሮቹም አቅጣጫቸውን ይቀይራሉ። ግማሽ ተሳቢና ሎው ቤድ ተሳቢ የፊት ጎማ የላቸውም። (📖 3.3.4)" }
+
+- code: q-3.3.4-003
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.4-F03"
+  text: { am: "ሙሉ ተሳቢ ከተሽከርካሪው ጋር የሚቀጠለው እንዴት ነው?" }
+  options:
+    - { text: { am: "በተሽከርካሪው የኋላ መጨረሻ ጫፍ ላይ በተገጠመ ማገናኛ ክፍል ላይ በፒን" }, correct: true }
+    - { text: { am: "በተሽከርካሪው የላይኛው አካል ላይ ባለው ዊል (ምጣድ) ላይ በማሳረፍና በመቆለፍ" } }
+    - { text: { am: "በተሽከርካሪው የኋላ የላይኛው የሻንሲ ክፍል ላይ የፊት አካሉን በማሳረፍ" } }
+    - { text: { am: "ከተሽከርካሪው የኋላ እግር ጎን ለጎን" } }
+  explanation: { am: "ሙሉ ተሳቢ የሚቀጠለው በተሽከርካሪው የኋላ መጨረሻ ጫፍ ላይ በተገጠመ ማገናኛ ክፍል ላይ በፒን አማካኝነት ነው። (📖 3.3.4)" }
+
+- code: q-3.3.4-004
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.3.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.3.4-F03"
+  text: { am: "ሙሉ ተሳቢ ከተሽከርካሪው ጋር ሲቀጠል ፒኑ በትክክል መቆለፉ መረጋገጥ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሙሉ ተሳቢ የሚቀጠለው በፒን ስለሆነ ፒኑ በትክክል መቆለፉ መረጋገጥ አለበት። (📖 3.3.4)" }
+
+- code: q-3.3.4-005
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.4-F04"
+  text: { am: "ሙሉ ተሳቢ ባለአራት ወይም ባለስድስት እግር የሚሆነው በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "እንደሚጎትተው ተሽከርካሪ የመጎተት አቅም" }, correct: true }
+    - { text: { am: "እንደሚጓዝበት መንገድ ደረጃና ስፋት" } }
+    - { text: { am: "እንደ አሽከርካሪው ልምድና የመንጃ ፈቃድ ደረጃ" } }
+    - { text: { am: "እንደ ተሳቢው የመብራትና የፍሬቻ ብዛት" } }
+  explanation: { am: "ሙሉ ተሳቢ እንደሚጎትተው ተሽከርካሪ የመጎተት አቅም ባለአራት ወይም ባለስድስት እግር ሊሆን ይችላል። (📖 3.3.4)" }
+
+- code: q-3.3.4-006
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.4-F04"
+  text: { am: "ሙሉ ተሳቢ ስንት እግር ሊኖረው ይችላል?" }
+  options:
+    - { text: { am: "አራት ወይም ስድስት" }, correct: true }
+    - { text: { am: "አንድ ወይም ሁለት" } }
+    - { text: { am: "ሁለት ብቻ" } }
+    - { text: { am: "ስምንት ወይም ከዚያ በላይ" } }
+  explanation: { am: "ሙሉ ተሳቢ እንደ ተሽከርካሪው የመጎተት አቅም ባለአራት ወይም ባለስድስት እግር ይሆናል። (📖 3.3.4)" }
+
+- code: q-3.3.4-007
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.4-F05"
+  text: { am: "ባለስድስት እግር ሙሉ ተሳቢ እግሮቹ እንዴት ተደልድለዋል?" }
+  options:
+    - { text: { am: "ከፊት ሁለት፣ ከኋላ አራት" }, correct: true }
+    - { text: { am: "ከፊት አራት፣ ከኋላ ሁለት" } }
+    - { text: { am: "ከፊት ሶስት፣ ከኋላ ሶስት" } }
+    - { text: { am: "ሁሉም ስድስቱ ከኋላ" } }
+  explanation: { am: "ሙሉ ተሳቢ ባለስድስት እግር ሲሆን ከፊት ሁለት፣ ከኋላ ደግሞ አራት እግሮች ይኖሩታል። (📖 3.3.4)" }
+
+- code: q-3.3.4-008
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.4-F06"
+  text: { am: "ሙሉ ተሳቢ ከተሽከርካሪው ጋር በሚገባ ከተገናኘ በኋላ ቀጥሎ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "የፍሬንና የኤሌክትሪክ መስመሮቹን በትክክለኛው አቅጣጫ መግጠም" }, correct: true }
+    - { text: { am: "የተሳቢውን መርገጫ እግር መሬት ላይ ሙሉ በሙሉ ማሳረፍ" } }
+    - { text: { am: "የኤሌክትሪክ መስመሩን ብቻ መግጠም፤ የፍሬን መስመሩን መተው" } }
+    - { text: { am: "ፒኑን ፈትቶ ተሳቢው በነጻ ወደ ቀኝና ግራ እንዲንቀሳቀስ ማድረግ" } }
+  explanation: { am: "ሙሉ ተሳቢ በሚገባ ከተገናኘ በኋላ የፍሬንና የኤሌክትሪክ መስመሮቹ በጥንቃቄና በትክክለኛው አቅጣጫ መገጠም አለባቸው። (📖 3.3.4)" }

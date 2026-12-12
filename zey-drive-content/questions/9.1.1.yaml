@@ -1,0 +1,614 @@
+# Questions whose primary book section is 9.1.1 (protective clothing: helmet, face and eye protection, clothing, boots, gloves).
+# Written in our own words against the checklist facts/9.1.1.md. Upserted by code.
+
+- code: q-9.1.1-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F01"
+  text: { am: "ትክክለኛውን አለባበስ ለብሶ የሚያሽከረክር ሞተረኛ የሚያገኘው ዋና ጥቅም ምንድን ነው?" }
+  options:
+    - { text: { am: "ራሱን ከከባድ አደጋ መከላከል ይችላል" }, correct: true }
+    - { text: { am: "በየጉዞው ብዙ ነዳጅ መቆጠብ ይችላል" } }
+    - { text: { am: "የፍጥነት ወሰንን ማለፍ ይፈቀድለታል" } }
+    - { text: { am: "የሞተሩን ዙርና ሙቀት መቀነስ ይችላል" } }
+  explanation: { am: "ትክክለኛ የሞተር ሳይክል አለባበስ አሽከርካሪውን ከከባድ ጉዳት ይጠብቀዋል። (📖 9.1.1)" }
+
+- code: q-9.1.1-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F02"
+  text: { am: "ትክክለኛ የሞተር ሳይክል አለባበስ ከሚያካትታቸው ሶስት ዋና ዋና ነገሮች መካከል የማይገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "የጆሮ ማዳመጫ" }, correct: true }
+    - { text: { am: "የራስ ቆብ" } }
+    - { text: { am: "የፊትና የዓይን መከላከያ" } }
+    - { text: { am: "የአደጋ መከላከያ ልብስ" } }
+  explanation: { am: "ትክክለኛ የሞተር ሳይክል አለባበስ የራስ ቆብን፣ የፊትና የዓይን መከላከያን እንዲሁም የአደጋ መከላከያ ልብስን ያካትታል። የጆሮ ማዳመጫ ከእነዚህ ውስጥ አይደለም። (📖 9.1.1)" }
+
+- code: q-9.1.1-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F03"
+  text: { am: "የሞተር ሳይክል አሽከርካሪን ጭንቅላት ከጉዳት ለመጠበቅ የሚያገለግለው የደህንነት አልባሳት የትኛው ነው?" }
+  options:
+    - { text: { am: "የራስ ቆብ" }, correct: true }
+    - { text: { am: "ጎግል" } }
+    - { text: { am: "የእጅ ጓንት" } }
+    - { text: { am: "ጃኬት" } }
+  explanation: { am: "የራስ ቆብ የሞተረኛውን ጭንቅላት ከጉዳት ከሚጠብቁ የደህንነት አልባሳት አንዱ ነው። (📖 9.1.1)" }
+
+- code: q-9.1.1-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F04"
+  text: { am: "ሞተረኛ ከሞተር ሳይክል በሚወድቅበት ግጭት በተለይ ከባድ ጉዳት ሊደርስባቸው እንደሚችሉ መጽሐፉ የሚጠቅሳቸው የሰውነት ክፍሎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ጭንቅላትና አንገት" }, correct: true }
+    - { text: { am: "ቁርጭምጭሚትና ተረከዝ" } }
+    - { text: { am: "ጣቶችና መዳፍ" } }
+    - { text: { am: "ጀርባና ወገብ" } }
+  explanation: { am: "ከሞተር ሳይክል መውደቅ አልፎ አልፎ ያጋጥማል፤ በዚህ ግጭት አሽከርካሪው በጭንቅላትና በአንገት ላይ ከባድ ጉዳት ሊደርስበት ይችላል። የራስ ቆብ የሚያስፈልገውም ለዚህ ነው። (📖 9.1.1)" }
+
+- code: q-9.1.1-005
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F05"
+  text: { am: "በአደጋ በተጎዱ ሞተረኞች ላይ የተደረገ ጥናት ስለ ራስ ቆብ ምን አሳይቷል?" }
+  options:
+    - { text: { am: "ትክክለኛ የራስ ቆብ ያደረጉት በጭንቅላትና በአንገት ላይ ያነሰ ጉዳት ደርሶባቸዋል" }, correct: true }
+    - { text: { am: "የራስ ቆብ ያደረጉትና ያላደረጉት በጭንቅላታቸው ላይ ተመሳሳይ ጉዳት ደርሶባቸዋል" } }
+    - { text: { am: "የራስ ቆብ ያደረጉት በአንገትና በትከሻ ላይ የበለጠ ጉዳት ደርሶባቸዋል" } }
+    - { text: { am: "የራስ ቆብ የጠቀመው በረጅም ጉዞ ላይ ለነበሩት ብቻ ነው" } }
+  explanation: { am: "ጥናቱ እንደሚያሳየው ትክክለኛ የራስ ቆብ ያደረጉ ሞተረኞች በጭንቅላትና በአንገት ላይ የደረሰባቸው ጉዳት ያነሰ ነበር። (📖 9.1.1)" }
+
+- code: q-9.1.1-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F06 fact:9.1.1-F07"
+  text: { am: "አንድ ሞተረኛ 'ጉዞዬ አጭር ስለሆነ የራስ ቆብ አያስፈልገኝም' አለ። በመጽሐፉ መሰረት ትክክለኛው ምላሽ የትኛው ነው?" }
+  options:
+    - { text: { am: "ጉዞው አጭርም ሆነ ረጅም የራስ ቆብ ማድረግ አለበት" }, correct: true }
+    - { text: { am: "በአጭር ጉዞ ላይ የራስ ቆብ ማድረግ አያስፈልገውም" } }
+    - { text: { am: "የራስ ቆብ ማድረግ ያለበት በፍጥነት ሲነዳ ብቻ ነው" } }
+    - { text: { am: "የራስ ቆብ ማድረግ ያለበት ረጅም ጉዞ ሲያደርግ ብቻ ነው" } }
+  explanation: { am: "አንዳንዶች የራስ ቆብ የሚያስፈልገው በረጅም ጉዞና በፍጥነት ሲነዳ ብቻ ነው ይላሉ። መጽሐፉ ግን ጉዞው አጭርም ሆነ ረጅም የራስ ቆብ በአደጋ ጊዜ የጭንቅላትና የአንገት ጉዳትን በግማሽ ሊቀንስ እንደሚችል ይገልጻል። (📖 9.1.1)" }
+
+- code: q-9.1.1-007
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.1.1-F06"
+  text: { am: "የራስ ቆብ የጎን እይታን ይቀንሳል የሚለው አስተሳሰብ የራስ ቆብ ላለማድረግ በቂ ምክንያት እንደሆነ መጽሐፉ ይገልጻል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መጽሐፉ ይህን ምክንያት አይቀበልም፤ ጉዞው አጭርም ሆነ ረጅም የራስ ቆብ ማድረግ የጭንቅላትና የአንገት ጉዳትን ይቀንሳል። (📖 9.1.1)" }
+
+- code: q-9.1.1-008
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F07"
+  text: { am: "በአደጋ ጊዜ የራስ ቆብ ማድረግ የጭንቅላትና የአንገት ጉዳትን በምን ያህል ሊቀንስ እንደሚችል መጽሐፉ ይገልጻል?" }
+  options:
+    - { text: { am: "በግማሽ" }, correct: true }
+    - { text: { am: "በሶስት አራተኛ" } }
+    - { text: { am: "በአንድ አራተኛ" } }
+    - { text: { am: "በአንድ ሶስተኛ" } }
+  explanation: { am: "የራስ ቆብ ማድረግ በአደጋ ጊዜ የጭንቅላትና የአንገት ጉዳትን በግማሽ ሊቀንስ ይችላል። (📖 9.1.1)" }
+
+- code: q-9.1.1-009
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.1.1-F07"
+  text: { am: "የራስ ቆብ በአደጋ ጊዜ የጭንቅላትና የአንገት ጉዳትን ሙሉ በሙሉ ያስቀራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መጽሐፉ እንደሚለው የራስ ቆብ ጉዳቱን በግማሽ ሊቀንስ ይችላል እንጂ ሙሉ በሙሉ አያስቀርም። (📖 9.1.1)" }
+
+- code: q-9.1.1-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F08 fact:9.1.1-F09"
+  text: { am: "በመጽሐፉ መሰረት ሁለቱ የራስ ቆብ ዓይነቶች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ጭንቅላትንና ፊትን ሙሉ በሙሉ የሚሸፍንና ሶስት አራተኛውን የሚሸፍን" }, correct: true }
+    - { text: { am: "ጭንቅላትን ብቻ የሚሸፍንና አንገትንና ትከሻን ብቻ የሚሸፍን" } }
+    - { text: { am: "የጭንቅላትን ግማሽ የሚሸፍንና ዓይንንና ግንባርን ብቻ የሚሸፍን" } }
+    - { text: { am: "ከጠንካራ ፕላስቲክ የሚሰራና ከወፍራም ቆዳ የሚሰራ" } }
+  explanation: { am: "የራስ ቆብ በሁለት ይከፈላል፦ ጭንቅላትንና ፊትን ሙሉ በሙሉ የሚሸፍን እና የጭንቅላትንና የፊትን ሶስት አራተኛ የሚሸፍን። (📖 9.1.1)" }
+
+- code: q-9.1.1-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F09"
+  text: { am: "ሙሉ በሙሉ ከሚሸፍነው ውጭ ያለው ሌላው የራስ ቆብ ዓይነት የጭንቅላትንና የፊትን ምን ያህል ይሸፍናል?" }
+  options:
+    - { text: { am: "ሶስት አራተኛ" }, correct: true }
+    - { text: { am: "ግማሽ ያህል" } }
+    - { text: { am: "አንድ አራተኛ" } }
+    - { text: { am: "አንድ ሶስተኛ ያህል" } }
+  explanation: { am: "ሁለተኛው የራስ ቆብ ዓይነት የጭንቅላትንና የፊትን ሶስት አራተኛ ይሸፍናል። (📖 9.1.1)" }
+
+- code: q-9.1.1-012
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F10"
+  text: { am: "ከፕላስቲክ የሚሰራ የፊት መከላከያ በግጭት ጊዜ ምን ጥቅም ይሰጣል?" }
+  options:
+    - { text: { am: "ፊት ላይ ሊደርስ የሚችለውን ጉዳት ይቀንሳል" }, correct: true }
+    - { text: { am: "የአሽከርካሪውን የጎን እይታ በእጥፍ ያሰፋል" } }
+    - { text: { am: "የአንገት ጉዳትን ሙሉ በሙሉ ያስቀራል" } }
+    - { text: { am: "የአሽከርካሪውን እጅ ከቅዝቃዜ ይጠብቃል" } }
+  explanation: { am: "የፕላስቲክ የፊት መከላከያ በግጭት ጊዜ ፊት ላይ ሊደርስ የሚችለውን ጉዳት ይቀንሳል። (📖 9.1.1)" }
+
+- code: q-9.1.1-013
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F11"
+  text: { am: "የፊት መከላከያ ፊትን ከሚጠብቃቸው ነገሮች መካከል በመጽሐፉ ያልተጠቀሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሞተሩ ተንቀሳቃሽ ክፍሎች" }, correct: true }
+    - { text: { am: "በንፋስ የሚነሳ አቧራ" } }
+    - { text: { am: "ከሌላ ተሽከርካሪ ተፈናጥሮ የሚመጣ ነገር" } }
+    - { text: { am: "በአየር ላይ የሚበሩ ነፍሳት" } }
+  explanation: { am: "የፊት መከላከያ ፊትን ከአቧራ፣ ከዝናብ፣ ከበራሪ ነፍሳትና ከሌላ ተሽከርካሪ ተፈናጥሮ ከሚመጣ ነገር ይጠብቃል። ከሞተሩ ተንቀሳቃሽ ክፍሎች የሚጠብቀው የአደጋ መከላከያ ልብስ ነው። (📖 9.1.1)" }
+
+- code: q-9.1.1-014
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F11"
+  text: { am: "ከፊት ያለ የጭነት መኪና ጎማ ጠጠር ወደ ሞተረኛው ፊት ቢያፈናጥር ፊትን ለመጠበቅ የሚረዳው የትኛው ነው?" }
+  options:
+    - { text: { am: "የፊት መከላከያ" }, correct: true }
+    - { text: { am: "የእጅ ጓንት" } }
+    - { text: { am: "ቁርጭምጭሚትን የሚሸፍን ጫማ" } }
+    - { text: { am: "የቆዳ ሱሪ" } }
+  explanation: { am: "የፊት መከላከያ ፊትን ከሌላ ተሽከርካሪ ተፈናጥሮ ከሚመጣ ነገር፣ ከአቧራ፣ ከዝናብና ከበራሪ ነፍሳት ይጠብቃል። (📖 9.1.1)" }
+
+- code: q-9.1.1-015
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F13"
+  text: { am: "ጎግል (የዓይን መሸፈኛ መነጽር) ምን ያህል ጥበቃ እንደሚሰጥ መጽሐፉ ይገልጻል?" }
+  options:
+    - { text: { am: "ዓይንን ከመጠበቁም በላይ የፊት መከላከያን ያህል ይጠብቃል" }, correct: true }
+    - { text: { am: "ዓይንን ብቻ ይጠብቃል እንጂ ለቀረው የፊት ክፍል ምንም ዓይነት ጥበቃ አይሰጥም" } }
+    - { text: { am: "ከራስ ቆብ የበለጠ ለጭንቅላትና ለአንገት ጠንካራ ጥበቃ ይሰጣል" } }
+    - { text: { am: "ጥበቃ የሚሰጠው በሌሊትና በዝናባማ የአየር ሁኔታ ጉዞ ላይ ብቻ ነው" } }
+  explanation: { am: "ጎግል ዓይንን ከጉዳት ከመጠበቁም በላይ የፊት መከላከያ የሚሰጠውን ያህል ጥበቃ ይሰጣል። (📖 9.1.1)" }
+
+- code: q-9.1.1-016
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F14"
+  text: { am: "የፊት መከላከያንና የጎግልን ተግባር ተክቶ ሊሰራ የሚችለው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሞተር ሳይክል የግንባር መስታወት" }, correct: true }
+    - { text: { am: "የኋላ መመልከቻ መስታወት (ስፖኪዮ)" } }
+    - { text: { am: "የግንባር መብራት" } }
+    - { text: { am: "የራስ ቆቡ ማሰሪያ" } }
+  explanation: { am: "የሞተር ሳይክል የግንባር መስታወት የፊት መከላከያንና የጎግልን ተግባር ተክቶ ሊሰራ ይችላል። (📖 9.1.1)" }
+
+- code: q-9.1.1-017
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F15"
+  text: { am: "መነጽር የሚያደርግ ሞተረኛ መነጽሩን ጉዞ ከመጀመሩ በፊት በትክክል መልበስ ያለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ራሱን ሲያዞር በንፋስ ኃይል ሊወልቅ ስለሚችል" }, correct: true }
+    - { text: { am: "መነጽር የሚያስፈልገው በዝናብና በአቧራ ጊዜ ብቻ ስለሆነ" } }
+    - { text: { am: "መነጽር የራስ ቆብ እንዳይደረግ ስለሚከለክል" } }
+    - { text: { am: "መነጽር የፍጥነት መለኪያውን ማየት ስለሚያስቸግር" } }
+  explanation: { am: "በጉዞ ላይ ራስን ወደፊት፣ ወደ ጎን ወይም ወደ ሌላ አቅጣጫ ሲያዞሩ መነጽር በንፋስ ኃይል ሊፈናጠርና ሊወልቅ ይችላል፤ ስለዚህ ከጉዞ በፊት በትክክል ተለብሶ በጉዞው ሁሉ መዋል አለበት። (📖 9.1.1)" }
+
+- code: q-9.1.1-018
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F15"
+  text: { am: "ሞተረኛ በጉዞ ላይ የትራፊኩን ሁኔታ ለማየት ራሱን ወደ ጎን አዞረ። በትክክል ያልተለበሰ መነጽር ምን ሊሆን ይችላል?" }
+  options:
+    - { text: { am: "በንፋስ ኃይል ተፈናጥሮ ሊወልቅ ይችላል" }, correct: true }
+    - { text: { am: "ከሞተሩ ሙቀት የተነሳ ሊቀልጥ ይችላል" } }
+    - { text: { am: "የጎን እይታውን በእጥፍ ሊያሰፋለት ይችላል" } }
+    - { text: { am: "የራስ ቆቡን ማሰሪያ ሊያስፈታው ይችላል" } }
+  explanation: { am: "ራስን ሲያዞሩ የንፋስ ኃይል በትክክል ያልተለበሰን መነጽር ሊያፈናጥርና ሊያወልቅ ይችላል። (📖 9.1.1)" }
+
+- code: q-9.1.1-019
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F16 fact:9.1.1-F17 fact:9.1.1-F19"
+  text: { am: "የዓይንና የፊት መከላከያዎች ሊያሟሏቸው ከሚገቡ መስፈርቶች መካከል የማይገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጠቆር ያለ ቀለም ያላቸው መሆን" }, correct: true }
+    - { text: { am: "ምንም ዓይነት ጭረት የሌለባቸው መሆን" } }
+    - { text: { am: "በግጭት ጊዜ በቀላሉ የማይሰበሩ መሆን" } }
+    - { text: { am: "በጉዞ ላይ አየር የማያስገቡ መሆን" } }
+  explanation: { am: "የዓይንና የፊት መከላከያዎች ጭረት የሌለባቸው፣ በቀላሉ የማይሰበሩ፣ በግልጽ የሚያሳዩ፣ አየር የማያስገቡና ከስራቸው መነጽር ማድረግ የሚያስችሉ መሆን አለባቸው። ጠቆር ያለ ቀለም ከመስፈርቶቹ ውስጥ አይደለም። (📖 9.1.1)" }
+
+- code: q-9.1.1-020
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F20"
+  text: { am: "መነጽር የሚያደርግ ሞተረኛ የሚመርጠው የፊት መከላከያ ምን ዓይነት መሆን አለበት?" }
+  options:
+    - { text: { am: "ከስሩ መነጽር ማድረግ የሚያስችል" }, correct: true }
+    - { text: { am: "አየር በብዛት የሚያስገባ" } }
+    - { text: { am: "ጭረት ያለበትም ቢሆን ዋጋው ርካሽ" } }
+    - { text: { am: "በቀላሉ የሚሰበር ቀጭን ፕላስቲክ" } }
+  explanation: { am: "የዓይንና የፊት መከላከያዎች ከስራቸው መነጽር ማድረግ የሚያስችሉ፣ ጭረት የሌለባቸው፣ በቀላሉ የማይሰበሩና አየር የማያስገቡ መሆን አለባቸው። (📖 9.1.1)" }
+
+- code: q-9.1.1-021
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.1.1-F16 fact:9.1.1-F18"
+  text: { am: "የፊትና የዓይን መከላከያ ጭረት የሌለበትና በግልጽ የሚያሳይ መሆን አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጭረት የሌለበትና በግልጽ የሚያሳይ መሆን ለዓይንና ለፊት መከላከያ ከተቀመጡት መስፈርቶች ውስጥ ናቸው። (📖 9.1.1)" }
+
+- code: q-9.1.1-022
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F21"
+  text: { am: "ትክክለኛ የሞተር ሳይክል ልብስ በግጭት ጊዜ ጉዳትን ከመቀነሱ በተጨማሪ አሽከርካሪውን ከምን ይጠብቃል?" }
+  options:
+    - { text: { am: "ከሙቀት፣ ከቅዝቃዜ፣ ከቆሻሻና ከሞተሩ ተንቀሳቃሽ ክፍሎች" }, correct: true }
+    - { text: { am: "ከድካም፣ ከእንቅልፍ፣ ከረሃብ፣ ከጥማትና ከረጅም ጉዞ መሰላቸት" } }
+    - { text: { am: "ከነዳጅ ብክነት፣ ከጎማ መተንፈስና ከሞተር መጥፋት ችግሮች" } }
+    - { text: { am: "ከዓይን ድካም፣ ከጆሮ ህመምና ከትራፊክ ጫጫታ" } }
+  explanation: { am: "ትክክለኛ ልብስ በግጭት ወቅት ጉዳትን ይቀንሳል፤ አሽከርካሪውን ከሙቀት፣ ከቅዝቃዜ፣ ከቆሻሻና ከሞተሩ ተንቀሳቃሽ ክፍሎችም ይጠብቃል። (📖 9.1.1)" }
+
+- code: q-9.1.1-023
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F22"
+  text: { am: "የሞተረኛ ጃኬትና ሌሎች ልብሶች ምን መሸፈን አለባቸው?" }
+  options:
+    - { text: { am: "ክንዶችንና እግሮችን ሙሉ በሙሉ" }, correct: true }
+    - { text: { am: "ደረትንና ጀርባን ብቻ" } }
+    - { text: { am: "ክንዶችን ከትከሻ እስከ ክርን ብቻ" } }
+    - { text: { am: "እግሮችን ከወገብ እስከ ጉልበት ብቻ" } }
+  explanation: { am: "ጃኬቱና ሌሎች ልብሶች ክንዶችንና እግሮችን ሙሉ በሙሉ መሸፈን አለባቸው። (📖 9.1.1)" }
+
+- code: q-9.1.1-024
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F23"
+  text: { am: "ስለ ሞተረኛ ልብስ ትክክል የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "በቀላሉ ለመንቀሳቀስ የሚያስችልና በንፋስ የሚውለበለብ ትርፍ ክፍል የሌለው" }, correct: true }
+    - { text: { am: "ሰፊና ልቅ ሆኖ በንፋስ እየተውለበለበ በሞቃት ቀን ሰውነትን የሚያቀዘቅዝ" } }
+    - { text: { am: "ለንፋስ እንዳይመች በጣም ጠባብ ሆኖ የሰውነትን እንቅስቃሴ የሚገድብ" } }
+    - { text: { am: "ቀላልና ቀዝቃዛ እንዲሆን ክንዶችንና እግሮችን ክፍት የሚተው" } }
+  explanation: { am: "ልብሶቹ ሰውነት በቀላሉ እንዲንቀሳቀስ የሚያስችሉ መሆን አለባቸው፤ በንፋስ የሚውለበለብ ትርፍ ክፍልም ሊኖራቸው አይገባም። (📖 9.1.1)" }
+
+- code: q-9.1.1-025
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.1.1-F23"
+  text: { am: "ለሞተረኛ በንፋስ የሚውለበለብ ሰፊና ልቅ ልብስ ተመራጭ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የሞተረኛ ልብስ በቀላሉ መንቀሳቀስ የሚያስችል ቢሆንም በንፋስ የሚውለበለብ ትርፍ ክፍል ሊኖረው አይገባም። (📖 9.1.1)" }
+
+- code: q-9.1.1-026
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F24"
+  text: { am: "ከአደጋ የተሻለ ጥበቃ የሚሰጡት ከምን የተሰሩ ልብሶች ናቸው?" }
+  options:
+    - { text: { am: "ከቆዳና ከሰው ሰራሽ (ሲንተቲክ) ጨርቅ" }, correct: true }
+    - { text: { am: "ከቀጭንና ቀላል የጥጥ ወይም የበፍታ ጨርቅ" } }
+    - { text: { am: "ከለስላሳና አንጸባራቂ ቀጭን የሐር ጨርቅ" } }
+    - { text: { am: "ከወፍራም የሱፍ ሹራብ" } }
+  explanation: { am: "ከቆዳና ከሰው ሰራሽ (ሲንተቲክ) ጨርቅ የተሰሩ ልብሶች ከአደጋ የተሻለ ጥበቃ ይሰጣሉ። (📖 9.1.1)" }
+
+- code: q-9.1.1-027
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F25"
+  text: { am: "በሞቃት ወቅትም ቢሆን ጃኬት ለብሶ ማሽከርከር የሚመከረው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ንፋስ የሰውነትን ፈሳሽ ሊያሟጥጥ ስለሚችል" }, correct: true }
+    - { text: { am: "ጃኬቱ ከሞተሩ የሚወጣውን ሙቀት ስለሚቀንስ" } }
+    - { text: { am: "ጃኬት የሌለው ሞተረኛ በህግ ስለሚቀጣ" } }
+    - { text: { am: "ጃኬት ሰውነት እንዳይንቀሳቀስ ስለሚያደርግ" } }
+  explanation: { am: "ንፋስ የሰውነትን ፈሳሽ ሊያሟጥጥ ስለሚችል በሞቃት ወቅትም ጃኬት መልበስ ይመከራል። (📖 9.1.1)" }
+
+- code: q-9.1.1-028
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F25"
+  text: { am: "በሞቃት ወቅት የሚለበስ የሞተረኛ ጃኬት ምን ዓይነት መሆን አለበት?" }
+  options:
+    - { text: { am: "ብዙ ሙቀት ሳይፈጥር እንዲያገለግል ተደርጎ የተሰራ" }, correct: true }
+    - { text: { am: "ለንፋስ እንዲመች ክንዶችን ክፍት የሚተው አጭር እጅጌ ያለው" } }
+    - { text: { am: "አየር እንዲገባ በንፋስ የሚውለበለብ ሰፊና ልቅ" } }
+    - { text: { am: "ከወፍራም ጨርቅ የተሰራና ብዙ ሙቀት የሚፈጥር የክረምት" } }
+  explanation: { am: "በሞቃት ወቅትም ጃኬት መልበስ ይመከራል፤ ሆኖም ጃኬቱ ብዙ ሙቀት ሳይፈጥር እንዲያገለግል ተደርጎ የተሰራ መሆን አለበት። (📖 9.1.1)" }
+
+- code: q-9.1.1-029
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F26 fact:9.1.1-F27 fact:9.1.1-F28 fact:9.1.1-F29"
+  text: { am: "ለሞተረኛ ጫማ ከሚያስፈልጉ ባህሪያት መካከል የማይገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "ረጅም ተረከዝ ያለው" }, correct: true }
+    - { text: { am: "ቁርጭምጭሚትን የሚሸፍን" } }
+    - { text: { am: "ጠንካራና የማያንሸራትት ሶል ያለው" } }
+    - { text: { am: "ክብደት መሸከም የሚችል" } }
+  explanation: { am: "የሞተረኛ ጫማ ከፍ ያለና ቁርጭምጭሚትን የሚሸፍን፣ ክብደት መሸከም የሚችል፣ ጠንካራና የማያንሸራትት ሶል ያለው እና አጭር ተረከዝ ያለው መሆን አለበት። (📖 9.1.1)" }
+
+- code: q-9.1.1-030
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F29"
+  text: { am: "የሞተረኛ ጫማ ተረከዝ አጭር መሆን ያለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "በወጣ ገባ መንገድ ላይ መሬት እንዳይነካ" }, correct: true }
+    - { text: { am: "ቁርጭምጭሚትንና የእግር ጣቶችን ለመሸፈን" } }
+    - { text: { am: "የጫማውን ክብደትና ጥንካሬ ለመጨመር" } }
+    - { text: { am: "በአደጋ ጊዜ ጫማው በቀላሉ እንዲወልቅ" } }
+  explanation: { am: "አጭር ተረከዝ በወጣ ገባ መንገድ ላይ መሬት እንዳይነካ ያደርጋል። (📖 9.1.1)" }
+
+- code: q-9.1.1-031
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F26 fact:9.1.1-F28"
+  text: { am: "ለሞተር ሳይክል ማሽከርከር ተስማሚ የሆነው ጫማ የትኛው ነው?" }
+  options:
+    - { text: { am: "ከፍ ያለ፣ ቁርጭምጭሚትን የሚሸፍንና የማያንሸራትት ሶል ያለው" }, correct: true }
+    - { text: { am: "ዝቅ ያለ፣ ቁርጭምጭሚትን ክፍት የሚተውና በቀላሉ የሚወልቅ ቀላል" } }
+    - { text: { am: "ረጅም ተረከዝ ያለው፣ ቀላልና ለስላሳ ሶል ያለው" } }
+    - { text: { am: "ቀላልና አየር የሚያስገባ ክፍት ነጠላ ጫማ (ሳንዳል)" } }
+  explanation: { am: "የሞተረኛ ጫማ ከፍ ያለና ቁርጭምጭሚትን የሚሸፍን፣ ጠንካራና የማያንሸራትት ሶል ያለው መሆን አለበት። (📖 9.1.1)" }
+
+- code: q-9.1.1-032
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F30"
+  text: { am: "የእጅ ጓንት ለሞተረኛ የሚሰጣቸው ሁለት ዋና ጥቅሞች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "መሪውን አጥብቆ ለመያዝና በግጭት ጊዜ እጅን ለመጠበቅ" }, correct: true }
+    - { text: { am: "የእጅ ላብን ለመምጠጥና እጅን ለማሳመር" } }
+    - { text: { am: "ፍሬቻውን በቀላሉ ለማብራትና ጡሩምባውን በፍጥነት ለመንፋት" } }
+    - { text: { am: "የሞተሩን ሙቀት ለማቀዝቀዝና በጉዞ ላይ ነዳጅ ለመቆጠብ" } }
+  explanation: { am: "የእጅ ጓንት መሪውን አጥብቆ ለመያዝና በግጭት ጊዜ እጅን ከጉዳት ለመጠበቅ ይረዳል። (📖 9.1.1)" }
+
+- code: q-9.1.1-033
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F31"
+  text: { am: "የሞተረኛ ጓንት ከምን መሰራት አለበት?" }
+  options:
+    - { text: { am: "ከቆዳ ወይም ለረጅም ጊዜ ከሚያገለግል ተመሳሳይ ቁሳቁስ" }, correct: true }
+    - { text: { am: "ከቀጭንና አየር ከሚያስገባ የጥጥ ጨርቅ" } }
+    - { text: { am: "ውሃ ከማያስገባና ከሚለጠጥ ቀጭን የፕላስቲክ ላስቲክ" } }
+    - { text: { am: "ለብርድ ከሚመች ወፍራም የሱፍ ሹራብ" } }
+  explanation: { am: "ጓንቱ ከቆዳ ወይም ለረጅም ጊዜ ከሚያገለግል ተመሳሳይ ቁሳቁስ መሰራት አለበት። (📖 9.1.1)" }
+
+- code: q-9.1.1-034
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F32 fact:9.1.1-F33"
+  text: { am: "በቀዝቃዛ የአየር ሁኔታ ጓንት አለማድረግ ለምን አደገኛ ነው?" }
+  options:
+    - { text: { am: "እጅ በቅዝቃዜ ከደነዘዘ ሞተር ሳይክሉን መቆጣጠር ስለማይቻል" }, correct: true }
+    - { text: { am: "ቅዝቃዜ የሞተሩን ዙርና የነዳጅ ፍጆታ ስለሚጨምር" } }
+    - { text: { am: "ቅዝቃዜ የፊትና የኋላ ጎማዎችን ስለሚያስተነፍስ" } }
+    - { text: { am: "ቅዝቃዜ የፍጥነት መለኪያውን መስታወት ስለሚያበላሽ" } }
+  explanation: { am: "ጓንት በቀዝቃዛ ወቅት እጅን ያሞቃል። እጅ በቅዝቃዜ ከደነዘዘ ሞተር ሳይክሉን መቆጣጠር አይቻልም። (📖 9.1.1)" }
+
+- code: q-9.1.1-035
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.1.1-F33"
+  text: { am: "እጅ በቅዝቃዜ ቢደነዝዝም ሞተረኛው ሞተር ሳይክሉን በሙሉ ቁጥጥር ማሽከርከር ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እጅ በቅዝቃዜ ከደነዘዘ ሞተር ሳይክሉን መቆጣጠር አይቻልም። (📖 9.1.1)" }
+
+- code: q-9.1.1-036
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.1.1-F32"
+  text: { am: "በቀዝቃዛ ወይም በእርጥብ የአየር ሁኔታ ጓንት እጅን ከማሞቁም በላይ ከጉዳት ይከላከላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በቀዝቃዛ ወይም በእርጥብ የአየር ሁኔታ ጓንቶች እጅን ያሞቃሉ፤ ከጉዳትም ይከላከላሉ። (📖 9.1.1)" }
+
+- code: q-9.1.1-037
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F22 fact:9.1.1-F25"
+  text: { am: "በሞቃት ቀን አንድ ሞተረኛ ጃኬቱን አውልቆ በአጭር እጅጌ ሸሚዝ ለማሽከርከር አሰበ። በመጽሐፉ መሰረት ተገቢው ምክር የትኛው ነው?" }
+  options:
+    - { text: { am: "ብዙ ሙቀት የማይፈጥር ጃኬት ለብሶ ክንዶቹን ሸፍኖ ማሽከርከር" }, correct: true }
+    - { text: { am: "ሞቃት ቀን ስለሆነ ጃኬቱን አውልቆ በአጭር እጅጌ ሸሚዝ ማሽከርከር" } }
+    - { text: { am: "ክንዶቹ ክፍት ቢሆኑም ወፍራም የቆዳ ጓንት ብቻ አድርጎ ማሽከርከር" } }
+    - { text: { am: "ወፍራምና ብዙ ሙቀት የሚፈጥር የክረምት ጃኬት ለብሶ ማሽከርከር" } }
+  explanation: { am: "ልብሶች ክንዶችንና እግሮችን ሙሉ በሙሉ መሸፈን አለባቸው። ንፋስ የሰውነትን ፈሳሽ ሊያሟጥጥ ስለሚችል በሞቃት ወቅትም ጃኬት ይመከራል፤ ጃኬቱ ግን ብዙ ሙቀት የማይፈጥር መሆን አለበት። (📖 9.1.1)" }
+
+- code: q-9.1.1-038
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F34"
+  text: { am: "በብርድ ወቅት የሚያሽከረክር ሞተረኛ እጁ እንዳይደነዝዝ ከሚወስዳቸው ጥሩ መፍትሄዎች መካከል የማይገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጓንት ሳያደርግ ረጅም ርቀት ማሽከርከር" }, correct: true }
+    - { text: { am: "ከቆዳ የተሰራ ጓንትን በአግባቡ መጠቀም" } }
+    - { text: { am: "ለብርድ እንዲመች አለባበሱን ማስተካከል" } }
+    - { text: { am: "በቅዝቃዜ ወቅት ለረጅም ጊዜ አለማሽከርከር" } }
+  explanation: { am: "በቅዝቃዜ ወቅት ጓንትን በአግባቡ መጠቀም፣ አለባበስን ማስተካከልና ለረጅም ጊዜ አለማሽከርከር ጥሩ መፍትሄዎች ናቸው። (📖 9.1.1)" }
+
+- code: q-9.1.1-039
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1.1-F34"
+  text: { am: "ሞተረኛ በቀዝቃዛ ማለዳ ረጅም ጉዞ ሊጀምር ነው። በመጽሐፉ መሰረት ተገቢው ዝግጅት የትኛው ነው?" }
+  options:
+    - { text: { am: "ጓንት አድርጎ፣ አለባበሱን አስተካክሎ፣ በመሃል እያረፈ ማሽከርከር" }, correct: true }
+    - { text: { am: "ጓንት ሳያደርግ እጆቹን በየተራ በኪሱ እያሞቀ በአንድ እጅ ማሽከርከር" } }
+    - { text: { am: "ቀጭን ልብስ ለብሶ ቶሎ ለመድረስ ሳያርፍ ፍጥነቱን መጨመር" } }
+    - { text: { am: "ጃኬቱንና ጓንቱን አውልቆ ሰውነቱ ቅዝቃዜን ቀስ በቀስ እንዲለምድ ማድረግ" } }
+  explanation: { am: "እጅ በቅዝቃዜ ከደነዘዘ ሞተር ሳይክሉን መቆጣጠር አይቻልም። ስለዚህ ጓንትን በአግባቡ መጠቀም፣ አለባበስን ማስተካከልና በብርድ ለረጅም ጊዜ አለማሽከርከር ይመከራል። (📖 9.1.1)" }

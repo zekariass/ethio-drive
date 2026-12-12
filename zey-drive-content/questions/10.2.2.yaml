@@ -1,0 +1,225 @@
+# Questions whose primary book section is 10.2.2 (seating position and preparing for the journey).
+# Written in our own words against facts/10.2.2.md. Upserted by code.
+# F06 (seat "lowered") and F08 (seat air cushion) are [CONFIRM]: no questions on them.
+
+- code: q-10.2.2-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F01"
+  text: { am: "አሽከርካሪዎች ትክክለኛውን የአቀማመጥ ስርዓት ሲከተሉ ከሚያገኙት ጥቅም ውስጥ የትኛው ይገኝበታል?" }
+  options:
+    - { text: { am: "የእይታ አድማሳቸው ይሰፋል" }, correct: true }
+    - { text: { am: "የነዳጅ ፍጆታቸው ይጨምራል" } }
+    - { text: { am: "የፍሬን ፔዳሉን መርገጥ አያስፈልጋቸውም" } }
+    - { text: { am: "መስታወቶችን መመልከት አያስፈልጋቸውም" } }
+  explanation: { am: "ትክክለኛ አቀማመጥ ማሽከርከርን ምቹ ያደርጋል፣ ተሽከርካሪውን በአግባቡ ለመቆጣጠር ያስችላል፣ የእይታ አድማስንም ያሰፋል። (📖 10.2.2)" }
+
+- code: q-10.2.2-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F01"
+  text: { am: "ትክክለኛውን የአቀማመጥ ስርዓት መከተል የሚያስገኛቸውን ጥቅሞች በትክክል የሚገልጸው የትኛው ነው?" }
+  options:
+    - { text: { am: "ምቾት፣ የተሻለ ቁጥጥርና ሰፊ የእይታ አድማስ" }, correct: true }
+    - { text: { am: "ከፍተኛ ፍጥነት፣ አነስተኛ የፍሬን ፍጆታና የሞተር ጸጥታ" } }
+    - { text: { am: "የነዳጅ ቁጠባ፣ የጎማና የሞተር ዕድሜ መጨመርና ፈጣን ጉዞ" } }
+    - { text: { am: "የደህንነት ቀበቶ ማሰር አለማስፈለግ፣ ምቾትና ፍጥነት" } }
+  explanation: { am: "በትክክል የተቀመጠ አሽከርካሪ ይመቸዋል፣ ተሽከርካሪውን በአግባቡ ይቆጣጠራል፣ የእይታ አድማሱም ይሰፋል። (📖 10.2.2)" }
+
+- code: q-10.2.2-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F02"
+  text: { am: "አሽከርካሪው ወንበሩን ማስተካከል ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ጉዞ ከመጀመሩ በፊት" }, correct: true }
+    - { text: { am: "በጉዞ ላይ ሆኖ መንገዱ ቀጥ ሲል" } }
+    - { text: { am: "የመጀመሪያው መታጠፊያ ላይ ሲደርስ" } }
+    - { text: { am: "ሲደክመው ብቻ" } }
+  explanation: { am: "ጉዞ ከመጀመሩ በፊት አሽከርካሪዎች ወንበሩን እንዴት ማስተካከል እንደሚቻል ታይቷቸው ያስተካክላሉ። (📖 10.2.2)" }
+
+- code: q-10.2.2-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F03"
+  text: { am: "ወንበሩን ወደ ፊት ወይም ወደ ኋላ የሚያንሸራትቱት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ሶስቱን ፔዳሎች በሚገባ መርገጥና መልቀቅ እንዲቻል" }, correct: true }
+    - { text: { am: "ከኋላ ለተቀመጡ ተሳፋሪዎች ሰፊ የእግር ቦታ ለመተው" } }
+    - { text: { am: "ጀርባ በመደገፊያው ላይ ቀጥ ብሎ ሙሉ በሙሉ እንዲደገፍ ለማድረግ" } }
+    - { text: { am: "የግራና የቀኝ የኋላ ማሳያ መስታወቶችን አቅጣጫ ለማስተካከል" } }
+  explanation: { am: "ወንበሩ ወደ ፊት ወይም ወደ ኋላ የሚንሸራተተው ሶስቱንም ፔዳሎች በሚገባ መርገጥና መልቀቅ የሚቻልበት ቦታ ላይ እንዲሆን ነው። (📖 10.2.2)" }
+
+- code: q-10.2.2-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F04"
+  text: { am: "የወንበሩ የኋላ መደገፊያ እንዴት መስተካከል አለበት?" }
+  options:
+    - { text: { am: "ጀርባ ሙሉ በሙሉ ቀጥ ብሎ እንዲደገፍበት" }, correct: true }
+    - { text: { am: "አሽከርካሪው ወደ ኋላ ተንጋሎ እንዲቀመጥ" } }
+    - { text: { am: "ጀርባ ከመደገፊያው ተለይቶ ወደ መሪው እንዲጠጋ" } }
+    - { text: { am: "የኋላ መስታወቱን እንዳይከልል ተኝቶ" } }
+  explanation: { am: "የኋላ መደገፊያው የሚስተካከለው ጀርባ ሙሉ በሙሉ ቀጥ ብሎ እንዲደገፍበት ነው። (📖 10.2.2)" }
+
+- code: q-10.2.2-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F05"
+  text: { am: "የወንበሩ ከፍታ የሚስተካከለው ከምን ጋር እንዲስማማ ነው?" }
+  options:
+    - { text: { am: "ከአሽከርካሪው የእግር ርዝመት ጋር" }, correct: true }
+    - { text: { am: "ከአሽከርካሪው የሰውነት ክብደት ጋር" } }
+    - { text: { am: "ከተሽከርካሪው የጭነት መጠን ጋር" } }
+    - { text: { am: "ከመንገዱ ዓይነት ጋር" } }
+  explanation: { am: "የወንበሩ ከፍታ ከአሽከርካሪው የእግር ርዝመት ጋር እንዲስማማ ይስተካከላል፤ ከሰውነት ክብደት ጋር የሚስተካከለው የወንበሩ ሞላ ነው። (📖 10.2.2)" }
+
+- code: q-10.2.2-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F07"
+  text: { am: "የወንበሩ ሞላ የሚስተካከለው ከምን ጋር እንዲስማማ ነው?" }
+  options:
+    - { text: { am: "ከአሽከርካሪው የሰውነት ክብደት ጋር" }, correct: true }
+    - { text: { am: "ከአሽከርካሪው የእግር ርዝመት ጋር" } }
+    - { text: { am: "ከመሪው ከፍታ ጋር" } }
+    - { text: { am: "ከኋላ ማሳያ መስታወቶቹ አቅጣጫ ጋር" } }
+  explanation: { am: "የወንበሩ ሞላ ከአሽከርካሪው የሰውነት ክብደት ጋር ይስተካከላል። (📖 10.2.2)" }
+
+- code: q-10.2.2-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F10"
+  text: { am: "ወንበርና መስታወቶችን አስተካክሎ ለጉዞ ሲዘጋጁ በመጨረሻ የሚረጋገጠው የትኛው ነው?" }
+  options:
+    - { text: { am: "የደህንነት ቀበቶ በትክክል መታሰሩ" }, correct: true }
+    - { text: { am: "የወንበሩ የኋላ መደገፊያ መስተካከሉ" } }
+    - { text: { am: "ወንበሩ ወደ ፊት መንሸራተቱ" } }
+    - { text: { am: "የወንበሩ ከፍታ መስተካከሉ" } }
+  explanation: { am: "ወንበሩና መስታወቶቹ ከተስተካከሉ በኋላ በመጨረሻ የደህንነት ቀበቶ በትክክል መታሰሩ ይረጋገጣል። (📖 10.2.2)" }
+
+- code: q-10.2.2-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F09"
+  text: { am: "ጉዞ ከመጀመሩ በፊት የግራና የቀኝ የኋላ ማሳያ መስታወቶችን በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "በትክክለኛ አቅጣጫ መስተካከላቸው" }, correct: true }
+    - { text: { am: "ወደ ውስጥ ሙሉ በሙሉ ታጥፈው መቀመጣቸው" } }
+    - { text: { am: "ወደ ሰማይ ማየታቸው" } }
+    - { text: { am: "ከቦታቸው ተፈተው መቀመጣቸው" } }
+  explanation: { am: "የግራና የቀኝ የኋላ ማሳያ መስታወቶች በትክክለኛ አቅጣጫ መስተካከላቸው ከጉዞ በፊት ይረጋገጣል። (📖 10.2.2)" }
+
+- code: q-10.2.2-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F11"
+  text: { am: "ለጉዞ ሲዘጋጁ የማርሽ እጀታውን በማንቀሳቀስ ምን ይለማመዳሉ?" }
+  options:
+    - { text: { am: "ማርሾችን በቅደም ተከተላቸው ማስገባትና ማውጣት" }, correct: true }
+    - { text: { am: "ማርሽን ሳይጠቀሙ በዜሮ ማሽከርከር" } }
+    - { text: { am: "ከ1ኛ በቀጥታ ወደ መጨረሻው ከፍተኛ ማርሽ መዝለል" } }
+    - { text: { am: "ፍሪሲዮን ሳይረግጡ ማርሽ በኃይል ማስገባትና ማውጣት" } }
+  explanation: { am: "የማርሽ እጀታውን በማንቀሳቀስ ማርሾችን በቅደም ተከተላቸው ማስገባትና ማውጣት ይለማመዳሉ። (📖 10.2.2)" }
+
+- code: q-10.2.2-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F13"
+  text: { am: "ለጉዞ ሲዘጋጁ በመርገጥና በመልቀቅ የሚለማመዷቸው ፔዳሎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የፍሪሲዮን፣ የፍሬንና የነዳጅ ፔዳሎች" }, correct: true }
+    - { text: { am: "የፍሬን ፔዳል ብቻ" } }
+    - { text: { am: "የነዳጅ ፔዳል ብቻ" } }
+    - { text: { am: "የፍሪሲዮን ፔዳልና የእጅ ፍሬን ማንሻ ብቻ" } }
+  explanation: { am: "አሽከርካሪዎች የፍሪሲዮን፣ የፍሬንና የነዳጅ ፔዳሎችን በመርገጥና በመልቀቅ እንዲለማመዱ ይደረጋል። (📖 10.2.2)" }
+
+- code: q-10.2.2-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F12"
+  text: { am: "ተሽከርካሪን ለጉዞ ሲያዘጋጁ ከሚለማመዷቸው ተግባራት ውስጥ የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬን፣ የፍሬቻና የመስታወት ማስተካከያ አጠቃቀም" }, correct: true }
+    - { text: { am: "የሞተር ዘይት መቀየርና የተበላሸ ጎማ መቀየር" } }
+    - { text: { am: "የባትሪ ውሃ መሙላትና የራዲያተሩን ውስጥ ማጽዳት" } }
+    - { text: { am: "የአየር ማጣሪያ መቀየርና ተሸካሚ ክፍሎችን ግሪስ ማድረግ" } }
+  explanation: { am: "ለጉዞ ሲዘጋጁ የእጅ ፍሬን አጠቃቀም፣ የኋላ ማሳያ መስታወቶች ማስተካከያና የፍሬቻ አጠቃቀም ይለማመዳሉ። (📖 10.2.2)" }
+
+- code: q-10.2.2-013
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.2-F05 fact:10.2.2-F07"
+  text: { am: "የወንበሩ ከፍታ ከሰውነት ክብደት ጋር፣ የወንበሩ ሞላ ደግሞ ከእግር ርዝመት ጋር እንዲስማማ ይስተካከላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከፍታው ከእግር ርዝመት ጋር፣ ሞላው ደግሞ ከሰውነት ክብደት ጋር ይስተካከላል። (📖 10.2.2)" }
+
+- code: q-10.2.2-014
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.2-F03 fact:10.2.2-F04"
+  text: { am: "አንድ አሽከርካሪ ከተቀመጠ በኋላ የፍሬን ፔዳሉን እስከ መጨረሻው መርገጥ አልቻለም፤ ጀርባውም ከመደገፊያው ተለይቷል። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ወንበሩን ወደ ፊት አንሸራቶ መደገፊያውን ቀጥ አድርጎ ማስተካከል" }, correct: true }
+    - { text: { am: "ወንበሩን ይበልጥ ወደ ኋላ አንሸራቶ መደገፊያውንም ወደ ኋላ በደንብ ማጋደል" } }
+    - { text: { am: "ወንበሩን እንዳለ ትቶ በጉዞ ላይ ሲያስፈልግ ብቻ ማስተካከል" } }
+    - { text: { am: "ፔዳሉን በእግር ጣቱ ብቻ እየነካ ጀርባውን ሳያስተካክል መንዳቱን መቀጠል" } }
+  explanation: { am: "ወንበሩ ፔዳሎቹ በሚገባ የሚረገጡበትና የሚለቀቁበት ቦታ ላይ መሆን አለበት፤ መደገፊያውም ጀርባ ቀጥ ብሎ እንዲደገፍበት ይስተካከላል። (📖 10.2.2)" }

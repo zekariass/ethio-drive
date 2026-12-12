@@ -1,0 +1,396 @@
+# Questions whose primary book section is 3.5.10 (checking power-train and suspension parts).
+# Written in our own words against the checklist facts/3.5.10.md. Upserted by code.
+
+- code: q-3.5.10-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F01"
+  text: { am: "የኃይል አስተላላፊ ክፍሎች ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "የሞተሩን ኃይል ወደ ጎማዎች ማድረስ" }, correct: true }
+    - { text: { am: "በመንገዱ ላይ የሚፈጠረውን ንቅናቄ ማለስለስ" } }
+    - { text: { am: "ለኤሌክትሪክ ክፍሎች የኤሌክትሪክ ኃይል መስጠት" } }
+    - { text: { am: "ሞተሩን በራዲያተሩ ውሃ አማካኝነት ማቀዝቀዝ" } }
+  explanation: { am: "የኃይል አስተላላፊ ክፍሎች የሞተሩን ኃይል ወደ ጎማዎች ያደርሳሉ፤ ንቅናቄን የሚያለሰልሱት ተሸካሚ ክፍሎች ናቸው። (📖 3.5.10)" }
+
+- code: q-3.5.10-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F02"
+  text: { am: "ከሚከተሉት ውስጥ የኃይል አስተላላፊ ክፍል የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ዲፈረንሻል" }, correct: true }
+    - { text: { am: "ባሌስትራ" } }
+    - { text: { am: "ሾክ አብዞርበር" } }
+    - { text: { am: "ጥቅል ሞላ" } }
+  explanation: { am: "ዲፈረንሻል የኃይል አስተላላፊ ክፍል ነው፤ ባሌስትራ፣ ሾክ አብዞርበር እና ጥቅል ሞላ ተሸካሚ ክፍሎች ናቸው። (📖 3.5.10)" }
+
+- code: q-3.5.10-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F02"
+  text: { am: "ከሚከተሉት ውስጥ የኃይል አስተላላፊ ክፍል ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሾክ አብዞርበር" }, correct: true }
+    - { text: { am: "ፍሪሲዮን" } }
+    - { text: { am: "ጊርቦክስ (ካምቢዮ)" } }
+    - { text: { am: "ፕሮፔለር ሻፍት (ትራንስሚስዮን)" } }
+  explanation: { am: "የኃይል አስተላላፊ ክፍሎች ፍሪሲዮን፣ ጊርቦክስ፣ ትራንስፈር ኬዝ፣ ፕሮፔለር ሻፍት፣ ዲፈረንሻል እና አክሰል ናቸው፤ ሾክ አብዞርበር ተሸካሚ ክፍል ነው። (📖 3.5.10)" }
+
+- code: q-3.5.10-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F02"
+  text: { am: "ሪዱታ በመባል የሚታወቀው የኃይል አስተላላፊ ክፍል የትኛው ነው?" }
+  options:
+    - { text: { am: "ትራንስፈር ኬዝ" }, correct: true }
+    - { text: { am: "ጊርቦክስ (ካምቢዮ)" } }
+    - { text: { am: "ዲፈረንሻል" } }
+    - { text: { am: "አክሰል (ሺሚያስ)" } }
+  explanation: { am: "ትራንስፈር ኬዝ ሪዱታ በመባልም ይታወቃል፤ ጊርቦክስ ካምቢዮ፣ አክሰል ደግሞ ሺሚያስ ይባላሉ። (📖 3.5.10)" }
+
+- code: q-3.5.10-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F02"
+  text: { am: "ሺሚያስ የሚለው ስም የሚያመለክተው የትኛውን የኃይል አስተላላፊ ክፍል ነው?" }
+  options:
+    - { text: { am: "አክሰል" }, correct: true }
+    - { text: { am: "ፕሮፔለር ሻፍት" } }
+    - { text: { am: "ፍሪሲዮን" } }
+    - { text: { am: "ትራንስፈር ኬዝ" } }
+  explanation: { am: "አክሰል ሺሚያስ በመባልም ይታወቃል፤ ፕሮፔለር ሻፍት ደግሞ ትራንስሚስዮን ይባላል። (📖 3.5.10)" }
+
+- code: q-3.5.10-006
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.10-F03"
+  text: { am: "የኃይል አስተላላፊ ክፍሎች አወቃቀርና አቀማመጥ እንደ ተሽከርካሪው ዓይነት ሊለያይ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የኃይል አስተላላፊ ክፍሎች አወቃቀራቸውና አቀማመጣቸው እንደ ተሽከርካሪው ዓይነት ይለያያል። (📖 3.5.10)" }
+
+- code: q-3.5.10-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F05"
+  text: { am: "በኃይል አስተላላፊ ክፍሎች ፍተሻ ወቅት ማርሽን በተመለከተ ምን ይረጋገጣል?" }
+  options:
+    - { text: { am: "ማርሽ በቀላሉ የሚገባና የሚወጣ መሆኑ" }, correct: true }
+    - { text: { am: "ማርሽ ሲገባ ከፍተኛ ድምጽ ማሰማቱና መንቀጥቀጡ" } }
+    - { text: { am: "ማርሽ በሙሉ ኃይል ተገፍቶ ብቻ መግባቱ" } }
+    - { text: { am: "ማርሽ ከገባ በኋላ ጨርሶ አለመውጣቱና መቆለፉ" } }
+  explanation: { am: "ማርሽ በቀላሉ የሚገባና የሚወጣ መሆኑ ከኃይል አስተላላፊ ፍተሻዎች አንዱ ነው። (📖 3.5.10)" }
+
+- code: q-3.5.10-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F04 fact:3.5.10-F06"
+  text: { am: "ፍሪሲዮንን በተመለከተ በኃይል አስተላላፊ ፍተሻ ውስጥ የሚካተተው የትኛው ነው?" }
+  options:
+    - { text: { am: "የፔዳሉ እንቅስቃሴ እና በቂ የፍሪሲዮን ዘይት መኖሩ" }, correct: true }
+    - { text: { am: "የፔዳሉ ቀለም፣ የጎማ ሽፋኑ ዓይነትና የተሰራበት ፋብሪካ" } }
+    - { text: { am: "የፍሪሲዮን ፔዳሉ ከፍሬን ፔዳሉ ጋር በብሎን ተያይዞ መታሰሩ" } }
+    - { text: { am: "የፍሪሲዮን ዘይት ከሞተር ዘይት ጋር በእኩል መጠን መቀላቀሉ" } }
+  explanation: { am: "የፍሪሲዮን ፔዳል እንቅስቃሴ እና በቂ የፍሪሲዮን ዘይት መኖሩ ይፈተሻሉ። (📖 3.5.10)" }
+
+- code: q-3.5.10-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F07"
+  text: { am: "በቂ ዘይት መኖሩ መረጋገጥ ያለባቸው የኃይል አስተላላፊ ክፍሎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ካምቢዮ፣ ሪዱታ እና ዲፈረንሻል" }, correct: true }
+    - { text: { am: "ባሌስትራ፣ ጥቅል ሞላ እና ጎማ" } }
+    - { text: { am: "ራዲያተር፣ ባትሪ እና ፊውዝ ቦርድ" } }
+    - { text: { am: "የአየር ማጣሪያ፣ የነዳጅ ጋን እና መብራት" } }
+  explanation: { am: "በካምቢዮ፣ በሪዱታ እና በዲፈረንሻል ውስጥ በቂ ዘይት መኖሩ መረጋገጥ አለበት። (📖 3.5.10)" }
+
+- code: q-3.5.10-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F08"
+  text: { am: "የኃይል አስተላላፊውን በሚሸከመው አካል ላይ ምን አለመኖሩ መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ንቅናቄ (መላላት)" }, correct: true }
+    - { text: { am: "የቀለም ቅብ" } }
+    - { text: { am: "የመለያ ቁጥር ሰሌዳ" } }
+    - { text: { am: "የአምራቹ ፋብሪካ ምልክት" } }
+  explanation: { am: "የኃይል አስተላላፊውን በሚሸከመው አካል ላይ ንቅናቄ (መላላት) አለመኖሩ መፈተሽ አለበት። (📖 3.5.10)" }
+
+- code: q-3.5.10-011
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F09"
+  text: { am: "በማሽከርከር ወቅት የኃይል አስተላላፊ ክፍሎችን በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ያልተለመደ ድምጽ እና ንቅናቄ አለመኖሩ" }, correct: true }
+    - { text: { am: "ማርሽ ሲቀየር ፍሪሲዮን ጨርሶ አለመረገጡ" } }
+    - { text: { am: "ሞተሩ ሁልጊዜ በከፍተኛ ዙር ብቻ መስራቱ" } }
+    - { text: { am: "የፍጥነት መለኪያው በጉዞ ላይ ዜሮ ማሳየቱ" } }
+  explanation: { am: "በማሽከርከር ወቅት ከኃይል አስተላላፊ ክፍሎች ያልተለመደ ድምጽ እና ንቅናቄ አለመኖሩ መረጋገጥ አለበት። (📖 3.5.10)" }
+
+- code: q-3.5.10-012
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F10"
+  text: { am: "በቂ ግሪስ ሊኖረው የሚገባው የኃይል አስተላላፊ ክፍል የትኛው ነው?" }
+  options:
+    - { text: { am: "ፕሮፔለር ሻፍት" }, correct: true }
+    - { text: { am: "ፍሪሲዮን" } }
+    - { text: { am: "ጊርቦክስ (ካምቢዮ)" } }
+    - { text: { am: "ዲፈረንሻል" } }
+  explanation: { am: "ፕሮፔለር ሻፍቱ በቂ ግሪስ ሊኖረው ይገባል፤ ካምቢዮ እና ዲፈረንሻል ግን በቂ ዘይት ሊኖራቸው ይገባል። (📖 3.5.10)" }
+
+- code: q-3.5.10-013
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.10-F11"
+  text: { am: "የኃይል አስተላላፊ ክፍሎች ሲፈተሹ የሚያፈስ ዘይት አለመኖሩ መረጋገጥ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የሚያፈስ ዘይት አለመኖሩ ከኃይል አስተላላፊ ክፍሎች ፍተሻዎች አንዱ ነው። (📖 3.5.10)" }
+
+- code: q-3.5.10-014
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F12"
+  text: { am: "በኃይል አስተላላፊ ክፍሎች ፍተሻ ውስጥ ጎማዎችን በተመለከተ ምን ይታያል?" }
+  options:
+    - { text: { am: "የጥርሳቸው ሁኔታ እና ብሎኖቻቸው መጥበቃቸው" }, correct: true }
+    - { text: { am: "የጎማዎቹ ቀለም እና የአምራቹ ድርጅት ስምና አርማ" } }
+    - { text: { am: "የጎማዎቹ የተገዙበት ዋጋና የተገዙበት ሱቅ ብቻ" } }
+    - { text: { am: "የመለዋወጫ ጎማው ቀለምና የተሰራበት አገር ብቻ" } }
+  explanation: { am: "የጎማዎቹ ጥርስ ሁኔታ እና ብሎኖቻቸው መጥበቃቸው ይታያል። (📖 3.5.10)" }
+
+- code: q-3.5.10-015
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F13"
+  text: { am: "የጎማ ንፋስን በተመለከተ በፍተሻ ወቅት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ንፋሱ ተለክቶ አለመጉደሉ ይረጋገጣል" }, correct: true }
+    - { text: { am: "ጎማው በዓይን ብቻ ታይቶ ንፋሱ ይገመታል" } }
+    - { text: { am: "ንፋሱ ሙሉ በሙሉ ተለቆ እንደገና ይሞላል" } }
+    - { text: { am: "ንፋሱ የሚታየው ጎማው ሲፈነዳ ብቻ ነው" } }
+  explanation: { am: "የጎማዎቹ ንፋስ ተለክቶ አለመጉደሉ መፈተሽ አለበት። (📖 3.5.10)" }
+
+- code: q-3.5.10-016
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F14"
+  text: { am: "ተሸካሚ ክፍሎች ምን ተግባር አላቸው?" }
+  options:
+    - { text: { am: "ወጣ ገባ መንገድ ላይ የሚፈጠረውን ንቅናቄ ማለስለስ" }, correct: true }
+    - { text: { am: "የሞተሩን ኃይል በካምቢዮና በዲፈረንሻል በኩል ወደ ጎማዎች ማድረስ" } }
+    - { text: { am: "ማርሽ በቀላሉ እንዲገባና እንዲወጣ በማድረግ ፍጥነት መቀየር" } }
+    - { text: { am: "ተሽከርካሪውን በፍሬን አማካኝነት በፍጥነትና በደህንነት ማቆም" } }
+  explanation: { am: "ተሸካሚ ክፍሎች ወጣ ገባ መንገድ ላይ የሚፈጠረውን ንቅናቄ ያለሰልሳሉ። (📖 3.5.10)" }
+
+- code: q-3.5.10-017
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F14"
+  text: { am: "ተሸካሚ ክፍሎች ንቅናቄን በማለስለስ ምን ይከላከላሉ?" }
+  options:
+    - { text: { am: "በተሽከርካሪው ክፍሎችና በጭነቱ ላይ የሚደርስ ጉዳት" }, correct: true }
+    - { text: { am: "የነዳጅ ፍጆታ መጨመርንና የሞተር ጉልበት መቀነስን" } }
+    - { text: { am: "የባትሪ ኃይል መውረድንና የመብራቶች መድከምን" } }
+    - { text: { am: "የሞተር ዘይት መቆሸሽንና የዘይት ማጣሪያ መደፈንን" } }
+  explanation: { am: "ተሸካሚ ክፍሎች ንቅናቄን በማለስለስ በተሽከርካሪው ክፍሎች እና በጭነቱ ላይ ሊደርስ የሚችለውን ጉዳት ይከላከላሉ። (📖 3.5.10)" }
+
+- code: q-3.5.10-018
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F15"
+  text: { am: "ከሚከተሉት ውስጥ ተሸካሚ ክፍል የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ባሌስትራ" }, correct: true }
+    - { text: { am: "ዲፈረንሻል" } }
+    - { text: { am: "ፍሪሲዮን" } }
+    - { text: { am: "ጊርቦክስ (ካምቢዮ)" } }
+  explanation: { am: "ባሌስትራ ተሸካሚ ክፍል ነው፤ ዲፈረንሻል፣ ፍሪሲዮን እና ጊርቦክስ የኃይል አስተላላፊ ክፍሎች ናቸው። (📖 3.5.10)" }
+
+- code: q-3.5.10-019
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F15 fact:3.5.10-F16"
+  text: { am: "ባሌስትራ እና ጥቅል ሞላ (ኮይል ስፕሪንግ) ሲፈተሹ ምን ይረጋገጣል?" }
+  options:
+    - { text: { am: "አለመሰበራቸው" }, correct: true }
+    - { text: { am: "ዘይት ማፍሰሳቸው" } }
+    - { text: { am: "መላላታቸው" } }
+    - { text: { am: "በቀለም መቀባታቸው" } }
+  explanation: { am: "ባሌስትራውም ጥቅል ሞላውም አለመሰበራቸው መረጋገጥ አለበት። (📖 3.5.10)" }
+
+- code: q-3.5.10-020
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F17"
+  text: { am: "ሾክ አብዞርበር ሲፈተሽ ምን ይረጋገጣል?" }
+  options:
+    - { text: { am: "ዘይት አለማፍሰሱ" }, correct: true }
+    - { text: { am: "ግሪስ አለመኖሩ" } }
+    - { text: { am: "መሰበሩ" } }
+    - { text: { am: "ከጎማው ጋር መጣበቁ" } }
+  explanation: { am: "የሾክ አብዞርበሩ ዘይት አለማፍሰሱ መፈተሽ አለበት። (📖 3.5.10)" }
+
+- code: q-3.5.10-021
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F18"
+  text: { am: "በተሸካሚ ክፍሎች ፍተሻ ወቅት ጉድለት ተብሎ የሚለየው የትኛው ነው?" }
+  options:
+    - { text: { am: "የላላ ወይም የጎደለ ብሎን መኖሩ" }, correct: true }
+    - { text: { am: "ክፍሎቹ በቂ ግሪስ (ማለስለሻ) ያላቸው መሆኑ" } }
+    - { text: { am: "ባሌስትራውና ጥቅል ሞላው ሙሉ መሆኑ" } }
+    - { text: { am: "ሾክ አብዞርበሩ ምንም ዘይት አለማፍሰሱ" } }
+  explanation: { am: "የተሸካሚ ክፍሎች ብሎኖች አለመላላታቸው እና አለመጉደላቸው መረጋገጥ አለበት፤ የላላ ወይም የጎደለ ብሎን ጉድለት ነው። (📖 3.5.10)" }
+
+- code: q-3.5.10-022
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.10-F19"
+  text: { am: "በተሸካሚ ክፍሎች ላይ የተሰበረ ወይም የተሰነጠቀ ክፍል አለመኖሩ መረጋገጥ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የተሰበረ ወይም የተሰነጠቀ ክፍል አለመኖሩ ከተሸካሚ ክፍሎች ፍተሻዎች አንዱ ነው። (📖 3.5.10)" }
+
+- code: q-3.5.10-023
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F20"
+  text: { am: "ተሸካሚ ክፍሎች በቂ ምን ሊኖራቸው ይገባል?" }
+  options:
+    - { text: { am: "ግሪስ (ማለስለሻ)" }, correct: true }
+    - { text: { am: "የፍሬን ዘይት (ፈሳሽ)" } }
+    - { text: { am: "የተጣራ የባትሪ ውሃ" } }
+    - { text: { am: "ነዳጅ" } }
+  explanation: { am: "ተሸካሚ ክፍሎች በቂ ግሪስ (ማለስለሻ) ሊኖራቸው ይገባል። (📖 3.5.10)" }
+
+- code: q-3.5.10-024
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F14 fact:3.5.10-F17"
+  text: { am: "አንድ አሽከርካሪ ወጣ ገባ መንገድ ላይ ተሽከርካሪው ከወትሮው በላይ እየነጠረ ጭነቱ እየተናወጠ መሆኑን አስተዋለ፤ ሲፈትሽም ከአንዱ ጎማ አጠገብ ያለው ሾክ አብዞርበር ዘይት ሲያፈስ አገኘ። ይህ የየትኛው ዓይነት ክፍል ብልሽት ነው?" }
+  options:
+    - { text: { am: "የተሸካሚ ክፍል" }, correct: true }
+    - { text: { am: "የኃይል አስተላላፊ ክፍል" } }
+    - { text: { am: "የኤሌክትሪክ ክፍል" } }
+    - { text: { am: "የነዳጅ አቅርቦት ክፍል" } }
+  explanation: { am: "ሾክ አብዞርበር ተሸካሚ ክፍል ነው፤ ተሸካሚ ክፍሎች ሲበላሹ የመንገዱ ንቅናቄ አይለሰልስም፤ ተሽከርካሪውና ጭነቱም ይጎዳሉ። (📖 3.5.10)" }
+
+- code: q-3.5.10-025
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.10"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.10-F05 fact:3.5.10-F09"
+  text: { am: "አንድ አሽከርካሪ በማሽከርከር ላይ እያለ ማርሽ ለማስገባት መቸገሩን እና ከተሽከርካሪው ስር ያልተለመደ ድምጽ መስማቱን አስተዋለ። ፍተሻው በዋናነት የትኞቹን ክፍሎች ይመለከታል?" }
+  options:
+    - { text: { am: "የኃይል አስተላላፊ ክፍሎችን" }, correct: true }
+    - { text: { am: "የመብራትና የፊውዝ ቦርድ ክፍሎችን" } }
+    - { text: { am: "የአየር ማጣሪያውንና ራዲያተሩን" } }
+    - { text: { am: "የባትሪውን ጫፎችና የማስነሻ ገመዶቹን" } }
+  explanation: { am: "ማርሽ በቀላሉ መግባቱና መውጣቱ እና በማሽከርከር ወቅት ያልተለመደ ድምጽ አለመኖሩ የኃይል አስተላላፊ ክፍሎች ፍተሻ አካል ናቸው። (📖 3.5.10)" }

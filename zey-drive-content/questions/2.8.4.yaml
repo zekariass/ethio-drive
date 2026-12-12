@@ -1,0 +1,554 @@
+# Questions whose primary book section is 2.8.4 (putting driver ethics into practice).
+# Written in our own words against facts/2.8.4.md. Upserted by code.
+
+- code: q-2.8.4-001
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F01"
+  text: { am: "በብዙ ጥናቶች የተረጋገጡትን የአሽከርካሪ የስነ-ባህሪ መርሆች አሽከርካሪው መቼ ሊያከብራቸው ይገባል?" }
+  options:
+    - { text: { am: "ሁልጊዜ፣ በማንኛውም ጉዞ ላይ" }, correct: true }
+    - { text: { am: "ረጅም ጉዞ ሲያደርግ ብቻ" } }
+    - { text: { am: "የትራፊክ ፖሊስ ሲኖር ብቻ" } }
+    - { text: { am: "በከተማ ውስጥ ሲያሽከረክር ብቻ" } }
+  explanation: { am: "የአሽከርካሪ የስነ-ባህሪ መርሆች በብዙ ጥናቶች የተረጋገጡ ናቸው፤ እያንዳንዱ አሽከርካሪ ሁልጊዜ ሊያከብራቸው ይገባል። (📖 2.8.4)" }
+
+- code: q-2.8.4-002
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F02"
+  text: { am: "ስለ አልኮልና ማሽከርከር ጥሩ አሽከርካሪ የሚከተለው መርህ የቱ ነው?" }
+  options:
+    - { text: { am: "ከነዳ አይጠጣም፤ ከጠጣም አይነዳም" }, correct: true }
+    - { text: { am: "ጥቂት ከጠጣ በዝግታ ይነዳል" } }
+    - { text: { am: "ከጠጣ በኋላ ቡና ጠጥቶና ትንሽ አርፎ ይነዳል" } }
+    - { text: { am: "ማታ ብቻ ጠጥቶ ይነዳል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ የሚያሽከረክር ከሆነ አይጠጣም፤ ከጠጣም አያሽከረክርም። (📖 2.8.4)" }
+
+- code: q-2.8.4-003
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F02"
+  text: { am: "አንድ አሽከርካሪ በሰርግ ላይ ሁለት ብርጭቆ ጠጅ ጠጥቷል፤ ወደ ቤቱ የሚመለሰው ደግሞ በራሱ መኪና ነው። ጥሩ አሽከርካሪ በዚህ ጊዜ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ስለጠጣ ራሱ መኪናውን አያሽከረክርም" }, correct: true }
+    - { text: { am: "ቀስ ብሎ እያሽከረከረ ወደ ቤቱ ይሄዳል" } }
+    - { text: { am: "ቡና ጠጥቶና ንጹህ አየር ወስዶ ያሽከረክራል" } }
+    - { text: { am: "መስኮቱን ከፍቶ በጥንቃቄ ያሽከረክራል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ ከጠጣ አያሽከረክርም፤ ቀስ ብሎ መንዳት፣ ቡናና ንጹህ አየር የአልኮልን ተጽዕኖ አያስቀሩም። (📖 2.8.4)" }
+
+- code: q-2.8.4-004
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F03"
+  text: { am: "አንድ አሽከርካሪ ያለ ሐኪም ትዕዛዝ ራሱ ገዝቶ መድሃኒት ወሰደ፤ መድሃኒቱ በማሽከርከር ችሎታው ላይ ጉዳት እንደማያደርስም አልተነገረውም። ጥሩ አሽከርካሪ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "መድሃኒቱን ወስዶ አያሽከረክርም" }, correct: true }
+    - { text: { am: "በዝግታ እያሽከረከረ ጉዞውን ይቀጥላል" } }
+    - { text: { am: "መድሃኒቱን በግማሽ መጠን ወስዶ ያሽከረክራል" } }
+    - { text: { am: "መስኮቱን ከፍቶ ንቁ ሆኖ ያሽከረክራል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ በሐኪም ያልታዘዘና በማሽከርከር ችሎታው ላይ ጉዳት እንደማያደርስ ያልተነገረውን መድሃኒት ወስዶ አያሽከረክርም። (📖 2.8.4)" }
+
+- code: q-2.8.4-005
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F05"
+  text: { am: "ጥሩ አሽከርካሪ እያሽከረከረ እንቅልፍ ሲሰማው ምን ያደርጋል?" }
+  options:
+    - { text: { am: "አቁሞ ሙሉ እረፍት ያደርጋል" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ ጉዞውን ቶሎ ይጨርሳል" } }
+    - { text: { am: "ሙዚቃ ከፍ አድርጎ ማሽከርከሩን ይቀጥላል" } }
+    - { text: { am: "መስኮቱን ከፍቶ ማሽከርከሩን ይቀጥላል" } }
+  explanation: { am: "እንቅልፍ ሲሰማው ጥሩ አሽከርካሪ ሙሉ እረፍት ያደርጋል፤ ሙዚቃና ንፋስ እንቅልፍን አያስቀሩም። (📖 2.8.4)" }
+
+- code: q-2.8.4-006
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F06"
+  text: { am: "ጥሩ አሽከርካሪ የጉዞ ዕቅድ የሚያወጣው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ጊዜውን ለመቆጠብና የአደጋ መንስኤ እንዳይሆን ለመዘጋጀት" }, correct: true }
+    - { text: { am: "በፍጥነት በማሽከርከር ከሌሎች ቀድሞ ለመድረስ" } }
+    - { text: { am: "በጉዞው ላይ ምንም እረፍት ሳያደርግ ለመጓዝ" } }
+    - { text: { am: "ከመንቀሳቀሱ በፊት የሚደረገውን የተሽከርካሪ ፍተሻ ለማስቀረት" } }
+  explanation: { am: "ጥሩ አሽከርካሪ የጉዞ ዕቅድ ያወጣል፤ በዚህም ጊዜውን ይቆጥባል፣ የአደጋ መንስኤ እንዳይሆንም ይዘጋጃል። (📖 2.8.4)" }
+
+- code: q-2.8.4-007
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F07"
+  text: { am: "ጥሩ አሽከርካሪ የተሳፋሪዎች ደህንነት የማን ኃላፊነት መሆኑን ይገነዘባል?" }
+  options:
+    - { text: { am: "የአሽከርካሪው ራሱ" }, correct: true }
+    - { text: { am: "የተሳፋሪዎቹ ራሳቸው" } }
+    - { text: { am: "የትራፊክ ፖሊሱ" } }
+    - { text: { am: "የመናኸሪያው ሰራተኞች" } }
+  explanation: { am: "ጥሩ አሽከርካሪ የተሳፋሪዎች ደህንነት የራሱ የአሽከርካሪው ኃላፊነት መሆኑን ይገነዘባል። (📖 2.8.4)" }
+
+- code: q-2.8.4-008
+  type: TRUE_FALSE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.4-F08"
+  text: { am: "ጥሩ አሽከርካሪ ለማሽከርከር አስቸጋሪ በሆነ መንገድ ላይ አያሽከረክርም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ለማሽከርከር አስቸጋሪ በሆነ መንገድ ላይ አለማሽከርከር ከጥሩ አሽከርካሪ መርሆች አንዱ ነው። (📖 2.8.4)" }
+
+- code: q-2.8.4-009
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F09"
+  text: { am: "አንድ አሽከርካሪ ጉዞ ሊጀምር ሲል ከባድ ማዕበልና ዝናብ ተነሳ፤ የአየሩ ሁኔታ ክፉኛ ተበላሸ። ጥሩ አሽከርካሪ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ሁኔታው እስኪሻሻል ድረስ አያሽከረክርም" }, correct: true }
+    - { text: { am: "ቶሎ ለመድረስ ፍጥነቱን ጨምሮ ይጓዛል" } }
+    - { text: { am: "የአደጋ ጊዜ መብራቱን አብርቶ እንደተለመደው ይጓዛል" } }
+    - { text: { am: "ከፊቱ ያለውን ተሽከርካሪ ተጠግቶ እየተከተለ ይጓዛል" } }
+  explanation: { am: "የአየር ሁኔታ ክፉኛ ሲበላሽ ጥሩ አሽከርካሪ ሁኔታው እስኪሻሻል ድረስ አያሽከረክርም። (📖 2.8.4)" }
+
+- code: q-2.8.4-010
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F09 fact:2.8.4-F08 fact:2.8.4-F11 fact:2.8.4-F06"
+  text: { am: "ከሚከተሉት ውስጥ ጥሩ አሽከርካሪ የማያደርገው የቱ ነው?" }
+  options:
+    - { text: { am: "የአየር ሁኔታው ክፉኛ ቢበላሽም ጉዞውን ይቀጥላል" }, correct: true }
+    - { text: { am: "ከመንቀሳቀሱ በፊት የተሽከርካሪው ክፍሎች በትክክል እንደሚሰሩ ያረጋግጣል" } }
+    - { text: { am: "የጉዞ ዕቅድ አውጥቶ ጊዜውን ይቆጥባል" } }
+    - { text: { am: "ለማሽከርከር አስቸጋሪ በሆነ መንገድ ላይ አያሽከረክርም" } }
+  explanation: { am: "ጥሩ አሽከርካሪ የአየር ሁኔታው ክፉኛ ከተበላሸ እስኪሻሻል ድረስ አያሽከረክርም፤ ሌሎቹ የጥሩ አሽከርካሪ መርሆች ናቸው። (📖 2.8.4)" }
+
+- code: q-2.8.4-011
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F11"
+  text: { am: "ጥሩ አሽከርካሪ ተሽከርካሪውን ከማንቀሳቀሱ በፊት ምን ያረጋግጣል?" }
+  options:
+    - { text: { am: "የተለያዩ ክፍሎቹ በትክክል እንደሚሰሩ" }, correct: true }
+    - { text: { am: "ሬዲዮውና የውስጥ መብራቱ ብቻ እንደሚሰሩ" } }
+    - { text: { am: "ታርጋው ንጹህ መሆኑን ብቻ" } }
+    - { text: { am: "ተሳፋሪዎች በሙሉ መሳፈራቸውን ብቻ" } }
+  explanation: { am: "ጥሩ አሽከርካሪ ከመንቀሳቀሱ በፊት የተሽከርካሪው የተለያዩ ክፍሎች በትክክል እንደሚሰሩ ያረጋግጣል። (📖 2.8.4)" }
+
+- code: q-2.8.4-012
+  type: TRUE_FALSE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.4-F10"
+  text: { am: "ጥሩ አሽከርካሪ የሚንከባከበው የተሽከርካሪውን ሞተር ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጥሩ አሽከርካሪ ሞተሩን ብቻ ሳይሆን የተሽከርካሪውን ሁሉንም አካል ይንከባከባል። (📖 2.8.4)" }
+
+- code: q-2.8.4-013
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F12"
+  text: { am: "ጥሩ አሽከርካሪ ወደ ሹል መታጠፊያ ሲቃረብ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ከፍተኛ ጥንቃቄ በማድረግ ያሽከረክራል" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ በፍጥነት ይታጠፋል" } }
+    - { text: { am: "ከፊቱ ያለውን ተሽከርካሪ በመታጠፊያው ላይ ይቀድማል" } }
+    - { text: { am: "ረዥም መብራት አብርቶ በመንገዱ መሀል ይሄዳል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ በመታጠፊያ መንገዶች ላይ ከፍተኛ ጥንቃቄ ያደርጋል። (📖 2.8.4)" }
+
+- code: q-2.8.4-014
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F14 fact:2.8.4-F13"
+  text: { am: "ጥሩ አሽከርካሪ ምን ዓይነት ባህሪ አለው?" }
+  options:
+    - { text: { am: "ጠንቃቃና አስተዋይ ነው፤ ራሱንና ሌሎችን ከአደጋ ይጠብቃል" }, correct: true }
+    - { text: { am: "ደፋርና ቸኳይ ነው፤ ቀድሞ ለመድረስ ይጣደፋል" } }
+    - { text: { am: "ግድየለሽ ነው፤ ስለ ተሳፋሪዎችና ስለ ሌሎች ደህንነት አይጨነቅም" } }
+    - { text: { am: "ተፎካካሪ ነው፤ ማንም እንዲቀድመው አይፈቅድም" } }
+  explanation: { am: "ጥሩ አሽከርካሪ ጠንቃቃና አስተዋይ ነው፤ ከፍተኛ ጥንቃቄ በሚያስፈልግባቸው ቦታዎች በጥንቃቄ ያሽከረክራል፣ ራሱንና ሌሎችን ከአደጋ ይጠብቃል። (📖 2.8.4)" }
+
+- code: q-2.8.4-015
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F15"
+  text: { am: "ጥሩ አሽከርካሪ ረዥም (ከፍተኛ) መብራትን በተመለከተ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "በማያስፈልግበት ቦታ አያበራም" }, correct: true }
+    - { text: { am: "በከተማ ውስጥም ሁልጊዜ ያበራል" } }
+    - { text: { am: "ከፊት ለፊት ተሽከርካሪ ሲመጣ ያበራል" } }
+    - { text: { am: "ቀንም ሌሊትም ያለማቋረጥ ያበራል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ ረዥም መብራትን በማያስፈልግበት ቦታ አያበራም። (📖 2.8.4)" }
+
+- code: q-2.8.4-016
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F15"
+  text: { am: "በምሽት በደንብ በበራ የከተማ መንገድ ላይ ከፊት ለፊት ተሽከርካሪዎች እየመጡ ነው። ጥሩ አሽከርካሪ ረዥም መብራትን እንዴት ይጠቀማል?" }
+  options:
+    - { text: { am: "ስለማያስፈልግ አያበራም" }, correct: true }
+    - { text: { am: "ሌሎች እንዲያዩት ያበራል" } }
+    - { text: { am: "ተሽከርካሪዎቹ እስኪያልፉ ያበራል" } }
+    - { text: { am: "ፍጥነቱን ሲጨምር ብቻ ያበራል" } }
+  explanation: { am: "በበራ የከተማ መንገድ ላይ ረዥም መብራት አያስፈልግም፤ ጥሩ አሽከርካሪ በማያስፈልግበት ቦታ አያበራውም። (📖 2.8.4)" }
+
+- code: q-2.8.4-017
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F16"
+  text: { am: "ጥሩ አሽከርካሪ ተሽከርካሪውን በተመለከተ ምን ያረጋግጣል?" }
+  options:
+    - { text: { am: "የሌሎችን መንገድ እንዳይዘጋ" }, correct: true }
+    - { text: { am: "ሌሎች ተሽከርካሪዎች ቦታ እንዲለቁለት" } }
+    - { text: { am: "ሁልጊዜ በመንገዱ መሀል እንዲሄድ" } }
+    - { text: { am: "ከሌሎች ተሽከርካሪዎች ቀድሞ እንዲደርስ" } }
+  explanation: { am: "ጥሩ አሽከርካሪ ተሽከርካሪው የሌሎችን መንገድ እንዳይዘጋ ያረጋግጣል። (📖 2.8.4)" }
+
+- code: q-2.8.4-018
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F17"
+  text: { am: "እግረኞች መንገዱን ለማቋረጥ ከመንገዱ ዳር እየጠበቁ ነው። ጥሩ አሽከርካሪ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ለእግረኞቹ ቅድሚያ ይሰጣል" }, correct: true }
+    - { text: { am: "ጥሩምባ አሰምቶ ቀድሞ ያልፋል" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ከመሻገራቸው በፊት ያልፋል" } }
+    - { text: { am: "በእጁ እንዲቆዩ ምልክት ሰጥቶ ያልፋል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ ለእግረኞች ቅድሚያ ይሰጣል። (📖 2.8.4)" }
+
+- code: q-2.8.4-019
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F18"
+  text: { am: "ጥሩ አሽከርካሪ በራሱ የኃላፊነት ጉድለት ምን እንዲደርስ አይፈልግም?" }
+  options:
+    - { text: { am: "የማንኛውም ሕይወት ያለው ነገር እንዲጠፋ" }, correct: true }
+    - { text: { am: "ተሽከርካሪው በአቧራ እንዲቆሽሽ" } }
+    - { text: { am: "ጉዞው በጥቂት ደቂቃዎች እንዲዘገይ" } }
+    - { text: { am: "ጥቂት ነዳጅ እንዲባክን" } }
+  explanation: { am: "ጥሩ አሽከርካሪ በራሱ የኃላፊነት ጉድለት የማንኛውም ሕይወት ያለው ነገር እንዲጠፋ አይፈልግም። (📖 2.8.4)" }
+
+- code: q-2.8.4-020
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F19 fact:2.8.4-F20 fact:2.8.4-F21"
+  text: { am: "ከሚከተሉት ውስጥ የጥሩ አሽከርካሪ ባህሪ ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "መንገዱ ባዶ ሲሆን የፍጥነት ወሰንን አልፎ ያሽከረክራል" }, correct: true }
+    - { text: { am: "የፍጥነት ወሰንን ያከብራል" } }
+    - { text: { am: "ለትራፊክ መብራት ትዕዛዝ ተገቢውን ምላሽ ይሰጣል" } }
+    - { text: { am: "የመንገድ ስርዓት ምልክቶችንና ትዕዛዞችን ያከብራል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ የፍጥነት ወሰንን ሁልጊዜ ያከብራል፤ መንገዱ ባዶ መሆኑ ወሰኑን ለማለፍ ምክንያት አይሆንም። (📖 2.8.4)" }
+
+- code: q-2.8.4-021
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F20"
+  text: { am: "ጥሩ አሽከርካሪ ወደ መስቀለኛ መንገድ ሲደርስ የትራፊክ መብራቱ ቀይ ሆነ፤ መንገዱም ባዶ ነው። ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ለመብራቱ ትዕዛዝ ተገቢውን ምላሽ ሰጥቶ ይቆማል" }, correct: true }
+    - { text: { am: "መንገዱ ባዶ ስለሆነ ግራ ቀኙን አይቶ ሳይቆም ያልፋል" } }
+    - { text: { am: "ጥሩምባ አሰምቶና የፊት መብራቱን አብርቶ በጥንቃቄ ያልፋል" } }
+    - { text: { am: "ፍጥነቱን ቀንሶ ሳይቆም ያልፋል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ ለትራፊክ መብራት ትዕዛዝ ሁልጊዜ ተገቢውን ምላሽ ይሰጣል፤ ቀይ መብራት ሲበራ ይቆማል። (📖 2.8.4)" }
+
+- code: q-2.8.4-022
+  type: TRUE_FALSE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.4-F21"
+  text: { am: "ጥሩ አሽከርካሪ የመንገድ ስርዓት ምልክቶችን የሚያከብረው መንገዱ ሲጨናነቅ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጥሩ አሽከርካሪ የመንገድ ስርዓት ምልክቶችንና ትዕዛዞችን ሁልጊዜ ያከብራል። (📖 2.8.4)" }
+
+- code: q-2.8.4-023
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F22"
+  text: { am: "ጥሩ አሽከርካሪ ከመንገድ ምልክቶች በተጨማሪ የማንን መመሪያዎች ያከብራል?" }
+  options:
+    - { text: { am: "የትራፊክ ፖሊስንና የሌሎች የትራንስፖርት ባለስልጣናትን" }, correct: true }
+    - { text: { am: "በጉዞ ላይ ያሉ የተሳፋሪዎችንና የረዳቱን ፍላጎት ብቻ" } }
+    - { text: { am: "በመንገድ ላይ ያገኛቸውን የሌሎች አሽከርካሪዎችን ምክር ብቻ" } }
+    - { text: { am: "የተሽከርካሪው ባለቤትንና የሚሰራበትን ድርጅት ኃላፊ ትዕዛዝ ብቻ" } }
+  explanation: { am: "ጥሩ አሽከርካሪ የትራፊክ ፖሊስንና የሌሎች የትራንስፖርት ባለስልጣናትን መመሪያዎች ያከብራል። (📖 2.8.4)" }
+
+- code: q-2.8.4-024
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F23"
+  text: { am: "ጥሩ አሽከርካሪ ሲንቀሳቀስና ሲያቆም ምልክት የሚሰጠው እንዴት ነው?" }
+  options:
+    - { text: { am: "ተገቢውን ምልክት በተገቢው ቦታና ሰዓት ይሰጣል" }, correct: true }
+    - { text: { am: "ምልክቱን ከቆመ ወይም ከታጠፈ በኋላ ይሰጣል" } }
+    - { text: { am: "ከኋላው ተሽከርካሪ ሲኖር ብቻ ምልክት ይሰጣል" } }
+    - { text: { am: "በሌሊት ብቻ ምልክት ይሰጣል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ በእንቅስቃሴና በማቆም ጊዜ ተገቢውን ምልክት በተገቢው ቦታና ሰዓት ይሰጣል። (📖 2.8.4)" }
+
+- code: q-2.8.4-025
+  type: TRUE_FALSE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.4-F24"
+  text: { am: "ጥሩ አሽከርካሪ ለመንገድ ህግጋት የሚገዛው የትራፊክ ፖሊስ ሲያየው ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጥሩ አሽከርካሪ ለመንገድ ህግጋት ሁልጊዜ ይገዛል፤ የፖሊስ መኖር አለመኖር አይወስነውም። (📖 2.8.4)" }
+
+- code: q-2.8.4-026
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F25"
+  text: { am: "ጥሩ አሽከርካሪ ከሙያው አንጻር ምን ያደርጋል?" }
+  options:
+    - { text: { am: "የማሽከርከር ሙያ ብቃቱን ለማሳደግ ይጥራል" }, correct: true }
+    - { text: { am: "መንጃ ፈቃድ ካገኘ በኋላ መማር ያቆማል" } }
+    - { text: { am: "ልምዱ በቂ ስለሆነ ህጎችን መከለስ አይፈልግም" } }
+    - { text: { am: "ሙያውን ለማሻሻል የሚሰጡ ስልጠናዎችን ያስወግዳል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ የማሽከርከር ሙያ ብቃቱን ለማሳደግ ሁልጊዜ ይጥራል። (📖 2.8.4)" }
+
+- code: q-2.8.4-027
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F26 fact:2.8.4-F27 fact:2.8.4-F28 fact:2.8.4-F29"
+  text: { am: "ከሚከተሉት ውስጥ የጥሩ አሽከርካሪ ሙያዊ ባህሪ ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ለራሱ ጥቅም ሲል የሌሎችን መብት ይጋፋል" }, correct: true }
+    - { text: { am: "ሙያዊ ስነ-ምግባር አለው" } }
+    - { text: { am: "የማሽከርከር ተግባርን ይወዳል" } }
+    - { text: { am: "የራሱንና የሌሎችን ደህንነት ለመጠበቅ ቁርጠኛ ነው" } }
+  explanation: { am: "ጥሩ አሽከርካሪ የሌሎችን መብት አይጋፋም፤ ሙያዊ ስነ-ምግባር አለው፣ ስራውን ይወዳል፣ ለራሱና ለሌሎች ደህንነትም ቁርጠኛ ነው። (📖 2.8.4)" }
+
+- code: q-2.8.4-028
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F28"
+  text: { am: "መንገዱ በተሽከርካሪዎች ተጨናንቋል። አንድ አሽከርካሪ ወረፋውን ትቶ በመንገዱ ጠርዝ ገብቶ ሌሎችን እየቀደመ ይሄዳል። ይህ ድርጊት የትኛውን የጥሩ አሽከርካሪ መርህ ይጥሳል?" }
+  options:
+    - { text: { am: "የሌሎችን መብት አለመጋፋት" }, correct: true }
+    - { text: { am: "የማሽከርከር ተግባርን መውደድ" } }
+    - { text: { am: "ረዥም መብራትን ያለ አግባብ አለማብራት" } }
+    - { text: { am: "የአካባቢውን ዕጽዋትና እንስሳት መንከባከብ" } }
+  explanation: { am: "ወረፋ ጥሶ ሌሎችን መቅደም የሌሎችን መብት መጋፋት ነው፤ ጥሩ አሽከርካሪ የሌሎችን መብት አይጋፋም። (📖 2.8.4)" }
+
+- code: q-2.8.4-029
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F30"
+  text: { am: "ጥሩ አሽከርካሪ በጉዞ ላይ የሚያጋጥሙትን የተለያዩ ማህበረሰቦች በተመለከተ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ባህላቸውን፣ ቅርሶቻቸውንና የአካባቢ እሴቶቻቸውን ያከብራል" }, correct: true }
+    - { text: { am: "ባህላቸው ከራሱ ከተለየ ችላ ይለዋል" } }
+    - { text: { am: "በአካባቢያቸው በከፍተኛ ፍጥነት አልፎ ይሄዳል" } }
+    - { text: { am: "የእነሱን እሴቶችና ባህል ሳይሆን የራሱን ልማድ ብቻ ይከተላል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ በጉዞው የሚያገኛቸውን ማህበረሰቦች ባህል፣ ቅርሶችና የአካባቢ እሴቶች ያከብራል። (📖 2.8.4)" }
+
+- code: q-2.8.4-030
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F30"
+  text: { am: "ጥሩ አሽከርካሪ በጉዞ ላይ ሊያከብረው የሚገባው ንብረት የትኛው ነው?" }
+  options:
+    - { text: { am: "የሕዝብንም ሆነ የግል ንብረትን" }, correct: true }
+    - { text: { am: "በከተማ ውስጥ ያለ የግል ንብረትን ብቻ" } }
+    - { text: { am: "የመንግስትና የሕዝብ ንብረትን ብቻ" } }
+    - { text: { am: "የራሱን ተሽከርካሪና ንብረት ብቻ" } }
+  explanation: { am: "ጥሩ አሽከርካሪ የሕዝብንም ሆነ የግል ንብረትን ያከብራል። (📖 2.8.4)" }
+
+- code: q-2.8.4-031
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F31"
+  text: { am: "ጥሩ አሽከርካሪ በሚጓዝበት አካባቢ የሚገኙ ዕጽዋትንና እንስሳትን በተመለከተ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ይንከባከባቸዋል" }, correct: true }
+    - { text: { am: "ግድ አይሰጠውም" } }
+    - { text: { am: "በጥሩምባ ያስደነግጣቸዋል" } }
+    - { text: { am: "ችላ ብሎ ያልፋቸዋል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ በአካባቢው የሚገኙ ዕጽዋትንና እንስሳትን ይንከባከባል። (📖 2.8.4)" }
+
+- code: q-2.8.4-032
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F33"
+  text: { am: "ጥሩ አሽከርካሪ ተሽከርካሪውን በንጽህና የሚይዘው በዋናነት ለምንድን ነው?" }
+  options:
+    - { text: { am: "አካባቢን እንዳይበክል" }, correct: true }
+    - { text: { am: "በሚሸጥበት ጊዜ ዋጋ እንዲያወጣ" } }
+    - { text: { am: "ትራፊክ ፖሊስ እንዳያስቆመው" } }
+    - { text: { am: "ነዳጅ እንዲቆጥብለት" } }
+  explanation: { am: "ጥሩ አሽከርካሪ ተሽከርካሪው አካባቢን እንዳይበክል በንጽህና ይይዘዋል። (📖 2.8.4)" }
+
+- code: q-2.8.4-033
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F32"
+  text: { am: "ተሳፋሪ የበላውን ፍራፍሬ ልጣጭና የፕላስቲክ ጠርሙስ በመስኮት ሊጥል ሲል ጥሩ አሽከርካሪ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "የአካባቢውን ንጽህና መጠበቅ እንዳለበት ያሳስበዋል" }, correct: true }
+    - { text: { am: "ልጣጩ ስለሚበሰብስ እንዲጥል ይፈቅድለታል" } }
+    - { text: { am: "ከተማ ውስጥ ካልሆኑ እንዲጥል ይፈቅድለታል" } }
+    - { text: { am: "የተሳፋሪ ጉዳይ ስለሆነ ዝም ይላል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ የአካባቢውን፣ የራሱንና የሌሎችን ንጽህና ይጠብቃል። (📖 2.8.4)" }
+
+- code: q-2.8.4-034
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F05 fact:2.8.4-F02 fact:2.8.4-F06 fact:2.8.4-F07"
+  text: { am: "ከሚከተሉት ውስጥ ከጥሩ አሽከርካሪ መርሆች ጋር የሚቃረነው የቱ ነው?" }
+  options:
+    - { text: { am: "እንቅልፍ ሲሰማው ቡና ጠጥቶ ማሽከርከሩን ይቀጥላል" }, correct: true }
+    - { text: { am: "ከነዳ አይጠጣም፤ ከጠጣም አይነዳም" } }
+    - { text: { am: "የጉዞ ዕቅድ አውጥቶ ጊዜውን ይቆጥባል" } }
+    - { text: { am: "የተሳፋሪዎች ደህንነት የእሱ ኃላፊነት መሆኑን ይገነዘባል" } }
+  explanation: { am: "እንቅልፍ የሚሰማው ጥሩ አሽከርካሪ ሙሉ እረፍት ያደርጋል እንጂ ማሽከርከሩን አይቀጥልም፤ ሌሎቹ የጥሩ አሽከርካሪ መርሆች ናቸው። (📖 2.8.4)" }
+
+- code: q-2.8.4-035
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.4-F07 fact:2.8.4-F23"
+  text: { am: "የከተማ አውቶቡስ አሽከርካሪ ተሳፋሪ ለማውረድ ፌርማታ ላይ ሊያቆም ነው። ከጥሩ አሽከርካሪ መርሆች ጋር የሚስማማው የቱ ነው?" }
+  options:
+    - { text: { am: "ተገቢውን ምልክት ሰጥቶ ያቆማል፤ ተሳፋሪዎች በደህና እስኪወርዱም ይጠብቃል" }, correct: true }
+    - { text: { am: "ምልክት ሳይሰጥ በድንገት ቆሞ ተሳፋሪዎችን እያጣደፈ በፍጥነት ያወርዳል" } }
+    - { text: { am: "ተሳፋሪዎች ገና እየወረዱ እያለ ጊዜ ለመቆጠብ ቀስ ብሎ መንቀሳቀስ ይጀምራል" } }
+    - { text: { am: "ወረፋ እንዳይዘገይ በፌርማታው ሳይቆም ፍጥነቱን ቀንሶ ያወርዳል" } }
+  explanation: { am: "ጥሩ አሽከርካሪ በማቆም ጊዜ ተገቢውን ምልክት በተገቢው ቦታና ሰዓት ይሰጣል፤ የተሳፋሪዎች ደህንነትም የእሱ ኃላፊነት መሆኑን ይገነዘባል። (📖 2.8.4)" }

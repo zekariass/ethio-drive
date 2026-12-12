@@ -1,0 +1,236 @@
+# Questions whose primary book section is 2.5 (cooperation with other road users).
+# Written in our own words against facts/2.5.md. Upserted by code.
+
+- code: q-2.5-001
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F01"
+  text: { am: "መንገድን በመተሳሰብ፣ በትብብርና በመግባባት መጠቀም ያስፈለገው መንገድ ምን ስለሆነ ነው?" }
+  options:
+    - { text: { am: "የጋራ መጠቀሚያ መሰረተ ልማት ስለሆነ" }, correct: true }
+    - { text: { am: "የአሽከርካሪዎች ብቻ የግል ንብረት ስለሆነ" } }
+    - { text: { am: "የእግረኞች ብቻ መጠቀሚያና መሄጃ ስለሆነ" } }
+    - { text: { am: "የግል ተሽከርካሪዎች ብቻ መተላለፊያ ስለሆነ" } }
+  explanation: { am: "መንገድ የጋራ መጠቀሚያ መሰረተ ልማት ስለሆነ በመተሳሰብ፣ በትብብርና በመግባባት መጠቀም ያስፈልጋል። (📖 2.5)" }
+
+- code: q-2.5-002
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F01"
+  text: { am: "መንገድን በመተሳሰብ፣ በትብብርና በመግባባት መጠቀም ምን ያስገኛል?" }
+  options:
+    - { text: { am: "የተስተካከለ የትራፊክ ፍሰትንና ደህንነቱ የተጠበቀ የመንገድ እንቅስቃሴን" }, correct: true }
+    - { text: { am: "የተስተካከለ የትራፊክ ፍሰትን ብቻ፤ ደህንነትን ግን አይጨምርም" } }
+    - { text: { am: "ለትልልቅ ተሽከርካሪዎች ብቻ የሚሰጥ ቋሚ ቅድሚያን" } }
+    - { text: { am: "ለሁሉም አሽከርካሪዎች ከፍተኛ የጉዞ ፍጥነትን" } }
+  explanation: { am: "በትብብር መጠቀም የተስተካከለ የትራፊክ ፍሰትን ብቻ ሳይሆን ደህንነቱ የተጠበቀ የመንገድ እንቅስቃሴንም ያመጣል። (📖 2.5)" }
+
+- code: q-2.5-003
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F02"
+  text: { am: "ከሚከተሉት ውስጥ ከሌሎች የመንገድ ተጠቃሚዎች ጋር በትብብር የመስራት መገለጫ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ትዕግስት ማድረግ" }, correct: true }
+    - { text: { am: "ቶሎ ለመድረስ መጣደፍ" } }
+    - { text: { am: "ጥሩምባ ደጋግሞ መንፋት" } }
+    - { text: { am: "በሰልፍ መሀል ሰብሮ መግባት" } }
+  explanation: { am: "ትዕግስት ማድረግ ከሌሎች የመንገድ ተጠቃሚዎች ጋር በትብብር የመስራት መገለጫ ነው። (📖 2.5)" }
+
+- code: q-2.5-004
+  type: TRUE_FALSE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.5-F03"
+  text: { am: "ትኩረት መስጠት ከሌሎች የመንገድ ተጠቃሚዎች ጋር በትብብር የመስራት መገለጫ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ትኩረት መስጠት ከትብብር መገለጫ ባህሪያት አንዱ ነው። (📖 2.5)" }
+
+- code: q-2.5-005
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F04"
+  text: { am: "በትብብር መንፈስ የሚያሽከረክር አሽከርካሪ ከአደጋ የሚከላከለው ማንን ነው?" }
+  options:
+    - { text: { am: "ሌሎችንም ራሱንም" }, correct: true }
+    - { text: { am: "ራሱን ብቻ" } }
+    - { text: { am: "ተሳፋሪዎቹን ብቻ" } }
+    - { text: { am: "እግረኞችን ብቻ" } }
+  explanation: { am: "ሌሎችንም ራስንም ከአደጋ መከላከል ከትብብር መገለጫዎች አንዱ ነው። (📖 2.5)" }
+
+- code: q-2.5-006
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F05"
+  text: { am: "ከሚከተሉት ውስጥ የትብብር መንፈስ መገለጫ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጠንቃቃና አስተዋይ መሆን" }, correct: true }
+    - { text: { am: "ለራስ ፍላጎት ብቻ ቅድሚያ መስጠት" } }
+    - { text: { am: "ምልክቶችን እንደ ሁኔታው መተው" } }
+    - { text: { am: "ሌሎችን እንደ ተፎካካሪ ማየት" } }
+  explanation: { am: "ጠንቃቃና አስተዋይ መሆን ከሌሎች የመንገድ ተጠቃሚዎች ጋር የመተባበር መገለጫ ነው። (📖 2.5)" }
+
+- code: q-2.5-007
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F07"
+  text: { am: "በትብብር መንፈስ የሚሰራ አሽከርካሪ ምንን ማስወገድ አለበት?" }
+  options:
+    - { text: { am: "ግዴለሽነትን" }, correct: true }
+    - { text: { am: "ትዕግስትን" } }
+    - { text: { am: "ጥንቃቄን" } }
+    - { text: { am: "ቅድሚያ የመስጠት ባህሪን" } }
+  explanation: { am: "ግዴለሽነትን ማስወገድ ከትብብር መገለጫዎች አንዱ ነው፤ ትዕግስት፣ ጥንቃቄና ቅድሚያ መስጠት ግን መዳበር ያለባቸው ባህሪያት ናቸው። (📖 2.5)" }
+
+- code: q-2.5-008
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F08"
+  text: { am: "የትብብር መንፈስ ያለው አሽከርካሪ ሌሎች የመንገድ ተጠቃሚዎችን እንዴት ያያቸዋል?" }
+  options:
+    - { text: { am: "እንደ ራሱ አድርጎ" }, correct: true }
+    - { text: { am: "እንደ ተፎካካሪ" } }
+    - { text: { am: "እንደ እንቅፋት" } }
+    - { text: { am: "ከራሱ ያነሰ መብት እንዳላቸው" } }
+  explanation: { am: "ሌሎች የመንገድ ተጠቃሚዎችን እንደ ራስ ማየት ከትብብር መገለጫ ባህሪያት አንዱ ነው። (📖 2.5)" }
+
+- code: q-2.5-009
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F09"
+  text: { am: "አንድ አሽከርካሪ ጠባብ በሆነ ቦታ ከሌላ ተሽከርካሪ ጋር ተገናኘ። የትብብር መንፈስን የሚያሳየው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ቅድሚያ የመስጠት ባህሪን ማሳየት" }, correct: true }
+    - { text: { am: "ቀድሞ ለማለፍ ፍጥነት መጨመር" } }
+    - { text: { am: "ጥሩምባ እየነፉ ሌላው እንዲያፈገፍግ ማስገደድ" } }
+    - { text: { am: "መብራት እያበሩ ሌላው እንዲቆም ማስጨነቅ" } }
+  explanation: { am: "ቅድሚያ የመስጠት ባህሪን ማዳበር ከሌሎች የመንገድ ተጠቃሚዎች ጋር በትብብር የመስራት መገለጫ ነው። (📖 2.5)" }
+
+- code: q-2.5-010
+  type: TRUE_FALSE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.5-F10"
+  text: { am: "የመንገድ ምልክቶችን ማክበር የሚያስፈልገው ትራፊክ በተጨናነቀ ጊዜ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በትብብር የሚሰራ አሽከርካሪ የመንገድ ምልክቶችን ሁልጊዜ ያከብራል። (📖 2.5)" }
+
+- code: q-2.5-011
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F11"
+  text: { am: "ቅድሚያ እንዲሰጥ የሚያስገድድ ምልክት ሲያጋጥመው የትብብር መንፈስ ያለው አሽከርካሪ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ለምልክቱ ተገዢ ይሆናል" }, correct: true }
+    - { text: { am: "መንገዱ ባዶ ከመሰለው ያልፈዋል" } }
+    - { text: { am: "በቀን ብቻ ያከብረዋል" } }
+    - { text: { am: "ፖሊስ ካለ ብቻ ያከብረዋል" } }
+  explanation: { am: "ቅድሚያ ለሚያሰጡ ምልክቶች ተገዢ መሆን ከትብብር መገለጫዎች አንዱ ነው፤ ምልክቶችም ሁልጊዜ መከበር አለባቸው። (📖 2.5)" }
+
+- code: q-2.5-012
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F02 fact:2.5-F03 fact:2.5-F04 fact:2.5-F05 fact:2.5-F07 fact:2.5-F08 fact:2.5-F09 fact:2.5-F10 fact:2.5-F11"
+  text: { am: "ከሚከተሉት ውስጥ ከሌሎች የመንገድ ተጠቃሚዎች ጋር በትብብር የመስራት መገለጫ ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ቅድሚያ ለማግኘት ሌሎችን መጋፋት" }, correct: true }
+    - { text: { am: "ቅድሚያ የመስጠት ባህሪን ማዳበር" } }
+    - { text: { am: "የመንገድ ምልክቶችን ሁልጊዜ ማክበር" } }
+    - { text: { am: "ሌሎችንም ራስንም ከአደጋ መከላከል" } }
+  explanation: { am: "ትብብር በትዕግስት፣ በትኩረት፣ በጥንቃቄ፣ ቅድሚያ በመስጠትና ምልክቶችን በማክበር ይገለጻል። ሌሎችን መጋፋት የትብብር ተቃራኒ ነው። (📖 2.5)" }
+
+- code: q-2.5-013
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F02 fact:2.5-F09"
+  text: { am: "አንድ አሽከርካሪ በዝግታ በሚሄድ ትራፊክ ውስጥ ጥሩምባ ደጋግሞ ይነፋል፤ ክፍተት ባገኘ ቁጥርም በሌሎች ፊት ሰብሮ ይገባል። ይህ አሽከርካሪ የጎደሉት የትብብር መገለጫዎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ትዕግስትና ቅድሚያ የመስጠት ባህሪ" }, correct: true }
+    - { text: { am: "ዝግጁነትና ወደ ግብ የሚያንቀሳቅስ መነቃቃት" } }
+    - { text: { am: "የዓይንና የጆሮ ጤንነትና ብቃት" } }
+    - { text: { am: "ብስለትና በቂ የማሽከርከር ትምህርት" } }
+  explanation: { am: "ጥሩምባ ደጋግሞ መንፋትና ሰብሮ መግባት ትዕግስት ማጣትንና ቅድሚያ ያለመስጠትን ያሳያሉ፤ ሁለቱም የትብብር መገለጫዎች ናቸው። (📖 2.5)" }
+
+- code: q-2.5-014
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.5-F02 fact:2.5-F03"
+  text: { am: "ህጻናት በዝግታ መንገድ በሚያቋርጡበት ቦታ አንድ አሽከርካሪ ሳይቸኩል ይጠብቃል፤ የእያንዳንዱን ልጅ እንቅስቃሴም በጥንቃቄ ይከታተላል። ይህ አሽከርካሪ ያሳያቸው የትብብር መገለጫዎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ትዕግስት ማድረግና ትኩረት መስጠት" }, correct: true }
+    - { text: { am: "ዝግጁነትና ወደ ግብ የሚያንቀሳቅስ መነቃቃት" } }
+    - { text: { am: "ብስለትና በቂ የማሽከርከር ትምህርት" } }
+    - { text: { am: "የዓይንና የጆሮ ጤንነትና ብቃት" } }
+  explanation: { am: "ሳይቸኩሉ መጠበቅ ትዕግስት ማድረግን፣ እንቅስቃሴን በጥንቃቄ መከታተል ደግሞ ትኩረት መስጠትን ያሳያል፤ ሁለቱም የትብብር መገለጫዎች ናቸው። (📖 2.5)" }
+
+- code: q-2.5-015
+  type: TRUE_FALSE
+  topic: behaviour.cooperation
+  sections: ["2.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.5-F06"
+  text: { am: "በኃላፊነት ጉድለት የተነሳ ህይወት ያለው ነገር እንዲጠፋ አለመፈለግ የትብብር መገለጫ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተባባሪ አሽከርካሪ በራሱ ኃላፊነት ጉድለት ምክንያት የሰውም ሆነ የእንስሳ ህይወት እንዲጠፋ አይፈልግም። (📖 2.5)" }

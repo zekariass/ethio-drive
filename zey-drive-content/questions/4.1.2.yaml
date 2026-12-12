@@ -1,0 +1,380 @@
+# Questions whose primary book section is 4.1.2 (causes of accidents while driving).
+# Written in our own words against facts/4.1.2.md. Upserted by code.
+
+- code: q-4.1.2-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F01"
+  text: { am: "አሽከርካሪ ስራውን በሚሰራበት ጊዜ የሚያጋጥሙት አንዳንድ ሁኔታዎች ምን ያደርጋሉ?" }
+  options:
+    - { text: { am: "በስራው ላይ ጫና ይፈጥራሉ፤ ለአደጋም ያጋልጣሉ" }, correct: true }
+    - { text: { am: "የስራውን ጫና ሙሉ በሙሉ ያስወግዳሉ፤ ስራውንም ያቀላሉ" } }
+    - { text: { am: "ተሽከርካሪውን ከብልሽትና ከእሳት አደጋ ይጠብቃሉ" } }
+    - { text: { am: "የጉዞውን ጊዜ ያሳጥራሉ፤ ነዳጅም ይቆጥባሉ" } }
+  explanation: { am: "አሽከርካሪው በስራው ላይ ጫና የሚፈጥሩና ለአደጋ የሚያጋልጡ የተለያዩ ሁኔታዎች ያጋጥሙታል፤ እነሱን ማወቅ አደጋን ለመቀነስ ይረዳል። (📖 4.1.2)" }
+
+- code: q-4.1.2-002
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F02"
+  text: { am: "ከሚከተሉት ውስጥ ለአደጋ የሚያጋልጥ ሁኔታ ተብሎ የተጠቀሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከተሳፋሪዎች ጋር የሚፈጠር አለመግባባት" }, correct: true }
+    - { text: { am: "ከረጅም ጉዞ በፊት በቂ እረፍትና እንቅልፍ ማድረግ" } }
+    - { text: { am: "የትራፊክ ህግና ስርዓትን ማክበር" } }
+    - { text: { am: "በተከታታይ ስልጠና የማሽከርከር ብቃትን ማሳደግ" } }
+  explanation: { am: "ከተሳፋሪዎችና ከሌሎች የመንገድ ተጠቃሚዎች ጋር የሚፈጠር አለመግባባት ለአደጋ ያጋልጣል፤ ሌሎቹ አደጋን የሚቀንሱ እርምጃዎች ናቸው። (📖 4.1.2)" }
+
+- code: q-4.1.2-003
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.2-F02"
+  text: { am: "ከተሳፋሪዎችና ከሌሎች የመንገድ ተጠቃሚዎች ጋር የሚፈጠር አለመግባባት ለአደጋ አያጋልጥም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አለመግባባት የአሽከርካሪውን ትኩረት ስለሚረብሽ ለአደጋ ከሚያጋልጡ ሁኔታዎች ውስጥ ተጠቅሷል። (📖 4.1.2)" }
+
+- code: q-4.1.2-004
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F03 fact:4.1.2-F04"
+  text: { am: "ከሚከተሉት ውስጥ ለአደጋ የሚያጋልጡ ሁኔታዎች ተብለው የተዘረዘሩት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የተሽከርካሪ ብልሽትና የእሳት አደጋ" }, correct: true }
+    - { text: { am: "በቂ እረፍትና የአየር ማቀዝቀዣ መጠቀም" } }
+    - { text: { am: "የቴክኒክ ፍተሻና ንቁ መሆን" } }
+    - { text: { am: "ህግ ማክበርና የማሽከርከር ብቃት" } }
+  explanation: { am: "የተሽከርካሪ ብልሽትና የእሳት አደጋ ለአደጋ ከሚያጋልጡ ሁኔታዎች ውስጥ ናቸው፤ ሌሎቹ አደጋን የሚቀንሱ እርምጃዎችና መፍትሄዎች ናቸው። (📖 4.1.2)" }
+
+- code: q-4.1.2-005
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F05"
+  text: { am: "መጋጨትና መገልበጥ በተዘረዘሩበት ለአደጋ የሚያጋልጡ ሁኔታዎች ውስጥ የሚገኘው ሌላው ሁኔታ የትኛው ነው?" }
+  options:
+    - { text: { am: "ከተሽከርካሪ ላይ መውደቅ" }, correct: true }
+    - { text: { am: "የአየር ማቀዝቀዣ መጠቀም" } }
+    - { text: { am: "የመንገድ መረጃ መያዝ" } }
+    - { text: { am: "ንቁ ሆኖ ማሽከርከር" } }
+  explanation: { am: "መጋጨት፣ መገልበጥና ከተሽከርካሪ ላይ መውደቅ በአንድ ላይ ለአደጋ የሚያጋልጡ ሁኔታዎች ተብለው ተዘርዝረዋል። (📖 4.1.2)" }
+
+- code: q-4.1.2-006
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F06"
+  text: { am: "ሁኔታው ወደ ከፋ ደረጃ ከመድረሱ በፊት አደጋን ለመቀነስ ከሚረዱ እርምጃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "በቂ እረፍት ማድረግ" }, correct: true }
+    - { text: { am: "ከተሳፋሪዎች ጋር መከራከር" } }
+    - { text: { am: "እረፍት ሳያደርጉ ረጅም ሰዓት ማሽከርከር" } }
+    - { text: { am: "ትኩረትን በስልክ ጥሪዎች ላይ ማድረግ" } }
+  explanation: { am: "በቂ እረፍት ማድረግ አደጋ የሚፈጥሩ ሁኔታዎችን ለመቀነስ ከሚረዱ ዋና ዋና እርምጃዎች አንዱ ነው። (📖 4.1.2)" }
+
+- code: q-4.1.2-007
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F07"
+  text: { am: "በተሽከርካሪው ውስጥ ሙቀት እንዳይበዛ ለአደጋ ቅነሳ የሚመከረው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "የአየር ማቀዝቀዣ መጠቀም" }, correct: true }
+    - { text: { am: "ሁሉንም መስኮቶች ዘግቶ መጓዝ" } }
+    - { text: { am: "የተሽከርካሪውን መብራት ማጥፋት" } }
+    - { text: { am: "ፍጥነትን በመጨመር ጉዞውን ማሳጠር" } }
+  explanation: { am: "በተሽከርካሪው ውስጥ ሙቀት እንዳይበዛ የአየር ማቀዝቀዣ መጠቀም አደጋን ለመቀነስ ከሚረዱ እርምጃዎች ውስጥ ተጠቅሷል። (📖 4.1.2)" }
+
+- code: q-4.1.2-008
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F07 fact:4.1.2-F02"
+  text: { am: "አንድ የከተማ አውቶቡስ አሽከርካሪ በሞቃት ቀን ተሳፋሪዎች ስለ ሙቀቱ ሲያማርሩና እርስ በርስ ሲጨቃጨቁ ተመለከተ። ሁኔታው ወደ ከፋ ደረጃ እንዳይደርስ ተገቢው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "የአየር ማቀዝቀዣ በመጠቀም ሙቀቱን መቀነስ" }, correct: true }
+    - { text: { am: "የሚጨቃጨቁትን ተሳፋሪዎች በመንገድ ላይ ማስወረድ" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ተሳፋሪዎቹን ቶሎ መዳረሻቸው ማድረስ" } }
+    - { text: { am: "ጭቅጭቁን ችላ ብሎ ትኩረቱን በሞባይል ጥሪ ላይ ማድረግ" } }
+  explanation: { am: "ሙቀትና አለመግባባት ለአደጋ ያጋልጣሉ፤ የአየር ማቀዝቀዣ በመጠቀም ሙቀቱን መቀነስ ሁኔታው ከመባባሱ በፊት የሚወሰድ ተገቢ እርምጃ ነው። (📖 4.1.2)" }
+
+- code: q-4.1.2-009
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F08"
+  text: { am: "አሽከርካሪው የሚሰራበትን አካባቢ ህብረተሰብ ባህል፣ እምነትና እሴት ማወቁ ምን ይጠቅማል?" }
+  options:
+    - { text: { am: "አደጋ የሚፈጥሩ ሁኔታዎችን ለመቀነስ ይረዳል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ ፍጆታ ይቀንሳል" } }
+    - { text: { am: "በከተማ ውስጥ የተሽከርካሪውን ፍጥነት ለመጨመር ያስችላል" } }
+    - { text: { am: "ከጉዞ በፊት የሚደረገውን የቴክኒክ ፍተሻ ያስቀራል" } }
+  explanation: { am: "የህብረተሰቡን ባህል፣ እምነትና እሴት በሚገባ ማወቅ አለመግባባትን በመቀነስ አደጋ የሚፈጥሩ ሁኔታዎችን ለመቀነስ ከሚረዱ እርምጃዎች አንዱ ነው። (📖 4.1.2)" }
+
+- code: q-4.1.2-010
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F02 fact:4.1.2-F09 fact:4.1.2-F11 fact:4.1.2-F10"
+  text: { am: "ከሚከተሉት ውስጥ አደጋ የሚፈጥሩ ሁኔታዎችን ለመቀነስ ከሚረዱ እርምጃዎች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከተሳፋሪዎች ጋር አለመግባባት መፍጠር" }, correct: true }
+    - { text: { am: "የማሽከርከር ብቃትን ማሳደግ" } }
+    - { text: { am: "ህግና ስርዓትን ማክበር" } }
+    - { text: { am: "የተሽከርካሪውን የውስጥ ምቾት ማሻሻል" } }
+  explanation: { am: "አለመግባባት መፍጠር ለአደጋ ያጋልጣል፤ ብቃትን ማሳደግ፣ ህግን ማክበርና የውስጥ ምቾትን ማሻሻል ግን አደጋን የሚቀንሱ እርምጃዎች ናቸው። (📖 4.1.2)" }
+
+- code: q-4.1.2-011
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F12"
+  text: { am: "አደጋን ለመቀነስ አሽከርካሪው እይታውንና ትኩረቱን በምን ላይ ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በስራው ላይ ብቻ" }, correct: true }
+    - { text: { am: "በተሳፋሪዎቹ ጭውውት ላይ" } }
+    - { text: { am: "በመንገድ ዳር ማስታወቂያዎች ላይ" } }
+    - { text: { am: "በሞባይል ስልኩ ላይ" } }
+  explanation: { am: "እይታንና ትኩረትን በስራው ላይ ብቻ ማድረግ አደጋ የሚፈጥሩ ሁኔታዎችን ለመቀነስ ይረዳል። (📖 4.1.2)" }
+
+- code: q-4.1.2-012
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F10"
+  text: { am: "የተሽከርካሪው ውስጣዊ ክፍል ለተሳፋሪዎችና ለአሽከርካሪው የማይመች ቢሆን አደጋን ለመቀነስ የሚመከረው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን የውስጥ ምቾት ማሻሻል" }, correct: true }
+    - { text: { am: "ፍጥነት ጨምሮ ጉዞውን ቶሎ ማጠናቀቅ" } }
+    - { text: { am: "ችግሩን ተላምዶ መቀጠል" } }
+    - { text: { am: "ተሳፋሪዎች እንዳያማርሩ ማስጠንቀቅ" } }
+  explanation: { am: "የተሽከርካሪውን የውስጥ ምቾት ማሻሻል አደጋ የሚፈጥሩ ሁኔታዎችን ለመቀነስ ከሚረዱ እርምጃዎች አንዱ ነው። (📖 4.1.2)" }
+
+- code: q-4.1.2-013
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F13"
+  text: { am: "ለአደጋ ምክንያት ሊሆኑ የሚችሉ ነገሮችን መለየት ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "አደጋው ከመድረሱ በፊት ቀድሞ" }, correct: true }
+    - { text: { am: "አደጋው ከደረሰ በኋላ" } }
+    - { text: { am: "ፖሊስ ሲጠይቅ" } }
+    - { text: { am: "ተሽከርካሪው ለዓመታዊ ምርመራ ሲቀርብ" } }
+  explanation: { am: "ለአደጋ ምክንያት ሊሆኑ የሚችሉ ነገሮችን ቀድሞ መለየት ከአደጋ ጋር ከተያያዙ መፍትሄዎች የመጀመሪያው ነው። (📖 4.1.2)" }
+
+- code: q-4.1.2-014
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F14"
+  text: { am: "ከሚከተሉት ውስጥ ከአደጋ ጋር የተያያዘ መፍትሄ ተብሎ የተጠቀሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሊከሰቱ የሚችሉትን የአደጋ ዓይነቶች ለይቶ ማወቅ" }, correct: true }
+    - { text: { am: "የደረሰ የአደጋ መረጃን ከፖሊስና ከሌሎች መደበቅ" } }
+    - { text: { am: "አደጋ እስኪደርስ ድረስ ጠብቆ ከዚያ በኋላ ምላሽ መስጠት" } }
+    - { text: { am: "የአደጋ ዓይነቶችን ማወቅ ለባለሙያ መተው" } }
+  explanation: { am: "ሊከሰቱ የሚችሉትን የአደጋ ዓይነቶች ለይቶ ማወቅ አሽከርካሪው አስቀድሞ እንዲዘጋጅ ያስችለዋል። (📖 4.1.2)" }
+
+- code: q-4.1.2-015
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F15"
+  text: { am: "አደጋን ለመከላከል አሽከርካሪው ፍጥነቱንና የተሽከርካሪውን ቦታ በተመለከተ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "አስተካክሎ መጠበቅና ያሉትን አማራጮች መጠቀም" }, correct: true }
+    - { text: { am: "ፍጥነቱን ከፍ አድርጎ ቦታውን በየጊዜው መቀያየር" } }
+    - { text: { am: "የመንገዱን መሀል ይዞ መጓዝ" } }
+    - { text: { am: "ፍጥነቱን የፊተኛውን ተሽከርካሪ አይቶ ብቻ መወሰን" } }
+  explanation: { am: "ፍጥነትንና የተሽከርካሪውን ቦታ አስተካክሎ መጠበቅና አደጋን ለመከላከል ያሉትን አማራጮች መጠቀም ከአደጋ ጋር የተያያዘ መፍትሄ ነው። (📖 4.1.2)" }
+
+- code: q-4.1.2-016
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F16"
+  text: { am: "ከአደጋ ጋር ከተያያዙ መፍትሄዎች መካከል ተሽከርካሪውን በተመለከተ የተጠቀሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው በቴክኒክ ረገድ ብቁ መሆኑን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን የሚፈትሹት ሲበላሽ መሆኑን ማረጋገጥ" } }
+    - { text: { am: "የተሽከርካሪውን ፍተሻ ለዓመታዊ ምርመራ መተው" } }
+    - { text: { am: "ተሽከርካሪውን ከአቅሙ በላይ መጫን" } }
+  explanation: { am: "ተሽከርካሪው በቴክኒክ ረገድ ብቁ መሆኑን ማረጋገጥ ከአደጋ ጋር ከተያያዙ መፍትሄዎች አንዱ ነው። (📖 4.1.2)" }
+
+- code: q-4.1.2-017
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.2-F19"
+  text: { am: "በየጊዜው መታየት ያለባቸውን የተሽከርካሪ ክፍሎች መፈተሽ ከአደጋ ጋር ከተያያዙ መፍትሄዎች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በየጊዜው የሚፈተሹ ክፍሎችን መፈተሽ ብልሽት አደጋ ከማድረሱ በፊት እንዲታወቅ ያደርጋል። (📖 4.1.2)" }
+
+- code: q-4.1.2-018
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F17"
+  text: { am: "አሽከርካሪው ከመጓዙ በፊት ስለሚጓዝበት መንገድ ሁኔታ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በቂ መረጃ መያዝ" }, correct: true }
+    - { text: { am: "ምንም መረጃ ሳይዝ መነሳት" } }
+    - { text: { am: "መረጃውን ለተሳፋሪዎች መተው" } }
+    - { text: { am: "ከጉዞ በኋላ መረጃ መሰብሰብ" } }
+  explanation: { am: "ስለሚጓዙበት መንገድ ሁኔታ በቂ መረጃ መያዝ ከአደጋ ጋር ከተያያዙ መፍትሄዎች አንዱ ነው። (📖 4.1.2)" }
+
+- code: q-4.1.2-019
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F18"
+  text: { am: "ከአደጋ ጋር በተያያዙ መፍትሄዎች መሰረት አሽከርካሪው ምን ዓይነት መሆን አለበት?" }
+  options:
+    - { text: { am: "ንቁና ፈጣን ምላሽ ሰጪ" }, correct: true }
+    - { text: { am: "ዘገምተኛና ለሁኔታዎች ግድየለሽ" } }
+    - { text: { am: "ቁጡና ተከራካሪ" } }
+    - { text: { am: "ቸልተኛና ዝምተኛ" } }
+  explanation: { am: "ንቁና ፈጣን ምላሽ ሰጪ መሆን አሽከርካሪው አደጋን በጊዜ እንዲከላከል ይረዳዋል። (📖 4.1.2)" }
+
+- code: q-4.1.2-020
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F20"
+  text: { am: "ከአደጋ ጋር ከተያያዙ መፍትሄዎች ውስጥ አደጋ ከደረሰ በኋላ የሚወሰደው የትኛው ነው?" }
+  options:
+    - { text: { am: "የመጀመሪያ ደረጃ እርዳታ መስጠትና ቀጣይ እርምጃ መውሰድ" }, correct: true }
+    - { text: { am: "ሊከሰቱ የሚችሉትን የአደጋ ዓይነቶች ቀድሞ ለይቶ ማወቅ" } }
+    - { text: { am: "ስለሚጓዙበት መንገድ ሁኔታ ከጉዞ በፊት በቂ መረጃ መያዝ" } }
+    - { text: { am: "ተሽከርካሪው በቴክኒክ ረገድ ብቁ መሆኑን አስቀድሞ ማረጋገጥ" } }
+  explanation: { am: "የመጀመሪያ ደረጃ እርዳታ መስጠትና ቀጣይ እርምጃዎችን መውሰድ አደጋ ከደረሰ በኋላ የሚደረግ ነው፤ ሌሎቹ አደጋ ከመድረሱ በፊት የሚወሰዱ ናቸው። (📖 4.1.2)" }
+
+- code: q-4.1.2-021
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F21"
+  text: { am: "አደጋ ከደረሰ በኋላ መሰረታዊና የመጀመሪያ ደረጃ እርዳታ መስጠት ለአሽከርካሪው ምንድን ነው?" }
+  options:
+    - { text: { am: "ከአሽከርካሪው የሚጠበቅ ሙያዊ ግዴታ" }, correct: true }
+    - { text: { am: "የህክምና ባለሙያዎች ብቻ ስራ" } }
+    - { text: { am: "አሽከርካሪው ከፈለገ የሚሰራው ተግባር" } }
+    - { text: { am: "በህግ የተከለከለ ተግባር" } }
+  explanation: { am: "አደጋ ከደረሰ በኋላ መሰረታዊና የመጀመሪያ ደረጃ እርዳታ መስጠት ከአሽከርካሪው የሚጠበቅ ሙያዊ ግዴታ ነው። (📖 4.1.2)" }
+
+- code: q-4.1.2-022
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.2-F21"
+  text: { am: "አደጋ ሲደርስ የመጀመሪያ ደረጃ እርዳታ መስጠት የህክምና ባለሙያዎች ብቻ ኃላፊነት ስለሆነ አሽከርካሪው እስኪደርሱ መጠበቅ አለበት።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መሰረታዊ የመጀመሪያ ደረጃ እርዳታ መስጠት የአሽከርካሪውም ሙያዊ ግዴታ ነው። (📖 4.1.2)" }
+
+- code: q-4.1.2-023
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F22"
+  text: { am: "የመጀመሪያ እርዳታ አሰጣጥ የሚያዘውን ቅደም ተከተል ተከትሎ እርዳታ መስጠት ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "በተጎጂው ላይ የደረሰውን የጉዳት መጠን ይቀንሳል" }, correct: true }
+    - { text: { am: "የአደጋውን ሪፖርት ማቅረብ ያስቀራል" } }
+    - { text: { am: "ተጎጂውን ወደ ህክምና መውሰድ ያስቀራል" } }
+    - { text: { am: "አሽከርካሪውን ከህግ ተጠያቂነት ነጻ ያደርጋል" } }
+  explanation: { am: "እርዳታን በትክክለኛው ቅደም ተከተል መስጠት በተጎጂው ላይ የደረሰው ጉዳት እንዲቀንስ ያደርጋል። (📖 4.1.2)" }
+
+- code: q-4.1.2-024
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.2-F18 fact:4.1.2-F15"
+  text: { am: "ከፊት የሚሄድ ተሽከርካሪ ድንገት ፍሬን ቢይዝ አደጋውን ለማስወገድ ከአደጋ ጋር ከተያያዙ መፍትሄዎች መካከል የሚያግዘው የትኛው ነው?" }
+  options:
+    - { text: { am: "ንቁና ፈጣን ምላሽ ሰጪ መሆንና ፍጥነትን አስተካክሎ መጠበቅ" }, correct: true }
+    - { text: { am: "ትኩረትን በሞባይል ስልክ ላይ አድርጎ በተመሳሳይ ፍጥነት መጓዝ" } }
+    - { text: { am: "ከፊተኛው ተሽከርካሪ ጋር በጣም ተጠግቶ ርቀትን ሳይጠብቁ መጓዝ" } }
+    - { text: { am: "ፍጥነትን ድንገት ጨምሮ በተቃራኒ መስመር ከጎኑ ለማለፍ መሞከር" } }
+  explanation: { am: "ንቁና ፈጣን ምላሽ ሰጪ መሆንና ፍጥነትንና ቦታን አስተካክሎ መጠበቅ ድንገተኛ ሁኔታን በጊዜ ለመቋቋም ያስችላል። (📖 4.1.2)" }

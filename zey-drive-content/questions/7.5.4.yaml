@@ -1,0 +1,318 @@
+# Questions whose primary book section is 7.5.4 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.5.4.md. Upserted by code.
+
+- code: q-7.5.4-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F01"
+  text: { am: "የፈሳሽ ጭነት አሽከርካሪዎች የተሽከርካሪውን ቴክኒካዊ ብቃት አስቀድመው ማዘጋጀት ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በጉዞ ላይ ክፍሎች ቢበላሹ ጉዳት ሊደርስ ስለሚችል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የመጫን አቅም ከተፈቀደው በላይ ለመጨመር" } }
+    - { text: { am: "የነዳጁን የመለያ ቀለም ከመቀየር ለመጠበቅ" } }
+    - { text: { am: "በመድረሻው ላይ የሰነድ ርክክብ እንዳያስፈልግ ለማድረግ" } }
+  explanation: { am: "በጉዞ ወቅት የተሽከርካሪ ክፍሎች ቢበላሹ በተሽከርካሪው ላይ ጉዳት ሊደርስ ስለሚችል ቴክኒካዊ ብቃቱ አስቀድሞ በደንብ መዘጋጀት አለበት። (📖 7.5.4)" }
+
+- code: q-7.5.4-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F03 fact:7.5.4-F04 fact:7.5.4-F05"
+  text: { am: "ጉዞ ከመጀመሩ በፊት ጎማዎችን በተመለከተ ከሚረጋገጡት ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የጎማዎቹ ቀለም አንድ ዓይነት መሆኑ" }, correct: true }
+    - { text: { am: "የሁሉም ጎማዎች ጥርስ አለመበላቱ" } }
+    - { text: { am: "በሁሉም ጎማዎች ላይ በቂ ነፋስ መሞላቱ" } }
+    - { text: { am: "የሁሉም ጎማ ብሎኖች ሙሉ መሆናቸውና መጥበቃቸው" } }
+  explanation: { am: "ከጉዞ በፊት የጎማ ጥርስ አለመበላቱ፣ በሁሉም ጎማዎች በቂ ነፋስ መኖሩና ብሎኖቹ ሙሉና የጠበቁ መሆናቸው ይረጋገጣል። የጎማ ቀለም አይጠቀስም። (📖 7.5.4)" }
+
+- code: q-7.5.4-003
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.4-F03"
+  text: { am: "ጉዞ ከመጀመሩ በፊት የጎማ ጥርስ አለመበላቱን ማረጋገጥ ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የጎማ ጥርስ አለመበላቱ ከጉዞ በፊት ከሚደረጉ የጎማ ጥንቃቄዎች አንዱ ነው። (📖 7.5.4)" }
+
+- code: q-7.5.4-004
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.4-F04"
+  text: { am: "ከጉዞ በፊት በቂ ነፋስ መኖሩን ማረጋገጥ የሚያስፈልገው በፊት ጎማዎች ላይ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በሁሉም የተሽከርካሪ ጎማዎች ላይ በቂ ነፋስ መሞላቱ መረጋገጥ አለበት። (📖 7.5.4)" }
+
+- code: q-7.5.4-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F05"
+  text: { am: "ጉዞ ከመጀመሩ በፊት የጎማ ብሎኖችን በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ሙሉ መሆናቸውና መጥበቃቸው" }, correct: true }
+    - { text: { am: "መላላታቸው" } }
+    - { text: { am: "ዝገት እንዳይዛቸው አዲስ ቀለም መቀባታቸው" } }
+    - { text: { am: "ግማሾቹ ብቻ ተገጥመው መኖራቸው" } }
+  explanation: { am: "ከጉዞ በፊት የጎማ ብሎኖች ሙሉ መሆናቸውና መጥበቃቸው መረጋገጥ አለበት። (📖 7.5.4)" }
+
+- code: q-7.5.4-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F06"
+  text: { am: "በአግባቡ የማይሰራ ፍሬን በነዳጅ ጭነት ተሽከርካሪ ላይ ምን አደጋ ሊያስከትል ይችላል?" }
+  options:
+    - { text: { am: "ከጎማ ጋር በሚፈጥረው ሙቀት እሳት ሊያስነሳ ይችላል" }, correct: true }
+    - { text: { am: "በጋኑ ውስጥ ያለውን የነዳጅ ቀለም ሊቀይር ይችላል" } }
+    - { text: { am: "የማጠራቀሚያ ጋኑ በፍጥነት እንዲዝግ ያደርጋል" } }
+    - { text: { am: "ፍሬን ከጋኑ ስለራቀ ምንም አደጋ አያስከትልም" } }
+  explanation: { am: "በአግባቡ የማይሰራ ፍሬን ከጎማ ጋር በሚፈጥረው ግንኙነት አላስፈላጊ ሙቀት ስለሚፈጠር የእሳት አደጋ ሊያስነሳ ይችላል። (📖 7.5.4)" }
+
+- code: q-7.5.4-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F07"
+  text: { am: "የፍሬን ክትትልን በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሁሉም የእግር ፍሬኖች መያዛቸውን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ፍሬኑን በዓመት አንድ ጊዜ ብቻ መፈተሽ" } }
+    - { text: { am: "በጉዞ ወቅት ፍሬኑን በየጊዜው በድንገት አጥብቆ መያዝ" } }
+    - { text: { am: "በቁልቁለት መንገድ የእግር ፍሬንን ብቻ ያለማቋረጥ መጠቀም" } }
+  explanation: { am: "ሁሉም የተሽከርካሪ እግር ፍሬኖች መያዛቸው መረጋገጥ አለበት። በጉዞ ወቅት ፍሬን ቀስ በቀስ ይያዛል፤ በቁልቁለትም የእግርና የሞተር ፍሬን ተመጣጥነው ይሰራሉ። (📖 7.5.4)" }
+
+- code: q-7.5.4-008
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F09"
+  text: { am: "በጉዞ ላይ ተሽከርካሪውን አቁሞ በፍሬን ክፍሎች ላይ ምን ማረጋገጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ሙቀት አለመኖሩን" }, correct: true }
+    - { text: { am: "ቀለማቸው አለመደብዘዙን" } }
+    - { text: { am: "ውሃ መኖሩን" } }
+    - { text: { am: "ቅባት መቀባታቸውን" } }
+  explanation: { am: "በጉዞ ላይ ተሽከርካሪውን አቁሞ በፍሬን ክፍሎች ላይ ሙቀት አለመኖሩን ማረጋገጥ ያስፈልጋል፤ ሙቀቱ እሳት ሊያስነሳ ይችላልና። (📖 7.5.4)" }
+
+- code: q-7.5.4-009
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F06 fact:7.5.4-F09"
+  text: { am: "አንድ የነዳጅ ቦቴ አሽከርካሪ ረጅም መንገድ ከተጓዘ በኋላ ተሽከርካሪውን አቁሞ ፍሬኑን የሚፈትሸው ምን ለማረጋገጥ ነው?" }
+  options:
+    - { text: { am: "እሳት ሊያስነሳ የሚችል ሙቀት አለመኖሩን" }, correct: true }
+    - { text: { am: "የፍሬን ክፍሎቹ ቀለም በአቧራ አለመቀየሩን" } }
+    - { text: { am: "በፍሬን ክፍሎቹ ላይ በቂ የማቀዝቀዣ ውሃ መኖሩን" } }
+    - { text: { am: "የፍሬን ፔዳሉ ከጭቃና ከአቧራ መጽዳቱን" } }
+  explanation: { am: "ፍሬን በአግባቡ ካልሰራ አላስፈላጊ ሙቀት ፈጥሮ እሳት ሊያስነሳ ስለሚችል በጉዞ ላይ ቆሞ በፍሬን ክፍሎች ላይ ሙቀት አለመኖሩ ይረጋገጣል። (📖 7.5.4)" }
+
+- code: q-7.5.4-010
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F10"
+  text: { am: "በጉዞ ወቅት ፍሬንን እንዴት መያዝ ይገባል?" }
+  options:
+    - { text: { am: "ቀስ በቀስ" }, correct: true }
+    - { text: { am: "በድንገትና አጥብቆ" } }
+    - { text: { am: "በቁልቁለት ላይ ብቻ" } }
+    - { text: { am: "ሞተሩን አጥፍቶ" } }
+  explanation: { am: "በጉዞ ወቅት ፍሬንን ቀስ በቀስ መያዝ ያስፈልጋል። (📖 7.5.4)" }
+
+- code: q-7.5.4-011
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F11"
+  text: { am: "ነዳጅ የጫነ ተሽከርካሪ በቁልቁለት መንገድ ሲወርድ የትኞቹን ፍሬኖች አመጣጥኖ መጠቀም አለበት?" }
+  options:
+    - { text: { am: "የእግር ፍሬንንና የሞተር ፍሬንን" }, correct: true }
+    - { text: { am: "የእጅ ፍሬንን ብቻ" } }
+    - { text: { am: "የእግር ፍሬንን ብቻ" } }
+    - { text: { am: "የእጅ ፍሬንንና የፊት እግር ፍሬንን" } }
+  explanation: { am: "በቁልቁለት መንገድ የእግር ፍሬንንና የሞተር ፍሬንን አመጣጥኖ መጠቀም ያስፈልጋል። (📖 7.5.4)" }
+
+- code: q-7.5.4-012
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F12"
+  text: { am: "ነዳጅ የሚያስተላልፉ ክፍሎች ነዳጅ ቢያንጠባጥቡ ዋናው አደጋ ምንድን ነው?" }
+  options:
+    - { text: { am: "በሙቀት ምክንያት በቀላሉ እሳት ሊነሳ ይችላል" }, correct: true }
+    - { text: { am: "ነዳጁ ጎማዎቹ ላይ ፈስሶ ነፋስ ያጣሉ" } }
+    - { text: { am: "ነዳጁ ከሞተሩ ዘይት ጋር ተቀላቅሎ ዘይቱ ይጨምራል" } }
+    - { text: { am: "የፈሰሰው ነዳጅ ፍሬኑን ያቀዘቅዘዋል" } }
+  explanation: { am: "ነዳጅ የሚያስተላልፉ ክፍሎች ነዳጅ ቢያንጠባጥቡ ወይም ቢያፈሱ በሙቀት ምክንያት በቀላሉ እሳት ሊነሳ ይችላል። (📖 7.5.4)" }
+
+- code: q-7.5.4-013
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F13"
+  text: { am: "የነዳጅ ፍሳሽ አለመኖሩን ተሽከርካሪውን አቁሞ ማረጋገጥ የሚያስፈልገው መቼ ነው?" }
+  options:
+    - { text: { am: "ከጉዞ በፊትና በጉዞ ወቅት" }, correct: true }
+    - { text: { am: "ከጉዞ በፊት ብቻ" } }
+    - { text: { am: "ጉዞው ካለቀ በኋላ ብቻ" } }
+    - { text: { am: "ሌሎች ሰዎች ሲነግሩት ብቻ" } }
+  explanation: { am: "ከጉዞ በፊትና በጉዞ ወቅት ተሽከርካሪውን አቁሞ ምንም የነዳጅ ፍሳሽ አለመኖሩን ማረጋገጥ ያስፈልጋል። (📖 7.5.4)" }
+
+- code: q-7.5.4-014
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F14"
+  text: { am: "ከነዳጅ አስተላላፊ ክፍሎች በተጨማሪ የነዳጅ ማጠራቀሚያ ቫልቮችን በተመለከተ ምን መታየት አለበት?" }
+  options:
+    - { text: { am: "በትክክል መዘጋታቸውና የሚያፈስ አለመኖሩ" }, correct: true }
+    - { text: { am: "ትነቱ እንዲወጣ በጉዞ ወቅት ክፍት መሆናቸው" } }
+    - { text: { am: "በነዳጁ ዓይነት በተለያየ ቀለም መለየታቸው ብቻ" } }
+    - { text: { am: "በግማሽ መከፈታቸው" } }
+  explanation: { am: "የነዳጅ ማጠራቀሚያ ቫልቮች በትክክል መዘጋታቸውና የሚያፈስ አለመኖሩ መታየት አለበት። (📖 7.5.4)" }
+
+- code: q-7.5.4-015
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F15"
+  text: { am: "የሞተር ሙቀት ከፍ ማለቱ በነዳጅ ጭነት ተሽከርካሪ ላይ ምን አደጋ ሊያስከትል ይችላል?" }
+  options:
+    - { text: { am: "በነዳጅ አስተላላፊ ክፍሎች ላይ እሳት ሊነሳ ይችላል" }, correct: true }
+    - { text: { am: "ጋኑ በራሱ ባዶ ይሆናል" } }
+    - { text: { am: "በጋኑ ውስጥ ያለው ነዳጅ ወደ ውሃነት ይቀየራል" } }
+    - { text: { am: "ሞተሩ ከጋኑ ስለተለየ ምንም አደጋ አያስከትልም" } }
+  explanation: { am: "የተሽከርካሪው ሙቀት ከፍ ሲል በነዳጅ አስተላላፊ ክፍሎች ላይ እሳት ተነስቶ ተሽከርካሪውን ሊጎዳ ይችላል። (📖 7.5.4)" }
+
+- code: q-7.5.4-016
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F16"
+  text: { am: "የሞተር ሙቀትን ለመቆጣጠር ከጉዞ በፊትና በጉዞ ወቅት በቂ መሆኑ መታየት ያለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "የራዲያተር ውሃ" }, correct: true }
+    - { text: { am: "የፍሬን ሸራ ቀለም" } }
+    - { text: { am: "የሰነዶች ብዛት" } }
+    - { text: { am: "የማራገፊያ ሆዝ ርዝመት" } }
+  explanation: { am: "የሞተሩን ሙቀት ለመቆጣጠር በቂ የራዲያተር ውሃ መኖሩ መታየት አለበት። (📖 7.5.4)" }
+
+- code: q-7.5.4-017
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F17"
+  text: { am: "የሞተሩ ሙቀት ከፍ እንዳይል ከጉዞ በፊትና በጉዞ ላይ ከሚታዩት ውስጥ የትኛው ነው?" }
+  options:
+    - { text: { am: "በቂ የሞተር ዘይት መኖሩ" }, correct: true }
+    - { text: { am: "የማጠራቀሚያ ጋኑ ቀለም ጥራት" } }
+    - { text: { am: "የጎማ ብሎኖች ቀለም" } }
+    - { text: { am: "የጭነት ሰነዶቹ በሙሉ መሟላት" } }
+  explanation: { am: "ከጉዞ በፊትና በጉዞ ወቅት በቂ የሞተር ዘይት መኖሩ መታየት አለበት፤ ይህም የሞተሩን ሙቀት ለመቆጣጠር ይረዳል። (📖 7.5.4)" }
+
+- code: q-7.5.4-018
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F18"
+  text: { am: "የሞተሩ የሙቀት መጠን ትክክል መሆኑን ለማየት ሞተሩ እንዴት ይሰራል?" }
+  options:
+    - { text: { am: "በሚኒሞ (በዝቅተኛ ዙር)" }, correct: true }
+    - { text: { am: "በከፍተኛ ዙር" } }
+    - { text: { am: "ዳገት እየወጣ በሙሉ ጭነት" } }
+    - { text: { am: "ለአጭር ጊዜ አስነስቶ በማጥፋት" } }
+  explanation: { am: "ሞተሩን በሚኒሞ አሰርቶ የሙቀት መጠኑ ትክክል መሆኑን ማየት ያስፈልጋል። (📖 7.5.4)" }
+
+- code: q-7.5.4-019
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F19"
+  text: { am: "በጉዞ ወቅት የሞተሩን ሙቀት ለመከታተል የትኛውን መመልከት ያስፈልጋል?" }
+  options:
+    - { text: { am: "የሞተር ሙቀት ማመላከቻ ጌጅን" }, correct: true }
+    - { text: { am: "የነዳጅ ጋኑን ክዳን" } }
+    - { text: { am: "የፍጥነትና የርቀት መለኪያውን ብቻ" } }
+    - { text: { am: "የጎማ ብሎኖችን" } }
+  explanation: { am: "በጉዞ ወቅት የሞተር ሙቀት ማመላከቻ ጌጁን መከታተል ያስፈልጋል። (📖 7.5.4)" }
+
+- code: q-7.5.4-020
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.4-F15 fact:7.5.4-F19"
+  text: { am: "በጉዞ ላይ የሞተር ሙቀት ማመላከቻ ጌጁ ከወትሮው ከፍ ብሎ ቢያሳይ በነዳጅ ቦቴ ላይ ዋናው ስጋት ምንድን ነው?" }
+  options:
+    - { text: { am: "በነዳጅ አስተላላፊ ክፍሎች ላይ የእሳት መነሳት" }, correct: true }
+    - { text: { am: "ከሙቀቱ የተነሳ ጎማዎቹ ነፋስ ማጣታቸው" } }
+    - { text: { am: "በጋኑ ውስጥ ያለው የነዳጅ ቀለም መቀየሩ" } }
+    - { text: { am: "የፍሬን ክፍሎቹ ከልክ በላይ መቀዝቀዛቸው" } }
+  explanation: { am: "ጌጁን የምንከታተለው የሞተር ሙቀት ከፍ ሲል በነዳጅ አስተላላፊ ክፍሎች ላይ እሳት ተነስቶ ተሽከርካሪውን ሊጎዳ ስለሚችል ነው። (📖 7.5.4)" }

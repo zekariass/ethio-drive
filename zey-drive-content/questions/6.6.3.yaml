@@ -1,0 +1,48 @@
+# Questions whose primary book section is 6.6.3 (emergency prevention and safety procedures).
+# Written in our own words against facts/6.6.3.md. Upserted by code.
+
+- code: q-6.6.3-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.3-F01"
+  text: { am: "በደረቅ ጭነት ትራንስፖርት ተገቢው ጥንቃቄ ካልተደረገ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "ጭነቱ የመበላሸትና አደጋ የማስከተል እድሉ ከፍተኛ ይሆናል" }, correct: true }
+    - { text: { am: "ጭነቱ በፍጥነትና ያለ ወጪ መድረሻው የመድረስ እድሉ ከፍተኛ ይሆናል" } }
+    - { text: { am: "የጭነቱ ክብደት የመቀነስ እድሉ ከፍተኛ ይሆናል" } }
+    - { text: { am: "የጉዞው ወጪ የመቀነስ እድሉ ከፍተኛ ይሆናል" } }
+  explanation: { am: "ጭነት ከአንድ ቦታ ወደ ሌላ ሲጓጓዝ ተገቢው ጥንቃቄ ካልተደረገ የመበላሸትና አደጋ የማስከተል እድሉ ከፍተኛ ነው። (📖 6.6.3)" }
+
+- code: q-6.6.3-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.3-F02"
+  text: { am: "የደረቅ ጭነት አሽከርካሪዎች የጥንቃቄ እርምጃ መውሰድ ያለባቸው በየትኛው ወቅት ነው?" }
+  options:
+    - { text: { am: "በመጫን፣ በማጓጓዝና በማራገፍ ወቅት" }, correct: true }
+    - { text: { am: "በመጫንና በማጓጓዝ ወቅት ብቻ" } }
+    - { text: { am: "በማጓጓዝና በማራገፍ ወቅት ብቻ" } }
+    - { text: { am: "በመጫንና በማራገፍ ወቅት ብቻ" } }
+  explanation: { am: "በዘርፉ የተሰማሩ አሽከርካሪዎች በመጫን፣ በማጓጓዝና በማራገፍ ወቅት ተገቢውን የጥንቃቄ እርምጃ መውሰድ አለባቸው። (📖 6.6.3)" }
+
+- code: q-6.6.3-003
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.6.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.6.3-F02"
+  text: { am: "ጭነቱ በትክክል ከተጫነ በጉዞና በማራገፍ ወቅት ተጨማሪ ጥንቃቄ አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጥንቃቄ በመጫን ወቅት ብቻ ሳይሆን በማጓጓዝና በማራገፍ ወቅትም ያስፈልጋል። (📖 6.6.3)" }

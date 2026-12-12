@@ -1,0 +1,158 @@
+# Questions whose primary book section is 2.0 (chapter 2 introduction: basic definitions and aim of driving psychology).
+# Written in our own words against facts/2.0.md. Upserted by code.
+
+- code: q-2.0-001
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.0-F02"
+  text: { am: "ስነ-ባህሪ የሚባለው የእውቀት ዘርፍ ምንን ያጠናል?" }
+  options:
+    - { text: { am: "ባህሪንና የአዕምሮ አስተሳሰብ ሂደትን በሳይንሳዊ መንገድ" }, correct: true }
+    - { text: { am: "የተሽከርካሪዎችን የሞተር አሰራርና ጥገና በዝርዝርና በተግባር" } }
+    - { text: { am: "የመንገዶችን አሰራርና የግንባታቸውን ጥራት" } }
+    - { text: { am: "የትራፊክ ቅጣቶችንና የህግ ድንጋጌዎችን ብቻ" } }
+  explanation: { am: "ስነ-ባህሪ ባህሪንና የአዕምሮ አስተሳሰብ ሂደትን በሳይንሳዊ መንገድ የሚያጠና የእውቀት ዘርፍ ነው። (📖 2.0)" }
+
+- code: q-2.0-002
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.0-F02"
+  text: { am: "የስነ-ባህሪ ጥናት ዋና ርዕሰ ጉዳዮች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ባህሪና የአስተሳሰብ ሂደት" }, correct: true }
+    - { text: { am: "የመንገድ ምልክቶችና የትራፊክ መብራቶች" } }
+    - { text: { am: "የተሽከርካሪ ክፍሎችና ጥገናቸው" } }
+    - { text: { am: "የመንገድ ስፋትና የትራፊክ ብዛት" } }
+  explanation: { am: "ስነ-ባህሪ የሚያጠናው ባህሪንና የአስተሳሰብ ሂደትን ነው፤ እነዚህ ሁለቱ የጥናቱ ርዕሰ ጉዳዮች ናቸው። (📖 2.0)" }
+
+- code: q-2.0-003
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.0-F03"
+  text: { am: "ከሚከተሉት ውስጥ \"ባህሪ\" በሚለው ትርጓሜ ውስጥ የማይካተተው የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪው የቴክኒክ ሁኔታ" }, correct: true }
+    - { text: { am: "የሰውየው አመለካከት" } }
+    - { text: { am: "የሰውየው ስሜትና ተነሳሽነት" } }
+    - { text: { am: "የሰውየው እውቀትና ችሎታ" } }
+  explanation: { am: "ባህሪ አስተሳሰብን፣ አመለካከትን፣ እውቀትን፣ ችሎታን፣ ስሜትን፣ ተነሳሽነትንና ማንኛውንም ድርጊት ያጠቃልላል። የተሽከርካሪ የቴክኒክ ሁኔታ የሰው ባህሪ አካል አይደለም። (📖 2.0)" }
+
+- code: q-2.0-004
+  type: TRUE_FALSE
+  topic: behaviour.aspects
+  sections: ["2.0"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.0-F03"
+  text: { am: "ባህሪ የሚባለው በዓይን የሚታይ ድርጊት ብቻ ሲሆን አስተሳሰብንና ስሜትን አያካትትም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ባህሪ ድርጊትን ብቻ ሳይሆን አስተሳሰብን፣ አመለካከትን፣ እውቀትን፣ ችሎታን፣ ስሜትንና ተነሳሽነትን ያካትታል። (📖 2.0)" }
+
+- code: q-2.0-005
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.0-F04"
+  text: { am: "የማሽከርከር ስነ-ባህሪ ምንን ያጠናል?" }
+  options:
+    - { text: { am: "አሽከርካሪዎች በሚያሽከረክሩበት ወቅት የሚያሳዩትን ባህሪ" }, correct: true }
+    - { text: { am: "ተሽከርካሪዎች በመንገድ ላይ የሚያሳዩትን የቴክኒክ ብልሽት" } }
+    - { text: { am: "መንገዶች ለትራፊክ ፍሰት ያላቸውን ምቹነት" } }
+    - { text: { am: "የትራፊክ ፖሊሶች የሚጽፏቸውን የቅጣት ዓይነቶች" } }
+  explanation: { am: "የማሽከርከር ስነ-ባህሪ አሽከርካሪዎች በሚያሽከረክሩበት ወቅት የሚያሳዩትን ባህሪ የሚያጠና የስነ-ባህሪ ንዑስ ዘርፍ ነው። (📖 2.0)" }
+
+- code: q-2.0-006
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.0-F04"
+  text: { am: "የማሽከርከር ስነ-ባህሪ የየትኛው የእውቀት ዘርፍ ንዑስ ዘርፍ ነው?" }
+  options:
+    - { text: { am: "የስነ-ባህሪ" }, correct: true }
+    - { text: { am: "የመንገድ ምህንድስና" } }
+    - { text: { am: "የተሽከርካሪ ቴክኖሎጂ" } }
+    - { text: { am: "የትራፊክ ህግ" } }
+  explanation: { am: "የማሽከርከር ስነ-ባህሪ የአሽከርካሪዎችን ባህሪ ስለሚያጠና የስነ-ባህሪ ንዑስ ዘርፍ ነው። (📖 2.0)" }
+
+- code: q-2.0-007
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.0-F05"
+  text: { am: "የማሽከርከር ስነ-ባህሪ ዋና ዓላማ ምንድን ነው?" }
+  options:
+    - { text: { am: "በአሽከርካሪዎች የሚደርስ አደጋን መቀነስ" }, correct: true }
+    - { text: { am: "የአሽከርካሪዎችን የማሽከርከር ፍጥነት ማሳደግ" } }
+    - { text: { am: "የተሽከርካሪዎችን የነዳጅ ፍጆታና ወጪ መቀነስ" } }
+    - { text: { am: "የመንጃ ፈቃድ ፈተናን ቀላልና አጭር ማድረግ" } }
+  explanation: { am: "የማሽከርከር ስነ-ባህሪ ዋና ዓላማ በአሽከርካሪዎች የሚደርስ አደጋን መቀነስ ነው። (📖 2.0)" }
+
+- code: q-2.0-008
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.0-F06"
+  text: { am: "የማሽከርከር ስነ-ባህሪ ዓላማው በዋናነት የሚሳካው በምን መንገድ ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪዎችን ባህሪ በማስተካከል" }, correct: true }
+    - { text: { am: "ተጨማሪ መንገዶችን በመገንባት" } }
+    - { text: { am: "የትራፊክ ቅጣትን በማክበድ" } }
+    - { text: { am: "የተሽከርካሪ ቴክኖሎጂን በማሻሻል" } }
+  explanation: { am: "አደጋን የመቀነሱ ዓላማ በዋናነት የሚሳካው የአሽከርካሪዎችን ባህሪ በማስተካከል ነው፤ ትኩረቱ በአሽከርካሪው ባህሪ ላይ ነው። (📖 2.0)" }
+
+- code: q-2.0-009
+  type: TRUE_FALSE
+  topic: behaviour.aspects
+  sections: ["2.0"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.0-F05 fact:2.0-F06"
+  text: { am: "የማሽከርከር ስነ-ባህሪ በአሽከርካሪዎች የሚደርስን አደጋ ለመቀነስ በዋናነት የአሽከርካሪዎችን ባህሪ ማስተካከል ላይ ያተኩራል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ዓላማው በአሽከርካሪዎች የሚደርስ አደጋን መቀነስ ሲሆን ይህም በዋናነት የሚሳካው ባህሪያቸውን በማስተካከል ነው። (📖 2.0)" }
+
+- code: q-2.0-010
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.0"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.0-F05 fact:2.0-F06"
+  text: { am: "አንድ የማሰልጠኛ ተቋም የማሽከርከር ስነ-ባህሪን ተጠቅሞ አደጋን መቀነስ ይፈልጋል። ከዚህ ዘርፍ ዓላማ ጋር የሚስማማው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "የሰልጣኞችን የማሽከርከር ባህሪ በማስተካከል ላይ ማተኮር" }, correct: true }
+    - { text: { am: "ሰልጣኞች የሞተር ክፍሎችን በቃል እንዲይዙ ማድረግ ላይ ብቻ ማተኮር" } }
+    - { text: { am: "ሰልጣኞች በከፍተኛ ፍጥነት እንዲያሽከረክሩ ማለማመድ ላይ ማተኮር" } }
+    - { text: { am: "ሰልጣኞች አዲስ ተሽከርካሪ ብቻ እንዲጠቀሙ ማድረግ ላይ ማተኮር" } }
+  explanation: { am: "የማሽከርከር ስነ-ባህሪ በአሽከርካሪዎች የሚደርስ አደጋን የሚቀንሰው በዋናነት የአሽከርካሪዎችን ባህሪ በማስተካከል ነው። (📖 2.0)" }

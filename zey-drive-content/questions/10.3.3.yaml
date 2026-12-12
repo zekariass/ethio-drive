@@ -1,0 +1,142 @@
+# Questions whose primary book section is 10.3.3 (priority at crossroads and junctions).
+# Written in our own words against facts/10.3.3.md. Upserted by code.
+
+- code: q-10.3.3-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.3-F01"
+  text: { am: "ሁለት ተሽከርካሪዎች መስቀለኛ መንገድ ላይ አብረው ገቡ። ቅድሚያ ያለው የትኛው ነው?" }
+  options:
+    - { text: { am: "በቀኝ በኩል ያለው ተሽከርካሪ" }, correct: true }
+    - { text: { am: "በግራ በኩል ያለው ተሽከርካሪ" } }
+    - { text: { am: "መጠኑ ትልቅ የሆነው ተሽከርካሪ" } }
+    - { text: { am: "ፍጥነቱ የበለጠው ተሽከርካሪ" } }
+  explanation: { am: "መስቀለኛ መንገድ ላይ አብረው ከገቡ ተሽከርካሪዎች መካከል በቀኝ በኩል ላለው ቅድሚያ ይሰጣል። (📖 10.3.3)" }
+
+- code: q-10.3.3-002
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.3-F01"
+  text: { am: "መስቀለኛ መንገድ ላይ አብረው ከገቡ ተሽከርካሪዎች መካከል ቅድሚያ የሚያገኘው በግራ በኩል ያለው ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አብረው ከገቡ ተሽከርካሪዎች መካከል ቅድሚያ የሚሰጠው በቀኝ በኩል ላለው ነው። (📖 10.3.3)" }
+
+- code: q-10.3.3-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.3-F02"
+  text: { am: "አደባባይ ጋር ሲደርሱ ለየትኛው ተሽከርካሪ ቅድሚያ ይሰጣሉ?" }
+  options:
+    - { text: { am: "አደባባዩ ውስጥ ገብቶ ላለ ተሽከርካሪ" }, correct: true }
+    - { text: { am: "ወደ አደባባዩ ለመግባት በግራዎ ለሚጠብቅ ተሽከርካሪ" } }
+    - { text: { am: "ከኋላዎ ለሚመጣ ተሽከርካሪ" } }
+    - { text: { am: "ጥሩንባ ለሚያሰማ ተሽከርካሪ" } }
+  explanation: { am: "አደባባይ ጋር ሲደርሱ አደባባዩ ውስጥ ገብቶ ላለ ተሽከርካሪ ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.3)" }
+
+- code: q-10.3.3-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.3-F03"
+  text: { am: "በመስቀለኛና በመገናኛ መንገዶች ላይ ለእግረኞች ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ቅድሚያ ይሰጣቸዋል" }, correct: true }
+    - { text: { am: "ጥሩንባ ተሰምቶ እንዲቆሙ ይደረጋል" } }
+    - { text: { am: "ተሽከርካሪው ቅድሚያ ስላለው እንዲጠብቁ ይደረጋል" } }
+    - { text: { am: "እንዲሮጡ በመብራት ምልክት ይሰጣቸዋል" } }
+  explanation: { am: "በመስቀለኛና በመገናኛ መንገዶች ላይ ለእግረኞች (ለተላላፊዎች) ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.3)" }
+
+- code: q-10.3.3-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.3-F04"
+  text: { am: "ወደ መስቀለኛ መንገድ ሲቃረቡ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ፍጥነትን መቀነስ" }, correct: true }
+    - { text: { am: "ፍጥነትን መጨመር" } }
+    - { text: { am: "ረድፍ መቀያየር" } }
+    - { text: { am: "ከፍተኛ መብራት ማብራት" } }
+  explanation: { am: "ወደ መስቀለኛ መንገድ ሲቃረቡ ፍጥነትን መቀነስ ያስፈልጋል። (📖 10.3.3)" }
+
+- code: q-10.3.3-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.3-F05"
+  text: { am: "በመስቀለኛና በመገናኛ መንገድ ላይ ቅድሚያ ሊሰጣቸው ከሚገቡ ተሽከርካሪዎች ውስጥ የትኞቹ ይገኙበታል?" }
+  options:
+    - { text: { am: "አምቡላንስና ሌሎች የድንገተኛ አደጋ ተሽከርካሪዎች" }, correct: true }
+    - { text: { am: "ከባድ ጭነት የጫኑ የጭነት ተሽከርካሪዎች" } }
+    - { text: { am: "ከግራ በኩል ወደ መገናኛው የሚመጡ ተሽከርካሪዎች" } }
+    - { text: { am: "ከመጋቢ መንገድ ወደ ዋናው የሚገቡ ተሽከርካሪዎች" } }
+  explanation: { am: "ለአምቡላንስና ለሌሎች የድንገተኛ አደጋ ተሽከርካሪዎች ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.3)" }
+
+- code: q-10.3.3-007
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.3-F05"
+  text: { am: "የድንገተኛ አደጋ ተሽከርካሪ ሲመጣ በመገናኛ መንገድ ላይ ቅድሚያ መስጠት ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አምቡላንስና ሌሎች የድንገተኛ አደጋ ተሽከርካሪዎች ቅድሚያ ይሰጣቸዋል። (📖 10.3.3)" }
+
+- code: q-10.3.3-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.3-F06"
+  text: { am: "በመገናኛ መንገዶች ላይ የሚገኙትን የመንገድ ዳር ምልክቶች በተመለከተ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ትዕዛዛቸውን ማክበር" }, correct: true }
+    - { text: { am: "የትራፊክ ፖሊስ ሲኖር ብቻ ማክበር" } }
+    - { text: { am: "ትራፊኩ ሲበዛ ብቻ ማክበር" } }
+    - { text: { am: "በምሽት ብቻ ማክበር" } }
+  explanation: { am: "በመገናኛ መንገዶች ላይ የሚገኙትን የመንገድ ዳር ምልክቶች ትዕዛዝ ማክበር ያስፈልጋል። (📖 10.3.3)" }
+
+- code: q-10.3.3-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.3-F01 fact:10.3.3-F03"
+  text: { am: "አንድ አሽከርካሪ መስቀለኛ መንገድ ላይ ከሌላ ተሽከርካሪ ጋር አብሮ ገባ፤ ሌላው ተሽከርካሪ በቀኙ ነው፤ እግረኞችም እያቋረጡ ነው። ትክክለኛው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ለእግረኞችም ሆነ በቀኝ ላለው ተሽከርካሪ ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "እግረኞች እንዲቆሙ ጥሩንባ አሰምቶ ቀድሞ ማለፍ" } }
+    - { text: { am: "በቀኝ ያለውን ተሽከርካሪ ጥሩንባ አሰምቶ ማስቆም" } }
+    - { text: { am: "እግረኞችን አሳልፎ ከቀኙ ተሽከርካሪ ቀድሞ መግባት" } }
+  explanation: { am: "መስቀለኛ መንገድ ላይ ለእግረኞች ቅድሚያ ይሰጣል፤ አብረው ከገቡ ተሽከርካሪዎች መካከል ደግሞ በቀኝ በኩል ላለው ቅድሚያ ይሰጣል። (📖 10.3.3)" }

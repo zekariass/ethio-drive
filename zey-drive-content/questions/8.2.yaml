@@ -1,0 +1,286 @@
+# Questions whose primary book section is 8.2 (conflict resolution strategies).
+# Written in our own words against facts/8.2.md. Upserted by code.
+
+- code: q-8.2-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F01"
+  text: { am: "በስራ አካባቢ ስለሚፈጠር ግጭት ትክክለኛው አባባል የትኛው ነው?" }
+  options:
+    - { text: { am: "በማንኛውም የስራ አካባቢ ሊፈጠር ይችላል፤ ማንኛውንም ግጭት መፍታት ይቻላል" }, correct: true }
+    - { text: { am: "በትራንስፖርት ዘርፍ ብቻ ይፈጠራል፤ ከተፈጠረ በኋላ መፍታትም አይቻልም" } }
+    - { text: { am: "በሰራተኞች መካከል አይፈጠርም፤ የሚፈጠረው በተሳፋሪዎች መካከል ብቻ ነው" } }
+    - { text: { am: "አንዴ ከተፈጠረ በምንም መንገድ ሊፈታ አይችልም" } }
+  explanation: { am: "በማንኛውም የስራ አካባቢ በሰዎች መካከል ግጭት ሊፈጠር ይችላል፤ ይሁን እንጂ ማንኛውንም ግጭት መፍታት ይቻላል። (📖 8.2)" }
+
+- code: q-8.2-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F02"
+  text: { am: "ግጭትን ሳይፈቱ እንዲካረር መተው ምን ያስከትላል?" }
+  options:
+    - { text: { am: "ቂም፣ የግንኙነት መቋረጥና የጓደኝነት መበላሸት ያስከትላል" }, correct: true }
+    - { text: { am: "ግጭቱ በራሱ ጊዜ እንዲጠፋና ግንኙነቱ እንዲጠናከር ያደርጋል" } }
+    - { text: { am: "ጊዜ ስለሚሰጥ የስራ ቦታውን የበለጠ ውጤታማና ሰላማዊ ያደርገዋል" } }
+    - { text: { am: "ጥፋተኛው ወገን ጊዜ ወስዶ ስህተቱን በራሱ እንዲያምን ያደርገዋል" } }
+  explanation: { am: "ያልተፈታ ግጭት እንዲካረር መተው ቂም እንዲያዝ፣ ግንኙነት እንዲቋረጥና መልካም የጓደኝነት ስሜት እንዲበላሽ ያደርጋል። (📖 8.2)" }
+
+- code: q-8.2-003
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.2-F02"
+  text: { am: "ግጭትን ሳይፈቱ መተው ጊዜ እያለፈ ሲሄድ በሰዎቹ መካከል ያለውን ግንኙነት ያጠናክራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ያልተፈታ ግጭት ቂም እንዲያዝ፣ ግንኙነት እንዲቋረጥና የጓደኝነት ስሜት እንዲበላሽ በር ይከፍታል። (📖 8.2)" }
+
+- code: q-8.2-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F04"
+  text: { am: "በትራንስፖርት አገልግሎት ዘርፍ ለሚፈጠሩ ግጭቶች መንስኤ ሊሆኑ እንደሚችሉ የተጠቀሱት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ጥቅምና ስልጣን" }, correct: true }
+    - { text: { am: "የአየር ሁኔታና የመንገድ ርቀት" } }
+    - { text: { am: "የተሽከርካሪው ቀለምና ሞዴል" } }
+    - { text: { am: "የነዳጅ ዓይነትና የጎማ መጠን" } }
+  explanation: { am: "በዘርፉ ከተለያዩ አካላት ጋር በሚኖር የስራ ግንኙነት የሚፈጠሩ ግጭቶች መንስኤ ጥቅም፣ ስልጣንና የመሳሰሉት ሊሆኑ ይችላሉ። (📖 8.2)" }
+
+- code: q-8.2-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F05"
+  text: { am: "በትራንስፖርት ዘርፍ የሚፈጠሩ ግጭቶች መቼ መፍትሄ ሊያገኙ ይገባል?" }
+  options:
+    - { text: { am: "ገና በእንጭጩ እያሉ" }, correct: true }
+    - { text: { am: "ከፍተኛ ደረጃ ላይ ከደረሱ በኋላ" } }
+    - { text: { am: "ጉዳዩ ፍርድ ቤት ከቀረበ በኋላ ብቻ" } }
+    - { text: { am: "የስራ ዘመኑ ሲጠናቀቅ" } }
+  explanation: { am: "በዘርፉ የተሰማሩ ሁሉ ግጭቶችን ገና በእንጭጩ መፍትሄ ፈልገው ሊያስቆሟቸው ይገባል። (📖 8.2)" }
+
+- code: q-8.2-006
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F06"
+  text: { am: "በትራንስፖርት ዘርፍ የሚፈጠሩ ግጭቶች በጊዜ መፍትሄ ካልተሰጣቸው ምን ይከተላል?" }
+  options:
+    - { text: { am: "በስራው ላይ አሉታዊ ተጽእኖ ያሳድራሉ" }, correct: true }
+    - { text: { am: "በስራው ላይ ምንም ተጽእኖ አያሳድሩም" } }
+    - { text: { am: "የስራውን ውጤታማነት ይጨምራሉ" } }
+    - { text: { am: "ሰራተኞችን ይበልጥ ያቀራርባሉ" } }
+  explanation: { am: "ግጭቶች በእንጭጩ ካልተፈቱ በስራው ላይ አሉታዊ ተጽእኖ ማሳደራቸው አይቀርም። (📖 8.2)" }
+
+- code: q-8.2-007
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F07"
+  text: { am: "የራስን ጥቅም ለሌላው ወገን አሳልፎ በመስጠት ነገሩን ማብረድ የሚመርጠው የግጭት አወጋገድ ስልት የትኛው ነው?" }
+  options:
+    - { text: { am: "ቸር መሆን" }, correct: true }
+    - { text: { am: "መደራደር" } }
+    - { text: { am: "ሁላችንም እንጣ" } }
+    - { text: { am: "የጋራ ተጠቃሚነት" } }
+  explanation: { am: "ቸር መሆን ግጭቱን ከማባባስ ይልቅ ሌላው ወገን እንዲጠቀም ፈቅዶ የራስን ጥቅም አሳልፎ መስጠት ነው። (📖 8.2)" }
+
+- code: q-8.2-008
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F07"
+  text: { am: "«ቸር መሆን» የተባለው የግጭት አወጋገድ ስልት የትኛውን አካሄድ ይገልጻል?" }
+  options:
+    - { text: { am: "ግጭቱን ከማባባስ ይልቅ የራስን ጥቅም ለሌላው ወገን መተው" }, correct: true }
+    - { text: { am: "ሁለቱም ወገኖች ተደራድረው አብረው እንዲያገኙ ወይም እንዲያጡ ማድረግ" } }
+    - { text: { am: "ለአንዱ ወገን ከሚሆን ሁለቱም ወገኖች ሳያገኙ መቅረት" } }
+    - { text: { am: "ሁለቱም ወገኖች ተስማምተው በጋራ አሸናፊ መሆን" } }
+  explanation: { am: "ቸር መሆን ነገሩን ለማብረድ ሲባል የራስን ጥቅም ለሌላው ወገን አሳልፎ መስጠት ነው። (📖 8.2)" }
+
+- code: q-8.2-009
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F07"
+  text: { am: "በመናኸሪያ በሁለት አሽከርካሪዎች መካከል በመጫኛ ተራ ላይ አለመግባባት ተፈጠረ። አንደኛው ነገሩ እንዳይካረር ብሎ ተራውን ለሌላው ለቀቀ። ይህ የትኛው የግጭት አወጋገድ ስልት ምሳሌ ነው?" }
+  options:
+    - { text: { am: "ቸር መሆን" }, correct: true }
+    - { text: { am: "ሁላችንም እንጣ" } }
+    - { text: { am: "የጋራ ተጠቃሚነት" } }
+    - { text: { am: "መደራደር" } }
+  explanation: { am: "ግጭቱን ከማባባስ ይልቅ የራስን ጥቅም (ተራውን) ለሌላው አሳልፎ መስጠት የቸር መሆን ስልት ነው። (📖 8.2)" }
+
+- code: q-8.2-010
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F08"
+  text: { am: "«ለአንዳችን ከሚሆን ሁለታችንም እንቅር» የሚለው አቀራረብ የትኛው የግጭት አወጋገድ ስልት ነው?" }
+  options:
+    - { text: { am: "ሁላችንም እንጣ" }, correct: true }
+    - { text: { am: "ቸር መሆን" } }
+    - { text: { am: "መደራደር" } }
+    - { text: { am: "የጋራ ተጠቃሚነት" } }
+  explanation: { am: "ሁላችንም እንጣ መግባባት ካልተቻለ ለአንዱ ወገን ከሚሆን ሁለቱም ወገኖች ሳያገኙ እንዲቀሩ የሚመርጥ ስልት ነው። (📖 8.2)" }
+
+- code: q-8.2-011
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F08"
+  text: { am: "«ሁላችንም እንጣ» በሚለው ስልት መሰረት መግባባት ካልተቻለ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ለአንዱ ወገን ከሚሆን ሁለቱም ወገኖች ሳያገኙ ይቀራሉ" }, correct: true }
+    - { text: { am: "ነገሩን ለማብረድ አንዱ ወገን ጥቅሙን ለሌላው አሳልፎ ይሰጣል" } }
+    - { text: { am: "ሁለቱም ወገኖች ተስማምተው በጋራ ይጠቀማሉ" } }
+    - { text: { am: "ጉዳዩ ለሀገር ሽማግሌዎች ይቀርባል" } }
+  explanation: { am: "በሁላችንም እንጣ ስልት መግባባት ካልተቻለ ለአንዱ ወገን ከሚሆን ሁለቱም ወገኖች ሳያገኙ ይቀራሉ። (📖 8.2)" }
+
+- code: q-8.2-012
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.2-F08 fact:8.2-F11"
+  text: { am: "«ሁላችንም እንጣ» በተባለው ስልት ሁለቱም ወገኖች አሸናፊ ሆነው በጋራ ይጠቀማሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሁለቱም አሸናፊ ሆነው በጋራ የሚጠቀሙበት የጋራ ተጠቃሚነት ስልት ነው፤ በሁላችንም እንጣ ግን ሁለቱም ሳያገኙ ይቀራሉ። (📖 8.2)" }
+
+- code: q-8.2-013
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F09"
+  text: { am: "ሁለቱም ወገኖች አብረው እንዲያጡ ወይም አብረው እንዲያገኙ በማሰብ በመቻቻል መፍትሄ የሚያበጅ የግጭት አወጋገድ ስልት የትኛው ነው?" }
+  options:
+    - { text: { am: "መደራደር" }, correct: true }
+    - { text: { am: "ቸር መሆን" } }
+    - { text: { am: "ሁላችንም እንጣ" } }
+    - { text: { am: "የጋራ ተጠቃሚነት" } }
+  explanation: { am: "መደራደር በመግባባትና በመቻቻል ላይ የተመሰረተ ሲሆን ሁለቱም ወገኖች አብረው እንዲያጡ ወይም አብረው እንዲያገኙ በማሰብ ወደ ድርድር ገብቶ መፍትሄ ያበጃል። (📖 8.2)" }
+
+- code: q-8.2-014
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F09"
+  text: { am: "«መደራደር» የተባለው የግጭት አወጋገድ ስልት በምን ላይ የተመሰረተ ነው?" }
+  options:
+    - { text: { am: "በመግባባትና በመቻቻል" }, correct: true }
+    - { text: { am: "በኃይልና በማስፈራራት" } }
+    - { text: { am: "በአንዱ ወገን ዝምታ" } }
+    - { text: { am: "በእጣ ማውጣት" } }
+  explanation: { am: "መደራደር በመግባባትና በመቻቻል ላይ የተመሰረተ የግጭት አወጋገድ መርህ ነው። (📖 8.2)" }
+
+- code: q-8.2-015
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F11"
+  text: { am: "«ሁለታችንም ከምናጣ እንስማማ፤ ሁለታችንም አሸናፊ ሆነን በጋራ እንጠቀም» የሚለው አቀራረብ የትኛው ስልት ነው?" }
+  options:
+    - { text: { am: "የጋራ ተጠቃሚነት" }, correct: true }
+    - { text: { am: "ቸር መሆን" } }
+    - { text: { am: "ሁላችንም እንጣ" } }
+    - { text: { am: "መደራደር" } }
+  explanation: { am: "የጋራ ተጠቃሚነት ሁለቱም ወገኖች ከማጣት ይልቅ ተስማምተው በጋራ አሸናፊና ተጠቃሚ የሚሆኑበት ስልት ነው። (📖 8.2)" }
+
+- code: q-8.2-016
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F11"
+  text: { am: "«የጋራ ተጠቃሚነት» የተባለው ስልት ውጤቱ ምንድን ነው?" }
+  options:
+    - { text: { am: "ሁለቱም ወገኖች አሸናፊ ሆነው በጋራ ይጠቀማሉ" }, correct: true }
+    - { text: { am: "ለአንዱ ከሚሆን ሁለቱም ወገኖች ሳያገኙ ይቀራሉ" } }
+    - { text: { am: "ነገሩን ለማብረድ አንዱ ወገን ጥቅሙን ለሌላው ይተዋል" } }
+    - { text: { am: "ጉዳዩ ሳይፈታ ለጊዜው ይቆያል" } }
+  explanation: { am: "በየጋራ ተጠቃሚነት ስልት ሁለቱም ወገኖች ተስማምተው አሸናፊ ይሆናሉ፤ በጋራም ይጠቀማሉ። (📖 8.2)" }
+
+- code: q-8.2-017
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F02 fact:8.2-F07 fact:8.2-F09 fact:8.2-F11"
+  text: { am: "ከሚከተሉት ውስጥ ከተዘረዘሩት የግጭት አወጋገድ ስልቶች መካከል የማይገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "ችላ ብሎ መተው" }, correct: true }
+    - { text: { am: "ቸር መሆን" } }
+    - { text: { am: "መደራደር" } }
+    - { text: { am: "የጋራ ተጠቃሚነት" } }
+  explanation: { am: "ቸር መሆን፣ መደራደርና የጋራ ተጠቃሚነት የግጭት አወጋገድ ስልቶች ናቸው፤ ግጭትን ሳይፈቱ መተው ግን ቂምና የግንኙነት መቋረጥን ስለሚያስከትል ጎጂ ነው። (📖 8.2)" }
+
+- code: q-8.2-018
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2-F12"
+  text: { am: "በትራንስፖርት ዘርፍ ያለ ሰው የግጭት አወጋገድ ስልቶችን መነሻ አድርጎ ለግጭት ምን ዓይነት መፍትሄ መፈለግ ይችላል?" }
+  options:
+    - { text: { am: "በመግባባት ላይ የተመሰረተ ቀላል መፍትሄ" }, correct: true }
+    - { text: { am: "በጉልበትና በኃይል ላይ የተመሰረተ ፈጣን መፍትሄ" } }
+    - { text: { am: "ሌላውን ወገን የሚያስቀጣ መፍትሄ" } }
+    - { text: { am: "ጉዳዩን ለረጅም ጊዜ በይደር የሚያዘገይ መፍትሄ" } }
+  explanation: { am: "የግጭት አወጋገድ ስልቶችን መነሻ በማድረግ ለሚፈጠር ግጭትና ችግር በመግባባት ላይ የተመሰረተ ቀላል መፍትሄ መፈለግ ይቻላል። (📖 8.2)" }

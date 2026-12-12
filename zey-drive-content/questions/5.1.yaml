@@ -1,0 +1,128 @@
+# Questions whose primary book section is 5.1 (trip destination: why know distance and destination in advance).
+# Written in our own words against facts/5.1.md. Upserted by code.
+
+- code: q-5.1-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.1-F01"
+  text: { am: "አሽከርካሪው የጉዞውን ርቀትና መድረሻ ማወቅ ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ጉዞውን ከመጀመሩ በፊት" }, correct: true }
+    - { text: { am: "የጉዞውን ግማሽ ከሸፈነ በኋላ" } }
+    - { text: { am: "መድረሻው ላይ ሲደርስ" } }
+    - { text: { am: "ተሳፋሪዎች ሲጠይቁት ብቻ" } }
+  explanation: { am: "የጉዞውን ርቀትና መድረሻ ጉዞ ከመጀመሩ በፊት ማወቅ እቅድ ለማውጣት፣ ተሽከርካሪውን ለማዘጋጀትና ነዳጅ ለመቅዳት ብዙ ጥቅም አለው። (📖 5.1)" }
+
+- code: q-5.1-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.1-F02"
+  text: { am: "የጉዞውን ርቀትና መድረሻ አስቀድሞ ማወቅ የጉዞ እቅድን በተመለከተ ምን ይረዳል?" }
+  options:
+    - { text: { am: "የጉዞ እቅዱን በትክክል ለማዘጋጀት" }, correct: true }
+    - { text: { am: "ያለ እቅድ ለመጓዝ እንዲቻል" } }
+    - { text: { am: "እቅዱን ጉዞው ካለቀ በኋላ ለማዘጋጀት" } }
+    - { text: { am: "እቅዱን ለሌላ አሽከርካሪ ለማስተላለፍ ብቻ" } }
+  explanation: { am: "ርቀቱንና መድረሻውን ማወቅ የጉዞ እቅድን በትክክል ለማዘጋጀት ከሚረዱት ጥቅሞች አንዱ ነው። (📖 5.1)" }
+
+- code: q-5.1-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.1-F03"
+  text: { am: "ከሚከተሉት ውስጥ የጉዞውን ርቀትና መድረሻ አስቀድሞ ማወቅ ከሚሰጣቸው ጥቅሞች አንዱ የቱ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን ለጉዞው ለማዘጋጀት" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ኢንሹራንስ ለመሰረዝ" } }
+    - { text: { am: "የፍጥነት ወሰንን ለማለፍ" } }
+    - { text: { am: "የተሽከርካሪውን ቴክኒክ ምርመራ ለማስቀረት" } }
+  explanation: { am: "ርቀቱንና መድረሻውን ቀድሞ የሚያውቅ አሽከርካሪ ተሽከርካሪውን ለጉዞው በሚስማማ መልኩ ማዘጋጀት ይችላል። (📖 5.1)" }
+
+- code: q-5.1-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.1-F04"
+  text: { am: "አንድ አሽከርካሪ የጉዞውን ርቀት አስቀድሞ ማወቁ ከነዳጅ ጋር በተያያዘ ምን ይረዳዋል?" }
+  options:
+    - { text: { am: "ለጉዞው የሚበቃውን የነዳጅ መጠን ለመቅዳት" }, correct: true }
+    - { text: { am: "የነዳጅ ዋጋን ለመቀነስ" } }
+    - { text: { am: "ነዳጅን በጉዞው መጨረሻ ላይ ብቻ ለመቅዳት" } }
+    - { text: { am: "የሚጠቀመውን የነዳጅ ዓይነት ለመቀየር" } }
+  explanation: { am: "ርቀቱ ሲታወቅ ለጉዞው የሚበቃው የነዳጅ መጠን ይገመታል፤ አሽከርካሪውም በዚያው መጠን ነዳጅ ይቀዳል። (📖 5.1)" }
+
+- code: q-5.1-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.1-F05"
+  text: { am: "የጉዞውን መድረሻና ርቀት ማወቅ ለመለየት ከሚረዳቸው ቦታዎች መካከል የተጠቀሱት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ቁርስና ምሳ የሚበላባቸው ቦታዎች" }, correct: true }
+    - { text: { am: "መንጃ ፈቃድ የሚታደስባቸው ቦታዎች" } }
+    - { text: { am: "ተሽከርካሪ የሚሸጥባቸው ቦታዎች" } }
+    - { text: { am: "የትራፊክ ቅጣት የሚከፈልባቸው ቦታዎች" } }
+  explanation: { am: "ርቀቱንና መድረሻውን ማወቅ ቁርስና ምሳ የሚበላባቸውን ቦታዎች አስቀድሞ ለመለየት ይረዳል። (📖 5.1)" }
+
+- code: q-5.1-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.1-F06"
+  text: { am: "ርቀቱንና መድረሻውን ቀድሞ ማወቅ የጉዞ ጊዜን በተመለከተ ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "የጉዞ ጊዜን በአግባቡ ለመጠቀም ይረዳል" }, correct: true }
+    - { text: { am: "ጉዞውን ያለ እረፍት ለመጨረስ ያስገድዳል" } }
+    - { text: { am: "የጉዞ ጊዜን ከፍጥነት ወሰን በላይ በመንዳት ለማሳጠር ያስችላል" } }
+    - { text: { am: "ከጉዞ ጊዜ ጋር ምንም ግንኙነት የለውም" } }
+  explanation: { am: "ርቀቱንና መድረሻውን የሚያውቅ አሽከርካሪ ጊዜውን አቅዶ በአግባቡ ይጠቀምበታል። (📖 5.1)" }
+
+- code: q-5.1-007
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.1-F07"
+  text: { am: "የጉዞውን ርቀትና መድረሻ አስቀድሞ ማወቅ አሽከርካሪው በስነ ልቦና ለጉዞው እንዲዘጋጅ ይረዳዋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። መድረሻውንና ርቀቱን ማወቅ አሽከርካሪው በአእምሮም ጭምር ለጉዞው ዝግጁ እንዲሆን ያደርገዋል። (📖 5.1)" }
+
+- code: q-5.1-008
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.1-F02 fact:5.1-F03 fact:5.1-F07"
+  text: { am: "የጉዞውን ርቀትና መድረሻ አስቀድሞ ማወቅ ከሚሰጣቸው ጥቅሞች መካከል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ከተፈቀደው በላይ ጭነት ለመጫን" }, correct: true }
+    - { text: { am: "የጉዞ እቅድን በትክክል ለማዘጋጀት" } }
+    - { text: { am: "ተሽከርካሪውን ለጉዞው ለማዘጋጀት" } }
+    - { text: { am: "በስነ ልቦና ለጉዞው ለመዘጋጀት" } }
+  explanation: { am: "ርቀቱንና መድረሻውን ማወቅ እቅድ ለማውጣት፣ ተሽከርካሪውን ለማዘጋጀት፣ ነዳጅ ለመቅዳት፣ የምግብ ቦታዎችን ለመለየት፣ ጊዜን ለመጠቀምና በስነ ልቦና ለመዘጋጀት ይረዳል፤ ከአቅም በላይ መጫን ግን ፈጽሞ ጥቅም አይደለም። (📖 5.1)" }

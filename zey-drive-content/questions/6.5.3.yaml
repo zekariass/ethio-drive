@@ -1,0 +1,286 @@
+# Questions whose primary book section is 6.5.3 (balancing the load).
+# Written in our own words against facts/6.5.3.md. Upserted by code.
+
+- code: q-6.5.3-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F01"
+  text: { am: "አሽከርካሪዎች ጭነት ሲያገኙ ከመጫናቸው በፊት ምን ማድረግ አለባቸው?" }
+  options:
+    - { text: { am: "እንዴት ጭነው እንደሚያጓጉዙ በቅደም ተከተል ማቀድ" }, correct: true }
+    - { text: { am: "ያለ ምንም እቅድ ወዲያውኑ መጫን መጀመር" } }
+    - { text: { am: "አጫጫኑን በሙሉ ለጫኚዎች ብቻ መተው" } }
+    - { text: { am: "ጭነቱን ሳያዩና ሳይቆጥሩ የመረከቢያ ደረሰኝ መፈረም" } }
+  explanation: { am: "አሽከርካሪዎች ጭነቱን በተሽከርካሪው ላይ እንዴት ጭነው እንደሚያጓጉዙ አስቀድመው በቅደም ተከተል ማቀድና መዘጋጀት አለባቸው። (📖 6.5.3)" }
+
+- code: q-6.5.3-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F02"
+  text: { am: "አሽከርካሪዎች የተሽከርካሪያቸውን የመጫን አቅምና ቦታ አስቀድመው ማወቅ ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ጭነቶች በዓይነት፣ በመጠን፣ በክብደትና በባህሪ ስለሚለያዩ" }, correct: true }
+    - { text: { am: "ሁሉም ጭነቶች አንድ ዓይነት ክብደትና መጠን ስላላቸው" } }
+    - { text: { am: "የሚዛን ጣቢያዎች ሁልጊዜ ዝግ ስለሆኑ" } }
+    - { text: { am: "ሁሉም ተሽከርካሪዎች ዓይነታቸው ሳይለይ እኩል የመጫን አቅም ስላላቸው" } }
+  explanation: { am: "ጭነቶች በዓይነት፣ በመጠን፣ በክብደትና በባህሪ ስለሚለያዩ ተሽከርካሪው ምን ያህል አቅምና ቦታ እንዳለው ቀድሞ ማወቅ ያስፈልጋል። (📖 6.5.3)" }
+
+- code: q-6.5.3-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F03"
+  text: { am: "ጭነት ከመጫኑ በፊት አሽከርካሪው ስለ መንገዱ ምን ማወቅ አለበት?" }
+  options:
+    - { text: { am: "ጭነቱ የሚጓጓዝበትን መንገድ ሁኔታ" }, correct: true }
+    - { text: { am: "መንገዱ የተሰራበትን ዘመን" } }
+    - { text: { am: "መንገዱን የሰራውን ድርጅት ስምና አድራሻ" } }
+    - { text: { am: "በመንገዱ ላይ ያሉ ሆቴሎችን" } }
+  explanation: { am: "ጭነቱ የሚጓጓዝበትን መንገድ ሁኔታ ማወቅ ከመጫን በፊት ከሚደረጉ ዝግጅቶች አንዱ ነው። (📖 6.5.3)" }
+
+- code: q-6.5.3-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F04"
+  text: { am: "ጭነት ከመጫኑ በፊት የተሽከርካሪው ምን ምን መፈተሽ አለበት?" }
+  options:
+    - { text: { am: "የመጫን አቅሙና የቴክኒክ ብቃቱ" }, correct: true }
+    - { text: { am: "ቀለሙና የውስጥ ጽዳቱ" } }
+    - { text: { am: "ሬድዮውና የሙዚቃ ማጫወቻ መሳሪያው" } }
+    - { text: { am: "የመቀመጫዎቹ ልብስና የወለሉ ምንጣፍ" } }
+  explanation: { am: "ከመጫን በፊት የተሽከርካሪው የመጫን አቅምና የቴክኒክ ብቃት መፈተሽ አለበት። (📖 6.5.3)" }
+
+- code: q-6.5.3-005
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.5.3-F04"
+  text: { am: "ጭነት ከመጫኑ በፊት የተሽከርካሪው የመጫን አቅም ከተረጋገጠ የቴክኒክ ብቃቱን መፈተሽ አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የመጫን አቅሙም የቴክኒክ ብቃቱም ሁለቱም መፈተሽ አለባቸው። (📖 6.5.3)" }
+
+- code: q-6.5.3-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F05"
+  text: { am: "ጭነት ከመጫኑ በፊት ስለ ጭነቱ ባህሪ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "በቀላሉ የሚበላሽ ወይም የሚሰበር መሆን አለመሆኑ" }, correct: true }
+    - { text: { am: "ጭነቱ የተመረተበትን ፋብሪካ ስም፣ ስልክና ሙሉ አድራሻ" } }
+    - { text: { am: "የማሸጊያው ቀለምና የህትመቱ ዓይነት" } }
+    - { text: { am: "የገዢው ስም፣ ስልክና አድራሻ" } }
+  explanation: { am: "ጭነቱ በቀላሉ የሚበላሽ ወይም የሚሰበር መሆን አለመሆኑ መረጋገጥ አለበት፤ ይህ አጫጫኑንና ጥንቃቄውን ይወስናል። (📖 6.5.3)" }
+
+- code: q-6.5.3-007
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.5.3-F06"
+  text: { am: "ጭነትን ከመጫን በፊት ለስራው የሚያስፈልጉ የደህንነት መሳሪያዎች መሟላታቸውን ማረጋገጥ ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ለስራው የሚያስፈልጉ የደህንነት መሳሪያዎች መሟላታቸው ከመጫን በፊት መረጋገጥ አለበት። (📖 6.5.3)" }
+
+- code: q-6.5.3-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F07"
+  text: { am: "ጭነቱ ያለበትን ቦታ አስቀድሞ ማወቅ ለምን ይጠቅማል?" }
+  options:
+    - { text: { am: "ወደ ጭነቱ የሚያደርሰውን መንገድ ምቹ ለማድረግ" }, correct: true }
+    - { text: { am: "የጭነቱን የማጓጓዣ ዋጋ ከባለቤቱ ጋር ለመደራደር" } }
+    - { text: { am: "ጭነቱን ሳይመዘን በድብቅ ለመጫን" } }
+    - { text: { am: "ከሚዛን ጣቢያ በሌላ መንገድ ለመራቅ" } }
+  explanation: { am: "ጭነቱ ያለበትን ቦታ አውቆ ወደዚያ የሚያደርሰውን መንገድ ምቹ ማድረግ ያስፈልጋል። (📖 6.5.3)" }
+
+- code: q-6.5.3-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F07"
+  text: { am: "አንድ አሽከርካሪ ጭነቱ ወዳለበት ቦታ የሚወስደው መንገድ ጭቃማና ጠባብ መሆኑን አወቀ። ከመጫኑ በፊት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ወደ ጭነቱ የሚያደርሰውን መንገድ ምቹ ማድረግ" }, correct: true }
+    - { text: { am: "መንገዱን ሳያስተካክል ተሽከርካሪውን ይዞ መግባት" } }
+    - { text: { am: "ጭነቱን በመንገዱ ላይ ጎትቶ ማምጣት" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ጭቃውን ማለፍ" } }
+  explanation: { am: "ጭነቱ ያለበትን ቦታ አውቆ ወደዚያ የሚያደርሰውን መንገድ ምቹ ማድረግ ከመጫን በፊት ከሚደረጉ ዝግጅቶች አንዱ ነው። (📖 6.5.3)" }
+
+- code: q-6.5.3-010
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F08"
+  text: { am: "ጭነት በሚጫንበት ጊዜ ተሽከርካሪው የት መቆም አለበት?" }
+  options:
+    - { text: { am: "ተስተካክሎ በደልዳላ ቦታ ላይ" }, correct: true }
+    - { text: { am: "ቁልቁለት ባለው ቦታ ላይ" } }
+    - { text: { am: "በተዳፋት መንገድ ዳር ላይ" } }
+    - { text: { am: "ጭቃማና ለስላሳ መሬት ላይ" } }
+  explanation: { am: "በሚጫንበት ጊዜ ተሽከርካሪው ተስተካክሎ በደልዳላ ቦታ ላይ መቆም አለበት። (📖 6.5.3)" }
+
+- code: q-6.5.3-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F09"
+  text: { am: "የሚጫኑት ጭነቶች በመጠን፣ በዓይነትና በክብደት የተለያዩ ከሆኑ ከመጫኑ በፊት ምን መወሰን አለበት?" }
+  options:
+    - { text: { am: "የሚቀመጡበትን ቅደም ተከተል" }, correct: true }
+    - { text: { am: "የሚጫኑበትን የቀን ሰዓት ብቻ" } }
+    - { text: { am: "የጭነቶቹን የገበያ ዋጋ" } }
+    - { text: { am: "የሚያወርዷቸውን ሰራተኞች ስም" } }
+  explanation: { am: "ጭነቶቹ በመጠን፣ በዓይነትና በክብደት የተለያዩ ከሆኑ የሚቀመጡበት ቅደም ተከተል አስቀድሞ መወሰን አለበት። (📖 6.5.3)" }
+
+- code: q-6.5.3-012
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F10"
+  text: { am: "ጭነት ከመጫኑ በፊት ጭነቱ ከመሬት እንዴት እንደሚነሳ ለይቶ ማወቅ ማለት ምንን ማወቅ ነው?" }
+  options:
+    - { text: { am: "በመሳሪያ ወይም በሰው ጉልበት እንደሚነሳ" }, correct: true }
+    - { text: { am: "በቀን ወይም በሌሊት እንደሚነሳ" } }
+    - { text: { am: "በደንበኛው ወይም በአሽከርካሪው ወጪ እንደሚነሳ" } }
+    - { text: { am: "በዝናብ ወይም በጸሀይ እንደሚነሳ" } }
+  explanation: { am: "ጭነቱ ከመሬት የሚነሳው በመሳሪያ ወይም በሰው ጉልበት መሆኑን አስቀድሞ ማወቅ ያስፈልጋል። (📖 6.5.3)" }
+
+- code: q-6.5.3-013
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F11"
+  text: { am: "ጭነቱን በተሽከርካሪው አካል ላይ ሲያሳርፉ እንዴት ማድረግ ይገባል?" }
+  options:
+    - { text: { am: "ቀስ ብሎ እንዲያርፍ አድርጎ ማደላደል" }, correct: true }
+    - { text: { am: "ከፍ ካለ ቦታ ላይ መጣል" } }
+    - { text: { am: "በፍጥነት ወርውሮ ማስቀመጥ" } }
+    - { text: { am: "ተሽከርካሪው በዝግታ እየተንቀሳቀሰ መጫን" } }
+  explanation: { am: "ጭነቱ በተሽከርካሪው አካል ላይ ቀስ ብሎ እንዲያርፍ ተደርጎ መደላደል አለበት። (📖 6.5.3)" }
+
+- code: q-6.5.3-014
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F12"
+  text: { am: "ጭነት ከተጫነ በኋላ ከጸሀይ ወይም ከዝናብ ለመከላከል ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በሸራ ይሸፈናል" }, correct: true }
+    - { text: { am: "ክፍት ሆኖ ይተዋል" } }
+    - { text: { am: "ውሃ ይረጭበታል" } }
+    - { text: { am: "በላዩ ሌላ ጭነት ይደረባል" } }
+  explanation: { am: "ከተጫነ በኋላ ጭነቱ እንዳይንቀሳቀስ ይታሰራል፤ ከጸሀይ ወይም ከዝናብ ለመከላከልም በሸራ ይሸፈናል። (📖 6.5.3)" }
+
+- code: q-6.5.3-015
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F12"
+  text: { am: "ከተጫነ በኋላ ጭነቱ የሚታሰረው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በጉዞ ላይ እንዳይንቀሳቀስ" }, correct: true }
+    - { text: { am: "ክብደቱ እንዲቀንስ" } }
+    - { text: { am: "በሚዛን ጣቢያ እንዳይለካ" } }
+    - { text: { am: "ቀለሙ እንዳይደበዝዝ" } }
+  explanation: { am: "ጭነቱ ከተጫነ በኋላ እንዳይንቀሳቀስ ይታሰራል። (📖 6.5.3)" }
+
+- code: q-6.5.3-016
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F13"
+  text: { am: "አሽከርካሪው ለጉዞ መዘጋጀት ያለበት በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "በተዘጋጀው የጉዞ እቅድና መስመር" }, correct: true }
+    - { text: { am: "በመንገድ ላይ ከሌሎች በሚያገኘው ምክር ብቻ" } }
+    - { text: { am: "በዕለቱ በሚሰማው ስሜት ብቻ" } }
+    - { text: { am: "በሌሎች አሽከርካሪዎች ፍላጎትና ምክር ብቻ" } }
+  explanation: { am: "አሽከርካሪው አስቀድሞ በተዘጋጀው የጉዞ እቅድና መስመር መሰረት ለጉዞ መዘጋጀት አለበት። (📖 6.5.3)" }
+
+- code: q-6.5.3-017
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F06 fact:6.5.3-F08 fact:6.5.3-F11 fact:6.5.3-F12"
+  text: { am: "ጭነትን በተሽከርካሪ ላይ ሲጭኑ መከተል ከሚገባቸው ውስጥ ትክክል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ጊዜ ለመቆጠብ ተሽከርካሪውን ተዳፋት ቦታ ላይ አቁሞ መጫን" }, correct: true }
+    - { text: { am: "ለስራው የሚያስፈልጉ የደህንነት መሳሪያዎችን አስቀድሞ ማሟላት" } }
+    - { text: { am: "ጭነቱን ቀስ ብሎ እንዲያርፍ አድርጎ ማደላደል" } }
+    - { text: { am: "ከተጫነ በኋላ አስሮ በሸራ መሸፈን" } }
+  explanation: { am: "በሚጫንበት ጊዜ ተሽከርካሪው በደልዳላ ቦታ ላይ መቆም አለበት፤ ሌሎቹ ሶስቱ ትክክለኛ እርምጃዎች ናቸው። (📖 6.5.3)" }
+
+- code: q-6.5.3-018
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.3-F05 fact:6.5.3-F12"
+  text: { am: "በዝናብ በቀላሉ የሚበላሽ ጭነት የጫነ አሽከርካሪ በዝናባማ መንገድ ሊጓዝ ነው። ከተጫነ በኋላ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ጭነቱን አስሮ በሸራ መሸፈን" }, correct: true }
+    - { text: { am: "ጭነቱን ሳያስር ክፍት ትቶ መጓዝ" } }
+    - { text: { am: "ሸራውን ከጭነቱ ስር ብቻ ማንጠፍ" } }
+    - { text: { am: "ጭነቱን ሳይሸፍን በዝግታ መንዳት" } }
+  explanation: { am: "ጭነቱ በቀላሉ የሚበላሽ መሆኑ አስቀድሞ ይረጋገጣል፤ ከተጫነ በኋላም እንዳይንቀሳቀስ ታስሮ ከጸሀይና ከዝናብ ለመከላከል በሸራ ይሸፈናል። (📖 6.5.3)" }

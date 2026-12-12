@@ -1,0 +1,64 @@
+# Questions whose primary book section is 5.6 (communities and security along the route).
+# Written in our own words against facts/5.6.md. Upserted by code.
+
+- code: q-5.6-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6-F01"
+  text: { am: "አሽከርካሪው ጉዞ ከመጀመሩ በፊት በመስመሩ ላይ ስለሚገኙ ማህበረሰቦች ምን መረጃ ማሰባሰብ ይገባዋል?" }
+  options:
+    - { text: { am: "ስለ ማንነታቸው፣ ቋንቋቸውና ባህላቸው እንዲሁም ስለ ጸጥታው" }, correct: true }
+    - { text: { am: "ስለ ነዋሪዎቹ የገቢ መጠን፣ የሀብት ሁኔታና የእርሻ መሬት ይዞታ" } }
+    - { text: { am: "ስለ ነዋሪዎቹ የተሽከርካሪና የንግድ ቤት ባለቤትነት ብቻ" } }
+    - { text: { am: "ምንም መረጃ ማሰባሰብ አያስፈልገውም" } }
+  explanation: { am: "አሽከርካሪው ከጉዞ በፊት በመስመሩ ላይ ስለሚገኙ ማህበረሰቦች ማንነት፣ ቋንቋና ባህል እንዲሁም ስለ አካባቢው የጸጥታ ሁኔታ መረጃ ያሰባስባል። (📖 5.6)" }
+
+- code: q-5.6-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6-F02"
+  text: { am: "ስለ መስመሩ ማህበረሰቦች ቋንቋና ባህል መረጃ ማሰባሰብ አሽከርካሪውን ምን ይረዳዋል?" }
+  options:
+    - { text: { am: "ከማህበረሰቡ ጋር ተግባብቶ መልካም ግንኙነት ለመፍጠር" }, correct: true }
+    - { text: { am: "በመንደሮች አካባቢ የፍጥነት ወሰንን ላለማክበር" } }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ ፍጆታ ለመጨመር" } }
+    - { text: { am: "በኬላዎች ላይ የጉዞ ሰነዶችን ላለማሳየት" } }
+  explanation: { am: "ስለ ማህበረሰቡ ማንነት፣ ቋንቋና ባህል ማወቅ ከማህበረሰቡ ጋር መልካም ግንኙነት ለመፍጠርና ለመግባባት ይረዳል። (📖 5.6)" }
+
+- code: q-5.6-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6-F03"
+  text: { am: "አሽከርካሪው በሚጓዝበት መንገድና አካባቢ ስላለው የጸጥታ ሁኔታ መረጃ የሚሰበስበው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ጉዞው በጥንቃቄ የተሞላ እንዲሆን" }, correct: true }
+    - { text: { am: "ጉዞውን በምሽት ብቻ ለማድረግ" } }
+    - { text: { am: "ተጨማሪ ተሳፋሪዎችን ለመጫን" } }
+    - { text: { am: "ከጉዞ በኋላ የጉዞ ሪፖርት ቅጽ ላለመሙላት" } }
+  explanation: { am: "ስለ መንገዱና ስለ አካባቢው የጸጥታ ሁኔታ መረጃ መሰብሰብ አሽከርካሪው ጉዞውን በጥንቃቄ የተሞላ እንዲያደርግ ይረዳዋል። (📖 5.6)" }
+
+- code: q-5.6-004
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.6-F01"
+  text: { am: "ስለ መስመሩ የጸጥታ ሁኔታ መረጃ ማሰባሰብ የሚያስፈልገው መድረሻው ከተደረሰ በኋላ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ስለ ማህበረሰቦቹና ስለ አካባቢው የጸጥታ ሁኔታ መረጃ የሚሰበሰበው ጉዞ ከመጀመሩ በፊት ነው። (📖 5.6)" }

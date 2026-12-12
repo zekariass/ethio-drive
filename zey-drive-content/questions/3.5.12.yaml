@@ -1,0 +1,646 @@
+# Questions whose primary book section is 3.5.12 (minor repair procedure by the driver).
+# Written in our own words against the checklist facts/3.5.12.md. Upserted by code.
+
+- code: q-3.5.12-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F02"
+  text: { am: "ተሽከርካሪን በንጽህና መያዝ ከሚያስገኘው ጥቅም አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "በቆሻሻ ምክንያት በክፍሎቹ ላይ የሚደርስን ብልሽት ይከላከላል" }, correct: true }
+    - { text: { am: "የነዳጅ ፍጆታን በየጉዞው በእጥፍ ይቀንሳል እና ሞተሩን ያፈጥናል" } }
+    - { text: { am: "የሞተር ዘይት እና የማጣሪያዎችን መቀየር ሙሉ በሙሉ አላስፈላጊ ያደርጋል" } }
+    - { text: { am: "ተሽከርካሪውን ከዓመታዊ የቴክኒክ ምርመራ ሙሉ በሙሉ ነጻ ያደርጋል" } }
+  explanation: { am: "ንጹህ ተሽከርካሪ በቆሻሻ ምክንያት በክፍሎቹ ላይ ሊደርስ የሚችለውን ብልሽት ይከላከላል። (📖 3.5.12)" }
+
+- code: q-3.5.12-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F03"
+  text: { am: "ንጹህ ተሽከርካሪ በጥገና ወቅት ምን ያስችላል?" }
+  options:
+    - { text: { am: "የተሰነጠቁ፣ የተሰበሩ፣ የላሉ እና የሚያፈሱ ክፍሎች በግልጽ እንዲታዩ" }, correct: true }
+    - { text: { am: "ብልሽቶች ምንም ዓይነት ጥገና ሳይደረግላቸው በራሳቸው ጊዜ እንዲስተካከሉ" } }
+    - { text: { am: "ጥገናው ምንም ዓይነት የጥገና መሳሪያ ሳያስፈልገው በፍጥነት እንዲከናወን" } }
+    - { text: { am: "የተበላሹ ክፍሎች ሳይቀየሩና ሳይጠገኑ ለረጅም ጊዜ እንዲያገለግሉ" } }
+  explanation: { am: "ተሽከርካሪው ንጹህ ሲሆን በጥገና ወቅት የተሰነጠቁ፣ የተሰበሩ፣ የላሉ እና የሚያፈሱ ክፍሎች በግልጽ ይታያሉ። (📖 3.5.12)" }
+
+- code: q-3.5.12-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F05"
+  text: { am: "ተሽከርካሪው ንጹህ መሆኑ የጥገና ባለሙያዎችን እንዴት ይረዳል?" }
+  options:
+    - { text: { am: "ብልሽቱን በቀላሉ እንዲያገኙና ጥራት ያለው ጥገና እንዲሰሩ" }, correct: true }
+    - { text: { am: "ብልሽቱን ሳይፈትሹና ሳይለኩ በግምት ብቻ በፍጥነት እንዲጠግኑ" } }
+    - { text: { am: "ለጥገናው ተጨማሪ ጊዜና ገንዘብ እንዲጠይቁ" } }
+    - { text: { am: "የተበላሹ ክፍሎችን ሳይለዩ ሁሉንም ክፍሎች በአዲስ እንዲቀይሩ" } }
+  explanation: { am: "ንጹህ ተሽከርካሪ ባለሙያዎች ብልሽቱን በቀላሉ እንዲያገኙ እና ወጪና ጊዜ የሚቆጥብ ጥራት ያለው ጥገና እንዲሰሩ ይረዳል። (📖 3.5.12)" }
+
+- code: q-3.5.12-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F06"
+  text: { am: "አነስተኛ ጥገና ሲከናወን የስራ ላይ ደህንነት ጥንቃቄ የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በሰራተኛውም ሆነ በተሽከርካሪው ክፍሎች ላይ ጉዳት እንዳይደርስ" }, correct: true }
+    - { text: { am: "ጥገናው ረጅም ጊዜ እንዲወስድና ባለሙያው ተጨማሪ እንዲከፈለው" } }
+    - { text: { am: "የጥገና ወጪው እንዲጨምርና ተሽከርካሪው ቶሎ እንዳይወጣ" } }
+    - { text: { am: "የትራፊክ ፖሊስ በመንገድ ላይ ፍተሻ ሲያደርግ እንዳይቀጣ" } }
+  explanation: { am: "የስራ ላይ ደህንነት ጥንቃቄ በጥገና ባለሙያውም ሆነ በተሽከርካሪው ክፍሎች ላይ ጉዳት እንዳይደርስ ያደርጋል። (📖 3.5.12)" }
+
+- code: q-3.5.12-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F07 fact:3.5.12-F08 fact:3.5.12-F09 fact:3.5.12-F10 fact:3.5.12-F11"
+  text: { am: "ከሚከተሉት ውስጥ ጥገና የሚያከናውን ሰው ከሚጠቀማቸው የመከላከያ ዕቃዎች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የደህንነት ቀበቶ" }, correct: true }
+    - { text: { am: "ወፍራም የስራ ጓንት" } }
+    - { text: { am: "ጠንካራ የስራ ጫማ" } }
+    - { text: { am: "የዓይን መከላከያ መነጽር" } }
+  explanation: { am: "የጥገና ሰራተኛ የመከላከያ ዕቃዎች የስራ ቱታ፣ የስራ ጫማ፣ ጓንት፣ የራስ ቆብ እና የዓይን መከላከያ መነጽር ናቸው፤ የደህንነት ቀበቶ ከእነዚህ ውስጥ አይደለም። (📖 3.5.12)" }
+
+- code: q-3.5.12-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F11"
+  text: { am: "ጥገና የሚያከናውን ሰው ዓይኑን ለመጠበቅ ምን መጠቀም አለበት?" }
+  options:
+    - { text: { am: "የዓይን መከላከያ መነጽር" }, correct: true }
+    - { text: { am: "የራስ ቆብ እና የስራ ጫማ" } }
+    - { text: { am: "ጓንት" } }
+    - { text: { am: "ረጅም እጅጌ ያለው የስራ ቱታ" } }
+  explanation: { am: "ዓይንን ለመጠበቅ የዓይን መከላከያ መነጽር መጠቀም ያስፈልጋል። (📖 3.5.12)" }
+
+- code: q-3.5.12-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F09"
+  text: { am: "ጥገና የሚያከናውን ሰው እጁን ከጉዳት ለመጠበቅ ከሚጠቀማቸው የመከላከያ ዕቃዎች የትኛው ነው?" }
+  options:
+    - { text: { am: "ጓንት" }, correct: true }
+    - { text: { am: "የስራ ጫማ" } }
+    - { text: { am: "የራስ ቆብ" } }
+    - { text: { am: "የዓይን መከላከያ መነጽር" } }
+  explanation: { am: "ጓንት ከጥገና ሰራተኛ የመከላከያ ዕቃዎች አንዱ ሲሆን እጅን ይጠብቃል። (📖 3.5.12)" }
+
+- code: q-3.5.12-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F07 fact:3.5.12-F08 fact:3.5.12-F10"
+  text: { am: "ከሚከተሉት ውስጥ ጥገና የሚያከናውን ሰው ከሚጠቀማቸው የመከላከያ ዕቃዎች የተዘረዘሩት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የስራ ቱታ፣ የስራ ጫማ እና የራስ ቆብ" }, correct: true }
+    - { text: { am: "ታኮ፣ የእሳት ማጥፊያ እና መፍቻ" } }
+    - { text: { am: "ፊውዝ፣ አምፖል እና የባትሪ ውሃ" } }
+    - { text: { am: "የደህንነት ቀበቶ፣ የወንበር መሸፈኛ እና የወለል ምንጣፍ" } }
+  explanation: { am: "የስራ ቱታ፣ የስራ ጫማ እና የራስ ቆብ ከጓንት እና ከዓይን መከላከያ መነጽር ጋር ጥገና የሚያከናውን ሰው የሚጠቀማቸው የመከላከያ ዕቃዎች ናቸው። (📖 3.5.12)" }
+
+- code: q-3.5.12-009
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.12-F08 fact:3.5.12-F10"
+  text: { am: "ጥገና የሚያከናውን ሰው የስራ ጫማ እና የራስ ቆብ መጠቀም አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የስራ ጫማ እና የራስ ቆብ ከስራ ላይ የመከላከያ ዕቃዎች ውስጥ ናቸው። (📖 3.5.12)" }
+
+- code: q-3.5.12-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F12 fact:3.5.12-F16"
+  text: { am: "ጥገና ከመጀመሩ በፊት በስራ አካባቢው እሳትን በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "እሳት ሊያስነሱ የሚችሉ ነገሮች አለመኖራቸው እና የእሳት ማጥፊያ በአቅራቢያ መኖሩ" }, correct: true }
+    - { text: { am: "ለብርሃን የሚያገለግል ክፍት እሳት በአቅራቢያ መቀጣጠሉ እና የስራ ቦታው በር መዘጋቱ" } }
+    - { text: { am: "ነዳጅ የያዙ ዕቃዎች ከተሽከርካሪው አጠገብ መቀመጣቸው እና ክዳናቸው መከፈቱ" } }
+    - { text: { am: "የእሳት ማጥፊያው ከስራ ቦታው ርቆ መቀመጡ እና መቆለፉ" } }
+  explanation: { am: "በስራ አካባቢው እሳት ሊያስነሱ የሚችሉ ነገሮች አለመኖራቸው እና በአቅራቢያው የእሳት ማጥፊያ መሳሪያ መኖሩ መረጋገጥ አለበት። (📖 3.5.12)" }
+
+- code: q-3.5.12-011
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F13"
+  text: { am: "የስራ አካባቢን በተመለከተ ከሚደረጉ ጥንቃቄዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ለጥገና የሚያገለግሉ ዕቃዎች በተመደበላቸው ቦታ መኖራቸውን ማረጋገጥ" }, correct: true }
+    - { text: { am: "መሳሪያዎቹን በተሽከርካሪው ዙሪያ መሬት ላይ በቀላሉ እንዲደረሱ መበተን" } }
+    - { text: { am: "ስራውን የሚያደናቅፉ ነገሮችን በስራ ቦታው መተው" } }
+    - { text: { am: "የስራ ቦታውን በሮችና መስኮቶች አየር እንዳይገባ ሙሉ በሙሉ መዝጋት" } }
+  explanation: { am: "ለጥገና የሚያገለግሉ ዕቃዎች በተመደበላቸው ቦታ መኖራቸው፣ ስራውን የሚያደናቅፍ ነገር አለመኖሩ እና በቂ አየር መግባቱ መረጋገጥ አለባቸው። (📖 3.5.12)" }
+
+- code: q-3.5.12-012
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.12-F14"
+  text: { am: "በስራ ቦታው ስራውን የሚያደናቅፉ ነገሮች አለመኖራቸውን ማየት የስራ ላይ ደህንነት ጥንቃቄ አካል ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ስራውን የሚያደናቅፉ ነገሮች አለመኖራቸውን ማየት በስራ አካባቢ ሊደርስ የሚችልን አደጋ ይቀንሳል። (📖 3.5.12)" }
+
+- code: q-3.5.12-013
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F15"
+  text: { am: "ጥገና የሚከናወንበት ቦታ አየርን በተመለከተ ምን መሆን አለበት?" }
+  options:
+    - { text: { am: "በቂ አየር የሚያስገባ" }, correct: true }
+    - { text: { am: "አየር እንዳይገባ ሙሉ በሙሉ የተዘጋ" } }
+    - { text: { am: "የሞተር ጭስ የሚጠራቀምበት" } }
+    - { text: { am: "ከፍተኛ አቧራ ያለበት" } }
+  explanation: { am: "ጥገና የሚከናወንበት አካባቢ በቂ አየር የሚያስገባ መሆኑ መረጋገጥ አለበት። (📖 3.5.12)" }
+
+- code: q-3.5.12-014
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F16"
+  text: { am: "ጥገና በሚከናወንበት ቦታ በአቅራቢያው መኖሩ መረጋገጥ ያለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "የእሳት ማጥፊያ መሳሪያ" }, correct: true }
+    - { text: { am: "ተጨማሪ ሙሉ የነዳጅ በርሜል" } }
+    - { text: { am: "የተቀጣጠለ ክፍት እሳት" } }
+    - { text: { am: "ያገለገሉ ዘይቶች ክምችት" } }
+  explanation: { am: "በጥገና ቦታው አቅራቢያ የእሳት ማጥፊያ መሳሪያ መኖሩ መረጋገጥ አለበት። (📖 3.5.12)" }
+
+- code: q-3.5.12-015
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F17"
+  text: { am: "ተሽከርካሪ ሲታጠብ የሚወገዱ ቆሻሻዎች በጥንቃቄ ካልተያዙ ምን ያስከትላሉ?" }
+  options:
+    - { text: { am: "አካባቢውን በመበከል በህብረተሰቡ ላይ ከባድ ጉዳት" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ቀለም በማሳመር የገበያ ዋጋውን መጨመር" } }
+    - { text: { am: "የመንገዱን ጥራት በማሻሻል ለትራፊክ ፍሰት ከፍተኛ ጥቅም" } }
+    - { text: { am: "የአፈሩን ለምነት በመጨመር ለእርሻ ጠቀሜታ" } }
+  explanation: { am: "ከተሽከርካሪው የሚወገዱ ቆሻሻዎች በጥንቃቄ ካልተያዙ አካባቢውን በመበከል በህብረተሰቡ ላይ ከባድ ጉዳት ሊያደርሱ ይችላሉ። (📖 3.5.12)" }
+
+- code: q-3.5.12-016
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F18"
+  text: { am: "ተሽከርካሪ መታጠብ ያለበት የት ነው?" }
+  options:
+    - { text: { am: "ለዚሁ ተብሎ በተዘጋጀ ቦታ ብቻ" }, correct: true }
+    - { text: { am: "በማንኛውም የወንዝ ወይም የምንጭ ዳርቻ" } }
+    - { text: { am: "በመንገዱ ዳር ባለ ሰፊና ጥላ ያለበት ቦታ" } }
+    - { text: { am: "በማንኛውም የመኖሪያ ቤት ግቢ" } }
+  explanation: { am: "የእጥበቱ ፈሳሽ አካባቢውን እንዳይበክል ተሽከርካሪ መታጠብ ያለበት ለዚሁ በተዘጋጀ ቦታ ብቻ ነው። (📖 3.5.12)" }
+
+- code: q-3.5.12-017
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.12-F18"
+  text: { am: "ተሽከርካሪን በወንዝ ዳር ማጠብ ውሃ ስለሚቆጥብ ተመራጭ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የእጥበቱ ፈሳሽ አካባቢውን እንዳይበክል ተሽከርካሪ መታጠብ ያለበት ለእጥበት በተዘጋጀ ቦታ ብቻ ነው። (📖 3.5.12)" }
+
+- code: q-3.5.12-018
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F19"
+  text: { am: "ያገለገለ የሞተር፣ የካምቢዮ ወይም የዲፈረንሻል ዘይት ሲወገድ በመጀመሪያ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "ቆሻሻውን የሚቀበል ዕቃ ማዘጋጀት" }, correct: true }
+    - { text: { am: "ማፍሰሻውን ፈትቶ መሬት ላይ ማፍሰስ" } }
+    - { text: { am: "ዘይቱን ከውሃ ጋር ማቀላቀል" } }
+    - { text: { am: "ማጣሪያዎቹን ወደ ቆሻሻ መጣያ መወርወር" } }
+  explanation: { am: "ያገለገለ ዘይት ሲወገድ መጀመሪያ ቆሻሻውን የሚቀበል ዕቃ ይዘጋጃል። (📖 3.5.12)" }
+
+- code: q-3.5.12-019
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F20"
+  text: { am: "ያገለገለው ዘይት ተንጠፍጥፎ ካለቀ በኋላ ዘይቱ እና የተቀየሩት ማጣሪያዎች (ፊልትሮዎች) የት ይገባሉ?" }
+  options:
+    - { text: { am: "በቆሻሻ ማጠራቀሚያ ጋን ውስጥ" }, correct: true }
+    - { text: { am: "በአቅራቢያው ባለ የውሃ መፍሰሻ ቦይ ውስጥ" } }
+    - { text: { am: "በተሽከርካሪው ማጠቢያ ጉድጓድ ውስጥ" } }
+    - { text: { am: "በክፍት መሬት ላይ ተቆፍሮ በሚቀበር ጉድጓድ" } }
+  explanation: { am: "ፍሳሹ ተንጠፍጥፎ ካለቀ በኋላ ዘይቱ እና የተቀየሩት ማጣሪያዎች በቆሻሻ ማጠራቀሚያ ጋን ውስጥ ይጨመራሉ። (📖 3.5.12)" }
+
+- code: q-3.5.12-020
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F21"
+  text: { am: "በጥገና ወቅት የሚወገዱ ቆሻሻዎችን ሳይዝረከረኩ በዕቃ ተቀብሎ ማስወገድ ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "በአካባቢው ላይ የሚደርሰውን ጉዳት ይቀንሳል" }, correct: true }
+    - { text: { am: "የጥገና ጊዜን በእጥፍ ያረዝማል" } }
+    - { text: { am: "የተሽከርካሪውን ፍጥነትና ጉልበት ይጨምራል" } }
+    - { text: { am: "ቆሻሻዎቹን መልሶ ወደ ንጹህና አዲስ ዘይት ይቀይራል" } }
+  explanation: { am: "ቆሻሻዎችን ሳይዝረከረኩ በዕቃ ተቀብሎ ማስወገድ በአካባቢው ላይ የሚደርሰውን ጉዳት ይቀንሳል። (📖 3.5.12)" }
+
+- code: q-3.5.12-021
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F22"
+  text: { am: "በየቦታው የተደፉ የጥገና ቆሻሻዎች ውስጥ ያሉ መርዛማ ኬሚካሎች አካባቢን የሚበክሉት እንዴት ነው?" }
+  options:
+    - { text: { am: "ወደ አየር በመትነን ወይም ወደ መሬት ሰርገው በመግባት" }, correct: true }
+    - { text: { am: "ወደ ንጹህ ውሃ ተቀይረው ከአካባቢው በመጥፋት" } }
+    - { text: { am: "በራሳቸው ጊዜ ወደ ጠቃሚ የአፈር ማዳበሪያ በመቀየር" } }
+    - { text: { am: "በዝናብ ውሃ ታጥበው ሙሉ በሙሉ ጉዳት አልባ በመሆን" } }
+  explanation: { am: "መርዛማ ኬሚካሎቹ ወደ አየር በመትነን ወይም ወደ መሬት ሰርገው በመግባት አካባቢን ይበክላሉ። (📖 3.5.12)" }
+
+- code: q-3.5.12-022
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F23"
+  text: { am: "በየቦታው የሚደፉ የጥገና ቆሻሻዎች በሰው እና በእንስሳት ጤና ላይ ጉዳት የሚያደርሱት በዋናነት በምን በኩል ነው?" }
+  options:
+    - { text: { am: "በአካባቢው ያለውን የመጠጥ ውሃ በመበከል" }, correct: true }
+    - { text: { am: "የከተማውን መንገድ ገጽታና ውበት በማበላሸት ብቻ" } }
+    - { text: { am: "በአቅራቢያ ያሉ ተሽከርካሪዎችን ሞተር በማበላሸት" } }
+    - { text: { am: "በመንገዱ ላይ የትራፊክ ፍሰትን በማዘግየት" } }
+  explanation: { am: "ቆሻሻዎቹ በአካባቢው ያለውን የመጠጥ ውሃ በመበከል በሰው እና በእንስሳት ጤና ላይ ከፍተኛ ጉዳት ያደርሳሉ። (📖 3.5.12)" }
+
+- code: q-3.5.12-023
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.12-F24"
+  text: { am: "በጥገና ወቅት የሚወገዱ ቆሻሻዎች መወገድ ያለባቸው በተዘጋጀላቸው ቦታ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ቆሻሻዎቹ አካባቢን እንዳይበክሉ በተዘጋጀላቸው ቦታ ብቻ መወገድ አለባቸው። (📖 3.5.12)" }
+
+- code: q-3.5.12-024
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F22 fact:3.5.12-F23"
+  text: { am: "አንድ አሽከርካሪ ዘይት ቀይሮ ያገለገለውን ዘይት ከቤቱ አጠገብ ባለ ክፍት መሬት ላይ ደፋው። ይህ ድርጊት ምን ሊያስከትል ይችላል?" }
+  options:
+    - { text: { am: "መርዛማ ኬሚካሎች ወደ መሬት ሰርገው የመጠጥ ውሃን ሊበክሉ ይችላሉ" }, correct: true }
+    - { text: { am: "ዘይቱ ለአፈሩ ማዳበሪያ ሆኖ ለአትክልትና ለሳር እድገት ያገለግላል" } }
+    - { text: { am: "ዘይቱ በጸሐይ ሙቀት በፍጥነት ተንኖ በአካባቢው ላይ ምንም ጉዳት አያደርስም" } }
+    - { text: { am: "ዘይቱ መሬቱን ከአቧራና ከጭቃ ስለሚከላከል ጠቃሚ ነው" } }
+  explanation: { am: "መሬት ላይ የተደፋ ዘይት መርዛማ ኬሚካሎቹ ወደ መሬት ሰርገው የመጠጥ ውሃን በመበከል በሰውና በእንስሳት ጤና ላይ ጉዳት ያደርሳሉ። (📖 3.5.12)" }
+
+- code: q-3.5.12-025
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F25"
+  text: { am: "ተሽከርካሪን ከማጠብ በፊት መደረግ ካለባቸው ጥንቃቄዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው የሚታጠብበትን ቦታ መለየት" }, correct: true }
+    - { text: { am: "ሞተሩን አስነስቶ ለጥቂት ደቂቃዎች ማሞቅ" } }
+    - { text: { am: "በሮችንና መስታወቶችን ክፍት መተው" } }
+    - { text: { am: "የእጅ ፍሬኑን መልቀቅና ማርሹን ነጻ ማድረግ" } }
+  explanation: { am: "ተሽከርካሪን ከማጠብ በፊት የሚታጠብበት ቦታ ይለያል፤ በሮችና መስታወቶች ይዘጋሉ፤ የእጅ ፍሬን ተይዞ ታኮ ይደረጋል። (📖 3.5.12)" }
+
+- code: q-3.5.12-026
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F26"
+  text: { am: "ተሽከርካሪ ለመታጠብ የሚቆመው የት ነው?" }
+  options:
+    - { text: { am: "በማጠቢያ ጉድጓዱ ላይ በትክክል" }, correct: true }
+    - { text: { am: "በዋናው የአስፋልት መንገድ ዳር" } }
+    - { text: { am: "በወንዝ ዳርቻ" } }
+    - { text: { am: "በነዳጅ ማደያው ፓምፕ አጠገብ በቀጥታ" } }
+  explanation: { am: "ተሽከርካሪው ከመታጠቡ በፊት በማጠቢያ ጉድጓዱ ላይ በትክክል መቆም አለበት። (📖 3.5.12)" }
+
+- code: q-3.5.12-027
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F27"
+  text: { am: "ተሽከርካሪው በማጠቢያ ቦታ ላይ እንዳይንሸራተት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ከእጅ ፍሬን በተጨማሪ ታኮ ይደረጋል" }, correct: true }
+    - { text: { am: "የእጅ ፍሬኑ ብቻ ተጎትቶ ይያዛል" } }
+    - { text: { am: "ሞተሩ በዝቅተኛ ማርሽ ላይ እንደሰራ ይቆያል" } }
+    - { text: { am: "የጎማዎቹ ንፋስ በከፊል ይለቀቃል" } }
+  explanation: { am: "ተሽከርካሪው እንዳይንሸራተት የእጅ ፍሬን ብቻ ሳይሆን ታኮም ይደረጋል። (📖 3.5.12)" }
+
+- code: q-3.5.12-028
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.12-F27"
+  text: { am: "ተሽከርካሪ ሲታጠብ እንዳይንሸራተት የእጅ ፍሬን መያዝ ብቻ በቂ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከእጅ ፍሬን በተጨማሪ ታኮ ማድረግ ያስፈልጋል። (📖 3.5.12)" }
+
+- code: q-3.5.12-029
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F29"
+  text: { am: "ተሽከርካሪን ከማጠብ በፊት ከሚደረጉት ጥንቃቄዎች ውስጥ የትኛው ትክክል ነው?" }
+  options:
+    - { text: { am: "በሮች እና መስታወቶች መዘጋታቸውን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ሊጎዱ የሚችሉ ዕቃዎችን በተሽከርካሪው ላይ መተው" } }
+    - { text: { am: "በእርጥበት የሚበላሹ ክፍሎችን ክፍት መተው" } }
+    - { text: { am: "ታኮውን አንስቶ የእጅ ፍሬኑን መልቀቅ" } }
+  explanation: { am: "ከመታጠቡ በፊት በሮች እና መስታወቶች መዘጋታቸው ይረጋገጣል፤ ሊጎዱ የሚችሉ ዕቃዎች ይወርዳሉ፤ በእርጥበት የሚበላሹ ክፍሎች ይሸፈናሉ። (📖 3.5.12)" }
+
+- code: q-3.5.12-030
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F28"
+  text: { am: "ተሽከርካሪ ከመታጠቡ በፊት ሊጎዱ ወይም ሊበላሹ የሚችሉ ነገሮች ምን ይደረጋሉ?" }
+  options:
+    - { text: { am: "ከተሽከርካሪው ላይ ይወርዳሉ" }, correct: true }
+    - { text: { am: "ከተሽከርካሪው ጋር አብረው ይታጠባሉ" } }
+    - { text: { am: "በጋቢናው ወለል ላይ ይቀመጣሉ" } }
+    - { text: { am: "በሞተሩ ክፍል ውስጥ ይቀመጣሉ" } }
+  explanation: { am: "ሊጎዱ ወይም ሊበላሹ የሚችሉ ነገሮች ከመታጠቡ በፊት ከተሽከርካሪው ላይ ይወርዳሉ። (📖 3.5.12)" }
+
+- code: q-3.5.12-031
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F30"
+  text: { am: "የሚገለበጥ ጋቢና ያለው ተሽከርካሪ ከመታጠቡ በፊት ጋቢናውን በተመለከተ ትክክለኛው አሰራር የቱ ነው?" }
+  options:
+    - { text: { am: "ዕቃዎቹን አውጥቶ፣ ግሪሉን ከፍቶ፣ ጋቢናውን እስከ መጨረሻው አንስቶ መቆለፍ" }, correct: true }
+    - { text: { am: "ዕቃዎቹን ሳያወጡ ጋቢናውን በግማሽ ብቻ አንስቶ ሳይቆለፍ መተው" } }
+    - { text: { am: "ግሪሉን እንደተዘጋ ትቶ ጋቢናውን ሳይቆለፍ በእጅ ደግፎ መያዝ" } }
+    - { text: { am: "ጋቢናውን ሳያነሱ ውሃውን በከፍተኛ ግፊት በሞተሩና በገመዶቹ ላይ በቀጥታ መርጨት" } }
+  explanation: { am: "የሚገለበጥ ጋቢና ሲሆን ውስጡ ያሉ ዕቃዎች ይወጣሉ፣ የፊት ማስኬራ (ግሪል) ይከፈታል፣ ጋቢናው በማንሻ እጀታው እስከ መጨረሻው ተነስቶ ይቆለፋል። (📖 3.5.12)" }
+
+- code: q-3.5.12-032
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F31"
+  text: { am: "ተሽከርካሪ ከመታጠቡ በፊት በእርጥበት የሚበላሹ ክፍሎች ምን ይደረጋሉ?" }
+  options:
+    - { text: { am: "ይሸፈናሉ" }, correct: true }
+    - { text: { am: "በዘይት ይቀባሉ" } }
+    - { text: { am: "በውሃ በደንብ ይታጠባሉ" } }
+    - { text: { am: "ክፍት ሆነው ይቀራሉ" } }
+  explanation: { am: "በእርጥበት የሚበላሹ ክፍሎች ከእጥበቱ በፊት መሸፈን አለባቸው። (📖 3.5.12)" }
+
+- code: q-3.5.12-033
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F32 fact:3.5.12-F33"
+  text: { am: "ያገለገሉ ዘይቶችን በማስወገድ ሂደት ውስጥ ከሚደረጉት አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የሚወገደውን ዘይት መለየት እና የመቀበያ ዕቃ ማዘጋጀት" }, correct: true }
+    - { text: { am: "ዘይቱን ከውሃ ጋር ቀላቅሎ ማፍሰስ" } }
+    - { text: { am: "ዘይቱን በአቅራቢያው ባለ የውሃ ማፋሰሻ ቦይ ውስጥ መድፋት" } }
+    - { text: { am: "ዘይቱን ከአዲስ ዘይት ጋር ቀላቅሎ በሞተሩ ውስጥ መልሶ መጠቀም" } }
+  explanation: { am: "ያገለገለ ዘይት ሲወገድ የሚወገደው ዘይት ይለያል፤ የመቀበያ ዕቃ ይዘጋጃል። (📖 3.5.12)" }
+
+- code: q-3.5.12-034
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F34 fact:3.5.12-F35"
+  text: { am: "ያገለገለ ዘይት ከማስወገድ በፊት ሰራተኛው ምን ማዘጋጀት አለበት?" }
+  options:
+    - { text: { am: "ተገቢውን የስራ ልብስ እና የሚያስፈልጉ መፍቻዎችን" }, correct: true }
+    - { text: { am: "የእሳት ማቀጣጠያ እና ዘይቱን የሚያቃጥል ተጨማሪ ነዳጅ" } }
+    - { text: { am: "ዘይቱን በቀጥታ ወደ ወንዝ የሚያወርድ ረጅም የፕላስቲክ ቱቦ" } }
+    - { text: { am: "ዘይቱን በግቢው ውስጥ የሚቀብርበት ጥልቅ ጉድጓድና አካፋ" } }
+  explanation: { am: "ያገለገለ ዘይት ሲወገድ ተገቢው የስራ ልብስ ይለበሳል፤ ለስራው የሚያስፈልጉ መፍቻዎችም ይዘጋጃሉ። (📖 3.5.12)" }
+
+- code: q-3.5.12-035
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F36"
+  text: { am: "ያገለገለ ዘይት በሚወገድበት ጊዜ ዘይቱ እንዳይፈስ መጠንቀቅ ያለበት በየትኞቹ ላይ ነው?" }
+  options:
+    - { text: { am: "በሰውነት፣ በእጅ እና መሬት ላይ" }, correct: true }
+    - { text: { am: "በተዘጋጀው የመቀበያ ዕቃ ውስጥ" } }
+    - { text: { am: "በቆሻሻ ማጠራቀሚያ ጋኑ ውስጥ" } }
+    - { text: { am: "በተዘጋጀለት የማስወገጃ ቦታ ብቻ" } }
+  explanation: { am: "ዘይቱ በሰውነት፣ በእጅ እና መሬት ላይ እንዳይፈስ መጠንቀቅ ያስፈልጋል፤ መግባት ያለበት በመቀበያ ዕቃና በተዘጋጀለት ቦታ ነው። (📖 3.5.12)" }
+
+- code: q-3.5.12-036
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.12-F37"
+  text: { am: "ያገለገለ ዘይት መጠኑ ትንሽ ከሆነ በማንኛውም ቦታ መድፋት ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ያገለገሉ ዘይቶች አካባቢን እንዳይበክሉ በተዘጋጀላቸው ቦታ በትክክል መወገድ አለባቸው። (📖 3.5.12)" }
+
+- code: q-3.5.12-037
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F38"
+  text: { am: "ንጹህ በሆነ ጋቢና ውስጥ ሆኖ መስራት ለአሽከርካሪው ምን ይሰጣል?" }
+  options:
+    - { text: { am: "እርካታ" }, correct: true }
+    - { text: { am: "ድካምና መሰላቸት" } }
+    - { text: { am: "ጭንቀትና ብስጭት" } }
+    - { text: { am: "ቸልተኝነት" } }
+  explanation: { am: "ጋቢና ሁልጊዜ ንጹህ መሆን አለበት፤ ንጹህ ቦታ ላይ ሆኖ መስራት እርካታን ይሰጣል። (📖 3.5.12)" }
+
+- code: q-3.5.12-038
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F39"
+  text: { am: "የጋቢናው ፔዳሎች፣ መሪው እና የማርሽ መቀየሪያው ንጹህ መሆናቸው አሽከርካሪውን እንዴት ይረዳዋል?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን በምቾት እና በቁጥጥር እንዲያሽከረክር" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ ፍጆታ በየጉዞው በእጥፍ እንዲቀንስ" } }
+    - { text: { am: "የተፈቀደውን የፍጥነት ወሰን ያለ ስጋት እንዲያልፍ" } }
+    - { text: { am: "የቅድመ ጉዞ ፍተሻ ሳያደርግ ጉዞ እንዲጀምር" } }
+  explanation: { am: "ወንበሮቹ፣ መረገጫዎቹ፣ ጌጆቹ፣ ፔዳሎቹ፣ መሪው እና የማርሽ መቀየሪያው ንጹህ ሲሆኑ አሽከርካሪው በምቾት እና በቁጥጥር ያሽከረክራል። (📖 3.5.12)" }
+
+- code: q-3.5.12-039
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F39"
+  text: { am: "አንድ አሽከርካሪ የጋቢናው የፍሬንና የፍሪሲዮን ፔዳሎች በጭቃና በዘይት ቆሽሸው እያሉ ያሽከረክራል። ይህ ምን ያስከትላል?" }
+  options:
+    - { text: { am: "በምቾትና በቁጥጥር የማሽከርከር ችሎታውን ይቀንሳል" }, correct: true }
+    - { text: { am: "ፔዳሎቹ ስለሚጣበቁ የእግሩ ቁጥጥር ከበፊቱ በእጅጉ ይጨምራል" } }
+    - { text: { am: "በተሽከርካሪው አነዳድና ቁጥጥር ላይ ምንም ዓይነት ተጽዕኖ የለውም" } }
+    - { text: { am: "የፍሬን ዘይት ፍጆታንና የጎማዎችን ማለቅ በእጅጉ ይቀንሳል" } }
+  explanation: { am: "ንጹህ ፔዳሎች አሽከርካሪው በምቾትና በቁጥጥር እንዲያሽከረክር ይረዳሉ፤ የቆሸሹ ፔዳሎች ደግሞ ይህንን ቁጥጥር ይቀንሳሉ። (📖 3.5.12)" }
+
+- code: q-3.5.12-040
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F18 fact:3.5.12-F26 fact:3.5.12-F27"
+  text: { am: "አንድ አሽከርካሪ የጭነት ተሽከርካሪውን ለማጠብ ፈልጓል። ከሚከተሉት ውስጥ ትክክለኛው አሰራር የቱ ነው?" }
+  options:
+    - { text: { am: "በማጠቢያ ጉድጓዱ ላይ አቁሞ፣ የእጅ ፍሬን ይዞ ታኮ ማድረግ" }, correct: true }
+    - { text: { am: "በአቅራቢያው ባለ ወንዝ ዳር አቁሞ ሞተሩ እየሰራ በውሃው ማጠብ" } }
+    - { text: { am: "በመንገድ ዳር አቁሞ የእጅ ፍሬኑን ብቻ ይዞ በሳሙና ማጠብ" } }
+    - { text: { am: "በመኖሪያ ቤቱ ግቢ ውስጥ አቁሞ በሮቹንና መስታወቶቹን ከፍቶ ማጠብ" } }
+  explanation: { am: "እጥበቱ ለዚሁ በተዘጋጀ ቦታ መከናወን አለበት፤ ተሽከርካሪው በማጠቢያ ጉድጓዱ ላይ ቆሞ ከእጅ ፍሬን በተጨማሪ ታኮ ይደረጋል። (📖 3.5.12)" }
+
+- code: q-3.5.12-041
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.12"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.12-F12 fact:3.5.12-F15"
+  text: { am: "አንድ ሰራተኛ መስኮቶቹ በተዘጉ እና የነዳጅ ዕቃዎች በተቀመጡበት ጠባብ ክፍል ውስጥ ጥገና ሊጀምር ነው። ከመጀመሩ በፊት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "እሳት ሊያስነሱ የሚችሉ ነገሮችን ማራቅና ክፍሉ በቂ አየር እንዲያገኝ ማድረግ" }, correct: true }
+    - { text: { am: "ብርሃን እንዲኖር በክፍሉ ውስጥ ክፍት እሳት አቀጣጥሎ በሩንና መስኮቶቹን መዝጋት" } }
+    - { text: { am: "መስኮቶቹ እንደተዘጉ ሆነው ስራውን በፍጥነት ጨርሶ መውጣት" } }
+    - { text: { am: "ቦታ ለማስለቀቅ የእሳት ማጥፊያውን ከክፍሉ አውጥቶ ከህንጻው ውጭ ራቅ አድርጎ ማስቀመጥ" } }
+  explanation: { am: "ጥገና ከመጀመሩ በፊት እሳት ሊያስነሱ የሚችሉ ነገሮች አለመኖራቸው እና አካባቢው በቂ አየር የሚያስገባ መሆኑ መረጋገጥ አለበት። (📖 3.5.12)" }

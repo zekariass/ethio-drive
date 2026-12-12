@@ -1,0 +1,128 @@
+# Questions whose primary book section is 3.5.7 (handling inspection and repair tools).
+# Written in our own words against the checklist facts/3.5.7.md. Upserted by code.
+
+- code: q-3.5.7-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.7-F01"
+  text: { am: "አሽከርካሪዎች የፍተሻና የጥገና መሳሪያዎቻቸውን እንዴት መያዝ አለባቸው?" }
+  options:
+    - { text: { am: "በቅርብ ቦታ፣ በንጽህና እና በአግባቡ" }, correct: true }
+    - { text: { am: "ከተሽከርካሪው ርቆ በሚገኝ መጋዘን ውስጥ ብቻ" } }
+    - { text: { am: "ሳይጸዱ በዘይት እንደተለወሱ" } }
+    - { text: { am: "በጋቢናው ወለል ላይ ተበታትነው" } }
+  explanation: { am: "አሽከርካሪዎች መሳሪያዎቻቸውን በቅርብ ቦታ፣ በንጽህና እና በአግባቡ መያዝ አለባቸው። (📖 3.5.7)" }
+
+- code: q-3.5.7-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.7-F02"
+  text: { am: "መሳሪያዎች በጉዞ ወቅት በሳጥን ውስጥ የሚቀመጡት ለምንድን ነው?" }
+  options:
+    - { text: { am: "እንዳይሰባበሩና እንዳይበታተኑ" }, correct: true }
+    - { text: { am: "ክብደታቸው እንዲቀንስና እንዲቀሉ" } }
+    - { text: { am: "በጉዞ ላይ በፍጥነት እንዲዝጉ" } }
+    - { text: { am: "ለሌሎች አሽከርካሪዎች እንዲታዩ" } }
+  explanation: { am: "መሳሪያዎቹ በጉዞ ወቅት እንዳይሰባበሩና እንዳይበታተኑ በሳጥን ውስጥ ይቀመጣሉ። (📖 3.5.7)" }
+
+- code: q-3.5.7-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.7-F03"
+  text: { am: "መፍቻዎችን በተመለከተ ትክክለኛው አጠቃቀም የቱ ነው?" }
+  options:
+    - { text: { am: "ለእያንዳንዱ ስራ የሚመጥነውን ትክክለኛ መፍቻ መጠቀም" }, correct: true }
+    - { text: { am: "አንድ የሚስተካከል መፍቻ ብቻ ለሁሉም መጠን ብሎኖች መጠቀም" } }
+    - { text: { am: "መፍቻውን ብሎን ለመምታት እንደ መዶሻ መጠቀም" } }
+    - { text: { am: "ለትንሽ ብሎን ያልተመጠነ ትልቅ መፍቻ መጠቀም" } }
+  explanation: { am: "ለእያንዳንዱ ስራ የሚመጥነውን ትክክለኛ መፍቻ መጠቀም መሳሪያውንም ብሎኑንም ከጉዳት ይጠብቃል። (📖 3.5.7)" }
+
+- code: q-3.5.7-004
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.7"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.7-F04"
+  text: { am: "ብሎኖችን ከመጠን በላይ ማጥበቅ መወገድ ያለበት ልማድ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። መሳሪያዎችን ከጉዳት ለመጠበቅ ብሎኖችን ከመጠን በላይ አለማጥበቅ ያስፈልጋል። (📖 3.5.7)" }
+
+- code: q-3.5.7-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.7-F05"
+  text: { am: "አንድ ብሎን አልፈታ ቢል ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ጸረ-ዝገት ጨምሮ ለአጭር ጊዜ ጠብቆ መፍታት" }, correct: true }
+    - { text: { am: "መፍቻውን እንደ መዶሻ ተጠቅሞ ብሎኑን ደጋግሞ መምታት" } }
+    - { text: { am: "ያልተመጠነ ትልቅ መፍቻ ተጠቅሞ በሙሉ ኃይል ማዞር" } }
+    - { text: { am: "ብሎኑን በእሳት አግሎ በኃይል መፍታት" } }
+  explanation: { am: "የማይፈታ ብሎን ሲያጋጥም ጸረ-ዝገት ተጨምሮበት ለአጭር ጊዜ ይቆያል፤ ከዚያ ይላቀቃል። (📖 3.5.7)" }
+
+- code: q-3.5.7-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.7-F06"
+  text: { am: "መሳሪያዎችን ሲጠቀሙ ከአቅም በላይ የሆነ ችግር ቢያጋጥም ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ለባለሙያ ማሳወቅ" }, correct: true }
+    - { text: { am: "በትልቅ መፍቻ በኃይል መሞከር" } }
+    - { text: { am: "ብሎኑን ከመጠን በላይ ማጥበቅ" } }
+    - { text: { am: "ስራውን ትቶ ጉዞ መቀጠል" } }
+  explanation: { am: "ከአቅም በላይ የሆነ ችግር ሲያጋጥም ለባለሙያ ማሳወቅ ያስፈልጋል። (📖 3.5.7)" }
+
+- code: q-3.5.7-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.7-F07"
+  text: { am: "ከሚከተሉት ውስጥ መፍቻዎችን ሲጠቀሙ መደረግ የሌለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "መፍቻን እንደ መዶሻ መጠቀም" }, correct: true }
+    - { text: { am: "ለስራው የሚመጥን መፍቻ መምረጥ" } }
+    - { text: { am: "መፍቻዎችን በሳጥን ውስጥ ማስቀመጥ" } }
+    - { text: { am: "መፍቻዎችን በንጽህና መያዝ" } }
+  explanation: { am: "መፍቻዎችን እንደ መዶሻ መጠቀም መሳሪያውን ስለሚያበላሽ መደረግ የለበትም። (📖 3.5.7)" }
+
+- code: q-3.5.7-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.7-F03 fact:3.5.7-F05 fact:3.5.7-F07"
+  text: { am: "አንድ አሽከርካሪ በመንገድ ላይ ጎማ ሲቀይር አንዱ ብሎን አልፈታ አለ። ከሚከተሉት ውስጥ ትክክለኛው የቱ ነው?" }
+  options:
+    - { text: { am: "የሚመጥነውን መፍቻ ተጠቅሞ ጸረ-ዝገት ጨምሮ ጥቂት መጠበቅ" }, correct: true }
+    - { text: { am: "መፍቻውን እንደ መዶሻ ተጠቅሞ ብሎኑን ደጋግሞ መደብደብ" } }
+    - { text: { am: "ያልተመጠነ መፍቻ አስገብቶ በሙሉ ኃይል ማዞር" } }
+    - { text: { am: "ብሎኑን ትቶ ጎማውን በሌሎቹ ብሎኖች ብቻ አጥብቆ አስሮ ጉዞውን መቀጠል" } }
+  explanation: { am: "ትክክለኛውን መፍቻ መጠቀም እና ጸረ-ዝገት ጨምሮ ለአጭር ጊዜ መጠበቅ ብሎኑንም መሳሪያውንም ይጠብቃል፤ መፍቻን እንደ መዶሻ መጠቀም አይገባም። (📖 3.5.7)" }

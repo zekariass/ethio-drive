@@ -1,0 +1,192 @@
+# Questions whose primary book section is 10.2.1 (dashboard controls and gauges).
+# Written in our own words against facts/10.2.1.md. Upserted by code.
+
+- code: q-10.2.1-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F01"
+  text: { am: "አሽከርካሪዎች በዳሽ ቦርዱ ላይ ያሉትን መቆጣጠሪያዎችና ጌጆች ለይተው ማንበብ መቻል ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የሞተሩንና የተሽከርካሪውን ሁኔታ ስለሚያሳዩ" }, correct: true }
+    - { text: { am: "የመንገዱን የፍጥነት ገደብ ስለሚያሳዩ" } }
+    - { text: { am: "በመንገዱ ላይ ያሉትን የትራፊክ ምልክቶች ስለሚያሳዩ" } }
+    - { text: { am: "የተሽከርካሪውን የመድን ዋስትና ጊዜ ስለሚያሳዩ" } }
+  explanation: { am: "በዳሽ ቦርዱ ላይ ያሉት ጌጆችና መቆጣጠሪያዎች የሞተሩንና የተሽከርካሪውን ሁኔታ ያሳያሉ፤ ስለዚህ እያንዳንዳቸውን ማንበብ ያስፈልጋል። (📖 10.2.1)" }
+
+- code: q-10.2.1-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F07"
+  text: { am: "ታኮ ሜትር የሚባለው የትኛው አመልካች ነው?" }
+  options:
+    - { text: { am: "የሞተር ዙር አመልካች" }, correct: true }
+    - { text: { am: "የፍጥነት አመልካች" } }
+    - { text: { am: "የነዳጅ መጠን መለኪያ" } }
+    - { text: { am: "የሞተር ሙቀት መለኪያ" } }
+  explanation: { am: "ታኮ ሜትር የሞተሩን ዙር የሚያሳይ አመልካች ነው። (📖 10.2.1)" }
+
+- code: q-10.2.1-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F08"
+  text: { am: "በታኮ ሜትሩ ላይ ከፍተኛውና አደገኛው የሞተር ዙር የሚለዩት እንዴት ነው?" }
+  options:
+    - { text: { am: "በቀለምና በቁጥር" }, correct: true }
+    - { text: { am: "በድምጽ ማስጠንቀቂያ ብቻ" } }
+    - { text: { am: "በመርፌው ርዝመት ብቻ" } }
+    - { text: { am: "በዳሽ ቦርዱ መብራት መጥፋት" } }
+  explanation: { am: "በታኮ ሜትሩ ላይ ከፍተኛውና አደገኛው የሞተር ዙር በቀለምና በቁጥር ተለይተው ይታያሉ። (📖 10.2.1)" }
+
+- code: q-10.2.1-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F09"
+  text: { am: "ስፒዶ ሜትር (የፍጥነት አመልካች) ምን ያሳያል?" }
+  options:
+    - { text: { am: "ተሽከርካሪው በሰዓት ስንት ኪሎ ሜትር እየሄደ እንደሆነ" }, correct: true }
+    - { text: { am: "ሞተሩ በደቂቃ ስንት ዙር እየዞረ እንደሆነ" } }
+    - { text: { am: "በነዳጅ ታንከሩ ውስጥ ምን ያህል ሊትር ነዳጅ እንደቀረ" } }
+    - { text: { am: "የሞተሩ ዘይት ግፊት በአሁኑ ሰዓት በምን ያህል መጠን ላይ እንዳለ" } }
+  explanation: { am: "ስፒዶ ሜትር የተሽከርካሪውን ፍጥነት በኪሎ ሜትር በሰዓት ያሳያል፤ የሞተሩን ዙር የሚያሳየው ታኮ ሜትር ነው። (📖 10.2.1)" }
+
+- code: q-10.2.1-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F07 fact:10.2.1-F09"
+  text: { am: "አንድ አሽከርካሪ የሞተሩ ዙር ወደ አደገኛው ክልል መድረሱን ለማወቅ የትኛውን ጌጅ መመልከት አለበት?" }
+  options:
+    - { text: { am: "ታኮ ሜትሩን" }, correct: true }
+    - { text: { am: "ስፒዶ ሜትሩን" } }
+    - { text: { am: "የነዳጅ መጠን መለኪያውን" } }
+    - { text: { am: "የንፋስ ግፊት ጌጁን" } }
+  explanation: { am: "የሞተሩን ዙር የሚያሳየው ታኮ ሜትር ሲሆን አደገኛው ዙር በላዩ ላይ በቀለምና በቁጥር ይለያል። (📖 10.2.1)" }
+
+- code: q-10.2.1-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F05"
+  text: { am: "በንፋስ (በአየር) በሚሰራ ተሽከርካሪ ላይ የንፋስ ግፊት ጌጁ ምን ያሳያል?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን ለማንቀሳቀስ የሚበቃ ግፊት መኖሩን" }, correct: true }
+    - { text: { am: "በእያንዳንዱ ጎማ ውስጥ ያለውን የአየር ግፊት መጠን" } }
+    - { text: { am: "በቬንቲሌተሩ ወደ ጋቢናው የሚገባውን የአየር ሙቀት መጠን" } }
+    - { text: { am: "የሞተሩ ዘይት ግፊት በቂ መሆን አለመሆኑን" } }
+  explanation: { am: "በአየር በሚሰራ ተሽከርካሪ ላይ ጌጁ ተሽከርካሪውን ለማንቀሳቀስ የሚበቃውን የንፋስ ግፊት ንባብ ያሳያል። (📖 10.2.1)" }
+
+- code: q-10.2.1-007
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.1-F05"
+  text: { am: "በንፋስ በሚሰራ ተሽከርካሪ ላይ የንፋስ ግፊት ጌጁ ተሽከርካሪውን ለማንቀሳቀስ የሚበቃውን ግፊት ያሳያል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አሽከርካሪው ጌጁን አይቶ ተሽከርካሪውን ለማንቀሳቀስ በቂ ንፋስ መሙላቱን ያውቃል። (📖 10.2.1)" }
+
+- code: q-10.2.1-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F06"
+  text: { am: "የሞተር ዘይት ግፊት ጌጅ ንባብ የሚታየው በየትኞቹ የሞተር ሁኔታዎች ነው?" }
+  options:
+    - { text: { am: "በሚኒሞ ወይም በዝቅተኛ ሙቀት፣ በከፍተኛ ዙር ወይም በከፍተኛ ሙቀት" }, correct: true }
+    - { text: { am: "ሞተሩ ሙሉ ለሙሉ ጠፍቶ ቁልፉ ከተሽከርካሪው ተነቅሎ ሲወጣ ብቻ" } }
+    - { text: { am: "ተሽከርካሪው የኋላ ማርሽ አስገብቶ ቀስ ብሎ ወደ ኋላ ሲንቀሳቀስ ብቻ" } }
+    - { text: { am: "የነዳጅ ታንከሩ ሙሉ ሲሆንና ተሽከርካሪው ሙሉ ለሙሉ ቆሞ ሲቆይ ብቻ" } }
+  explanation: { am: "የዘይት ግፊት ጌጁ ሞተሩ በሚኒሞ ወይም በዝቅተኛ ሙቀት ሲሆንና በከፍተኛ ዙር ወይም በከፍተኛ ሙቀት ሲሆን የሚያሳየው ንባብ ይታያል። (📖 10.2.1)" }
+
+- code: q-10.2.1-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F02"
+  text: { am: "የሞተር ሙቀት መለኪያን በተመለከተ አሽከርካሪዎች ለይተው ማወቅ ያለባቸው ምንድን ነው?" }
+  options:
+    - { text: { am: "የሚገኝበትን ቦታና ዝቅተኛና ከፍተኛ ሙቀት የሚታይበትን ክፍል" }, correct: true }
+    - { text: { am: "የሚገኝበትን ቦታና የተሽከርካሪው ፍጥነት የሚታይበትን ክፍል" } }
+    - { text: { am: "የሚገኝበትን ቦታና በታንከሩ ያለው የነዳጅ መጠን የሚታይበትን ክፍል" } }
+    - { text: { am: "የሚገኝበትን ቦታና የሞተሩ ዙር በደቂቃ የሚታይበትን ክፍል" } }
+  explanation: { am: "የሞተር ሙቀት መለኪያው የት እንዳለና ዝቅተኛውና ከፍተኛው ሙቀት የሚታይበት ክፍል መለየት አለበት። (📖 10.2.1)" }
+
+- code: q-10.2.1-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F03"
+  text: { am: "አሽከርካሪው በነዳጅ ታንከሩ ውስጥ ያለውን የነዳጅ መጠን የሚያውቀው በምን ነው?" }
+  options:
+    - { text: { am: "የነዳጅ መጠን መለኪያውን በመመልከት" }, correct: true }
+    - { text: { am: "የታኮ ሜትሩን የሞተር ዙር ቁጥር በመመልከት" } }
+    - { text: { am: "የሞተር ዘይት ግፊት ጌጁን ንባብ በመመልከት" } }
+    - { text: { am: "የሞተር ሙቀት መለኪያውን ቀይ ክፍል በመመልከት" } }
+  explanation: { am: "በታንከሩ ውስጥ ያለው የነዳጅ መጠን የሚታወቀው የነዳጅ መጠን መለኪያውን አመልካች በመመልከት ነው። (📖 10.2.1)" }
+
+- code: q-10.2.1-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F10"
+  text: { am: "ከሚከተሉት ውስጥ በዳሽ ቦርዱ ላይ ምን እንደሚያመለክቱ አንድ በአንድ ከሚታዩት ጠቋሚ መብራቶች ውስጥ የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የዲፈረንሻል ሎክ መብራት" }, correct: true }
+    - { text: { am: "የሰሌዳ ቁጥር መብራት" } }
+    - { text: { am: "የኋላ ማርሽ መብራት" } }
+    - { text: { am: "የጋቢና ውስጥ መብራት" } }
+  explanation: { am: "በዳሽ ቦርዱ ላይ የሚታዩት ጠቋሚ መብራቶች የባትሪ ቻርጅ፣ የእጅ ፍሬን፣ የንፋስ ግፊት፣ የዲፈረንሻል ሎክ፣ የአክስል ሎክ፣ የዘይት ግፊት፣ የደህንነት ቀበቶና የበር መብራቶችን ያካትታሉ። (📖 10.2.1)" }
+
+- code: q-10.2.1-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.1-F10"
+  text: { am: "በዳሽ ቦርዱ ላይ ምን እንደሚያመለክቱ ከሚታዩት ጠቋሚ መብራቶች ውስጥ የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የባትሪ ቻርጅ፣ የእጅ ፍሬንና የአክስል ሎክ መብራቶች" }, correct: true }
+    - { text: { am: "የኋላ ሰሌዳ ቁጥር፣ የጋቢና ውስጥና የኋላ ማርሽ መብራቶች" } }
+    - { text: { am: "የማቆሚያ (ስቶፕ)፣ የሰሌዳና የጋቢና ውስጥ መብራቶች" } }
+    - { text: { am: "የኋላ ማርሽ፣ የማቆሚያና የሰሌዳ መብራቶች" } }
+  explanation: { am: "የባትሪ ቻርጅ፣ የእጅ ፍሬን፣ የአክስል ሎክና ሌሎች ጠቋሚ መብራቶች በዳሽ ቦርዱ ላይ ምን እንደሚያመለክቱ አንድ በአንድ ይታያሉ። (📖 10.2.1)" }

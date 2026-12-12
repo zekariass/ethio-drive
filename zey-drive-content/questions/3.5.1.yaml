@@ -1,0 +1,160 @@
+# Questions whose primary book section is 3.5.1 (visual inspection).
+# Written in our own words against the checklist facts/3.5.1.md. Upserted by code.
+
+- code: q-3.5.1-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.1-F01"
+  text: { am: "የእይታ ምርመራ ምንድን ነው?" }
+  options:
+    - { text: { am: "በቀላሉ ሊበላሹ የሚችሉ ክፍሎችን በዓይን በመመልከት ችግርን አስቀድሞ ማወቅ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ሞተር ሙሉ በሙሉ ፈትቶ የውስጥ ክፍሎቹን በአዲስ መቀየርና መግጠም" } }
+    - { text: { am: "ተሽከርካሪውን በልዩ ማሽን ላይ አድርጎ ፍጥነቱንና የፍሬን ኃይሉን መለካት" } }
+    - { text: { am: "ተሽከርካሪውን ከጥገና በኋላ በረጅም መንገድ ላይ መሞከር" } }
+  explanation: { am: "የእይታ ምርመራ በቀላሉ ሊበላሹ የሚችሉ ክፍሎችን በመመልከት ችግርን አስቀድሞ የማወቂያ ዘዴ ነው። (📖 3.5.1)" }
+
+- code: q-3.5.1-002
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.1-F02"
+  text: { am: "የእይታ ምርመራ የሚከናወነው ጉዞ ካለቀ በኋላ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የእይታ ምርመራ ከጉዞ በፊት፣ በጉዞ ላይ እና ከጉዞ በኋላ ይከናወናል። (📖 3.5.1)" }
+
+- code: q-3.5.1-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.1-F03"
+  text: { am: "ብልሽትን ለመከላከል በተለይ በየጊዜው መፈተሽ ያለባቸው የትኞቹ የተሽከርካሪ ክፍሎች ናቸው?" }
+  options:
+    - { text: { am: "በቀላሉ ጉዳት ሊደርስባቸው የሚችሉ ክፍሎች" }, correct: true }
+    - { text: { am: "አዲስ የተገጠሙ ክፍሎች ብቻ" } }
+    - { text: { am: "ከውጭ የማይታዩ የሞተር ውስጣዊ ክፍሎች ብቻ" } }
+    - { text: { am: "የማይንቀሳቀሱ የአካል ክፍሎች ብቻ" } }
+  explanation: { am: "ተሽከርካሪ ከብዙ ክፍሎች የተገነባ ነው፤ ከእነዚህ ውስጥ በቀላሉ ጉዳት ሊደርስባቸው የሚችሉትን በየጊዜው መፈተሽ ብልሽትን ይከላከላል። (📖 3.5.1)" }
+
+- code: q-3.5.1-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.1-F03"
+  text: { am: "ተሽከርካሪ የተገነባው ከምን ዓይነት ክፍሎች ነው?" }
+  options:
+    - { text: { am: "ከብዙ ተንቀሳቃሽ እና የማይንቀሳቀሱ ክፍሎች" }, correct: true }
+    - { text: { am: "ከተንቀሳቃሽ ክፍሎች ብቻ፤ የማይንቀሳቀስ ክፍል የለውም" } }
+    - { text: { am: "ከማይንቀሳቀሱ ክፍሎች ብቻ" } }
+    - { text: { am: "ከኤሌክትሪክና ከኤሌክትሮኒክስ ክፍሎች ብቻ" } }
+  explanation: { am: "ተሽከርካሪ ተንቀሳቃሽ እና የማይንቀሳቀሱ ብዙ ክፍሎች አሉት፤ በቀላሉ የሚጎዱትን ለይቶ መፈተሽ ያስፈልጋል። (📖 3.5.1)" }
+
+- code: q-3.5.1-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.1-F04"
+  text: { am: "የተሽከርካሪ ክፍሎች በወቅቱ ጥገና ወይም ሰርቪስ ካላገኙ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "ለከፍተኛ ብልሽት ይዳረጋሉ፤ የጊዜ፣ የገንዘብ እና የጉልበት ብክነትም ያስከትላሉ" }, correct: true }
+    - { text: { am: "ብዙም አይጎዱም፤ የሚያስከትሉት ወጪም ከአነስተኛ ጥገና ወጪ እጅግ ያነሰ ነው" } }
+    - { text: { am: "የሚጎዱት በረጅም ጉዞ ላይ ብቻ ነው፤ በከተማ ውስጥ ግን አይጎዱም" } }
+    - { text: { am: "ጉዳታቸው ለውጫዊ ገጽታ ብቻ ነው፤ የተሽከርካሪውን አሰራርና የሞተሩን ኃይል አይነካም" } }
+  explanation: { am: "በወቅቱ ጥገና ያላገኘ ክፍል ለከፍተኛ ብልሽት ይዳረጋል፤ ይህም የጊዜ፣ የገንዘብ እና የጉልበት ብክነት ያስከትላል። (📖 3.5.1)" }
+
+- code: q-3.5.1-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.1-F05"
+  text: { am: "ጉዞ ከመጀመር በፊት የተሽከርካሪ ክፍሎችን መፈተሽ ዋና ጥቅሙ ምንድን ነው?" }
+  options:
+    - { text: { am: "ብልሽትን አስቀድሞ መከላከልና የተበላሸውን በወቅቱ ማስጠገን" }, correct: true }
+    - { text: { am: "በጉዞ ላይ እና ከጉዞ በኋላ የሚደረገውን ፍተሻ እንዳያስፈልግ ማድረግ" } }
+    - { text: { am: "የተሽከርካሪውን ሞተር በፍጥነት እንዲሞቅና ኃይሉ እንዲጨምር ማድረግ" } }
+    - { text: { am: "ተሽከርካሪው ከተፈቀደው በላይ እንዲጭን ማስቻል" } }
+  explanation: { am: "ከጉዞ በፊት የሚደረግ ፍተሻ ብልሽትን አስቀድሞ ይከላከላል፤ የተበላሸ ክፍል ከተገኘም በወቅቱ እንዲጠገን ያስችላል። በጉዞ ላይና ከጉዞ በኋላ የሚደረገውን ፍተሻ ግን አያስቀርም። (📖 3.5.1)" }
+
+- code: q-3.5.1-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.1-F06"
+  text: { am: "አሽከርካሪው በጉዞ ላይ እያለ ብልሽትን ለመከላከል ምን ማድረግ ይችላል?" }
+  options:
+    - { text: { am: "እያሽከረከረ ለመከታተል የሚመቹትን ክፍሎች ሁኔታ ዘወትር መመልከት" }, correct: true }
+    - { text: { am: "በየጉዞው መሀል ቆሞ ሞተሩን ሙሉ በሙሉ ፈትቶ የውስጥ ክፍሎቹን መመርመር" } }
+    - { text: { am: "ፍተሻውን በሙሉ ጉዞው እስኪያልቅ ማቆየት" } }
+    - { text: { am: "ማንኛውንም ክፍል ሳይከታተል ጉዞውን በፍጥነት ጨርሶ ከዚያ ብቻ መፈተሽ" } }
+  explanation: { am: "ተሽከርካሪ በጉዞ ላይም ሊበላሽ ይችላል፤ ስለዚህ አሽከርካሪው እያሽከረከረ ለመከታተል የሚመቹትን ክፍሎች ዘወትር ይመለከታል። (📖 3.5.1)" }
+
+- code: q-3.5.1-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.1-F07"
+  text: { am: "በጉዞ ወቅት ሊፈተሹ ያልቻሉ ክፍሎች መቼ ሙሉ በሙሉ መፈተሽ አለባቸው?" }
+  options:
+    - { text: { am: "ጉዞ ካለቀ በኋላ" }, correct: true }
+    - { text: { am: "በሚቀጥለው ዓመታዊ ምርመራ ወቅት" } }
+    - { text: { am: "ብልሽት ሲያስከትሉ ብቻ" } }
+    - { text: { am: "በሚቀጥለው የዘይት ቅያሪ ወቅት" } }
+  explanation: { am: "በጉዞ ወቅት ሊታዩ ያልቻሉ ክፍሎች ጉዞ ካለቀ በኋላ ሙሉ በሙሉ መፈተሽ አለባቸው። (📖 3.5.1)" }
+
+- code: q-3.5.1-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.1-F08"
+  text: { am: "ከጉዞ በኋላ በሚደረግ ፍተሻ ተለይቶ ለቀጣዩ ጉዞ ዝግጅት የሚደረግበት ክፍል የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሰነጠቀ ወይም ተበልቶ መጠኑ የቀነሰ ክፍል" }, correct: true }
+    - { text: { am: "በቅርቡ ቀለም የተቀባ ወይም የታጠበ ክፍል" } }
+    - { text: { am: "ምንም ጉድለት ያልታየበትና በትክክል የሚሰራ ክፍል" } }
+    - { text: { am: "ጉዞውን ያለችግር ያጠናቀቀና ንጹህ የሆነ ክፍል" } }
+  explanation: { am: "ከጉዞ በኋላ የተሰበረ፣ የተሰነጠቀ፣ ከቦታው የለቀቀ ወይም ተበልቶ መጠኑ የቀነሰ ክፍል ተለይቶ ለቀጣዩ ጉዞ ዝግጅት ይደረጋል። (📖 3.5.1)" }
+
+- code: q-3.5.1-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.1-F08"
+  text: { am: "አንድ አሽከርካሪ ረጅም ጉዞ አጠናቆ ተሽከርካሪውን ሲፈትሽ አንድ ክፍል ከቦታው ለቆ አገኘ። ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ክፍሉን ለይቶ ከቀጣዩ ጉዞ በፊት እንዲስተካከል ዝግጅት ማድረግ" }, correct: true }
+    - { text: { am: "በቀጣዩ ጉዞ ላይ ችግር ካስከተለ ብቻ በመንገድ ላይ ቆሞ ማስተካከል" } }
+    - { text: { am: "እስከሚቀጥለው ዓመታዊ ምርመራ ድረስ መተው" } }
+    - { text: { am: "በጉዞው ላይ ጉዳት ስላላደረሰ ምንም እርምጃ አለመውሰድ" } }
+  explanation: { am: "ከጉዞ በኋላ የሚደረገው ፍተሻ ዓላማ ከቦታው የለቀቀ፣ የተሰበረ ወይም የተሰነጠቀ ክፍልን ለይቶ ለቀጣዩ ጉዞ ማዘጋጀት ነው። (📖 3.5.1)" }

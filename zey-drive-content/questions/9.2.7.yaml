@@ -1,0 +1,204 @@
+# Questions whose primary book section is 9.2.7 (right of way at crossroads and junctions, motorcycle).
+# Written in our own words against facts/9.2.7.md. Upserted by code.
+
+- code: q-9.2.7-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.7-F01"
+  text: { am: "ሞተረኛ መስቀለኛ መንገድ ላይ ሲደርስ ቀድሞ ወደ መስቀለኛው ለገባ ተሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ጡሩንባ አሰምቶ ቅድሚያ መውሰድ" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ቀድሞ ማለፍ" } }
+    - { text: { am: "በግራ በኩል ሾልኮ ማለፍ" } }
+  explanation: { am: "ማንኛውም ሞተረኛ መስቀለኛ መንገድ ላይ ሲደርስ ቀድሞ ወደ መስቀለኛው ለገባ ተሽከርካሪ ቅድሚያ መስጠት አለበት። (📖 9.2.7)" }
+
+- code: q-9.2.7-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.7-F01 fact:9.2.7-F02"
+  text: { am: "አንድ ሞተረኛ ምልክት የሌለበት መስቀለኛ መንገድ ላይ ሲደርስ፣ ከግራው የመጣ መኪና ቀድሞ ወደ መስቀለኛው ገብቶ እያቋረጠ ነው። ሞተረኛው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "መኪናው ቀድሞ ስለገባ ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "መኪናው ከግራ ስለመጣ ቅድሚያ ወስዶ መግባት" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ከመኪናው ፊት ቀድሞ ማለፍ" } }
+    - { text: { am: "መኪናው እንዲቆምለት በእጅ ምልክት ማዘዝ" } }
+  explanation: { am: "ከቀኝ ለመጣ ቅድሚያ የመስጠቱ ደንብ የሚሰራው ተሽከርካሪዎች በአንድ ጊዜ ሲደርሱ ነው፤ ቀድሞ ወደ መስቀለኛው የገባ ተሽከርካሪ ከየትኛውም አቅጣጫ ቢመጣ ቅድሚያ ይሰጠዋል። (📖 9.2.7)" }
+
+- code: q-9.2.7-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.7-F02"
+  text: { am: "ከተለያዩ አቅጣጫዎች ሁለት ተሽከርካሪዎች በአንድ ጊዜ መስቀለኛ መንገድ ላይ ቢደርሱ እያንዳንዱ አሽከርካሪ ቅድሚያ መስጠት ያለበት ለማን ነው?" }
+  options:
+    - { text: { am: "ከቀኙ ለመጣው ተሽከርካሪ" }, correct: true }
+    - { text: { am: "ከግራው ለመጣው ተሽከርካሪ" } }
+    - { text: { am: "መጠኑ ትልቅ ለሆነው ተሽከርካሪ" } }
+    - { text: { am: "በፍጥነት ለሚመጣው ተሽከርካሪ" } }
+  explanation: { am: "ሁለት ወይም ከዚያ በላይ ተሽከርካሪዎች በአንድ ጊዜ ከደረሱ እያንዳንዱ አሽከርካሪ ከቀኙ ለመጣው ቅድሚያ ይሰጣል። (📖 9.2.7)" }
+
+- code: q-9.2.7-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.7-F02"
+  text: { am: "አንድ ሞተረኛና አንድ መኪና ምልክት በሌለበት መስቀለኛ መንገድ ላይ በአንድ ጊዜ ደረሱ፤ መኪናው የመጣው ከሞተረኛው ቀኝ በኩል ነው። ማን ቅድሚያ ያገኛል?" }
+  options:
+    - { text: { am: "መኪናው፤ ከሞተረኛው ቀኝ ስለመጣ" }, correct: true }
+    - { text: { am: "ሞተረኛው፤ ሞተር ሳይክል ትንሽ ስለሆነ" } }
+    - { text: { am: "ሞተረኛው፤ ከመኪናው ግራ ስለመጣ" } }
+    - { text: { am: "ቀድሞ ጡሩንባ ያሰማው" } }
+  explanation: { am: "በአንድ ጊዜ ሲደርሱ ቅድሚያ የሚያገኘው ከቀኝ የመጣው ነው፤ መኪናው ከሞተረኛው ቀኝ ስለመጣ ሞተረኛው ቅድሚያ ይሰጠዋል። (📖 9.2.7)" }
+
+- code: q-9.2.7-005
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.7-F03"
+  text: { am: "የትራፊክ ክብ (አደባባይ) ወዳለው መስቀለኛ መንገድ የሚቀርብ ሞተረኛ ቅድሚያ መስጠት ያለበት ለማን ነው?" }
+  options:
+    - { text: { am: "ቀድመው ክቡን እየዞሩ ላሉ ተሽከርካሪዎች" }, correct: true }
+    - { text: { am: "ከኋላው ለሚከተሉት ተሽከርካሪዎች" } }
+    - { text: { am: "በክቡ ዳር ለቆሙና ለሚጠብቁ ተሽከርካሪዎች" } }
+    - { text: { am: "ወደ ክቡ ለሚቀርቡ ትላልቅ ተሽከርካሪዎች" } }
+  explanation: { am: "ወደ ትራፊክ ክብ የሚቀርብ አሽከርካሪ ቀድመው ክቡን እየዞሩ ላሉት ተሽከርካሪዎች ቅድሚያ ይሰጣል። (📖 9.2.7)" }
+
+- code: q-9.2.7-006
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.7-F03"
+  text: { am: "የትራፊክ ክብን እየዞሩ ያሉ ተሽከርካሪዎች ወደ ክቡ ለሚገባ ሞተረኛ ቅድሚያ መስጠት አለባቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቅድሚያ የሚያገኙት ክቡን እየዞሩ ያሉት ናቸው፤ ወደ ክቡ የሚገባው ሞተረኛ ይጠብቃቸዋል። (📖 9.2.7)" }
+
+- code: q-9.2.7-007
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.7-F04"
+  text: { am: "ማንኛውም አሽከርካሪ የዋና መንገዶች መገናኛ ላይ ከመድረሱ በፊት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ፍጥነቱን ቀንሶ ከቀኝ ለሚመጡ ቆሞ ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ መገናኛውን ቶሎ አልፎ መሄድ" } }
+    - { text: { am: "ከግራ ለሚመጡ ተሽከርካሪዎች ብቻ ቅድሚያ መስጠት" } }
+    - { text: { am: "ጡሩንባ እያሰማ ሳይቆም በጥንቃቄ ማለፍ" } }
+  explanation: { am: "የዋና መንገዶች መገናኛ ላይ ከመድረሱ በፊት አሽከርካሪው ፍጥነቱን ቀንሶ ከቀኝ አቅጣጫ ለሚመጡ ተሽከርካሪዎች ቆሞ ቅድሚያ ይሰጣል። (📖 9.2.7)" }
+
+- code: q-9.2.7-008
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.7-F05"
+  text: { am: "ከመጋቢ መንገድ ወደ ዋና መንገድ የሚገባ ሞተረኛ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ቆሞ በዋናው መንገድ ላይ ለሚጓዙ ተሽከርካሪዎች ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "በዋናው መንገድ ላይ ያሉት እንዲቆሙለት በእጁ ምልክት መስጠት" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ በዋናው መንገድ ላይ ያሉትን ቀድሞ መግባት" } }
+    - { text: { am: "ጡሩንባ አሰምቶ ሳይቆም ወደ ዋናው መንገድ መግባት" } }
+  explanation: { am: "ከመጋቢ መንገድ የሚመጡ አሽከርካሪዎች ቆመው በዋናው መንገድ ላይ የሚጓዙት እንዲያልፉ ቅድሚያ ይሰጣሉ። (📖 9.2.7)" }
+
+- code: q-9.2.7-009
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.7-F05"
+  text: { am: "ከመጋቢ መንገድ ወደ ዋና መንገድ የሚገባ ሞተረኛ በዋናው መንገድ ላይ ከሚጓዙ ተሽከርካሪዎች ቅድሚያ ያገኛል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቅድሚያ ያላቸው በዋናው መንገድ ላይ የሚጓዙት ናቸው፤ ከመጋቢ መንገድ የሚገባው ቆሞ ያሳልፋቸዋል። (📖 9.2.7)" }
+
+- code: q-9.2.7-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.7-F06"
+  text: { am: "አረንጓዴው የትራፊክ መብራት ከሩቅ በርቶ ሲታይ ሞተረኛው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ለማለፍ በከፍተኛ ፍጥነት ሳይሮጥ በጥንቃቄ መቅረብ" }, correct: true }
+    - { text: { am: "መብራቱ ወደ ቀይ ሳይቀየር ለመድረስ ፍጥነቱን መጨመር" } }
+    - { text: { am: "መብራቱ አረንጓዴ ስለሆነ ዙሪያውን ሳያይ ማለፍ" } }
+    - { text: { am: "መብራቱ ወደ ቢጫ ከዚያም ወደ ቀይ እስኪቀየር ቆሞ መጠበቅ" } }
+  explanation: { am: "አረንጓዴ መብራት ከሩቅ ሲታይ መገናኛውን ለማለፍ በከፍተኛ ፍጥነት መሮጥ አይገባም፤ ሊያጋጥሙ የሚችሉትን አስቀድሞ በመጠንቀቅ መቅረብ ያስፈልጋል። (📖 9.2.7)" }
+
+- code: q-9.2.7-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.7-F07"
+  text: { am: "አረንጓዴ መብራት እያለም ሞተረኛ መገናኛ ላይ በጥንቃቄ መቅረብ ያለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "አምቡላንስ ወይም የጠጡ አሽከርካሪዎች ሊያጋጥሙ ስለሚችሉ" }, correct: true }
+    - { text: { am: "አረንጓዴ መብራት ለሞተር ሳይክሎች የማቆሚያ ምልክት ስለሆነ" } }
+    - { text: { am: "መገናኛ ማለፍ የሚፈቀደው ቢጫ መብራት ሲበራ ስለሆነ" } }
+    - { text: { am: "የትራፊክ መብራቶች በተወሰነ ሰዓት ስለማይቀየሩ" } }
+  explanation: { am: "የእሳት አደጋ ተሽከርካሪ፣ አምቡላንስ፣ በመጠጥ ምክንያት መብራቱን ማስተዋል የተሳናቸው አሽከርካሪዎችና ሌሎች ተላላፊዎች ሊያጋጥሙ ስለሚችሉ ድንገተኛ ግጭትን አስቀድሞ መጠንቀቅ ያስፈልጋል። (📖 9.2.7)" }
+
+- code: q-9.2.7-012
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.7-F07"
+  text: { am: "መብራቱ አረንጓዴ ቢሆንም በመጠጥ ምክንያት የመብራቱን ትዕዛዝ ማስተዋል የተሳነው አሽከርካሪ መገናኛው ላይ ሊያጋጥም ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ስለዚህ አረንጓዴ መብራት ቢኖርም ሞተረኛው በከፍተኛ ፍጥነት ሳይሮጥ በጥንቃቄ መገናኛውን ማለፍ አለበት። (📖 9.2.7)" }
+
+- code: q-9.2.7-013
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.7-F08"
+  text: { am: "ሞተረኛ መገናኛው ውስጥ ከገባ በኋላ መብራቱ ወደ ቢጫ ቢቀየር ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሌሎችን ሳያስቸግር መገናኛውን በፍጥነት ለቆ መውጣት" }, correct: true }
+    - { text: { am: "መገናኛው መሀል ቆሞ ቀጣዩ አረንጓዴ እስኪበራ መጠበቅ" } }
+    - { text: { am: "ሞተሩን ወደ ኋላ መልሶ ከማቆሚያ መስመሩ ኋላ መቆም" } }
+    - { text: { am: "ቀይ መብራት እስኪበራ ድረስ በመገናኛው ውስጥ በዝግታ መቆየት" } }
+  explanation: { am: "መገናኛው ውስጥ ከገቡ በኋላ መብራቱ ቢጫ ከሆነ፣ አረንጓዴ ለበራላቸው ሌሎች ተላላፊዎች ችግር ሳይፈጥሩ መንገዱን በፍጥነት ለቆ መውጣት ይገባል። (📖 9.2.7)" }

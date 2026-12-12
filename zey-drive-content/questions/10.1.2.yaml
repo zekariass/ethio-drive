@@ -1,0 +1,254 @@
+# Questions whose primary book section is 10.1.2 (inspection points, in order).
+# Written in our own words against facts/10.1.2.md. Upserted by code.
+
+- code: q-10.1.2-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F01 fact:10.1.2-F02"
+  text: { am: "አሽከርካሪዎች ተሽከርካሪውን ከማንቀሳቀሳቸው በፊት ራሳቸው የሚያደርጉትን ምርመራ እንዴት ማከናወን አለባቸው?" }
+  options:
+    - { text: { am: "የሚመረመሩትን ክፍሎች ቀድመው ለይተው በቅደም ተከተል" }, correct: true }
+    - { text: { am: "ያስታወሱትን ክፍል ብቻ በዘፈቀደ ቅደም ተከተል" } }
+    - { text: { am: "ጉዞውን ከጨረሱ በኋላ ሁሉንም ክፍሎች በአንድ ጊዜ" } }
+    - { text: { am: "ችግር የታየበትን አንድ ክፍል ብቻ መርጠው በፍጥነት" } }
+  explanation: { am: "ከማንቀሳቀስ በፊት የሚመረመሩት ክፍሎች ቀድመው ተለይተው ምርመራው በቅደም ተከተል መከናወን አለበት። (📖 10.1.2)" }
+
+- code: q-10.1.2-002
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.1.2-F01"
+  text: { am: "ተሽከርካሪን ከማንቀሳቀስ በፊት የሚደረገው የክፍሎች ምርመራ የመካኒክ ስራ ብቻ ስለሆነ አሽከርካሪው ራሱ ሊያውቀው አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አሽከርካሪዎች ከማንቀሳቀሳቸው በፊት ራሳቸው መመርመር ያለባቸውን ክፍሎች ለይተው ማወቅ አለባቸው። (📖 10.1.2)" }
+
+- code: q-10.1.2-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F06"
+  text: { am: "ትክክለኛው የሞተር ዘይት መጠን የሚነበብበት ምልክት ምን ይባላል?" }
+  options:
+    - { text: { am: "ሊቬሎ" }, correct: true }
+    - { text: { am: "ሪዱታ" } }
+    - { text: { am: "ካምብዮ" } }
+    - { text: { am: "ሚኒሞ" } }
+  explanation: { am: "የሞተር ዘይት ትክክለኛ መጠን የሚነበብበት ምልክት ሊቬሎ ይባላል። (📖 10.1.2)" }
+
+- code: q-10.1.2-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F06 fact:10.1.2-F05"
+  text: { am: "አሽከርካሪው የሞተሩን ዘይት ሲመረምር ሊቬሎውን የሚመለከተው ምን ለማወቅ ነው?" }
+  options:
+    - { text: { am: "የዘይቱ መጠን ትክክለኛ መሆኑን" }, correct: true }
+    - { text: { am: "የራዲያተሩ ማቀዝቀዣ ውሃ መሙላቱን" } }
+    - { text: { am: "የባትሪው ጫፎች በደንብ መታሰራቸውን" } }
+    - { text: { am: "የአየር ማጣሪያው መጽዳቱን" } }
+  explanation: { am: "ሊቬሎ የሞተር ዘይቱ ትክክለኛ መጠን የሚነበብበት ምልክት ስለሆነ ዘይቱ በቂ መሆኑ የሚታወቀው በእሱ ነው። (📖 10.1.2)" }
+
+- code: q-10.1.2-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F04 fact:10.1.2-F03"
+  text: { am: "የራዲያተሩን ክዳን አከፋፈትና አዘጋግ ማወቅ ከየትኛው ክፍል ምርመራ ጋር ይያያዛል?" }
+  options:
+    - { text: { am: "ከማቀዝቀዣ ውሃ" }, correct: true }
+    - { text: { am: "ከፍሬንና ከፍሪሲዮን ዘይት" } }
+    - { text: { am: "ከባትሪ" } }
+    - { text: { am: "ከአየር ማጣሪያ" } }
+  explanation: { am: "ሞተሩ በውሃ የሚቀዘቅዝ ከሆነ የውሃ መጨመሪያውን፣ የውሃ መጠን ማወቂያውንና የራዲያተሩን ክዳን አከፋፈትና አዘጋግ ማወቅ ያስፈልጋል። (📖 10.1.2)" }
+
+- code: q-10.1.2-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F03"
+  text: { am: "የማቀዝቀዣ ውሃ የሚጨመርበትንና የውሃውን መጠን ማወቂያ ክፍል ማሳየት የሚያስፈልገው ሞተሩ ምን ዓይነት ሲሆን ነው?" }
+  options:
+    - { text: { am: "በውሃ የሚቀዘቅዝ ሲሆን" }, correct: true }
+    - { text: { am: "በአየር የሚቀዘቅዝ ሲሆን" } }
+    - { text: { am: "አውቶማቲክ ማርሽ ያለው ሲሆን" } }
+    - { text: { am: "ተሳቢ የሚጎትት ሲሆን" } }
+  explanation: { am: "የማቀዝቀዣ ውሃ ምርመራ የሚመለከተው በውሃ የሚቀዘቅዝ ሞተርን ነው። (📖 10.1.2)" }
+
+- code: q-10.1.2-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F05"
+  text: { am: "የሞተር ዘይትን በተመለከተ አሽከርካሪዎች በተግባር ማየት ያለባቸው የትኛውን ነው?" }
+  options:
+    - { text: { am: "ዘይት የሚጨመርበትንና የሚለካበትን ክፍል፣ የክዳኑን አከፋፈትና አዘጋግ" }, correct: true }
+    - { text: { am: "የባትሪ ጫፎችን አስተሳሰርና አፈታት፣ የባትሪ ውሃ መጨመሪያ ክዳኑንና የውሃውን መጠን" } }
+    - { text: { am: "የጎማ ብሎኖችን አጠባበቅና የሚፈቱበትን አቅጣጫ፣ የጎማውን ጥርስ አበላል" } }
+    - { text: { am: "የአየር ማጣሪያውን አፈታትና አስተሳሰር፣ አጸዳዱንና አቀያየሩን" } }
+  explanation: { am: "የሞተር ዘይት ምርመራ ዘይት የሚጨመርበትንና የሚለካበትን ቦታ፣ የክዳኑን አከፋፈትና አዘጋግ እንዲሁም ሊቬሎውን ያካትታል፤ ሌሎቹ የሌሎች ክፍሎች ምርመራዎች ናቸው። (📖 10.1.2)" }
+
+- code: q-10.1.2-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F07"
+  text: { am: "የፍሬንና የፍሪሲዮን ዘይት ሲመረመር አሽከርካሪዎች ምን ማየት አለባቸው?" }
+  options:
+    - { text: { am: "የመያዣ ቋቱን ቦታ፣ የክዳኑን አከፋፈትና አዘጋግ፣ መጠኑ የሚታወቅበትን ቦታ" }, correct: true }
+    - { text: { am: "የራዲያተሩን ክዳን አከፋፈትና አዘጋግ እንዲሁም የማቀዝቀዣ ውሃውን መጠንና ቦታ" } }
+    - { text: { am: "የባትሪ ውሃ መጨመሪያ ክዳንን፣ የባትሪ ጫፎችን አስተሳሰርና አፈታት እንዲሁም ቦታውን" } }
+    - { text: { am: "የተሸካሚ ክፍሎችን አቀማመጥና ማለስለሻ የሚያስፈልገውን ክፍል" } }
+  explanation: { am: "የፍሬንና የፍሪሲዮን ዘይት ምርመራ የመያዣ ቋቱ የት እንዳለ፣ ክዳኑ እንዴት እንደሚከፈትና እንደሚዘጋ፣ መጠኑም የት እንደሚታወቅ ማየትን ያካትታል። (📖 10.1.2)" }
+
+- code: q-10.1.2-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F08"
+  text: { am: "የአየር ማጣሪያን በተመለከተ ከሚታዩት ተግባራት ውስጥ የትኛው ይገኝበታል?" }
+  options:
+    - { text: { am: "እንዴት እንደሚጸዳና እንደሚቀየር" }, correct: true }
+    - { text: { am: "ውሃው እንዴት እንደሚጨመርበት" } }
+    - { text: { am: "ሊቬሎው እንዴት እንደሚነበብ" } }
+    - { text: { am: "ጫፎቹ እንዴት እንደሚታሰሩ" } }
+  explanation: { am: "የአየር ማጣሪያው የሚገኝበት ቦታ፣ አፈታቱና አስተሳሰሩ እንዲሁም አጸዳዱና አቀያየሩ በተግባር ይታያል። (📖 10.1.2)" }
+
+- code: q-10.1.2-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F09"
+  text: { am: "ካምብዮ፣ ሪዱታና ዲፈረንሻልን በተመለከተ አሽከርካሪዎች ምን ማወቅ አለባቸው?" }
+  options:
+    - { text: { am: "አቀማመጣቸውን፣ የዘይት መጨመሪያ ክዳናቸውን እንዲሁም የዘይታቸውን መጠን" }, correct: true }
+    - { text: { am: "አቀማመጣቸውን፣ የውሃ መጨመሪያ ክዳናቸውን እንዲሁም የውሃቸውን መጠን" } }
+    - { text: { am: "አቀማመጣቸውን፣ የጫፎቻቸውን አስተሳሰርና አፈታት እንዲሁም የቻርጃቸውን መጠን" } }
+    - { text: { am: "አቀማመጣቸውን፣ የብሎኖቻቸውን አጠባበቅ እንዲሁም የጥርሳቸውን አበላል" } }
+  explanation: { am: "የማርሽ ሳጥኑ (ካምብዮ)፣ ሪዱታና ዲፈረንሻል በዘይት የሚሰሩ ስለሆኑ አቀማመጣቸው፣ የዘይት ክዳናቸውና የዘይታቸው መጠን መታወቅ አለበት። (📖 10.1.2)" }
+
+- code: q-10.1.2-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F10"
+  text: { am: "ባትሪን በተመለከተ ከሚታዩት ነገሮች ውስጥ የትኛው ይገኝበታል?" }
+  options:
+    - { text: { am: "የባትሪ ጫፎች አስተሳሰርና አፈታት" }, correct: true }
+    - { text: { am: "የራዲያተሩ ክዳን አከፋፈትና አዘጋግ" } }
+    - { text: { am: "የሊቬሎው ትክክለኛ ንባብ" } }
+    - { text: { am: "የጎማው ጥርስ የተበላበት መጠን" } }
+  explanation: { am: "የባትሪ ምርመራ የሚገኝበትን ቦታ፣ የጫፎቹን አስተሳሰርና አፈታት፣ የውሃ መጨመሪያ ክዳኑንና የውሃውን መጠን ያካትታል። (📖 10.1.2)" }
+
+- code: q-10.1.2-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F10"
+  text: { am: "አሽከርካሪው የባትሪ ውሃ የሚጨመርበትን ክዳንና የውሃውን መጠን የሚያየው የትኛውን ክፍል ሲመረምር ነው?" }
+  options:
+    - { text: { am: "ባትሪውን" }, correct: true }
+    - { text: { am: "የፍሬን ዘይት ቋቱን" } }
+    - { text: { am: "ዲፈረንሻሉን" } }
+    - { text: { am: "የአየር ማጣሪያውን" } }
+  explanation: { am: "የባትሪ ውሃ መጨመሪያ ክዳንና የውሃው መጠን የባትሪ ምርመራ አካል ናቸው። (📖 10.1.2)" }
+
+- code: q-10.1.2-013
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F11"
+  text: { am: "የተሽከርካሪውን ተሸካሚ ክፍሎች ሲመረምሩ አሽከርካሪዎች ከአቀማመጥና ከዓይነታቸው በተጨማሪ ምን ማሳየት አለባቸው?" }
+  options:
+    - { text: { am: "ማለስለሻ የሚያስፈልገውን ክፍል" }, correct: true }
+    - { text: { am: "የውሃ መጠን ማወቂያውን" } }
+    - { text: { am: "የዘይት መጠን ምልክቱን (ሊቬሎ)" } }
+    - { text: { am: "የማጥፊያ ኬሚካሉን ዓይነት" } }
+  explanation: { am: "ለተሸካሚ ክፍሎች አቀማመጣቸው፣ ዓይነታቸውና ማለስለሻ የሚያስፈልገው ክፍል ይታያል። (📖 10.1.2)" }
+
+- code: q-10.1.2-014
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F12"
+  text: { am: "የጎማ ብሎኖችን በተመለከተ አሽከርካሪዎች ማወቅ ያለባቸው ምንድን ነው?" }
+  options:
+    - { text: { am: "የሚጠብቁበትን ልክና የሚታሰሩበትን ወይም የሚፈቱበትን አቅጣጫ" }, correct: true }
+    - { text: { am: "የተሰሩበትን ብረት ዓይነት፣ ክብደታቸውንና በገበያ ላይ ያላቸውን ዋጋ" } }
+    - { text: { am: "በምን ያህል ጊዜ ዘይት እንደሚቀባቸውና በምን ዓይነት የሞተር ዘይት እንደሆነ" } }
+    - { text: { am: "የሚቀቡበትን ቀለምና የተሰሩበትን አገርና ፋብሪካ" } }
+  explanation: { am: "የጎማ ብሎኖች ምን ያህል መጥበቅ እንዳለባቸውና በየትኛው አቅጣጫ እንደሚታሰሩ ወይም እንደሚፈቱ መታወቅ አለበት። (📖 10.1.2)" }
+
+- code: q-10.1.2-015
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.2-F13"
+  text: { am: "ጎማን ሲመረምሩ ከብሎኖቹ በተጨማሪ ምን መታየት አለበት?" }
+  options:
+    - { text: { am: "የጎማው ጥርስ ምን ያህል እንደተበላ" }, correct: true }
+    - { text: { am: "በጎማው ውስጥ ያለው የውሃ መጠን" } }
+    - { text: { am: "የጎማው የሊቬሎ ምልክት ንባብ" } }
+    - { text: { am: "የጎማው የአየር ማጣሪያ ሁኔታ" } }
+  explanation: { am: "የጎማ ምርመራ የብሎኖቹን አጠባበቅና አቅጣጫ እንዲሁም የጎማው ጥርስ የተበላበትን መጠን ማየትን ያካትታል። (📖 10.1.2)" }
+
+- code: q-10.1.2-016
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.1.2-F08"
+  text: { am: "የአየር ማጣሪያ ምርመራ የሚገኝበትን ቦታ፣ እንዴት እንደሚፈታና እንደሚታሰር እንዲሁም እንዴት እንደሚጸዳና እንደሚቀየር ማሳየትን ያካትታል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የአየር ማጣሪያው ቦታ፣ አፈታቱና አስተሳሰሩ፣ አጸዳዱና አቀያየሩ በተግባር ይታያሉ። (📖 10.1.2)" }

@@ -1,0 +1,176 @@
+# Questions whose primary book section is 6.4 (loads that need equipment).
+# Written in our own words against facts/6.4.md. Upserted by code.
+
+- code: q-6.4-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.4-F01"
+  text: { am: "በሰው ጉልበት ለመጫን የሚከብዱ ጭነቶች በምን ይጫናሉ?" }
+  options:
+    - { text: { am: "እንደ ክሬንና ፎርክሊፍት ባሉ መሳሪያዎች" }, correct: true }
+    - { text: { am: "ከተሽከርካሪው ጀርባ ወደ ላይ በመወርወር" } }
+    - { text: { am: "በመሬት ላይ እያንከባለሉ በማስገባት" } }
+    - { text: { am: "በተሽከርካሪው ጎማ እየጎተቱ በማስገባት" } }
+  explanation: { am: "በሰው ጉልበት ለመጫንም ሆነ ለማውረድ የሚከብዱ ጭነቶች እንደ ክሬንና ፎርክሊፍት ባሉ መሳሪያዎች ይጫናሉ ወይም ይወርዳሉ። (📖 6.4)" }
+
+- code: q-6.4-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.4-F02"
+  text: { am: "ክሬንና ፎርክሊፍትን ሲጠቀሙ በቂ ጥንቃቄ ካልተደረገ ምን ሊከሰት ይችላል?" }
+  options:
+    - { text: { am: "በንብረትና በሰው ላይ ያልተጠበቀ አደጋ" }, correct: true }
+    - { text: { am: "የጭነቱ ክብደት በድንገት መቀነስ" } }
+    - { text: { am: "የተሽከርካሪው ነዳጅ ፍጆታ መጨመር" } }
+    - { text: { am: "የጭነቱ የገበያ ዋጋ መጨመር" } }
+  explanation: { am: "የመጫኛ መሳሪያዎችን በቂ ጥንቃቄ ሳይደረግ መጠቀም በንብረትም ሆነ በሰው ላይ ያልተጠበቀ አደጋ ሊያደርስ ይችላል። (📖 6.4)" }
+
+- code: q-6.4-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.4-F03"
+  text: { am: "ጭነትን በክሬን ከመጫን በፊት ስለ መሳሪያው ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ጭነቱን ለማንሳት የሚያስችል አቅም ያለው መሆኑ" }, correct: true }
+    - { text: { am: "በቅርቡ የተገዛና ጥቂት ጊዜ የሰራ አዲስ መሳሪያ መሆኑ" } }
+    - { text: { am: "ቀለሙ ከተሽከርካሪው ጋር መመሳሰሉ" } }
+    - { text: { am: "ከተሽከርካሪው በላይ ረጅም መሆኑ" } }
+  explanation: { am: "መሳሪያው ጭነቱን ለመጫን ወይም ለማውረድ የሚያስችል አቅም ያለው መሆኑ መረጋገጥ አለበት። (📖 6.4)" }
+
+- code: q-6.4-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.4-F03"
+  text: { am: "ፎርክሊፍቱ ሊያነሳ ከሚችለው በላይ የሆነ ከባድ ማሽን ሊጫን ነው። ትክክለኛው ውሳኔ የቱ ነው?" }
+  options:
+    - { text: { am: "ጭነቱን ለማንሳት በቂ አቅም ያለው መሳሪያ መጠቀም" }, correct: true }
+    - { text: { am: "ፎርክሊፍቱን በፍጥነት አንቀሳቅሶ መሞከር" } }
+    - { text: { am: "ብዙ ሰዎች ፎርክሊፍቱን ከኋላ ተጭነው እንዲያግዙት ማድረግ" } }
+    - { text: { am: "ጭነቱን በግማሽ ከፍ አድርጎ መጎተት" } }
+  explanation: { am: "መሳሪያው ጭነቱን ለማንሳት የሚያስችል አቅም ሊኖረው ይገባል፤ አቅሙ ካልበቃ በቂ አቅም ያለው መሳሪያ ያስፈልጋል። (📖 6.4)" }
+
+- code: q-6.4-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.4-F04"
+  text: { am: "ጭነትን በመሳሪያ ከመጫን በፊት የመሳሪያው ኦፕሬተር በምን ላይ በቂ ዝግጅት ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ስለ መሳሪያውም ሆነ ስለ ጭነቱ አጫጫን" }, correct: true }
+    - { text: { am: "ስለ ጭነቱ ዋጋና ባለቤት" } }
+    - { text: { am: "ስለ ተሽከርካሪው የጉዞ መስመርና ርቀት ብቻ" } }
+    - { text: { am: "ስለ መድረሻው ከተማ የአየር ሁኔታ" } }
+  explanation: { am: "ኦፕሬተሩ ስለ መሳሪያውም ሆነ ስለ ጭነቱ አጫጫን በቂ ዝግጅት ማድረግ አለበት። (📖 6.4)" }
+
+- code: q-6.4-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.4-F05"
+  text: { am: "ጭነትን ለማንሳት የሚያገለግሉት ካቦ፣ ገመድና ሰንሰለት ከመጠቀማቸው በፊት ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ጤናማ መሆናቸው" }, correct: true }
+    - { text: { am: "አዲስ ቀለም መቀባታቸው" } }
+    - { text: { am: "ከአንድ አምራች መሆናቸው" } }
+    - { text: { am: "ተመሳሳይ ቀለም መሆናቸው" } }
+  explanation: { am: "ጭነቱን የሚያነሱት ካቦ፣ ገመድና ሰንሰለት ጤናማ ካልሆኑ ሊበጠሱ ስለሚችሉ ጤናማነታቸው መረጋገጥ አለበት። (📖 6.4)" }
+
+- code: q-6.4-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.4-F06"
+  text: { am: "ጭነትን በመሳሪያ ለመጫንና ለማውረድ ምን ዓይነት ቦታ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ሰፊና አመቺ ቦታ" }, correct: true }
+    - { text: { am: "ጠባብና የተዘጋ ቦታ" } }
+    - { text: { am: "ተዳፋትና ጭቃማ ቦታ" } }
+    - { text: { am: "ሰዎች የሚበዙበት ቦታ" } }
+  explanation: { am: "ለመጫንም ሆነ ለማውረድ የሚበቃ ሰፊና አመቺ ቦታ መኖሩ መታየት አለበት። (📖 6.4)" }
+
+- code: q-6.4-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.4-F07"
+  text: { am: "ጭነት በክሬን በሚጫንበትና በሚወርድበት ጊዜ በአካባቢው ስላሉ ሰዎች ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "ከአካባቢው እንዲርቁ ማድረግ" }, correct: true }
+    - { text: { am: "ጭነቱን ከስር ሆነው እንዲደግፉ ማድረግ" } }
+    - { text: { am: "ከክሬኑ ስር ሆነው እንዲመለከቱ መፍቀድ" } }
+    - { text: { am: "በጭነቱ ላይ ቆመው እንዲመሩ ማድረግ" } }
+  explanation: { am: "በሚጫንበትና በሚወርድበት ጊዜ ሰዎች ከአካባቢው መራቅ አለባቸው። (📖 6.4)" }
+
+- code: q-6.4-009
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.4-F07"
+  text: { am: "ጭነት በፎርክሊፍት በሚወርድበት ጊዜ ሰራተኞች ጭነቱን ለመደገፍ ከስሩ መቆም አለባቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በመሳሪያ ሲጫንና ሲወርድ ሰዎች ከአካባቢው እንዲርቁ መደረግ አለበት። (📖 6.4)" }
+
+- code: q-6.4-010
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.4-F08"
+  text: { am: "ኦፕሬተሩ ጭነቱን ከመጫኑ ወይም ከማውረዱ በፊት ምን ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ጭነቱ በመሳሪያው በትክክል መያዙን" }, correct: true }
+    - { text: { am: "የጭነቱን የገበያ ዋጋ" } }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ መጠን" } }
+    - { text: { am: "የደንበኛውን ፊርማ" } }
+  explanation: { am: "ኦፕሬተሩ ከመጫኑ ወይም ከማውረዱ በፊት ጭነቱ በመሳሪያው በትክክል መያዙን ማረጋገጥ አለበት። (📖 6.4)" }
+
+- code: q-6.4-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.4-F03 fact:6.4-F05 fact:6.4-F06 fact:6.4-F07"
+  text: { am: "ጭነትን በመሳሪያ ሲጭኑ ከሚወሰዱ ጥንቃቄዎች ውስጥ ትክክል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ስራውን ለማፋጠን ጠባብ ቦታ ላይ መጫን" }, correct: true }
+    - { text: { am: "የካቦ፣ የገመድና የሰንሰለትን ጤናማነት ማረጋገጥ" } }
+    - { text: { am: "የመሳሪያውን ጭነት የማንሳት አቅም አስቀድሞ ማረጋገጥ" } }
+    - { text: { am: "በሚጫንበት ጊዜ ሰዎች ከአካባቢው እንዲርቁ ማድረግ" } }
+  explanation: { am: "ለመጫንና ለማውረድ ሰፊና አመቺ ቦታ ያስፈልጋል፤ ሌሎቹ ሶስቱ ትክክለኛ ጥንቃቄዎች ናቸው። (📖 6.4)" }

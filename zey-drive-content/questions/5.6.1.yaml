@@ -1,0 +1,80 @@
+# Questions whose primary book section is 5.6.1 (language, culture and religion of the community).
+# Written in our own words against facts/5.6.1.md. Upserted by code.
+
+- code: q-5.6.1-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6.1-F01"
+  text: { am: "አሽከርካሪው ጉዞ ከመጀመሩ በፊት ስለ መስመሩ ማህበረሰብ ለመረዳት መሞከር ያለበት ምንን ነው?" }
+  options:
+    - { text: { am: "ቋንቋውን፣ ባህሉን፣ እምነቱንና እሴቱን" }, correct: true }
+    - { text: { am: "የነዋሪዎቹን የገቢ መጠንና ሀብት" } }
+    - { text: { am: "የአካባቢውን የነዳጅና የምግብ ዋጋ ብቻ" } }
+    - { text: { am: "የነዋሪዎቹን የተሽከርካሪና የከብት ብዛት" } }
+  explanation: { am: "ጉዞ ከመጀመሩ በፊት በመስመሩ ላይ የሚኖረውን ማህበረሰብ ቋንቋ፣ ባህል፣ እምነትና እሴት ለመረዳት መሞከር ተገቢ ነው። (📖 5.6.1)" }
+
+- code: q-5.6.1-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6.1-F02"
+  text: { am: "በጉዞ ወቅት አሽከርካሪው ስለ አካባቢው ማህበረሰብ ምን ማድረግ ተገቢ ነው?" }
+  options:
+    - { text: { am: "በትኩረት ተመልክቶ ማስታወሻ መያዝ" }, correct: true }
+    - { text: { am: "ከማህበረሰቡ ጋር ምንም ግንኙነት አለማድረግ" } }
+    - { text: { am: "የራሱን ልማድ በማህበረሰቡ ላይ መጫን" } }
+    - { text: { am: "ማህበረሰቡ የሚኖርበትን አካባቢ በፍጥነት ማለፍ ብቻ" } }
+  explanation: { am: "ከጉዞ በፊት ከሚደረገው ጥናት በተጨማሪ በጉዞ ወቅትም ማህበረሰቡን በትኩረት ተመልክቶ ማስታወሻ መያዝ ተገቢ ነው። (📖 5.6.1)" }
+
+- code: q-5.6.1-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6.1-F03"
+  text: { am: "አሽከርካሪው የሚንቀሳቀስበትን አካባቢ ማወቁ ምን ያስከትላል?" }
+  options:
+    - { text: { am: "የአካባቢውን ባህልና እሴት ለማክበር ይነሳሳል" }, correct: true }
+    - { text: { am: "የአካባቢውን ባህል ችላ እንዲል ያደርገዋል" } }
+    - { text: { am: "የአካባቢውን መንገዶች ከፍጥነት ወሰን በላይ እንዲነዳ ይፈቅድለታል" } }
+    - { text: { am: "የጉዞ ሰነዶችን መያዝ እንዳያስፈልገው ያደርጋል" } }
+  explanation: { am: "አሽከርካሪው አካባቢውን ሲያውቅ የአካባቢውን ባህልና እሴት ለማክበር ይነሳሳል። (📖 5.6.1)" }
+
+- code: q-5.6.1-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6.1-F04"
+  text: { am: "አካባቢውን የሚያውቅ አሽከርካሪ ከማህበረሰቡ ጋር ለመግባባት የሚሞክረው እንዴት ነው?" }
+  options:
+    - { text: { am: "አካባቢው በሚፈልገው ስነ-ምግባር" }, correct: true }
+    - { text: { am: "በራሱ አካባቢ ልማድ ብቻ" } }
+    - { text: { am: "በጉልበትና በማስፈራራት" } }
+    - { text: { am: "ከማህበረሰቡ ጋር ከመነጋገር በመራቅ" } }
+  explanation: { am: "አካባቢውን የሚያውቅ አሽከርካሪ አካባቢው በሚፈልገው ስነ-ምግባር ለመግባባት ይሞክራል። (📖 5.6.1)" }
+
+- code: q-5.6.1-005
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.6.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.6.1-F03"
+  text: { am: "አሽከርካሪው የሚንቀሳቀስበትን አካባቢ ባህልና እሴት ማወቁ እንዲያከብራቸው ያነሳሳዋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የአካባቢውን ባህልና እሴት ማወቅ አሽከርካሪው እንዲያከብራቸውና በአካባቢው ስነ-ምግባር እንዲግባባ ያደርገዋል። (📖 5.6.1)" }

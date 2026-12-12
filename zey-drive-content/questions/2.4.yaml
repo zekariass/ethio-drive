@@ -1,0 +1,158 @@
+# Questions whose primary book section is 2.4 (attitude of obeying road rules).
+# Written in our own words against facts/2.4.md. Upserted by code.
+
+- code: q-2.4-001
+  type: SINGLE_CHOICE
+  topic: behaviour.obedience
+  sections: ["2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.4-F01"
+  text: { am: "የመንገድ ህግጋት የተቀመጡበት ዋና ዓላማ ምንድን ነው?" }
+  options:
+    - { text: { am: "የትራፊክ አደጋን ለመቀነስ" }, correct: true }
+    - { text: { am: "ከአሽከርካሪዎች ቅጣት ለመሰብሰብ" } }
+    - { text: { am: "የተሽከርካሪዎችን ፍጥነት ለመጨመር" } }
+    - { text: { am: "የመንገድ ግንባታ ወጪን ለመሸፈን" } }
+  explanation: { am: "የመንገድ ህግጋት የትራፊክ አደጋን ለመቀነስ የተቀመጡ ደንቦች ናቸው። (📖 2.4)" }
+
+- code: q-2.4-002
+  type: SINGLE_CHOICE
+  topic: behaviour.obedience
+  sections: ["2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.4-F02"
+  text: { am: "የመንገድ ህግጋት ትክክለኛ ፍቺ የትኛው ነው?" }
+  options:
+    - { text: { am: "በመንገድ ዳር የሚተከሉ፣ በመንገድ ላይ የሚሰማሩና በባለስልጣኑ የሚደነገጉ ደንቦች" }, correct: true }
+    - { text: { am: "በአሽከርካሪዎች ማህበር ብቻ የሚወሰኑና የማያስገድዱ ልማዶች" } }
+    - { text: { am: "በተሽከርካሪ አምራቾች ለአሽከርካሪዎች የሚወጡ የአጠቃቀም መመሪያዎች" } }
+    - { text: { am: "አሽከርካሪዎች እንደ ሁኔታው በፈቃዳቸው የሚመርጧቸው ልማዶች" } }
+  explanation: { am: "የመንገድ ህግጋት የትራፊክ አደጋን ለመቀነስ በመንገድ ዳር የሚተከሉ፣ በመንገድ ላይ የሚሰማሩና በባለስልጣኑ የሚደነገጉ ደንቦች ናቸው። (📖 2.4)" }
+
+- code: q-2.4-003
+  type: SINGLE_CHOICE
+  topic: behaviour.obedience
+  sections: ["2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.4-F03"
+  text: { am: "አብዛኞቹ የትራፊክ አደጋዎች የሚከሰቱት በምን ምክንያት ነው?" }
+  options:
+    - { text: { am: "የመንገድ ህግጋት ባለመከበራቸው" }, correct: true }
+    - { text: { am: "መንገዶች ጠባብ በመሆናቸው" } }
+    - { text: { am: "የአየር ሁኔታ መጥፎ በመሆኑ" } }
+    - { text: { am: "ተሽከርካሪዎች ያረጁ በመሆናቸው" } }
+  explanation: { am: "በትራፊክ እንቅስቃሴ ውስጥ የሚፈጠሩ አደጋዎች አብዛኛውን ጊዜ የሚከሰቱት የመንገድ ህግጋት ባለመከበራቸው ነው። (📖 2.4)" }
+
+- code: q-2.4-004
+  type: TRUE_FALSE
+  topic: behaviour.obedience
+  sections: ["2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.4-F03"
+  text: { am: "አብዛኞቹ የትራፊክ አደጋዎች የሚከሰቱት የመንገድ ህግጋት ባለመከበራቸው ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የመንገድ መርህ አለመከበር የአብዛኞቹ የትራፊክ አደጋዎች ምክንያት ነው፤ ስለዚህ ህግጋትን ማክበር አደጋን ይቀንሳል። (📖 2.4)" }
+
+- code: q-2.4-005
+  type: SINGLE_CHOICE
+  topic: behaviour.obedience
+  sections: ["2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.4-F04"
+  text: { am: "የመንገድ ህግጋትን የሚጥሱት እነማን ናቸው?" }
+  options:
+    - { text: { am: "አሽከርካሪዎችም እግረኞችም" }, correct: true }
+    - { text: { am: "አሽከርካሪዎች ብቻ" } }
+    - { text: { am: "እግረኞች ብቻ" } }
+    - { text: { am: "የህዝብ ማመላለሻ አሽከርካሪዎች ብቻ" } }
+  explanation: { am: "የመንገድ ህግጋትን አለማክበር በአሽከርካሪዎችም ሆነ በእግረኞች ይፈጸማል። (📖 2.4)" }
+
+- code: q-2.4-006
+  type: SINGLE_CHOICE
+  topic: behaviour.obedience
+  sections: ["2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.4-F05"
+  text: { am: "አሽከርካሪዎች የመንገድ ህግጋትን በተለየ ሁኔታ ተግተው ማክበር ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪዎች ጥሰት መጠኑ ከፍተኛ፣ በህብረተሰቡ ላይ የሚያደርሰውም ኪሳራ አስከፊ ስለሆነ" }, correct: true }
+    - { text: { am: "እግረኞች የመንገድ ህግጋትን ፈጽሞ ስለማይጥሱና ጥፋታቸው ስለማይቆጠር" } }
+    - { text: { am: "የመንገድ ህግጋት የሚመለከቱት አሽከርካሪዎችን ብቻ ስለሆነና እግረኞችን ስለማይመለከቱ" } }
+    - { text: { am: "የአሽከርካሪዎች ጥሰት ቀላል ቢሆንም በቁጥር ከእግረኞች በጣም ስለሚበዛ" } }
+  explanation: { am: "ህግን መጣስ በእግረኞችም ይፈጸማል፤ ነገር ግን የአሽከርካሪዎች ጥሰት መጠኑ ከፍተኛ ሲሆን በህብረተሰቡ ላይ የሚያደርሰው ኪሳራም አስከፊ ነው። (📖 2.4)" }
+
+- code: q-2.4-007
+  type: TRUE_FALSE
+  topic: behaviour.obedience
+  sections: ["2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.4-F05"
+  text: { am: "በእግረኞች የሚፈጸመው የህግ ጥሰት በአሽከርካሪዎች ከሚፈጸመው ጥሰት የበለጠ መጠን ያለውና የከፋ ኪሳራ የሚያደርስ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በአሽከርካሪዎች የሚፈጸመው ጥሰት መጠኑ ከፍተኛ ሲሆን በህብረተሰቡ ላይ የሚያደርሰው ኪሳራም አስከፊ ነው። (📖 2.4)" }
+
+- code: q-2.4-008
+  type: SINGLE_CHOICE
+  topic: behaviour.obedience
+  sections: ["2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.4-F06 fact:2.4-F07"
+  text: { am: "እያንዳንዱ አሽከርካሪ የመንገድ ህግጋትን ለማክበር ምን ዓይነት አመለካከት ሊያዳብር ይገባል?" }
+  options:
+    - { text: { am: "አዎንታዊ አመለካከት" }, correct: true }
+    - { text: { am: "ፖሊስ ሲኖር ብቻ የማክበር አመለካከት" } }
+    - { text: { am: "ትራፊክ ሲበዛ ብቻ የማክበር አመለካከት" } }
+    - { text: { am: "ለእግረኞች ብቻ የሚሰራ ነው የሚል አመለካከት" } }
+  explanation: { am: "እያንዳንዱ አሽከርካሪ የመንገድ ህግጋትን ለማክበር አዎንታዊ አመለካከት ማዳበርና ህግጋቱን ተግቶ ማክበር አለበት። (📖 2.4)" }
+
+- code: q-2.4-009
+  type: SINGLE_CHOICE
+  topic: behaviour.obedience
+  sections: ["2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.4-F07"
+  text: { am: "አሽከርካሪዎች ህግጋትን ለማክበር አዎንታዊ አመለካከት ሲያዳብሩ ለምን አስተዋጽኦ ያደርጋሉ?" }
+  options:
+    - { text: { am: "ለጤናማ የትራፊክ እንቅስቃሴ" }, correct: true }
+    - { text: { am: "ለራሳቸው ፈጣን የጉዞ ጊዜ ብቻ" } }
+    - { text: { am: "የመንገድ ምልክቶች እንዲቀነሱ" } }
+    - { text: { am: "የነዳጅ ዋጋ እንዲቀንስ" } }
+  explanation: { am: "የመንገድ ህግጋትን በማክበር ረገድ አዎንታዊ አመለካከት ማዳበር ጤናማ የትራፊክ እንቅስቃሴ እንዲኖር አስተዋጽኦ ያደርጋል። (📖 2.4)" }
+
+- code: q-2.4-010
+  type: SINGLE_CHOICE
+  topic: behaviour.obedience
+  sections: ["2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.4-F06 fact:2.4-F07"
+  text: { am: "አንድ አሽከርካሪ የትራፊክ ምልክቶችን የሚያከብረው የትራፊክ ፖሊስ ሲኖር ብቻ ነው። ስለዚህ ባህሪ ትክክለኛው አስተያየት የትኛው ነው?" }
+  options:
+    - { text: { am: "ህግጋትን ዘወትር ተግቶ ማክበርና አዎንታዊ አመለካከት ማዳበር ይገባዋል" }, correct: true }
+    - { text: { am: "ፖሊስ በሌለበት ቦታ ህግ መተላለፍ ችግር ስለሌለው ተቀባይነት አለው" } }
+    - { text: { am: "ህግጋትን ማክበር የሚመለከተው እግረኞችን ስለሆነ ችግር የለውም" } }
+    - { text: { am: "ህግጋትን ማክበር የሚያስፈልገው በከተማ ውስጥ ብቻ ስለሆነ ትክክል ነው" } }
+  explanation: { am: "አሽከርካሪው የመንገድ ህግጋትን ተግቶ ማክበር አለበት፤ ይህም ቁጥጥር ስላለ ሳይሆን በአዎንታዊ አመለካከት ላይ የተመሰረተ መሆን አለበት። (📖 2.4)" }

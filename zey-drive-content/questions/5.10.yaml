@@ -1,0 +1,97 @@
+# Questions whose primary book section is 5.10 (assessing the route and vehicle after the trip).
+# Written in our own words against facts/5.10.md. Upserted by code.
+# F01 (section title, review item 2) is [CONFIRM]: no question uses the title wording.
+
+- code: q-5.10-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.10"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.10-F02"
+  text: { am: "የጉዞ መስመሩንና የተሽከርካሪውን የብቃት ደረጃ መገምገም የሚያስፈልገው መቼ ነው?" }
+  options:
+    - { text: { am: "ከጉዞ በኋላ" }, correct: true }
+    - { text: { am: "መንጃ ፈቃድ ሲታደስ ብቻ" } }
+    - { text: { am: "ተሽከርካሪው ሲሸጥ ብቻ" } }
+    - { text: { am: "በፍጹም አያስፈልግም" } }
+  explanation: { am: "ከጉዞ በኋላ የጉዞ መስመሩንና የተሽከርካሪውን የብቃት ደረጃ መገምገም ያስፈልጋል። (📖 5.10)" }
+
+- code: q-5.10-002
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.10"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.10-F03"
+  text: { am: "ከጉዞ በኋላ በሚደረገው ግምገማ የሚመዘገቡት በመንገድ ችግር ምክንያት በትክክል የደረሱ ክስተቶች ብቻ ናቸው፤ ሊደርሱ ይችሉ የነበሩት አይመዘገቡም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በመንገድ ችግር ምክንያት የደረሱ ክስተቶች ብቻ ሳይሆኑ ሊደርሱ ይችሉ የነበሩትም በግልጽ ተለይተው ይቀመጣሉ። (📖 5.10)" }
+
+- code: q-5.10-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.10-F04"
+  text: { am: "ከጉዞ በኋላ ተሽከርካሪውን በተመለከተ በግልጽ ተለይተው መቀመጥ ያለባቸው የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የደረሱ የቴክኒክ ብልሽቶችና የተወሰዱ እርምጃዎች" }, correct: true }
+    - { text: { am: "ተሽከርካሪው የታጠበባቸውና የቆመባቸው ቦታዎችና ቀናት" } }
+    - { text: { am: "በተሽከርካሪው ውስጥ የተደመጡ የሬዲዮ ፕሮግራሞች" } }
+    - { text: { am: "ተሽከርካሪውን በመንገድ ላይ ያደነቁ ሰዎች አስተያየት" } }
+  explanation: { am: "በተሽከርካሪው ክፍሎች ላይ የደረሱ የቴክኒክ ብልሽቶችና የተወሰዱ የመፍትሄ እርምጃዎች (ካሉ) በግልጽ ተለይተው ይቀመጣሉ። (📖 5.10)" }
+
+- code: q-5.10-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.10-F05"
+  text: { am: "በመንገዶች አስቸጋሪነት ምክንያት የተፈጠሩ ችግሮች ሲዘረዘሩ በምሳሌነት የተጠቀሱት ምክንያቶች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የመንገድ ብልሽት፣ ዲዛይንና የመልክዓ-ምድር አቀማመጥ" }, correct: true }
+    - { text: { am: "የተሳፋሪዎች ብዛት፣ የትኬት ዋጋና የምግብ ጥራት" } }
+    - { text: { am: "የአሽከርካሪው እድሜ፣ ጾታና የትምህርት ደረጃ" } }
+    - { text: { am: "የነዳጅ ዋጋ፣ የሆቴል ዋጋና የባንክ ወለድ" } }
+  explanation: { am: "በመንገዶች አስቸጋሪነት የተፈጠሩ ችግሮች ለምሳሌ በመንገድ ብልሽት፣ በዲዛይን ወይም በመልክዓ-ምድር አቀማመጥ የተፈጠሩ ናቸው። (📖 5.10)" }
+
+- code: q-5.10-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.10"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.10-F06 fact:5.10-F07 fact:5.10-F08"
+  text: { am: "ከጉዞ በኋላ ስለ ተሽከርካሪው ብቃት በዝርዝር ከሚቀርቡት ውስጥ ያልተጠቀሰው የቱ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው የተገዛበት ዋጋ" }, correct: true }
+    - { text: { am: "የተሽከርካሪ ክፍሎች በመበላሸታቸው የደረሰ የጉዞ መጉላላት" } }
+    - { text: { am: "የተስተካከሉ የተሽከርካሪ ክፍሎች" } }
+    - { text: { am: "ተጨማሪ ጥገናና ምርመራ የሚያስፈልጋቸው ክፍሎች" } }
+  explanation: { am: "በዝርዝር የሚቀርቡት በክፍሎች ብልሽት የደረሰ መጉላላት፣ የተስተካከሉ ክፍሎችና ተጨማሪ ጥገናና ምርመራ የሚያስፈልጋቸው ክፍሎች ናቸው፤ የተሽከርካሪው ዋጋ አልተጠቀሰም። (📖 5.10)" }
+
+- code: q-5.10-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.10"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.10-F08"
+  text: { am: "በጉዞው መጨረሻ ላይ አሽከርካሪው የተሽከርካሪው ፍሬን ያልተለመደ ድምጽ እንደሚያሰማ አስተዋለ፤ በመንገድ ላይ ግን አልጠገነውም። በግምገማው ውስጥ እንዴት ሊገልጸው ይገባል?" }
+  options:
+    - { text: { am: "ተጨማሪ ጥገና ከሚያስፈልጋቸው ክፍሎች ውስጥ በመዘርዘር" }, correct: true }
+    - { text: { am: "በጉዞ ላይ ከተስተካከሉ ክፍሎች ውስጥ በመዘርዘር" } }
+    - { text: { am: "ፍሬኑ አሁንም ስለሚሰራ ጉዳዩን ሳይገልጸው በመተው" } }
+    - { text: { am: "በሪፖርቱ ሳይጽፍ ለሚቀጥለው አሽከርካሪ በቃል ብቻ በመንገር" } }
+  explanation: { am: "ያልተጠገነና ምርመራ የሚያስፈልገው ክፍል ተጨማሪ ጥገናና ምርመራ ከሚያስፈልጋቸው የተሽከርካሪ ክፍሎች ጋር በዝርዝር ይቀርባል። (📖 5.10)" }

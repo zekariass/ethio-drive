@@ -1,0 +1,98 @@
+# Questions whose primary book section is 10.1.1 (identifying the main parts).
+# Written in our own words against facts/10.1.1.md. Upserted by code.
+
+- code: q-10.1.1-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.1-F01"
+  text: { am: "ተሽከርካሪን ለማወቅ የመጀመሪያው እርምጃ ምንድን ነው?" }
+  options:
+    - { text: { am: "ዋና ዋናዎቹን ክፍሎች ለይቶ ማወቅ" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን በከፍተኛ ፍጥነት መሞከር" } }
+    - { text: { am: "ተሳቢ አያይዞ መጎተት" } }
+    - { text: { am: "ሞተሩን ፈትቶ መገጣጠም" } }
+  explanation: { am: "ተሽከርካሪን የማወቅ ስራ የሚጀምረው ዋና ዋናዎቹን ክፍሎች ለይቶ በማወቅ ነው። (📖 10.1.1)" }
+
+- code: q-10.1.1-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.1-F03"
+  text: { am: "ስለ ሞተሩ አሽከርካሪዎች ለይተው ማሳየት ያለባቸው የትኞቹን ነው?" }
+  options:
+    - { text: { am: "የሞተሩን ዓይነት፣ አወቃቀሩንና አሰራሩን" }, correct: true }
+    - { text: { am: "የሞተሩን ዋጋና የተሰራበትን ሀገር ብቻ" } }
+    - { text: { am: "የሞተሩን ቀለምና ክብደት ብቻ" } }
+    - { text: { am: "ሞተሩ የተገጠመበትን ቀንና ሰዓት" } }
+  explanation: { am: "አሽከርካሪዎች የሞተሩን ዓይነት፣ እንዴት እንደተዋቀረና እንዴት እንደሚሰራ ለይተው ማሳየት መቻል አለባቸው። (📖 10.1.1)" }
+
+- code: q-10.1.1-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.1-F05"
+  text: { am: "የተሽከርካሪውን አካል (ቦዲ) በተመለከተ አሽከርካሪዎች ምን ለይተው ማሳየት አለባቸው?" }
+  options:
+    - { text: { am: "የቦዲውን ውስጣዊና ውጫዊ ክፍሎች" }, correct: true }
+    - { text: { am: "የቦዲውን ውጫዊ ቀለም ብቻ" } }
+    - { text: { am: "በቦዲው ላይ ያሉትን ጭረቶች ብቻ" } }
+    - { text: { am: "የቦዲውን የፋብሪካ ቁጥር ብቻ" } }
+  explanation: { am: "ከዋና ዋና ክፍሎች አንዱ የተሽከርካሪው አካል ሲሆን፣ አሽከርካሪዎች ውስጣዊና ውጫዊ ክፍሎቹን ለይተው ማሳየት አለባቸው። (📖 10.1.1)" }
+
+- code: q-10.1.1-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.1-F02"
+  text: { am: "ኃይል የሚያስተላልፉ ክፍሎችን በተመለከተ አሽከርካሪዎች ምን ለይተው ማሳየት አለባቸው?" }
+  options:
+    - { text: { am: "ክፍሎቹንና አቀማመጣቸውን" }, correct: true }
+    - { text: { am: "የክፍሎቹን የገበያ ዋጋ" } }
+    - { text: { am: "ክፍሎቹን የሰራውን ፋብሪካ" } }
+    - { text: { am: "ክፍሎቹ የተቀቡበትን ቀለም" } }
+  explanation: { am: "አሽከርካሪዎች ኃይል የሚያስተላልፉትን ክፍሎች ለይተው የት እንደተቀመጡ ማሳየት መቻል አለባቸው። (📖 10.1.1)" }
+
+- code: q-10.1.1-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.1-F04"
+  text: { am: "ተሽከርካሪውን የሚሸከሙ ክፍሎችን በተመለከተ አሽከርካሪዎች ማሳየት ያለባቸው ምንድን ነው?" }
+  options:
+    - { text: { am: "የክፍሎቹን አቀማመጥና አወቃቀር" }, correct: true }
+    - { text: { am: "ክፍሎቹ የሚሸጡበትን ቦታ" } }
+    - { text: { am: "ክፍሎቹ የሚቀየሩበትን ዓመት ብቻ" } }
+    - { text: { am: "የክፍሎቹን ቀለምና ቅርጽ ብቻ" } }
+  explanation: { am: "ተሽከርካሪውን የሚሸከሙ ክፍሎች የት እንደተቀመጡና እንዴት እንደተዋቀሩ መለየት ከዋና ዋና ክፍሎች እውቀት አንዱ ነው። (📖 10.1.1)" }
+
+- code: q-10.1.1-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1.1-F02 fact:10.1.1-F03 fact:10.1.1-F04 fact:10.1.1-F05"
+  text: { am: "ከሚከተሉት ውስጥ አሽከርካሪዎች ለይተው ማሳየት ከሚገባቸው ዋና ዋና የተሽከርካሪ ክፍሎች ውስጥ የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ኃይል የሚያስተላልፉ ክፍሎችና አቀማመጣቸው" }, correct: true }
+    - { text: { am: "የተሽከርካሪው የመድን ሰነድና የክፍያ ደረሰኝ" } }
+    - { text: { am: "የተሽከርካሪው የሽያጭ ውልና የባለቤቱ ስም" } }
+    - { text: { am: "የተሽከርካሪው የምዝገባ ደብተርና የቦሎ ወረቀት" } }
+  explanation: { am: "ዋና ዋና ክፍሎች የሚባሉት ኃይል አስተላላፊ ክፍሎች፣ ሞተሩ፣ ተሸካሚ ክፍሎችና የተሽከርካሪው አካል ናቸው፤ ሰነዶች የተሽከርካሪ ክፍል አይደሉም። (📖 10.1.1)" }

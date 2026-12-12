@@ -1,0 +1,142 @@
+# Questions whose primary book section is 8.3 (looking after passengers' suitcases).
+# Written in our own words against facts/8.3.md. Upserted by code.
+
+- code: q-8.3-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.3-F01"
+  text: { am: "ተጓዦች ከሚይዟቸው እቃዎች ዋነኛው ተብሎ የተገለጸው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሻንጣ" }, correct: true }
+    - { text: { am: "ምግብና መጠጥ" } }
+    - { text: { am: "ጋዜጣና መጽሔት" } }
+    - { text: { am: "ብርድ ልብስ" } }
+  explanation: { am: "ተጓዦች ከሚይዟቸው እቃዎች ዋነኛው ሻንጣ ነው፤ ስለዚህ በከፍተኛ ጥንቃቄ መያዝ አለበት። (📖 8.3)" }
+
+- code: q-8.3-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.3-F02"
+  text: { am: "የተሳፋሪ ሻንጣ በሚጫንበት ጊዜ አሽከርካሪው ወይም ረዳቱ ምን ማድረግ ይጠበቅባቸዋል?" }
+  options:
+    - { text: { am: "በከፍተኛ ጥንቃቄ መያዝና ሳያቋርጡ መከታተል" }, correct: true }
+    - { text: { am: "ሻንጣውን ለተሳፋሪው ትቶ ሌላ ስራ መስራት" } }
+    - { text: { am: "ጊዜ ለመቆጠብ ሻንጣውን ወርውሮ መጫን" } }
+    - { text: { am: "ሻንጣውን ከተጫነ በኋላ ብቻ መመልከት" } }
+  explanation: { am: "አሽከርካሪው ወይም ረዳቱ የተሳፋሪውን ሻንጣ በከፍተኛ ጥንቃቄ መያዝና በሚጫንበት ጊዜ ሳያቋርጡ መከታተል ይጠበቅባቸዋል። (📖 8.3)" }
+
+- code: q-8.3-003
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.3-F02"
+  text: { am: "የተሳፋሪ ሻንጣ ሲጫን አሽከርካሪውም ሆነ ረዳቱ መከታተል አይጠበቅባቸውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አሽከርካሪው ወይም ረዳቱ ሻንጣውን በከፍተኛ ጥንቃቄ መያዝና በሚጫንበት ጊዜ ሳያቋርጡ መከታተል አለባቸው። (📖 8.3)" }
+
+- code: q-8.3-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.3-F03"
+  text: { am: "የተሳፋሪ ሻንጣ በጥንቃቄ ሊያዝ የሚገባው በውስጡ ምን ሊኖር ስለሚችል ነው?" }
+  options:
+    - { text: { am: "ጠቃሚ ልብሶች፣ ሰነዶች፣ ተሰባሪ እቃዎችና መድሀኒቶች" }, correct: true }
+    - { text: { am: "የተሽከርካሪው መለዋወጫ እቃዎችና የጎማ መፍቻዎች" } }
+    - { text: { am: "የአሽከርካሪውና የረዳቱ የስራ መሳሪያዎች" } }
+    - { text: { am: "የመናኸሪያው የሂሳብ ሰነዶች" } }
+  explanation: { am: "ሻንጣው የተሳፋሪውን ጠቃሚ ልብሶች፣ መጻሕፍት፣ ሰነዶች፣ ተሰባሪ እቃዎችና በቀላሉ ሊበላሹ የሚችሉ መድሀኒቶችን ሊይዝ ይችላል። (📖 8.3)" }
+
+- code: q-8.3-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.3-F03"
+  text: { am: "ከሚከተሉት ውስጥ በተሳፋሪ ሻንጣ ውስጥ ሊገኙ የሚችሉና በቀላሉ ሊበላሹ የሚችሉ ተብለው የተጠቀሱት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "መድሀኒቶች" }, correct: true }
+    - { text: { am: "የብረት መሳሪያዎች" } }
+    - { text: { am: "የፕላስቲክ እቃዎች" } }
+    - { text: { am: "የጨርቅ ቦርሳዎች" } }
+  explanation: { am: "ሻንጣ በቀላሉ ሊበላሹ የሚችሉ መድሀኒቶችን ሊይዝ ስለሚችል በጥንቃቄ መያዝ አለበት። (📖 8.3)" }
+
+- code: q-8.3-006
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.3-F04"
+  text: { am: "ሻንጣ አላግባብ በመቀመጡ፣ ባለመታሰሩ ወይም ባለመሸፈኑ እቃው በጸሀይ ወይም በዝናብ ቢበላሽ ለደረሰው ኪሳራ ኃላፊነት ያለበት ማን ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው ወይም ረዳቱ" }, correct: true }
+    - { text: { am: "ተሳፋሪው ራሱ" } }
+    - { text: { am: "የመናኸሪያው ጥበቃ" } }
+    - { text: { am: "ማንም ኃላፊነት የለበትም" } }
+  explanation: { am: "ሻንጣውን አላግባብ በማስቀመጥ፣ ባለማሰር ወይም ባለመሸፈን ለደረሰ ኪሳራ አሽከርካሪው ወይም ረዳቱ ኃላፊነት አለባቸው። (📖 8.3)" }
+
+- code: q-8.3-007
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.3-F04"
+  text: { am: "ዝናብ እየዘነበ ረዳቱ የተሳፋሪዎችን ሻንጣዎች በተሽከርካሪው ጣሪያ ላይ ሳይሸፍን ጫነ፤ በውስጣቸው ያሉ ሰነዶችም ረጠቡ። ትክክለኛው አባባል የትኛው ነው?" }
+  options:
+    - { text: { am: "ባለመሸፈኑ ለደረሰው ኪሳራ ኃላፊነት አለበት" }, correct: true }
+    - { text: { am: "ዝናብ የተፈጥሮ ክስተት ስለሆነ ማንም ተጠያቂ አይሆንም" } }
+    - { text: { am: "ተሳፋሪው ሻንጣውን ስላልሸፈነ ተሳፋሪው ተጠያቂ ነው" } }
+    - { text: { am: "ኪሳራ የሚታሰበው እቃው ከጠፋ ብቻ ነው" } }
+  explanation: { am: "እቃ ባለመሸፈኑ ምክንያት በዝናብ ቢበላሽ ለደረሰው ኪሳራ ሻንጣውን የጫነው ረዳት ወይም አሽከርካሪ ኃላፊነት አለበት። (📖 8.3)" }
+
+- code: q-8.3-008
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.3-F05"
+  text: { am: "ሻንጣ ሲወርድ ላልተገባ ሰው ቢሰጥ ወይም ቢጠፋ ተጠያቂው ማን ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው ወይም ረዳቱ" }, correct: true }
+    - { text: { am: "ሻንጣውን የወሰደው ሰው ብቻ" } }
+    - { text: { am: "ተሳፋሪው ራሱ" } }
+    - { text: { am: "የትራፊክ ፖሊስ" } }
+  explanation: { am: "እቃው ሲወርድ ላልተገባ ሰው ቢሰጥ ወይም ቢጠፋ አሽከርካሪው ወይም ረዳቱ ተጠያቂ ይሆናሉ። (📖 8.3)" }
+
+- code: q-8.3-009
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.3-F05"
+  text: { am: "ሻንጣ ሲወርድ ላልተገባ ሰው ቢሰጥ አሽከርካሪው ወይም ረዳቱ ተጠያቂ ይሆናሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። እቃው ላልተገባ ሰው ከተሰጠ ወይም ከጠፋ ተጠያቂነቱ የአሽከርካሪው ወይም የረዳቱ ነው። (📖 8.3)" }

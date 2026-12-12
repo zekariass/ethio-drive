@@ -1,0 +1,632 @@
+# Questions whose primary book section is 3.5.2 (parts serviced by the driver).
+# Written in our own words against the checklist facts/3.5.2.md. Upserted by code.
+
+- code: q-3.5.2-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F01"
+  text: { am: "አንዳንድ የተሽከርካሪ ክፍሎች የት እንደሚገኙ ማወቅ እና በአግባቡ መከታተል አሽከርካሪውን ምን ያስችለዋል?" }
+  options:
+    - { text: { am: "ብልሽትን የሚከላከል ጥገና ለማከናወን" }, correct: true }
+    - { text: { am: "የተበላሸውን ሞተር በራሱ ፈትቶ ለመቀየር" } }
+    - { text: { am: "የተሽከርካሪውን የመጫን አቅም ለመጨመር" } }
+    - { text: { am: "ከዓመታዊ የቴክኒክ ምርመራ ነጻ ለመሆን" } }
+  explanation: { am: "በአሽከርካሪው ሰርቪስ የሚደረጉ ክፍሎችን ቦታ ማወቅ እና መከታተል ብልሽትን የሚከላከል ጥገና ለማከናወን ያስችላል። (📖 3.5.2)" }
+
+- code: q-3.5.2-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F02"
+  text: { am: "የሞተር ማቀዝቀዣ ውሃ ከሚቆሽሽባቸው ምክንያቶች አንዱ ምንድን ነው?" }
+  options:
+    - { text: { am: "በክፍሎቹ ውስጥ የሚፈጠር ዝገት" }, correct: true }
+    - { text: { am: "የሞተር ዘይት በጊዜው በአዲስ መቀየሩ" } }
+    - { text: { am: "የአየር ማጣሪያው በንፋስ መጽዳቱ" } }
+    - { text: { am: "የባትሪ ጫፎቹ መጽዳታቸው" } }
+  explanation: { am: "የሞተር ማቀዝቀዣ ውሃ በክፍሎቹ ውስጥ በሚፈጠር ዝገት እና በሌሎች ምክንያቶች ሊቆሽሽ ይችላል። (📖 3.5.2)" }
+
+- code: q-3.5.2-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F03"
+  text: { am: "የሞተር ማቀዝቀዣ ውሃን ለመቀየር በመጀመሪያ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "ሞተሩ እስኪቀዘቅዝ መጠበቅ" }, correct: true }
+    - { text: { am: "ውሃውን ሙሉ በሙሉ ማፍሰስ" } }
+    - { text: { am: "በንጹህ ውሃ እስከ አፉ መሙላት" } }
+    - { text: { am: "ሞተሩን አስነስቶ ለጥቂት ጊዜ ማሞቅ" } }
+  explanation: { am: "የማቀዝቀዣ ውሃ ቅያሪ የሚጀምረው ሞተሩ እስኪቀዘቅዝ በመጠበቅ ነው። (📖 3.5.2)" }
+
+- code: q-3.5.2-004
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.2-F03"
+  text: { am: "የሞተር ማቀዝቀዣ ውሃን ሞተሩ ገና ሞቆ እያለ ፈትቶ ማፍሰስ ትክክለኛ አሰራር ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ውሃውን ለመቀየር በመጀመሪያ ሞተሩ እስኪቀዘቅዝ መጠበቅ ያስፈልጋል። (📖 3.5.2)" }
+
+- code: q-3.5.2-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F04"
+  text: { am: "የሞተር ማቀዝቀዣ ውሃ ሲቀየር ሞተሩ ከቀዘቀዘ በኋላ የሚቀጥለው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "የውሃ ማፍሰሻውን ፈትቶ ውሃው መቆሸሹን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ውሃውን ሳያፈሱ በላዩ ላይ ተጨማሪ ንጹህ ውሃ መጨመር" } }
+    - { text: { am: "የዘይት ማጣሪያውን በአዲስ መቀየር" } }
+    - { text: { am: "ሞተሩን አስነስቶ ለጥቂት ደቂቃዎች እንደገና ማሰራት" } }
+  explanation: { am: "ሞተሩ ከቀዘቀዘ በኋላ የውሃ ማፍሰሻው ተፈትቶ ውሃው መቆሸሹ ይረጋገጣል፤ ከዚያ ይፈሳል። (📖 3.5.2)" }
+
+- code: q-3.5.2-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F05 fact:3.5.2-F06"
+  text: { am: "የሞተር ማቀዝቀዣ ውሃ መቆሸሹ ከተረጋገጠ በኋላ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ውሃውን ሙሉ በሙሉ አፍስሶ በንጹህ ውሃ መሙላት" }, correct: true }
+    - { text: { am: "ግማሹን ብቻ አፍስሶ ቀሪውን በሞተር ዘይት መሙላት" } }
+    - { text: { am: "ሳያፈሱ የዝገት መከላከያ ኬሚካል ብቻ መጨመር" } }
+    - { text: { am: "ውሃውን አፍስሶ ራዲያተሩን ለብዙ ቀናት ባዶ መተው" } }
+  explanation: { am: "የቆሸሸው ውሃ ሙሉ በሙሉ ይፈሳል፤ ከዚያም በንጹህ ውሃ ይሞላል። (📖 3.5.2)" }
+
+- code: q-3.5.2-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F03 fact:3.5.2-F04 fact:3.5.2-F05 fact:3.5.2-F06"
+  text: { am: "የሞተር ማቀዝቀዣ ውሃን የመቀየር ትክክለኛ ቅደም ተከተል የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተሩ እስኪቀዘቅዝ መጠበቅ፣ ማፍሰሻውን ፈትቶ መቆሸሹን ማየት፣ ውሃውን ማፍሰስ፣ በንጹህ ውሃ መሙላት" }, correct: true }
+    - { text: { am: "ማፍሰሻውን ፈትቶ መቆሸሹን ማየት፣ ውሃውን ማፍሰስ፣ በንጹህ ውሃ መሙላት፣ ሞተሩ እስኪቀዘቅዝ መጠበቅ" } }
+    - { text: { am: "ውሃውን ማፍሰስ፣ ሞተሩ እስኪቀዘቅዝ መጠበቅ፣ በንጹህ ውሃ መሙላት፣ ማፍሰሻውን ፈትቶ መቆሸሹን ማየት" } }
+    - { text: { am: "ሞተሩ እስኪቀዘቅዝ መጠበቅ፣ በንጹህ ውሃ መሙላት፣ ማፍሰሻውን ፈትቶ መቆሸሹን ማየት፣ ውሃውን ማፍሰስ" } }
+  explanation: { am: "ትክክለኛው ቅደም ተከተል ሞተሩ እስኪቀዘቅዝ መጠበቅ፣ ማፍሰሻውን ፈትቶ መቆሸሹን ማረጋገጥ፣ ውሃውን ሙሉ በሙሉ ማፍሰስ እና በንጹህ ውሃ መሙላት ነው። (📖 3.5.2)" }
+
+- code: q-3.5.2-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F07"
+  text: { am: "በአምራች ድርጅቶች ተጣርቶ የሚዘጋጅ የራዲያተር ውሃ መጠቀም ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "የውስጥ ክፍሎች እንዳይዝጉ ይከላከላል፤ ሳይቆሽሽም ረጅም ጊዜ ያገለግላል" }, correct: true }
+    - { text: { am: "ሞተሩ ያለ ውሃ ፓምፕ እንዲሰራ ያስችላል፤ ፓምፑንም አላስፈላጊ ያደርጋል" } }
+    - { text: { am: "የሞተር ዘይት መቀየርን ያስቀራል፤ የዘይት ማጣሪያንም አላስፈላጊ ያደርጋል" } }
+    - { text: { am: "ራዲያተሩ ፍተሻ እንዳያስፈልገው ያደርጋል፤ ፍሳሽንም ያስቀራል" } }
+  explanation: { am: "የተጣራው የራዲያተር ውሃ የውስጥ ክፍሎች እንዳይዝጉ ይከላከላል፤ ሳይቆሽሽም ለረጅም ጊዜ ያገለግላል። (📖 3.5.2)" }
+
+- code: q-3.5.2-009
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.2-F07"
+  text: { am: "በአምራች ድርጅቶች ተጣርቶ የተዘጋጀ የራዲያተር ውሃ በገበያ ላይ ካለ እሱን መጠቀም ለተሽከርካሪው ክፍሎች ከፍተኛ ጠቀሜታ አለው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ውሃው የተጣራ ስለሆነ የውስጥ ክፍሎች እንዳይዝጉ ይከላከላል፤ ሳይቆሽሽም ለረጅም ጊዜ ያገለግላል። (📖 3.5.2)" }
+
+- code: q-3.5.2-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F08"
+  text: { am: "ተጣርቶ የተዘጋጀ የራዲያተር ውሃ በገበያ ላይ ካልተገኘ በመጀመሪያ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ንጹህ ውሃ ከማጠቢያ ኬሚካል ጋር ጨምሮ ሞተሩን ለጥቂት ጊዜ ማሰራት" }, correct: true }
+    - { text: { am: "የጉድጓድ ውሃ ከሞተር ዘይት ጋር ቀላቅሎ እስከ አፉ መሙላት" } }
+    - { text: { am: "ራዲያተሩን ባዶ አድርጎ ሞተሩን ለረጅም ጊዜ በከፍተኛ ፍጥነት ማሰራት" } }
+    - { text: { am: "ሞተሩ ሞቆ እያለ ውሃውን አፍስሶ ራዲያተሩን ባዶ መተው" } }
+  explanation: { am: "የተጣራ ውሃ ከሌለ በመጀመሪያ ንጹህ ውሃ ከማጠቢያ ኬሚካል ጋር ተጨምሮ ሞተሩ ለጥቂት ጊዜ እንዲሰራ ይደረጋል። (📖 3.5.2)" }
+
+- code: q-3.5.2-011
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F09"
+  text: { am: "ንጹህ ውሃ ከማጠቢያ ኬሚካል ጋር ተጨምሮ ሞተሩ ለጥቂት ጊዜ ከሰራ በኋላ ውሃው መቼ ይፈሳል?" }
+  options:
+    - { text: { am: "ሞተሩ ከጠፋና ከቀዘቀዘ በኋላ" }, correct: true }
+    - { text: { am: "ሞተሩ በከፍተኛ ዙር እየሰራ እያለ" } }
+    - { text: { am: "ሞተሩ እንደጠፋ ገና ሳይቀዘቅዝ" } }
+    - { text: { am: "ከአንድ ወር ሙሉ ጉዞ በኋላ ብቻ" } }
+  explanation: { am: "የማጠቢያ ኬሚካል ያለበት ውሃ የሚፈሰው ሞተሩ ከጠፋና ከቀዘቀዘ በኋላ ነው። (📖 3.5.2)" }
+
+- code: q-3.5.2-012
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F10"
+  text: { am: "የማጠቢያ ኬሚካል ያለበት ውሃ ከፈሰሰ በኋላ ራዲያተሩ በምን ይሞላል?" }
+  options:
+    - { text: { am: "ከዝገት መከላከያ ኬሚካል ጋር በተቀላቀለ ንጹህ ውሃ" }, correct: true }
+    - { text: { am: "ከማጠቢያ ኬሚካል ጋር እንደገና በተቀላቀለ ንጹህ ውሃ" } }
+    - { text: { am: "ከሞተር ዘይት ጋር በተቀላቀለ ውሃ" } }
+    - { text: { am: "ከባትሪ ውሃ ጋር በተቀላቀለ ያልተጣራ የወንዝ ወይም የጉድጓድ ውሃ" } }
+  explanation: { am: "በመጨረሻ ንጹህ ውሃ ከዝገት መከላከያ ኬሚካል ጋር ተቀላቅሎ በትክክለኛው መጠን ይሞላል። የማጠቢያ ኬሚካሉ ለማጠብ ብቻ ነው። (📖 3.5.2)" }
+
+- code: q-3.5.2-013
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F08 fact:3.5.2-F09 fact:3.5.2-F10"
+  text: { am: "የተጣራ የራዲያተር ውሃ በሌለበት የሞተር ውሃ ሲቀየር ትክክለኛው ቅደም ተከተል የቱ ነው?" }
+  options:
+    - { text: { am: "በማጠቢያ ኬሚካል ማሰራት፣ ቀዝቅዞ ማፍሰስ፣ በዝገት መከላከያ ውሃ መሙላት" }, correct: true }
+    - { text: { am: "በዝገት መከላከያ ውሃ መሙላት፣ በማጠቢያ ኬሚካል ማሰራት፣ ቀዝቅዞ ማፍሰስ" } }
+    - { text: { am: "ቀዝቅዞ ማፍሰስ፣ በዝገት መከላከያ ውሃ መሙላት፣ በማጠቢያ ኬሚካል ማሰራት" } }
+    - { text: { am: "በማጠቢያ ኬሚካል ማሰራት፣ በዝገት መከላከያ ውሃ መሙላት፣ ቀዝቅዞ ማፍሰስ" } }
+  explanation: { am: "በመጀመሪያ በማጠቢያ ኬሚካል ይታጠባል፣ ሞተሩ ከጠፋና ከቀዘቀዘ በኋላ ይፈሳል፣ በመጨረሻ ከዝገት መከላከያ ጋር በተቀላቀለ ንጹህ ውሃ ይሞላል። (📖 3.5.2)" }
+
+- code: q-3.5.2-014
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F11"
+  text: { am: "የውሃ ማጣሪያ (ፊልትሮ) በተገጠመለት ተሽከርካሪ ላይ የሞተር ውሃ ሲቀየር ማጣሪያው ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በአዲስ ይተካል" }, correct: true }
+    - { text: { am: "ታጥቦ ተመልሶ ይገጠማል" } }
+    - { text: { am: "በዘይት ተነክሮ ይገጠማል" } }
+    - { text: { am: "እስከ ቀጣዩ ቅያሪ ሳይነካ ይቆያል" } }
+  explanation: { am: "የውሃ ማጣሪያ ያላቸው ተሽከርካሪዎች ውሃቸው ሲቀየር ማጣሪያውም በአዲስ መተካት አለበት። (📖 3.5.2)" }
+
+- code: q-3.5.2-015
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F12"
+  text: { am: "ለሞተር የሚያስፈልገው የዘይት ደረጃ እና መጠን በምን ይለያያል?" }
+  options:
+    - { text: { am: "በተሽከርካሪው የፈረስ ጉልበት" }, correct: true }
+    - { text: { am: "በተሽከርካሪው ቀለምና ቅርጽ" } }
+    - { text: { am: "በአሽከርካሪው የማሽከርከር ልምድ" } }
+    - { text: { am: "በነዳጅ ማጠራቀሚያ ጋኑ መጠን" } }
+  explanation: { am: "የሞተር ዘይት ደረጃ እና መጠን እንደ ተሽከርካሪው የፈረስ ጉልበት ይለያያል። (📖 3.5.2)" }
+
+- code: q-3.5.2-016
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F13"
+  text: { am: "የሞተር ዘይት ዓይነት፣ መጠን እና የሚቀየርበትን ጊዜ የሚወስነው ማን ነው?" }
+  options:
+    - { text: { am: "አምራቹ ድርጅት" }, correct: true }
+    - { text: { am: "አሽከርካሪው ራሱ" } }
+    - { text: { am: "የነዳጅ ማደያው ሰራተኛ" } }
+    - { text: { am: "የትራፊክ ፖሊስ" } }
+  explanation: { am: "ዘይቱ እንደ ተሽከርካሪው የፈረስ ጉልበት ስለሚለያይ ዓይነቱን፣ መጠኑን እና የቅያሪ ጊዜውን የሚወስነው አምራቹ ድርጅት ነው። (📖 3.5.2)" }
+
+- code: q-3.5.2-017
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F14"
+  text: { am: "አሽከርካሪው የሞተር ዘይቱ መቀየሪያ ጊዜ መድረሱን በምን ያውቃል?" }
+  options:
+    - { text: { am: "የተጓዘውን ኪሎ ሜትር ከሰርቪስ ማንዋሉ የጊዜ ሰሌዳ ጋር በማነጻጸር" }, correct: true }
+    - { text: { am: "የዘይቱን ቀለም ብቻ አይቶ ሲጠቁር ወይም ሲወፍር በመቀየር" } }
+    - { text: { am: "የሞተሩ ድምጽ እስኪቀየር እና ሞተሩ ከመጠን በላይ እስኪሞቅ በመጠበቅ" } }
+    - { text: { am: "ከነዳጅ ማደያ ሰራተኞችና ከሌሎች አሽከርካሪዎች በሚያገኘው ምክር ብቻ" } }
+  explanation: { am: "አሽከርካሪው ተሽከርካሪው የተጓዘውን ኪሎ ሜትር እየተመለከተ በሰርቪስ ማንዋሉ የጊዜ ሰሌዳ መሰረት ዘይቱን ያስቀይራል። (📖 3.5.2)" }
+
+- code: q-3.5.2-018
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F15"
+  text: { am: "የሞተር ዘይት ከመፍሰሱ በፊት ሞተሩን ለጥቂት ደቂቃዎች ማሰራት ለምን ያስፈልጋል?" }
+  options:
+    - { text: { am: "ዘይቱ በደንብ ተንጠፍጥፎ እንዲወጣ" }, correct: true }
+    - { text: { am: "ዘይቱ እንዲወፍር እና በቀላሉ እንዳይፈስ" } }
+    - { text: { am: "የዘይት ማጣሪያው በራሱ ጊዜ እንዲጸዳ" } }
+    - { text: { am: "የራዲያተሩ ውሃ እንዲቀዘቅዝ" } }
+  explanation: { am: "ሞተሩ ለጥቂት ደቂቃዎች ሲሰራ ዘይቱ በደንብ ተንጠፍጥፎ እንዲወጣ ያስችላል። (📖 3.5.2)" }
+
+- code: q-3.5.2-019
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F16"
+  text: { am: "የሞተር ዘይት በማፍሰሻው በኩል የሚፈሰው ሞተሩ በምን ሁኔታ ላይ እያለ ነው?" }
+  options:
+    - { text: { am: "ሞተሩ ከጠፋ በኋላ" }, correct: true }
+    - { text: { am: "ሞተሩ በሚኒሞ እየሰራ እያለ" } }
+    - { text: { am: "ሞተሩ በከፍተኛ ዙር እየሰራ እያለ" } }
+    - { text: { am: "ተሽከርካሪው በጉዞ ላይ እያለ" } }
+  explanation: { am: "ሞተሩ ለጥቂት ደቂቃዎች ከሰራ በኋላ ይጠፋል፤ ከዚያ ዘይቱ በማፍሰሻው በኩል በመቀበያ ዕቃ ይፈሳል። (📖 3.5.2)" }
+
+- code: q-3.5.2-020
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F16 fact:3.5.2-F17"
+  text: { am: "የሞተር ዘይት በማፍሰሻው በኩል ሲፈስ ትክክለኛው አሰራር የቱ ነው?" }
+  options:
+    - { text: { am: "በመቀበያ ዕቃ ተቀብሎ ተንጠፍጥፎ እስኪያልቅ መጠበቅ" }, correct: true }
+    - { text: { am: "መሬት ላይ አፍስሶ ወዲያውኑ ማፍሰሻውን መልሶ መዝጋት" } }
+    - { text: { am: "ግማሹ እንደፈሰሰ ማፍሰሻውን መዝጋት" } }
+    - { text: { am: "በውሃ እያጠቡ ዘይቱን በፍጥነት ወደ ቦይ ማፍሰስ" } }
+  explanation: { am: "ዘይቱ በመቀበያ ዕቃ ይፈሳል፤ ለተወሰነ ጊዜ ተንጠፍጥፎ እስኪያልቅ ይጠበቃል። (📖 3.5.2)" }
+
+- code: q-3.5.2-021
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F18"
+  text: { am: "ያገለገለው የሞተር ዘይት ተንጠፍጥፎ ካለቀ በኋላ የሚቀጥለው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ማፍሰሻውን መዝጋት እና ንጹህ ዘይት መጨመር" }, correct: true }
+    - { text: { am: "ሞተሩን ለጥቂት ደቂቃዎች እንደገና አስነስቶ ማሰራት" } }
+    - { text: { am: "ማፍሰሻውን ክፍት ትቶ ንጹህ ዘይት በላዩ መጨመር" } }
+    - { text: { am: "የራዲያተሩን ውሃ ሙሉ በሙሉ ማፍሰስና መቀየር" } }
+  explanation: { am: "ዘይቱ ተንጠፍጥፎ ካለቀ በኋላ ማፍሰሻው ይዘጋል፤ ከዚያም ንጹህ ዘይት ይጨመራል። (📖 3.5.2)" }
+
+- code: q-3.5.2-022
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F19"
+  text: { am: "አዲስ የሞተር ዘይት ከተጨመረ በኋላ መጠኑ ትክክል መሆኑ በምን ይረጋገጣል?" }
+  options:
+    - { text: { am: "በዲፕስቲክ" }, correct: true }
+    - { text: { am: "በነዳጅ መጠን ጠቋሚ ጌጅ" } }
+    - { text: { am: "በንፋስ ግፊት ጠቋሚ ጌጅ" } }
+    - { text: { am: "በሞተር ሙቀት ጠቋሚ ጌጅ" } }
+  explanation: { am: "የዘይት ቅያሪው የመጨረሻ እርምጃ የዘይቱ መጠን ትክክል መሆኑን በዲፕስቲክ ማረጋገጥ ነው። (📖 3.5.2)" }
+
+- code: q-3.5.2-023
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F15 fact:3.5.2-F16 fact:3.5.2-F17 fact:3.5.2-F18 fact:3.5.2-F19"
+  text: { am: "የሞተር ዘይትን የመቀየር ትክክለኛ ቅደም ተከተል የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተሩን ማሰራት፣ አጥፍቶ ማፍሰስ፣ ተንጠፍጥፎ እስኪያልቅ መጠበቅ፣ ዘግቶ ዘይት መጨመር፣ በዲፕስቲክ ማረጋገጥ" }, correct: true }
+    - { text: { am: "ሞተሩን ማጥፋት፣ ዘይት መጨመር፣ ሞተሩን ማሰራት፣ ዘይቱን ማፍሰስ፣ በዲፕስቲክ ማረጋገጥ" } }
+    - { text: { am: "በዲፕስቲክ ማረጋገጥ፣ ዘይት መጨመር፣ ሞተሩን ማሰራት፣ ዘይቱን ማፍሰስ፣ ማፍሰሻውን መዝጋት" } }
+    - { text: { am: "አጥፍቶ ማፍሰስ፣ ወዲያውኑ ዘግቶ ዘይት መጨመር፣ ሞተሩን ማሰራት፣ ተንጠፍጥፎ እስኪያልቅ መጠበቅ፣ በዲፕስቲክ ማረጋገጥ" } }
+  explanation: { am: "ሞተሩ ለጥቂት ደቂቃዎች ይሰራል፣ ጠፍቶ ዘይቱ ይፈሳል፣ ተንጠፍጥፎ እስኪያልቅ ይጠበቃል፣ ማፍሰሻው ተዘግቶ ንጹህ ዘይት ይጨመራል፣ በመጨረሻ መጠኑ በዲፕስቲክ ይረጋገጣል። (📖 3.5.2)" }
+
+- code: q-3.5.2-024
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F21"
+  text: { am: "የሞተር ዘይት በሚቀየርበት ጊዜ አብሮ በአዲስ መቀየር ያለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "የዘይት ማጣሪያው (ፊልትሮ)" }, correct: true }
+    - { text: { am: "የአየር ማጣሪያው (ደረቁ ወንፊት)" } }
+    - { text: { am: "የባትሪው ውሃ" } }
+    - { text: { am: "የራዲያተሩ ክዳንና የውሃ ቱቦዎቹ" } }
+  explanation: { am: "የሞተር ዘይት ሲቀየር የዘይት ማጣሪያውም አብሮ በአዲስ መቀየር አለበት። (📖 3.5.2)" }
+
+- code: q-3.5.2-025
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.2-F21"
+  text: { am: "የሞተር ዘይት ሲቀየር አሮጌው የዘይት ማጣሪያ (ፊልትሮ) ሳይቀየር ሊቆይ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የሞተር ዘይት በተቀየረ ቁጥር የዘይት ማጣሪያውም በአዲስ መቀየር አለበት። (📖 3.5.2)" }
+
+- code: q-3.5.2-026
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F22"
+  text: { am: "የኃይል አስተላላፊ ክፍሎች ዘይት የሚጠቀሙት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ተንቀሳቃሽ ክፍሎቻቸውን ሰበቃ ለመቀነስ" }, correct: true }
+    - { text: { am: "ሞተሩን ለማቀዝቀዝና ሙቀቱን ለመቆጣጠር" } }
+    - { text: { am: "ወደ ሞተሩ የሚገባውን ነዳጅ ለማጣራት" } }
+    - { text: { am: "የፍሬን ኃይልን ለመጨመርና ጎማዎቹን ለማቆም" } }
+  explanation: { am: "የኃይል አስተላላፊ ክፍሎች ብዙ ተንቀሳቃሽ የውስጥ ክፍሎች ስላሏቸው ሰበቃን ለመቀነስ ዘይት ይጠቀማሉ። (📖 3.5.2)" }
+
+- code: q-3.5.2-027
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F23 fact:3.5.2-F24"
+  text: { am: "አሽከርካሪው የኃይል አስተላላፊ ክፍሎችን በየጊዜው ሲፈትሽ ምን ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "የዘይቱ መጠን ትክክለኛው ደረጃ ላይ መሆኑን እና ፍሳሽ አለመኖሩን" }, correct: true }
+    - { text: { am: "ዘይቱ ከደረጃው በላይ መሙላቱን እና ከታች በትንሹ መፍሰሱን" } }
+    - { text: { am: "ዘይቱ ከውሃ ጋር ተቀላቅሎ መቅጠኑን እና ቀለሙ መቀየሩን" } }
+    - { text: { am: "የውስጥ ክፍሎቹ ምንም ዘይት ሳይኖራቸው በነጻ መንቀሳቀሳቸውን" } }
+  explanation: { am: "አሽከርካሪው የዘይቱ መጠን ትክክለኛው ደረጃ ላይ መሆኑን እና ፍሳሽ አለመኖሩን በየጊዜው ይፈትሻል። (📖 3.5.2)" }
+
+- code: q-3.5.2-028
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F25 fact:3.5.2-F26"
+  text: { am: "የኃይል አስተላላፊ ክፍሎች ዘይት የሚቀየረው እንዴት ነው?" }
+  options:
+    - { text: { am: "በአምራቹ በተወሰነው የዘይት ዓይነትና ደረጃ፣ ለእያንዳንዱ ክፍል በማንዋሉ በተቀመጠው ጊዜ" }, correct: true }
+    - { text: { am: "ለሁሉም ክፍሎች አንድ ዓይነት ዘይት በመጠቀም፣ አሽከርካሪው በራሱ በመረጠው ማንኛውም ጊዜ" } }
+    - { text: { am: "ዘይቱ ሙሉ በሙሉ ካለቀና ክፍሎቹ ድምጽ ካሰሙ በኋላ ብቻ፣ በማንኛውም ዓይነት የሞተር ዘይት" } }
+    - { text: { am: "በዓመት አንድ ጊዜ ብቻ፣ ተሽከርካሪው የተጓዘው ኪሎ ሜትር ሳይታይ" } }
+  explanation: { am: "እያንዳንዱ የኃይል አስተላላፊ ክፍል የራሱ የዘይት ደረጃና መጠን አለው፤ በአምራቹ የተወሰነው ዘይት በኪሎ ሜትሩ እና በማንዋሉ የጊዜ ገደብ መሰረት ይቀየራል። (📖 3.5.2)" }
+
+- code: q-3.5.2-029
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.2-F26"
+  text: { am: "ሁሉም የኃይል አስተላላፊ ክፍሎች አንድ ዓይነት የዘይት ደረጃ እና መጠን ይጠቀማሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እያንዳንዱ የኃይል አስተላላፊ ክፍል የራሱ የዘይት ደረጃ እና መጠን አለው። (📖 3.5.2)" }
+
+- code: q-3.5.2-030
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F27"
+  text: { am: "የአየር ማጣሪያ ዋና ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "ወደ ሞተሩ የሚገባውን አየር ከባዕድ ነገር ማጽዳት" }, correct: true }
+    - { text: { am: "ወደ ሞተሩ የሚገባውን ነዳጅ ከውሃና ከቆሻሻ ማጣራት" } }
+    - { text: { am: "የሞተሩን ዘይት ከብረት ብናኝና ከሌላ ቆሻሻ ማጽዳት" } }
+    - { text: { am: "የራዲያተሩን ውሃ በቀዝቃዛ ንፋስ ዘወትር ማቀዝቀዝ" } }
+  explanation: { am: "የአየር ማጣሪያ ወደ ሞተሩ የሚገባውን አየር ከባዕድ ነገር ያጸዳል፤ በዚህም ንጹህ አየር ብቻ ወደ ማቀጣጠያ ስፍራው ይደርሳል። (📖 3.5.2)" }
+
+- code: q-3.5.2-031
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F28"
+  text: { am: "የአየር ማጣሪያ ቀዳዳዎች በቆሻሻ የሚደፈኑት በተለይ በምን ሁኔታ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ረጅም ርቀት በአቧራማ መንገድ ላይ ሲጓዝ" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ለረጅም ጊዜ በጋራዥ ውስጥ ቆሞ ሲያድር" } }
+    - { text: { am: "ተሽከርካሪው በአስፋልት መንገድ ላይ በከባድ ዝናብ ሲጓዝ" } }
+    - { text: { am: "ተሽከርካሪው አዲስ ዘይት ሲቀየርለት" } }
+  explanation: { am: "ተሽከርካሪው ረጅም ርቀት ሲጓዝ፣ በተለይም በአቧራማ መንገድ ላይ ሲሽከረከር የአየር ማጣሪያው ቀዳዳዎች በቆሻሻ ይደፈናሉ። (📖 3.5.2)" }
+
+- code: q-3.5.2-032
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F29"
+  text: { am: "ደረቅ የአየር ማጣሪያ ወንፊት በግፊት ንፋስ የሚጸዳው በየትኛው አቅጣጫ ነው?" }
+  options:
+    - { text: { am: "ከውስጥ ወደ ውጭ" }, correct: true }
+    - { text: { am: "ከውጭ ወደ ውስጥ" } }
+    - { text: { am: "ከላይ ወደ ታች ብቻ" } }
+    - { text: { am: "በሁለቱም አቅጣጫ በተራ" } }
+  explanation: { am: "የደረቅ አየር ማጣሪያ ወንፊት ግፊት ባለው ንፋስ ከውስጥ ወደ ውጭ ይጸዳል። (📖 3.5.2)" }
+
+- code: q-3.5.2-033
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F29"
+  text: { am: "ደረቅ የአየር ማጣሪያ ለማጽዳት መፈታት ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ሞተሩ ጠፍቶ ከቀዘቀዘ በኋላ" }, correct: true }
+    - { text: { am: "ሞተሩ በሚኒሞ እየሰራ እያለ" } }
+    - { text: { am: "ተሽከርካሪው በጉዞ ላይ እያለ" } }
+    - { text: { am: "ሞተሩ እንደጠፋ ገና ሞቆ እያለ" } }
+  explanation: { am: "የአየር ማጣሪያው የሚፈታው ሞተሩ ጠፍቶ ከቀዘቀዘ በኋላ ነው። (📖 3.5.2)" }
+
+- code: q-3.5.2-034
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.2-F29"
+  text: { am: "ደረቅ የአየር ማጣሪያ የሚጸዳው በውሃ ታጥቦ ዘይት በመጨመር ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ማጠብና ዘይት መጨመር የእርጥብ አየር ማጣሪያ አሰራር ነው፤ ደረቁ ማጣሪያ ግን ግፊት ባለው ንፋስ ከውስጥ ወደ ውጭ ይጸዳል። (📖 3.5.2)" }
+
+- code: q-3.5.2-035
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F30"
+  text: { am: "ደረቅ የአየር ማጣሪያ በአዲስ መተካት ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "የአገልግሎት ጊዜው ሲያበቃ ወይም ቀድሞ በጣም ሲቆሽሽና ሲበላሽ" }, correct: true }
+    - { text: { am: "የሞተር ዘይት በተቀየረ ቁጥር፣ ቢቆሽሽም ባይቆሽሽም" } }
+    - { text: { am: "ሞተሩ መነሳት ሲያቅተው ብቻ፣ ከዚያ በፊት ግን ፈጽሞ አይቀየርም" } }
+    - { text: { am: "በግፊት ንፋስ በተጸዳ ቁጥር፣ የአገልግሎት ጊዜው ሳይደርስም" } }
+  explanation: { am: "ደረቅ ማጣሪያ በሰርቪስ ማንዋሉ መሰረት የአገልግሎት ጊዜው ሲያበቃ፣ ወይም ከጊዜው በፊት በጣም ከቆሸሸና ከተበላሸ በአዲስ ይተካል። (📖 3.5.2)" }
+
+- code: q-3.5.2-036
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F31"
+  text: { am: "እርጥብ የአየር ማጣሪያ አብዛኛውን ጊዜ ምን ይጠቀማል?" }
+  options:
+    - { text: { am: "የሞተር ዘይት" }, correct: true }
+    - { text: { am: "የፍሬን ዘይት" } }
+    - { text: { am: "የተጣራ የባትሪ ውሃ" } }
+    - { text: { am: "የራዲያተር ውሃ" } }
+  explanation: { am: "እርጥብ የአየር ማጣሪያ ከሽቦ የተሰራ ወንፊት መሰል ክፍል ያለው ሲሆን አብዛኛውን ጊዜ የሞተር ዘይት ይጠቀማል። (📖 3.5.2)" }
+
+- code: q-3.5.2-037
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F31"
+  text: { am: "እርጥብ የአየር ማጣሪያ በውስጡ ምን ዓይነት ክፍል አለው?" }
+  options:
+    - { text: { am: "ከሽቦ የተሰራ ወንፊት መሰል ክፍል" }, correct: true }
+    - { text: { am: "ውሃ የሚይዝ የፕላስቲክ ጋንና ቱቦዎች" } }
+    - { text: { am: "ኤሌክትሪክ የሚያስተላልፍ ፊውዝና ገመድ" } }
+    - { text: { am: "ነዳጅ የሚያጣራ የወረቀት ፊልትሮና ቱቦ" } }
+  explanation: { am: "እርጥብ የአየር ማጣሪያ በውስጡ ከሽቦ የተሰራ ወንፊት መሰል ክፍል አለው። (📖 3.5.2)" }
+
+- code: q-3.5.2-038
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F32"
+  text: { am: "እርጥብ የአየር ማጣሪያ በሰርቪስ ወቅት እንዴት ይጸዳል?" }
+  options:
+    - { text: { am: "ተፈትቶ ይታጠባል፤ ሙሉ በሙሉ ከጸዳ በኋላ ዘይት ተጨምሮ ይገጠማል" }, correct: true }
+    - { text: { am: "ሳይታጠብ በግፊት ንፋስ ከውስጥ ወደ ውጭ ብቻ ይጸዳል፤ ዘይት አይጨመርም" } }
+    - { text: { am: "ሳይፈታ ከላይ ዘይት ብቻ ይጨመርበታል" } }
+    - { text: { am: "ታጥቦ ዘይት ሳይጨመርበት ደርቆ ይገጠማል" } }
+  explanation: { am: "እርጥብ ማጣሪያ ተፈትቶ ይታጠባል፤ ከቆሻሻ ሙሉ በሙሉ ከጸዳ በኋላ ዘይት ተጨምሮ በትክክል ይገጠማል። (📖 3.5.2)" }
+
+- code: q-3.5.2-039
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F32"
+  text: { am: "አንድ አሽከርካሪ እርጥብ የአየር ማጣሪያን አጥቦ ካጸዳ በኋላ መልሶ ከመግጠሙ በፊት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ዘይት መጨመር" }, correct: true }
+    - { text: { am: "በግፊት ንፋስ ከውጭ ወደ ውስጥ ማድረቅ" } }
+    - { text: { am: "በተጣራ የባትሪ ውሃ መንከር" } }
+    - { text: { am: "በዘይት ማጣሪያ መተካት" } }
+  explanation: { am: "እርጥብ ማጣሪያ ከታጠበና ሙሉ በሙሉ ከጸዳ በኋላ ዘይት ተጨምሮበት በትክክል ይገጠማል። (📖 3.5.2)" }
+
+- code: q-3.5.2-040
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.2-F28 fact:3.5.2-F29"
+  text: { am: "አንድ አሽከርካሪ በየቀኑ ረጅም ርቀት በአቧራማ መንገድ ላይ ያሽከረክራል። ደረቅ የአየር ማጣሪያውን በተመለከተ ትክክለኛው አሰራር የቱ ነው?" }
+  options:
+    - { text: { am: "ማጣሪያው ስለሚደፈን ሞተሩ ቀዝቅዞ ፈትቶ ከውስጥ ወደ ውጭ በግፊት ንፋስ ማጽዳት" }, correct: true }
+    - { text: { am: "ማጣሪያው እንዳይደፈን አውጥቶ በአቧራማው መንገድ ላይ ያለ ማጣሪያ ማሽከርከር" } }
+    - { text: { am: "ማጣሪያውን በውሃና በሳሙና አጥቦ ሳይደርቅ ወዲያውኑ መልሶ መግጠም" } }
+    - { text: { am: "ሞተሩ እየሰራ እያለ ማጣሪያውን ሳይፈቱ ከውጭ ወደ ውስጥ በግፊት ንፋስ ማጽዳት" } }
+  explanation: { am: "በአቧራማ መንገድ የአየር ማጣሪያ ቀዳዳዎች በቆሻሻ ይደፈናሉ፤ ደረቅ ማጣሪያው ሞተሩ ጠፍቶ ከቀዘቀዘ በኋላ በግፊት ንፋስ ከውስጥ ወደ ውጭ ይጸዳል። (📖 3.5.2)" }

@@ -1,0 +1,176 @@
+# Questions whose primary book section is 5.3.3 (local road condition: climate along the route).
+# Written in our own words against facts/5.3.3.md. Upserted by code.
+
+- code: q-5.3.3-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.3-F01"
+  text: { am: "«አካባቢያዊ የመንገድ ሁኔታ» ሲባል ምን ማለት ነው?" }
+  options:
+    - { text: { am: "በጉዞ መስመሩ አካባቢ ያለው የአየር ንብረት ሁኔታ" }, correct: true }
+    - { text: { am: "የመንገዱ አስፋልት ወይም ኮረኮንች መሆን" } }
+    - { text: { am: "በመስመሩ ላይ ያሉት ሆቴሎችና ማደያዎች ብዛት" } }
+    - { text: { am: "በመስመሩ ላይ የሚኖረው ማህበረሰብ ቋንቋ" } }
+  explanation: { am: "አካባቢያዊ የመንገድ ሁኔታ ጉዞ በሚደረግበት ወይም ሊደረግበት በታቀደው መስመር አካባቢ ያለው የአየር ንብረት ሁኔታ ነው። (📖 5.3.3)" }
+
+- code: q-5.3.3-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.3-F02"
+  text: { am: "አሽከርካሪዎች ስለሚጓዙበት አካባቢ የአየር ንብረት ትክክለኛ መረጃ ሰብስበው ቅድመ ዝግጅት ማድረግ ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የአካባቢው የአየር ንብረት በጉዞው ላይ አሉታዊ ተጽእኖ ሊኖረው ስለሚችል" }, correct: true }
+    - { text: { am: "የአየር ንብረት በጉዞ ላይ ምንም ተጽእኖ ስለሌለው" } }
+    - { text: { am: "የአየር ሁኔታ መረጃ የሚጠየቀው በመንጃ ፈቃድ ፈተና ላይ ብቻ ስለሆነ" } }
+    - { text: { am: "የአየር ሁኔታ ሲለወጥ የፍጥነት ወሰን ስለማይሰራ" } }
+  explanation: { am: "የአንድ አካባቢ የአየር ንብረት በጉዞ ላይ የራሱ አሉታዊ ተጽእኖ አለው፤ ይህን ለመቋቋም አሽከርካሪዎች ትክክለኛ መረጃ ሰብስበው አስቀድመው ይዘጋጃሉ። (📖 5.3.3)" }
+
+- code: q-5.3.3-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.3-F03"
+  text: { am: "የአንድ አካባቢ የአየር ሁኔታ ሊሆን ይችላል ተብለው ከተጠቀሱት መካከል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "በረዷማ" }, correct: true }
+    - { text: { am: "ነፋሻማ" } }
+    - { text: { am: "ደመናማ" } }
+    - { text: { am: "ጭጋጋማ" } }
+  explanation: { am: "የአካባቢው የአየር ሁኔታ ነፋሻማ፣ ጸሐያማ፣ ደመናማ፣ ዝናባማ ወይም ጭጋጋማ ሊሆን እንደሚችል ተጠቅሷል፤ በረዷማ በዝርዝሩ ውስጥ የለም። (📖 5.3.3)" }
+
+- code: q-5.3.3-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.3-F04"
+  text: { am: "ጸሐያማ በሆነ አካባቢ የሚደረግ ጉዞ ሲታቀድ በተለይ ከግምት መግባት ያለባቸው የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የጭነቱ ባህሪ፣ የአሽከርካሪው ጤናና የተሽከርካሪው የቴክኒክ ብቃት" }, correct: true }
+    - { text: { am: "የተሳፋሪዎች ብዛት፣ የትኬት ዋጋና የሚያርፉበት ሆቴል ስም" } }
+    - { text: { am: "የተሽከርካሪው ቀለም፣ የሰሌዳ ቁጥር፣ ሞዴልና የተመረተበት ሀገር" } }
+    - { text: { am: "የአሽከርካሪው እድሜ፣ የትውልድ ቦታና ቋንቋ" } }
+  explanation: { am: "ጸሐያማ አካባቢ የሚደረግ ጉዞ የሚጫነውን ጭነት ባህሪ፣ የአሽከርካሪውን የጤና ሁኔታና የተሽከርካሪውን የቴክኒክ ብቃት ከግምት ያስገባ መሆን አለበት። (📖 5.3.3)" }
+
+- code: q-5.3.3-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.3-F05"
+  text: { am: "አንድ አሽከርካሪ በሙቀት ምክንያት ሊፈነዳ የሚችል አደገኛ ጭነት ጭኗል፤ የታቀደው መስመርም በጣም ጸሐያማ ነው። በመጽሐፉ መሰረት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የጉዞ መስመሩን መቀየር" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ በዚያው መስመር ቶሎ ማለፍ" } }
+    - { text: { am: "ምንም ለውጥ ሳያደርግ በታቀደው መስመር መጓዝ" } }
+    - { text: { am: "ጭነቱን በከፊል አውርዶ በዚያው መስመር መቀጠል" } }
+  explanation: { am: "ጭነቱ በጸሐይ ሙቀት በቀላሉ የሚበላሽ ወይም በሙቀት የሚፈነዳ አደገኛ ጭነት ከሆነ አሽከርካሪው የጉዞ መስመሩን መቀየር አለበት። (📖 5.3.3)" }
+
+- code: q-5.3.3-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.3-F06"
+  text: { am: "የአሽከርካሪው የጤና ሁኔታ ከአካባቢው ከፍተኛ ሙቀት ጋር የማይስማማ ከሆነ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "የጉዞ መስመሩ መቀየር አለበት" }, correct: true }
+    - { text: { am: "ያለ እረፍት በፍጥነት ተጉዞ መጨረስ አለበት" } }
+    - { text: { am: "ምንም ለውጥ ሳይደረግ በዚያው መስመር መሄድ አለበት" } }
+    - { text: { am: "ጉዞው በእኩለ ቀን ብቻ መደረግ አለበት" } }
+  explanation: { am: "የአሽከርካሪው ጤንነት ከአካባቢው ሙቀት ጋር የማይስማማ ከሆነ የጉዞ መስመሩን መቀየር ግዴታ ነው። (📖 5.3.3)" }
+
+- code: q-5.3.3-007
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.3-F05 fact:5.3.3-F06 fact:5.3.3-F07"
+  text: { am: "ጸሐያማ በሆነ አካባቢ ለሚደረግ ጉዞ የጉዞ መስመርን ለመቀየር ምክንያት ተብለው ከተጠቀሱት መካከል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "በመስመሩ ላይ ብዙ ሆቴሎች መኖራቸው" }, correct: true }
+    - { text: { am: "ጭነቱ በጸሐይ ሙቀት በቀላሉ የሚበላሽ መሆኑ" } }
+    - { text: { am: "የአሽከርካሪው ጤንነት ከሙቀቱ ጋር የማይስማማ መሆኑ" } }
+    - { text: { am: "ተሽከርካሪው ሞቃታማ የአየር ንብረትን መቋቋም የማይችል መሆኑ" } }
+  explanation: { am: "መስመሩ የሚቀየረው ጭነቱ በሙቀት የሚበላሽ ወይም የሚፈነዳ ሲሆን፣ የአሽከርካሪው ጤንነት ከሙቀቱ ጋር ሳይስማማ ወይም ተሽከርካሪው ሙቀቱን መቋቋም ሳይችል ነው። የሆቴሎች መኖር ምክንያት አይደለም። (📖 5.3.3)" }
+
+- code: q-5.3.3-008
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.3.3-F07"
+  text: { am: "ተሽከርካሪው በቴክኒክ ሁኔታው ሞቃታማ የአየር ንብረትን መቋቋም የማይችል ከሆነ አሽከርካሪው የጉዞ መስመሩን መቀየር አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተሽከርካሪው ሙቀቱን መቋቋም ካልቻለ ጸሐያማውን መስመር ትቶ ሌላ መስመር መምረጥ ያስፈልጋል። (📖 5.3.3)" }
+
+- code: q-5.3.3-009
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.3-F08"
+  text: { am: "የጉዞ መስመሩ ዝናብ የሚበዛበት መሆኑ ከታወቀ ጭነቱን በተመለከተ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "ጭነቱ እንዳይበላሽ አስቀድሞ መጠንቀቅ" }, correct: true }
+    - { text: { am: "ጭነቱን ሳይሸፍኑ ቶሎ ለመድረስ በፍጥነት መጓዝ" } }
+    - { text: { am: "የጭነቱን መጠን በእጥፍ መጨመር" } }
+    - { text: { am: "ጭነቱ ከተበላሸ በኋላ ብቻ መፍትሄ መፈለግ" } }
+  explanation: { am: "መስመሩ ዝናባማ መሆኑ ሲታወቅ ጭነቱ እንዳይበላሽ ጥንቃቄው ከጉዞው በፊት ይደረጋል። (📖 5.3.3)" }
+
+- code: q-5.3.3-010
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.3-F09"
+  text: { am: "ዝናባማ በሆነ መስመር ለመጓዝ በተለይ ተጠቅሰው መዘጋጀት ያለባቸው የተሽከርካሪ ክፍሎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የዝናብ መጥረጊያ፣ ጎማና ፍሬን" }, correct: true }
+    - { text: { am: "ሬዲዮ፣ መቀመጫና የውስጥ መብራት" } }
+    - { text: { am: "ጡሩምባ፣ ሰዓትና የበር እጀታ" } }
+    - { text: { am: "ምንጣፍ፣ የእቃ ማስቀመጫና አመድ መጣያ" } }
+  explanation: { am: "ዝናባማ መስመር ላይ የዝናብ መጥረጊያው፣ ጎማው፣ ፍሬኑና አጠቃላይ የቴክኒክ ሁኔታው ዝናቡን መቋቋም በሚችል ደረጃ መዘጋጀት አለባቸው። (📖 5.3.3)" }
+
+- code: q-5.3.3-011
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.3-F09"
+  text: { am: "አንድ አሽከርካሪ ዝናባማ በሆነ መስመር ሊጓዝ ነው፤ ነገር ግን የተሽከርካሪውን ፍሬንና ጎማ ዝናቡን በሚቋቋም ደረጃ ማዘጋጀት አልቻለም። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የጉዞ መስመሩን መቀየር" }, correct: true }
+    - { text: { am: "በዚያው መስመር ፍጥነቱን ጨምሮ መጓዝ" } }
+    - { text: { am: "ዝናቡ እስኪጀምር ድረስ ጠብቆ መነሳት" } }
+    - { text: { am: "በመንገዱ መሀል ብቻ በማሽከርከር መጓዝ" } }
+  explanation: { am: "ተሽከርካሪው ዝናባማውን የአየር ንብረት መቋቋም በሚችል ደረጃ ካልተዘጋጀ የጉዞ መስመሩ መቀየር አለበት። (📖 5.3.3)" }

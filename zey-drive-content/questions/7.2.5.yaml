@@ -1,0 +1,538 @@
+# Questions whose primary book section is 7.2.5 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.2.5.md. Upserted by code.
+
+- code: q-7.2.5-001
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.5-F01"
+  text: { am: "የፈሳሽ ጭነት ሲጫንና ሲራገፍ አሽከርካሪው የሚያከናውናቸው ተግባራት የራሳቸው ቅደም ተከተል አላቸው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ለመጫንም ለማራገፍም የተወሰነ ቅደም ተከተል አለ፤ አሽከርካሪዎች ተግባራቱን በዚያው ቅደም ተከተል ማከናወን አለባቸው። (📖 7.2.5)" }
+
+- code: q-7.2.5-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F02"
+  text: { am: "የፈሳሽ ጭነት ሲጫን አሽከርካሪው በቅደም ተከተል የሚያከናውነው የመጀመሪያው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የማጠራቀሚያ ጋኑ ንጽህናውን የጠበቀ መሆኑን ማረጋገጥ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬን መያዝና በጎማ ላይ ታኮ መጠቀም" } }
+    - { text: { am: "ከማጠራቀሚያ ጋኑ ክዳኖች ውስጥ አንዱን ብቻ መክፈት" } }
+    - { text: { am: "አስፈላጊውን የጭነት ሰነድ ከዴፖው መረከብ" } }
+  explanation: { am: "በአጫጫን ቅደም ተከተል የመጀመሪያው ተግባር የተሽከርካሪው ማጠራቀሚያ ጋን ንጽህናውን የጠበቀ መሆኑን ማረጋገጥ ነው። (📖 7.2.5)" }
+
+- code: q-7.2.5-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F03 fact:7.2.5-F04"
+  text: { am: "በአጫጫን ቅደም ተከተል የጋኑ ንጽህና ከተረጋገጠ በኋላ የሚቀጥሉት ሁለት ተግባራት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የቴክኒክ ክፍሎቹ መስራታቸውን፣ ከዚያም ቫልቮቹ መስራታቸውን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ቫልቮቹ መስራታቸውን ማረጋገጥ፣ ከዚያም አስፈላጊውን ሰነድ መረከብ" } }
+    - { text: { am: "ተሽከርካሪውን በጣቢያው ማቆም፣ ከዚያም የቴክኒክ ክፍሎቹን ማረጋገጥ" } }
+    - { text: { am: "የነዳጁን መጠን መለካት፣ ከዚያም ቫልቮቹን መዝጋት" } }
+  explanation: { am: "ከጋኑ ንጽህና ቀጥሎ የተሽከርካሪው የቴክኒክ ክፍሎች ሙሉ በሙሉ መስራታቸው፣ ከዚያም የነዳጅ መጫኛና ማራገፊያ ቫልቮች መስራታቸው ይረጋገጣል። (📖 7.2.5)" }
+
+- code: q-7.2.5-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F04"
+  text: { am: "ነዳጅ ከመጫኑ በፊት መስራታቸው መረጋገጥ ያለባቸው ቫልቮች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የነዳጅ መጫኛና ማራገፊያ ቫልቮች" }, correct: true }
+    - { text: { am: "የሞተሩ ማቀዝቀዣ ውሃ ቫልቮች" } }
+    - { text: { am: "የጎማዎቹ የነፋስ መሙያ ቫልቮች" } }
+    - { text: { am: "የፍሬን ሲስተሙ የአየር ቫልቮች" } }
+  explanation: { am: "በአጫጫን ቅደም ተከተል ሶስተኛው ተግባር የነዳጅ መጫኛና ማራገፊያ ቫልቮች እየሰሩ መሆናቸውን ማረጋገጥ ነው። (📖 7.2.5)" }
+
+- code: q-7.2.5-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F05 fact:7.2.5-F06"
+  text: { am: "በአጫጫን ቅደም ተከተል የእሳት ማጥፊያና የደህንነት መሳሪያዎች ከተዘጋጁ በኋላ ቀጣዩ ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን በማከማቻ ጣቢያው አስተካክሎ በቀጥታ ማቆም" }, correct: true }
+    - { text: { am: "ከማጠራቀሚያ ጋኑ ክዳኖች ውስጥ አንዱን ብቻ መክፈት" } }
+    - { text: { am: "ተሽከርካሪውን በአነስተኛ ፍጥነት ከቦታው ማንቀሳቀስ" } }
+    - { text: { am: "የነዳጁን መጠን መለካትና ቫልቮቹን መዝጋት" } }
+  explanation: { am: "የእሳት ማጥፊያና የደህንነት መሳሪያዎች ከተዘጋጁ በኋላ ተሽከርካሪው በነዳጅ ማከማቻ ጣቢያ አስተካክሎ በቀጥታ ይቆማል። (📖 7.2.5)" }
+
+- code: q-7.2.5-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F06"
+  text: { am: "ነዳጅ ለመጫን ተሽከርካሪው በነዳጅ ማከማቻ ጣቢያ እንዴት መቆም አለበት?" }
+  options:
+    - { text: { am: "አስተካክሎ በቀጥታ" }, correct: true }
+    - { text: { am: "ዘንበል ብሎ በሰያፍ" } }
+    - { text: { am: "ሞተሩ እየሰራ በመንገዱ መሀል" } }
+    - { text: { am: "ከጣቢያው መውጫ በር ላይ" } }
+  explanation: { am: "ነዳጅ ለመጫን ተሽከርካሪው በማከማቻ ጣቢያው አስተካክሎ በቀጥታ መቆም አለበት። (📖 7.2.5)" }
+
+- code: q-7.2.5-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F06 fact:7.2.5-F07"
+  text: { am: "በአጫጫን ቅደም ተከተል ተሽከርካሪው በጣቢያው በቀጥታ ከቆመ በኋላ የሚከናወነው ቀጣዩ ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬን መያዝና ታኮ መጠቀም" }, correct: true }
+    - { text: { am: "አስፈላጊውን ሰነድ መረከብ" } }
+    - { text: { am: "የጋኑን ንጽህና ማረጋገጥ" } }
+    - { text: { am: "ተሽከርካሪውን በአነስተኛ ፍጥነት ማንቀሳቀስ" } }
+  explanation: { am: "ተሽከርካሪው በቀጥታ ከቆመ በኋላ እንዳይንቀሳቀስ የእጅ ፍሬን ይያዛል፤ ታኮም ይደረጋል። (📖 7.2.5)" }
+
+- code: q-7.2.5-008
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F08"
+  text: { am: "በአጫጫን ቅደም ተከተል መሰረት ከማጠራቀሚያ ጋኑ ክዳኖች ውስጥ ስንቱ ይከፈታል?" }
+  options:
+    - { text: { am: "አንዱ ብቻ" }, correct: true }
+    - { text: { am: "ሁሉም በአንድ ጊዜ" } }
+    - { text: { am: "ሁለቱ በአንድ ጊዜ" } }
+    - { text: { am: "ግማሾቹ" } }
+  explanation: { am: "ፈሳሽ ጭነት ሲጫን ከማጠራቀሚያ ጋኑ ክዳኖች ውስጥ አንዱ ብቻ ይከፈታል። (📖 7.2.5)" }
+
+- code: q-7.2.5-009
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.5-F08"
+  text: { am: "ፈሳሽ ጭነት ሲጫን ጊዜ ለመቆጠብ የጋኑን ክዳኖች በሙሉ በአንድ ጊዜ መክፈት ይገባል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በአጫጫን ቅደም ተከተል ከጋኑ ክዳኖች ውስጥ አንዱ ብቻ ነው የሚከፈተው። (📖 7.2.5)" }
+
+- code: q-7.2.5-010
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F08 fact:7.2.5-F09"
+  text: { am: "በአጫጫን ቅደም ተከተል ከጋኑ ክዳኖች አንዱ ከተከፈተ በኋላ ቀጣዩ ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የእሳት አደጋ መከላከያውን በቅርብ ቦታ ዝግጁ ማድረግ" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን በአነስተኛ ፍጥነት ከቦታው ማንቀሳቀስ" } }
+    - { text: { am: "የማጠራቀሚያ ጋኑን ንጽህና ማረጋገጥ" } }
+    - { text: { am: "አስፈላጊውን የጭነት ሰነድ መረከብ" } }
+  explanation: { am: "አንዱ ክዳን ከተከፈተ በኋላ የእሳት አደጋ መከላከያው በቅርብ ቦታ ዝግጁ ይደረጋል፤ ነዳጅ ሲጫን ድንገት እሳት ሊነሳ ይችላልና። (📖 7.2.5)" }
+
+- code: q-7.2.5-011
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F10"
+  text: { am: "በአጫጫን ቅደም ተከተል አስፈላጊው ሰነድ ከመረከቡ በፊት ወዲያውኑ የሚከናወነው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የነዳጁን መጠን መለካትና ቫልቮቹን መዝጋት" }, correct: true }
+    - { text: { am: "የጋኑን ንጽህና ማረጋገጥ" } }
+    - { text: { am: "የእጅ ፍሬኑን መልቀቅና ተሽከርካሪውን ማንቀሳቀስ" } }
+    - { text: { am: "ሌላ የጋን ክዳን መክፈት" } }
+  explanation: { am: "ሰነድ ከመረከቡ በፊት የነዳጁ መጠን ተለክቶ ይታወቃል፤ ቫልቮቹም ይዘጋሉ። (📖 7.2.5)" }
+
+- code: q-7.2.5-012
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F11"
+  text: { am: "በአጫጫን ቅደም ተከተል ተሽከርካሪው ከቦታው ከመንቀሳቀሱ በፊት የሚከናወነው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "አስፈላጊውን ሰነድ መረከብ" }, correct: true }
+    - { text: { am: "የጋኑን ውስጣዊ ንጽህና ማረጋገጥ" } }
+    - { text: { am: "የእጅ ፍሬን መያዝ" } }
+    - { text: { am: "ከጋኑ ክዳኖች አንዱን መክፈት" } }
+  explanation: { am: "ነዳጁ ተለክቶ ቫልቮቹ ከተዘጉ በኋላ አስፈላጊው ሰነድ ይረከባል፤ ከዚያ በኋላ ነው ተሽከርካሪው ከቦታው የሚንቀሳቀሰው። (📖 7.2.5)" }
+
+- code: q-7.2.5-013
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F12"
+  text: { am: "ፈሳሽ ጭነት ተጭኖ ሲያበቃ ተሽከርካሪው ከቦታው እንዴት መንቀሳቀስ አለበት?" }
+  options:
+    - { text: { am: "በአነስተኛ ፍጥነት" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነት" } }
+    - { text: { am: "ከፍተኛ ማርሽ ይዞ በድንገት" } }
+    - { text: { am: "ፍሬኑን ደጋግሞ እየያዘ በፍጥነት" } }
+  explanation: { am: "ጭነቱ ከተጫነና ሰነዱ ከተረከበ በኋላ ተሽከርካሪው ከቦታው በአነስተኛ ፍጥነት መንቀሳቀስ አለበት። (📖 7.2.5)" }
+
+- code: q-7.2.5-014
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F12"
+  text: { am: "በፈሳሽ ጭነት አጫጫን ቅደም ተከተል የመጨረሻው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን በአነስተኛ ፍጥነት ከቦታው ማንቀሳቀስ" }, correct: true }
+    - { text: { am: "አስፈላጊውን ሰነድ መረከብ" } }
+    - { text: { am: "የነዳጁን መጠን መለካትና ቫልቮቹን መዝጋት" } }
+    - { text: { am: "የእሳት አደጋ መከላከያውን በቅርብ ቦታ ዝግጁ ማድረግ" } }
+  explanation: { am: "በአጫጫን ቅደም ተከተል መጨረሻ ላይ ተሽከርካሪው በአነስተኛ ፍጥነት ከቦታው ይንቀሳቀሳል፤ ከዚያ በፊት መጠኑ ይለካል፤ ሰነዱም ይረከባል። (📖 7.2.5)" }
+
+- code: q-7.2.5-015
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F13"
+  text: { am: "የፈሳሽ ጭነት ሲራገፍ በቅደም ተከተል የመጀመሪያው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የደህንነት መሳሪያና ልብስ ማዘጋጀት" }, correct: true }
+    - { text: { am: "ኢንጂኑን (ሞተሩን) ማጥፋት" } }
+    - { text: { am: "የነዳጅ መተላለፊያ ሆዙን በትክክል ማገናኘት" } }
+    - { text: { am: "የነዳጅ መውጫ ቫልቮቹን ቀስ በቀስ መክፈት" } }
+  explanation: { am: "በአወራረድ ቅደም ተከተል መጀመሪያ የሚደረገው የደህንነት መሳሪያዎችንና ልብስን ማዘጋጀትና መጠቀም ነው። (📖 7.2.5)" }
+
+- code: q-7.2.5-016
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F14 fact:7.2.5-F15"
+  text: { am: "በአወራረድ ቅደም ተከተል ተሽከርካሪው በማራገፊያ ቦታ አስተካክሎ ከቆመ በኋላ ቀጣዩ ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬን መያዝ" }, correct: true }
+    - { text: { am: "ቫልቮቹን መክፈት" } }
+    - { text: { am: "የርክክብ ሰነድ መፈራረም" } }
+    - { text: { am: "የሆዙን ጫፍ ጉድጓድ ውስጥ ማስገባት" } }
+  explanation: { am: "ተሽከርካሪው ነዳጁ በሚራገፍበት ቦታ አስተካክሎ ከቆመ በኋላ የእጅ ፍሬን ይያዛል። (📖 7.2.5)" }
+
+- code: q-7.2.5-017
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F16"
+  text: { am: "ነዳጅ ሲራገፍ የእጅ ፍሬን ከተያዘ በኋላ ወዲያውኑ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ኢንጂኑ (ሞተሩ) ይጠፋል" }, correct: true }
+    - { text: { am: "ቫልቮቹ ቀስ በቀስ ይከፈታሉ" } }
+    - { text: { am: "የነዳጅ መተላለፊያ ሆዙ ይገናኛል" } }
+    - { text: { am: "የርክክብ ሰነድ ይፈረማል" } }
+  explanation: { am: "በአወራረድ ቅደም ተከተል የእጅ ፍሬን ከተያዘ በኋላ ኢንጂኑ (ሞተሩ) ይጠፋል። (📖 7.2.5)" }
+
+- code: q-7.2.5-018
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.5-F16"
+  text: { am: "ነዳጅ በሚራገፍበት ጊዜ የተሽከርካሪው ሞተር እየሰራ መቆየት አለበት።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በአወራረድ ቅደም ተከተል የእጅ ፍሬን ከተያዘ በኋላ ኢንጂኑ (ሞተሩ) ይጠፋል። (📖 7.2.5)" }
+
+- code: q-7.2.5-019
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F17"
+  text: { am: "በአወራረድ ቅደም ተከተል ሞተሩ ከጠፋ በኋላ የሚከፈተው የትኛው ቫልቭ ነው?" }
+  options:
+    - { text: { am: "የማጠራቀሚያ ጋኑን ክፍሎች የሚያገናኘው ቫልቭ" }, correct: true }
+    - { text: { am: "የነዳጅ መውጫ ቫልቭ" } }
+    - { text: { am: "የራዲያተር ቫልቭ" } }
+    - { text: { am: "በነዳጅ ማስገቢያ ክዳኑ ላይ ያለው ሪሊፍ ቫልቭ" } }
+  explanation: { am: "ሞተሩ ከጠፋ በኋላ የማጠራቀሚያ ጋኑን ክፍሎች የሚያገናኘው ቫልቭ ይከፈታል። የነዳጅ መውጫ ቫልቭ የሚከፈተው አካባቢው ከአደጋ ነጻ መሆኑ ከተረጋገጠ በኋላ ነው። (📖 7.2.5)" }
+
+- code: q-7.2.5-020
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F17 fact:7.2.5-F18"
+  text: { am: "በአወራረድ ቅደም ተከተል የጋኑን ክፍሎች የሚያገናኘው ቫልቭ ከተከፈተ በኋላ ቀጣዩ ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "በጎማ ላይ ታኮ መጠቀም" }, correct: true }
+    - { text: { am: "ቫልቮቹን ቀስ በቀስ መክፈት" } }
+    - { text: { am: "የርክክብ ሰነድ መፈራረም" } }
+    - { text: { am: "የነዳጅ መተላለፊያ ሆዙን ማገናኘት" } }
+  explanation: { am: "የጋኑን ክፍሎች የሚያገናኘው ቫልቭ ከተከፈተ በኋላ በጎማ ላይ ታኮ ይደረጋል፤ ከዚያም ተሽከርካሪው ከመሬት ጋር ይገናኛል። (📖 7.2.5)" }
+
+- code: q-7.2.5-021
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F19"
+  text: { am: "ነዳጅ ሲራገፍ የተሽከርካሪው አካል በኤሌክትሪክ ገመድ ከምን ጋር ይገናኛል?" }
+  options:
+    - { text: { am: "ከመሬት ጋር" }, correct: true }
+    - { text: { am: "ከሞተሩ ጋር" } }
+    - { text: { am: "ከተሽከርካሪው ባትሪ ጋር" } }
+    - { text: { am: "ከመብራት ምሰሶ ጋር" } }
+  explanation: { am: "በአወራረድ ቅደም ተከተል የተሽከርካሪው አካል ከመሬት ጋር በኤሌክትሪክ ገመድ ይገናኛል። (📖 7.2.5)" }
+
+- code: q-7.2.5-022
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F20"
+  text: { am: "ነዳጅ ሲራገፍ ከነዳጅ ማፍሰሻ ክዳኖች ውስጥ ስንቱ ይከፈታል?" }
+  options:
+    - { text: { am: "አንዱ ብቻ" }, correct: true }
+    - { text: { am: "ሁሉም በአንድ ጊዜ" } }
+    - { text: { am: "ሁለቱ ብቻ" } }
+    - { text: { am: "ከግማሽ በላይ የሆኑት" } }
+  explanation: { am: "ተሽከርካሪው ከመሬት ጋር ከተገናኘ በኋላ ከነዳጅ ማፍሰሻ ክዳኖች ውስጥ አንዱ ብቻ ይከፈታል። (📖 7.2.5)" }
+
+- code: q-7.2.5-023
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F21 fact:7.2.5-F22"
+  text: { am: "በአወራረድ ቅደም ተከተል የነዳጅ መተላለፊያ ሆዙ በትክክል ከተገናኘ በኋላ ቀጣዩ ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የሆዙን ጫፍ በጉድጓዱ ውስጥ ሙሉ በሙሉ ማስገባት" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን አቁሞ ኢንጂኑን ማጥፋት" } }
+    - { text: { am: "የእጅ ፍሬን መያዝና በጎማ ላይ ታኮ መጠቀም" } }
+    - { text: { am: "የደህንነት መሳሪያዎችንና ልብስን ማዘጋጀትና መልበስ" } }
+  explanation: { am: "ሆዙ በትክክል ከተገናኘ በኋላ ጫፉ ነዳጅ በሚጠራቀምበት ጉድጓድ ውስጥ ሙሉ በሙሉ ይገባል። ሞተር ማጥፋትና የእጅ ፍሬን መያዝ ቀደም ብለው ይከናወናሉ። (📖 7.2.5)" }
+
+- code: q-7.2.5-024
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F22"
+  text: { am: "ነዳጅ ሲራገፍ የመተላለፊያ ሆዙ ጫፍ የት መግባት አለበት?" }
+  options:
+    - { text: { am: "ነዳጅ በሚጠራቀምበት ጉድጓድ ውስጥ ሙሉ በሙሉ" }, correct: true }
+    - { text: { am: "በጉድጓዱ አፍ ላይ በግማሽ ብቻ ገብቶ" } }
+    - { text: { am: "ከጉድጓዱ በላይ ተንጠልጥሎ" } }
+    - { text: { am: "በተሽከርካሪው ጋን የነዳጅ ማስገቢያ ክዳን ውስጥ" } }
+  explanation: { am: "የመተላለፊያ ሆዙ ጫፍ ነዳጅ በሚጠራቀምበት ጉድጓድ ውስጥ ሙሉ በሙሉ መግባት አለበት። (📖 7.2.5)" }
+
+- code: q-7.2.5-025
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F23"
+  text: { am: "ነዳጁ ከመራገፉ በፊት ነዳጁ የሚራገፍበትን ማጠራቀሚያ ጋን በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ትክክለኛው ጋን መሆኑ" }, correct: true }
+    - { text: { am: "ሙሉ መሆኑ" } }
+    - { text: { am: "ምንም ክዳን የሌለው መሆኑ" } }
+    - { text: { am: "ከተሽከርካሪው በጣም የራቀ መሆኑ" } }
+  explanation: { am: "ነዳጅ የሚራገፍበት ማጠራቀሚያ ጋን ትክክለኛ መሆኑ መረጋገጥ አለበት። (📖 7.2.5)" }
+
+- code: q-7.2.5-026
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F23"
+  text: { am: "ቤንዚን ለማራገፍ የደረሰ አሽከርካሪ የተዘጋጀለት ጉድጓድ የናፍጣ ማጠራቀሚያ መሆኑን ቢረዳ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ትክክለኛው ጋን እስኪረጋገጥ ድረስ ማራገፉን ማቆየት" }, correct: true }
+    - { text: { am: "ቤንዚኑን በዚያው የናፍጣ ጉድጓድ ውስጥ ማራገፍ" } }
+    - { text: { am: "ግማሹን በናፍጣ ጉድጓዱ አራግፎ ግማሹን መመለስ" } }
+    - { text: { am: "ተረካቢው ሰነዱን እስኪፈርም ጠብቆ በዚያው ማራገፍ" } }
+  explanation: { am: "ነዳጅ የሚራገፍበት ጋን ትክክለኛ መሆኑ ከማራገፍ በፊት መረጋገጥ አለበት፤ የተሳሳተ ጋን ውስጥ መራገፉ ምርቶቹን ያቀላቅላል። (📖 7.2.5)" }
+
+- code: q-7.2.5-027
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F24"
+  text: { am: "የነዳጅ መውጫ ቫልቭ ከመከፈቱ በፊት ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "አካባቢው ከብልጭታ፣ ከሙቀትና ከአደጋ ነጻ መሆኑ" }, correct: true }
+    - { text: { am: "ደንበኛው የርክክብ ሰነዱን አስቀድሞ መፈረሙ" } }
+    - { text: { am: "ፓምፑ እንዲረዳ ሞተሩ በከፍተኛ ዙር መስራቱ" } }
+    - { text: { am: "ከጭስ ማውጫው ላይ የጭስ ማፈኛ ክዳኑ መነሳቱ" } }
+  explanation: { am: "የነዳጅ መውጫ ቫልቭ ከመከፈቱ በፊት አካባቢው ከእሳት ብልጭታ፣ ከሙቀትና ከአደጋ ነጻ መሆኑ መረጋገጥ አለበት። ሰነድ የሚፈረመው ነዳጁ ከተራገፈ በኋላ ነው። (📖 7.2.5)" }
+
+- code: q-7.2.5-028
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F25"
+  text: { am: "ነዳጅ ሲራገፍ ቫልቮቹ እንዴት መከፈት አለባቸው?" }
+  options:
+    - { text: { am: "ቀስ በቀስ" }, correct: true }
+    - { text: { am: "በአንድ ጊዜ ሙሉ በሙሉ በፍጥነት" } }
+    - { text: { am: "ሞተሩ እየሰራ" } }
+    - { text: { am: "ሆዙ ከመገናኘቱ በፊት" } }
+  explanation: { am: "ነዳጅ ሲራገፍ ቫልቮቹ ቀስ በቀስ ይከፈታሉ፤ ይህም ከመከፈቱ በፊት ሞተሩ ጠፍቶ ሆዙም ተገናኝቶ ነው። (📖 7.2.5)" }
+
+- code: q-7.2.5-029
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.5-F25"
+  text: { am: "ነዳጁ በፍጥነት እንዲራገፍ ቫልቮቹን በድንገት ሙሉ በሙሉ መክፈት ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በአወራረድ ቅደም ተከተል ቫልቮቹ ቀስ በቀስ ይከፈታሉ። (📖 7.2.5)" }
+
+- code: q-7.2.5-030
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F25 fact:7.2.5-F26"
+  text: { am: "በአወራረድ ቅደም ተከተል ቫልቮቹ ቀስ በቀስ ከተከፈቱ በኋላ ቀጣዩ ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "የሚያንጠባጥብ ወይም የሚያፈስ አለመኖሩን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን በአነስተኛ ፍጥነት ከቦታው ማንቀሳቀስ" } }
+    - { text: { am: "ኢንጂኑን ማጥፋት" } }
+    - { text: { am: "የእጅ ፍሬን መያዝና በጎማ ላይ ታኮ መጠቀም" } }
+  explanation: { am: "ቫልቮቹ ቀስ በቀስ ከተከፈቱ በኋላ የሚያንጠባጥብ ወይም የሚያፈስ አለመኖሩ ይረጋገጣል። (📖 7.2.5)" }
+
+- code: q-7.2.5-031
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F27"
+  text: { am: "ነዳጁ ከተራገፈ በኋላ አሽከርካሪው ከደንበኛው ጋር ምን ያደርጋል?" }
+  options:
+    - { text: { am: "የርክክብ ሰነድ ይፈራረማል" }, correct: true }
+    - { text: { am: "አዲስ ጭነት ያዝዛል" } }
+    - { text: { am: "ሆዙን ለደንበኛው ያስረክባል" } }
+    - { text: { am: "ቫልቮቹን ለደንበኛው ይከፍታል" } }
+  explanation: { am: "ነዳጁ ከተራገፈ በኋላ አሽከርካሪው ከደንበኛው ጋር የርክክብ ሰነድ ይፈራረማል። (📖 7.2.5)" }
+
+- code: q-7.2.5-032
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F28"
+  text: { am: "የርክክብ ሰነድ ከተፈረመ በኋላ በአወራረድ ቅደም ተከተል ቀጣዩ ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ሁሉንም ዕቃዎችና መሳሪያዎች ወደ ቦታቸው መመለስ" }, correct: true }
+    - { text: { am: "የነዳጅ መውጫ ቫልቮቹን ቀስ በቀስ መክፈት" } }
+    - { text: { am: "ተሽከርካሪውን ከመሬት ጋር በኤሌክትሪክ ገመድ ማገናኘት" } }
+    - { text: { am: "የደህንነት ልብስ መልበስ" } }
+  explanation: { am: "የርክክብ ሰነድ ከተፈረመ በኋላ ሁሉም ዕቃዎችና መሳሪያዎች ወደ ቦታቸው ይመለሳሉ። (📖 7.2.5)" }
+
+- code: q-7.2.5-033
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F29"
+  text: { am: "በፈሳሽ ጭነት አወራረድ ቅደም ተከተል የመጨረሻው ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ዙሪያውን ተመልክቶ ከአደጋ ነጻ መሆኑን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ነዳጁ ከተራገፈ በኋላ ከደንበኛው ጋር ሰነድ መፈራረም" } }
+    - { text: { am: "ተሽከርካሪውን አቁሞ ኢንጂኑን ማጥፋት" } }
+    - { text: { am: "የነዳጅ መውጫ ቫልቮቹን ቀስ በቀስ መክፈት" } }
+  explanation: { am: "የአወራረድ የመጨረሻው ተግባር የተሽከርካሪውን ዙሪያ በመመልከት ከአደጋ ነጻ መሆኑን ማረጋገጥ ነው። (📖 7.2.5)" }
+
+- code: q-7.2.5-034
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.5-F16 fact:7.2.5-F19"
+  text: { am: "በአወራረድ ቅደም ተከተል ከሚከተሉት ተግባራት ውስጥ ቀድሞ የሚከናወነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ኢንጂኑን ማጥፋት" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ከመሬት ጋር በኤሌክትሪክ ገመድ ማገናኘት" } }
+    - { text: { am: "የነዳጅ መውጫ ቫልቭን መክፈት" } }
+    - { text: { am: "የርክክብ ሰነድ መፈራረም" } }
+  explanation: { am: "በአወራረድ ቅደም ተከተል ኢንጂኑ የሚጠፋው በአራተኛ ደረጃ ነው፤ ከመሬት ጋር ማገናኘት፣ ቫልቭ መክፈትና ሰነድ መፈራረም ከዚያ በኋላ ይመጣሉ። (📖 7.2.5)" }

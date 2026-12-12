@@ -1,0 +1,64 @@
+# Questions whose primary book section is 3.3 (vehicle trailers: overview).
+# Written in our own words against the checklist facts/3.3.md. Upserted by code.
+
+- code: q-3.3-001
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3-F01"
+  text: { am: "ተሽከርካሪዎች እንደ ዓይነታቸውና መጠናቸው ተጨማሪ አገልግሎት ለመስጠት ምን ሊቀጥሉ ይችላሉ?" }
+  options:
+    - { text: { am: "ተሳቢ" }, correct: true }
+    - { text: { am: "ተጨማሪ ሞተር" } }
+    - { text: { am: "ሁለተኛ መሪ" } }
+    - { text: { am: "ተጨማሪ ካምቢዮ" } }
+  explanation: { am: "ተሽከርካሪዎች ከቀላል እስከ ከባድ ይለያያሉ፤ እንደ ዓይነታቸውና መጠናቸውም ተሳቢ ቀጥለው ተጨማሪ አገልግሎት ሊሰጡ ይችላሉ። (📖 3.3)" }
+
+- code: q-3.3-002
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3-F02"
+  text: { am: "ተሳቢዎች በስንት ዓይነት ይገኛሉ?" }
+  options:
+    - { text: { am: "በአራት" }, correct: true }
+    - { text: { am: "በሁለት" } }
+    - { text: { am: "በሶስት" } }
+    - { text: { am: "በስድስት" } }
+  explanation: { am: "ተሳቢዎች ቀላል ተሳቢ፣ ግማሽ ተሳቢ፣ ሙሉ ተሳቢ እና ሎው ቤድ ተሳቢ በሚባሉ አራት ዓይነቶች ይገኛሉ። (📖 3.3)" }
+
+- code: q-3.3-003
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3-F02"
+  text: { am: "ከሚከተሉት ውስጥ የተሳቢ ዓይነቶችን በትክክል የዘረዘረው የቱ ነው?" }
+  options:
+    - { text: { am: "ቀላል ተሳቢ፣ ግማሽ ተሳቢ፣ ሙሉ ተሳቢ እና ሎው ቤድ ተሳቢ" }, correct: true }
+    - { text: { am: "ቀላል ተሳቢ፣ መካከለኛ ተሳቢ፣ ከባድ ተሳቢ እና ሎው ቤድ ተሳቢ" } }
+    - { text: { am: "ግማሽ ተሳቢ፣ ሙሉ ተሳቢ፣ የአየር ተሳቢ እና የዘይት ተሳቢ" } }
+    - { text: { am: "ቀላል ተሳቢ፣ ሙሉ ተሳቢ፣ የፊት ተሳቢ እና የኋላ ተሳቢ" } }
+  explanation: { am: "ተሳቢዎች ቀላል ተሳቢ፣ ግማሽ ተሳቢ፣ ሙሉ ተሳቢ እና ሎው ቤድ ተሳቢ ተብለው ይከፈላሉ። (📖 3.3)" }
+
+- code: q-3.3-004
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.3-F02"
+  text: { am: "ሎው ቤድ ተሳቢ ከተሳቢ ዓይነቶች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተሳቢዎች ቀላል፣ ግማሽ፣ ሙሉ እና ሎው ቤድ ተሳቢ በሚባሉ ዓይነቶች ይገኛሉ። (📖 3.3)" }

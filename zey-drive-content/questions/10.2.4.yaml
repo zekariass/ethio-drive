@@ -1,0 +1,1235 @@
+# Questions whose primary book section is 10.2.4 (using the vehicle's controls).
+# Written in our own words against facts/10.2.4.md. Upserted by code.
+# [CONFIRM], no questions: F06 (the "3rd directly to 5th" example).
+
+- code: q-10.2.4-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F01"
+  text: { am: "የተሽከርካሪ መቆጣጠሪያ መሳሪያዎች ዋና ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "እንደ መንገዱ፣ መልክዓ ምድሩና ጭነቱ በተለያየ ፍጥነት ተቆጣጥሮ ያለ ችግር ወደሚፈለገው ቦታ ማድረስ" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ያለ አሽከርካሪው ቁጥጥር በራሱ መንገዱንና አቅጣጫውን እየለየ ወደሚፈለገው ቦታ እንዲደርስ ማድረግ" } }
+    - { text: { am: "የተሽከርካሪውን ፍጥነት መንገዱ፣ መልክዓ ምድሩና ጭነቱ ምንም ቢሆን ሁልጊዜ አንድ ዓይነት እንዲሆን ማድረግ" } }
+    - { text: { am: "የተሽከርካሪውን የውስጥ ክፍል ለተሳፋሪዎች ምቹና ሞቃት ማድረግ ብቻ" } }
+  explanation: { am: "መቆጣጠሪያ መሳሪያዎች ተሽከርካሪውን እንደ መንገዱ ዓይነት፣ መልክዓ ምድሩና ጭነቱ በተለያየ ፍጥነት እየተቆጣጠሩ ያለ ችግር ወደሚፈለገው ቦታ ለማድረስ ያግዛሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F02"
+  text: { am: "ማርሽ ሲጠቀሙ ግምት ውስጥ መግባት ያለባቸው የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የመንገዱ ሁኔታ፣ የአየሩ ሁኔታና የትራፊኩ ፍላጎት" }, correct: true }
+    - { text: { am: "የተሽከርካሪው ቀለም፣ የገበያ ዋጋውና የተሰራበት ዓመት" } }
+    - { text: { am: "የተሳፋሪዎች ብዛት፣ ጾታቸውና የሚጓዙበት ርቀት ብቻ" } }
+    - { text: { am: "የቀኑ ሰዓትና የሳምንቱ ቀን ብቻ" } }
+  explanation: { am: "የማርሽ አጠቃቀም የመንገዱን ሁኔታ፣ የአየሩን ሁኔታና የትራፊኩን ፍላጎት ያገናዘበ መሆን አለበት። (📖 10.2.4)" }
+
+- code: q-10.2.4-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F03"
+  text: { am: "ዳገትና ቁልቁለት በበዛበት መንገድ ላይ ሁልጊዜ የትኛውን ማርሽ መጠቀም ይመከራል?" }
+  options:
+    - { text: { am: "ከባድ ማርሽ" }, correct: true }
+    - { text: { am: "ማርሹን ዜሮ (ኒውትራል)" } }
+    - { text: { am: "ከፍተኛውን (የመጨረሻውን) ማርሽ" } }
+    - { text: { am: "የኋላ ማርሽ" } }
+  explanation: { am: "ዳገትና ቁልቁለት በበዛበት መንገድ ላይ ሁልጊዜ ከባድ ማርሽ መጠቀም ይመከራል። (📖 10.2.4)" }
+
+- code: q-10.2.4-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F04"
+  text: { am: "በቁልቁለትም ሆነ በሜዳማ መንገድ ላይ ማርሹን ዜሮ አድርጎ ማሽከርከር ምን ጉዳት ያስከትላል?" }
+  options:
+    - { text: { am: "የካምቢዮ (የማርሽ ሳጥን) ጥርሶችን ይጎዳል" }, correct: true }
+    - { text: { am: "የባትሪውን ውሃ በፍጥነት ያደርቃል፤ ባትሪውንም ያደክማል" } }
+    - { text: { am: "የአየር ማጣሪያውን በአቧራና በጭስ ይዘጋል" } }
+    - { text: { am: "የራዲያተሩን ክዳን ያላላል፤ ይፈታል" } }
+  explanation: { am: "ማርሹን ዜሮ አድርጎ ማሽከርከር የካምቢዮ ጥርሶችን ስለሚጎዳ ጥንቃቄ ያስፈልጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-005
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.4-F04"
+  text: { am: "ቁልቁለት ላይ ማርሹን ዜሮ አድርጎ መውረድ ካምቢዮውን አይጎዳም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በቁልቁለትም ሆነ በሜዳ ማርሹን ዜሮ አድርጎ ማሽከርከር የካምቢዮ ጥርሶችን ይጎዳል። (📖 10.2.4)" }
+
+- code: q-10.2.4-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F05"
+  text: { am: "ማርሽ ሲጨመርም ሆነ ሲቀነስ መጠበቅ ያለበት ምንድን ነው?" }
+  options:
+    - { text: { am: "የማርሾቹን ቅደም ተከተል" }, correct: true }
+    - { text: { am: "ሁልጊዜ ሁለት ማርሽ እየዘለሉ መቀየር" } }
+    - { text: { am: "ፍሪሲዮን ሳይረግጡ መቀየር" } }
+    - { text: { am: "በመጀመሪያ ማርሹን ዜሮ አድርጎ መንሸራተት" } }
+  explanation: { am: "ማርሽ ሲጨመርም ሆነ ሲቀነስ ቅደም ተከተሉ መጠበቅ አለበት። (📖 10.2.4)" }
+
+- code: q-10.2.4-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F07 fact:10.2.4-F05"
+  text: { am: "በ3ኛ ማርሽ እየሄደ ያለ አሽከርካሪ ፍጥነቱን መቀነስ ቢፈልግ ከሚከተሉት ውስጥ የተከለከለው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከ3ኛ በቀጥታ ወደ 1ኛ ማርሽ መቀነስ" }, correct: true }
+    - { text: { am: "ከ3ኛ ወደ 2ኛ ማርሽ መቀነስ" } }
+    - { text: { am: "ፍሪሲዮኑን ሙሉ ለሙሉ ረግጦ ማርሽ መቀየር" } }
+    - { text: { am: "ቅደም ተከተሉን ጠብቆ ማርሽ መቀነስ" } }
+  explanation: { am: "ማርሽ ሲቀነስ ቅደም ተከተሉ መጠበቅ አለበት፤ በቀጥታ ወደ 1ኛ ማርሽ መቀነስ የተከለከለ ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F08"
+  text: { am: "ማርሽን በትክክል አለመጠቀም ምን ውጤት ያስከትላል?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን ክፍሎች ይጎዳል፤ ለአየር ብክለትም አንዱ ምክንያት ይሆናል" }, correct: true }
+    - { text: { am: "የነዳጅ ፍጆታን ይቀንሳል፤ ሞተሩን ያቀዘቅዛል፤ የአየር ብክለትንም ይከላከላል" } }
+    - { text: { am: "የፍሬኑን የመያዝ ችሎታ በእጅጉ ይጨምራል፤ ጎማዎቹንም ቶሎ ከማለቅ ይጠብቃል" } }
+    - { text: { am: "ምንም ጉዳት የለውም፤ ፍጥነትን ብቻ ይቀይራል" } }
+  explanation: { am: "ማርሽን በትክክል አለመጠቀም የተሽከርካሪውን ክፍሎች ከመጉዳቱም በላይ ለአየር ብክለት አንዱ ምክንያት ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-009
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.4-F08"
+  text: { am: "ማርሽን በትክክል አለመጠቀም ለአየር ብክለት አንዱ ምክንያት ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የተሳሳተ የማርሽ አጠቃቀም ክፍሎችን ይጎዳል፤ አየርንም ይበክላል። (📖 10.2.4)" }
+
+- code: q-10.2.4-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F09"
+  text: { am: "መሪ ምን ዓይነት የመቆጣጠሪያ ክፍል ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን ወደሚፈለገው አቅጣጫ ለመምራት የሚያስችል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ፍጥነት ለመቀነስና ለማቆም ብቻ የሚያገለግል" } }
+    - { text: { am: "ከሞተሩ ወደ ጎማዎቹ ኃይልና እንቅስቃሴ በቀጥታ የሚያስተላልፍ" } }
+    - { text: { am: "የቆመ ተሽከርካሪ እንዳይንቀሳቀስ የሚያደርግ" } }
+  explanation: { am: "መሪ ተሽከርካሪውን ወደሚፈለገው አቅጣጫ ለመምራት የሚያስችል የመቆጣጠሪያ ክፍል ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F09"
+  text: { am: "የመሪ አጠቃቀም ልምምዶችን መውሰድ ለአሽከርካሪው ምን ጠቀሜታ አለው?" }
+  options:
+    - { text: { am: "በማንኛውም መልክዓ ምድር ተሽከርካሪውን እንዲቆጣጠር ያስችለዋል" }, correct: true }
+    - { text: { am: "ማርሽ መቀየርና ፍሪሲዮን መጠቀም ፈጽሞ እንዳያስፈልገው ያደርገዋል" } }
+    - { text: { am: "የጎንና የመሀል መስታወቶችን በጉዞ ላይ መመልከት እንዳያስፈልገው ያደርገዋል" } }
+    - { text: { am: "በማንኛውም ቦታና ፍጥነት ፍሬን መጠቀም እንዳያስፈልገው ያደርገዋል" } }
+  explanation: { am: "ልምምዶቹ አሽከርካሪው የመሪውን ምላሽ እንዲረዳና በማንኛውም መልክዓ ምድር ተሽከርካሪውን በቁጥጥሩ ስር እንዲያደርግ ያግዛሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F10 fact:10.2.4-F11"
+  text: { am: "በቀጥታ መንገድ ላይ ወደ ፊት ሲያሽከረክሩ መሪው እንዴት ይያዛል?" }
+  options:
+    - { text: { am: "በሁለት እጅ መሀል ለመሀል፣ ክርን ወደ ሰውነት ተጠግቶ" }, correct: true }
+    - { text: { am: "በአንድ እጅ ከላይኛው ጫፍ፣ ሌላው ክርን በወንበሩ መደገፊያ ላይ" } }
+    - { text: { am: "በአንድ እጅ ከውስጥ በኩል፣ ክርን ከሰውነት ርቆ" } }
+    - { text: { am: "በሁለት እጅ ከታችኛው ጫፍ፣ ክርኖች ከሰውነት ርቀው" } }
+  explanation: { am: "ወደ ፊት ሲሄዱ መሪው በሁለት እጅ መሀል ለመሀል ይያዛል፤ ክርንም ወደ ሰውነት ተጠግቶ ያርፋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-013
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F11"
+  text: { am: "በቀጥታ መንገድ ላይ ወደ ፊት ሲያሽከረክሩ ክርን የት ማረፍ አለበት?" }
+  options:
+    - { text: { am: "ወደ ሰውነት ተጠግቶ" }, correct: true }
+    - { text: { am: "በበሩ መስኮት ላይ" } }
+    - { text: { am: "በወንበሩ የኋላ መደገፊያ ላይ" } }
+    - { text: { am: "በመሪው መሀል ላይ" } }
+  explanation: { am: "ወደ ፊት ሲያሽከረክሩ ክርን ወደ ሰውነት ተጠግቶ ያርፋል፤ ክርንን በወንበሩ መደገፊያ ላይ ማሳረፍ ወደ ኋላ ዞሮ ሲያሽከረክሩ ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-014
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F12"
+  text: { am: "በቀጥታ መንገድ ላይ ወደ ፊት ሲያሽከረክሩ ከተያዘው መስመር ሳይወጡ ለመሄድ የትኛውን መመልከት ያስፈልጋል?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን የፊት አካል የመጨረሻ ጠርዞች" }, correct: true }
+    - { text: { am: "የዳሽ ቦርዱን ጌጆችና የማስጠንቀቂያ መብራቶች ብቻ" } }
+    - { text: { am: "የመሀል የኋላ መመልከቻ መስታወቱን ብቻ" } }
+    - { text: { am: "የመሪውን መሀልና በላዩ ያለውን የጥሩምባ ቁልፍ" } }
+  explanation: { am: "የተሽከርካሪውን የፊት አካል የመጨረሻ ጠርዞች እያዩ ከተያዘው መስመር ሳይወጡ ቀጥ ብሎ መምራት ያስፈልጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-015
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F13"
+  text: { am: "በቀጥታ መንገድ ላይ ወደ ኋላ ማሽከርከር የሚቻልባቸው ሁለቱ መንገዶች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ወደ ኋላ ዞሮ አካሉን በመገመት ወይም መስታወቶችን ብቻ በመጠቀም" }, correct: true }
+    - { text: { am: "የፊት መስታወቱን ብቻ በመመልከት ወይም የዳሽ ቦርዱን የፍጥነት አመልካች በመመልከት" } }
+    - { text: { am: "ጥሩምባ ያለማቋረጥ እያሰሙ ወይም የአደጋ ጊዜ ማስጠንቀቂያ መብራት እያበሩ ብቻ" } }
+    - { text: { am: "ሞተሩን አጥፍቶ ተሽከርካሪውን በመግፋት ወይም ማርሹን ዜሮ አድርጎ በመንሸራተት" } }
+  explanation: { am: "ወደ ኋላ ማሽከርከር የሚቻለው ወደ ኋላ ዞሮ የተሽከርካሪውን አካል በመገመት ወይም የጎንና የመሀል መስታወቶችን ብቻ በመጠቀም ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-016
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F14"
+  text: { am: "ወደ ኋላ ዞሮ የተሽከርካሪውን አካል በመገመት ሲያሽከረክሩ ከወገብ በላይ ያለው ሰውነት ስንት ዲግሪ ይዞራል?" }
+  options:
+    - { text: { am: "45 ዲግሪ" }, correct: true }
+    - { text: { am: "90 ዲግሪ" } }
+    - { text: { am: "180 ዲግሪ" } }
+    - { text: { am: "15 ዲግሪ" } }
+  explanation: { am: "ራስን ሳያስጨንቁ ከወገብ በላይ ያለውን ሰውነት 45 ዲግሪ ማዞር ያስፈልጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-017
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.4-F14"
+  text: { am: "ወደ ኋላ ዞሮ ሲያሽከረክሩ ከወገብ በላይ ያለውን ሰውነት 90 ዲግሪ ሙሉ ለሙሉ ማዞር ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከወገብ በላይ ያለው ሰውነት ራስን ሳያስጨንቁ 45 ዲግሪ ይዞራል። (📖 10.2.4)" }
+
+- code: q-10.2.4-018
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F15 fact:10.2.4-F16"
+  text: { am: "ወደ ኋላ ዞሮ አካሉን በመገመት ሲያሽከረክሩ እጆች እንዴት ይቀመጣሉ?" }
+  options:
+    - { text: { am: "አንዱ እጅ የመሪውን የላይኛው ጫፍ መሀል ይይዛል፤ የሌላው ክርን በወንበሩ መደገፊያ ላይ ያርፋል" }, correct: true }
+    - { text: { am: "ሁለቱም እጆች መሪውን መሀል ለመሀል ይይዛሉ፤ ሁለቱም ክርኖች ወደ ሰውነት ተጠግተው ያርፋሉ" } }
+    - { text: { am: "አንዱ እጅ መሪውን ከውስጥ በኩል አጥብቆ ይይዛል፤ ሌላው እጅ የእጅ ፍሬኑን ይይዛል" } }
+    - { text: { am: "ሁለቱም እጆች የመሪውን የታችኛውን ጫፍ ይይዛሉ፤ ሁለቱም ክርኖች በበሩ መደገፊያ ላይ ያርፋሉ" } }
+  explanation: { am: "የመሪው የላይኛው ጫፍ መሀል በግራ ወይም በቀኝ እጅ ይያዛል፤ የሌላው እጅ ክርን በወንበሩ መደገፊያ ላይ ያርፋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-019
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F15"
+  text: { am: "ወደ ኋላ ዞሮ አካሉን በመገመት ሲያሽከረክሩ መሪው የሚያዘው በየትኛው ቦታ ነው?" }
+  options:
+    - { text: { am: "በላይኛው ጫፍ መሀል በአንድ እጅ" }, correct: true }
+    - { text: { am: "በታችኛው ጫፍ ላይ በሁለቱም እጆች" } }
+    - { text: { am: "ከውስጥ በኩል በአንድ እጅ" } }
+    - { text: { am: "በመሀሉ ባለው የጥሩምባ ቁልፍ ላይ" } }
+  explanation: { am: "ወደ ኋላ ዞረው ሲያሽከረክሩ የመሪውን የላይኛው ጫፍ መሀል በግራ ወይም በቀኝ እጅ ይይዛሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-020
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F17"
+  text: { am: "ወደ ኋላ ዞሮ ሲያሽከረክሩ ተሽከርካሪውን ከተሰጠው መስመር ክልል እንዳይወጣ ለመቆጣጠር የትኛውን እያዩ ይመራሉ?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን የኋላ አካል መጨረሻ ጠርዝ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የፊት አካል ጠርዞች" } }
+    - { text: { am: "የዳሽ ቦርዱን ጌጆችና የማስጠንቀቂያ መብራቶች" } }
+    - { text: { am: "የመሪውን መሀልና የጥሩምባ ቁልፉን" } }
+  explanation: { am: "ወደ ኋላ ሲሄዱ የተሽከርካሪውን የኋላ አካል መጨረሻ ጠርዝ እያዩ ከተሰጠው መስመር እንዳይወጣ ይቆጣጠራሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-021
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F18"
+  text: { am: "የጎንና የመሀል መስታወቶችን በመጠቀም ወደ ኋላ ከማሽከርከር በፊት የጎን መስታወቶቹ ምን እንዲያሳዩ ይስተካከላሉ?" }
+  options:
+    - { text: { am: "ጎማዎቹን፣ የአካሉን መጨረሻና አካባቢውን" }, correct: true }
+    - { text: { am: "የአሽከርካሪውን ፊትና የዳሽ ቦርዱን ጌጆች ብቻ" } }
+    - { text: { am: "ሰማዩንና ከፊት ያለውን የመንገዱን ሩቅ ክፍል ብቻ" } }
+    - { text: { am: "የተሽከርካሪውን ጣሪያ ብቻ" } }
+  explanation: { am: "የጎን መስታወቶቹ የተሽከርካሪውን ጎማዎች፣ የአካሉን መጨረሻና አካባቢውን በደንብ እንዲያሳዩ ይስተካከላሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-022
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F19"
+  text: { am: "መስታወቶችን በመጠቀም ወደ ኋላ ሲያሽከረክሩ መሪውንና መስታወቶቹን እንዴት ይጠቀማሉ?" }
+  options:
+    - { text: { am: "መሪውን በሁለት እጅ ይዘው የጎን መስታወቶቹን እየተመለከቱ" }, correct: true }
+    - { text: { am: "መሪውን በአንድ እጅ ይዘው መስታወት ሳይጠቀሙ ወደ ኋላ ዞረው ብቻ" } }
+    - { text: { am: "መሪውን ሳይዙ የመሀል መስታወቱን ብቻ ደጋግመው እየተመለከቱ" } }
+    - { text: { am: "መሪውን በሁለት እጅ ይዘው የፊት መስታወቱን ብቻ ቀጥ ብለው እየተመለከቱ" } }
+  explanation: { am: "መሪው በሁለት እጅ መሀል ለመሀል ይያዛል፤ የጎን መስታወቶቹ በየተራ እየታዩ ተሽከርካሪው ከተወሰነው መስመር ሳይወጣ ይመራል። (📖 10.2.4)" }
+
+- code: q-10.2.4-023
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.4-F20"
+  text: { am: "መስታወቶችን በመጠቀም ወደ ኋላ ሲያሽከረክሩ የመሪ አጠቃቀሙ ወደ ፊት ሲያሽከረክሩ ከሚጠቀሙት ጋር አንድ ዓይነት ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በመስታወት ወደ ኋላ ሲያሽከረክሩ የመሪ አጠቃቀሙ ወደ ፊት ከሚያሽከረክሩት ጋር አንድ ዓይነት መሆኑን መገንዘብ ያስፈልጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-024
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F21"
+  text: { am: "ተሳቢን በቀጥታ መንገድ ላይ ወደ ኋላ ከመግፋት በፊት የጎን መስታወቶቹ ምን በግልጽ እንዲያሳዩ ይስተካከላሉ?" }
+  options:
+    - { text: { am: "የተሳቢውን ጎማዎች፣ የአካሉን መጨረሻና አካባቢውን" }, correct: true }
+    - { text: { am: "የሳቢውን የፊት መብራቶች፣ የፊት ጎማዎቹንና ዳሽ ቦርዱን ብቻ" } }
+    - { text: { am: "የተሳቢውን ጭነት የላይኛውን ክፍል፣ ገመዱንና ሽፋኑን ብቻ" } }
+    - { text: { am: "ከፊት ለፊት የሚመጣውን ትራፊክና የመንገዱን ምልክቶች ብቻ" } }
+  explanation: { am: "ተሳቢ ወደ ኋላ ሲገፋ የጎን መስታወቶቹ የተሳቢውን ጎማዎች፣ የአካሉን መጨረሻና አካባቢውን በግልጽ ማሳየት አለባቸው። (📖 10.2.4)" }
+
+- code: q-10.2.4-025
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F22"
+  text: { am: "ተሳቢን በቀጥታ መንገድ ላይ ወደ ኋላ ሲገፉ የሚፈለገው ውጤት ምንድን ነው?" }
+  options:
+    - { text: { am: "ተሳቢው ከሳቢው ተሽከርካሪ ጋር ቀጥ ብሎ እንዲሰለፍ" }, correct: true }
+    - { text: { am: "ተሳቢው ከሳቢው ጋር ጎን ለጎን ተጣምሞ እንዲቆም" } }
+    - { text: { am: "ተሳቢው ከመንገዱ ጠርዝ ወጥቶ ወደ ዳር እንዲቆም" } }
+    - { text: { am: "ሳቢው ተሽከርካሪ ከተሳቢው ቀድሞ ወደ ኋላ እንዲዞር" } }
+  explanation: { am: "የጎን መስታወቶቹን በየተራ እያዩ ተሳቢው ከሳቢው ተሽከርካሪ ጋር ቀጥ ብሎ እንዲሰለፍ ይደረጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-026
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F23"
+  text: { am: "ተሳቢን ወደ ኋላ ሲገፉ የሚወስዱት የመሪ እርምጃ ወደ ፊት ሲያሽከረክሩ ከሚወስዱት ጋር ሲነጻጸር እንዴት ነው?" }
+  options:
+    - { text: { am: "አንድ ዓይነት ነው" }, correct: true }
+    - { text: { am: "ሁልጊዜ ተቃራኒ ነው" } }
+    - { text: { am: "መሪ መጠቀም አያስፈልግም" } }
+    - { text: { am: "በአንድ እጅ ብቻ ይወሰዳል" } }
+  explanation: { am: "ተሳቢ ወደ ኋላ ሲገፋ የመሪ እርምጃው ወደ ፊት ሲያሽከረክሩ ከሚወስዱት ጋር አንድ ዓይነት መሆኑ መረጋገጥ አለበት። (📖 10.2.4)" }
+
+- code: q-10.2.4-027
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F24 fact:10.2.4-F25"
+  text: { am: "ተሳቢ ወደ ኋላ እየገፉ ሳለ አላግባብ በተወሰደ የመሪ እርምጃ ተሳቢው ከሳቢው ተሽከርካሪ ጋር ተጣምሞ ተገናኘ። ትክክለኛው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "በስፖኪዮ እያዩ ወደ ፊት በመመለስ ማስተካከል" }, correct: true }
+    - { text: { am: "ነዳጅ ጨምሮ ተሳቢው እስኪስተካከል ወደ ኋላ መግፋቱን መቀጠል" } }
+    - { text: { am: "መሪውን በፍጥነት ወደ አንድ ጎን ጨርሶ አዙሮ ወደ ኋላ መግፋቱን መቀጠል" } }
+    - { text: { am: "ተሳቢውን ሳይፈቱ ሞተሩን አጥፍቶ እዚያው ትቶ ለእርዳታ መጠበቅ" } }
+  explanation: { am: "ተሳቢው ተጣምሞ ሲገናኝ ወደ ኋላ መግፋቱን መቀጠል መሪውን ያወሳስባል፤ አደጋም ያስከትላል፤ ስለዚህ በስፖኪዮ እያዩ ወደ ፊት በመመለስ ይስተካከላል። (📖 10.2.4)" }
+
+- code: q-10.2.4-028
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F24"
+  text: { am: "የሚገፋው ተሳቢ ከሳቢው ጋር ተጣምሞ ከተገናኘ በኋላ ወደ ኋላ መግፋቱን መቀጠል ምን ያስከትላል?" }
+  options:
+    - { text: { am: "መሪውን ይበልጥ ያወሳስባል፤ አደጋም ሊያስከትል ይችላል" }, correct: true }
+    - { text: { am: "ተሳቢው በራሱ ጊዜ ከሳቢው ጋር ቀጥ ብሎ ይሰለፋል፤ መሪውም ይቀላል" } }
+    - { text: { am: "የፍሬኑን የመያዝ ችሎታ በከፍተኛ ሁኔታ ይጨምራል" } }
+    - { text: { am: "ምንም ለውጥ አያመጣም፤ ያለ ስጋት መግፋቱን መቀጠል ይቻላል" } }
+  explanation: { am: "ተጣምሞ የተገናኘን ተሳቢ መግፋቱን መቀጠል መሪውን ያወሳስባል፤ አደጋም ሊያስከትል ይችላል። (📖 10.2.4)" }
+
+- code: q-10.2.4-029
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F24"
+  text: { am: "ተሳቢን ወደ ኋላ ሲገፉ ተሳቢው ከሳቢው ጋር ተጣምሞ እንዲገናኝ የሚያደርጉት ምክንያቶች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "አላግባብ የመሪ እርምጃና ነዳጅ መጨመር" }, correct: true }
+    - { text: { am: "የጎን መስታወቶችን በየተራ መመልከት" } }
+    - { text: { am: "መሪውን በሁለት እጅ መሀል ለመሀል መያዝ" } }
+    - { text: { am: "ለማሽከርከር በሚመች መልኩ በትክክል መቀመጥ" } }
+  explanation: { am: "ተሳቢው ተጣምሞ የሚገናኘው አላግባብ የመሪ እርምጃ በመውሰድ ወይም ነዳጅ በመጨመር ምክንያት ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-030
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F26"
+  text: { am: "በጠመዝማዛ መንገድ ላይ በመታጠፊያ ቦታዎች መሪው እንዴት ይዞራል?" }
+  options:
+    - { text: { am: "በሁለት እጅ ይዞ \"እጅ በእጅ ላይ\" እያቀባበሉ" }, correct: true }
+    - { text: { am: "በአንድ እጅ መሪውን ከውስጥ በኩል ይዞ" } }
+    - { text: { am: "መሪውን ለቆ በራሱ ጊዜ እንዲዞር በማድረግ" } }
+    - { text: { am: "በአንድ እጅ መዳፍ ብቻ እያሽከረከሩ" } }
+  explanation: { am: "በመታጠፊያ ቦታዎች መሪው በሁለት እጅ ተይዞ \"እጅ በእጅ ላይ\" እየተቀባበሉ ይዞራል። (📖 10.2.4)" }
+
+- code: q-10.2.4-031
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F27"
+  text: { am: "\"እጅ በእጅ ላይ\" የሚባለው የመሪ አጠቃቀም ምን ማለት ነው?" }
+  options:
+    - { text: { am: "መሪውን በአንድ እጅ ሳይለቁ በሌላው እጅ እየተቀባበሉ ማዞር" }, correct: true }
+    - { text: { am: "ሁለቱን እጆች መሪው መሀል ላይ ደራርቦ አጥብቆ መያዝ" } }
+    - { text: { am: "መሪውን በአንድ እጅ ከውስጥ በኩል ይዞ ማዞር" } }
+    - { text: { am: "መሪውን ለቆ በራሱ ወደ ቀጥታ እንዲመለስ መተው" } }
+  explanation: { am: "\"እጅ በእጅ ላይ\" ማለት መሪውን በአንድ እጅ ሳይለቁ በሌላው እጅ እየተቀባበሉ ማዞር ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-032
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F28"
+  text: { am: "በጠመዝማዛ መንገድ ላይ አሽከርካሪው በበቂ ሁኔታ ማየትና መገንዘብ ያለበት ርቀት የትኛው ነው?" }
+  options:
+    - { text: { am: "በመንገዱ ጠርዝና በተሽከርካሪው አካል ጠርዝ መካከል ያለው" }, correct: true }
+    - { text: { am: "በሞተሩና በራዲያተሩ መካከል ያለው" } }
+    - { text: { am: "በመሪውና በአሽከርካሪው ደረት ወይም ሆድ መካከል ያለው ብቻ" } }
+    - { text: { am: "በተሽከርካሪው ጣሪያና በላዩ ባለው ድልድይ መካከል ያለው ብቻ" } }
+  explanation: { am: "በጠመዝማዛ መንገድ በመንገዱ ጠርዝና በተሽከርካሪው አካል ጠርዝ መካከል ያለውን ርቀት በበቂ ሁኔታ ማየትና መገንዘብ ያስፈልጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-033
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F29"
+  text: { am: "በመታጠፊያ ቦታ ላይ የተሽከርካሪውን አካል ሙሉ ለሙሉ ማዞር የሚገባው መቼ ነው?" }
+  options:
+    - { text: { am: "የአካሉ ግማሽና ከግማሽ በላይ የመታጠፊያውን ቦታ ካለፈ በኋላ" }, correct: true }
+    - { text: { am: "የተሽከርካሪው የፊት ጫፍ መታጠፊያው ላይ እንደደረሰ ወዲያውኑ" } }
+    - { text: { am: "መታጠፊያው ላይ ከመድረሱ በፊት" } }
+    - { text: { am: "ሙሉ ተሽከርካሪው መታጠፊያውን ካለፈ በኋላ ብቻ" } }
+  explanation: { am: "አካሉን ሙሉ ለሙሉ ማዞር የሚገባው የአካሉ ግማሽና ከግማሽ በላይ የመታጠፊያውን ቦታ ካለፈ በኋላ መሆኑ በጎን መስታወት ይታያል። (📖 10.2.4)" }
+
+- code: q-10.2.4-034
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F30"
+  text: { am: "መሪውን ከውስጥ በኩል በእጅ መያዝ በፍጹም የማይመከረው ለምንድን ነው?" }
+  options:
+    - { text: { am: "መንገዱ ከታጠፈ በኋላ መሪው ወደ ቀጥታ ሲመለስ እጅን ሊሰብር ስለሚችል" }, correct: true }
+    - { text: { am: "የመሪው ቀለምና ልባስ በእጅ ላብ ቶሎ ስለሚለቅና ስለሚቆሽሽ" } }
+    - { text: { am: "በመሪው መሀል ያለው ኤር ባግ በራሱ ተከፍቶ ፊትን እንዲመታ ስለሚያደርግ" } }
+    - { text: { am: "የነዳጅ ፍጆታን ስለሚጨምርና ሞተሩን ስለሚያሞቅ" } }
+  explanation: { am: "መንገዱ ከታጠፈ በኋላ መሪው ወደ ቀጥታ አቅጣጫ ሲመለስ ከውስጥ የያዘውን እጅ ሊሰብር ስለሚችል በፍጹም አይመከርም። (📖 10.2.4)" }
+
+- code: q-10.2.4-035
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.4-F30"
+  text: { am: "በመታጠፊያ ላይ መሪውን ከውስጥ በኩል በእጅ ይዞ ማዞር ተገቢ የመሪ አያያዝ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። መሪው ወደ ቀጥታ ሲመለስ እጅን ሊሰብር ስለሚችል መሪውን ከውስጥ በኩል መያዝ በፍጹም አይመከርም። (📖 10.2.4)" }
+
+- code: q-10.2.4-036
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F31"
+  text: { am: "በጠመዝማዛ (ኩርባ) ቦታ ከመጠን በላይ ነዳጅ መስጠት ምን ችግር ያስከትላል?" }
+  options:
+    - { text: { am: "መሪውን በትክክል ለመቆጣጠር ያዳግታል" }, correct: true }
+    - { text: { am: "የፍሬኑን ሙቀት ይቀንሳል" } }
+    - { text: { am: "ተሽከርካሪውን ይበልጥ የተረጋጋ ያደርገዋል" } }
+    - { text: { am: "የፍሪሲዮን ሸራውን ያቀዘቅዛል" } }
+  explanation: { am: "በኩርባ ቦታ ከመጠን በላይ ነዳጅ መስጠት መሪውን በትክክል ለመቆጣጠር ስለሚያዳግት ጥንቃቄ ያስፈልጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-037
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F32"
+  text: { am: "ተሳቢ የሚጎትት ተሽከርካሪ ወደ ቀኝ የሚታጠፍበት መታጠፊያ እየቀረበ ነው። መታጠፊያው ላይ ከመድረሱ በተወሰነ ርቀት በፊት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ከሚታጠፍበት በተቃራኒው ጎን (ወደ ግራ) ሰፋ ማለት" }, correct: true }
+    - { text: { am: "ወደሚታጠፍበት ጎን (ወደ ቀኝ) ጠርዙን መያዝ" } }
+    - { text: { am: "ማርሹን ዜሮ አድርጎ መንሸራተት" } }
+    - { text: { am: "የእጅ ፍሬን በመያዝ ፍጥነት መቀነስ" } }
+  explanation: { am: "ከነተሳቢው በመታጠፊያ ሲያሽከረክሩ ከመድረሳቸው በፊት ከሚታጠፉበት በተቃራኒው ጎን ሰፋ ይላሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-038
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F32"
+  text: { am: "ተሽከርካሪን ከነተሳቢው በመታጠፊያ ሲያሽከረክሩ ሰፋ የሚሉት በየትኛው በኩል ነው?" }
+  options:
+    - { text: { am: "ከሚታጠፉበት በተቃራኒው ጎን" }, correct: true }
+    - { text: { am: "ወደሚታጠፉበት ጎን" } }
+    - { text: { am: "በመንገዱ መሀል መስመር ላይ ብቻ" } }
+    - { text: { am: "መታጠፊያውን ካለፉ በኋላ ብቻ" } }
+  explanation: { am: "ተሳቢ የሚጎትቱ አሽከርካሪዎች መታጠፊያው ላይ ከመድረሳቸው በፊት ከሚታጠፉበት በተቃራኒው ጎን ሰፋ ይላሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-039
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F33"
+  text: { am: "ተሳቢ እየጎተቱ በመታጠፊያ ሲያሽከረክሩ በጎን መስታወት የሚቆጣጠሩት የትኛውን ነው?" }
+  options:
+    - { text: { am: "ተሳቢውና ሳቢው ከመንገዱ ጠርዝና እርስ በርስ ያላቸውን ርቀት" }, correct: true }
+    - { text: { am: "የዳሽ ቦርዱን የሞተር ሙቀት መለኪያና የነዳጅ መጠን አመልካች ጌጅ" } }
+    - { text: { am: "ከኋላ የሚከተለውን ተሽከርካሪ የሰሌዳ ቁጥርና የአሽከርካሪውን ፊት" } }
+    - { text: { am: "በተሳቢው ላይ የተጫነውን ጭነት ክብደት፣ ዓይነትና የታሰረበትን ገመድ ጥብቀት" } }
+  explanation: { am: "በጎን መስታወት ተሳቢውና ሳቢው ተሽከርካሪ ከመንገዱ ጠርዝ ምን ያህል እንደራቁና በሁለቱ መካከል ያለው ርቀት ይቆጣጠራል። (📖 10.2.4)" }
+
+- code: q-10.2.4-040
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F34"
+  text: { am: "ተሳቢ እየጎተቱ በመታጠፊያ ሲያሽከረክሩ መሪው እንዴት ይዞራል?" }
+  options:
+    - { text: { am: "በሁለት እጅ \"እጅ በእጅ ላይ\" እያቀባበሉ" }, correct: true }
+    - { text: { am: "በአንድ እጅ ብቻ መሪውን ከውስጥ በኩል አጥብቆ ይዞ" } }
+    - { text: { am: "መሪውን በአንድ ጊዜ እስከ መጨረሻ አዙሮ ለቆ" } }
+    - { text: { am: "መሪውን ሳያዞሩ ተሳቢው በራሱ እንዲከተል በመተው" } }
+  explanation: { am: "ከነተሳቢው በመታጠፊያ ሲያሽከረክሩ መሪው በሁለት እጅ ተይዞ \"እጅ በእጅ ላይ\" እየተቀባበሉ ይዞራል። (📖 10.2.4)" }
+
+- code: q-10.2.4-041
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F35"
+  text: { am: "ተሳቢ እየጎተቱ በኩርባ ሲያሽከረክሩ በጎን መስታወት የሚረጋገጠው የትኞቹ ጎማዎች ከመንገዱ ጠርዝ አለመውጣታቸው ነው?" }
+  options:
+    - { text: { am: "በኩርባው ውስጠኛ በኩል ያሉት የተሳቢውና የሳቢው ጎማዎች" }, correct: true }
+    - { text: { am: "የሳቢው የፊት ጎማዎች ብቻ" } }
+    - { text: { am: "በተሳቢው ስር የተቀመጠው የመለዋወጫ ጎማ ብቻ" } }
+    - { text: { am: "በኩርባው ውጫዊ በኩል ያሉት የሳቢውና የተሳቢው ጎማዎች ብቻ" } }
+  explanation: { am: "በኩርባው ውስጠኛ በኩል ያሉት የተሳቢውና የሳቢው ጎማዎች ከመንገዱ ጠርዝ አለመውጣታቸው በጎን መስታወት ይረጋገጣል። (📖 10.2.4)" }
+
+- code: q-10.2.4-042
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F36"
+  text: { am: "ተሳቢ እየጎተቱ መታጠፊያ ሲያልፉ መሪውን መልሰው ተሽከርካሪውን የመንገዱን አቅጣጫ የሚያስይዙት መቼ ነው?" }
+  options:
+    - { text: { am: "መታጠፊያውን ሙሉ ለሙሉ ማለፉን በጎን መስታወት ካረጋገጡ በኋላ" }, correct: true }
+    - { text: { am: "የሳቢው የፊት ጎማዎች መታጠፊያው ላይ እንደደረሱ ወዲያውኑ ሳይጠብቁ" } }
+    - { text: { am: "የሳቢው ተሽከርካሪ ግማሽ አካል መታጠፊያውን እንዳለፈ ተሳቢውን ሳይጠብቁ" } }
+    - { text: { am: "መታጠፊያው ላይ ከመድረሳቸው በተወሰነ ርቀት በፊት" } }
+  explanation: { am: "ከነተሳቢው ሲታጠፉ መሪው የሚመለሰው ተሽከርካሪው መታጠፊያውን ሙሉ ለሙሉ ማለፉ በጎን መስታወት በድጋሚ ከተረጋገጠ በኋላ ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-043
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F37"
+  text: { am: "ተሽከርካሪው ከነተሳቢው መታጠፊያውን ካለፈ በኋላ ቀጥ ብሎ ወደ ቦታው መመለሱን አሽከርካሪው በምን ይቆጣጠራል?" }
+  options:
+    - { text: { am: "በሁለቱም የጎን መስታወቶች ጎማዎቹን ከነተሳቢው በማየት" }, correct: true }
+    - { text: { am: "በየመታጠፊያው ከተሽከርካሪው ወርዶ በእግር እየዞረ በመመልከት ብቻ" } }
+    - { text: { am: "የዳሽ ቦርዱን የፍጥነት አመልካችና የሙቀት መለኪያ ንባብ በመመልከት" } }
+    - { text: { am: "ከኋላ ያሉ አሽከርካሪዎች በሚሰጡት የጥሩምባ ድምጽና የመብራት ብልጭታ ምልክት" } }
+  explanation: { am: "አሽከርካሪዎች ተሽከርካሪው ከነተሳቢው ቀጥ ብሎ መመለሱን በቀኝና በግራ የጎን መስታወቶች የፊትና የኋላ ጎማዎችን ከነተሳቢው እያዩ ይቆጣጠራሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-044
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F38"
+  text: { am: "የእግር ፍሬንን ሲጠቀሙ በዋናነት ግምት ውስጥ መግባት ያለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪው ፍጥነት" }, correct: true }
+    - { text: { am: "የተሽከርካሪው ቀለም" } }
+    - { text: { am: "የሬዲዮው የድምጽ መጠን" } }
+    - { text: { am: "የወንበሩ ከፍታና አቀማመጥ" } }
+  explanation: { am: "የእግር ፍሬን የተሽከርካሪውን ፍጥነት ግምት ውስጥ አስገብቶ መጠቀም ያስፈልጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-045
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F39"
+  text: { am: "በፍጥነት ላይ ያለን ተሽከርካሪ ለማቆም ፍሬኑን በአንድ ጊዜ ግጥም አድርጎ መያዝ የሚፈቀደው መቼ ነው?" }
+  options:
+    - { text: { am: "አስገዳጅ ሁኔታ ሲፈጠር ብቻ" }, correct: true }
+    - { text: { am: "በማንኛውም ጊዜ ፍጥነት ለመቀነስ ሲፈለግ" } }
+    - { text: { am: "ቁልቁለት ሲጀመር ሁልጊዜ" } }
+    - { text: { am: "ወደ መታጠፊያ ሲገቡ ሁልጊዜ" } }
+  explanation: { am: "ፍሬንን በአንድ ጊዜ ግጥም አድርጎ መያዝ ለአደጋ ስለሚያጋልጥ አስገዳጅ ሁኔታ ካልተፈጠረ በስተቀር አይደረግም። (📖 10.2.4)" }
+
+- code: q-10.2.4-046
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F39"
+  text: { am: "በፍጥነት ላይ ያለን ተሽከርካሪ ለማቆም ፍሬኑን በአንድ ጊዜ ግጥም አድርጎ መያዝ ለምን አይመከርም?" }
+  options:
+    - { text: { am: "ለአደጋ ስለሚያጋልጥ" }, correct: true }
+    - { text: { am: "የነዳጅ ፍጆታን ስለሚጨምር ብቻ" } }
+    - { text: { am: "የባትሪውን ቻርጅ ስለሚጨርስ" } }
+    - { text: { am: "የሞተሩን ዘይት ስለሚያወፍር" } }
+  explanation: { am: "በፍጥነት ላይ ያለን ተሽከርካሪ በአንድ ጊዜ ግጥም አድርጎ ማቆም ለአደጋ ያጋልጣል። (📖 10.2.4)" }
+
+- code: q-10.2.4-047
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F40"
+  text: { am: "እግርን ሁልጊዜ በፍሬን ፔዳል ላይ አድርጎ ማሽከርከር ምን ያስከትላል?" }
+  options:
+    - { text: { am: "ፍሬኑ ይሞቃል፣ የመያዝ ችሎታው ይቀንሳል፣ የአገልግሎት ዘመኑ ያጥራል" }, correct: true }
+    - { text: { am: "ፍሬኑ ይቀዘቅዛል፣ የመያዝ ችሎታው ይጨምራል፣ የአገልግሎት ዘመኑ ይረዝማል" } }
+    - { text: { am: "የፍሪሲዮን ሸራው ብቻ ቶሎ ይሞቃል፣ ፍሬኑ ግን ምንም ጉዳት አይደርስበትም" } }
+    - { text: { am: "ምንም ጉዳት የለውም፤ ፍሬኑ ሁልጊዜ ዝግጁ ይሆናል" } }
+  explanation: { am: "እግርን ሁልጊዜ በፍሬን ፔዳል ላይ ማድረግ ፍሬኑን ያሞቃል፣ የመያዝ ችሎታውን ይቀንሳል፣ የአገልግሎት ዘመኑንም ያሳጥራል። (📖 10.2.4)" }
+
+- code: q-10.2.4-048
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.4-F40"
+  text: { am: "እግርን ሁልጊዜ በፍሬን ፔዳል ላይ አድርጎ ማሽከርከር የፍሬኑን የመያዝ ችሎታ ይቀንሳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ፍሬኑ ስለሚሞቅ የመያዝ ችሎታው ይቀንሳል፤ ስለዚህ ፍሬን በተገቢው ሁኔታ ላይ ብቻ ይጠቀማሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-049
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F41"
+  text: { am: "የእጅ ፍሬን የሚያዘው መቼ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው በእግር ፍሬን ሙሉ ለሙሉ ከቆመ በኋላ" }, correct: true }
+    - { text: { am: "ተሽከርካሪው በፍጥነት እየሄደ ሳለ በድንገት ለማቆም ሲፈለግ" } }
+    - { text: { am: "ረጅም ቁልቁለት ላይ እየወረዱ ፍጥነት ለመቀነስ ሲፈለግ" } }
+    - { text: { am: "መታጠፊያ ላይ ሲደርሱና ሲታጠፉ" } }
+  explanation: { am: "የእጅ ፍሬን የቆመ ተሽከርካሪ እንዳይንቀሳቀስ የሚያደርግ ስለሆነ የሚያዘው ተሽከርካሪው በእግር ፍሬን ሙሉ ለሙሉ ከቆመ በኋላ ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-050
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F41"
+  text: { am: "የእጅ ፍሬን ዋና ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "የቆመ ተሽከርካሪ ወደ ፊትም ሆነ ወደ ኋላ እንዳይንቀሳቀስ ማድረግ" }, correct: true }
+    - { text: { am: "በፍጥነት የሚሄድ ተሽከርካሪን በአደጋ ጊዜ በድንገት ለማቆም ማገልገል" } }
+    - { text: { am: "ተሽከርካሪውን ወደሚፈለገው አቅጣጫ እንዲሄድ መምራት" } }
+    - { text: { am: "ከሞተሩ ወደ ጎማዎቹ ኃይል በማስተላለፍ ተሽከርካሪውን ወደ ፊት ማንቀሳቀስ" } }
+  explanation: { am: "የእጅ ፍሬን የቆመ ተሽከርካሪ ወደ ፊትም ሆነ ወደ ኋላ እንዳይንቀሳቀስ የሚያደርግ ክፍል ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-051
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F42"
+  text: { am: "በጉዞ ላይ ያለን ተሽከርካሪ በእጅ ፍሬን ማቆም ለምን የተከለከለ ነው?" }
+  options:
+    - { text: { am: "ለመገልበጥና ለከፋ አደጋ ስለሚያጋልጥ" }, correct: true }
+    - { text: { am: "የነዳጅ ፍጆታን ስለሚጨምር ብቻ" } }
+    - { text: { am: "የፍሬን መብራቱን ስለሚያጠፋ" } }
+    - { text: { am: "ሞተሩን ስለሚያሞቅ ብቻ" } }
+  explanation: { am: "በጉዞ ላይ ወይም በፍጥነት ላይ ያለን ተሽከርካሪ በእጅ ፍሬን ማቆም ለመገልበጥና ለከፋ አደጋ ስለሚያጋልጥ የተከለከለ ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-052
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.4-F42"
+  text: { am: "በፍጥነት ላይ ያለን ተሽከርካሪ ለማቆም የእጅ ፍሬን መጠቀም ይፈቀዳል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በፍጥነት ላይ ያለን ተሽከርካሪ በእጅ ፍሬን ማቆም ለመገልበጥና ለከፋ አደጋ ስለሚያጋልጥ የተከለከለ ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-053
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F43"
+  text: { am: "አሽከርካሪው ከተሽከርካሪው ከመውረዱ በፊት የትኛውን ማረጋገጥ ግዴታ ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬኑ በትክክል መያዙን" }, correct: true }
+    - { text: { am: "ሬዲዮው መጥፋቱን ብቻ" } }
+    - { text: { am: "የነዳጅ ታንከሩ መሙላቱን" } }
+    - { text: { am: "ማርሹ ሁልጊዜ ዜሮ ላይ መሆኑን ብቻ" } }
+  explanation: { am: "የእጅ ፍሬኑ በትክክል መያዙን ሳያረጋግጡ ከተሽከርካሪው መውረድ የተከለከለ ነው። (📖 10.2.4)" }
+
+- code: q-10.2.4-054
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F44"
+  text: { am: "አንድ አሽከርካሪ ተሽከርካሪውን በአደገኛ ቁልቁለት ላይ ማቆም አስፈለገው። ከሚከተሉት ውስጥ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬኑን እስከ መጨረሻው ይዞ በተጨማሪ ከባድ ማርሽ ወይም ታኮ መጠቀም" }, correct: true }
+    - { text: { am: "የእጅ ፍሬኑን በግማሽ ብቻ ይዞ ማርሹን ዜሮ አድርጎ ከተሽከርካሪው መውረድ" } }
+    - { text: { am: "የእጅ ፍሬን ሳይዙ ተሽከርካሪውን በመጀመሪያ ማርሽ ብቻ አስገብቶ ማቆየት" } }
+    - { text: { am: "ሞተሩን ሳያጠፉ እግሩን ከፍሬኑ ላይ አንስቶ ቶሎ ከተሽከርካሪው መውረድ" } }
+  explanation: { am: "በአደገኛ ዳገት ወይም ቁልቁለት ላይ ሲቆሙ የእጅ ፍሬኑ እስከ መጨረሻው መያዙ ይረጋገጣል፤ በተጨማሪም ከባድ ማርሽ ወይም ታኮ ይጠቀማሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-055
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F44"
+  text: { am: "በአደገኛ ዳገት ላይ ሲቆሙ ከእጅ ፍሬን በተጨማሪ ምን መጠቀም ያስፈልጋል?" }
+  options:
+    - { text: { am: "ከባድ ማርሽ ወይም ታኮ" }, correct: true }
+    - { text: { am: "የማስጠንቀቂያ መብራት ብቻ" } }
+    - { text: { am: "ማርሹን ዜሮ ማድረግ" } }
+    - { text: { am: "የነዳጅ ፔዳሉን ረግጦ መቆየት" } }
+  explanation: { am: "በአደገኛ ዳገት ወይም ቁልቁለት ላይ የእጅ ፍሬኑ እስከ መጨረሻው ተይዞ ከባድ ማርሽ ወይም ታኮ በተጨማሪ ይጠቀማሉ። (📖 10.2.4)" }
+
+- code: q-10.2.4-056
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F45"
+  text: { am: "ተሽከርካሪውን ከቆመበት ሲያንቀሳቅሱ የማርሽና የእጅ ፍሬን ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "መጀመሪያ ማርሽ ማስገባት፣ ከዚያ የእጅ ፍሬኑን ቀስ በቀስ መልቀቅ" }, correct: true }
+    - { text: { am: "መጀመሪያ የእጅ ፍሬኑን ሙሉ ለሙሉ መልቀቅ፣ ከዚያ ማርሽ ማስገባት" } }
+    - { text: { am: "የእጅ ፍሬኑን ሳይለቁ ነዳጅ እስከ መጨረሻ መስጠት" } }
+    - { text: { am: "የእጅ ፍሬኑን በአንድ ጊዜ ለቆ ማርሹን ዜሮ አድርጎ መንሸራተት" } }
+  explanation: { am: "ከቆመበት ሲንቀሳቀሱ መጀመሪያ ማርሽ ይገባል፤ ከዚያ የእጅ ፍሬኑ ቀስ በቀስ ይለቀቃል። (📖 10.2.4)" }
+
+- code: q-10.2.4-057
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F46"
+  text: { am: "የነዳጅ ፔዳል የሚረገጠው ከምን ጋር ተመጣጣኝ በሆነ መልኩ ነው?" }
+  options:
+    - { text: { am: "ከተመረጠው ማርሽ ጋር፣ የመንገዱን፣ የትራፊኩንና የሞተሩን ጉልበት ሁኔታ አገናዝቦ" }, correct: true }
+    - { text: { am: "ከአሽከርካሪው ፍላጎትና ከቸኮለበት ሰዓት ጋር ብቻ፣ የመንገዱን ሁኔታ ሳያገናዝብ" } }
+    - { text: { am: "ከሬዲዮው ድምጽ፣ ከተሳፋሪዎቹ ፍላጎትና ከጉዞው ርቀት ጋር ብቻ" } }
+    - { text: { am: "ከተሳፋሪዎቹ ብዛት፣ ከቀኑ ሰዓትና ከተሽከርካሪው ቀለም ጋር ብቻ" } }
+  explanation: { am: "የነዳጅ ፔዳል ከተመረጠው ማርሽ ጋር ተመጣጣኝ ሆኖ የመንገዱን፣ የትራፊኩንና የሞተሩን ጉልበት ሁኔታ ባገናዘበ መንገድ ይረገጣል። (📖 10.2.4)" }
+
+- code: q-10.2.4-058
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F47 fact:10.2.4-F46"
+  text: { am: "ከሚከተሉት ውስጥ ትክክለኛ የነዳጅ ፔዳል አጠቃቀም የትኛው ነው?" }
+  options:
+    - { text: { am: "ከሞተሩ ጉልበት ጋር ተመጣጣኝ ነዳጅ መስጠት" }, correct: true }
+    - { text: { am: "ፔዳሉን በድንገት እስከ መጨረሻ መርገጥ" } }
+    - { text: { am: "ፔዳሉን በአንዴ እየረገጡ በአንዴ መልቀቅ" } }
+    - { text: { am: "የፍሬን ነፋስ እንዲሞላ ፔዳሉን ደጋግሞ መርገጥ" } }
+  explanation: { am: "ነዳጅ ከሞተሩ ጉልበት ጋር ተመጣጣኝ ሆኖ ይሰጣል፤ በድንገት መርገጥ፣ በአንዴ መርገጥና መልቀቅ፣ ደጋግሞ መርገጥ አይገባም። (📖 10.2.4)" }
+
+- code: q-10.2.4-059
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F48"
+  text: { am: "የነዳጅ ፔዳሉን ሲረግጡ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "እግር እንዳያንሸራትት" }, correct: true }
+    - { text: { am: "የግራ እግር በፔዳሉ ላይ መሆኑ" } }
+    - { text: { am: "ፍሪሲዮኑ ሁልጊዜ ተረግጦ መሆኑ" } }
+    - { text: { am: "የእጅ ፍሬኑ ተይዞ መሆኑ" } }
+  explanation: { am: "የነዳጅ ፔዳሉ ሲረገጥ እግር እንዳያንሸራትት ማረጋገጥ ያስፈልጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-060
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F49"
+  text: { am: "ተሽከርካሪውን ከቆመበት ሲያንቀሳቅሱ ነዳጅ እንዴት ይሰጣል?" }
+  options:
+    - { text: { am: "ፔዳሉን ቀስ በቀስ እየረገጡ ከክብደቱ ጋር የሚመጣጠን" }, correct: true }
+    - { text: { am: "ፔዳሉን በአንድ ጊዜ እስከ መጨረሻ በኃይል በመርገጥ ሞተሩን በማስጮህ" } }
+    - { text: { am: "ፔዳሉን ደጋግሞ በፍጥነት እየረገጡና እየለቀቁ በማስጮህ" } }
+    - { text: { am: "ምንም ነዳጅ ሳይሰጡ ፍሪሲዮኑን በአንድ ጊዜ ሙሉ ለሙሉ በመልቀቅ" } }
+  explanation: { am: "ከቆመበት ሲንቀሳቀሱ ፔዳሉ ቀስ በቀስ ይረገጣል፤ የሚሰጠውም ነዳጅ ከተሽከርካሪው ክብደት ጋር ይመጣጠናል። (📖 10.2.4)" }
+
+- code: q-10.2.4-061
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F50"
+  text: { am: "ከዝቅተኛ ወደ ከፍተኛ ማርሽ ሲቀየር ጣልቃ ነዳጅ መስጠትን በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ስለማያስፈልግ አይሰጥም" }, correct: true }
+    - { text: { am: "ሁልጊዜ እስከ መጨረሻ ይሰጣል" } }
+    - { text: { am: "ሁለት ጊዜ ደጋግሞ ይሰጣል" } }
+    - { text: { am: "ፍሪሲዮኑን ሳይረግጡ ይሰጣል" } }
+  explanation: { am: "ከዝቅተኛ ወደ ከፍተኛ ማርሽ ሲቀየር ጣልቃ ነዳጅ መስጠት አያስፈልግም፤ ስለዚህ አይሰጥም። (📖 10.2.4)" }
+
+- code: q-10.2.4-062
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F51"
+  text: { am: "የነዳጅ ፔዳሉን በድንገት እስከ መጨረሻ መርገጥ ምን ያስከትላል?" }
+  options:
+    - { text: { am: "አካባቢን ይበክላል፤ የነዳጅ ፍጆታንም ይጨምራል" }, correct: true }
+    - { text: { am: "የነዳጅ ፍጆታን ይቀንሳል፤ ሞተሩንም ያቀዘቅዛል" } }
+    - { text: { am: "የፍሬን ነፋስ ቶሎ እንዲሞላ ያደርጋል" } }
+    - { text: { am: "ተሽከርካሪውን ይበልጥ የተረጋጋ ያደርገዋል" } }
+  explanation: { am: "ፔዳሉን በድንገት እስከ መጨረሻ መርገጥ አካባቢን ከመበከሉም በላይ የነዳጅ ፍጆታን ይጨምራል። (📖 10.2.4)" }
+
+- code: q-10.2.4-063
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F52"
+  text: { am: "የነዳጅ ፔዳሉን በአንዴ መርገጥና በአንዴ መልቀቅ ምን ችግር ያስከትላል?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን ያንቀጠቅጣል፤ የተሳፋሪዎችን ምቾት ይነሳል፤ ክፍሎቹንም ይጎዳል" }, correct: true }
+    - { text: { am: "ፍሬኑን ያሞቃል፤ የመያዝ ችሎታውንም ይቀንሳል፤ ዕድሜውንም ያሳጥራል" } }
+    - { text: { am: "የፍሪሲዮን ሸራውን ያቀዘቅዛል፤ የአገልግሎት ዘመኑንም ያረዝማል፤ ነዳጅም ይቆጥባል" } }
+    - { text: { am: "ምንም ችግር የለውም፤ ፍጥነቱን ብቻ ይቀይራል" } }
+  explanation: { am: "ፔዳሉን በአንዴ መርገጥና መልቀቅ ተሽከርካሪውን ያንቀጠቅጣል፣ የተሳፋሪዎችን ምቾት ይነሳል፣ የተሽከርካሪውን ክፍሎችም ይጎዳል። (📖 10.2.4)" }
+
+- code: q-10.2.4-064
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F53"
+  text: { am: "የፍሬን ነፋስ ያልሞላለት የአየር ፍሬን ያለው ተሽከርካሪ አሽከርካሪ ነፋሱ ቶሎ እንዲሞላ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሞተሩን በሚኒሞ አሰርቶ አየሩ እንዲሞላ መጠበቅ" }, correct: true }
+    - { text: { am: "የነዳጅ ፔዳሉን ደጋግሞ በኃይል እየረገጡ መልቀቅ" } }
+    - { text: { am: "የነዳጅ ፔዳሉን እስከ መጨረሻ ረግጦ ለረጅም ጊዜ መያዝ" } }
+    - { text: { am: "ሳይጠብቁ በግማሽ ነፋስ ጉዞ መጀመር" } }
+  explanation: { am: "የፍሬን ነፋስ ቶሎ እንዲሞላ በማሰብ የነዳጅ ፔዳሉን ደጋግሞ መርገጥ አይገባም፤ ሞተሩን በሚኒሞ አሰርቶ አየሩ እንዲሞላ ይደረጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-065
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.4-F53"
+  text: { am: "የፍሬን ነፋስ ቶሎ እንዲሞላ የነዳጅ ፔዳሉን ደጋግሞ መርገጥ ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የነዳጅ ፔዳሉን ደጋግሞ ከመርገጥ ይልቅ ሞተሩን በሚኒሞ አሰርቶ አየሩ እንዲሞላ ማድረግ ያስፈልጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-066
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F54"
+  text: { am: "ፍሪሲዮንን አላግባብ መጠቀም በየትኞቹ ላይ ችግር ያስከትላል?" }
+  options:
+    - { text: { am: "በተሽከርካሪው ክፍሎች፣ በጭነቱና በተሳፋሪዎች ምቾት ላይ" }, correct: true }
+    - { text: { am: "በመንገዱ ላይ ባሉ ምልክቶችና በትራፊክ መብራቶች አሰራር ላይ" } }
+    - { text: { am: "በተሽከርካሪው ቀለም፣ መስታወቶችና የፊት መብራቶች ላይ ብቻ" } }
+    - { text: { am: "በምንም ላይ ችግር አያስከትልም" } }
+  explanation: { am: "ፍሪሲዮን በአግባቡ ከተያዘ ረጅም ጊዜ ያገለግላል፤ አላግባብ መጠቀም ግን በተሽከርካሪው ክፍሎች፣ በጭነቱና በተሳፋሪዎች ምቾት ላይ ችግር ያስከትላል። (📖 10.2.4)" }
+
+- code: q-10.2.4-067
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F55"
+  text: { am: "ማርሽ ሲያስገቡ የፍሪሲዮን ፔዳሉ እንዴት መረገጥ አለበት?" }
+  options:
+    - { text: { am: "ሙሉ ለሙሉ" }, correct: true }
+    - { text: { am: "እስከ ግማሽ ብቻ" } }
+    - { text: { am: "በትንሹ ብቻ" } }
+    - { text: { am: "ሳይረገጥ" } }
+  explanation: { am: "ማርሽ ሲያስገቡ የፍሪሲዮን ፔዳሉን ሙሉ ለሙሉ መርገጥ ያስፈልጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-068
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F56"
+  text: { am: "ማርሹ ከገባ በኋላ ፍሪሲዮኑን ቀስ ብሎ ወይም በፍጥነት መልቀቅ የሚወሰነው በምንድን ነው?" }
+  options:
+    - { text: { am: "በተሽከርካሪው ፍጥነት፣ በጭነቱ ወይም በመንገዱ ሁኔታ" }, correct: true }
+    - { text: { am: "በአሽከርካሪው የግል ስሜት፣ ልምድና ፍላጎት ብቻ" } }
+    - { text: { am: "በቀኑ ሰዓት፣ በሳምንቱ ቀንና በጉዞው ርቀት ብቻ" } }
+    - { text: { am: "በነዳጅ ታንከሩ ውስጥ ባለው የነዳጅ መጠንና ዓይነት ብቻ" } }
+  explanation: { am: "ማርሹ ከገባ በኋላ ፍሪሲዮኑ እንደ ተሽከርካሪው ፍጥነት፣ እንደ ጭነቱ ወይም እንደ መንገዱ ሁኔታ ቀስ በቀስ ወይም በፍጥነት ይለቀቃል። (📖 10.2.4)" }
+
+- code: q-10.2.4-069
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F57"
+  text: { am: "ከሚከተሉት ውስጥ ከፍሪሲዮን ጥንቃቄዎች ውስጥ የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የፍሪሲዮን ፔዳሉን አለመመንጨቅ" }, correct: true }
+    - { text: { am: "በቁልቁለት ላይ ፍሪሲዮኑን ረግጦ መቆየት" } }
+    - { text: { am: "እግርን በፍሪሲዮን ፔዳል ላይ አሳርፎ ማሽከርከር" } }
+    - { text: { am: "ማርሽ ሲያስገቡ ፍሪሲዮኑን በግማሽ ብቻ መርገጥ" } }
+  explanation: { am: "የፍሪሲዮን ፔዳሉ መመንጨቅ የለበትም፤ በቁልቁለት ረግጦ መቆየት፣ እግርን በፔዳሉ ላይ ማሳረፍና በግማሽ ረግጦ ማርሽ ማስገባት ስህተት ናቸው። (📖 10.2.4)" }
+
+- code: q-10.2.4-070
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F58"
+  text: { am: "ተሽከርካሪው በፍጥነት በሚሄድበት ጊዜ ማርሽ ሲቀየር ፍሪሲዮኑ እንዴት ይረገጣልና ይለቀቃል?" }
+  options:
+    - { text: { am: "በፍጥነት" }, correct: true }
+    - { text: { am: "በጣም ቀስ በቀስ" } }
+    - { text: { am: "በግማሽ ረግጦ በመቆየት" } }
+    - { text: { am: "ሳይረገጥ" } }
+  explanation: { am: "ተሽከርካሪው በፍጥነት በሚሄድበት ጊዜ ፍሪሲዮኑ በፍጥነት ይረገጣል፤ በፍጥነትም ይለቀቃል። (📖 10.2.4)" }
+
+- code: q-10.2.4-071
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F59"
+  text: { am: "በሜዳማ መንገድ ላይ ተሽከርካሪውን በከባድ ማርሽ ሲያንቀሳቅሱ ፍሪሲዮኑ እንዴት ይረገጣልና ይለቀቃል?" }
+  options:
+    - { text: { am: "ቀስ በቀስ" }, correct: true }
+    - { text: { am: "በፍጥነትና በድንገት" } }
+    - { text: { am: "በመመንጨቅ" } }
+    - { text: { am: "ሳይረገጥ" } }
+  explanation: { am: "በሜዳማ መንገድ በከባድ ማርሽ ሲያንቀሳቅሱ ፍሪሲዮኑ ቀስ በቀስ ይረገጣልና ይለቀቃል። (📖 10.2.4)" }
+
+- code: q-10.2.4-072
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F60"
+  text: { am: "የጫነ ተሽከርካሪ ዳገት እየወጣ ማርሽ መቀየር አስፈለገው። ተሽከርካሪው ወደ ኋላ እንዳይንሸራተት ፍሪሲዮኑን እንዴት መጠቀም ያስፈልጋል?" }
+  options:
+    - { text: { am: "በፍጥነት ረግጦ ማርሽ ማስገባትና በፍጥነት መልቀቅ" }, correct: true }
+    - { text: { am: "ቀስ ብሎ ረግጦ ማርሹን ዜሮ አድርጎ መቆየት" } }
+    - { text: { am: "ረግጦ በመያዝ ተሽከርካሪው እንዲንሸራተት መተው" } }
+    - { text: { am: "ሳይረግጡ ማርሹን በኃይል ማስገባት" } }
+  explanation: { am: "የጫነ ተሽከርካሪ ዳገት ላይ ወደ ኋላ እንዳይንሸራተት ፍሪሲዮኑ በፍጥነት ተረግጦ ማርሽ ይገባል፤ ፍሪሲዮኑም በፍጥነት ይለቀቃል። (📖 10.2.4)" }
+
+- code: q-10.2.4-073
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F61"
+  text: { am: "በዳገት ወይም በቁልቁለት ላይ በባላንስ ሲያሽከረክሩ ፍሪሲዮኑ እንዴት ይለቀቃል?" }
+  options:
+    - { text: { am: "ከነዳጅ ጋር አመጣጥኖ በግማሽ" }, correct: true }
+    - { text: { am: "ነዳጅ ሳይሰጡ ሙሉ ለሙሉ በአንድ ጊዜ" } }
+    - { text: { am: "ሙሉ ለሙሉ ረግጦ በመቆየት" } }
+    - { text: { am: "በመመንጨቅ ደጋግሞ" } }
+  explanation: { am: "በባላንስ ሲያሽከረክሩ ፍሪሲዮኑ ከነዳጅ ጋር ተመጣጥኖ በግማሽ ይለቀቃል። (📖 10.2.4)" }
+
+- code: q-10.2.4-074
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F62"
+  text: { am: "በቁልቁለት መንገድ ላይ ፍሪሲዮንን በተመለከተ የማይገባው የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍሪሲዮኑን ረግጦ መቆየት" }, correct: true }
+    - { text: { am: "ማርሽ ሲያስገቡ ፍሪሲዮኑን ሙሉ ለሙሉ መርገጥ" } }
+    - { text: { am: "ፍሪሲዮኑን ከለቀቁ በኋላ እግርን ወለሉ ላይ ማሳረፍ" } }
+    - { text: { am: "የፍሪሲዮን ፔዳሉን አለመመንጨቅ" } }
+  explanation: { am: "በቁልቁለት መንገድ ላይ ፍሪሲዮኑን ረግጦ መቆየት አይገባም። (📖 10.2.4)" }
+
+- code: q-10.2.4-075
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F63"
+  text: { am: "እግርን በፍሪሲዮን ፔዳል ላይ አሳርፎ ማሽከርከር ምን ጉዳት ያስከትላል?" }
+  options:
+    - { text: { am: "የፍሪሲዮን ሸራው ቶሎ እንዲሞቅና ቶሎ እንዲያልቅ ያደርጋል" }, correct: true }
+    - { text: { am: "ፍሬኑ እንዲሞቅና የመያዝ ችሎታው እንዲቀንስ ያደርጋል" } }
+    - { text: { am: "የካምቢዮ ጥርሶች ብቻ እንዲቀዘቅዙና እንዲጠነክሩ ያደርጋል" } }
+    - { text: { am: "ምንም ጉዳት የለውም፤ ለፈጣን ማርሽ ቅያሬ ይረዳል" } }
+  explanation: { am: "እግርን በፍሪሲዮን ፔዳል ላይ ማሳረፍ የፍሪሲዮን ሸራውን ያሞቃል፤ ቶሎም እንዲያልቅ ያደርጋል። (📖 10.2.4)" }
+
+- code: q-10.2.4-076
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F63"
+  text: { am: "ፍሪሲዮኑን ከለቀቁ በኋላ የግራ እግር የት ማረፍ አለበት?" }
+  options:
+    - { text: { am: "በተሽከርካሪው ወለል ላይ" }, correct: true }
+    - { text: { am: "በፍሪሲዮን ፔዳሉ ላይ" } }
+    - { text: { am: "በፍሬን ፔዳሉ ላይ" } }
+    - { text: { am: "በነዳጅ ፔዳሉ ላይ" } }
+  explanation: { am: "ፍሪሲዮኑ ከተለቀቀ በኋላ እግር ወለሉ ላይ ያርፋል፤ በፔዳሉ ላይ ማሳረፍ ሸራውን ቶሎ ያሞቃል፣ ያልቃልም። (📖 10.2.4)" }
+
+- code: q-10.2.4-077
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F40 fact:10.2.4-F63"
+  text: { am: "አንድ አሽከርካሪ በጉዞው ሁሉ የግራ እግሩን በፍሪሲዮን ፔዳል፣ የቀኝ እግሩን ደግሞ ሁልጊዜ በፍሬን ፔዳል ላይ አሳርፎ ያሽከረክራል። የዚህ ልማድ ውጤት የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍሪሲዮኑም ፍሬኑም ይሞቃሉ፤ ቶሎም ይደክማሉ" }, correct: true }
+    - { text: { am: "ፍሪሲዮኑም ፍሬኑም ዝግጁ ስለሚሆኑ ረጅም ጊዜ ያገለግላሉ" } }
+    - { text: { am: "ፍሬኑ ብቻ ይሞቃል፤ ፍሪሲዮኑ ግን ምንም አይጎዳም" } }
+    - { text: { am: "ፍሪሲዮኑ ብቻ ይጎዳል፤ ፍሬኑ ግን ምንም አይነካም" } }
+  explanation: { am: "እግርን በፍሪሲዮን ፔዳል ላይ ማሳረፍ ሸራውን ያሞቃል፣ ቶሎ ያልቃል፤ እግርን ሁልጊዜ በፍሬን ላይ ማድረግም ፍሬኑን ያሞቃል፣ የመያዝ ችሎታውንና ዕድሜውን ይቀንሳል። (📖 10.2.4)" }
+
+- code: q-10.2.4-078
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.4-F54"
+  text: { am: "ፍሪሲዮን በአግባቡ ከተጠቀሙበት ምን ይሆናል?" }
+  options:
+    - { text: { am: "ረጅም ጊዜ ያገለግላል" }, correct: true }
+    - { text: { am: "ቶሎ ይሞቃል" } }
+    - { text: { am: "ቶሎ ያልቃል" } }
+    - { text: { am: "ተሽከርካሪውን ያንቀጠቅጣል" } }
+  explanation: { am: "ፍሪሲዮን ከተሽከርካሪ መቆጣጠሪያ ክፍሎች አንዱ ሲሆን በአግባቡ ከተጠቀሙበት ረጅም ጊዜ ያገለግላል። (📖 10.2.4)" }

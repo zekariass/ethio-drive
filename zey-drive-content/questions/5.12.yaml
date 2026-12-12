@@ -1,0 +1,112 @@
+# Questions whose primary book section is 5.12 (filling in forms and submitting documents).
+# Written in our own words against facts/5.12.md. Upserted by code.
+
+- code: q-5.12-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.12-F01"
+  text: { am: "ቅጽ ምንድን ነው?" }
+  options:
+    - { text: { am: "መረጃን በአጭሩና በግልጽ ለማስተላለፍ ከሚያገለግሉ መንገዶች አንዱ" }, correct: true }
+    - { text: { am: "አሽከርካሪው የግል ሀሳቡንና ስሜቱን በረጅሙ የሚጽፍበት ደብዳቤ" } }
+    - { text: { am: "የመንገድ አቅጣጫንና ርቀትን የሚያሳይ የጉዞ ካርታ" } }
+    - { text: { am: "የተሽከርካሪውን ባለቤትነትና ሰሌዳ ቁጥር የሚያረጋግጥ ህጋዊ ደብተር" } }
+  explanation: { am: "ቅጽ መረጃን በአጭሩና በግልጽ ከአንድ አካል ወደ ሌላ ለማስተላለፍ ከሚያገለግሉ መንገዶች አንዱ ነው። (📖 5.12)" }
+
+- code: q-5.12-002
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.12"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.12-F02"
+  text: { am: "የሪፖርት ቅጽ ዓይነትና ይዘት በሁሉም ድርጅቶች አንድ ዓይነት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የቅጹ ዓይነትና ይዘት እንደ ድርጅቱ የስራ ሁኔታና ባህሪ ይለያያል፤ ዋና ዓላማው ግን መረጃን ግልጽና አጭር በሆነ መንገድ ማስተላለፍ ነው። (📖 5.12)" }
+
+- code: q-5.12-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.12-F02"
+  text: { am: "የቅጾች ዓይነትና ይዘት ቢለያይም የሁሉም ቅጾች ዋና ዓላማ ምንድን ነው?" }
+  options:
+    - { text: { am: "መረጃን ግልጽና አጭር አድርጎ ማስተላለፍ" }, correct: true }
+    - { text: { am: "አሽከርካሪውን በብዙ የጽሁፍ ስራ ማጥመድ" } }
+    - { text: { am: "የድርጅቱን ማህደር በብዙ ወረቀት መሙላት" } }
+    - { text: { am: "ስለ ጉዞው ረጅምና ዝርዝር ታሪክ መጻፍ" } }
+  explanation: { am: "ቅጽ እንደ ድርጅቱ ሊለያይ ይችላል፤ ዋና ዓላማው ግን መረጃን ግልጽና አጭር በሆነ መንገድ ማስተላለፍ ነው። (📖 5.12)" }
+
+- code: q-5.12-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.12-F03 fact:5.12-F04 fact:5.12-F05"
+  text: { am: "ብዙውን ጊዜ በድርጅቱ የሪፖርት ቅጽ ውስጥ ከሚካተቱት መካከል ያልተጠቀሰው የቱ ነው?" }
+  options:
+    - { text: { am: "የተሳፋሪዎች የትውልድ ቦታ" }, correct: true }
+    - { text: { am: "ጉዞው የተጀመረበትና የተጠናቀቀበት ቀንና ሰዓት" } }
+    - { text: { am: "ጉዞውን ለማከናወን የወጣ ወጪ" } }
+    - { text: { am: "በጉዞ ወቅት ያጋጠሙ ችግሮች" } }
+  explanation: { am: "ቅጹ ብዙውን ጊዜ ጉዞው ወይም ስራው የተጀመረበትንና የተጠናቀቀበትን ቀንና ሰዓት፣ የወጣውን ወጪና ያጋጠሙ ችግሮችን ይይዛል። (📖 5.12)" }
+
+- code: q-5.12-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.12"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.12-F06"
+  text: { am: "አሽከርካሪው የድርጅቱን የሪፖርት ቅጽ ሲሞላ በዋናነት የሚጠቀመው በምን የያዛቸውን ሁኔታዎች ነው?" }
+  options:
+    - { text: { am: "በጉዞ ወቅት በማስታወሻ ደብተሩ የያዛቸውን" }, correct: true }
+    - { text: { am: "ተሳፋሪዎች ከጉዞ በኋላ የነገሩትን ብቻ" } }
+    - { text: { am: "ከሌላ አሽከርካሪ የቀድሞ ሪፖርት የቀዳቸውን" } }
+    - { text: { am: "በግምት የሚያስታውሳቸውን ብቻ" } }
+  explanation: { am: "አሽከርካሪው በጉዞ ወይም በስራ ወቅት በማስታወሻ ደብተሩ የያዛቸውን ሁኔታዎች ድርጅቱ ባዘጋጀው የሪፖርት ቅጽ ላይ ይሞላል። (📖 5.12)" }
+
+- code: q-5.12-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.12-F07"
+  text: { am: "የሪፖርት ቅጹ እንዴት መሞላት አለበት?" }
+  options:
+    - { text: { am: "አጭር፣ ግልጽ፣ ዋና ነጥቦችን የያዘና በጥንቃቄ የተሞላ" }, correct: true }
+    - { text: { am: "ረጅምና ዝርዝር ሆኖ ሁሉንም ትንንሽ ነገሮች በታሪክ መልክ የያዘ" } }
+    - { text: { am: "በችኮላ የተሞላና አንዳንድ ዋና ዋና ነጥቦችን የዘለለ" } }
+    - { text: { am: "ባዶ ቦታዎች ያሉትና ፊርማ ብቻ የያዘ" } }
+  explanation: { am: "ቅጹ አጭርና ግልጽ፣ ዋና ዋና ነጥቦችን የያዘና በጥንቃቄ የተሞላ መሆን አለበት። (📖 5.12)" }
+
+- code: q-5.12-007
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.12"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.12-F08"
+  text: { am: "የተሞላው የሪፖርት ቅጽ ሪፖርት ለሚቀርብለት አካል መቼ መቅረብ አለበት?" }
+  options:
+    - { text: { am: "በወቅቱ" }, correct: true }
+    - { text: { am: "አሽከርካሪው በሚመቸው ጊዜ" } }
+    - { text: { am: "ቀጣዩ ጉዞ ካለቀ በኋላ" } }
+    - { text: { am: "ድርጅቱ ሲጠይቅ ብቻ" } }
+  explanation: { am: "የተሞላው ቅጽ ሪፖርት ለሚቀርብለት አካል በወቅቱ መቅረብ አለበት። (📖 5.12)" }

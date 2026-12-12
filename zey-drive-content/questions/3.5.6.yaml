@@ -1,0 +1,112 @@
+# Questions whose primary book section is 3.5.6 (writing and filing inspection results).
+# Written in our own words against the checklist facts/3.5.6.md. Upserted by code.
+
+- code: q-3.5.6-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.6-F01"
+  text: { am: "ፍተሻ ከተጠናቀቀ በኋላ ውጤቱ እንዴት መያዝ አለበት?" }
+  options:
+    - { text: { am: "በሪፖርት መልክ መመዝገብ" }, correct: true }
+    - { text: { am: "በቃል ለሌሎች አሽከርካሪዎች መንገር ብቻ" } }
+    - { text: { am: "በአሽከርካሪው ትውስታ መያዝ" } }
+    - { text: { am: "ብልሽት ካልተገኘ ምንም አለመመዝገብ" } }
+  explanation: { am: "ፍተሻ ከተጠናቀቀ በኋላ ውጤቱ በሪፖርት መልክ መመዝገብ አለበት። (📖 3.5.6)" }
+
+- code: q-3.5.6-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.6-F02"
+  text: { am: "የፍተሻ ሪፖርት የሚያሳየው ምንድን ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን የቴክኒክ ሁኔታ እና የሚያስፈልገውን መለዋወጫና ጥገና" }, correct: true }
+    - { text: { am: "የአሽከርካሪውን የትራፊክ ቅጣት ታሪክ እና የመንጃ ፈቃድ ደረጃና የእድሳት ቀን" } }
+    - { text: { am: "ተሽከርካሪው የጫነውን የጭነት መጠን፣ የተሳፋሪ ብዛትና የጉዞ መስመር" } }
+    - { text: { am: "የነዳጅ ዋጋ እና የጉዞ ክፍያ ዝርዝር" } }
+  explanation: { am: "ሪፖርቱ ተሽከርካሪው በምን የቴክኒክ ሁኔታ ላይ እንዳለ እና ምን መለዋወጫና ጥገና እንደሚያስፈልገው ያሳያል። (📖 3.5.6)" }
+
+- code: q-3.5.6-003
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.6-F02"
+  text: { am: "የፍተሻ ሪፖርት ተሽከርካሪው ምን ዓይነት መለዋወጫና ጥገና እንደሚያስፈልገው ያሳያል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሪፖርቱ የተሽከርካሪውን የቴክኒክ ሁኔታ እና የሚያስፈልገውን መለዋወጫና ጥገና ያሳያል። (📖 3.5.6)" }
+
+- code: q-3.5.6-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.6-F03"
+  text: { am: "በፍተሻ ሪፖርት ቅጽ ናሙና የላይኛው ክፍል ላይ ከሚሞሉት መረጃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪ ሰሌዳ ቁጥር" }, correct: true }
+    - { text: { am: "የሞተርና የሻንሲ ቁጥር" } }
+    - { text: { am: "የተሳፋሪዎች ሙሉ ስም ዝርዝር" } }
+    - { text: { am: "የነዳጅ ማደያው ስም" } }
+  explanation: { am: "የቅጹ የላይኛው ክፍል የድርጅቱን ስም እና የተሽከርካሪውን ሰሌዳ ቁጥር ይጠይቃል። (📖 3.5.6)" }
+
+- code: q-3.5.6-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.6-F04"
+  text: { am: "በፍተሻ ሪፖርት ቅጽ ናሙና ሰንጠረዥ ውስጥ በእያንዳንዱ ረድፍ የሚሞላው የትኛው ነው?" }
+  options:
+    - { text: { am: "የተበላሸው ክፍል፣ የብልሽቱ ዓይነት እና ምርመራ" }, correct: true }
+    - { text: { am: "የአሽከርካሪው ሙሉ ስም፣ ፊርማ እና የፍተሻው ቀን" } }
+    - { text: { am: "የድርጅቱ ስም፣ አድራሻ እና የሰሌዳ ቁጥር" } }
+    - { text: { am: "የጉዞው መነሻ፣ መድረሻ፣ ርቀት እና የነዳጅ ፍጆታ" } }
+  explanation: { am: "የቅጹ ሰንጠረዥ የተበላሹ ክፍሎችን፣ የብልሽቱን ዓይነት እና ምርመራን በተራ ቁጥር ይይዛል። (📖 3.5.6)" }
+
+- code: q-3.5.6-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.6-F05"
+  text: { am: "በፍተሻ ሪፖርት ቅጽ ናሙና መጨረሻ ላይ የሚሞላው የትኛው ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው ስም፣ ፊርማ እና ቀን" }, correct: true }
+    - { text: { am: "የድርጅቱ ስም እና የሰሌዳ ቁጥር" } }
+    - { text: { am: "የተበላሸው ክፍል እና የብልሽቱ ዓይነት" } }
+    - { text: { am: "የተሽከርካሪው ቀለም እና ሞዴል" } }
+  explanation: { am: "ቅጹ የሚያበቃው በአሽከርካሪው ስም፣ ፊርማ እና ቀን ነው። (📖 3.5.6)" }
+
+- code: q-3.5.6-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.6-F01 fact:3.5.6-F04"
+  text: { am: "አንድ አሽከርካሪ ፍተሻ ሲያደርግ የተሰበረ ባሌስትራ አገኘ። ይህንን በፍተሻ ሪፖርት ቅጹ ላይ እንዴት ይመዘግባል?" }
+  options:
+    - { text: { am: "በሰንጠረዡ ውስጥ ክፍሉን፣ የብልሽቱን ዓይነትና ምርመራውን በመሙላት" }, correct: true }
+    - { text: { am: "በቅጹ የላይኛው ክፍል ላይ የድርጅቱን ስም ብቻ በመጻፍ" } }
+    - { text: { am: "ፊርማውን ብቻ አድርጎ ሰንጠረዡን ባዶ በመተውና በማስረከብ" } }
+    - { text: { am: "ምንም ነገር በቅጹ ላይ ሳይጽፍ ለጥገና ባለሙያው በቃል በመንገር ብቻ" } }
+  explanation: { am: "የፍተሻ ውጤት በሪፖርት መልክ ይመዘገባል፤ የቅጹ ሰንጠረዥ የተበላሸውን ክፍል፣ የብልሽቱን ዓይነት እና ምርመራን ይይዛል። (📖 3.5.6)" }

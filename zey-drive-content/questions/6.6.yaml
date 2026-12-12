@@ -1,0 +1,32 @@
+# Questions whose primary book section is 6.6 (preparing the vehicle for loading and unloading).
+# Written in our own words against facts/6.6.md. Upserted by code.
+
+- code: q-6.6-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6-F01"
+  text: { am: "ጭነት ከመጫኑ ወይም ከመራገፉ በፊትና በሂደቱ ወቅት አሽከርካሪው ማዘጋጀትና መከተል ያለባቸው ሶስት ነገሮች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ቦታውን፣ ሰነዶቹንና የጥንቃቄ ስርዓቶቹን" }, correct: true }
+    - { text: { am: "ነዳጁን፣ ምግቡንና የማረፊያ ቦታውን" } }
+    - { text: { am: "ደመወዙን፣ የእረፍት ቀኑንና የጉርሻ ክፍያውን" } }
+    - { text: { am: "ሬድዮውን፣ የእጅ ስልኩንና የመንገድ ካርታውን" } }
+  explanation: { am: "ጭነት ከመጫኑ ወይም ከመራገፉ በፊትና በሂደቱ ወቅት አሽከርካሪው ቦታውን፣ ሰነዶቹንና የጥንቃቄ ስርዓቶቹን ማዘጋጀትና መከተል አለበት። (📖 6.6)" }
+
+- code: q-6.6-002
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.6-F01"
+  text: { am: "አሽከርካሪው ቦታውን፣ ሰነዶቹንና የጥንቃቄ ስርዓቶቹን ማዘጋጀት የሚጠበቅበት ጭነቱ ከተራገፈ በኋላ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እነዚህ ከመጫኑ ወይም ከመራገፉ በፊትና በሂደቱ ወቅት መዘጋጀትና መከተል አለባቸው። (📖 6.6)" }

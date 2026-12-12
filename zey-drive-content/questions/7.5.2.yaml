@@ -1,0 +1,64 @@
+# Questions whose primary book section is 7.5.2 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.5.2.md. Upserted by code.
+
+- code: q-7.5.2-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.2-F01"
+  text: { am: "የነዳጅ ውጤቶች ወደ ትነት የሚቀየሩት በምን ዓይነት ሙቀት ነው?" }
+  options:
+    - { text: { am: "በአነስተኛ ሙቀት" }, correct: true }
+    - { text: { am: "በጣም ከፍተኛ በሆነ ሙቀት ብቻ" } }
+    - { text: { am: "ከቅዝቃዜ ነጥብ በታች ብቻ" } }
+    - { text: { am: "ፈጽሞ ወደ ትነት አይቀየሩም" } }
+  explanation: { am: "የነዳጅ ውጤቶች በአነስተኛ ሙቀት ወደ ትነት ስለሚቀየሩ በነዳጁ አካባቢ ከፍተኛ ሙቀት እንዳይኖር መከላከል ያስፈልጋል። (📖 7.5.2)" }
+
+- code: q-7.5.2-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.2-F02"
+  text: { am: "በነዳጁ አካባቢ ከፍተኛ ሙቀትን መከላከልና በቀዝቃዛ የአየር ሁኔታ ማሽከርከር ምን ለመከላከል ይረዳል?" }
+  options:
+    - { text: { am: "የነዳጅ ብክነትንና የአየር ብክለትን" }, correct: true }
+    - { text: { am: "የጎማ መበላትን" } }
+    - { text: { am: "የፍሬን ሸራና የክላች ሸራ ቶሎ ማለቅን" } }
+    - { text: { am: "የሞተር ዘይትና የራዲያተር ውሃ መቀነስን" } }
+  explanation: { am: "ነዳጅ በአነስተኛ ሙቀት ስለሚተን ከፍተኛ ሙቀትን መከላከልና በቀዝቃዛ የአየር ሁኔታ ማሽከርከር የነዳጅ ብክነትንና የአየር ብክለትን ለመከላከል ይረዳል። (📖 7.5.2)" }
+
+- code: q-7.5.2-003
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.2-F02"
+  text: { am: "ነዳጅ የጫነ ተሽከርካሪን በቀዝቃዛ የአየር ሁኔታ ማሽከርከር የነዳጅ ብክነትን ለመከላከል ይረዳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ነዳጅ በአነስተኛ ሙቀት ስለሚተን በቀዝቃዛ የአየር ሁኔታ ማሽከርከር የነዳጅ ብክነትንና የአየር ብክለትን ይቀንሳል። (📖 7.5.2)" }
+
+- code: q-7.5.2-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.2-F03"
+  text: { am: "ነዳጆች በሙቀት ምክንያት ወደ እንፋሎት የሚቀየሩበትን ደረጃ አስቀድሞ ማወቅ ምን ይጠቅማል?" }
+  options:
+    - { text: { am: "የሙቀት አደጋን ለመከላከል" }, correct: true }
+    - { text: { am: "የነዳጁን የመሸጫ ዋጋ ለመወሰን" } }
+    - { text: { am: "ለጋኑ የሚቀባውን ቀለም ለመምረጥ" } }
+    - { text: { am: "የጉዞውን ርቀትና የሚፈጀውን ሰዓት ለማስላት" } }
+  explanation: { am: "እያንዳንዱ ነዳጅ ወደ እንፋሎት የሚቀየርበትን የሙቀት ደረጃ አስቀድሞ ማወቅ በሙቀት ሊፈጠር የሚችልን አደጋ ለመከላከል ይጠቅማል። (📖 7.5.2)" }

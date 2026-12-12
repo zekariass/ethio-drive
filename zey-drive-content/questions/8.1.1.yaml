@@ -1,0 +1,174 @@
+# Questions whose primary book section is 8.1.1 (customer service principles and rules).
+# Written in our own words against facts/8.1.1.md. Upserted by code.
+
+- code: q-8.1.1-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.1-F02"
+  text: { am: "በአንድ የአገልግሎት ዘርፍ ውስጥ መሳተፍ የሚፈልግ ማንኛውም ሰው ምን በሚገባ ማወቅ አለበት?" }
+  options:
+    - { text: { am: "የድርጅቱን መመሪያዎች፣ ደንቦችና ዋና ጉዳዮቻቸውን" }, correct: true }
+    - { text: { am: "የሌሎች ተወዳዳሪ ድርጅቶችን የገቢ መጠንና የሀብት ሁኔታ" } }
+    - { text: { am: "የእያንዳንዱን ተሳፋሪ የግል ታሪክና የቤተሰብ ሁኔታ" } }
+    - { text: { am: "የድርጅቱን የሂሳብ መዝገብ ዝርዝር በሙሉ" } }
+  explanation: { am: "በአገልግሎቱ መሳተፍ የሚፈልግ ሰው የድርጅቱን መመሪያዎችና ደንቦች እንዲሁም በውስጣቸው የተካተቱትን ዋና ዋና ጉዳዮች በሚገባ ማወቅ አለበት። (📖 8.1.1)" }
+
+- code: q-8.1.1-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.1-F03"
+  text: { am: "ከሚከተሉት ውስጥ በድርጅቱ መመሪያና ደንብ ውስጥ ከተካተቱት ዋና ጉዳዮች አንዱ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የአገልግሎት አሰጣጡ" }, correct: true }
+    - { text: { am: "የተሳፋሪዎች የጤና ሁኔታ" } }
+    - { text: { am: "የአካባቢው ማህበረሰብ ባህልና ወግ" } }
+    - { text: { am: "የመንገዱ የጸጥታ ሁኔታ" } }
+  explanation: { am: "የድርጅቱ ደንቦች የአገልግሎት አሰጣጡን፣ የሰራተኞች ቅጥርን፣ የሰራተኛውን ግዴታዎች፣ የደመወዝ ክፍያንና የዲሲፕሊን እርምጃን ይይዛሉ፤ ሌሎቹ የጉዞ መረጃ ጉዳዮች ናቸው። (📖 8.1.1)" }
+
+- code: q-8.1.1-003
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.1-F04 fact:8.1.1-F06 fact:8.1.1-F07"
+  text: { am: "የአንድ ድርጅት መመሪያዎችና ደንቦች ከያዟቸው ዋና ዋና ጉዳዮች መካከል የማይጠቀሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "የጉዞ መስመር ካርታ" }, correct: true }
+    - { text: { am: "የሰራተኞች ቅጥር" } }
+    - { text: { am: "የሰራተኞች ደመወዝ ክፍያ" } }
+    - { text: { am: "የዲሲፕሊን እርምጃ አወሳሰድ" } }
+  explanation: { am: "ቅጥር፣ የደመወዝ ክፍያና የዲሲፕሊን እርምጃ በድርጅቱ ደንብ ውስጥ ይካተታሉ፤ የጉዞ መስመር ካርታ ግን አሽከርካሪው ከጉዞ በፊት ከሚይዛቸው የጉዞ መረጃዎች አንዱ ነው። (📖 8.1.1)" }
+
+- code: q-8.1.1-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.1-F05"
+  text: { am: "ሰራተኛው ማድረግ ያለበትንና የሌለበትን ነገሮች የሚገልጸው የትኛው ነው?" }
+  options:
+    - { text: { am: "የድርጅቱ መመሪያዎችና ደንቦች" }, correct: true }
+    - { text: { am: "የጉዞ መስመር ካርታ" } }
+    - { text: { am: "የተሽከርካሪው የጥገና መዝገብ" } }
+    - { text: { am: "የእቃ መጫኛ ደረሰኝ" } }
+  explanation: { am: "ሰራተኛው ማድረግ ያለበትንና የሌለበትን ነገሮች የሚገልጹት የድርጅቱ መመሪያዎችና ደንቦች ናቸው። (📖 8.1.1)" }
+
+- code: q-8.1.1-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.1-F04 fact:8.1.1-F06"
+  text: { am: "በአንድ የትራንስፖርት ማህበር ለመቀጠር የሚፈልግ አሽከርካሪ ስለ ቅጥርና ስለ ደመወዝ ክፍያ ማወቅ ያለበትን በዋናነት የሚያገኘው ከየት ነው?" }
+  options:
+    - { text: { am: "ከማህበሩ መመሪያዎችና ደንቦች" }, correct: true }
+    - { text: { am: "ከተሳፋሪዎች ጋር ከሚያደርገው ውይይት" } }
+    - { text: { am: "ከተሽከርካሪው የቴክኒክና የጥገና መዝገብ" } }
+    - { text: { am: "ከጉዞ መስመር ካርታ" } }
+  explanation: { am: "የሰራተኞች ቅጥርና የደመወዝ ክፍያ በማህበሩ ወይም በድርጅቱ መመሪያዎችና ደንቦች ውስጥ ከተካተቱት ዋና ጉዳዮች ናቸው። (📖 8.1.1)" }
+
+- code: q-8.1.1-006
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.1.1-F07"
+  text: { am: "የዲሲፕሊን እርምጃ አወሳሰድ በድርጅቱ መመሪያዎችና ደንቦች ውስጥ ከሚካተቱ ዋና ጉዳዮች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የዲሲፕሊን እርምጃ አወሳሰድ በድርጅቱ ደንቦች ከተካተቱት ዋና ጉዳዮች አንዱ ነው። (📖 8.1.1)" }
+
+- code: q-8.1.1-007
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.1-F08"
+  text: { am: "በህዝብ ትራንስፖርት አገልግሎት ተሳፋሪዎች (ተገልጋዩ ህብረተሰብ) ምን እንዲያደርጉ ይጠበቃል?" }
+  options:
+    - { text: { am: "በአገልግሎቱ ውስጥ ተፈጻሚ የሆኑትን ደንቦችና መመሪያዎች አክብረው እንዲጠቀሙ" }, correct: true }
+    - { text: { am: "ደንቦቹ ሰራተኞችን ብቻ ስለሚመለከቱ አገልግሎቱን እንዳሻቸው እንዲጠቀሙ" } }
+    - { text: { am: "የራሳቸውን ደንብ አውጥተው በዚያው መሰረት አገልግሎቱን እንዲጠቀሙ" } }
+    - { text: { am: "ደንቦቹን የሚያከብሩት በፈለጉት ጊዜ ብቻ እንዲሆን" } }
+  explanation: { am: "ተገልጋዩ ህብረተሰብም በህዝብ ትራንስፖርት አገልግሎት ውስጥ ተፈጻሚ የሆኑትን ደንቦችና መመሪያዎች አክብሮ አገልግሎቱን እንዲጠቀም ይጠበቃል። (📖 8.1.1)" }
+
+- code: q-8.1.1-008
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.1.1-F08"
+  text: { am: "የድርጅቱ ደንቦችና መመሪያዎች የሚመለከቱት አገልግሎት ሰጪ ሰራተኞችን ብቻ ስለሆነ ተሳፋሪዎች ሊያከብሯቸው አይገደዱም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ተገልጋዩ ህብረተሰብም በአገልግሎቱ ውስጥ ተፈጻሚ የሆኑትን ደንቦችና መመሪያዎች አክብሮ መጠቀም ይጠበቅበታል። (📖 8.1.1)" }
+
+- code: q-8.1.1-009
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.1-F09"
+  text: { am: "በህዝብ ትራንስፖርት አገልግሎት ውስጥ የሚተገበሩ ደንቦችንና መመሪያዎችን በተመለከተ ትክክለኛው አባባል የትኛው ነው?" }
+  options:
+    - { text: { am: "እንደ ማህበሩ ወይም እንደ አሰሪው አካል ሊለያዩ ይችላሉ" }, correct: true }
+    - { text: { am: "በሁሉም ማህበራትና አሰሪዎች ዘንድ ምንጊዜም አንድ ዓይነት ናቸው" } }
+    - { text: { am: "እንደ ተሳፋሪው ፍላጎት በየቀኑ ይቀያየራሉ" } }
+    - { text: { am: "እንደ አሽከርካሪው የግል ምርጫ ይወሰናሉ" } }
+  explanation: { am: "በህዝብ ትራንስፖርት የሚተገበሩ ደንቦችና መመሪያዎች እንደ ማህበሩ ወይም እንደ አሰሪው አካል ሊለያዩ ይችላሉ። (📖 8.1.1)" }
+
+- code: q-8.1.1-010
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.1-F12"
+  text: { am: "በህዝብ ትራንስፖርት አገልግሎት ውስጥ የአሰሪውን ድርጅት ህግ፣ ደንብና መመሪያ ማክበር የሚጠበቅበት ማን ነው?" }
+  options:
+    - { text: { am: "አገልጋዩም ሆነ ተገልጋዩ" }, correct: true }
+    - { text: { am: "አገልጋዩ ብቻ" } }
+    - { text: { am: "ተገልጋዩ ብቻ" } }
+    - { text: { am: "የድርጅቱ ኃላፊዎችና ባለቤቶች ብቻ" } }
+  explanation: { am: "በህዝብ ትራንስፖርት አገልግሎት ውስጥ ያለ አገልጋይም ሆነ ተገልጋይ የአሰሪውን ድርጅት ህግ፣ ደንብና መመሪያ አክብሮ የዘርፉ ተጠቃሚ መሆን አለበት። (📖 8.1.1)" }
+
+- code: q-8.1.1-011
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.1-F08 fact:8.1.1-F12"
+  text: { am: "አንድ ተሳፋሪ «የማህበሩ ደንብ የሚመለከተው ሰራተኞችን ብቻ ነው» እያለ ደንቡን ለማክበር ፈቃደኛ አልሆነም። ትክክለኛው አስተያየት የትኛው ነው?" }
+  options:
+    - { text: { am: "ተገልጋዩም እንደ አገልጋዩ የድርጅቱን ደንብ አክብሮ አገልግሎቱን መጠቀም አለበት" }, correct: true }
+    - { text: { am: "ተሳፋሪው ትክክል ነው፤ ደንቡ የሚመለከተው ሰራተኞችን ብቻ ነው" } }
+    - { text: { am: "ተሳፋሪው ደንቡን ማክበር ያለበት ትኬት ከቆረጠ በኋላ ብቻ ነው" } }
+    - { text: { am: "ደንቡ የሚመለከተው የማህበሩ አባል የሆኑ መደበኛ ተሳፋሪዎችን ብቻ ነው" } }
+  explanation: { am: "የአሰሪውን ድርጅት ህግ፣ ደንብና መመሪያ ማክበር ያለበት አገልጋዩም ሆነ ተገልጋዩ ነው፤ ተሳፋሪውም ከዚህ ውጪ አይደለም። (📖 8.1.1)" }

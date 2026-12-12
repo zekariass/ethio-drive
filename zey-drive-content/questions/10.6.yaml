@@ -1,0 +1,174 @@
+# Questions whose primary book section is 10.6 (controlling conditions linked to accidents).
+# Written in our own words against facts/10.6.md. Upserted by code.
+
+- code: q-10.6-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.6-F01"
+  text: { am: "አሽከርካሪዎች ለትራፊክ አደጋ ከሚያጋልጡ ነገሮች ራሳቸውን ለመጠበቅ ምን መሆን አለባቸው?" }
+  options:
+    - { text: { am: "ጤናማ፣ ንቁና አስተዋይ" }, correct: true }
+    - { text: { am: "ፈጣንና ደፋር" } }
+    - { text: { am: "ሳያርፉ ረጅም ሰዓት የሚነዱ" } }
+    - { text: { am: "ከሌሎች ጋር የሚፎካከሩ" } }
+  explanation: { am: "አሽከርካሪዎች ለአደጋ ከሚያጋልጡ ነገሮች በመራቅ ራሳቸውን መጠበቅና ጤናማ፣ ንቁና አስተዋይ መሆን አለባቸው። (📖 10.6)" }
+
+- code: q-10.6-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.6-F02"
+  text: { am: "ከሚከተሉት ውስጥ ለትራፊክ አደጋ የመጋለጥን እድል የሚቀንሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "አልኮል ጠጥቶ አለማሽከርከር" }, correct: true }
+    - { text: { am: "ትንሽ አልኮል ጠጥቶ በዝግታ ማሽከርከር" } }
+    - { text: { am: "ጫት ቅሞ ማሽከርከር" } }
+    - { text: { am: "በሞባይል እያወሩ ማሽከርከር" } }
+  explanation: { am: "አልኮል ጠጥቶ አለማሽከርከር ለትራፊክ አደጋ የመጋለጥን እድል በእጅጉ ይቀንሳል። (📖 10.6)" }
+
+- code: q-10.6-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.6-F03"
+  text: { am: "ጫት ቅሞ በምርቃና ስሜት ማሽከርከርን በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ለአደጋ ስለሚያጋልጥ መወገድ አለበት" }, correct: true }
+    - { text: { am: "ንቃትን ስለሚጨምር ይመከራል" } }
+    - { text: { am: "በረጅም ጉዞ ላይ ብቻ ይፈቀዳል" } }
+    - { text: { am: "በቀን ጊዜ ከሆነ ችግር የለውም" } }
+  explanation: { am: "ጫት ቅሞ በምርቃና ስሜት ማሽከርከር ለአደጋ ስለሚያጋልጥ መወገድ አለበት። (📖 10.6)" }
+
+- code: q-10.6-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.6-F04"
+  text: { am: "ከባድ መድሃኒት የወሰደ አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "አለማሽከርከር" }, correct: true }
+    - { text: { am: "በዝግታ ማሽከርከር" } }
+    - { text: { am: "በከተማ ውስጥ ብቻ ማሽከርከር" } }
+    - { text: { am: "ቡና ጠጥቶ ማሽከርከር" } }
+  explanation: { am: "ከባድ መድሃኒት ወስዶ ማሽከርከር ለአደጋ ስለሚያጋልጥ አለማሽከርከር ያስፈልጋል። (📖 10.6)" }
+
+- code: q-10.6-005
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.6-F05"
+  text: { am: "በቂ እንቅልፍ ሳይተኙ ማሽከርከር ለትራፊክ አደጋ ያጋልጣል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በቂ እንቅልፍ ሳይተኙ አለማሽከርከር ለአደጋ የመጋለጥን እድል ይቀንሳል። (📖 10.6)" }
+
+- code: q-10.6-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.6-F06"
+  text: { am: "በንዴት ወይም በብስጭት ውስጥ ያለ አሽከርካሪ ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "በዚያ ሁኔታ ውስጥ ሆኖ አለማሽከርከር" }, correct: true }
+    - { text: { am: "ንዴቱን ለማብረድ በፍጥነት ማሽከርከር" } }
+    - { text: { am: "ጥሩንባ እያሰማ ማሽከርከር" } }
+    - { text: { am: "ሌሎችን እየቀደመ ማሽከርከር" } }
+  explanation: { am: "በንዴት ወይም በብስጭት ውስጥ ሆኖ ማሽከርከር ለአደጋ ስለሚያጋልጥ አለማሽከርከር ያስፈልጋል። (📖 10.6)" }
+
+- code: q-10.6-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.6-F08"
+  text: { am: "እያሽከረከሩ ከሚደረጉ ነገሮች ውስጥ ለአደጋ የሚያጋልጠው የትኛው ነው?" }
+  options:
+    - { text: { am: "በሞባይል ማውራት" }, correct: true }
+    - { text: { am: "ስፖኪዮን መመልከት" } }
+    - { text: { am: "ርቀትን መጠበቅ" } }
+    - { text: { am: "የፍጥነት ወሰንን ማክበር" } }
+  explanation: { am: "በሞባይል እያወሩ ማሽከርከር ለአደጋ ያጋልጣል። (📖 10.6)" }
+
+- code: q-10.6-008
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.6-F07"
+  text: { am: "እያሽከረከሩ ከተሳፋሪ ጋር ማውራት ለአደጋ የመጋለጥን እድል ይቀንሳል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እያሽከረከሩ ከተሳፋሪ ጋር አለማውራት ነው ለአደጋ የመጋለጥን እድል የሚቀንሰው። (📖 10.6)" }
+
+- code: q-10.6-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.6-F09"
+  text: { am: "ህመም እየተሰማው ያለ አሽከርካሪን በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ማሽከርከር የለበትም" }, correct: true }
+    - { text: { am: "በዝግታ ቢያሽከረክር ችግር የለውም" } }
+    - { text: { am: "አጭር ርቀት ብቻ ማሽከርከር ይችላል" } }
+    - { text: { am: "ረዳት ካለው ማሽከርከር ይችላል" } }
+  explanation: { am: "ህመም እየተሰማቸው ማሽከርከር ለአደጋ ስለሚያጋልጥ አሽከርካሪዎች በዚያ ሁኔታ ማሽከርከር የለባቸውም። (📖 10.6)" }
+
+- code: q-10.6-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.6-F10"
+  text: { am: "አሽከርካሪዎች ሊርቁት ከሚገባ ባህሪ አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ችኩልነት" }, correct: true }
+    - { text: { am: "ትዕግስት" } }
+    - { text: { am: "ጥንቃቄ" } }
+    - { text: { am: "አስተዋይነት" } }
+  explanation: { am: "ችኩልነት ለአደጋ ስለሚያጋልጥ አሽከርካሪዎች ከዚህ ባህሪ መራቅ አለባቸው። (📖 10.6)" }
+
+- code: q-10.6-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.6-F04 fact:10.6-F05 fact:10.6-F09"
+  text: { am: "አንድ አሽከርካሪ ታሞ ከባድ መድሃኒት ወስዷል፤ በዚያ ላይ ሌሊቱን በቂ እንቅልፍ አልተኛም። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "አለማሽከርከር" }, correct: true }
+    - { text: { am: "ፍጥነቱን ቀንሶ ማሽከርከር" } }
+    - { text: { am: "መስኮቱን ከፍቶ ማሽከርከር" } }
+    - { text: { am: "አጭር ርቀት ብቻ ማሽከርከር" } }
+  explanation: { am: "ህመም፣ ከባድ መድሃኒትና በቂ እንቅልፍ አለመተኛት እያንዳንዳቸው ለአደጋ ስለሚያጋልጡ በዚህ ሁኔታ ማሽከርከር አይገባም። (📖 10.6)" }

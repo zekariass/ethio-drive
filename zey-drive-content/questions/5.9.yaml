@@ -1,0 +1,80 @@
+# Questions whose primary book section is 5.9 (keeping trip information on file).
+# Written in our own words against facts/5.9.md. Upserted by code.
+
+- code: q-5.9-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.9-F01"
+  text: { am: "በጉዞ ላይ ያጋጠሙ እንቅፋቶችና ልዩ ልዩ ሁኔታዎች ምን መደረግ አለባቸው?" }
+  options:
+    - { text: { am: "ተመዝግበው በማህደር መቀመጥ" }, correct: true }
+    - { text: { am: "ወዲያውኑ መረሳት" } }
+    - { text: { am: "ለተሳፋሪዎች ብቻ መነገር" } }
+    - { text: { am: "አደጋ ካልደረሰ በስተቀር ችላ መባል" } }
+  explanation: { am: "በመንገድ ላይ ያጋጠሙ እንቅፋቶችና ልዩ ልዩ ሁኔታዎች ሁሉ ተመዝግበው በማህደር መቀመጥ አለባቸው። (📖 5.9)" }
+
+- code: q-5.9-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.9-F02 fact:5.9-F03"
+  text: { am: "አሽከርካሪዎች በጉዞ ያጋጠሟቸውን ችግሮች ለይተው ሲይዙ የትኞቹን ማካተት አለባቸው?" }
+  options:
+    - { text: { am: "የመንገድና የተሽከርካሪ ብልሽቶችንና ጉዞን የሚያደናቅፉ ችግሮችን" }, correct: true }
+    - { text: { am: "በጉዞ ላይ የሰሟቸውን የተሳፋሪዎችን የግል ጉዳዮችና ንግግሮች" } }
+    - { text: { am: "በመንገድ ዳር ያዩአቸውን የንግድ ማስታወቂያዎችና የሱቆች ስምና ዓይነት" } }
+    - { text: { am: "በጉዞ ላይ የተደመጡ የሬዲዮ ጣቢያዎችና የዘፈኖች ዝርዝር" } }
+  explanation: { am: "መስተካከል ያለባቸው የመንገድና የተሽከርካሪ ብልሽቶች እንዲሁም ተፈጥሯዊም ሆኑ ሰው ሰራሽ ጉዞን የሚያደናቅፉ ችግሮች ተለይተው ይያዛሉ። (📖 5.9)" }
+
+- code: q-5.9-003
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.9"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.9-F03"
+  text: { am: "በጉዞ መረጃ ውስጥ የሚመዘገቡት ተፈጥሯዊ እንቅፋቶች ብቻ ናቸው፤ ሰው ሰራሽ እንቅፋቶች አይመዘገቡም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ተፈጥሯዊም ሆኑ ሰው ሰራሽ ጉዞን የሚያደናቅፉ ችግሮች ሁሉ ተለይተው ይያዛሉ። (📖 5.9)" }
+
+- code: q-5.9-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.9-F04"
+  text: { am: "በጉዞ ያጋጠሙ ችግሮችን መዝግቦ መያዝ በዋናነት የሚጠቅመው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ለቀጣዩ ጉዞ መፍትሄ ለመውሰድ" }, correct: true }
+    - { text: { am: "ጥፋተኛውን አሽከርካሪ ለመቅጣት ብቻ" } }
+    - { text: { am: "የድርጅቱን ማህደር ለመሙላት ብቻ" } }
+    - { text: { am: "የተሽከርካሪውን የሽያጭ ዋጋ ለመጨመር" } }
+  explanation: { am: "የተመዘገበው የጉዞ መረጃ ለቀጣዩ ጉዞ የመፍትሄ እርምጃ ለመውሰድ ይረዳል። (📖 5.9)" }
+
+- code: q-5.9-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.9-F05"
+  text: { am: "ለጉዞ መረጃ አያያዝ ትኩረት መስጠት ያለበት ማን ነው?" }
+  options:
+    - { text: { am: "የሚመለከታቸው አካላት ሁሉ" }, correct: true }
+    - { text: { am: "የትራፊክ ፖሊስ ብቻ" } }
+    - { text: { am: "ተሳፋሪዎች ብቻ" } }
+    - { text: { am: "የተሽከርካሪው ጋራዥ ብቻ" } }
+  explanation: { am: "የጉዞ መረጃ ለቀጣዩ ጉዞ መፍትሄ ለመውሰድ ስለሚረዳ የሚመለከታቸው አካላት ሁሉ ለአያያዙ ትኩረት መስጠት አለባቸው። (📖 5.9)" }

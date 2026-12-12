@@ -1,0 +1,112 @@
+# Questions whose primary book section is 4.2.5 (preventing the spread of HIV/AIDS).
+# Written in our own words against facts/4.2.5.md. Upserted by code.
+
+- code: q-4.2.5-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.5-F03"
+  text: { am: "አሽከርካሪዎች በተግባር እንዲያውሉ የሚጠበቁት የኤች አይ ቪ ኤድስ መከላከያ መርሆች ስንት ናቸው?" }
+  options:
+    - { text: { am: "ሶስት" }, correct: true }
+    - { text: { am: "ሁለት" } }
+    - { text: { am: "አራት" } }
+    - { text: { am: "አምስት" } }
+  explanation: { am: "አሽከርካሪዎች ሶስቱን የኤች አይ ቪ ኤድስ መከላከያ መርሆች፣ ማለትም መታቀብን፣ መወሰንንና መጠቀምን በተግባር ማዋል አለባቸው። (📖 4.2.5)" }
+
+- code: q-4.2.5-002
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.5-F03"
+  text: { am: "አሽከርካሪዎች ራሳቸውንና ሌሎችን ከኤች አይ ቪ ኤድስ የመጠበቅ ኃላፊነታቸውን የሚወጡት እንዴት ነው?" }
+  options:
+    - { text: { am: "ሶስቱን የመከላከያ መርሆች በተግባር በማዋል" }, correct: true }
+    - { text: { am: "ኃላፊነቱን ሙሉ በሙሉ ለጤና ባለሙያዎች በመተው" } }
+    - { text: { am: "መርሆቹን ለሌሎች ብቻ በመምከር" } }
+    - { text: { am: "በሽታው እንደማይመለከታቸው በማሰብ" } }
+  explanation: { am: "አሽከርካሪዎች ራሳቸውንና ሌሎችን የመጠበቅ ኃላፊነት እንዳለባቸው ተገንዝበው ሶስቱን የመከላከያ መርሆች በተግባር ማዋል አለባቸው። (📖 4.2.5)" }
+
+- code: q-4.2.5-003
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.5-F04"
+  text: { am: "ከኤች አይ ቪ ኤድስ መከላከያ መርሆች መካከል «መታቀብ» ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ከጋብቻ በፊት ግንኙነት አለመፈጸም" }, correct: true }
+    - { text: { am: "ለትዳር ጓደኛ ብቻ ታማኝ መሆን" } }
+    - { text: { am: "ኮንዶምን በአግባቡ ሁልጊዜ መጠቀም" } }
+    - { text: { am: "በየጊዜው የህክምና ምርመራ ማድረግ" } }
+  explanation: { am: "መታቀብ ከጋብቻ በፊት የግብረ ስጋ ግንኙነት አለመፈጸም ነው፤ ታማኝነት መወሰን፣ ኮንዶም ደግሞ መጠቀም በሚባሉት መርሆች ስር ይገኛሉ። (📖 4.2.5)" }
+
+- code: q-4.2.5-004
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.5-F05"
+  text: { am: "«መወሰን» የተባለው የመከላከያ መርህ ምንን ያመለክታል?" }
+  options:
+    - { text: { am: "ለትዳር ጓደኛ ታማኝ መሆንን" }, correct: true }
+    - { text: { am: "ከጋብቻ በፊት ግንኙነት አለመፈጸምን" } }
+    - { text: { am: "ኮንዶምን በአግባቡ መጠቀምን" } }
+    - { text: { am: "ስለ በሽታው ሌሎችን ማስተማርን" } }
+  explanation: { am: "መወሰን ለትዳር ጓደኛ ታማኝ መሆንና ከትዳር ጓደኛ ውጭ የግብረ ስጋ ግንኙነት አለመፈጸም ነው። (📖 4.2.5)" }
+
+- code: q-4.2.5-005
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.5-F06"
+  text: { am: "«መጠቀም» የተባለው የመከላከያ መርህ ምንን ያመለክታል?" }
+  options:
+    - { text: { am: "ኮንዶምን በአግባቡ መጠቀምን" }, correct: true }
+    - { text: { am: "ከጋብቻ በፊት ግንኙነት አለመፈጸምን" } }
+    - { text: { am: "ለትዳር ጓደኛ ታማኝ መሆንን" } }
+    - { text: { am: "መድሃኒትን ያለ ሀኪም ትዕዛዝ መውሰድን" } }
+  explanation: { am: "መጠቀም ኮንዶምን በአግባቡ በመጠቀም ጥንቃቄ የተሞላበት ግንኙነት በማድረግ ራስንና ሌሎችን መጠበቅ ነው። (📖 4.2.5)" }
+
+- code: q-4.2.5-006
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.5-F04 fact:4.2.5-F05 fact:4.2.5-F06"
+  text: { am: "ከሚከተሉት ውስጥ ከሶስቱ የኤች አይ ቪ ኤድስ መከላከያ መርሆች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "መመርመር" }, correct: true }
+    - { text: { am: "መታቀብ" } }
+    - { text: { am: "መወሰን" } }
+    - { text: { am: "መጠቀም" } }
+  explanation: { am: "ሶስቱ የመከላከያ መርሆች መታቀብ፣ መወሰንና መጠቀም ናቸው። (📖 4.2.5)" }
+
+- code: q-4.2.5-007
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.5-F05 fact:4.2.5-F04"
+  text: { am: "ለትዳር ጓደኛ ታማኝ መሆን «መታቀብ» በሚለው የመከላከያ መርህ ስር ይመደባል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ለትዳር ጓደኛ ታማኝ መሆን መወሰን ይባላል፤ መታቀብ ከጋብቻ በፊት ግንኙነት አለመፈጸም ነው። (📖 4.2.5)" }

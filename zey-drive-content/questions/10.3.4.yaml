@@ -1,0 +1,586 @@
+# Questions whose primary book section is 10.3.4 (driving on different road types and terrain).
+# Written in our own words against facts/10.3.4.md. Upserted by code.
+
+- code: q-10.3.4-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F02"
+  text: { am: "በአደገኛ ቁልቁለት ላይ አደጋን ለመከላከል የተሽከርካሪውን ምን ግምት ውስጥ አስገብቶ በጥንቃቄ ማሽከርከር ያስፈልጋል?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን ጭነት" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ቀለም" } }
+    - { text: { am: "የጉዞውን መድረሻ" } }
+    - { text: { am: "የተሽከርካሪውን የተመረተበትን ዓመት" } }
+  explanation: { am: "በአደገኛ ቁልቁለት ላይ የተሽከርካሪውን ጭነት ግምት ውስጥ አስገብቶ በጥንቃቄ ማሽከርከር አደጋን ይከላከላል። (📖 10.3.4)" }
+
+- code: q-10.3.4-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F03 fact:10.3.4-F04"
+  text: { am: "አደገኛ ቁልቁለት ላይ ሲደርሱ ከሚወሰዱት ጥንቃቄዎች ውስጥ የትኛው ይገኝበታል?" }
+  options:
+    - { text: { am: "የመንገዱን አደገኛነት ተረድቶ ፍጥነትን መቀነስ" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ ቁልቁለቱን በአጭር ጊዜ ቶሎ መጨረስ" } }
+    - { text: { am: "ማርሹን ነጻ አድርጎ ተሽከርካሪውን ቁልቁል መልቀቅ" } }
+    - { text: { am: "ሞተሩን አጥፍቶ በፍሬን ብቻ መውረድ" } }
+  explanation: { am: "በአደገኛ ቁልቁለት ላይ የመንገዱን ሁኔታና አደገኛነት መረዳትና የተሽከርካሪውን ፍጥነት መቀነስ ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F05"
+  text: { am: "አደገኛ ቁልቁለት መውረድ ከመጀመርዎ በፊት ምን ዓይነት ማርሽ ማስገባት ያስፈልጋል?" }
+  options:
+    - { text: { am: "ተመጣጣኝ ከባድ ማርሽ" }, correct: true }
+    - { text: { am: "5ኛ ማርሽ" } }
+    - { text: { am: "ነጻ (ዜሮ) ማርሽ" } }
+    - { text: { am: "የኋላ ማርሽ" } }
+  explanation: { am: "ቁልቁለቱን መውረድ ከመጀመር በፊት ተመጣጣኝ ከባድ ማርሽ ማስገባት ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F06"
+  text: { am: "በአደገኛ ቁልቁለት ላይ ፍሬንን እንዴት መጠቀም ያስፈልጋል?" }
+  options:
+    - { text: { am: "ፍጥነቱ ሲጨምር ቀስ በቀስ መያዝ፣ ሲቀንስ ቀስ በቀስ መልቀቅ" }, correct: true }
+    - { text: { am: "ቁልቁለቱ እስኪያልቅ ድረስ ፍሬኑን ሳያቋርጡ አጥብቆ ረግጦ መያዝ" } }
+    - { text: { am: "ፍጥነቱ በጣም ሲጨምር ብቻ ፍሬኑን በድንገት ሙሉ በሙሉ መርገጥ" } }
+    - { text: { am: "የእግር ፍሬንን ትቶ በእጅ ፍሬን ብቻ መቆጣጠር" } }
+  explanation: { am: "ቀኝ እግርን በፍሬን ፔዳል ላይ አድርጎ ፍጥነቱ ሲጨምር ፍሬኑን ቀስ በቀስ መያዝ፣ ፍጥነቱ ሲቀንስ ደግሞ ቀስ በቀስ መልቀቅ ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F06"
+  text: { am: "በአደገኛ ቁልቁለት ላይ ቀኝ እግር የት መሆን አለበት?" }
+  options:
+    - { text: { am: "በፍሬን ፔዳል ላይ" }, correct: true }
+    - { text: { am: "በነዳጅ መስጫ ፔዳል ላይ" } }
+    - { text: { am: "በፍሪሲዮን ፔዳል ላይ" } }
+    - { text: { am: "በተሽከርካሪው ወለል ላይ" } }
+  explanation: { am: "በአደገኛ ቁልቁለት ላይ ፍጥነቱን ለመቆጣጠር ቀኝ እግር በፍሬን ፔዳል ላይ መሆን አለበት። (📖 10.3.4)" }
+
+- code: q-10.3.4-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F07"
+  text: { am: "በአደገኛ ቁልቁለት ላይ ፍሪሲዮንንና ማርሽን በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍሪሲዮን አለመርገጥ፤ ማርሽ አለመጨመርም አለመቀነስም" }, correct: true }
+    - { text: { am: "ፍሪሲዮን እየረገጡ በየጊዜው ማርሽ እየቀነሱ መውረድ" } }
+    - { text: { am: "ፍሪሲዮን ረግጦ ይዞ ማርሹን ነጻ አድርጎ እየተንሸራተቱ መውረድ" } }
+    - { text: { am: "ፍጥነቱ በጨመረ ቁጥር ማርሽ እየጨመሩ መውረድ" } }
+  explanation: { am: "በአደገኛ ቁልቁለት ላይ ፍሪሲዮን አይረገጥም፤ ማርሽም አይጨመርም አይቀነስም። (📖 10.3.4)" }
+
+- code: q-10.3.4-007
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.4-F07"
+  text: { am: "አደገኛ ቁልቁለት እየወረዱ ሳለ ፍሪሲዮኑን ረግጦ ማርሽ መቀየር ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በአደገኛ ቁልቁለት ላይ ፍሪሲዮን አለመርገጥና ማርሽ አለመቀየር ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F08"
+  text: { am: "ተሽከርካሪው የሞተር ፍሬን ካለው በአደገኛ ቁልቁለት ላይ እንዴት ይጠቀሙበታል?" }
+  options:
+    - { text: { am: "ለአጭር ሰከንዶች እየያዙ በመልቀቅ" }, correct: true }
+    - { text: { am: "ቁልቁለቱ እስኪያልቅ ሳይለቁ በመያዝ" } }
+    - { text: { am: "ቁልቁለቱ ካለቀ በኋላ ብቻ በመጠቀም" } }
+    - { text: { am: "ፈጽሞ ባለመጠቀም" } }
+  explanation: { am: "የሞተር ፍሬን ካለ ለአጭር ሰከንዶች እየያዙ መልቀቅ ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F10"
+  text: { am: "ማየት በሚያስቸግር ጠመዝማዛ ቁልቁለት ላይ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ጥሩንባ ማሰማት" }, correct: true }
+    - { text: { am: "ፍጥነት ጨምሮ ቶሎ ማለፍ" } }
+    - { text: { am: "የመንገዱን መሀል ይዞ መሄድ" } }
+    - { text: { am: "ማርሹን ነጻ አድርጎ መውረድ" } }
+  explanation: { am: "ማየት በሚያስቸግር ጠመዝማዛ ቁልቁለት ላይ ለሌሎች ለማሳወቅ ጥሩንባ ማሰማት ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F11"
+  text: { am: "የተጫነ ተሽከርካሪን ቁልቁለት ላይ ማቆምን በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከአቅም በላይ ካልሆነ በስተቀር አለማቆም" }, correct: true }
+    - { text: { am: "ጭነቱ ምንም ቢሆን በፈለጉት ጊዜና ቦታ ማቆም ይቻላል" } }
+    - { text: { am: "በምሽት ጊዜ ብቻ ማቆም ይቻላል" } }
+    - { text: { am: "ሞተሩን ካጠፉና ማርሽ ካስገቡ ማቆም ይቻላል" } }
+  explanation: { am: "ከአቅም በላይ ካልሆነ በስተቀር የተጫነ ተሽከርካሪን ቁልቁለት ላይ ማቆም አይገባም። (📖 10.3.4)" }
+
+- code: q-10.3.4-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F12"
+  text: { am: "በአደገኛ ቁልቁለት ላይ መታጠፊያዎች ሲደርሱ መሪውን እንዴት ይጠቀማሉ?" }
+  options:
+    - { text: { am: "በትክክለኛ ግምት" }, correct: true }
+    - { text: { am: "በአንድ እጅ በፍጥነት" } }
+    - { text: { am: "እስከ መጨረሻው በድንገት በማዞር" } }
+    - { text: { am: "ሳያዞሩ በፍሬን ብቻ" } }
+  explanation: { am: "በአደገኛ ቁልቁለት መታጠፊያዎች ላይ መሪውን በትክክለኛ ግምት መጠቀም ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F13"
+  text: { am: "አደገኛ ቁልቁለት እየወረዱ ሳለ ዳገት የሚወጣ ተሽከርካሪ ሲገጥምዎ ቅድሚያ ያለው የትኛው ነው?" }
+  options:
+    - { text: { am: "ዳገት የሚወጣው ተሽከርካሪ" }, correct: true }
+    - { text: { am: "ቁልቁለት የሚወርደው ተሽከርካሪ" } }
+    - { text: { am: "ቀድሞ ጥሩንባ ያሰማው ተሽከርካሪ" } }
+    - { text: { am: "ጭነት የሌለበት ተሽከርካሪ" } }
+  explanation: { am: "በአደገኛ ቁልቁለት ላይ ዳገት ለሚወጣ ተሽከርካሪ ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-013
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F06 fact:10.3.4-F07"
+  text: { am: "አንድ የጭነት ተሽከርካሪ አሽከርካሪ አደገኛ ቁልቁለት ላይ እየወረደ ሳለ ፍጥነቱ መጨመር ጀመረ። ትክክለኛው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍሪሲዮን ሳይረግጡ ፍሬኑን ቀስ በቀስ መያዝ" }, correct: true }
+    - { text: { am: "ፍሪሲዮን ረግጦ በፍጥነት ማርሽ እየቀነሱ መውረድ" } }
+    - { text: { am: "ፍሬኑን በአንድ ጊዜ ሙሉ በሙሉ ረግጦ አጥብቆ መያዝ" } }
+    - { text: { am: "ማርሹን ነጻ አድርጎ የእጅ ፍሬኑን ቀስ ብሎ መያዝ" } }
+  explanation: { am: "በአደገኛ ቁልቁለት ላይ ፍጥነቱ ሲጨምር ፍሬኑ ቀስ በቀስ ይያዛል፤ ፍሪሲዮን አይረገጥም፣ ማርሽም አይቀየርም። (📖 10.3.4)" }
+
+- code: q-10.3.4-014
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F09 fact:10.3.4-F16 fact:10.3.4-F30"
+  text: { am: "በአደገኛ ቁልቁለት፣ በዳገትና በጠመዝማዛ መንገድ ላይ በጋራ የሚመከረው ጥንቃቄ የትኛው ነው?" }
+  options:
+    - { text: { am: "ረድፍን ጠብቆ ማሽከርከር" }, correct: true }
+    - { text: { am: "ፍጥነትን መጨመር" } }
+    - { text: { am: "በየጊዜው ማርሽ መቀየር" } }
+    - { text: { am: "ሌሎችን መቅደም" } }
+  explanation: { am: "በአደገኛ ቁልቁለት፣ በዳገትና በጠመዝማዛ መንገድ ላይ ረድፍን ጠብቆ ማሽከርከር ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-015
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F14"
+  text: { am: "ዳገት ላይ በጥንቃቄ ማሽከርከር የሚያስፈልገው ተሽከርካሪው ምን እንዳይሆን ነው?" }
+  options:
+    - { text: { am: "ወደ ኋላ እንዳይንሸራተት ወይም እንዳይቆም" }, correct: true }
+    - { text: { am: "ፍጥነቱ ከተፈቀደው የፍጥነት ወሰን በላይ እንዳይሆን" } }
+    - { text: { am: "የፍሬን ሸራው ቶሎ ተበልቶ እንዳያልቅ" } }
+    - { text: { am: "ጎማዎቹ ከመንገዱ ጋር ተፋጭተው ከመጠን በላይ እንዳይሞቁ" } }
+  explanation: { am: "ዳገት ላይ ተሽከርካሪው ወደ ኋላ እንዳይንሸራተት ወይም ዳገቱ ላይ እንዳይቆም በጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-016
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F15"
+  text: { am: "ዳገት መውጣት ከመጀመርዎ በፊት ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "የመንገዱን አስቸጋሪነት ተረድቶ ተመጣጣኝ ማርሽ መጠቀም" }, correct: true }
+    - { text: { am: "ማርሹን ነጻ አድርጎ ከሩቅ ርቀት በቁልቁለቱ ፍጥነት መሰብሰብ" } }
+    - { text: { am: "ሞተሩን ለጥቂት ደቂቃዎች አጥፍቶ ከዳገቱ ስር ቆሞ ማቀዝቀዝ" } }
+    - { text: { am: "ዳገቱ ምንም ቢሆን ከፍተኛውን 5ኛ ማርሽ አስገብቶ መውጣት" } }
+  explanation: { am: "ዳገቱን መውጣት ከመጀመር በፊት የመንገዱን አስቸጋሪነት ተረድቶ ተመጣጣኝ ማርሽ መጠቀም ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-017
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F17"
+  text: { am: "በአደገኛ ዳገት ላይ የማይፈቀደው የትኛው ነው?" }
+  options:
+    - { text: { am: "መቅደም" }, correct: true }
+    - { text: { am: "ረድፍን ጠብቆ መሄድ" } }
+    - { text: { am: "ጥሩንባ ማሰማት" } }
+    - { text: { am: "የሞተሩን ሙቀት መከታተል" } }
+  explanation: { am: "በአደገኛ ዳገት ላይ መቅደም አይገባም፤ ረድፍን መጠበቅ፣ ጥሩንባ ማሰማትና የሞተሩን ሙቀት መከታተል ግን ይመከራሉ። (📖 10.3.4)" }
+
+- code: q-10.3.4-018
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.4-F17"
+  text: { am: "ዳገቱ አደገኛ ቢሆንም መንገዱ ነጻ ከመሰለ መቅደም ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በአደገኛ ዳገት ላይ መቅደም አይገባም። (📖 10.3.4)" }
+
+- code: q-10.3.4-019
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F18"
+  text: { am: "ዳገት ሲወጡ ጥሩንባ የሚያሰሙት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ቅድሚያ ለማግኘት" }, correct: true }
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ ለመቅደም" } }
+    - { text: { am: "የሞተሩን ሙቀት ለማሳወቅ" } }
+    - { text: { am: "ከኋላ ያሉትን ለማስቆም" } }
+  explanation: { am: "ዳገት ሲወጡ ቅድሚያ ለማግኘት ጥሩንባ ማሰማት ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-020
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F19"
+  text: { am: "ዳገት ሲወጡ ማርሽ መቀነስ ሲያስፈልግ ፍሪሲዮንን እንዴት ይጠቀማሉ?" }
+  options:
+    - { text: { am: "የፍሪሲዮን ፔዳሉን በፍጥነት ረግጦ ማርሽ ማስገባት" }, correct: true }
+    - { text: { am: "የፍሪሲዮን ፔዳሉን ቀስ ብሎ ረግጦ ቆይቶ ማስገባት" } }
+    - { text: { am: "ፍሪሲዮን ሳይረግጡ ማርሹን መቀየር" } }
+    - { text: { am: "ተሽከርካሪውን ሙሉ በሙሉ አቁሞ ማርሽ መቀየር" } }
+  explanation: { am: "ዳገት ላይ ማርሽ መቀነስ ሲያስፈልግ የፍሪሲዮን ፔዳሉን በፍጥነት ረግጦ ማርሽ ማስገባት ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-021
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F20"
+  text: { am: "ዳገት ሲወጡ የሞተሩን የሙቀት መጠን በምን ይከታተላሉ?" }
+  options:
+    - { text: { am: "በዳሽ ቦርዱ መቆጣጠሪያ ጌጅ" }, correct: true }
+    - { text: { am: "በስፖኪዮ" } }
+    - { text: { am: "የሞተሩን ክዳን በመክፈት" } }
+    - { text: { am: "በጥሩንባ ድምጽ" } }
+  explanation: { am: "ዳገት ሲወጡ የሞተሩን የሙቀት መጠን በዳሽ ቦርዱ መቆጣጠሪያ ጌጅ መከታተል ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-022
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F22 fact:10.3.4-F23"
+  text: { am: "ዳገት ሲወጡ ከፊትና ከኋላ ያሉትን ተሽከርካሪዎች በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከኋላ ያለውን በስፖኪዮ መከታተል፤ ከፊት ያለውን ተጠግቶ አለማሽከርከር" }, correct: true }
+    - { text: { am: "ከፊት ያለውን በቅርብ ርቀት ተጠግቶ መከተል፤ ከኋላ ያለውን አለመከታተል" } }
+    - { text: { am: "ከኋላ ያለው እንዲቀድም መቆም፤ ከፊት ያለውን መቅደም" } }
+    - { text: { am: "ከፊት ያለውን ጥሩንባ አሰምቶ መቅደም፤ ከኋላ ያለውን ጨርሶ አለመከታተል" } }
+  explanation: { am: "ዳገት ሲወጡ ከኋላ የሚከተለውን ተሽከርካሪ በስፖኪዮ መከታተልና ከፊት የሚንቀሳቀስ ተሽከርካሪ ካለ ተጠግቶ አለማሽከርከር ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-023
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.4-F23"
+  text: { am: "ዳገት ሲወጡ ከፊት የሚንቀሳቀስ ተሽከርካሪ ካለ ተጠግቶ አለማሽከርከር ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ዳገት ላይ ከፊት የሚንቀሳቀስ ተሽከርካሪን ተጠግቶ ማሽከርከር አይገባም። (📖 10.3.4)" }
+
+- code: q-10.3.4-024
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F24"
+  text: { am: "የሚያንሸራትት መንገድ ላይ የጎማዎቹን ምን ማረጋገጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ጥርሳቸው በጥሩ ሁኔታ ላይ መሆኑን" }, correct: true }
+    - { text: { am: "ቀለማቸውና ቅርጻቸው አንድ ዓይነት መሆኑን" } }
+    - { text: { am: "የተመረቱበትን ሀገርና ዓመት" } }
+    - { text: { am: "የተገዙበትን ዋጋ" } }
+  explanation: { am: "በሚያንሸራትት መንገድ ላይ የጎማዎቹ ጥርስ በጥሩ ሁኔታ ላይ መሆኑን ማረጋገጥ ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-025
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F25"
+  text: { am: "በሚያንሸራትት መንገድ ላይ ምን ዓይነት ማርሽ መጠቀም ይመከራል?" }
+  options:
+    - { text: { am: "ከባድ ማርሽ" }, correct: true }
+    - { text: { am: "5ኛ ማርሽ" } }
+    - { text: { am: "ነጻ (ዜሮ) ማርሽ" } }
+    - { text: { am: "የኋላ ማርሽ" } }
+  explanation: { am: "በሚያንሸራትት መንገድ ላይ ከባድ ማርሽ መጠቀም ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-026
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F26"
+  text: { am: "ተሽከርካሪው ሪዱታ ካለው በተለይ መጠቀም የሚመከረው በየትኛው መንገድ ላይ ነው?" }
+  options:
+    - { text: { am: "በሚያንሸራትት መንገድ ላይ" }, correct: true }
+    - { text: { am: "በደረቅና ቀጥ ያለ አስፋልት ላይ" } }
+    - { text: { am: "በከተማ ውስጥ ትራፊክ ባነሰበት ጊዜ" } }
+    - { text: { am: "በተሽከርካሪ ማቆሚያ ቦታ ውስጥ" } }
+  explanation: { am: "ተሽከርካሪው ሪዱታ ካለው በሚያንሸራትት መንገድ ላይ መጠቀም ይመከራል። (📖 10.3.4)" }
+
+- code: q-10.3.4-027
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F27"
+  text: { am: "በሚያንሸራትት መንገድ ላይ መሪውን እንዴት መያዝ ያስፈልጋል?" }
+  options:
+    - { text: { am: "አጥብቆ" }, correct: true }
+    - { text: { am: "ልቅ አድርጎ በአንድ እጅ" } }
+    - { text: { am: "ከውስጥ በኩል" } }
+    - { text: { am: "እያወላወሉ" } }
+  explanation: { am: "በሚያንሸራትት መንገድ ላይ መሪውን አጥብቆ መያዝ ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-028
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F28"
+  text: { am: "በሚያንሸራትት መንገድ ላይ በጠባብ ቦታ የማይመከረው የትኛው ነው?" }
+  options:
+    - { text: { am: "መሪውን እስከ መጨረሻው ማዞር" }, correct: true }
+    - { text: { am: "መሪውን በሁለት እጅ አጥብቆ መያዝ" } }
+    - { text: { am: "ከባድ ማርሽ አስገብቶ መጓዝ" } }
+    - { text: { am: "ማርሽ ሳይቀይሩ በዚያው መጓዝ" } }
+  explanation: { am: "በሚያንሸራትት መንገድ ላይ በጠባብ ቦታ መሪውን ወደ አንድ አቅጣጫ እስከ መጨረሻው ማዞር አይገባም። (📖 10.3.4)" }
+
+- code: q-10.3.4-029
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F29"
+  text: { am: "በሚያንሸራትት መንገድ ላይ ማርሽን በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ማርሽ አለመቀየር" }, correct: true }
+    - { text: { am: "በየጊዜው ማርሽ መቀየር" } }
+    - { text: { am: "ማርሹን ነጻ ማድረግ" } }
+    - { text: { am: "ፍጥነት ሲጨምር ማርሽ መጨመር" } }
+  explanation: { am: "በሚያንሸራትት መንገድ ላይ ማርሽ አለመቀየር ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-030
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F25 fact:10.3.4-F27 fact:10.3.4-F29"
+  text: { am: "ዝናብ ያንሸራተተውን መንገድ የሚያቋርጥ የጭነት ተሽከርካሪ አሽከርካሪ ከሚከተሉት ውስጥ የትኛውን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ከባድ ማርሽ ይዞ፣ መሪውን አጥብቆ፣ ማርሽ ሳይቀይር መጓዝ" }, correct: true }
+    - { text: { am: "5ኛ ማርሽ አስገብቶ፣ መሪውን ልቅ አድርጎ መጓዝ" } }
+    - { text: { am: "በየጊዜው ማርሽ እየቀየረ፣ መሪውን እያወላወለ መጓዝ" } }
+    - { text: { am: "ማርሹን ነጻ አድርጎ፣ ፍጥነቱን በፍሬን ብቻ እየያዘ መጓዝ" } }
+  explanation: { am: "በሚያንሸራትት መንገድ ላይ ከባድ ማርሽ መጠቀም፣ መሪውን አጥብቆ መያዝና ማርሽ አለመቀየር ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-031
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F32"
+  text: { am: "ጠመዝማዛ መንገድ ላይ ከሚወሰዱ ጥንቃቄዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍጥነትን መቀነስ" }, correct: true }
+    - { text: { am: "ፍጥነትን መጨመር" } }
+    - { text: { am: "ረድፍ መቀያየር" } }
+    - { text: { am: "ኩርባ ላይ መቅደም" } }
+  explanation: { am: "ጠመዝማዛ መንገድ ላይ ፍጥነትን መቀነስ ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-032
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.4-F31"
+  text: { am: "ጠመዝማዛ መንገድ ላይ የማስጠንቀቂያ ድምጽ ማሰማት ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጠመዝማዛ መንገድ ላይ የማስጠንቀቂያ ድምጽ ማሰማት ሌሎች መኖርዎን እንዲያውቁ ያደርጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-033
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F33"
+  text: { am: "ጠመዝማዛ መንገድ ላይ ኩርባውን እንዴት መዞር ያስፈልጋል?" }
+  options:
+    - { text: { am: "መሪውን አስፍቶ በማዞር" }, correct: true }
+    - { text: { am: "መሪውን በድንገት እስከ መጨረሻው በማዞር" } }
+    - { text: { am: "ፍጥነት ጨምሮ መሀል መስመሩን በማቋረጥ" } }
+    - { text: { am: "መሪውን በአንድ እጅ ይዞ በማዞር" } }
+  explanation: { am: "ጠመዝማዛ መንገድ ላይ ኩርባውን መሪውን አስፍቶ በማዞር መዞር ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-034
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F34"
+  text: { am: "ጠመዝማዛ መንገድ ላይ ከኋላ ያለውን የትራፊክ እንቅስቃሴ በምን ይከታተላሉ?" }
+  options:
+    - { text: { am: "በስፖኪዮ" }, correct: true }
+    - { text: { am: "በግንባር መስታወት" } }
+    - { text: { am: "በዳሽ ቦርዱ ጌጅ" } }
+    - { text: { am: "በጥሩንባ ድምጽ" } }
+  explanation: { am: "ጠመዝማዛ መንገድ ላይ ከኋላ ያለውን የትራፊክ እንቅስቃሴ በስፖኪዮ መከታተል ያስፈልጋል። (📖 10.3.4)" }
+
+- code: q-10.3.4-035
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F35 fact:10.3.4-F34 fact:10.3.4-F30 fact:10.3.4-F31"
+  text: { am: "ከሚከተሉት ውስጥ በጠመዝማዛ መንገድ ላይ የማይገባው የትኛው ነው?" }
+  options:
+    - { text: { am: "ኩርባ ላይ ተሽከርካሪን መቅደም" }, correct: true }
+    - { text: { am: "ከኋላ ያለውን ትራፊክ በስፖኪዮ መከታተል" } }
+    - { text: { am: "ረድፍን መያዝ" } }
+    - { text: { am: "የማስጠንቀቂያ ድምጽ ማሰማት" } }
+  explanation: { am: "ጠመዝማዛ መንገድ ላይ ረድፍን መያዝ፣ የማስጠንቀቂያ ድምጽ ማሰማትና ከኋላ ያለውን ትራፊክ በስፖኪዮ መከታተል ያስፈልጋል፤ ኩርባ ላይ መቅደም ግን አይገባም። (📖 10.3.4)" }
+
+- code: q-10.3.4-036
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F33 fact:10.3.4-F35"
+  text: { am: "መሪውን አስፍቶ ማዞርና ኩርባ ላይ አለመቅደም የሚመከሩት በየትኛው የመንገድ ዓይነት ላይ ነው?" }
+  options:
+    - { text: { am: "በጠመዝማዛ መንገድ" }, correct: true }
+    - { text: { am: "በሚያንሸራትት መንገድ" } }
+    - { text: { am: "በዳገታማ መንገድ" } }
+    - { text: { am: "በቀጥተኛ የከተማ መንገድ" } }
+  explanation: { am: "መሪውን አስፍቶ ማዞርና ኩርባ ላይ አለመቅደም ለጠመዝማዛ መንገድ የተሰጡ ጥንቃቄዎች ናቸው። (📖 10.3.4)" }
+
+- code: q-10.3.4-037
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.4-F26 fact:10.3.4-F29"
+  text: { am: "ሪዱታ መጠቀምና ማርሽ አለመቀየር በጋራ የሚመከሩት በየትኛው የመንገድ ዓይነት ላይ ነው?" }
+  options:
+    - { text: { am: "በሚያንሸራትት መንገድ" }, correct: true }
+    - { text: { am: "በጠመዝማዛ መንገድ" } }
+    - { text: { am: "በዳገታማ መንገድ" } }
+    - { text: { am: "በቀጥተኛ የከተማ መንገድ" } }
+  explanation: { am: "ተሽከርካሪው ሪዱታ ካለው መጠቀምና ማርሽ አለመቀየር ለሚያንሸራትት መንገድ የተሰጡ ጥንቃቄዎች ናቸው። (📖 10.3.4)" }

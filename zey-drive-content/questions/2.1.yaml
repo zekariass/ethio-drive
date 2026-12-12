@@ -1,0 +1,318 @@
+# Questions whose primary book section is 2.1 (the three domains of driving behaviour).
+# Written in our own words against facts/2.1.md. Upserted by code.
+
+- code: q-2.1-001
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F01"
+  text: { am: "የማሽከርከር ባህሪ በስንት ዘርፎች ይከፈላል?" }
+  options:
+    - { text: { am: "በሶስት" }, correct: true }
+    - { text: { am: "በሁለት" } }
+    - { text: { am: "በአራት" } }
+    - { text: { am: "በአምስት" } }
+  explanation: { am: "የማሽከርከር ባህሪ በሶስት ዘርፎች ይከፈላል፤ እነሱም የስሜት ባህሪ፣ የመገንዘብ ባህሪና የክህሎት ባህሪ ናቸው። (📖 2.1)" }
+
+- code: q-2.1-002
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F01"
+  text: { am: "ከሚከተሉት ውስጥ ከሶስቱ የማሽከርከር ባህሪ ዘርፎች አንዱ ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የዝግጁነት ባህሪ" }, correct: true }
+    - { text: { am: "የስሜት ባህሪ" } }
+    - { text: { am: "የመገንዘብ ባህሪ" } }
+    - { text: { am: "የክህሎት ባህሪ" } }
+  explanation: { am: "ሶስቱ የማሽከርከር ባህሪ ዘርፎች የስሜት፣ የመገንዘብና የክህሎት ባህሪ ናቸው። ዝግጁነት ከማሽከርከር በፊት የሚታይ የስነ-ባህሪ ጉዳይ እንጂ ከሶስቱ ዘርፎች አንዱ አይደለም። (📖 2.1)" }
+
+- code: q-2.1-003
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F01"
+  text: { am: "የመገንዘብ ባህሪ በሌላ ስሙ ምን ተብሎ ይጠራል?" }
+  options:
+    - { text: { am: "አዕምሮአዊ ባህሪ" }, correct: true }
+    - { text: { am: "አካላዊ ባህሪ" } }
+    - { text: { am: "ማህበራዊ ባህሪ" } }
+    - { text: { am: "ስሜታዊ ባህሪ" } }
+  explanation: { am: "የመገንዘብ ባህሪ አዕምሮአዊ ባህሪ ተብሎም ይጠራል፤ መረዳትን፣ ማሰብንና ውሳኔ መስጠትን ያካትታል። (📖 2.1)" }
+
+- code: q-2.1-004
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F02"
+  text: { am: "ሶስቱን የማሽከርከር ባህሪ ዘርፎች ለማብራራት በምሳሌነት የቀረበው የማሽከርከር ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ረድፍ ከመቀየር በፊት ምልክት ማሳየት" }, correct: true }
+    - { text: { am: "በመገናኛ ላይ ለሌሎች ቅድሚያ መስጠት" } }
+    - { text: { am: "ከመቅደም በፊት ፍጥነት መጨመር" } }
+    - { text: { am: "ተሽከርካሪን በመንገድ ዳር ማቆም" } }
+  explanation: { am: "ሶስቱም ዘርፎች ረድፍ ከመቀየር በፊት ምልክት የማሳየትን ምሳሌ በመጠቀም ተብራርተዋል፤ ይህ አንድ ድርጊት ስሜትን፣ መገንዘብንና ክህሎትን ይጠይቃል። (📖 2.1)" }
+
+- code: q-2.1-005
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F03"
+  text: { am: "የስሜት ባህሪ ከሚያካትታቸው ውስጥ የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ፍላጎት፣ አመለካከትና እሴት" }, correct: true }
+    - { text: { am: "መረዳት፣ ማሰብና ምክንያት መስጠት" } }
+    - { text: { am: "የዓይንና የእጅ ቅንጅት" } }
+    - { text: { am: "የአካል ዝግጁነትና የአንገት እንቅስቃሴ" } }
+  explanation: { am: "የስሜት ባህሪ ፍላጎትን፣ አመለካከትን፣ እሴትን፣ መነሳሳትንና ማንኛውንም ስሜት ያካትታል። መረዳትና ማሰብ የመገንዘብ፣ ቅንጅት ደግሞ የክህሎት ባህሪ ናቸው። (📖 2.1)" }
+
+- code: q-2.1-006
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F04"
+  text: { am: "ረድፍ ከመቀየር በፊት ምልክት ማሳየት በስሜት ባህሪ ውስጥ የሚመደበው ለምንድን ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው ስህተትን ለማስወገድ ያለውን ተነሳሽነት ስለሚያሳይ" }, correct: true }
+    - { text: { am: "የዓይንና የእጅ ቅንጅትን በአንድ ጊዜ መፈጸምን ስለሚጠይቅ" } }
+    - { text: { am: "አሽከርካሪው በለመደው ስሌት መረጃ ስለሚያሰባስብበት" } }
+    - { text: { am: "ወደ ኋላ ለማየት የአንገትና የዓይን እንቅስቃሴን በፍጥነት ስለሚጠይቅ" } }
+  explanation: { am: "ምልክት ማሳየት የስሜት ባህሪ የሚሆነው አሽከርካሪው ስህተትን ለማስወገድ ያለውን ተነሳሽነት ስለሚያሳይ ነው። ቅንጅትና የአንገት እንቅስቃሴ የክህሎት፣ መረጃ ማሰባሰብ ደግሞ የመገንዘብ ገጽታዎች ናቸው። (📖 2.1)" }
+
+- code: q-2.1-007
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F05"
+  text: { am: "አሽከርካሪው የማሽከርከር ስህተትን ለማስወገድ ተነሳሽነት ከሌለው ምን ይከሰታል?" }
+  options:
+    - { text: { am: "ስህተቶች ይፈጠራሉ፤ ረድፍ ሲቀይርም ምልክት አያሳይም" }, correct: true }
+    - { text: { am: "ስህተት አይፈጠርም፤ ምልክቱን በልምድ ብቻ በራሱ ያሳያል" } }
+    - { text: { am: "የመገንዘብ ችሎታው ስለሚጨምር ስህተትን ያስወግዳል" } }
+    - { text: { am: "የክህሎት ባህሪው ብቻውን ስህተቱን በሙሉ ይከላከልለታል" } }
+  explanation: { am: "ስህተትን የማስወገድ ተነሳሽነት ከሌለ ስህተቶች ይፈጠራሉ፤ አሽከርካሪውም ረድፍ ከመቀየሩ በፊት ምልክት አያሳይም። (📖 2.1)" }
+
+- code: q-2.1-008
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F06"
+  text: { am: "የመገንዘብ ባህሪ ከሚያካትታቸው ውስጥ የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "መረዳት፣ ማሰብና ውሳኔ መስጠት" }, correct: true }
+    - { text: { am: "ፍላጎት፣ እሴትና መነሳሳት" } }
+    - { text: { am: "የዓይንና የእጅ ቅንጅት" } }
+    - { text: { am: "የአተነፋፈስ ለውጥና የአንገት እንቅስቃሴ" } }
+  explanation: { am: "የመገንዘብ ባህሪ መረዳትን፣ ማሰብን፣ ምክንያት መስጠትን፣ ማንኛውንም ውሳኔ መስጠትንና የሌሎችን ድርጊት ማጤንን ያካትታል። (📖 2.1)" }
+
+- code: q-2.1-009
+  type: TRUE_FALSE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.1-F06"
+  text: { am: "የሌሎች የመንገድ ተጠቃሚዎችን ድርጊት ማጤን የመገንዘብ ባህሪ አካል ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የመገንዘብ ባህሪ ከመረዳት፣ ከማሰብና ውሳኔ ከመስጠት በተጨማሪ የሌሎችን ድርጊት ማጤንንም ያካትታል። (📖 2.1)" }
+
+- code: q-2.1-010
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F07"
+  text: { am: "ረድፍ ከመቀየር በፊት ምልክት ማሳየት የመገንዘብ ባህሪም የሚሆነው ለምንድን ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው በለመደው ስሌት መረጃን ስለሚያሰባስብበት" }, correct: true }
+    - { text: { am: "አሽከርካሪው ስህተትን ለማስወገድ ያለውን ተነሳሽነት ስለሚያሳይ" } }
+    - { text: { am: "የዓይንና የእጅ ቅንጅትን ስለሚጠይቅ" } }
+    - { text: { am: "ፍሬን መያዝ ቢያስፈልግ የአካል ዝግጁነትን በአንድ ጊዜ ስለሚጠይቅ" } }
+  explanation: { am: "ምልክት ማሳየት በመገንዘብም ይገለጻል፤ ምክንያቱም አሽከርካሪው በለመደው ስሌት መረጃን ያሰባስባል። ተነሳሽነት የስሜት፣ ቅንጅትና የአካል ዝግጁነት የክህሎት ገጽታዎች ናቸው። (📖 2.1)" }
+
+- code: q-2.1-011
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F08"
+  text: { am: "በማንኛውም የማሽከርከር ተግባር ትክክለኛ ውሳኔ መስጠትን መማር የሚያስፈልገው ከየትኛው የባህሪ ዘርፍ አንጻር ነው?" }
+  options:
+    - { text: { am: "ከመገንዘብ ባህሪ" }, correct: true }
+    - { text: { am: "ከስሜት ባህሪ" } }
+    - { text: { am: "ከክህሎት ባህሪ" } }
+    - { text: { am: "ከዝግጁነት" } }
+  explanation: { am: "ትክክለኛ ውሳኔ መስጠትን መማር የሚያስፈልገው ከመገንዘብ ክህሎት አንጻር ነው፤ ውሳኔ መስጠት የመገንዘብ ባህሪ አካል ነው። (📖 2.1)" }
+
+- code: q-2.1-012
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F09"
+  text: { am: "አሽከርካሪው በየጊዜው በማገናዘብ ካላሽከረከረ ስህተት የሚከሰተው እንዴት ነው?" }
+  options:
+    - { text: { am: "ተቀባይነት የሌለው የትንተና ቅደም ተከተል ወደ ስህተት ውሳኔ ሲያደርሰው" }, correct: true }
+    - { text: { am: "የተሽከርካሪው ፍሬን ወይም መሪ በጉዞ ላይ ሳይታሰብ በድንገት ሲበላሽበት" } }
+    - { text: { am: "በመንገዱ ላይ ያሉ የትራፊክ ምልክቶችና መብራቶች ከአቅሙ በላይ ሲበዙበት" } }
+    - { text: { am: "ተሳፋሪዎች በጉዞ ላይ ሲያወሩትና ትኩረቱን ሲረብሹት" } }
+  explanation: { am: "በማገናዘብ የማያሽከረክር አሽከርካሪ የሚሳሳተው ተቀባይነት የሌለው የትንተና ቅደም ተከተል ወደ ስህተት ውሳኔ ሲያደርሰው ነው። (📖 2.1)" }
+
+- code: q-2.1-013
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F10"
+  text: { am: "የክህሎት ባህሪ የሚፈጸመው በምን አማካኝነት ነው?" }
+  options:
+    - { text: { am: "በአዕምሮ አዛዥነትና በአካል እንቅስቃሴ" }, correct: true }
+    - { text: { am: "በእሴትና በአመለካከት ብቻ" } }
+    - { text: { am: "በለመደው ስሌት መረጃን በማሰባሰብና በማጤን ብቻ" } }
+    - { text: { am: "ስህተትን ለማስወገድ ባለ ተነሳሽነት ብቻ" } }
+  explanation: { am: "የክህሎት ባህሪ በአዕምሮ አዛዥነትና በአካል እንቅስቃሴ የሚፈጸሙ ባህሪያትን ያካትታል፤ ስለዚህ የአዕምሮና የአካል ቅንጅት ይጠይቃል። (📖 2.1)" }
+
+- code: q-2.1-014
+  type: TRUE_FALSE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.1-F10"
+  text: { am: "የክህሎት ባህሪ የአዕምሮና የአካል እንቅስቃሴ ቅንጅትን ይጠይቃል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የክህሎት ባህሪያት በአዕምሮ አዛዥነትና በአካል እንቅስቃሴ ስለሚፈጸሙ የሁለቱን ቅንጅት ይጠይቃሉ። (📖 2.1)" }
+
+- code: q-2.1-015
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F11"
+  text: { am: "ረድፍ ከመቀየር በፊት ምልክት ማሳየት እንደ ክህሎት ባህሪ በአንድ ጊዜ እንዲፈጸሙ ከሚጠይቃቸው ውስጥ የማይካተተው የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍጥነትን በከፍተኛ ሁኔታ መጨመር" }, correct: true }
+    - { text: { am: "የዓይንና የእጅ ቅንጅት" } }
+    - { text: { am: "ወደ ኋላ ለማየት የአንገት እንቅስቃሴ" } }
+    - { text: { am: "የአተነፋፈስ ለውጥ" } }
+  explanation: { am: "ምልክት ማሳየት የዓይንና የእጅ ቅንጅትን፣ የአካል ዝግጁነትን፣ የአንገት እንቅስቃሴንና የአተነፋፈስ ለውጥን በአንድ ጊዜ ይጠይቃል። ፍጥነት መጨመር ከነዚህ ውስጥ የለም። (📖 2.1)" }
+
+- code: q-2.1-016
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F11"
+  text: { am: "ረድፍ ከመቀየር በፊት ምልክት ሲያሳዩ የአካል ዝግጁነት የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ፍሬን መያዝ ቢያስፈልግ ለመዘጋጀት" }, correct: true }
+    - { text: { am: "ወደ ኋላ ያለውን ትራፊክ በመስታወት ለማየት" } }
+    - { text: { am: "አተነፋፈስን ለማስተካከልና ለመረጋጋት" } }
+    - { text: { am: "ተሳፋሪዎችን ለማረጋጋትና አስቀድሞ ለማሳወቅ" } }
+  explanation: { am: "የአካል ዝግጁነት የሚያስፈልገው ፍሬን መያዝ ቢያስፈልግ ለመዘጋጀት ነው፤ ወደ ኋላ ማየት ደግሞ የአንገት እንቅስቃሴ ስራ ነው። (📖 2.1)" }
+
+- code: q-2.1-017
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F11"
+  text: { am: "ረድፍ ከመቀየር በፊት የአንገት እንቅስቃሴ የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ወደ ኋላ ለማየት" }, correct: true }
+    - { text: { am: "ፍሬን ለመያዝ" } }
+    - { text: { am: "ምልክት ማሳያውን ለማብራት" } }
+    - { text: { am: "የመሪውን አቅጣጫ ለማስተካከል" } }
+  explanation: { am: "ረድፍ ከመቀየር በፊት አሽከርካሪው ወደ ኋላ ለማየት አንገቱን ያንቀሳቅሳል፤ ይህ ከክህሎት ባህሪው ገጽታዎች አንዱ ነው። (📖 2.1)" }
+
+- code: q-2.1-018
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F03 fact:2.1-F06 fact:2.1-F10"
+  text: { am: "አንድ አሽከርካሪ ረድፍ ሊቀይር ሲል ዓይኑንና እጁን አቀናጅቶ፣ አንገቱን አዙሮ ወደ ኋላ እያየ ምልክት ያሳያል። ይህ የዓይን፣ የእጅና የአንገት ቅንጅት በየትኛው የባህሪ ዘርፍ ውስጥ ይመደባል?" }
+  options:
+    - { text: { am: "በክህሎት ባህሪ" }, correct: true }
+    - { text: { am: "በስሜት ባህሪ" } }
+    - { text: { am: "በመገንዘብ ባህሪ" } }
+    - { text: { am: "በዝግጁነት" } }
+  explanation: { am: "በአዕምሮ አዛዥነትና በአካል እንቅስቃሴ የሚፈጸም ቅንጅት የክህሎት ባህሪ ነው። (📖 2.1)" }
+
+- code: q-2.1-019
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F03 fact:2.1-F04"
+  text: { am: "አንድ አሽከርካሪ ስህተት ላለመስራት ስለሚፈልግ ረድፍ በቀየረ ቁጥር ምልክት ያሳያል። ይህ ስህተትን የማስወገድ ፍላጎቱ በየትኛው የባህሪ ዘርፍ ውስጥ ይመደባል?" }
+  options:
+    - { text: { am: "በስሜት ባህሪ" }, correct: true }
+    - { text: { am: "በመገንዘብ ባህሪ" } }
+    - { text: { am: "በክህሎት ባህሪ" } }
+    - { text: { am: "በዝግጁነት" } }
+  explanation: { am: "ፍላጎት፣ እሴትና ተነሳሽነት የስሜት ባህሪ ናቸው፤ ስህተትን ለማስወገድ ያለው ተነሳሽነት ምልክት ማሳየትን የስሜት ባህሪ ያደርገዋል። (📖 2.1)" }
+
+- code: q-2.1-020
+  type: SINGLE_CHOICE
+  topic: behaviour.aspects
+  sections: ["2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.1-F06 fact:2.1-F07"
+  text: { am: "አንድ ልምድ ያለው አሽከርካሪ ረድፍ ከመቀየሩ በፊት ከኋላው የሚመጡትን ተሽከርካሪዎች ርቀትና ፍጥነት በለመደው ስሌት ገምግሞ ለመቀየር ጊዜው ይበቃል ብሎ ይወስናል። ይህ የመገምገምና የመወሰን ተግባር በየትኛው የባህሪ ዘርፍ ውስጥ ይመደባል?" }
+  options:
+    - { text: { am: "በመገንዘብ ባህሪ" }, correct: true }
+    - { text: { am: "በስሜት ባህሪ" } }
+    - { text: { am: "በክህሎት ባህሪ" } }
+    - { text: { am: "በዝግጁነት" } }
+  explanation: { am: "መረጃን በለመደው ስሌት ማሰባሰብ፣ የሌሎችን ድርጊት ማጤንና ውሳኔ መስጠት የመገንዘብ (አዕምሮአዊ) ባህሪ ናቸው። (📖 2.1)" }

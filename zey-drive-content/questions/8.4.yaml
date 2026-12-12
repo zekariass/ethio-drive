@@ -1,0 +1,176 @@
+# Questions whose primary book section is 8.4 (precautions under transport law).
+# Written in our own words against facts/8.4.md. Upserted by code.
+
+- code: q-8.4-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.4-F01"
+  text: { am: "በህዝብ ማመላለሻ አገልግሎት የተሰማራ ድርጅትም ሆነ ግለሰብ የሚሰጠው አገልግሎት ምን መሆን አለበት?" }
+  options:
+    - { text: { am: "ቀልጣፋና ደህንነቱ የተጠበቀ" }, correct: true }
+    - { text: { am: "ዋጋው ርካሽ ብቻ" } }
+    - { text: { am: "በፍጥነት የሚደርስ ብቻ" } }
+    - { text: { am: "ለባለንብረቱ ትርፍ ብቻ የተዘጋጀ" } }
+  explanation: { am: "በህዝብ ማመላለሻ የተሰማራ ድርጅትም ሆነ ግለሰብ የሚሰጠው አገልግሎት ቀልጣፋና ደህንነቱ የተጠበቀ መሆን አለበት። (📖 8.4)" }
+
+- code: q-8.4-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.4-F02"
+  text: { am: "አሽከርካሪው በጉዞ ወቅት ጥንቃቄ የሚያደርገው ራሱንና ህብረተሰቡን ከምን ለመጠበቅ ነው?" }
+  options:
+    - { text: { am: "ከተፈጥሮና ሰው ሰራሽ ክስተቶች" }, correct: true }
+    - { text: { am: "ከተሳፋሪዎች ቅሬታና ወቀሳ ብቻ" } }
+    - { text: { am: "ከትራፊክ ፖሊስ ቅጣትና ክስ ብቻ" } }
+    - { text: { am: "ከነዳጅና ከመለዋወጫ ዕቃዎች ዋጋ ጭማሪ" } }
+  explanation: { am: "አሽከርካሪው በጉዞ ወቅት ሊያጋጥሙ ከሚችሉ የተፈጥሮና ሰው ሰራሽ ክስተቶች ራሱንና ህብረተሰቡን ጠብቆ በሰላም ለመድረስ ጥንቃቄዎችን ይወስዳል። (📖 8.4)" }
+
+- code: q-8.4-003
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.4-F03"
+  text: { am: "ከትራንስፖርት ህግ አንጻር አሽከርካሪው ከሚወስዳቸው ጥንቃቄዎች አንዱ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የፍጥነት ወሰንን ማክበር" }, correct: true }
+    - { text: { am: "የዘገየ ሰዓት ለማካካስ ከፍጥነት ወሰኑ በላይ መንዳት" } }
+    - { text: { am: "ባዶ መንገድ ላይ የመንገድ ምልክቶችን ችላ ማለት" } }
+    - { text: { am: "ጉዞው አጭር ሲሆን የደህንነት ቀበቶ አለማሰር" } }
+  explanation: { am: "የፍጥነት ወሰንን ማክበር ከትራንስፖርት ህግ አንጻር ከሚወሰዱ ጥንቃቄዎች አንዱ ነው፤ ሌሎቹ ምልክትንና ቀበቶን የሚመለከቱትን ጥንቃቄዎች ይጥሳሉ። (📖 8.4)" }
+
+- code: q-8.4-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.4-F04"
+  text: { am: "በመንገድ ዳር የተተከሉ ምልክቶችን በተመለከተ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ምልክቶቹንና የሚያስተላልፉትን መልእክት በአግባቡ መተግበር" }, correct: true }
+    - { text: { am: "በአካባቢው ትራፊክ ፖሊስ ሲኖር ብቻ መተግበር" } }
+    - { text: { am: "በቀን ጊዜና በከተማ ውስጥ ብቻ መተግበር" } }
+    - { text: { am: "በደንብ በሚያውቀው መንገድ ላይ ምልክቶቹን ችላ ማለት" } }
+  explanation: { am: "አሽከርካሪው በመንገድ ዳር የተተከሉ ምልክቶችንና የሚያስተላልፉትን መልእክት በማንኛውም ሁኔታ በአግባቡ መተግበር አለበት። (📖 8.4)" }
+
+- code: q-8.4-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.4-F05"
+  text: { am: "አሽከርካሪው ጥንቃቄ እያደረገ ማሽከርከር ያለበት በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "እንደ መንገዱ፣ አየሩና ትራፊኩ ሁኔታ" }, correct: true }
+    - { text: { am: "እንደ ተሳፋሪዎቹና ባለንብረቱ ፍላጎት ብቻ" } }
+    - { text: { am: "እንደ ተሽከርካሪው የሞተር ጉልበትና ፍጥነት ብቻ" } }
+    - { text: { am: "እንደ ጉዞው መነሻ ሰዓት ብቻ" } }
+  explanation: { am: "አሽከርካሪው እንደ መንገዱ፣ እንደ አየሩ ሁኔታና እንደ ትራፊኩ እንቅስቃሴ ጥንቃቄ እያደረገ ማሽከርከር አለበት። (📖 8.4)" }
+
+- code: q-8.4-006
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.4-F05"
+  text: { am: "አንድ የህዝብ ማመላለሻ አሽከርካሪ ጭጋጋማና ዝናባማ በሆነ ቀን በተጨናነቀ መንገድ እየነዳ ነው። ከትራንስፖርት ህግ አንጻር ትክክለኛው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "የአየሩንና የትራፊኩን ሁኔታ አይቶ ጥንቃቄ እያደረገ ማሽከርከር" }, correct: true }
+    - { text: { am: "ጉዞውን በሰዓቱ ለመጨረስ ፍጥነቱን ከወትሮው መጨመር" } }
+    - { text: { am: "የፊት መብራቱን ብቻ አብርቶ በተለመደው ፍጥነት መንዳት" } }
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ ተጠግቶ መከተል" } }
+  explanation: { am: "አሽከርካሪው እንደ መንገዱ፣ እንደ አየሩ ሁኔታና እንደ ትራፊኩ እንቅስቃሴ ጥንቃቄ እያደረገ ማሽከርከር አለበት፤ ጭጋግ፣ ዝናብና መጨናነቅ ተጨማሪ ጥንቃቄ ይጠይቃሉ። (📖 8.4)" }
+
+- code: q-8.4-007
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.4-F06"
+  text: { am: "ከሚከተሉት ውስጥ ከትራንስፖርት ህግ አንጻር አሽከርካሪው ማድረግ የሌለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "ጠጥቶ ወይም አደንዛዥ እጽ ተጠቅሞ ማሽከርከር" }, correct: true }
+    - { text: { am: "በጉዞ ሁሉ የደህንነት ቀበቶ መጠቀም" } }
+    - { text: { am: "በየመንገዱ የፍጥነት ወሰንን ማክበር" } }
+    - { text: { am: "የመንገድ ዳር ምልክቶችንና መልእክታቸውን መተግበር" } }
+  explanation: { am: "ጠጥቶ ወይም አደንዛዥ እጽ ተጠቅሞ አለማሽከርከር ከመሰረታዊ የጥንቃቄ ህጎች አንዱ ነው፤ ሌሎቹ አሽከርካሪው ሊያደርጋቸው የሚገቡ ጥንቃቄዎች ናቸው። (📖 8.4)" }
+
+- code: q-8.4-008
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.4-F06"
+  text: { am: "አደንዛዥ እጽ ተጠቅሞ ማሽከርከር ከትራንስፖርት ህግ አንጻር ተቀባይነት ያለው ተግባር ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጠጥቶ ወይም አደንዛዥ እጽ ተጠቅሞ አለማሽከርከር አሽከርካሪው ከሚወስዳቸው ጥንቃቄዎች አንዱ ነው። (📖 8.4)" }
+
+- code: q-8.4-009
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.4-F07"
+  text: { am: "የደህንነት ቀበቶን በተመለከተ ከትራንስፖርት ህግ አንጻር ከሚወሰዱ ጥንቃቄዎች ጋር የሚስማማው የትኛው ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው የደህንነት ቀበቶ መጠቀም" }, correct: true }
+    - { text: { am: "ቀበቶን በረጅም ጉዞ ላይ ብቻ መጠቀም" } }
+    - { text: { am: "ቀበቶን ለተሳፋሪዎች ብቻ መተው" } }
+    - { text: { am: "በከተማ ውስጥ ሲነዳ ቀበቶ አለመጠቀም" } }
+  explanation: { am: "የደህንነት ቀበቶ መጠቀም አሽከርካሪው ከትራንስፖርት ህግ አንጻር ከሚወስዳቸው ጥንቃቄዎች አንዱ ነው። (📖 8.4)" }
+
+- code: q-8.4-010
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.4-F03 fact:8.4-F06 fact:8.4-F07"
+  text: { am: "ከሚከተሉት ውስጥ ከትራንስፖርት ህግ አንጻር ከሚወሰዱ ጥንቃቄዎች መካከል የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ ተጠግቶ መከተል" }, correct: true }
+    - { text: { am: "በየመንገዱ የፍጥነት ወሰንን ማክበር" } }
+    - { text: { am: "የደህንነት ቀበቶ መጠቀም" } }
+    - { text: { am: "ጠጥቶ ወይም አደንዛዥ እጽ ተጠቅሞ አለማሽከርከር" } }
+  explanation: { am: "የፍጥነት ወሰንን ማክበር፣ ቀበቶ መጠቀምና ጠጥቶ አለማሽከርከር ጥንቃቄዎች ናቸው፤ ተሽከርካሪን ተጠግቶ መከተል ግን ጥንቃቄ ሳይሆን አደጋን ይጋብዛል። (📖 8.4)" }
+
+- code: q-8.4-011
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.4-F09"
+  text: { am: "ለጥንቃቄ የሚረዱ መሰረታዊ ህጎችን አክብሮ ደህንነቱ የተጠበቀና አስተማማኝ አገልግሎት መስጠት ለአሽከርካሪው ምንድን ነው?" }
+  options:
+    - { text: { am: "የዜግነት ግዴታ" }, correct: true }
+    - { text: { am: "የግል ምርጫ ብቻ" } }
+    - { text: { am: "ለትራፊክ ፖሊስ ሲባል ብቻ የሚደረግ" } }
+    - { text: { am: "በረጅም ጉዞ ላይ ብቻ የሚያስፈልግ" } }
+  explanation: { am: "መሰረታዊ የጥንቃቄ ህጎችን አክብሮ ደህንነቱ የተጠበቀና አስተማማኝ አገልግሎት መስጠት የዜግነት ግዴታ ነው። (📖 8.4)" }

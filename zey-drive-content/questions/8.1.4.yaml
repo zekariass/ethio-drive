@@ -1,0 +1,318 @@
+# Questions whose primary book section is 8.1.4 (levels of control: duties of driver, assistant and owner).
+# Written in our own words against facts/8.1.4.md. Upserted by code.
+
+- code: q-8.1.4-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F01"
+  text: { am: "«የቁጥጥር ደረጃዎች» ሲባል ምን ማለት ነው?" }
+  options:
+    - { text: { am: "በዘርፉ በየደረጃው ያሉ አካላት ኃላፊነትና የሚወጡበት አሰራር" }, correct: true }
+    - { text: { am: "የትራፊክ ፖሊስ ተሽከርካሪዎችን የሚፈትሽባቸው የኬላ ቦታዎች" } }
+    - { text: { am: "የተሽከርካሪዎች ዓመታዊ የቴክኒክ ምርመራ ደረጃዎች" } }
+    - { text: { am: "እንደ ጉዞው ርቀት የሚለያዩ የትኬት ዋጋ ደረጃዎች" } }
+  explanation: { am: "የቁጥጥር ደረጃዎች በትራንስፖርት ዘርፉ በየደረጃው ያሉ አካላት ያላቸውን የስራ ኃላፊነትና ያንን ኃላፊነት የሚወጡበትን አሰራር ያመለክታል። (📖 8.1.4)" }
+
+- code: q-8.1.4-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F02"
+  text: { am: "በቁጥጥር ደረጃዎች ውስጥ ኃላፊነታቸው የተገለጸው አካላት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "አሽከርካሪዎች፣ ረዳቶች፣ ባለንብረቶችና ሱፐርቫይዘሮች" }, correct: true }
+    - { text: { am: "ተሳፋሪዎች፣ እግረኞች፣ ነጋዴዎችና ገበሬዎች" } }
+    - { text: { am: "ትራፊክ ፖሊሶች፣ ዳኞች፣ ጠበቆችና አቃቤ ህጎች" } }
+    - { text: { am: "የጋራዥ ባለሙያዎች፣ ነዳጅ ማደያዎችና መለዋወጫ ነጋዴዎች" } }
+  explanation: { am: "በቁጥጥር ደረጃዎች የሚጠቀሱት አካላት አሽከርካሪዎች፣ ረዳቶች፣ ባለንብረቶች፣ ሱፐርቫይዘሮችና የመሳሰሉት ናቸው። (📖 8.1.4)" }
+
+- code: q-8.1.4-003
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.1.4-F02"
+  text: { am: "በቁጥጥር ደረጃዎች ውስጥ ኃላፊነት የተሰጣቸው አካላት አሽከርካሪዎች ብቻ ናቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከአሽከርካሪዎች በተጨማሪ ረዳቶች፣ ባለንብረቶች፣ ሱፐርቫይዘሮችና የመሳሰሉት የየራሳቸው ኃላፊነት አላቸው። (📖 8.1.4)" }
+
+- code: q-8.1.4-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F03"
+  text: { am: "ከጉዞ በፊትና ከጉዞ በኋላ ፍተሻና ዝግጅት ማድረግ በቁጥጥር ደረጃዎች የማን ኃላፊነት ተብሎ ተዘርዝሯል?" }
+  options:
+    - { text: { am: "የአሽከርካሪው" }, correct: true }
+    - { text: { am: "የባለንብረቱ" } }
+    - { text: { am: "የትኬት ቆራጩ" } }
+    - { text: { am: "የተሳፋሪዎች" } }
+  explanation: { am: "ከጉዞ በፊትና ከጉዞ በኋላ ፍተሻና ዝግጅት ማድረግ የአሽከርካሪው የመጀመሪያ ኃላፊነት ነው። (📖 8.1.4)" }
+
+- code: q-8.1.4-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F03"
+  text: { am: "አንድ አሽከርካሪ ጉዞውን ጨርሶ ተሽከርካሪውን አቁሟል። ከዚህ በኋላ ከኃላፊነቶቹ አንዱ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከጉዞ በኋላም ፍተሻና ዝግጅት ማድረግ" }, correct: true }
+    - { text: { am: "ፍተሻ የሚያስፈልገው ከጉዞ በፊት ብቻ ስለሆነ ተሽከርካሪውን ትቶ መሄድ" } }
+    - { text: { am: "ፍተሻውን ለተሳፋሪዎች መተው" } }
+    - { text: { am: "ፍተሻውን እስከ ቀጣዩ ዓመታዊ ምርመራ ማዘግየት" } }
+  explanation: { am: "የአሽከርካሪው ኃላፊነት ከጉዞ በፊት ብቻ ሳይሆን ከጉዞ በኋላም ፍተሻና ዝግጅት ማድረግን ያካትታል። (📖 8.1.4)" }
+
+- code: q-8.1.4-006
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F04"
+  text: { am: "ተሳፋሪዎችንና እቃዎችን መቆጣጠርና መከታተል በቁጥጥር ደረጃዎች የማን ኃላፊነት ተብሎ ተዘርዝሯል?" }
+  options:
+    - { text: { am: "የአሽከርካሪው" }, correct: true }
+    - { text: { am: "የባለንብረቱ" } }
+    - { text: { am: "የሱፐርቫይዘሩ" } }
+    - { text: { am: "የትኬት ቆራጩ" } }
+  explanation: { am: "ተሳፋሪዎችንና እቃዎችን መቆጣጠርና መከታተል ከአሽከርካሪው ኃላፊነቶች አንዱ ነው። (📖 8.1.4)" }
+
+- code: q-8.1.4-007
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.1.4-F05"
+  text: { am: "ተሽከርካሪውን መጠበቅ ከአሽከርካሪው ኃላፊነቶች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተሽከርካሪውን መጠበቅ በቁጥጥር ደረጃዎች ከተዘረዘሩት የአሽከርካሪው ኃላፊነቶች አንዱ ነው። (📖 8.1.4)" }
+
+- code: q-8.1.4-008
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F06"
+  text: { am: "የተሳፋሪዎችን የእረፍትና የምሳ ሰዓት ማሳወቅ በቁጥጥር ደረጃዎች የማን ኃላፊነት ተብሎ ተዘርዝሯል?" }
+  options:
+    - { text: { am: "የአሽከርካሪው" }, correct: true }
+    - { text: { am: "የባለንብረቱ" } }
+    - { text: { am: "የሱፐርቫይዘሩ" } }
+    - { text: { am: "የትኬት ቆራጩ" } }
+  explanation: { am: "የተሳፋሪዎችን የእረፍትና የምሳ ሰዓት ማሳወቅ ከአሽከርካሪው ኃላፊነቶች አንዱ ነው። (📖 8.1.4)" }
+
+- code: q-8.1.4-009
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F07"
+  text: { am: "ከሚከተሉት ውስጥ የአሽከርካሪው ኃላፊነት ተብሎ የተዘረዘረው የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሳፋሪዎች ሲሳፈሩና ሲወርዱ በጥንቃቄ መሆኑን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ብቁና አስተማማኝ አሽከርካሪ መቅጠር" } }
+    - { text: { am: "ለጉዞ የሚያስፈልጉ ግብዓቶችን በበቂ ሁኔታ ማሟላት" } }
+    - { text: { am: "የድርጅቱን የሰራተኞች ቅጥር ደንብ ማውጣት" } }
+  explanation: { am: "ተሳፋሪዎች ሲሳፈሩና ሲወርዱ በጥንቃቄ መሆኑን ማረጋገጥ የአሽከርካሪው ኃላፊነት ነው፤ አሽከርካሪ መቅጠርና ግብዓት ማሟላት የባለንብረቱ ናቸው። (📖 8.1.4)" }
+
+- code: q-8.1.4-010
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F03 fact:8.1.4-F05 fact:8.1.4-F06 fact:8.1.4-F14"
+  text: { am: "ከሚከተሉት ውስጥ ከአሽከርካሪው ኃላፊነቶች መካከል ያልተዘረዘረው የትኛው ነው?" }
+  options:
+    - { text: { am: "ብቁና አስተማማኝ አሽከርካሪ መቅጠር" }, correct: true }
+    - { text: { am: "ከጉዞ በፊትና በኋላ ፍተሻና ዝግጅት ማድረግ" } }
+    - { text: { am: "ተሽከርካሪውን መጠበቅ" } }
+    - { text: { am: "የተሳፋሪዎችን የእረፍትና የምሳ ሰዓት ማሳወቅ" } }
+  explanation: { am: "ብቁና አስተማማኝ አሽከርካሪ መቅጠር የባለንብረቱ ኃላፊነት ነው፤ ሌሎቹ የአሽከርካሪው ኃላፊነቶች ናቸው። (📖 8.1.4)" }
+
+- code: q-8.1.4-011
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F08"
+  text: { am: "ለተሳፋሪዎች መረጃ መስጠት በቁጥጥር ደረጃዎች የማን ኃላፊነት ተብሎ ተዘርዝሯል?" }
+  options:
+    - { text: { am: "የረዳቱ" }, correct: true }
+    - { text: { am: "የባለንብረቱ" } }
+    - { text: { am: "የሱፐርቫይዘሩ" } }
+    - { text: { am: "የትኬት ቆራጩ" } }
+  explanation: { am: "ለተሳፋሪዎች መረጃ መስጠት ከረዳቱ ኃላፊነቶች የመጀመሪያው ነው። (📖 8.1.4)" }
+
+- code: q-8.1.4-012
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F09"
+  text: { am: "ከሚከተሉት ውስጥ የረዳቱ ኃላፊነት ተብሎ የተዘረዘረው የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሳፋሪዎችን ደህንነት መጠበቅ" }, correct: true }
+    - { text: { am: "ብቁና አስተማማኝ አሽከርካሪ መቅጠር" } }
+    - { text: { am: "ለአሽከርካሪው የጉዞ ግብዓቶችን ማሟላት" } }
+    - { text: { am: "የድርጅቱን የደመወዝ ክፍያ ደንብ ማውጣት" } }
+  explanation: { am: "የተሳፋሪዎችን ደህንነት መጠበቅ ከረዳቱ ኃላፊነቶች አንዱ ነው፤ አሽከርካሪ መቅጠርና ግብዓት ማሟላት የባለንብረቱ ኃላፊነቶች ናቸው። (📖 8.1.4)" }
+
+- code: q-8.1.4-013
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F10"
+  text: { am: "ተሽከርካሪው ለእረፍት ሲቆም ጤንነቱን መፈተሽ በቁጥጥር ደረጃዎች የማን ኃላፊነት ተብሎ ተዘርዝሯል?" }
+  options:
+    - { text: { am: "የረዳቱ" }, correct: true }
+    - { text: { am: "የባለንብረቱ" } }
+    - { text: { am: "የትኬት ቆራጩ" } }
+    - { text: { am: "የስምሪት ሰራተኛው" } }
+  explanation: { am: "ተሽከርካሪው ለእረፍት ሲቆም ጤንነቱን መፈተሽ ከረዳቱ ኃላፊነቶች አንዱ ነው። (📖 8.1.4)" }
+
+- code: q-8.1.4-014
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F11"
+  text: { am: "የተሳፋሪዎችን ብዛት መቆጣጠር በቁጥጥር ደረጃዎች የማን ኃላፊነት ተብሎ ተዘርዝሯል?" }
+  options:
+    - { text: { am: "የረዳቱ" }, correct: true }
+    - { text: { am: "የባለንብረቱ" } }
+    - { text: { am: "የሱፐርቫይዘሩ" } }
+    - { text: { am: "የትኬት ቆራጩ" } }
+  explanation: { am: "የተሳፋሪዎችን ብዛት መቆጣጠር ከረዳቱ ኃላፊነቶች አንዱ ነው። (📖 8.1.4)" }
+
+- code: q-8.1.4-015
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F12"
+  text: { am: "ከሚከተሉት ውስጥ የረዳቱ ኃላፊነት የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሳፋሪዎች ስርዓት አክብረው እንዲጓዙ መመሪያ መስጠት" }, correct: true }
+    - { text: { am: "ብቁና አስተማማኝ አሽከርካሪ መቅጠር" } }
+    - { text: { am: "ለአሽከርካሪው የጉዞ ግብዓቶችን በበቂ ማሟላት" } }
+    - { text: { am: "ከጉዞ በፊትና በኋላ ፍተሻና ዝግጅት ማድረግ" } }
+  explanation: { am: "ተሳፋሪዎች ስርዓት አክብረው እንዲጓዙ መመሪያ መስጠት የረዳቱ ኃላፊነት ነው፤ ፍተሻና ዝግጅት የአሽከርካሪው፣ መቅጠርና ግብዓት ማሟላት የባለንብረቱ ናቸው። (📖 8.1.4)" }
+
+- code: q-8.1.4-016
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F13"
+  text: { am: "ተሽከርካሪው በፌርማታ ሲቆም ተሳፋሪዎች በአግባቡ እንዲወርዱና እንዲሳፈሩ የማሳወቅና የማስፈጸም ኃላፊነት በቁጥጥር ደረጃዎች ለማን ተሰጥቷል?" }
+  options:
+    - { text: { am: "ለረዳቱ" }, correct: true }
+    - { text: { am: "ለባለንብረቱ" } }
+    - { text: { am: "ለትኬት ቆራጩ" } }
+    - { text: { am: "ለሱፐርቫይዘሩ" } }
+  explanation: { am: "ተሳፋሪዎች ሲወርዱና ሲሳፈሩ በአግባቡ እንዲሆን ማሳወቅና ማስፈጸም ከረዳቱ ኃላፊነቶች አንዱ ነው። (📖 8.1.4)" }
+
+- code: q-8.1.4-017
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F08 fact:8.1.4-F10 fact:8.1.4-F11 fact:8.1.4-F15"
+  text: { am: "ከሚከተሉት ውስጥ ከረዳቱ ኃላፊነቶች መካከል ያልተዘረዘረው የትኛው ነው?" }
+  options:
+    - { text: { am: "ለጉዞ የሚያስፈልጉ ግብዓቶችን ለአሽከርካሪው ማሟላት" }, correct: true }
+    - { text: { am: "ለተሳፋሪዎች መረጃ መስጠት" } }
+    - { text: { am: "የተሳፋሪዎችን ብዛት መቆጣጠር" } }
+    - { text: { am: "ተሽከርካሪው ለእረፍት ሲቆም ጤንነቱን መፈተሽ" } }
+  explanation: { am: "ለአሽከርካሪው የጉዞ ግብዓቶችን ማሟላት የባለንብረቱ ኃላፊነት ነው፤ ሌሎቹ የረዳቱ ኃላፊነቶች ናቸው። (📖 8.1.4)" }
+
+- code: q-8.1.4-018
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F14"
+  text: { am: "ብቁና አስተማማኝ አሽከርካሪ መቅጠር የማን ኃላፊነት ነው?" }
+  options:
+    - { text: { am: "የባለንብረቱ" }, correct: true }
+    - { text: { am: "የረዳቱ" } }
+    - { text: { am: "የአሽከርካሪው" } }
+    - { text: { am: "የተሳፋሪዎች" } }
+  explanation: { am: "ብቁና አስተማማኝ አሽከርካሪ መቅጠር የተሽከርካሪው ባለንብረት ኃላፊነት ነው። (📖 8.1.4)" }
+
+- code: q-8.1.4-019
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F15"
+  text: { am: "ከሚከተሉት ውስጥ የባለንብረቱ ኃላፊነት የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ለጉዞ የሚያስፈልጉ ግብዓቶችን ለአሽከርካሪው በበቂ ሁኔታ ማሟላት" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ለእረፍት ሲቆም ጤንነቱን መፈተሽ" } }
+    - { text: { am: "በጉዞ ላይ የተሳፋሪዎችን የእረፍትና የምሳ ሰዓት ማሳወቅ" } }
+    - { text: { am: "በእያንዳንዱ ፌርማታ የተሳፋሪዎችን ብዛት መቆጣጠር" } }
+  explanation: { am: "ባለንብረቱ ብቁ አሽከርካሪ ይቀጥራል፤ ለጉዞ የሚያስፈልጉ ግብዓቶችንም በበቂ ያሟላል። ሌሎቹ የአሽከርካሪውና የረዳቱ ኃላፊነቶች ናቸው። (📖 8.1.4)" }
+
+- code: q-8.1.4-020
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.4-F16"
+  text: { am: "በጉዞ ወቅት የተሳፋሪዎችን ደህንነት ጠብቆ አስተማማኝና ቀልጣፋ አገልግሎት ለመስጠት ተቀናጅቶ መስራት ያለበት ማን ነው?" }
+  options:
+    - { text: { am: "ሁሉም ባለድርሻ አካላት" }, correct: true }
+    - { text: { am: "አሽከርካሪውና ረዳቱ ብቻ" } }
+    - { text: { am: "ረዳቱ ብቻ" } }
+    - { text: { am: "የተሽከርካሪው ባለንብረት ብቻ" } }
+  explanation: { am: "አስተማማኝና ቀልጣፋ አገልግሎት ለመስጠት ሁሉም ባለድርሻ አካላት ተቀናጅተው መስራት ይጠበቅባቸዋል። (📖 8.1.4)" }

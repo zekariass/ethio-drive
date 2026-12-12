@@ -1,0 +1,50 @@
+# Questions whose primary book section is 8.2.1 (judging according to the local community).
+# Written in our own words against facts/8.2.1.md. Upserted by code.
+
+- code: q-8.2.1-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2.1-F01"
+  text: { am: "በአንድ ህብረተሰብ ውስጥ በስራ ወይም በጥቅም ምክንያት የሚነሳን ግጭት ለመፍታት ተመራጩ መንገድ የትኛው ነው?" }
+  options:
+    - { text: { am: "የአካባቢው ማህበረሰብ የሚጠቀምበትን ዘዴ መጠቀም" }, correct: true }
+    - { text: { am: "ግጭቱ እስኪረሳ ድረስ ሳይፈቱ መተው" } }
+    - { text: { am: "የአካባቢውን ልማድ ትቶ በኃይል መፍታት" } }
+    - { text: { am: "ጉዳዩን የአካባቢውን ልማድ ለማያውቁ ሰዎች መስጠት" } }
+  explanation: { am: "በስራ ወይም በጥቅም ምክንያት የሚነሳን ግጭት ለመፍታት ተመራጩ መንገድ የአካባቢው ማህበረሰብ የሚጠቀምበትን ዘዴ መጠቀም ነው። (📖 8.2.1)" }
+
+- code: q-8.2.1-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2.1-F01"
+  text: { am: "በአካባቢው ማህበረሰብ ዘዴ ግጭትን ለመፍታት ምሳሌ ሆነው የተጠቀሱት እነማን ናቸው?" }
+  options:
+    - { text: { am: "የሀገር ሽማግሌዎች" }, correct: true }
+    - { text: { am: "የጋራዥ ጥገና ባለሙያዎች" } }
+    - { text: { am: "የትኬት ቆራጮች" } }
+    - { text: { am: "የነዳጅ ማደያ ሰራተኞች" } }
+  explanation: { am: "የአካባቢው ማህበረሰብ ግጭትን ከሚፈታባቸው ዘዴዎች አንዱ የሀገር ሽማግሌዎችን መጠቀም ነው፤ ሌላ አማራጭም ሊኖር ይችላል። (📖 8.2.1)" }
+
+- code: q-8.2.1-003
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.2.1-F01"
+  text: { am: "በአንድ ከተማ በሁለት ማህበራት አሽከርካሪዎች መካከል በመጫኛ ቦታ ጥቅም ምክንያት ግጭት ተነሳ። ግጭቱን ለመፍታት ተመራጩ አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "በአካባቢው ማህበረሰብ ዘዴ፣ ለምሳሌ በሀገር ሽማግሌዎች መዳኘት" }, correct: true }
+    - { text: { am: "ጉልበት ያለው ወገን የመጫኛ ቦታውን በኃይል ይዞ እንዲጠቀም መተው" } }
+    - { text: { am: "ግጭቱን ችላ ብሎ ስራውን እንዳለ መቀጠል" } }
+    - { text: { am: "ከሁለቱ ማህበራት አንዱ ከአካባቢው ሙሉ በሙሉ እንዲለቅ ማስገደድ" } }
+  explanation: { am: "በጥቅም ምክንያት የሚነሳ ግጭት የሚፈታበት ተመራጩ መንገድ የአካባቢው ማህበረሰብ የሚጠቀምበት ዘዴ፣ ለምሳሌ የሀገር ሽማግሌዎች ነው። (📖 8.2.1)" }

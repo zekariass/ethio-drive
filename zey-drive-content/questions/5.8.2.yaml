@@ -1,0 +1,95 @@
+# Questions whose primary book section is 5.8.2 (identifying alternative routes).
+# Written in our own words against facts/5.8.2.md. Upserted by code.
+# F05 (road "lasting/reliable", gloss under review) is [CONFIRM]: no question uses it.
+
+- code: q-5.8.2-001
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.8.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.8.2-F01"
+  text: { am: "የጉዞ መስመር ሲመረጥ የተሻሉ አማራጭ መስመሮችንም አብሮ ማየት ጥሩ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ዋናውን መስመር ሲመርጡ የተሻሉ አማራጮችንም አብሮ ማየት ይመከራል። (📖 5.8.2)" }
+
+- code: q-5.8.2-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.2-F02"
+  text: { am: "አማራጭ የጉዞ መስመር ሲመረጥ ከመስፈርቶቹ በተጨማሪ ግምት ውስጥ መግባት ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው፣ የተሳፋሪዎችና የጭነቱ ሁኔታ" }, correct: true }
+    - { text: { am: "የአሽከርካሪው የግል ምርጫ፣ ስሜትና ፍላጎት ብቻ" } }
+    - { text: { am: "በመስመሩ ላይ ያሉ ሱቆችና የመዝናኛ ቤቶች ብዛት" } }
+    - { text: { am: "መስመሩ በፎቶ ሲታይ ያለው ውበት" } }
+  explanation: { am: "አማራጭ መስመር ቀደም ሲል በተጠቀሱት መስፈርቶች መሰረት ይመረጣል፤ የአሽከርካሪውን፣ የተሳፋሪዎችንና የጭነቱን ይዘትና ሁኔታም ግምት ውስጥ ያስገባል። (📖 5.8.2)" }
+
+- code: q-5.8.2-003
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.8.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.8.2-F03"
+  text: { am: "አማራጭ የጉዞ መስመር ሲመረጥ የህግና የደንብ ማዕቀፉን መከተል አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የአማራጭ መስመር ምርጫ የህግና የደንብ ማዕቀፉን ተከትሎ ይከናወናል። (📖 5.8.2)" }
+
+- code: q-5.8.2-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.2-F04"
+  text: { am: "ትልቅና ከባድ ተሽከርካሪ የሚያሽከረክር አሽከርካሪ አማራጭ መስመር ሲመርጥ መስመሩ በተለይ ምን ማሟላት አለበት?" }
+  options:
+    - { text: { am: "ከተሽከርካሪው ክብደትና መጠን ጋር የሚስማማ" }, correct: true }
+    - { text: { am: "ከሁሉም አማራጭ መስመሮች አጭሩ መሆን ብቻ" } }
+    - { text: { am: "ከከተሞችና ከአገልግሎቶች የራቀና ጭር ያለ መሆን" } }
+    - { text: { am: "አዲስ የተከፈተና በሌሎች ከባድ ተሽከርካሪዎች ያልተሞከረ መሆን" } }
+  explanation: { am: "የሚመረጠው አማራጭ መንገድ ከተሽከርካሪው አጠቃላይ ክብደትና መጠን ጋር የሚስማማና ለጉዞ አመቺ መሆን አለበት። (📖 5.8.2)" }
+
+- code: q-5.8.2-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.2-F06"
+  text: { am: "አሽከርካሪዎች አማራጭ መስመር ከመምረጣቸው በፊት ግልጽና ትክክለኛ መረጃ ማግኘት ካለባቸው ጉዳዮች አንዱ የቱ ነው?" }
+  options:
+    - { text: { am: "መንገዱ ለትራፊክ ክፍት መሆኑን" }, correct: true }
+    - { text: { am: "በመንገዱ ዳር ያሉ ሱቆች ብዛት" } }
+    - { text: { am: "መንገዱ የተሰየመበትን ታሪክ" } }
+    - { text: { am: "በመንገዱ የሚጓዙ ተሽከርካሪዎች ቀለም" } }
+  explanation: { am: "አማራጭ መስመር ሲመረጥ መንገዱ ለትራፊክ ክፍት መሆኑንና የአካባቢውን የአየር ሁኔታ በተመለከተ ግልጽና ትክክለኛ መረጃ ያስፈልጋል። (📖 5.8.2)" }
+
+- code: q-5.8.2-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.2-F07"
+  text: { am: "አማራጭ መስመር ሲመረጥ ስለ አካባቢው ማግኘት የሚያስፈልገው ግልጽና ትክክለኛ መረጃ የቱ ነው?" }
+  options:
+    - { text: { am: "የአካባቢው የአየር ሁኔታ" }, correct: true }
+    - { text: { am: "የአካባቢው የመሬት ዋጋ" } }
+    - { text: { am: "የአካባቢው ነዋሪዎች ብዛት" } }
+    - { text: { am: "የአካባቢው የትምህርት ቤቶች ብዛት" } }
+  explanation: { am: "አማራጭ መስመር ሲመረጥ የአካባቢውን የአየር ሁኔታ በተመለከተ ግልጽና ትክክለኛ መረጃ ማግኘት ያስፈልጋል። (📖 5.8.2)" }

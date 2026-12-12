@@ -1,0 +1,222 @@
+# Questions whose primary book section is 3.4 (vehicle parts for comfort and safety).
+# Written in our own words against the checklist facts/3.4.md. Upserted by code.
+
+- code: q-3.4-001
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F01"
+  text: { am: "ተጨማሪ ምቾት የሚሰጡ የተሽከርካሪ ክፍሎች አሽከርካሪውን የሚረዱት እንዴት ነው?" }
+  options:
+    - { text: { am: "በትክክል ተቀምጦ መቆጣጠሪያዎቹን በአግባቡ እንዲጠቀምና ምቾት እንዲያገኝ" }, correct: true }
+    - { text: { am: "የሞተሩን ኃይል ጨምሮ በከፍተኛ ፍጥነት እንዲያሽከረክርና በጊዜ እንዲደርስ" } }
+    - { text: { am: "የተሽከርካሪውን ነዳጅ ፍጆታና የጥገና ወጪ እንዲቀንስ" } }
+    - { text: { am: "ተሳቢ በቀላሉ እንዲቀጥልና እንዲያላቅቅ" } }
+  explanation: { am: "እነዚህ ክፍሎች አሽከርካሪው በትክክለኛ አቀማመጥ ተቀምጦ የመቆጣጠሪያ ክፍሎቹን በአግባቡ እንዲጠቀምና ምቾት እንዲያገኝ ይረዳሉ። (📖 3.4)" }
+
+- code: q-3.4-002
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F02"
+  text: { am: "ምቾት የሚሰጡ የተሽከርካሪ ክፍሎች የአሽከርካሪውን ደህንነት የሚጠብቁት እንዴት ነው?" }
+  options:
+    - { text: { am: "አደጋን ለመከላከልና አደጋ ቢደርስም ጉዳቱን ለመቀነስ በማገዝ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ፍጥነት በራሳቸው በመገደብና ተሽከርካሪውን በማቆም" } }
+    - { text: { am: "የፍሬን ዘይቱን መጠንና የጎማዎቹን ንፋስ በመቆጣጠር" } }
+    - { text: { am: "ሞተሩን በራሳቸው በማጥፋትና በሮቹን በመቆለፍ" } }
+  explanation: { am: "እነዚህ ክፍሎች አደጋን ለመከላከልና አደጋ ቢደርስም ጉዳቱን ለመቀነስ በማገዝ የአሽከርካሪውን ደህንነት ይጠብቃሉ። (📖 3.4)" }
+
+- code: q-3.4-003
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F03"
+  text: { am: "አሽከርካሪው የትራፊኩን ሁኔታ በትክክል እንዲከታተልና ፔዳሎቹንና መሪውን በአግባቡ እንዲጠቀም የሚያስችለው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪ ወንበር" }, correct: true }
+    - { text: { am: "የአየር ከረጢት" } }
+    - { text: { am: "የአየር ሁኔታ መቆጣጠሪያ" } }
+    - { text: { am: "የሚታጠፍና የሚሰምጥ መሪ" } }
+  explanation: { am: "የአሽከርካሪ ወንበር አሽከርካሪው የትራፊኩን ሁኔታ በትክክል እንዲከታተልና የነዳጅ መስጫ፣ የፍሬንና የፍሪሲዮን ፔዳሎችን እንዲሁም መሪውን በአግባቡ እንዲጠቀም ያስችላል። (📖 3.4)" }
+
+- code: q-3.4-004
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F04"
+  text: { am: "አሽከርካሪው በምቾት ለማሽከርከር የአሽከርካሪ ወንበሩን እንዴት ማስተካከል ይችላል?" }
+  options:
+    - { text: { am: "ቁመቱን ከፍና ዝቅ በማድረግ ወይም ወደ ፊትና ኋላ በማንሸራተት" }, correct: true }
+    - { text: { am: "የጭንቅላት መደገፊያውን ሙሉ በሙሉ ፈትቶ ከወንበሩ በማንሳት" } }
+    - { text: { am: "የደህንነት ቀበቶውን በማላላትና ከትከሻው ወደ ወገቡ ዝቅ አድርጎ በማውረድ" } }
+    - { text: { am: "መሪውን ወደ ውስጥ በማስመጥና የፍሬን ፔዳሎቹን ወደ ፊት በማራቅ" } }
+  explanation: { am: "የወንበሩን ቁመት ከፍና ዝቅ በማድረግ ወይም ወደ ፊትና ወደ ኋላ በማንሸራተት በምቾት ማሽከርከር ይቻላል። (📖 3.4)" }
+
+- code: q-3.4-005
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F05"
+  text: { am: "አደጋ ሲደርስ የአሽከርካሪው አንገት እንዳይሰበር (እንዳይቀጭ) የሚከላከለው ወይም ጉዳቱን የሚቀንሰው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የጭንቅላት መደገፊያ" }, correct: true }
+    - { text: { am: "የአየር ሁኔታ መቆጣጠሪያ" } }
+    - { text: { am: "የአሽከርካሪ ወንበር ማንሸራተቻ" } }
+    - { text: { am: "የነዳጅ መስጫ ፔዳል ጎሚኒ" } }
+  explanation: { am: "የጭንቅላት መደገፊያ ከወንበሩ ጋር አብሮ የሚገኝ ሲሆን ለማሽከርከር ምቾት ይሰጣል፤ አደጋ ሲደርስም የአሽከርካሪው አንገት እንዳይሰበር ይከላከላል ወይም ጉዳቱን ይቀንሳል። (📖 3.4)" }
+
+- code: q-3.4-006
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.4-F05"
+  text: { am: "የጭንቅላት መደገፊያ ለምቾት ብቻ የሚያገለግል ሲሆን በአደጋ ጊዜ ምንም ጥቅም የለውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የጭንቅላት መደገፊያ ምቾት ከመስጠቱም በላይ በአደጋ ጊዜ የአሽከርካሪው አንገት እንዳይሰበር ይከላከላል ወይም ጉዳቱን ይቀንሳል። (📖 3.4)" }
+
+- code: q-3.4-007
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F06"
+  text: { am: "ግጭት ሲያጋጥም የአሽከርካሪው ደረት ከመሪው ጋር እንዳይጋጭ የሚከላከለው የቱ ነው?" }
+  options:
+    - { text: { am: "የደህንነት ቀበቶ" }, correct: true }
+    - { text: { am: "የጭንቅላት መደገፊያ" } }
+    - { text: { am: "የአየር ሁኔታ መቆጣጠሪያ" } }
+    - { text: { am: "የወንበሩ ቁመት ማስተካከያ" } }
+  explanation: { am: "የደህንነት ቀበቶ ግጭት ሲያጋጥም የአሽከርካሪው ደረት ከመሪው ጋር እንዳይጋጭ ይከላከላል። (📖 3.4)" }
+
+- code: q-3.4-008
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F07"
+  text: { am: "ተሽከርካሪው በአደጋ ቢገለባበጥ የደህንነት ቀበቶ አሽከርካሪውን እንዴት ይጠብቀዋል?" }
+  options:
+    - { text: { am: "ከመቀመጫው እንዳይንቀሳቀስ፣ እንዳይጋጭና ተወርውሮ እንዳይወጣ በማድረግ" }, correct: true }
+    - { text: { am: "በአየር የተሞላ ከረጢት ከመሪው አካባቢ ወጥቶ አሽከርካሪውን አቅፎ እንዲይዝ በማድረግ" } }
+    - { text: { am: "መሪውን አጥፎ ወደ ውስጥ በማስመጥና ጉዳቱን በመቀነስ" } }
+    - { text: { am: "የአሽከርካሪውን አንገትና ጭንቅላት ከጀርባ በመደገፍ ብቻ" } }
+  explanation: { am: "ተሽከርካሪው ቢገለባበጥ የደህንነት ቀበቶ አሽከርካሪውን ከመቀመጫው እንዳይንቀሳቀስ ይይዘዋል፤ በዚህም ከሌሎች የተሽከርካሪ ክፍሎች ጋር እንዳይጋጭና ከተሽከርካሪው ተወርውሮ እንዳይወጣ ያደርጋል። (📖 3.4)" }
+
+- code: q-3.4-009
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F06 fact:3.4-F07"
+  text: { am: "አንድ አሽከርካሪ የደህንነት ቀበቶ ሳያደርግ ሲያሽከረክር ተሽከርካሪው ተጋጭቶ ተገለበጠ። ቀበቶ ቢያደርግ ኖሮ ሊቀንስ ይችል የነበረው አደጋ የቱ ነው?" }
+  options:
+    - { text: { am: "ደረቱ ከመሪው ጋር መጋጨቱና ከተሽከርካሪው ተወርውሮ መውጣቱ" }, correct: true }
+    - { text: { am: "የመስታወቶቹ ውስጠኛ ገጽ በጉም መሸፈኑና እይታው ሙሉ በሙሉ መጋረዱ" } }
+    - { text: { am: "የፍሬን ዘይቱ ማፍሰሱና ፍሬኑ መላላቱ" } }
+    - { text: { am: "የሞተሩ ከመጠን በላይ መሞቁና የራዲያተሩ ውሃ ፈልቶ መፍሰሱ" } }
+  explanation: { am: "የደህንነት ቀበቶ በግጭት ጊዜ ደረት ከመሪው ጋር እንዳይጋጭ ይከላከላል፤ ተሽከርካሪው ሲገለበጥም አሽከርካሪውን በመቀመጫው ይዞ ተወርውሮ እንዳይወጣ ያደርጋል። (📖 3.4)" }
+
+- code: q-3.4-010
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F08"
+  text: { am: "ግጭት በሚደርስበት ቅጽበት በአየር ተሞልቶ ከመሪው አካባቢ ወደ አሽከርካሪው የሚወጣው የደህንነት ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የአየር ከረጢት" }, correct: true }
+    - { text: { am: "የደህንነት ቀበቶ" } }
+    - { text: { am: "የጭንቅላት መደገፊያ" } }
+    - { text: { am: "የአየር ሁኔታ መቆጣጠሪያ" } }
+  explanation: { am: "የአየር ከረጢት ግጭት በሚደርስበት ቅጽበት በአየር ተሞልቶ ከመሪው አካባቢ ይወጣል፤ አሽከርካሪውን አቅፎ በመያዝ ይጠብቀዋል። (📖 3.4)" }
+
+- code: q-3.4-011
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F09"
+  text: { am: "በአንዳንድ ተሽከርካሪዎች ላይ ከአየር ከረጢቱ በተጨማሪ በግጭት ጊዜ በአሽከርካሪው ላይ የሚደርሰውን ጉዳት ለመቀነስ መሪው እንዴት ተደርጎ ይሰራል?" }
+  options:
+    - { text: { am: "እንዲታጠፍና ወደ ውስጥ እንዲሰምጥ" }, correct: true }
+    - { text: { am: "ይበልጥ ጠንካራና የማይንቀሳቀስ እንዲሆን" } }
+    - { text: { am: "በራሱ ወደ ቀኝ እንዲዞር" } }
+    - { text: { am: "ወደ አሽከርካሪው እንዲገፋ" } }
+  explanation: { am: "አንዳንድ ተሽከርካሪዎች በግጭት ጊዜ እንዲታጠፍና ወደ ውስጥ እንዲሰምጥ የተሰራ መሪ አላቸው፤ ይህም በአሽከርካሪው ላይ የሚደርሰውን ጉዳት ይቀንሳል። (📖 3.4)" }
+
+- code: q-3.4-012
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F10"
+  text: { am: "ቀዝቃዛ ወይም ሞቃት አየር ወደ ተሽከርካሪው ውስጥ በማስገባት የአሽከርካሪውንና የተሳፋሪዎችን ምቾት የሚጠብቀው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የአየር ሁኔታ መቆጣጠሪያ" }, correct: true }
+    - { text: { am: "የአየር ከረጢት" } }
+    - { text: { am: "የፍሬን አየር ማጠራቀሚያ ጋን" } }
+    - { text: { am: "የጭንቅላት መደገፊያ" } }
+  explanation: { am: "የአየር ሁኔታ መቆጣጠሪያ ሲያስፈልግ ቀዝቃዛ ወይም ሞቃት አየር ወደ ተሽከርካሪው ውስጥ በማስገባት የአሽከርካሪውንና የተሳፋሪዎችን ምቾት ይጠብቃል። (📖 3.4)" }
+
+- code: q-3.4-013
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.4-F11"
+  text: { am: "የመስታወቶቹ ውስጠኛ ገጽ በጉም ወይም በጭጋግ ሲሸፈን ጉሙን ለማስወገድ የሚያገለግለው የቱ ነው?" }
+  options:
+    - { text: { am: "የአየር ሁኔታ መቆጣጠሪያ" }, correct: true }
+    - { text: { am: "የአየር ከረጢት (ኤርባግ)" } }
+    - { text: { am: "የደህንነት ቀበቶ" } }
+    - { text: { am: "የሚታጠፍና የሚሰምጥ መሪ" } }
+  explanation: { am: "የአየር ሁኔታ መቆጣጠሪያ ለምቾት ከማገልገሉ በተጨማሪ የመስታወቶቹን ውስጠኛ ገጽ የሸፈነውን ጉም ወይም ጭጋግ ያስወግዳል። (📖 3.4)" }
+
+- code: q-3.4-014
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.4-F10 fact:3.4-F11"
+  text: { am: "የአየር ሁኔታ መቆጣጠሪያ ለምቾት ብቻ ሳይሆን የመስታወቶችን ውስጠኛ ገጽ ከጉም ለማጽዳትም ያገለግላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የአየር ሁኔታ መቆጣጠሪያ ቀዝቃዛ ወይም ሞቃት አየር በማስገባት ምቾት ይሰጣል፤ በተጨማሪም የመስታወቶቹን ውስጠኛ ገጽ የሸፈነውን ጉም ያስወግዳል። (📖 3.4)" }

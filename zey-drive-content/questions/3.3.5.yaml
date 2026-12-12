@@ -1,0 +1,144 @@
+# Questions whose primary book section is 3.3.5 (low bed trailer).
+# Written in our own words against the checklist facts/3.3.5.md. Upserted by code.
+
+- code: q-3.3.5-001
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.5-F01"
+  text: { am: "ሎው ቤድ ተሳቢ ስሙን ያገኘው በምን ምክንያት ነው?" }
+  options:
+    - { text: { am: "የጭነት መጫኛ ክፍሉ ለመሬት ቅርብ (ዝቅ ያለ) በመሆኑ" }, correct: true }
+    - { text: { am: "የፊትና የኋላ እግሮች ስላሉትና ሙሉ በሙሉ በራሱ ጎማዎች ስለሚቆም" } }
+    - { text: { am: "ቀላል ጭነቶችን ብቻ በዝቅተኛ ወጪ ስለሚሸከም" } }
+    - { text: { am: "የፍሬንና የመብራት መስመር ስለሌለው" } }
+  explanation: { am: "ሎው ቤድ ተሳቢ ስሙን ያገኘው ጭነት የሚጫንበት ክፍሉ ከሌሎች ተሳቢዎች ይልቅ ለመሬት ቅርብ (ዝቅ ያለ) በመሆኑ ነው። (📖 3.3.5)" }
+
+- code: q-3.3.5-002
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.5-F02"
+  text: { am: "ሎው ቤድ ተሳቢ በዋናነት ምን ለማጓጓዝ ያገለግላል?" }
+  options:
+    - { text: { am: "ከባድ ማሽነሪዎችንና በሌላ ተሽከርካሪ የማይጫኑ ከባድ ጭነቶችን" }, correct: true }
+    - { text: { am: "በከተማ ውስጥ የሚጓጓዙ ቀላል የፈሳሽ ጋኖችንና የተሳፋሪ ሻንጣዎችን ብቻ" } }
+    - { text: { am: "ተጨማሪ ተሳፋሪዎችንና የተሳፋሪዎችን ሻንጣዎች" } }
+    - { text: { am: "የተለያዩ ቀላል የቤት ዕቃዎችንና የምግብ ሸቀጦችን ብቻ" } }
+  explanation: { am: "ሎው ቤድ ተሳቢ ከባድ ማሽነሪዎችን እንዲሁም በሌላ ተሽከርካሪ ሊጫኑ የማይችሉ ከባድና ወጥ የሆኑ ጭነቶችን ያጓጉዛል። (📖 3.3.5)" }
+
+- code: q-3.3.5-003
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.5-F01 fact:3.3.5-F02"
+  text: { am: "አንድ ድርጅት በሌላ ተሽከርካሪ መጫን የማይችል ከባድ የግንባታ ማሽን ማጓጓዝ ፈለገ። ለዚህ የሚያገለግለው የትኛው ተሳቢ ነው?" }
+  options:
+    - { text: { am: "ሎው ቤድ ተሳቢ" }, correct: true }
+    - { text: { am: "የአውቶሞቢል ቀላል ተሳቢ" } }
+    - { text: { am: "የሞተር ሳይክል ቀላል ተሳቢ" } }
+    - { text: { am: "ባለሁለት እግር ቀላል ተሳቢ" } }
+  explanation: { am: "ጭነት የሚጫንበት ክፍሉ ዝቅ ያለው ሎው ቤድ ተሳቢ ከባድ ማሽነሪዎችንና በሌላ ተሽከርካሪ ሊጫኑ የማይችሉ ከባድ ጭነቶችን ለማጓጓዝ ያገለግላል። (📖 3.3.5)" }
+
+- code: q-3.3.5-004
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.3.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.3.5-F03"
+  text: { am: "ሎው ቤድ ተሳቢ እንደ ሙሉ ተሳቢ የፊት ጎማዎች አሉት።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሎው ቤድ ተሳቢ እንደ ግማሽ ተሳቢዎች ሁሉ የፊት ጎማ የለውም። (📖 3.3.5)" }
+
+- code: q-3.3.5-005
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.5-F04"
+  text: { am: "የሎው ቤድ ተሳቢ የኋላ እግሮች አብዛኛውን ጊዜ ስንት ናቸው?" }
+  options:
+    - { text: { am: "ስድስትና ከዚያ በላይ" }, correct: true }
+    - { text: { am: "ሁለት ወይም ከዚያ በታች" } }
+    - { text: { am: "ሶስት ወይም አራት ብቻ" } }
+    - { text: { am: "አንድ ብቻ" } }
+  explanation: { am: "የሎው ቤድ ተሳቢ የኋላ እግሮች አብዛኛውን ጊዜ ስድስትና ከዚያ በላይ ናቸው። (📖 3.3.5)" }
+
+- code: q-3.3.5-006
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.5-F05"
+  text: { am: "ሎው ቤድ ተሳቢ ከተሽከርካሪው ተላቅቆ ብቻውን መሬት ላይ ሲቀመጥ በምን ላይ ይቆማል?" }
+  options:
+    - { text: { am: "ከፊት ባለው ማቆሚያ እግር (ላንዲንግ ጊር)" }, correct: true }
+    - { text: { am: "በፊት ጎማዎቹና በኋላ ጎማዎቹ ላይ እኩል ተደግፎ" } }
+    - { text: { am: "በኋላ ጎማዎቹ ላይ ብቻ ተደግፎ" } }
+    - { text: { am: "በሌላ ተሽከርካሪ የኋላ ሻንሲ ክፍል ላይ ተደግፎ" } }
+  explanation: { am: "ሎው ቤድ ተሳቢ የፊት ጎማ ስለሌለው ብቻውን መሬት ላይ ሲቀመጥ ከፊት ለፊቱ ባለው ማቆሚያ እግር (ላንዲንግ ጊር) ላይ ይቆማል። (📖 3.3.5)" }
+
+- code: q-3.3.5-007
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.5-F06"
+  text: { am: "ሎው ቤድ ተሳቢን በተመለከተ ከፍተኛ ጥንቃቄ የሚጠይቀው በየትኛው ወቅት ነው?" }
+  options:
+    - { text: { am: "ጭነት በሚጫንበት ወቅት" }, correct: true }
+    - { text: { am: "ባዶውን በሚቆምበት ወቅት ብቻ" } }
+    - { text: { am: "መብራቶቹ በሚጸዱበት ወቅት" } }
+    - { text: { am: "ጎማዎቹ ንፋስ በሚሞሉበት ወቅት" } }
+  explanation: { am: "ሎው ቤድ ተሳቢ ከባድ ጭነቶችን ስለሚሸከም በሚጫንበት ወቅት ከፍተኛ ጥንቃቄ ይጠይቃል። (📖 3.3.5)" }
+
+- code: q-3.3.5-008
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.5-F07"
+  text: { am: "ሎው ቤድ ተሳቢን የሚጎትተው ተሽከርካሪ ስራው ምንድን ነው?" }
+  options:
+    - { text: { am: "በራሱ አካል ላይ ጭነት ሳይጭን ተሳቢውን መጎተት ብቻ" }, correct: true }
+    - { text: { am: "በራሱ አካል ላይ የጭነቱን ግማሽ ተሸክሞ መጎተት" } }
+    - { text: { am: "ተሳቢውን በኋላ መጨረሻ ጫፉ ላይ በፒን አያይዞ መግፋት" } }
+    - { text: { am: "የተሳቢውን የፊት እግሮች በመሪው ማዞር" } }
+  explanation: { am: "ሎው ቤድ ተሳቢን የሚጎትተው ተሽከርካሪ በራሱ አካል ላይ ጭነት አይጭንም፤ የተሳቢው የፊት አካል በተሽከርካሪው የኋላ የላይኛው የሻንሲ ክፍል ላይ ያርፋል፤ የተሽከርካሪው ስራ ተሳቢውን መጎተት ብቻ ነው። (📖 3.3.5)" }
+
+- code: q-3.3.5-009
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.5-F07"
+  text: { am: "የሎው ቤድ ተሳቢ የፊት አካል የሚያርፈው የት ነው?" }
+  options:
+    - { text: { am: "በሚጎትተው ተሽከርካሪ የኋላ የላይኛው የሻንሲ ክፍል ላይ" }, correct: true }
+    - { text: { am: "በራሱ የፊት ጎማዎች ላይ" } }
+    - { text: { am: "በሚጎትተው ተሽከርካሪ የፊት መከላከያና የሞተር ክዳን ላይ" } }
+    - { text: { am: "ከሚጎትተው ተሽከርካሪ የኋላ እግር ጎን ለጎን በፒን ተቀጥሎ" } }
+  explanation: { am: "የሎው ቤድ ተሳቢ የፊት አካል በሚጎትተው ተሽከርካሪ የኋላ የላይኛው የሻንሲ ክፍል ላይ ያርፋል። (📖 3.3.5)" }

@@ -1,0 +1,174 @@
+# Questions whose primary book section is 6.6.1 (surveying the site).
+# Written in our own words against facts/6.6.1.md. Upserted by code.
+
+- code: q-6.6.1-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.1-F01"
+  text: { am: "ጭነት ከመጫኑ ወይም ከመራገፉ በፊት ቦታውን መቃኘት ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ያለአግባብ የሚባክንን ጊዜና ጉልበት ያስቀራል" }, correct: true }
+    - { text: { am: "የጭነቱን ክብደት ይቀንሳል" } }
+    - { text: { am: "ልዩ የጭነት ማጓጓዣ ፈቃድ እንዳያስፈልግ ያደርጋል" } }
+    - { text: { am: "የነዳጅ ዋጋን ይቀንሳል" } }
+  explanation: { am: "የሚጫንበትን ወይም የሚራገፍበትን ቦታ አስቀድሞ መቃኘት ያለአግባብ የሚባክንን ጊዜና ጉልበት በእጅጉ ያስቀራል። (📖 6.6.1)" }
+
+- code: q-6.6.1-002
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.6.1-F01"
+  text: { am: "ጭነት የሚራገፍበትን ቦታ አስቀድሞ መቃኘት አላስፈላጊ የጊዜ ብክነት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቦታውን አስቀድሞ መቃኘት በተቃራኒው ያለአግባብ የሚባክንን ጊዜና ጉልበት ያስቀራል። (📖 6.6.1)" }
+
+- code: q-6.6.1-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.1-F02"
+  text: { am: "ጭነት በሚያወርዱበት ጊዜ አሽከርካሪዎች የደንበኛውን መጋዘን ሲያጠኑ ከሚያረጋግጡት ውስጥ የቱ ነው?" }
+  options:
+    - { text: { am: "አስተማማኝ መግቢያና መውጫ መንገድ እንዳለው" }, correct: true }
+    - { text: { am: "መጋዘኑ በቅርቡ ቀለም መቀባቱን" } }
+    - { text: { am: "የመጋዘኑ ባለቤት ማን እንደሆነ ማወቁን" } }
+    - { text: { am: "መጋዘኑ በከተማው መሀል መገኘቱን" } }
+  explanation: { am: "የደንበኛው መጋዘን አስተማማኝ መግቢያና መውጫ መንገድ እንዳለው መረጋገጥ አለበት። (📖 6.6.1)" }
+
+- code: q-6.6.1-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.1-F02 fact:6.6.1-F03 fact:6.6.1-F04"
+  text: { am: "የደንበኛውን መጋዘን ሲያጠኑ ከሚረጋገጡት ውስጥ የማይካተተው የቱ ነው?" }
+  options:
+    - { text: { am: "መጋዘኑ የተሰራበት ዓመት" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ለማንቀሳቀስ በቂ ቦታ መኖሩ" } }
+    - { text: { am: "የሚወርደውን ጭነት ለመያዝ መብቃቱ" } }
+    - { text: { am: "አስተማማኝ መግቢያና መውጫ መንገድ መኖሩ" } }
+  explanation: { am: "ከመጋዘኑ የሚረጋገጡት መግቢያና መውጫ መንገዱ፣ ተሽከርካሪውን ለማንቀሳቀስ ያለው ቦታና ጭነቱን ለመያዝ መብቃቱ ናቸው፤ የተሰራበት ዓመት አይደለም። (📖 6.6.1)" }
+
+- code: q-6.6.1-005
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.6.1-F04"
+  text: { am: "ጭነቱን ከማራገፍ በፊት መጋዘኑ የሚወርደውን ጭነት ለመያዝ የሚበቃ መሆኑን ማረጋገጥ ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። መጋዘኑ የሚወርደውን ጭነት ለመያዝ እንደሚበቃ አስቀድሞ መረጋገጥ አለበት። (📖 6.6.1)" }
+
+- code: q-6.6.1-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.1-F05"
+  text: { am: "ቦታን ሲገመግሙ የከፍታ ውስንነትን ማረጋገጥ ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ቦታው ተሽከርካሪውን ከነጭነቱ ለማስገባት የሚበቃ ከፍታ እንዳለው ማረጋገጥ" }, correct: true }
+    - { text: { am: "ቦታው ተሽከርካሪውን ከነጭነቱ ሳይሰምጥ መሸከም እንደሚችል ማረጋገጥ" } }
+    - { text: { am: "ቦታው ዞሮ ለመውጣትና ለመንቀሳቀስ የሚበቃ ስፋት እንዳለው ማረጋገጥ" } }
+    - { text: { am: "በአካባቢው እሳት ሊያስነሱ የሚችሉ ተቀጣጣይ ነገሮች አለመኖራቸውን ማረጋገጥ" } }
+  explanation: { am: "የከፍታ ውስንነት ሲባል ተሽከርካሪው ጭነቱን እንደያዘ የሚገባበት፣ የሚወጣበት ወይም የሚራገፍበት ቦታ በቂ ከፍታ እንዳለው ማረጋገጥ ነው። (📖 6.6.1)" }
+
+- code: q-6.6.1-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.1-F06"
+  text: { am: "ቦታን ሲገመግሙ የመሬት ምቹነትን ማረጋገጥ ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ቦታው ተሽከርካሪውን ከነጭነቱ ሳይሰምጥ መሸከም እንደሚችል ማረጋገጥ" }, correct: true }
+    - { text: { am: "ቦታው ተሽከርካሪውን ከነጭነቱ ለማስገባት የሚበቃ ከፍታ እንዳለው ማረጋገጥ" } }
+    - { text: { am: "ቦታው ዞሮ ለመውጣትና ለመንቀሳቀስ የሚበቃ ስፋት እንዳለው ማረጋገጥ" } }
+    - { text: { am: "በአካባቢው እሳት ሊያስነሳ የሚችል ተቀጣጣይ ነገር አለመኖሩን ማረጋገጥ" } }
+  explanation: { am: "የመሬት ምቹነት ቦታው ተደላድሎ ተሽከርካሪውን ከነጭነቱ ሳይናድ ወይም ሳይሰምጥ መሸከም መቻሉ ነው። (📖 6.6.1)" }
+
+- code: q-6.6.1-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.1-F07"
+  text: { am: "ሰፊ ቦታ መኖሩን ሲያረጋግጡ ቦታው ተሽከርካሪውን ምን ማስቻል አለበት?" }
+  options:
+    - { text: { am: "ጭኖ መግባትን፣ አራግፎ ዞሮ መውጣትንና ወደፊት ወደኋላ መንቀሳቀስን" }, correct: true }
+    - { text: { am: "ጭነቱን አራግፎ በላዩ ላይ ሌላ ጭነት ደርቦ ለረጅም ጊዜ ማስቀመጥን" } }
+    - { text: { am: "ተሽከርካሪውን ከነጭነቱ ለብዙ ቀናት አቁሞ ማሳደርን" } }
+    - { text: { am: "ብዙ ተሽከርካሪዎችን በአንድ ጊዜ ጎን ለጎን ደርድሮ ማቆምን" } }
+  explanation: { am: "ቦታው ተሽከርካሪው ጭኖ እንዲገባ፣ አራግፎ ያለችግር ዞሮ እንዲወጣና ወደፊትም ወደኋላም እንዲንቀሳቀስ የሚያስችል ስፋት ሊኖረው ይገባል። (📖 6.6.1)" }
+
+- code: q-6.6.1-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.1-F08"
+  text: { am: "በመጫኛ ወይም በማራገፊያ ቦታ የእሳት አደጋ አለመኖሩን ማረጋገጥ ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "በአካባቢው እሳት ሊያስነሳ የሚችል ተቀጣጣይ ነገር አለመኖሩን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ቦታው ተሽከርካሪውን ከነጭነቱ ለማስገባት የሚበቃ ከፍታ እንዳለው ማረጋገጥ" } }
+    - { text: { am: "ቦታው ተሽከርካሪውን ከነጭነቱ ሳይሰምጥ መሸከም እንደሚችል ማረጋገጥ" } }
+    - { text: { am: "ቦታው ዞሮ ለመውጣትና ለመንቀሳቀስ የሚበቃ ስፋት እንዳለው ማረጋገጥ" } }
+  explanation: { am: "ጭነቱ በሚጫንበት ወይም በሚራገፍበት ጊዜ እሳት ሊያስነሱ የሚችሉ ተቀጣጣይ ነገሮች በአካባቢው አለመኖራቸው አስቀድሞ መረጋገጥ አለበት። (📖 6.6.1)" }
+
+- code: q-6.6.1-010
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.1-F05"
+  text: { am: "ከፍ ያለ ጭነት የጫነ ተሽከርካሪ የደንበኛውን መጋዘን በር ሲቃረብ በሩ ዝቅ ያለ መሆኑን አየ። ይህ የትኛውን የቦታ ቅኝት ነጥብ አስቀድሞ አለማረጋገጡን ያሳያል?" }
+  options:
+    - { text: { am: "የከፍታ ውስንነትን" }, correct: true }
+    - { text: { am: "የመሬት ምቹነትን" } }
+    - { text: { am: "የእሳት አደጋ አለመኖርን" } }
+    - { text: { am: "የማስረከቢያ ሰነዱን" } }
+  explanation: { am: "የከፍታ ውስንነት ቦታው ተሽከርካሪውን ከነጭነቱ ለማስገባት የሚበቃ ከፍታ እንዳለው ማረጋገጥ ነው፤ ይህ አስቀድሞ ቢረጋገጥ ችግሩ አይፈጠርም ነበር። (📖 6.6.1)" }
+
+- code: q-6.6.1-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.1-F06"
+  text: { am: "አንድ አሽከርካሪ በዝናብ የራሰና ለስላሳ መሬት ያለው የማራገፊያ ቦታ አጋጠመው። ከቦታ ቅኝት ነጥቦች ውስጥ በዋናነት አሳሳቢው የቱ ነው?" }
+  options:
+    - { text: { am: "የመሬት ምቹነት፤ ተሽከርካሪው ከነጭነቱ ሊሰምጥ ይችላል" }, correct: true }
+    - { text: { am: "የከፍታ ውስንነት፤ ተሽከርካሪው በሩን ሊነካ ይችላል" } }
+    - { text: { am: "የእሳት አደጋ፤ ተቀጣጣይ ነገር ሊኖር ይችላል" } }
+    - { text: { am: "የሰነድ ጉድለት፤ ፊርማ ሊጎድል ይችላል" } }
+  explanation: { am: "ለስላሳና የራሰ መሬት ተሽከርካሪውን ከነጭነቱ መሸከም ላይችል ይችላል፤ ይህ የመሬት ምቹነት ጉዳይ ነው። (📖 6.6.1)" }

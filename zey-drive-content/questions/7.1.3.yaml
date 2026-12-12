@@ -1,0 +1,126 @@
+# Questions whose primary book section is 7.1.3 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.1.3.md. Upserted by code.
+
+- code: q-7.1.3-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.3-F01"
+  text: { am: "የጋዝ ጭነት ለአደጋ ያለው ተጋላጭነት በጣም ከፍተኛ የሆነው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በትንሽ ቀዳዳ ወይም ክፍተት ሊያመልጥ ስለሚችል" }, correct: true }
+    - { text: { am: "ሁልጊዜ በክፍት በርሜል ወይም በጆንያ ብቻ ስለሚጫን" } }
+    - { text: { am: "ከውሃና ከነዳጅ የበለጠ ክብደት ስላለው" } }
+    - { text: { am: "በታንከር ውስጥ በዝቅተኛ ግፊት ስለሚጫን" } }
+  explanation: { am: "ጋዝ በተለያዩ መንገዶች ሊጫን ቢችልም በትንሽ ቀዳዳ ወይም ክፍተት ሊያመልጥ ስለሚችል ለአደጋ ያለው ተጋላጭነት በጣም ከፍተኛ ነው። (📖 7.1.3)" }
+
+- code: q-7.1.3-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.3-F02"
+  text: { am: "የጋዝ ጭነት በታንከር ውስጥ ብዙ መጠን እንዲይዝ የሚደረገው እንዴት ነው?" }
+  options:
+    - { text: { am: "በከፍተኛ ግፊት በማመቅ" }, correct: true }
+    - { text: { am: "ከውሃ ጋር በማቀላቀል" } }
+    - { text: { am: "በማሞቅ ወደ ትነት በመቀየር" } }
+    - { text: { am: "የታንከሩን ክዳን ክፍት በማድረግ" } }
+  explanation: { am: "የጋዝ ጭነቶች በታንከር ውስጥ ሲጫኑ ብዙ መጠን እንዲይዙ በከፍተኛ ግፊት ይታመቃሉ። (📖 7.1.3)" }
+
+- code: q-7.1.3-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.3-F03"
+  text: { am: "የጋዝ ጭነት በከፍተኛ ግፊት መታመቁ ምን ዓይነት አደጋ ያስከትላል?" }
+  options:
+    - { text: { am: "በተገኘው ቀዳዳ ሁሉ ወጥቶ ከአየር ጋር የመቀላቀል ዕድሉ ይጨምራል" }, correct: true }
+    - { text: { am: "ጋዙ ወደ ፈሳሽነት ተቀይሮ ከጋኑ መፍሰሱ ሙሉ በሙሉ ይቆማል" } }
+    - { text: { am: "ጋኑ ቀላል ስለሚሆን ተሽከርካሪው ይገለበጣል" } }
+    - { text: { am: "ጋዙ በጋኑ ውስጥ ታፍኖ በቀላሉ ስለማይወጣ ምንም አደጋ የለውም" } }
+  explanation: { am: "በከፍተኛ ግፊት የታመቀ ጋዝ በተገኘው ቀዳዳ ሁሉ ወጥቶ ከአካባቢው አየር ጋር የመቀላቀል ዕድሉ ከፍተኛ ነው። (📖 7.1.3)" }
+
+- code: q-7.1.3-004
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.1.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.1.3-F02 fact:7.1.3-F03"
+  text: { am: "የጋዝ ጭነቶች በታንከር ውስጥ በከፍተኛ ግፊት ስለሚታመቁ በተገኘው ቀዳዳ ሁሉ ወጥተው ከአየር ጋር የመቀላቀል ዕድላቸው ከፍተኛ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ብዙ መጠን እንዲይዙ በከፍተኛ ግፊት የሚታመቁ ጋዞች በማንኛውም ቀዳዳ ወጥተው ከአየር ጋር ሊቀላቀሉ ይችላሉ። (📖 7.1.3)" }
+
+- code: q-7.1.3-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.3-F04"
+  text: { am: "የጋዝ መጫኛ ዕቃዎች ከምን ይሰራሉ?" }
+  options:
+    - { text: { am: "ከፍተኛ ግፊትን ከሚቋቋም ጠንካራና ወፍራም ብረት" }, correct: true }
+    - { text: { am: "ግፊትን ከማይቋቋም ቀጭንና ቀላል ፕላስቲክ" } }
+    - { text: { am: "ከእንጨትና ከላስቲክ" } }
+    - { text: { am: "ብዙ ማስተንፈሻ ቀዳዳዎች ካሉት ቀጭንና ቀላል ብረት" } }
+  explanation: { am: "የጋዝ መጫኛ ዕቃዎች ከፍተኛ ግፊትን ከሚቋቋም ጠንካራና ወፍራም ብረት ይሰራሉ፤ ምንም ቀዳዳ እንዳይኖራቸውም ተደርገው ይሰራሉ። (📖 7.1.3)" }
+
+- code: q-7.1.3-006
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.1.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.1.3-F04"
+  text: { am: "የጋዝ መጫኛ ዕቃዎች ግፊትን ለማስተንፈስ ትናንሽ ቀዳዳዎች ተደርገውላቸው ይሰራሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የጋዝ መጫኛ ዕቃዎች ጋዙ እንዳያመልጥ ምንም ቀዳዳ እንዳይኖራቸው ተደርገው ይሰራሉ። (📖 7.1.3)" }
+
+- code: q-7.1.3-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.3-F05"
+  text: { am: "ከሚከተሉት ውስጥ በጋዝ ጭነት የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ኦክስጅን" }, correct: true }
+    - { text: { am: "ኬሮሲን" } }
+    - { text: { am: "ወተት" } }
+    - { text: { am: "የነዳጅ ዘይት" } }
+  explanation: { am: "ኦክስጅን፣ ናይትሮጅንና ካርቦን ሞኖክሳይድ ከጋዝ ጭነቶች መካከል ይመደባሉ። ኬሮሲንና የነዳጅ ዘይት የሚቀጣጠሉ ፈሳሾች፣ ወተት ደግሞ የማይቀጣጠል ፈሳሽ ነው። (📖 7.1.3)" }
+
+- code: q-7.1.3-008
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.3-F05"
+  text: { am: "ከሚከተሉት ውስጥ በጋዝ ጭነት የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ነጭ ናፍጣ" }, correct: true }
+    - { text: { am: "ኦክስጅን" } }
+    - { text: { am: "ናይትሮጅን" } }
+    - { text: { am: "ካርቦን ሞኖክሳይድ" } }
+  explanation: { am: "ነጭ ናፍጣ የሚቀጣጠል ፈሳሽ የነዳጅ ምርት ነው። ኦክስጅን፣ ናይትሮጅንና ካርቦን ሞኖክሳይድ ግን የጋዝ ጭነቶች ናቸው። (📖 7.1.3)" }

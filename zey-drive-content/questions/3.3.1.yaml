@@ -1,0 +1,64 @@
+# Questions whose primary book section is 3.3.1 (light sidecar trailer for a two-wheel motorcycle).
+# Written in our own words against the checklist facts/3.3.1.md. Upserted by code.
+
+- code: q-3.3.1-001
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.1-F01"
+  text: { am: "ባለሁለት እግር ሞተር ሳይክል በጎኑ ቀላል ተሳቢ የሚቀጠልለት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ተጨማሪ ተሳፋሪዎችን ለመያዝ" }, correct: true }
+    - { text: { am: "ቀላል የፈሳሽ ጋን ለመሸከም" } }
+    - { text: { am: "ከባድ ማሽነሪዎችን ለማጓጓዝ" } }
+    - { text: { am: "የሞተር ሳይክሉን ፍሬን ለማገዝ" } }
+  explanation: { am: "ባለሁለት እግር ሞተር ሳይክል ተጨማሪ ተሳፋሪዎችን ለመያዝ በጎኑ ቀላል ተሳቢ ሊቀጠልለት ይችላል። (📖 3.3.1)" }
+
+- code: q-3.3.1-002
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.1-F02"
+  text: { am: "የባለሁለት እግር ሞተር ሳይክል ቀላል ተሳቢ ስንት እግር (ጎማ) አለው፤ የሚገጠመውስ የት ነው?" }
+  options:
+    - { text: { am: "አንድ እግር ያለው ሲሆን ከሞተር ሳይክሉ የኋላ እግር ጎን ለጎን ይገጠማል" }, correct: true }
+    - { text: { am: "ሁለት እግር ያለው ሲሆን ከሞተር ሳይክሉ ኋላ ይቀጠላል" } }
+    - { text: { am: "አንድ እግር ያለው ሲሆን ከሞተር ሳይክሉ የፊት እግር ፊት ለፊት ይገጠማል" } }
+    - { text: { am: "ሁለት እግር ያለው ሲሆን ከሞተር ሳይክሉ የፊት እግር ጎን ይገጠማል" } }
+  explanation: { am: "የሞተር ሳይክል ቀላል ተሳቢ አንድ እግር (ጎማ) አለው፤ የሚገጠመውም ከሞተር ሳይክሉ የኋላ እግር ጎን ለጎን ነው። (📖 3.3.1)" }
+
+- code: q-3.3.1-003
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.1-F03"
+  text: { am: "ባለሁለት እግር ሞተር ሳይክል በጎኑ ቀላል ተሳቢ ሊቀጠልለት የሚችለው መቼ ብቻ ነው?" }
+  options:
+    - { text: { am: "ተሳቢ እንዲቀጠልለት ተደርጎ ከፋብሪካው ሲሰራ" }, correct: true }
+    - { text: { am: "ሞተሩ ከፍተኛ ጉልበት ሲኖረው" } }
+    - { text: { am: "ተሳቢው የፍሬን መስመር ሲኖረው" } }
+    - { text: { am: "አሽከርካሪው ከአንድ ዓመት በላይ ልምድ ሲኖረው" } }
+  explanation: { am: "በሞተር ሳይክል ላይ እንዲህ ዓይነት ተሳቢ መቀጠል የሚቻለው ሞተር ሳይክሉ ተሳቢ እንዲቀጠልለት ተደርጎ ከፋብሪካው ሲሰራ ብቻ ነው። (📖 3.3.1)" }
+
+- code: q-3.3.1-004
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.3.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.3.1-F03"
+  text: { am: "ማንኛውም ባለሁለት እግር ሞተር ሳይክል ከፋብሪካው ለዚህ ተብሎ ባይሰራም በጎኑ ቀላል ተሳቢ ሊቀጠልለት ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቀላል ተሳቢ መቀጠል የሚቻለው ሞተር ሳይክሉ ተሳቢ እንዲቀጠልለት ተደርጎ ከፋብሪካው የተሰራ ሲሆን ብቻ ነው። (📖 3.3.1)" }

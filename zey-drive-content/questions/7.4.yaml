@@ -1,0 +1,178 @@
+# Questions whose primary book section is 7.4 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.4.md. Upserted by code.
+
+- code: q-7.4-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F01"
+  text: { am: "ፈሳሽ ጭነትን በተለይም ነዳጅን ለማራገፍ ሲዘጋጁ አሽከርካሪዎች የማራገፊያ ቦታውን ሁኔታ መቼ መገምገም አለባቸው?" }
+  options:
+    - { text: { am: "ከማራገፋቸው በፊት" }, correct: true }
+    - { text: { am: "ጭነቱን አራግፈው ከጨረሱ በኋላ" } }
+    - { text: { am: "በማራገፍ ላይ ችግር ሲያጋጥም ብቻ" } }
+    - { text: { am: "ተረካቢው ደንበኛ ሲጠይቅ ብቻ" } }
+  explanation: { am: "አሽከርካሪዎች ነዳጅ ለማራገፍ ሲዘጋጁ የማራገፊያ ቦታውን ሁኔታ አስቀድመው መገምገም አለባቸው። (📖 7.4)" }
+
+- code: q-7.4-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F02"
+  text: { am: "የማራገፊያ ቦታን አስቀድሞ መገምገም ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "አደጋን ለመከላከልና ጊዜን ለመቆጠብ ይረዳል" }, correct: true }
+    - { text: { am: "የሚራገፈውን ነዳጅ የገበያ ዋጋ ይቀንሳል" } }
+    - { text: { am: "ከደንበኛው ጋር የሰነድ ርክክብን አላስፈላጊ ያደርጋል" } }
+    - { text: { am: "የተሽከርካሪውንና የጋኑን የመጫን አቅም ይጨምራል" } }
+  explanation: { am: "ቦታውን አስቀድሞ መገምገም በጥንቃቄ ጉድለት ሊደርስ የሚችልን አደጋ ለመከላከልና ጊዜን በአግባቡ ለመጠቀም ይረዳል። (📖 7.4)" }
+
+- code: q-7.4-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F03"
+  text: { am: "የማራገፊያ ቦታን ሲገመግሙ ከመነሻ እስከ ማራገፊያ ቦታ ያለው ርቀት በምን መታወቅ አለበት?" }
+  options:
+    - { text: { am: "በኪሎ ሜትር" }, correct: true }
+    - { text: { am: "በማይል" } }
+    - { text: { am: "በሰዓት ብቻ" } }
+    - { text: { am: "በግምት ብቻ" } }
+  explanation: { am: "ከመነሻ እስከ ማራገፊያ ቦታ ያለውን ርቀት በኪሎ ሜትር ማወቅ ያስፈልጋል። (📖 7.4)" }
+
+- code: q-7.4-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F04"
+  text: { am: "የማራገፊያ ቦታን ለመገምገም በጉዞ መስመሩ ላይ ስላለው መንገድ ምን መረጃ መሰብሰብ ያስፈልጋል?" }
+  options:
+    - { text: { am: "የመንገዱን ዓይነትና ሁኔታ" }, correct: true }
+    - { text: { am: "የመንገዱን ስያሜ ብቻ" } }
+    - { text: { am: "በመንገዱ ላይ ያሉ ማደያዎችን የነዳጅ ዋጋ" } }
+    - { text: { am: "መንገዱ የተሰራበትን ዘመንና ተቋራጭ" } }
+  explanation: { am: "በጉዞ መስመሩ ላይ ያለውን የመንገድ ዓይነትና ሁኔታ መረጃ በመሰብሰብ ጭነቱን ሙሉ በሙሉ ለማድረስና ለማራገፍ የሚያስችል መሆኑ ይረጋገጣል። (📖 7.4)" }
+
+- code: q-7.4-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F05"
+  text: { am: "በማራገፊያ ቦታው ላይ ስፍራውን በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን ለማንቀሳቀስ በቂ ስፍራ መኖሩ" }, correct: true }
+    - { text: { am: "ቦታው ከከተማ በጣም የራቀ መሆኑ" } }
+    - { text: { am: "ቦታው ምንም ዓይነት መግቢያና መውጫ በር የሌለው መሆኑ" } }
+    - { text: { am: "ቦታው ሌሎች ተሽከርካሪዎች ተጨናንቀው የሚቆሙበት መሆኑ" } }
+  explanation: { am: "በማራገፊያ ቦታው ተሽከርካሪውን ለማንቀሳቀስ የሚያስችል በቂ ስፍራ መኖሩ መረጋገጥ አለበት። (📖 7.4)" }
+
+- code: q-7.4-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F06"
+  text: { am: "ጭነቱን ለማራገፍ በቂ ዝግጅት መደረጉን አሽከርካሪው እንዴት ያረጋግጣል?" }
+  options:
+    - { text: { am: "ተረካቢዎችን በመጠየቅ" }, correct: true }
+    - { text: { am: "በራሱ ግምት ብቻ" } }
+    - { text: { am: "ከሌሎች አሽከርካሪዎች ወሬ በመስማት" } }
+    - { text: { am: "ሳያረጋግጥ ማራገፍ በመጀመር" } }
+  explanation: { am: "ጭነቱን ለማራገፍ በቂ ዝግጅት መደረጉ ተረካቢዎችን በመጠየቅ ይረጋገጣል። (📖 7.4)" }
+
+- code: q-7.4-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F07"
+  text: { am: "በማራገፊያ ቦታው አካባቢ ተሽከርካሪን ከማንቀሳቀስና ከማቆም ጋር በተያያዘ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ማንቀሳቀስ ወይም ማቆም የተከለከለ አለመሆኑ" }, correct: true }
+    - { text: { am: "አካባቢው ምንም የፍጥነት ገደብ የሌለበት መሆኑ" } }
+    - { text: { am: "በአካባቢው የትራፊክ ፖሊስ መኖሩ" } }
+    - { text: { am: "አካባቢው ምንም የማቆሚያ ክፍያ የሌለበት መሆኑ" } }
+  explanation: { am: "በማራገፊያ ቦታው አካባቢ ተሽከርካሪ ማንቀሳቀስ ወይም ማቆም የተከለከለ አለመሆኑ አስቀድሞ መረጋገጥ አለበት። (📖 7.4)" }
+
+- code: q-7.4-008
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F08"
+  text: { am: "የማራገፊያ ቦታን ሲገመግሙ በቦታው ላይ ምን መለየት ያስፈልጋል?" }
+  options:
+    - { text: { am: "የተሽከርካሪ መግቢያና መውጫ በሮችን" }, correct: true }
+    - { text: { am: "የማራገፊያው ሰራተኞችን ሙሉ ስም ዝርዝር" } }
+    - { text: { am: "በአቅራቢያ ያሉ ሱቆችንና ምግብ ቤቶችን" } }
+    - { text: { am: "የቦታውን ባለቤትና የቀድሞ ታሪኩን" } }
+  explanation: { am: "በማራገፊያ ቦታው ላይ የተሽከርካሪ መግቢያና መውጫ በሮችን መለየት ያስፈልጋል። (📖 7.4)" }
+
+- code: q-7.4-009
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F09"
+  text: { am: "የማራገፊያ ቦታን በሚገመግምበት ጊዜ አሽከርካሪው በራሱ ተሽከርካሪ ጋን ላይ ምን ያረጋግጣል?" }
+  options:
+    - { text: { am: "የሚንጠባጠብ ወይም የሚያፈስ ነዳጅ አለመኖሩን" }, correct: true }
+    - { text: { am: "ጋኑ አዲስ ቀለም መቀባቱን" } }
+    - { text: { am: "ጋኑ ሙሉ በሙሉ ባዶ መሆኑን" } }
+    - { text: { am: "ለማራገፍ እንዲመች የጋኑ ክዳኖች በሙሉ ክፍት መሆናቸውን" } }
+  explanation: { am: "ለማራገፍ ሲዘጋጅ በተሽከርካሪው የነዳጅ ጋን ላይ የሚንጠባጠብ ወይም የሚያፈስ ነዳጅ አለመኖሩ መረጋገጥ አለበት። (📖 7.4)" }
+
+- code: q-7.4-010
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F10"
+  text: { am: "ነዳጅ ለማራገፍ ሲዘጋጁ የእሳት አደጋ መከላከያ መሳሪያ የት መዘጋጀት አለበት?" }
+  options:
+    - { text: { am: "በቅርብ ቦታ" }, correct: true }
+    - { text: { am: "በዴፖው ቢሮ ውስጥ" } }
+    - { text: { am: "ከማራገፊያ ቦታው ርቆ" } }
+    - { text: { am: "በሌላ ተሽከርካሪ ላይ" } }
+  explanation: { am: "የእሳት አደጋ መከላከያ መሳሪያ በቅርብ ቦታ ይዘጋጃል፤ አስፈላጊዎቹ የደህንነት መሳሪያዎችም የተሟሉ መሆናቸው ይረጋገጣል። (📖 7.4)" }
+
+- code: q-7.4-011
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.4-F05 fact:7.4-F06 fact:7.4-F08 fact:7.4-F10"
+  text: { am: "የማራገፊያ ቦታን ለመገምገም ከሚደረጉ ተግባራት ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ተረካቢዎችን ሳይጠይቁ ማራገፍ መጀመር" }, correct: true }
+    - { text: { am: "የመግቢያና መውጫ በሮችን መለየት" } }
+    - { text: { am: "ተሽከርካሪውን ለማንቀሳቀስ በቂ ስፍራ መኖሩን ማረጋገጥ" } }
+    - { text: { am: "የእሳት አደጋ መከላከያን በቅርብ ማዘጋጀት" } }
+  explanation: { am: "ለማራገፍ በቂ ዝግጅት መደረጉ ተረካቢዎችን በመጠየቅ መረጋገጥ አለበት። በሮችን መለየት፣ በቂ ስፍራ ማረጋገጥና የእሳት መከላከያን ማዘጋጀት የግምገማው አካል ናቸው። (📖 7.4)" }

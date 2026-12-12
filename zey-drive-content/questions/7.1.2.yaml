@@ -1,0 +1,378 @@
+# Questions whose primary book section is 7.1.2 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.1.2.md. Upserted by code.
+
+- code: q-7.1.2-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F01"
+  text: { am: "የሚቀጣጠሉ ፈሳሾች በቀላሉ እሳት የሚያያዙት በምን ሁኔታ ነው?" }
+  options:
+    - { text: { am: "በትንሽ እሳት ወይም ከፍተኛ ሙቀት ባለበት ቦታ" }, correct: true }
+    - { text: { am: "ከውሃ ወይም ከእርጥበት ጋር ሲገናኙ ብቻ" } }
+    - { text: { am: "በከባድ ቅዝቃዜ ወይም በጥላ ስር ሲቀመጡ ብቻ" } }
+    - { text: { am: "በታንከር ውስጥ በከፍተኛ ግፊት ሲታመቁ ብቻ" } }
+  explanation: { am: "የሚቀጣጠሉ ፈሳሾች ትንሽ እሳት ሲያገኛቸው ወይም ከፍተኛ ሙቀት ባለበት ቦታ በቀላሉ ይያያዛሉ። (📖 7.1.2)" }
+
+- code: q-7.1.2-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F02"
+  text: { am: "አብዛኞቹ የሚቀጣጠሉ ፈሳሾች ምንድን ናቸው?" }
+  options:
+    - { text: { am: "የነዳጅ ምርቶች" }, correct: true }
+    - { text: { am: "የፋብሪካ ፍሳሾች" } }
+    - { text: { am: "የምግብና የመጠጥ ፈሳሾች" } }
+    - { text: { am: "የታመቁ የጋዝ ጭነቶች" } }
+  explanation: { am: "የሚቀጣጠሉ ፈሳሾች አብዛኞቹ የነዳጅ ምርቶች ናቸው፤ ለምሳሌ ቤንዚን፣ ናፍጣና ኬሮሲን። (📖 7.1.2)" }
+
+- code: q-7.1.2-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F03"
+  text: { am: "ነዳጅ የተሰራው ከየትኛው ንጥረ ነገር ነው?" }
+  options:
+    - { text: { am: "ከሃይድሮካርቦን" }, correct: true }
+    - { text: { am: "ከኦክስጅን" } }
+    - { text: { am: "ከናይትሮጅን" } }
+    - { text: { am: "ከካርቦን ሞኖክሳይድ" } }
+  explanation: { am: "ነዳጅ ከሃይድሮካርቦን ንጥረ ነገር የተሰራ ነው። ኦክስጅን፣ ናይትሮጅንና ካርቦን ሞኖክሳይድ የጋዝ ጭነት ምሳሌዎች ናቸው። (📖 7.1.2)" }
+
+- code: q-7.1.2-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F04"
+  text: { am: "ከሚከተሉት ውስጥ የሚቀጣጠል ፈሳሽ ጭነት የትኛው ነው?" }
+  options:
+    - { text: { am: "ቤንዚን" }, correct: true }
+    - { text: { am: "ውሃ" } }
+    - { text: { am: "ወተት" } }
+    - { text: { am: "የሽንት ቤት ፍሳሽ" } }
+  explanation: { am: "ቤንዚን የነዳጅ ምርት ስለሆነ በቀላሉ የሚቀጣጠል ፈሳሽ ነው። ውሃ፣ ወተትና የሽንት ቤት ፍሳሽ የማይቀጣጠሉ ፈሳሾች ናቸው። (📖 7.1.2)" }
+
+- code: q-7.1.2-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F05 fact:7.1.2-F06"
+  text: { am: "አንድ ቦቴ ጥቁር ናፍጣ ወይም ነጭ ናፍጣ ሲጭን የሚያጓጉዘው የትኛውን የጭነት ዓይነት ነው?" }
+  options:
+    - { text: { am: "የሚቀጣጠል ፈሳሽ ጭነት" }, correct: true }
+    - { text: { am: "የማይቀጣጠል ፈሳሽ ጭነት" } }
+    - { text: { am: "የጋዝ ጭነት" } }
+    - { text: { am: "የደረቅ ጭነት" } }
+  explanation: { am: "ጥቁር ናፍጣና ነጭ ናፍጣ ከነዳጅ ምርቶች መካከል ይመደባሉ፤ ስለዚህ የሚቀጣጠሉ ፈሳሽ ጭነቶች ናቸው። (📖 7.1.2)" }
+
+- code: q-7.1.2-006
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.1.2-F06"
+  text: { am: "ነጭ ናፍጣ የማይቀጣጠል ፈሳሽ ጭነት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ነጭ ናፍጣ ከነዳጅ ምርቶች አንዱ ስለሆነ የሚቀጣጠል ፈሳሽ ነው። (📖 7.1.2)" }
+
+- code: q-7.1.2-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F07"
+  text: { am: "ከሚከተሉት ውስጥ በሚቀጣጠሉ የነዳጅ ምርቶች የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የነዳጅ ዘይት" }, correct: true }
+    - { text: { am: "ወተት" } }
+    - { text: { am: "ውሃ" } }
+    - { text: { am: "ከፋብሪካ የሚወገድ የማይቀጣጠል ፈሳሽ" } }
+  explanation: { am: "የነዳጅ ዘይት ከቤንዚን፣ ከናፍጣና ከኬሮሲን ጋር ከነዳጅ ምርቶች ይመደባል። ሌሎቹ የማይቀጣጠሉ ፈሳሾች ናቸው። (📖 7.1.2)" }
+
+- code: q-7.1.2-008
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F08"
+  text: { am: "ከሚከተሉት ውስጥ ከሃይድሮካርቦን የተሰራ የነዳጅ ምርት የትኛው ነው?" }
+  options:
+    - { text: { am: "ኬሮሲን" }, correct: true }
+    - { text: { am: "ወተት" } }
+    - { text: { am: "ውሃ" } }
+    - { text: { am: "ኦክስጅን" } }
+  explanation: { am: "ኬሮሲን ከሃይድሮካርቦን የተሰራ የነዳጅ ምርት ነው። ኦክስጅን የጋዝ ጭነት ሲሆን ወተትና ውሃ የማይቀጣጠሉ ፈሳሾች ናቸው። (📖 7.1.2)" }
+
+- code: q-7.1.2-009
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F09"
+  text: { am: "የሸንኮራ አገዳ ዝቃጭ የሆነው ፈሳሽ በሚቀጣጠሉ ፈሳሾች የሚመደበው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የአልኮል ባህሪ ስላለው" }, correct: true }
+    - { text: { am: "የነዳጅ ምርት ስለሆነ" } }
+    - { text: { am: "በከፍተኛ ግፊት ስለሚታመቅ" } }
+    - { text: { am: "ከፋብሪካ የሚወገድ ፈሳሽ ስለሆነ" } }
+  explanation: { am: "የሸንኮራ አገዳ ዝቃጭ የነዳጅ ምርት አይደለም፤ ነገር ግን የአልኮል ባህሪ ስላለው ከሚቀጣጠሉ ፈሳሾች ይመደባል። (📖 7.1.2)" }
+
+- code: q-7.1.2-010
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.1.2-F09"
+  text: { am: "የሸንኮራ አገዳ ዝቃጭ ፈሳሽ የነዳጅ ምርት ባይሆንም በሚቀጣጠሉ ፈሳሾች ይመደባል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የሸንኮራ አገዳ ዝቃጭ የአልኮል ባህሪ ስላለው ከነዳጅ ምርቶች ውጭ ሆኖ ከሚቀጣጠሉ ፈሳሾች ይመደባል። (📖 7.1.2)" }
+
+- code: q-7.1.2-011
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F10"
+  text: { am: "የነዳጅ ምርቶች በአካባቢው እሳት የሚያስነሳ ነገር ሲኖር ወዲያው ተያይዘው ከፍተኛ ውድመት የሚያስከትሉት ለምንድን ነው?" }
+  options:
+    - { text: { am: "በትነት መልክ ከአየር ጋር ስለሚቀላቀሉ" }, correct: true }
+    - { text: { am: "ከውሃ ጋር በቀላሉ ስለሚቀላቀሉ" } }
+    - { text: { am: "ከባድ ክብደት ስላላቸው" } }
+    - { text: { am: "በጋኑ ውስጥ በከፍተኛ ግፊት ስለሚታመቁ" } }
+  explanation: { am: "የነዳጅ ምርቶች በትነት መልክ ከአየር ጋር ይቀላቀላሉ፤ በአካባቢው እሳት የሚያስነሳ ነገር ካለ ወዲያው ተያይዘው ከፍተኛ ውድመት ያደርሳሉ። በከፍተኛ ግፊት የሚታመቀው ጋዝ ነው። (📖 7.1.2)" }
+
+- code: q-7.1.2-012
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F11"
+  text: { am: "ነዳጅ በጫነ ተሽከርካሪ አጠገብ እንዳይኖር ከፍተኛ ጥንቃቄ የሚደረግለት ነገር የትኛው ነው?" }
+  options:
+    - { text: { am: "የእሳት ፍንጣሪ ወይም የሲጋራ እሳት" }, correct: true }
+    - { text: { am: "የመንገድ ዳር ምልክት ወይም የትራፊክ መብራት" } }
+    - { text: { am: "ሌላ ባዶ ተሽከርካሪ ወይም ተሳቢ" } }
+    - { text: { am: "የውሃ ማጠራቀሚያ ገንዳ ወይም የውሃ ቦቴ" } }
+  explanation: { am: "ነዳጅ በቀላሉ ስለሚቀጣጠል በጫኑ ተሽከርካሪዎች አጠገብ የእሳት ፍንጣሪ፣ የሲጋራ እሳት ወይም ሌላ የእሳት ምንጭ እንዳይኖር ከፍተኛ ጥንቃቄ ያስፈልጋል። (📖 7.1.2)" }
+
+- code: q-7.1.2-013
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F10 fact:7.1.2-F11"
+  text: { am: "ቤንዚን የጫነ ቦቴ ቆሞ ሳለ አንድ ሰው አጠገቡ ሲጋራ ቢለኩስ ዋናው አደጋ ምንድን ነው?" }
+  options:
+    - { text: { am: "የነዳጅ ትነቱ ተያይዞ እሳት ሊነሳ ይችላል" }, correct: true }
+    - { text: { am: "ነዳጁ ከጭሱ የተነሳ ቀለሙን ይቀይራል" } }
+    - { text: { am: "ነዳጁ ጋን ውስጥ ስለሆነ ምንም አደጋ የለውም" } }
+    - { text: { am: "ጭሱ የአሽከርካሪውን እይታ ለጊዜው ብቻ ይቀንሳል" } }
+  explanation: { am: "ከአየር ጋር የተቀላቀለ የነዳጅ ትነት የሲጋራ እሳት ሲያገኘው ወዲያው ሊያያዝና ከፍተኛ ውድመት ሊያስከትል ይችላል። ስለዚህ በነዳጅ ተሽከርካሪ አጠገብ ምንም የእሳት ምንጭ መኖር የለበትም። (📖 7.1.2)" }
+
+- code: q-7.1.2-014
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F14"
+  text: { am: "የሚቀጣጠሉ ፈሳሾችን አጠቃቀም በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ለዓይነታቸው ተገቢ በሆነው አገልግሎት ብቻ መጠቀም" }, correct: true }
+    - { text: { am: "ዓይነታቸውን ሳይለዩ ለማንኛውም አገልግሎት መጠቀም" } }
+    - { text: { am: "የተለያዩ ዓይነቶችን አቀላቅሎ መጠቀም" } }
+    - { text: { am: "ሁሉንም ለቤት ውስጥ ምግብ ማብሰያ መጠቀም" } }
+  explanation: { am: "የሚቀጣጠሉ ፈሳሾች እንደ ዓይነታቸውና ባህሪያቸው ለተገቢው አገልግሎት ብቻ መዋል አለባቸው፤ እንደ ደረጃቸውም ጥንቃቄ ይደረግላቸዋል። (📖 7.1.2)" }
+
+- code: q-7.1.2-015
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F15"
+  text: { am: "ከቤንዚን ጋር የተቀላቀለ ኬሮሲን ለቤት ውስጥ ምግብ ማብሰያ ቢውል ምን ሊከሰት ይችላል?" }
+  options:
+    - { text: { am: "ትንሽ ሙቀት እንኳ እሳት አስነስቶ ከፍተኛ አደጋ ሊያደርስ ይችላል" }, correct: true }
+    - { text: { am: "ምግቡ ከወትሮው በፍጥነት ከመብሰሉ ውጭ ምንም ችግር አይኖርም" } }
+    - { text: { am: "ድብልቁ ወደ የማይቀጣጠል ፈሳሽ ይቀየራል" } }
+    - { text: { am: "ድብልቁ ከንጹህ ኬሮሲን የበለጠ ደህንነቱ የተጠበቀ ይሆናል" } }
+  explanation: { am: "ቤንዚን የተቀላቀለበት ኬሮሲን በቤት ውስጥ ሲውል ትንሽ ሙቀት እንኳ እሳት አስነስቶ ከፍተኛ አደጋ ሊያስከትል ይችላል። (📖 7.1.2)" }
+
+- code: q-7.1.2-016
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 3
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.1.2-F14 fact:7.1.2-F15"
+  text: { am: "ኬሮሲን ከቤንዚን ጋር ቢቀላቀልም ለቤት ውስጥ ምግብ ማብሰያ ያለ ስጋት መጠቀም ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከቤንዚን ጋር የተቀላቀለ ኬሮሲን በትንሽ ሙቀት እንኳ እሳት ሊያስነሳ ይችላል፤ የሚቀጣጠሉ ፈሳሾች ለዓይነታቸው ተገቢ በሆነ አገልግሎት ብቻ መዋል አለባቸው። (📖 7.1.2)" }
+
+- code: q-7.1.2-017
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F16"
+  text: { am: "የፔትሮሊየም ምርቶች ከሰው ቆዳ ጋር ሲነካኩ ምን ሊያስከትሉ ይችላሉ?" }
+  options:
+    - { text: { am: "በቆዳ ቀዳዳዎች ገብተው የቆዳ በሽታ" }, correct: true }
+    - { text: { am: "በቆዳ ተስበው የሳንባና የሆድ በሽታ" } }
+    - { text: { am: "የዓይን ማቃጠልና የእይታ መቀነስ" } }
+    - { text: { am: "በቆዳ ላይ ምንም ጉዳት አያስከትሉም" } }
+  explanation: { am: "የፔትሮሊየም ምርቶች ቆዳን ሲነኩ በቆዳ ቀዳዳዎች ወደ ሰውነት ገብተው የቆዳ በሽታ ሊያስከትሉ ይችላሉ። የሳንባና የሆድ በሽታ ሲዋጡ፣ ማቃጠል ደግሞ ዓይን ውስጥ ሲገቡ የሚደርሱ ጉዳቶች ናቸው። (📖 7.1.2)" }
+
+- code: q-7.1.2-018
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F17"
+  text: { am: "የፔትሮሊየም ምርቶች በትንፋሽ ወደ ውስጥ ሲሳቡ ወይም ሲዋጡ በጤና ላይ ምን ያስከትላሉ?" }
+  options:
+    - { text: { am: "ከባድ የጤና አደጋ ያስከትላሉ" }, correct: true }
+    - { text: { am: "ምንም ጉዳት አያስከትሉም" } }
+    - { text: { am: "ጉዳት የሚያደርሱት ቆዳን ሲነኩ ብቻ ነው" } }
+    - { text: { am: "ጉዳታቸው ቀላልና ጊዜያዊ ብቻ ነው" } }
+  explanation: { am: "የፔትሮሊየም ምርቶች በትንፋሽ ሲሳቡ ወይም ሲዋጡ በጤና ላይ ከባድ አደጋ ያስከትላሉ፤ ቆዳን ሲነኩም ጉዳት ያደርሳሉ። (📖 7.1.2)" }
+
+- code: q-7.1.2-019
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F18"
+  text: { am: "ከነዳጅ ምርቶች ጋር የሚሰሩ አሽከርካሪዎች ጤናቸውን ከጉዳት መጠበቅ የሚችሉት እንዴት ነው?" }
+  options:
+    - { text: { am: "የመከላከያ መሳሪያዎችን በትክክል በመጠቀምና የአሰራር ደንቦችን በመከተል" }, correct: true }
+    - { text: { am: "ነዳጁን በባዶ እጅ በጥንቃቄ በመንካት" } }
+    - { text: { am: "ጭነቱን ካራገፉ በኋላ ብቻ የጤና ምርመራ በማድረግ" } }
+    - { text: { am: "የመከላከያ መሳሪያዎችን በረጅም ጉዞ ላይ ብቻ አልፎ አልፎ በመጠቀም" } }
+  explanation: { am: "አሽከርካሪዎች የመከላከያ መሳሪያዎቻቸውንና ዕቃዎቻቸውን በትክክል በመጠቀምና የአሰራር ደንቦችን በመከተል ጤናቸውን ከነዳጅ ምርቶች ጉዳት መጠበቅ አለባቸው። (📖 7.1.2)" }
+
+- code: q-7.1.2-020
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F19"
+  text: { am: "የነዳጅ ምርቶች ከተዋጡ ምን ዓይነት በሽታ ያስከትላሉ?" }
+  options:
+    - { text: { am: "የሳንባና የሆድ በሽታ" }, correct: true }
+    - { text: { am: "የቆዳ በሽታ ብቻ" } }
+    - { text: { am: "የዓይን ማቃጠል ብቻ" } }
+    - { text: { am: "የጆሮና የጥርስ በሽታ" } }
+  explanation: { am: "የነዳጅ ምርቶች ከተዋጡ የሳንባና የሆድ በሽታ ያስከትላሉ። የቆዳ በሽታ ከቆዳ ንክኪ፣ ማቃጠል ደግሞ ወደ ዓይን ሲገቡ ይከሰታል። (📖 7.1.2)" }
+
+- code: q-7.1.2-021
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.1.2-F20"
+  text: { am: "ከነዳጅ ምርቶች የሚወጣ ትነት ለረጅም ጊዜ ሲያጋጥም የመተንፈሻ አካላትን ሊጎዳ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የነዳጅ ምርቶች ትነት በረጅም ጊዜ የመተንፈሻ አካላትን ሊጎዳ ይችላል። (📖 7.1.2)" }
+
+- code: q-7.1.2-022
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F21"
+  text: { am: "የነዳጅ ምርቶች በአካባቢ ላይ ምን ጉዳት ሊያደርሱ ይችላሉ?" }
+  options:
+    - { text: { am: "የአካባቢን አየርና እጽዋትን ሊበክሉ ይችላሉ" }, correct: true }
+    - { text: { am: "አፈሩን ለእርሻ የተሻለ ያደርጉታል" } }
+    - { text: { am: "በአካባቢ አየርና እጽዋት ላይ ምንም ጉዳት አያደርሱም" } }
+    - { text: { am: "የሚጎዱት የሰውን ቆዳ ብቻ ነው" } }
+  explanation: { am: "የነዳጅ ምርቶች ሰውን ብቻ ሳይሆን የአካባቢን አየርና እጽዋትንም ሊበክሉ ይችላሉ። (📖 7.1.2)" }
+
+- code: q-7.1.2-023
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F23"
+  text: { am: "የነዳጅ ምርቶች ወደ ዓይን ቢገቡ ምን ሊከሰት ይችላል?" }
+  options:
+    - { text: { am: "የማቃጠል ስሜት አስከትለው ዓይንን ሊጎዱ ይችላሉ" }, correct: true }
+    - { text: { am: "ምንም ጉዳት ሳያደርሱ በእንባ ይወጣሉ" } }
+    - { text: { am: "የሚጎዱት ቆዳን ብቻ ስለሆነ ዓይንን ምንም አይጎዱም" } }
+    - { text: { am: "እይታን ለጊዜው ያጠራሉ" } }
+  explanation: { am: "የነዳጅ ምርቶች ወደ ዓይን ሲገቡ የማቃጠል ስሜት ያስከትላሉ፤ ዓይንንም ሊጎዱ ይችላሉ። (📖 7.1.2)" }
+
+- code: q-7.1.2-024
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.1.2-F19 fact:7.1.2-F21 fact:7.1.2-F23"
+  text: { am: "ከሚከተሉት ውስጥ የነዳጅ ምርቶች ከሚያስከትሏቸው ጉዳቶች መካከል የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የአካባቢን እጽዋት እድገት ማፋጠን" }, correct: true }
+    - { text: { am: "ከተዋጡ የሳንባና የሆድ በሽታ ማስከተል" } }
+    - { text: { am: "የአካባቢን አየርና እጽዋትን መበከል" } }
+    - { text: { am: "ወደ ዓይን ሲገቡ የማቃጠል ስሜት ማስከተል" } }
+  explanation: { am: "የነዳጅ ምርቶች እጽዋትን ይበክላሉ እንጂ እድገታቸውን አያፋጥኑም። ሲዋጡ የሳንባና የሆድ በሽታ፣ ዓይን ውስጥ ሲገቡ ደግሞ ማቃጠል ያስከትላሉ። (📖 7.1.2)" }

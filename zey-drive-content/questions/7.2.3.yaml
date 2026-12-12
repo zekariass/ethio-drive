@@ -1,0 +1,304 @@
+# Questions whose primary book section is 7.2.3 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.2.3.md. Upserted by code.
+
+- code: q-7.2.3-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F01"
+  text: { am: "ነዳጅ በሚጫንበት ጊዜ ከፍተኛ ጥንቃቄ የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በቀላሉ ሊበክልና በትንሽ እሳት ሊቀጣጠል ስለሚችል" }, correct: true }
+    - { text: { am: "ክብደቱ ከውሃና ከወተት እጅግ ስለሚበልጥ" } }
+    - { text: { am: "እንደ ጋዝ በከፍተኛ ግፊት ታምቆ በታንከር ስለሚጫን" } }
+    - { text: { am: "ዋጋው ውድ ስለሆነና ስለሚሰረቅ ብቻ" } }
+  explanation: { am: "ነዳጅ በቀላሉ ሊበክልና በትንሽ እሳት ሊቀጣጠል ስለሚችል በሚጫንበት ጊዜ ከፍተኛ ጥንቃቄ ያስፈልጋል። (📖 7.2.3)" }
+
+- code: q-7.2.3-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F02"
+  text: { am: "ነዳጅ ከመጫኑ በፊት አሽከርካሪው ከሚያደርጋቸው ቅድመ ጥንቃቄዎች ውስጥ የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን የቴክኒክ ብቃት ማረጋገጥ" }, correct: true }
+    - { text: { am: "ሞተሩን በከፍተኛ ዙር ማሰራት" } }
+    - { text: { am: "የጋኖቹን ክዳኖች ከፍቶ ወደ ዴፖ መግባት" } }
+    - { text: { am: "የእጅ ፍሬኑን መልቀቅ" } }
+  explanation: { am: "ነዳጅ ከመጫናቸው በፊት አሽከርካሪዎች የተሽከርካሪውን የቴክኒክ ብቃት ያረጋግጣሉ። ወደ ዴፖ ሲገቡ ክዳኖቹ የተዘጉ መሆን አለባቸው፤ የእጅ ፍሬንም ይያዛል። (📖 7.2.3)" }
+
+- code: q-7.2.3-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F03"
+  text: { am: "ነዳጅ ከመጫኑ በፊት የማጠራቀሚያ ጋኑ በምን ሁኔታ ላይ መሆኑ መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ሙሉ በሙሉ ባዶ መሆኑ" }, correct: true }
+    - { text: { am: "በግማሽ ነዳጅ የተሞላ መሆኑ" } }
+    - { text: { am: "ትንሽ ቀሪ ነዳጅ መያዙ" } }
+    - { text: { am: "ክዳኖቹ በሙሉ ክፍት መሆናቸው" } }
+  explanation: { am: "ነዳጅ ከመጫኑ በፊት የነዳጅ ማጠራቀሚያ ጋኑ ሙሉ በሙሉ ባዶ መሆኑ መረጋገጥ አለበት። (📖 7.2.3)" }
+
+- code: q-7.2.3-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F04"
+  text: { am: "ወደ ነዳጅ ዴፖ ከመግባት በፊት የጋኖቹ ክዳኖች በምን ሁኔታ ላይ መሆን አለባቸው?" }
+  options:
+    - { text: { am: "የተዘጉ" }, correct: true }
+    - { text: { am: "ሁሉም የተከፈቱ" } }
+    - { text: { am: "በግማሽ የተከፈቱ" } }
+    - { text: { am: "ተነስተው ጋቢና ውስጥ የተቀመጡ" } }
+  explanation: { am: "ወደ ነዳጅ ዴፖ ከመግባት በፊት የጋኖቹ ክዳኖች የተዘጉ መሆናቸውን ማረጋገጥ ያስፈልጋል። (📖 7.2.3)" }
+
+- code: q-7.2.3-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F06"
+  text: { am: "በነዳጅ ዴፖ ውስጥ ከተሽከርካሪው ጭስ ማውጫ የሚወጣ የእሳት ብልጭታን ለመከላከል ምን መጠቀም ያስፈልጋል?" }
+  options:
+    - { text: { am: "የእሳት ብልጭታ መከላከያ" }, correct: true }
+    - { text: { am: "በጎማ ላይ የሚደረግ ታኮ" } }
+    - { text: { am: "የእጅ ፍሬንና የእግር ፍሬን" } }
+    - { text: { am: "ተጨማሪ የነዳጅ ማስተላለፊያ ቱቦ" } }
+  explanation: { am: "ነዳጅ ከመጫኑ በፊት በጭስ ማውጫው ላይ የእሳት ብልጭታ መከላከያ መጠቀም ያስፈልጋል፤ ብልጭታው ነዳጁን ሊያቀጣጥል ይችላልና። (📖 7.2.3)" }
+
+- code: q-7.2.3-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F07"
+  text: { am: "ነዳጅ ለመጫን ሲዘጋጅ አሽከርካሪው ራሱን ለማዘጋጀት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የደህንነት መሳሪያዎችን አሟልቶ መልበስ" }, correct: true }
+    - { text: { am: "ለመረጋጋት ከተሽከርካሪው አጠገብ ሲጋራ ማጨስ" } }
+    - { text: { am: "የስራ ልብሱንና ጓንቱን አውልቆ በቀላል ልብስ መጠበቅ" } }
+    - { text: { am: "ከተሽከርካሪው ርቆ ማረፍ" } }
+  explanation: { am: "ነዳጅ ከመጫናቸው በፊት አሽከርካሪዎች የስራና የደህንነት መሳሪያዎችን አሟልተው መልበስ አለባቸው። በነዳጅ አካባቢ ሲጋራ ማጨስ ከፍተኛ የእሳት አደጋ ያስከትላል። (📖 7.2.3)" }
+
+- code: q-7.2.3-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F08"
+  text: { am: "ወደ ነዳጅ ዴፖ ከመግባት በፊት ሞተሩን በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ሞተሩ ቢጠፋ እንደገና መነሳት መቻሉ" }, correct: true }
+    - { text: { am: "ሞተሩ በከፍተኛ ዙር መስራቱ" } }
+    - { text: { am: "የሞተሩ ዘይት መቀየሩ ብቻ" } }
+    - { text: { am: "ሞተሩ ሳይጠፋ ረጅም ሰዓት መስራት መቻሉ" } }
+  explanation: { am: "ወደ ነዳጅ ዴፖ ከመግባት በፊት ሞተሩ ቢጠፋ እንደገና መነሳት መቻሉ መረጋገጥ አለበት። (📖 7.2.3)" }
+
+- code: q-7.2.3-008
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F04 fact:7.2.3-F08"
+  text: { am: "ወደ ነዳጅ ዴፖ ከመግባቱ በፊት አሽከርካሪው የትኞቹን ሁለት ነገሮች ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "የጋኖቹ ክዳኖች መዘጋታቸውንና ሞተሩ ቢጠፋ እንደገና መነሳቱን" }, correct: true }
+    - { text: { am: "የጋኖቹ ክዳኖች መከፈታቸውንና ሞተሩ ቢጠፋ እንደገና መነሳቱን" } }
+    - { text: { am: "የጋኖቹ ክዳኖች መዘጋታቸውንና ሞተሩ በከፍተኛ ዙር መስራቱን" } }
+    - { text: { am: "የጋኖቹ ክዳኖች መከፈታቸውንና ሞተሩ መጥፋቱን" } }
+  explanation: { am: "ወደ ዴፖ ከመግባት በፊት የጋኖቹ ክዳኖች የተዘጉ መሆናቸውና ሞተሩ ቢጠፋ እንደገና መነሳት መቻሉ መረጋገጥ አለበት። (📖 7.2.3)" }
+
+- code: q-7.2.3-009
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F09"
+  text: { am: "ነዳጅ ለመጫን ተሽከርካሪው የት መቆም አለበት?" }
+  options:
+    - { text: { am: "በማስተላለፊያ ቱቦዎቹ ቦታ በትክክል" }, correct: true }
+    - { text: { am: "በዴፖው መግቢያ በር ላይ በማንኛውም አቅጣጫ" } }
+    - { text: { am: "ከዴፖው አጥር ውጭ በዋናው መንገድ ዳር" } }
+    - { text: { am: "ከሌላ ቦቴ ጀርባ ተጠግቶ" } }
+  explanation: { am: "ነዳጅ ለመጫን ተሽከርካሪው ወደ ነዳጅ ማስተላለፊያ ቱቦዎች (መስመሮች) ቦታ በትክክል መቆም አለበት። (📖 7.2.3)" }
+
+- code: q-7.2.3-010
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F10"
+  text: { am: "ተሽከርካሪው ለመጫን ቦታው ላይ ከቆመ በኋላ እንዳይንቀሳቀስ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "የእጅ ፍሬን ይያዛል፤ በጎማ ላይ ታኮ ይደረጋል" }, correct: true }
+    - { text: { am: "ሞተሩ ሳይጠፋ በከፍተኛ ዙር እንዲሰራ ይደረጋል" } }
+    - { text: { am: "ማርሹ በገለልተኛ ቦታ ብቻ ይቀመጣል" } }
+    - { text: { am: "የጭስ ማውጫው ይዘጋል" } }
+  explanation: { am: "በሚጫንበት ጊዜ የእጅ ፍሬን መያዝና በጎማ ላይ ታኮ መጠቀም ያስፈልጋል። (📖 7.2.3)" }
+
+- code: q-7.2.3-011
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F11"
+  text: { am: "ነዳጅ ሲጫን ተሽከርካሪውን በኤሌክትሪክ ገመድ ከምን ጋር ማገናኘት ያስፈልጋል?" }
+  options:
+    - { text: { am: "ከመሬት ጋር" }, correct: true }
+    - { text: { am: "ከነዳጅ ፓምፑ ሞተር ጋር" } }
+    - { text: { am: "ከሌላ ተሽከርካሪ ባትሪ ጋር" } }
+    - { text: { am: "ከዴፖው የመብራት መስመር ጋር" } }
+  explanation: { am: "ነዳጅ ሲጫን ተሽከርካሪው ከመሬት ጋር በኤሌክትሪክ ገመድ መገናኘት አለበት። (📖 7.2.3)" }
+
+- code: q-7.2.3-012
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F13"
+  text: { am: "የነዳጅ ማስተላለፊያ ቱቦው በጋኑ ውስጥ እንዴት መግባት አለበት?" }
+  options:
+    - { text: { am: "ሙሉ በሙሉ ገብቶ" }, correct: true }
+    - { text: { am: "ጫፉ ብቻ በጋኑ አፍ ላይ ተቀምጦ" } }
+    - { text: { am: "ከጋኑ አፍ በላይ ተንጠልጥሎ" } }
+    - { text: { am: "በግማሽ ገብቶ በእጅ ተይዞ" } }
+  explanation: { am: "ነዳጅ ሲጫን የነዳጅ ማስተላለፊያ ቱቦው ሙሉ በሙሉ ጋኑ ውስጥ መግባት አለበት። (📖 7.2.3)" }
+
+- code: q-7.2.3-013
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F14"
+  text: { am: "በዴፖ ውስጥ ነዳጅ ሲጫን የትኛው ፓምፕ እንዲሰራ መደረግ አለበት?" }
+  options:
+    - { text: { am: "ትክክለኛውን የነዳጅ ዓይነት የሚገፋው" }, correct: true }
+    - { text: { am: "በአቅራቢያው ያለ ማንኛውም ፓምፕ" } }
+    - { text: { am: "ጋኑን በፍጥነት የሚሞላው ማንኛውም ፓምፕ" } }
+    - { text: { am: "ቀደም ሲል ለሌላ ቦቴ የሰራው" } }
+  explanation: { am: "በሚጫንበት ጊዜ ትክክለኛውን የነዳጅ ዓይነት የሚገፋው ፓምፕ እንዲሰራ መደረግ አለበት፤ አለበለዚያ የተሳሳተ ነዳጅ ይጫናል። (📖 7.2.3)" }
+
+- code: q-7.2.3-014
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F14"
+  text: { am: "ናፍጣ ለመጫን የመጣ ቦቴ በዴፖው ውስጥ የሚሰራው ፓምፕ ቤንዚን የሚገፋው ብቻ ቢሆን አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ናፍጣ የሚገፋው ፓምፕ እስኪሰራ ድረስ መጠበቅ" }, correct: true }
+    - { text: { am: "ጊዜ ላለማባከን በቤንዚን ፓምፑ መጫን" } }
+    - { text: { am: "ቤንዚንና ናፍጣ በአንድ ጋን አቀላቅሎ መጫን" } }
+    - { text: { am: "ግማሹን በቤንዚን ቀሪውን በናፍጣ መሙላት" } }
+  explanation: { am: "የሚሰራው ፓምፕ ትክክለኛውን የነዳጅ ዓይነት የሚገፋው መሆን አለበት። የተለያዩ ነዳጆችን ማቀላቀል ምርቱን ያበላሻል፤ አደጋም ያስከትላል። (📖 7.2.3)" }
+
+- code: q-7.2.3-015
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F15"
+  text: { am: "ነዳጅ እየተጫነ ሳለ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የሚያፈስ ወይም የሚያንጠባጥብ አለመኖሩን እያየ መጠኑን መከታተል" }, correct: true }
+    - { text: { am: "ጋኑ እስኪሞላ ድረስ ከቦታው ርቆ በእረፍት ክፍል መጠበቅ" } }
+    - { text: { am: "ሞተሩን አስነስቶ ተሽከርካሪውን ማሞቅ" } }
+    - { text: { am: "ጊዜ ለመቆጠብ ሌሎቹን የጋኑ ክፍሎች በአንድ ጊዜ መክፈት" } }
+  explanation: { am: "በሚጫንበት ጊዜ አሽከርካሪው የሚያፈስ ወይም የሚያንጠባጥብ አለመኖሩን እያየ የነዳጁን መጠን መከታተል አለበት። (📖 7.2.3)" }
+
+- code: q-7.2.3-016
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F16"
+  text: { am: "ነዳጅ ከተሞላ በኋላ ጋኑ ውስጥ የገባውን መጠን በተመለከተ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "ትክክለኛው መጠን መሙላቱን መለካት" }, correct: true }
+    - { text: { am: "ጋኑ ሞልቶ እስኪፈስ ድረስ መሙላት" } }
+    - { text: { am: "መጠኑን በግምት ብቻ ማወቅ" } }
+    - { text: { am: "መለካቱን ለደንበኛው መተው" } }
+  explanation: { am: "ትክክለኛው የነዳጅ መጠን ጋኑ ውስጥ መሙላቱን በመለካት ማረጋገጥ ያስፈልጋል። (📖 7.2.3)" }
+
+- code: q-7.2.3-017
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F17"
+  text: { am: "ብዙ ክፍል ያለው ጋን ሲጫን አንዱን ክፍል ከሞሉ በኋላ ሌላውን ከመክፈት በፊት ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "የሞላውን ክፍል ሙሉ በሙሉ መዝጋት" }, correct: true }
+    - { text: { am: "የሞላውን ክፍል ክፍት መተው" } }
+    - { text: { am: "ሁሉንም ክፍሎች በአንድ ጊዜ መክፈት" } }
+    - { text: { am: "ከሞላው ክፍል ትንሽ ነዳጅ መልሶ ማውጣት" } }
+  explanation: { am: "አንዱን ክፍል ከሞሉ በኋላ ሌላውን ከመክፈት በፊት የሞላውን ክፍል ሙሉ በሙሉ መዝጋት ያስፈልጋል። (📖 7.2.3)" }
+
+- code: q-7.2.3-018
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.3-F17"
+  text: { am: "ብዙ ክፍል ያለውን ጋን በፍጥነት ለመሙላት ሁሉንም ክፍሎች በአንድ ጊዜ ከፍቶ መሙላት ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አንዱ ክፍል ከሞላ በኋላ ሙሉ በሙሉ ተዘግቶ ነው ቀጣዩ ክፍል የሚከፈተው። (📖 7.2.3)" }
+
+- code: q-7.2.3-019
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.3-F06 fact:7.2.3-F10 fact:7.2.3-F11"
+  text: { am: "ነዳጅ ከመጫኑ በፊትና በሚጫንበት ጊዜ ከሚደረጉ ጥንቃቄዎች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬኑን ለቆ ተሽከርካሪውን ለመንቀሳቀስ ዝግጁ ማድረግ" }, correct: true }
+    - { text: { am: "በጭስ ማውጫው ላይ የእሳት ብልጭታ መከላከያ መጠቀም" } }
+    - { text: { am: "በጎማ ላይ ታኮ መጠቀም" } }
+    - { text: { am: "ተሽከርካሪውን ከመሬት ጋር በኤሌክትሪክ ገመድ ማገናኘት" } }
+  explanation: { am: "በሚጫንበት ጊዜ የእጅ ፍሬን ተይዞ በጎማ ላይ ታኮ ይደረጋል። የብልጭታ መከላከያ መጠቀምና ተሽከርካሪውን ከመሬት ጋር ማገናኘትም የአጫጫን ጥንቃቄዎች ናቸው። (📖 7.2.3)" }

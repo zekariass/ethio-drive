@@ -1,0 +1,96 @@
+# Questions whose primary book section is 5.3.2 (landform and route condition).
+# Written in our own words against facts/5.3.2.md. Upserted by code.
+
+- code: q-5.3.2-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.2-F01"
+  text: { am: "ከሚከተሉት ውስጥ የመንገዱን መልክዓ ምድራዊ ገጽታ (የመስመሩን ሁኔታ) የሚገልጸው የቱ ነው?" }
+  options:
+    - { text: { am: "ወጣ ገባ፣ ኩርባ፣ ቁልቁለትና ዳገት" }, correct: true }
+    - { text: { am: "ነፋሻማ፣ ደመናማና ጭጋጋማ" } }
+    - { text: { am: "ሆቴሎች፣ ባንኮችና የነዳጅ ማደያዎች" } }
+    - { text: { am: "ፓስፖርት፣ መንጃ ፈቃድና መታወቂያ" } }
+  explanation: { am: "የጉዞ መስመር ወጣ ገባ፣ ኩርባ (ከርቭ)፣ ቁልቁለትና ዳገት የበዙበት ሊሆን ይችላል፤ እነዚህ የመንገዱን መልክዓ ምድራዊ ሁኔታ ይገልጻሉ። ነፋሻማና ጭጋጋማ የአየር ሁኔታ መግለጫዎች ናቸው። (📖 5.3.2)" }
+
+- code: q-5.3.2-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.2-F02"
+  text: { am: "አሽከርካሪዎች ስለ መንገዱ መልክዓ ምድራዊ ገጽታ የተሟላ መረጃ ማግኘት ያለባቸው መቼ ነው?" }
+  options:
+    - { text: { am: "ጉዞ ከማቀዳቸው ወይም ከመጀመራቸው በፊት" }, correct: true }
+    - { text: { am: "ዳገቱ ወይም ኩርባው ላይ ሲደርሱ" } }
+    - { text: { am: "ጉዞው ካለቀ በኋላ የጉዞ ሪፖርት ሲሞሉ" } }
+    - { text: { am: "በጉዞ ላይ ተሽከርካሪው ሲበላሽ ብቻ" } }
+  explanation: { am: "አሽከርካሪዎች ጉዞ ከማቀዳቸው ወይም ከመጀመራቸው በፊት ስለ መንገዱ መልክዓ ምድር የተሟላ መረጃ አግኝተው በዚያው መሰረት እቅድና ዝግጅት ያደርጋሉ። (📖 5.3.2)" }
+
+- code: q-5.3.2-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.2-F05"
+  text: { am: "በተሰበሰበው የጉዞ መረጃ መሰረት ስለ ጭነቱ አስቀድሞ መዘጋጀት ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "የጭነቱ ክብደት፣ ስፋትና ርዝመት" }, correct: true }
+    - { text: { am: "የጭነቱ ቀለምና ማሸጊያ ብቻ" } }
+    - { text: { am: "የጭነቱ የገበያ ዋጋ ብቻ" } }
+    - { text: { am: "የጭነቱ ባለቤት የትውልድ ቦታና ዜግነት" } }
+  explanation: { am: "መስመሩ ዳገት፣ ቁልቁለትና ኩርባ የበዛበት ሊሆን ስለሚችል የጭነቱ ክብደት፣ ስፋትና ርዝመት በተሰበሰበው መረጃ መሰረት አስቀድሞ ይዘጋጃል። (📖 5.3.2)" }
+
+- code: q-5.3.2-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.2-F03 fact:5.3.2-F04 fact:5.3.2-F06"
+  text: { am: "በተሰበሰበው የጉዞ መረጃ መሰረት አስቀድመው ከሚዘጋጁት ነገሮች መካከል ያልተጠቀሰው የቱ ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን ቀለም መቀየር" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የቴክኒክ ሁኔታ" } }
+    - { text: { am: "ለጉዞው የሚያስፈልገውን የነዳጅ መጠን" } }
+    - { text: { am: "ሌሎች ለጉዞ አስፈላጊ የሆኑ ሁኔታዎችን" } }
+  explanation: { am: "በመረጃው መሰረት የተሽከርካሪው የቴክኒክ ሁኔታ፣ የነዳጅ መጠን፣ የጭነቱ ክብደት፣ ስፋትና ርዝመት እንዲሁም ሌሎች አስፈላጊ ሁኔታዎች ይዘጋጃሉ፤ የተሽከርካሪው ቀለም ከዚህ ጋር አይገናኝም። (📖 5.3.2)" }
+
+- code: q-5.3.2-005
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.3.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.3.2-F04"
+  text: { am: "ስለ መስመሩ በተሰበሰበው መረጃ መሰረት ለጉዞው የሚያስፈልገውን የነዳጅ መጠን አስቀድሞ ማዘጋጀት ይገባል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ለጉዞው የሚያስፈልገው የነዳጅ መጠን በተሰበሰበው መረጃ መሰረት አስቀድሞ ከሚዘጋጁት ነገሮች አንዱ ነው። (📖 5.3.2)" }
+
+- code: q-5.3.2-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.3.2-F01 fact:5.3.2-F03"
+  text: { am: "አንድ አሽከርካሪ የሚሄድበት መስመር ብዙ ዳገትና ቁልቁለት እንዳለው መረጃ አገኘ። ከጉዞ በፊት ማድረግ ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "በመረጃው መሰረት የተሽከርካሪውን የቴክኒክ ሁኔታ ማዘጋጀት" }, correct: true }
+    - { text: { am: "የተገኘውን መረጃ ችላ ብሎ እንደተለመደው መጓዝ" } }
+    - { text: { am: "ነዳጅ ሳይሞላ መነሳትና ማደያ በመንገድ ላይ መፈለግ" } }
+    - { text: { am: "ለዳገቱ ሲባል ተጨማሪ ጭነት በመጫን ተሽከርካሪውን ማክበድ" } }
+  explanation: { am: "መስመሩ ወጣ ገባ፣ ዳገትና ቁልቁለት የበዛበት መሆኑ ከታወቀ የተሽከርካሪው የቴክኒክ ሁኔታ፣ ነዳጁና ጭነቱ በዚያው መረጃ መሰረት አስቀድመው ይዘጋጃሉ፤ ይህም የተቃና ጉዞ እንዲኖር ያደርጋል። (📖 5.3.2)" }

@@ -1,0 +1,126 @@
+# Questions whose primary book section is 4.2.7 (reporting safety conditions).
+# Written in our own words against facts/4.2.7.md. Upserted by code.
+
+- code: q-4.2.7-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.7-F01"
+  text: { am: "የራስንና የሌሎችን ደህንነት መጠበቅ ለአሽከርካሪ ምንድን ነው?" }
+  options:
+    - { text: { am: "ሙያዊ ግዴታ" }, correct: true }
+    - { text: { am: "የግል ምርጫ" } }
+    - { text: { am: "የፖሊስ ኃላፊነት ብቻ" } }
+    - { text: { am: "የተሳፋሪዎች ኃላፊነት ብቻ" } }
+  explanation: { am: "የራስንና የሌሎችን ደህንነት መጠበቅ የአሽከርካሪ ሙያዊ ግዴታ ነው። (📖 4.2.7)" }
+
+- code: q-4.2.7-002
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.7-F02"
+  text: { am: "አሽከርካሪው በጉዞና በጥገና ወቅት ያጋጠሙትን ሁኔታዎች ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "መዝግቦ ለሚመለከተው አካል ሪፖርት ማድረግ" }, correct: true }
+    - { text: { am: "ያጋጠመውን በልቡ ይዞ ለማንም አለማሳወቅ" } }
+    - { text: { am: "ለተሳፋሪዎችና ለጓደኞቹ ብቻ በቃል መንገር" } }
+    - { text: { am: "ከባድ ችግር ካልደረሰ በስተቀር ጉዳዩን መርሳት" } }
+  explanation: { am: "አሽከርካሪው በጉዞና በጥገና ወቅት የሚያጋጥሙትን ሁኔታዎች በማስታወሻ መዝግቦ ለሚመለከተው አካል ሪፖርት ማድረግ አለበት። (📖 4.2.7)" }
+
+- code: q-4.2.7-003
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.7"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.7-F02"
+  text: { am: "አሽከርካሪው የሚያጋጥሙትን ሁኔታዎች ሪፖርት የሚያደርገው ተገቢው የማስተካከያ እርምጃ እንዲወሰድ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሪፖርት የሚደረገው ለሚመለከተው አካል ሲሆን ዓላማውም ተገቢው የማስተካከያ እርምጃ እንዲወሰድ ነው። (📖 4.2.7)" }
+
+- code: q-4.2.7-004
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.7"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.7-F03"
+  text: { am: "የአሽከርካሪ የመጀመሪያው የደህንነት ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "አደገኛ ሁኔታዎችን ለይቶ የጥንቃቄ እርምጃ መውሰድ" }, correct: true }
+    - { text: { am: "አደጋ ከደረሰ በኋላ ብቻ ዝርዝር ሪፖርት ጽፎ ማቅረብ" } }
+    - { text: { am: "ተሳፋሪዎችን በተቻለ ፍጥነት ወደ መድረሻቸው ማድረስ" } }
+    - { text: { am: "የተሽከርካሪውን ውጫዊ ገጽታ በየቀኑ አጥቦ ማሳመር" } }
+  explanation: { am: "የአሽከርካሪ የመጀመሪያው የደህንነት ተግባር አደጋ ሊያስከትሉ የሚችሉ ሁኔታዎችን ለይቶ የጥንቃቄ እርምጃ መውሰድ ነው። (📖 4.2.7)" }
+
+- code: q-4.2.7-005
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.7"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.7-F04"
+  text: { am: "ከሚከተሉት ውስጥ አሽከርካሪው በትኩረት ለይቶ ማሳወቅ ከሚገባው አደገኛ ሁኔታዎች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሌሎች ተሽከርካሪዎች ቀለም" }, correct: true }
+    - { text: { am: "አደገኛ የመንገድ ሁኔታ" } }
+    - { text: { am: "የአካባቢው የአየር ጠባይ" } }
+    - { text: { am: "የሚያሽከረክረው ተሽከርካሪ የቴክኒክ ሁኔታ" } }
+  explanation: { am: "አሽከርካሪው አደገኛ የመንገድ ሁኔታን፣ የአየር ጠባይን፣ የአካባቢውን የደህንነት ሁኔታና የተሽከርካሪውን የቴክኒክ ሁኔታ ለይቶ ማሳወቅ አለበት። (📖 4.2.7)" }
+
+- code: q-4.2.7-006
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.7-F04 fact:4.2.7-F05"
+  text: { am: "አንድ አሽከርካሪ በሚጓዝበት መስመር ላይ የመሬት መንሸራተት መንገዱን እንደጎዳው ተመለከተ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሁኔታውን በወቅቱ ለሚመለከተው አካል ማሳወቅ" }, correct: true }
+    - { text: { am: "ምንም ሳይናገር በጥንቃቄ አልፎ መሄድ" } }
+    - { text: { am: "ከሳምንት በኋላ ለጓደኞቹ መናገር" } }
+    - { text: { am: "ሌሎች አሽከርካሪዎች እንዲያሳውቁ መተው" } }
+  explanation: { am: "አደገኛ የመንገድ ሁኔታን ለይቶ ለሚመለከተው አካል በወቅቱ ማሳወቅና አስፈላጊው እርምጃ እንዲወሰድ ማድረግ የአሽከርካሪው ግዴታ ነው። (📖 4.2.7)" }
+
+- code: q-4.2.7-007
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.7"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.7-F05"
+  text: { am: "አሽከርካሪው የለየውን አደገኛ ሁኔታ አስፈላጊው እርምጃ እንዲወሰድ ለሚመለከተው አካል በወቅቱ ማሳወቅ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አደገኛ ሁኔታን በወቅቱ ማሳወቅ የአሽከርካሪው ግዴታ ነው። (📖 4.2.7)" }
+
+- code: q-4.2.7-008
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.7"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.7-F02"
+  text: { am: "በጥገና ወቅት አሽከርካሪው የፍሬን ቱቦ እየፈሰሰ መሆኑን ቢያገኝ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "መዝግቦ ለሚመለከተው አካል ሪፖርት ማድረግ" }, correct: true }
+    - { text: { am: "ምንም ሳይናገርና ሳይመዘግብ ጉዞውን መቀጠል" } }
+    - { text: { am: "ለተሳፋሪዎች ብቻ በቃል ነግሮ ማለፍ" } }
+    - { text: { am: "ፍሬኑ ሙሉ በሙሉ መስራት እስኪያቆም መጠበቅ" } }
+  explanation: { am: "በጥገና ወቅት ያጋጠሙ ሁኔታዎች በማስታወሻ ተመዝግበው ለሚመለከተው አካል ሪፖርት ሲደረጉ ተገቢው የማስተካከያ እርምጃ ይወሰዳል። (📖 4.2.7)" }

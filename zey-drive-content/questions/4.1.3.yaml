@@ -1,0 +1,238 @@
+# Questions whose primary book section is 4.1.3 (assessing work accidents).
+# Written in our own words against facts/4.1.3.md. Upserted by code.
+
+- code: q-4.1.3-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F01"
+  text: { am: "አደጋን መገምገም ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "የአደጋውን ዓይነት፣ የጉዳቱን መጠንና ምክንያቱን መርምሮ በቅጽ ማቅረብ" }, correct: true }
+    - { text: { am: "የአደጋውን ቦታና ተጎጂዎችን ፎቶ አንስቶ ለመገናኛ ብዙሃን በፍጥነት ማሰራጨት" } }
+    - { text: { am: "ተጎጂዎችን ብቻ ቆጥሮ ተሽከርካሪውን ከአደጋው ቦታ በፍጥነት ማንሳት" } }
+    - { text: { am: "ጥፋተኛውን አሽከርካሪ ለይቶ በቦታው ላይ ካሳ እንዲከፍል ማድረግ" } }
+  explanation: { am: "አደጋን መገምገም የአደጋውን ዓይነት፣ የጉዳቱን መጠንና ምክንያቱን መርምሮ መረጃውን በተዘጋጀው ቅጽ ሞልቶ ለሚመለከተው አካል ማቅረብ ነው። (📖 4.1.3)" }
+
+- code: q-4.1.3-002
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F01"
+  text: { am: "በአደጋ ግምገማ ወቅት የተሰበሰበው መረጃ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በቅጽ ላይ ተሞልቶ ለሚመለከተው አካል ይቀርባል" }, correct: true }
+    - { text: { am: "ለተሳፋሪዎችና ለአይን እማኞች በቃል ተነግሮ ብቻ ይቀራል" } }
+    - { text: { am: "ጉዳቱ ከባድ ካልሆነ የትም ሳይመዘገብ ወዲያው ይጣላል" } }
+    - { text: { am: "ለአሽከርካሪው ቤተሰብ ይሰጣል" } }
+  explanation: { am: "በግምገማው የተገኘው መረጃ በተዘጋጀው ቅጽ ላይ ተሞልቶ ለሚመለከተው አካል መቅረብ አለበት። (📖 4.1.3)" }
+
+- code: q-4.1.3-003
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F01"
+  text: { am: "ከሚከተሉት ውስጥ አደጋን ሲገመግሙ ከሚመረመሩት ጉዳዮች ውስጥ የማይካተተው የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሳፋሪዎቹ የትውልድ ቦታ" }, correct: true }
+    - { text: { am: "የደረሰው የአደጋ ዓይነት" } }
+    - { text: { am: "የደረሰው የጉዳት መጠን" } }
+    - { text: { am: "አደጋው የደረሰበት ምክንያት" } }
+  explanation: { am: "በአደጋ ግምገማ የሚመረመሩት የአደጋው ዓይነት፣ የጉዳቱ መጠንና የአደጋው ምክንያት ናቸው። (📖 4.1.3)" }
+
+- code: q-4.1.3-004
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F02"
+  text: { am: "አደጋን መገምገም መረጃን ከማቅረብ በተጨማሪ ለምን ይጠቅማል?" }
+  options:
+    - { text: { am: "የሚሰጠውን የመጀመሪያ እርዳታ ዓይነት ለመወሰን" }, correct: true }
+    - { text: { am: "ከአደጋ በኋላ የተሽከርካሪውን የመሸጫ ዋጋ ለመወሰን" } }
+    - { text: { am: "የአሽከርካሪውን ወርሃዊ ደመወዝና ጉርሻ ለመወሰን" } }
+    - { text: { am: "የቀጣዩን ጉዞ የተሳፋሪ ታሪፍ ለመወሰን" } }
+  explanation: { am: "ግምገማው ምን ዓይነት የመጀመሪያ ደረጃ የህክምና እርዳታ መሰጠት እንዳለበት ለመወሰንም ይጠቅማል። (📖 4.1.3)" }
+
+- code: q-4.1.3-005
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F03"
+  text: { am: "ከሚከተሉት ውስጥ በአደጋ ምክንያት ከሚከሰቱ ጎጂ ውጤቶች አንዱ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሞት አደጋ" }, correct: true }
+    - { text: { am: "የማሽከርከር ብቃት ማደግ" } }
+    - { text: { am: "የተሽከርካሪ የውስጥ ምቾት መሻሻል" } }
+    - { text: { am: "የህግና ስርዓት መከበር" } }
+  explanation: { am: "የሞት አደጋ በተለያዩ የአደጋ ዓይነቶች ምክንያት ከሚከሰቱ ጎጂ ውጤቶች አንዱ ነው። (📖 4.1.3)" }
+
+- code: q-4.1.3-006
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F04"
+  text: { am: "በአደጋ ምክንያት ከሚከሰቱ ጎጂ ውጤቶች መካከል ከአካል ጉዳተኝነት ጋር አብሮ የተጠቀሰው የትኛው ነው?" }
+  options:
+    - { text: { am: "ዘላቂ የጤና መታወክ" }, correct: true }
+    - { text: { am: "የነዳጅ ቁጠባ" } }
+    - { text: { am: "የጉዞ ጊዜ ማጠር" } }
+    - { text: { am: "የተሽከርካሪ ዋጋ መጨመር" } }
+  explanation: { am: "አደጋ የአካል ጉዳተኝነትንና ዘላቂ የጤና መታወክን ሊያስከትል ይችላል። (📖 4.1.3)" }
+
+- code: q-4.1.3-007
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F05 fact:4.1.3-F06 fact:4.1.3-F07"
+  text: { am: "ከሚከተሉት ውስጥ በአደጋ ምክንያት ከሚከሰቱ ጎጂ ውጤቶች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የትራፊክ ፍሰት መሻሻል" }, correct: true }
+    - { text: { am: "በአካባቢ ላይ የሚደርስ ጉዳት" } }
+    - { text: { am: "ማህበራዊና ስነ-ልቦናዊ ቀውስ" } }
+    - { text: { am: "ከፍተኛ የኢኮኖሚ ቀውስ" } }
+  explanation: { am: "አደጋ በአካባቢ ላይ ጉዳት፣ ማህበራዊና ስነ-ልቦናዊ ቀውስ እንዲሁም ከፍተኛ የኢኮኖሚ ቀውስ ያስከትላል፤ የትራፊክ ፍሰትን አያሻሽልም። (📖 4.1.3)" }
+
+- code: q-4.1.3-008
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.3-F07"
+  text: { am: "የትራፊክ አደጋ ጉዳት በሰው ህይወትና በጤና ላይ ብቻ የተወሰነ ሲሆን የኢኮኖሚ ቀውስ አያስከትልም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አደጋ ከሞትና ከጤና ጉዳት በተጨማሪ ከፍተኛ የኢኮኖሚ ቀውስ ያስከትላል። (📖 4.1.3)" }
+
+- code: q-4.1.3-009
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F05"
+  text: { am: "ነዳጅ የጫነ ቦቴ ተገልብጦ ነዳጁ ወደ አቅራቢያው ወንዝ ቢፈስ ይህ በዋናነት ከየትኛው የጉዳት ዓይነት ይመደባል?" }
+  options:
+    - { text: { am: "በአካባቢ ላይ የሚደርስ ጉዳት" }, correct: true }
+    - { text: { am: "ማህበራዊና ስነ-ልቦናዊ ቀውስ" } }
+    - { text: { am: "የአካል ጉዳተኝነት" } }
+    - { text: { am: "ዘላቂ የጤና መታወክ" } }
+  explanation: { am: "ወንዝን የሚበክል የነዳጅ መፍሰስ በአካባቢ ላይ የሚደርስ ጉዳት ነው፤ ይህም በአደጋ ከሚከሰቱ ጎጂ ውጤቶች አንዱ ነው። (📖 4.1.3)" }
+
+- code: q-4.1.3-010
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F06"
+  text: { am: "አደጋ በህብረተሰቡ ውስጥ ሀዘንን፣ ፍርሃትንና የስነ-ልቦና መረበሽን ሲፈጥር ይህ ከየትኛው የጉዳት ዓይነት ይመደባል?" }
+  options:
+    - { text: { am: "ማህበራዊና ስነ-ልቦናዊ ቀውስ" }, correct: true }
+    - { text: { am: "በአካባቢ ላይ የሚደርስ ጉዳት" } }
+    - { text: { am: "ዘላቂ የጤና መታወክ" } }
+    - { text: { am: "የንብረት ውድመት" } }
+  explanation: { am: "በህብረተሰቡና በግለሰቦች ስነ-ልቦና ላይ የሚደርሰው ጉዳት ማህበራዊና ስነ-ልቦናዊ ቀውስ ነው። (📖 4.1.3)" }
+
+- code: q-4.1.3-011
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F08"
+  text: { am: "የአደጋ ውጤት ቤተሰብን የሚጎዳው እንዴት ነው?" }
+  options:
+    - { text: { am: "ብዙዎችን ያለ ወላጅ በማስቀረት ቤተሰብ እንዲበተን ያደርጋል" }, correct: true }
+    - { text: { am: "ቤተሰብ ተጨማሪ ገቢ እንዲያገኝ በማድረግ ያጠናክራል" } }
+    - { text: { am: "የቤተሰብ አባላትን በማቀራረብ አንድነታቸውን ያጠናክራል" } }
+    - { text: { am: "ቤተሰብን የሚነካው በንብረት ጉዳት በኩል ብቻ ነው" } }
+  explanation: { am: "አደጋ ብዙዎችን ያለ ወላጅ ያስቀራል፤ በዚህም ቤተሰብ እንዲበተን ያደርጋል። (📖 4.1.3)" }
+
+- code: q-4.1.3-012
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F09"
+  text: { am: "አደጋ ዜጎችን ለአካል ጉዳት ሲዳርግ በህብረተሰቡ ውስጥ ምን ይጨምራል?" }
+  options:
+    - { text: { am: "የሌሎችን እርዳታ የሚሹ ሰዎች ቁጥር" }, correct: true }
+    - { text: { am: "የሀገሪቱ ጤናማ አምራች ኃይል ቁጥር" } }
+    - { text: { am: "የህብረተሰቡ አጠቃላይ ገቢ" } }
+    - { text: { am: "ለወጣቶች የሚፈጠር የስራ ዕድል" } }
+  explanation: { am: "አካል ጉዳት የሌሎችን እርዳታ የሚሹ ሰዎችን ቁጥር ይጨምራል፤ የግለሰቦችንም ስነ-ልቦና ይጎዳል። (📖 4.1.3)" }
+
+- code: q-4.1.3-013
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F10"
+  text: { am: "አደጋ የሀገሪቱን አምራች ኃይል ለሞት መዳረጉ ምን ያስከትላል?" }
+  options:
+    - { text: { am: "በማህበራዊና በኢኮኖሚያዊ ዘርፍ አሉታዊ ተጽዕኖ" }, correct: true }
+    - { text: { am: "በሀገሪቱ የስራ ዕድል መስፋፋትና ገቢ መጨመር" } }
+    - { text: { am: "የሀገሪቱ የግብርናና የኢንዱስትሪ ምርት መጨመር" } }
+    - { text: { am: "የህብረተሰቡ ስነ-ልቦና መረጋጋት" } }
+  explanation: { am: "አምራች ኃይል ሲሞት በማህበራዊና በኢኮኖሚያዊ ዘርፍ አሉታዊ ተጽዕኖ ይደርሳል፤ የህብረተሰቡም ስነ-ልቦና ይናጋል። (📖 4.1.3)" }
+
+- code: q-4.1.3-014
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.3-F10"
+  text: { am: "አደጋ የሀገሪቱን አምራች ኃይል ለሞት በመዳረግ የህብረተሰቡን ስነ-ልቦና ያናጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አምራች ዜጎችን ማጣት በኢኮኖሚው ላይ ብቻ ሳይሆን በህብረተሰቡ ስነ-ልቦና ላይም ጉዳት ያደርሳል። (📖 4.1.3)" }
+
+- code: q-4.1.3-015
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.3-F01"
+  text: { am: "አንድ አሽከርካሪ አደጋ ከደረሰ በኋላ የአደጋውን ዓይነት፣ የጉዳቱን መጠንና ምክንያቱን መረመረ። ቀጥሎ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "መረጃውን በቅጽ ሞልቶ ለሚመለከተው አካል ማቅረብ" }, correct: true }
+    - { text: { am: "መረጃውን ማንም ሳያየው ለራሱ ብቻ ይዞ ማስቀመጥ" } }
+    - { text: { am: "ጉዳቱ ቀላል ከሆነ መረጃውን ሳይመዘግብ መተው" } }
+    - { text: { am: "መረጃውን በቅድሚያ ለመገናኛ ብዙሃን ማሰራጨት" } }
+  explanation: { am: "የአደጋ ግምገማ የተመረመረውን መረጃ በተዘጋጀው ቅጽ ሞልቶ ለሚመለከተው አካል በማቅረብ ይጠናቀቃል። (📖 4.1.3)" }

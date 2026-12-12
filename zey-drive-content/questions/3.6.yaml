@@ -1,0 +1,176 @@
+# Questions whose primary book section is 3.6 (types, use and care of manuals).
+# Written in our own words against the checklist facts/3.6.md. Upserted by code.
+
+- code: q-3.6-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6-F01"
+  text: { am: "የተሽከርካሪ ማንዋል የሚዘጋጀው በማን ነው?" }
+  options:
+    - { text: { am: "በአምራች ድርጅቱ" }, correct: true }
+    - { text: { am: "በትራፊክ ፖሊስ" } }
+    - { text: { am: "በአሽከርካሪዎች ማሰልጠኛ ተቋም" } }
+    - { text: { am: "በተሽከርካሪው ባለቤት" } }
+  explanation: { am: "ማንዋል በተሽከርካሪው አምራች ድርጅት የሚዘጋጅ ሰነድ ነው። (📖 3.6)" }
+
+- code: q-3.6-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6-F02"
+  text: { am: "ማንዋል የተሽከርካሪ ክፍሎችን ዓይነት፣ አሰራርና አጠቃቀም በመግለጽ በቂ ግንዛቤ እንዲኖራቸው የሚያደርገው ለእነማን ነው?" }
+  options:
+    - { text: { am: "ለባለንብረቶች፣ ለአሽከርካሪዎች እና ለሜካኒኮች" }, correct: true }
+    - { text: { am: "ለትራፊክ ፖሊሶችና ለመንገድ ተቆጣጣሪዎች ብቻ" } }
+    - { text: { am: "ለተሳፋሪዎችና ለጭነት ባለቤቶች ብቻ" } }
+    - { text: { am: "ለመንገድ ሰራተኞችና ለነዳጅ ማደያ ሰራተኞች ብቻ" } }
+  explanation: { am: "ማንዋል የክፍሎችን ዓይነት፣ አሰራርና አጠቃቀም በመግለጽ ባለንብረቶች፣ አሽከርካሪዎች እና ሜካኒኮች በቂ ግንዛቤ እንዲኖራቸው ያደርጋል። (📖 3.6)" }
+
+- code: q-3.6-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6-F03"
+  text: { am: "የተሽከርካሪ ማንዋል ዋና ዓላማ ምንድን ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪዎች በአግባቡ ውለው የሚጠበቀውን የአገልግሎት ዘመን እንዲሰጡ ማስቻል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የገበያ ዋጋ፣ የሽያጭ ሁኔታና የዋስትና ውል ለገዢዎች ማሳወቅ" } }
+    - { text: { am: "የመንገድ ትራፊክ ህጎችን፣ የመንገድ ምልክቶችንና ቅጣቶችን ለአሽከርካሪዎች ማስተማር" } }
+    - { text: { am: "አሽከርካሪው የሚያስፈልገውን የመንጃ ፈቃድ ደረጃና የስልጠና ጊዜ መወሰን" } }
+  explanation: { am: "የማንዋል ዓላማ ተሽከርካሪዎች በአግባቡ ጥቅም ላይ ውለው የሚጠበቅባቸውን የአገልግሎት ዘመን እንዲሰጡ ማስቻል ነው። (📖 3.6)" }
+
+- code: q-3.6-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6-F04"
+  text: { am: "ማንዋል ባለንብረቶች ስለ ተሽከርካሪያቸው ምን እንዲያውቁ ያስችላል?" }
+  options:
+    - { text: { am: "ዓይነቱን፣ መጠኑንና ደረጃውን" }, correct: true }
+    - { text: { am: "የቀድሞ ባለቤቶቹን ስም" } }
+    - { text: { am: "የወደፊት የገበያ ዋጋውንና ትርፉን" } }
+    - { text: { am: "የሚጓዝባቸውን መንገዶችና ርቀታቸውን" } }
+  explanation: { am: "ማንዋል ባለንብረቶች የተሽከርካሪያቸውን ዓይነት፣ መጠንና ደረጃ እንዲያውቁ ያስችላል። (📖 3.6)" }
+
+- code: q-3.6-005
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.6-F05"
+  text: { am: "ማንዋል አሽከርካሪዎች ስለ ተሽከርካሪ ክፍሎች አጠቃቀም በቂ ግንዛቤ እንዲያገኙ ያደርጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ማንዋሎች ከሚሰጡት አገልግሎት አንዱ አሽከርካሪዎች ስለ ክፍሎች አጠቃቀም በቂ ግንዛቤ እንዲያገኙ ማድረግ ነው። (📖 3.6)" }
+
+- code: q-3.6-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6-F06"
+  text: { am: "አምራቹ ለተሽከርካሪው መለዋወጫዎች የሰጠውን መለያ ቁጥር ለማወቅ ምን መጠቀም ይቻላል?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን ማንዋል" }, correct: true }
+    - { text: { am: "የመንገድ ዳር ትራፊክ ምልክቶችን" } }
+    - { text: { am: "የአሽከርካሪውን መንጃ ፈቃድ" } }
+    - { text: { am: "የነዳጅ መግዣ ደረሰኙን" } }
+  explanation: { am: "ማንዋሎች አምራቹ ለተሽከርካሪው መለዋወጫዎች የሰጠውን መለያ ቁጥር ይገልጻሉ። (📖 3.6)" }
+
+- code: q-3.6-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6-F07"
+  text: { am: "የተሽከርካሪ ክፍሎችን ልኬት (ስፔሲፊኬሽን) ለማወቅ የሚረዳው የቱ ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪው ማንዋል" }, correct: true }
+    - { text: { am: "የፍተሻ ሪፖርት ቅጹ" } }
+    - { text: { am: "የተሽከርካሪው ሰሌዳ ቁጥር" } }
+    - { text: { am: "የነዳጅ መጠን ጠቋሚ ጌጁ" } }
+  explanation: { am: "የተሽከርካሪ ክፍሎችን ልኬት (ስፔሲፊኬሽን) ለማወቅ ማንዋል ይረዳል። (📖 3.6)" }
+
+- code: q-3.6-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6-F09"
+  text: { am: "ከሚከተሉት ውስጥ የተሽከርካሪ ማንዋሎች በአብዛኛው ከሚሰጡት አገልግሎት አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪ ክፍሎችን የሰርቪስ ጊዜ ማሳወቅ" }, correct: true }
+    - { text: { am: "የትራፊክ ቅጣቶችን መዘርዘር" } }
+    - { text: { am: "በአገሪቱ ያሉ የነዳጅ ማደያዎችን አድራሻ መስጠት" } }
+    - { text: { am: "የመንገድ ምልክቶችንና የትራፊክ መብራቶችን ትርጉም ማስረዳት" } }
+  explanation: { am: "ማንዋሎች የተሽከርካሪ ክፍሎችን የሰርቪስ ጊዜ ያሳውቃሉ። (📖 3.6)" }
+
+- code: q-3.6-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6-F08"
+  text: { am: "ለተሽከርካሪ ክፍሎች መደረግ ያለበትን ጥንቃቄ አሽከርካሪው ከየት ማግኘት ይችላል?" }
+  options:
+    - { text: { am: "ከተሽከርካሪው ማንዋል" }, correct: true }
+    - { text: { am: "ከተሽከርካሪው ሰሌዳ ቁጥር" } }
+    - { text: { am: "ከመድን ፖሊሲው" } }
+    - { text: { am: "ከትራፊክ ቅጣት ደረሰኝ" } }
+  explanation: { am: "ማንዋሎች ለተሽከርካሪ ክፍሎች መደረግ ያለበትን ጥንቃቄ ያስረዳሉ። (📖 3.6)" }
+
+- code: q-3.6-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6-F10"
+  text: { am: "የተሽከርካሪ ክፍሎች ሲበላሹ እንዴት መጠገን እንዳለባቸው ማንዋሎች የሚገልጹት እንዴት ነው?" }
+  options:
+    - { text: { am: "በቅደም ተከተል" }, correct: true }
+    - { text: { am: "ያለ ምንም ቅደም ተከተል በዘፈቀደ" } }
+    - { text: { am: "በአንድ አጭር ዓረፍተ ነገር ብቻ" } }
+    - { text: { am: "ለአምራቹ ብቻ በሚገባ ሚስጥራዊ ኮድ" } }
+  explanation: { am: "ማንዋሎች የተሽከርካሪ ክፍሎች ሲበላሹ እንዴት መጠገን እንዳለባቸው በቅደም ተከተል ይገልጻሉ። (📖 3.6)" }
+
+- code: q-3.6-011
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6-F09"
+  text: { am: "አዲስ ተሽከርካሪ የገዛ ሰው ለተሽከርካሪው ክፍሎች ሰርቪስ መቼ መደረግ እንዳለበት ማወቅ ፈልጓል። የት መመልከት ይኖርበታል?" }
+  options:
+    - { text: { am: "በአምራቹ በተዘጋጀው የተሽከርካሪው ማንዋል" }, correct: true }
+    - { text: { am: "በፍተሻ ሪፖርት ቅጹ ናሙና ላይ በተቀመጠው ሰንጠረዥ" } }
+    - { text: { am: "በተሽከርካሪው ሰሌዳ ቁጥርና በባለቤትነት ደብተሩ (ሊብሬ)" } }
+    - { text: { am: "በዳሽ ቦርዱ የነዳጅና የሙቀት ጌጅ" } }
+  explanation: { am: "የተሽከርካሪ ክፍሎችን የሰርቪስ ጊዜ የሚያሳውቀው በአምራቹ የተዘጋጀው ማንዋል ነው። (📖 3.6)" }

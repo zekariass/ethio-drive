@@ -1,0 +1,350 @@
+# Questions whose primary book section is 10.5 (driving at night).
+# Written in our own words against facts/10.5.md. Upserted by code.
+
+- code: q-10.5-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F01"
+  text: { am: "በምሽት ማሽከርከር ከቀን ማሽከርከር ጋር ሲነጻጸር እንዴት ነው?" }
+  options:
+    - { text: { am: "ለትራፊክ አደጋ የበለጠ ያጋልጣል" }, correct: true }
+    - { text: { am: "ለአደጋ የሚያጋልጠው እኩል ነው" } }
+    - { text: { am: "ትራፊክ ስለሚቀንስ ያነሰ አደገኛ ነው" } }
+    - { text: { am: "አደገኛ የሚሆነው ለከባድ ተሽከርካሪ ብቻ ነው" } }
+  explanation: { am: "በምሽት ማሽከርከር በቀን ከማሽከርከር ይልቅ ለትራፊክ አደጋ የበለጠ ያጋልጣል። (📖 10.5)" }
+
+- code: q-10.5-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F04"
+  text: { am: "በምሽት የሰዎች የማየት ችሎታ ምን ይሆናል?" }
+  options:
+    - { text: { am: "ይቀንሳል" }, correct: true }
+    - { text: { am: "ይጨምራል" } }
+    - { text: { am: "አይለወጥም" } }
+    - { text: { am: "ለአጭር ጊዜ ብቻ ይጨምራል" } }
+  explanation: { am: "በምሽት የሰዎች የማየት ችሎታ ይቀንሳል፤ ይህም ለአደጋ ከሚያጋልጡ የአሽከርካሪ ሁኔታዎች አንዱ ነው። (📖 10.5)" }
+
+- code: q-10.5-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F05"
+  text: { am: "ከብርሃን ወደ ጨለማ ሲገቡ ዓይን ምን ይሆናል?" }
+  options:
+    - { text: { am: "ራሱን ለማስተካከል ጊዜ ይወስድበታል" }, correct: true }
+    - { text: { am: "ወዲያውኑ ራሱን ያስተካክላል" } }
+    - { text: { am: "ከቀኑ በተሻለ ማየት ይጀምራል" } }
+    - { text: { am: "ከዚያ በኋላ ሩቅ ማየት ብቻ ያቅተዋል" } }
+  explanation: { am: "ከብርሃን ወደ ጨለማ ሲገቡ ዓይን ራሱን ለማስተካከል ጊዜ ይወስድበታል፤ በዚህ ጊዜ በደንብ ማየት ያስቸግራል። (📖 10.5)" }
+
+- code: q-10.5-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F05 fact:10.5-F20"
+  text: { am: "ከደመቀ ብርሃን ወደ ጨለማ መንገድ የገባ አሽከርካሪ ፍጥነቱን መቀነስ ያለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ዓይኑ ጨለማውን እስኪለምድ ጊዜ ስለሚወስድ" }, correct: true }
+    - { text: { am: "በጨለማ ውስጥ የተሽከርካሪ ትራፊክ ስለሚበዛ" } }
+    - { text: { am: "በጨለማና በቅዝቃዜ የፍሬን ብቃት ስለሚቀንስ" } }
+    - { text: { am: "የትራፊክ ፖሊስ በምሽት በየመንገዱ በብዛት ስለሚቆጣጠር" } }
+  explanation: { am: "ከብርሃን ወደ ጨለማ ሲገቡ ዓይን ለማስተካከል ጊዜ ስለሚወስድበት በዚያ ጊዜ በደንብ አይታይም፤ ስለዚህ በከፍተኛ ፍጥነት አለማሽከርከር ያስፈልጋል። (📖 10.5)" }
+
+- code: q-10.5-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F07"
+  text: { am: "ከፊት የሚመጣ ተሽከርካሪ ከፍተኛ መብራት በምሽት ምን ችግር ያስከትላል?" }
+  options:
+    - { text: { am: "የመንገዱን ሁኔታ እንዳይታይ ያደርጋል" }, correct: true }
+    - { text: { am: "የራስን የግንባር መብራት ያጠፋል" } }
+    - { text: { am: "ዓይን ጨለማን በፍጥነት እንዲለምድ ያደርጋል" } }
+    - { text: { am: "ምንም ችግር አያስከትልም" } }
+  explanation: { am: "ከፊት የሚመጣ ተሽከርካሪ ከፍተኛ መብራት የመንገዱን ሁኔታ እንዳይታይ ያደርጋል። (📖 10.5)" }
+
+- code: q-10.5-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F08"
+  text: { am: "በምሽት አደጋ ከሚያስከትሉ የአሽከርካሪዎች ሁኔታዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "በቂ እረፍት አለማድረግ" }, correct: true }
+    - { text: { am: "ስፖኪዮን ሁልጊዜ መጠቀም" } }
+    - { text: { am: "ርቀትን ጠብቆ ማሽከርከር" } }
+    - { text: { am: "የተሽከርካሪውን ብቃት ማረጋገጥ" } }
+  explanation: { am: "አሽከርካሪዎች በቂ እረፍት አለማድረጋቸው በምሽት ለአደጋ ከሚያጋልጡ ሁኔታዎች አንዱ ነው። (📖 10.5)" }
+
+- code: q-10.5-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F09"
+  text: { am: "በቂ የመንገድ መብራት በሌለበት መንገድ ላይ ያልተሟላ የግንባር መብራት ያለውን ተሽከርካሪ ማሽከርከር ምን ያስከትላል?" }
+  options:
+    - { text: { am: "የመንገዱ ሁኔታ በግልጽ ስለማይታይ አደጋ ያስከትላል" }, correct: true }
+    - { text: { am: "ከፊት የሚመጡ አሽከርካሪዎችን በብርሃኑ ያጥበረብራል" } }
+    - { text: { am: "የሚያስከትለው የባትሪና የነዳጅ ፍጆታ መጨመር ብቻ ነው" } }
+    - { text: { am: "በዝግታና በጥንቃቄ ከተነዳ ምንም ዓይነት ችግር አያመጣም" } }
+  explanation: { am: "በቂ የመንገድ መብራት በሌለበት ያልተሟላ ወይም የሌለ የግንባር መብራት የመንገዱን ሁኔታ በግልጽ ለመለየት ስለማያስችል ለአደጋ ምክንያት ይሆናል። (📖 10.5)" }
+
+- code: q-10.5-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F09"
+  text: { am: "በምሽት በቂ ብርሃን በሌለበት መንገድ ላይ የግንባር መብራት የሌለውን ተሽከርካሪ ማሽከርከር ለአደጋ የሚያጋልጠው እነማንን ነው?" }
+  options:
+    - { text: { am: "እግረኞችን፣ እንስሳትን፣ አሽከርካሪውንና ተሽከርካሪውን" }, correct: true }
+    - { text: { am: "አሽከርካሪውንና ተሽከርካሪውን ብቻ እንጂ ሌሎችን አይደለም" } }
+    - { text: { am: "እግረኞችንና እንስሳትን ብቻ እንጂ አሽከርካሪውን አይደለም" } }
+    - { text: { am: "ከፊት የሚመጡ አሽከርካሪዎችን ብቻ" } }
+  explanation: { am: "የመንገዱ ሁኔታ በግልጽ ስለማይለይ በመንገድ ላይ በሚንቀሳቀሱ እግረኞችና እንስሳት፣ በአሽከርካሪው ራሱና በተሽከርካሪው ላይ አደጋ ሊደርስ ይችላል። (📖 10.5)" }
+
+- code: q-10.5-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F11"
+  text: { am: "በምሽት ለአደጋ ከሚያጋልጡ የተሽከርካሪ ሁኔታዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የቆሸሸ የግንባር መብራት መስታወት" }, correct: true }
+    - { text: { am: "ንጹህ አንጸባራቂ ምልክቶች" } }
+    - { text: { am: "በትክክል የተስተካከለ የግንባር መብራት" } }
+    - { text: { am: "የተሟሉ የኋላ መብራቶች" } }
+  explanation: { am: "የቆሸሸ የግንባር መብራት መስታወት ብርሃኑን ስለሚቀንስ በምሽት ለአደጋ ያጋልጣል። (📖 10.5)" }
+
+- code: q-10.5-010
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.5-F10"
+  text: { am: "ያልተስተካከለ ወይም ያልተሟላ የግንባር መብራት በምሽት ለትራፊክ አደጋ ከሚያጋልጡ የተሽከርካሪ ሁኔታዎች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ያልተስተካከለ ወይም ያልተሟላ የግንባር መብራት በምሽት ለአደጋ ከሚያጋልጡ የተሽከርካሪ ሁኔታዎች አንዱ ነው። (📖 10.5)" }
+
+- code: q-10.5-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F12"
+  text: { am: "የግንባር መብራቱ አቅጣጫ ያልተስተካከለ መሆኑ በምሽት እንዴት ይታያል?" }
+  options:
+    - { text: { am: "ለአደጋ ከሚያጋልጡ የተሽከርካሪ ሁኔታዎች አንዱ ነው" }, correct: true }
+    - { text: { am: "ችግር የሚሆነው በቀን ጊዜ ሲያሽከረክሩ ብቻ ነው" } }
+    - { text: { am: "የመንገድ መብራት ባለበት ከተማ ምንም ተጽእኖ የለውም" } }
+    - { text: { am: "ብርሃኑ ወደ ጎን ስለሚበተን ደህንነትን ይጨምራል" } }
+  explanation: { am: "አቅጣጫው ያልተስተካከለ የግንባር መብራት በምሽት ለትራፊክ አደጋ ከሚያጋልጡ የተሽከርካሪ ሁኔታዎች አንዱ ነው። (📖 10.5)" }
+
+- code: q-10.5-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F13"
+  text: { am: "ያልተሟሉ፣ የተበላሹ ወይም የቆሸሹ አንጸባራቂ ምልክቶችና የኋላ መብራቶች በምሽት ምን ያስከትላሉ?" }
+  options:
+    - { text: { am: "ለትራፊክ አደጋ ያጋልጣሉ" }, correct: true }
+    - { text: { am: "ምንም ተጽእኖ የላቸውም" } }
+    - { text: { am: "ችግር የሚያመጡት በቀን ብቻ ነው" } }
+    - { text: { am: "ተሽከርካሪውን ይበልጥ እንዲታይ ያደርጋሉ" } }
+  explanation: { am: "ያልተሟሉ፣ የተበላሹ ወይም ንጽህናቸው ያልተጠበቀ አንጸባራቂ ምልክቶችና መብራቶች በምሽት ለአደጋ ከሚያጋልጡ የተሽከርካሪ ሁኔታዎች ናቸው። (📖 10.5)" }
+
+- code: q-10.5-013
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F14"
+  text: { am: "በምሽት ከመጓዝዎ በፊት ስለ ተሽከርካሪው ምን ማረጋገጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "የቴክኒክ ብቃቱንና ንጽህናውን" }, correct: true }
+    - { text: { am: "የቀለሙንና የውበቱን ሁኔታ" } }
+    - { text: { am: "የመቀመጫዎቹን ብዛትና ልብስ" } }
+    - { text: { am: "የሬዲዮውንና የሙዚቃውን መስራት" } }
+  explanation: { am: "በምሽት የሚያሽከረክሩ አሽከርካሪዎች የተሽከርካሪውን የቴክኒክ ብቃትና ንጽህና ማረጋገጥ አለባቸው። (📖 10.5)" }
+
+- code: q-10.5-014
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F15 fact:10.5-F19"
+  text: { am: "በምሽት ለማሽከርከር የአሽከርካሪው ሁኔታ ምን መሆን አለበት?" }
+  options:
+    - { text: { am: "ንቁና ጤንነቱ ሙሉ በሙሉ የተረጋገጠ" }, correct: true }
+    - { text: { am: "ቀኑን ሙሉ ሰርቶ የደከመ ቢሆንም ልምድ ያለው" } }
+    - { text: { am: "እንቅልፍ ቢሰማውም ቡና የጠጣ" } }
+    - { text: { am: "ቀላል ህመም እየተሰማው በዝግታ የሚነዳ" } }
+  explanation: { am: "በምሽት የሚያሽከረክር አሽከርካሪ ንቁና ጤንነቱ ሙሉ በሙሉ የተረጋገጠ መሆን አለበት፤ ድካምና እንቅልፍ በሚሰማበት ሰዓት ማሽከርከር አይገባም። (📖 10.5)" }
+
+- code: q-10.5-015
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F16"
+  text: { am: "በምሽት የግንባር መብራትን እንዴት መጠቀም ያስፈልጋል?" }
+  options:
+    - { text: { am: "ሌሎች አሽከርካሪዎችን በማይረብሽ መንገድ" }, correct: true }
+    - { text: { am: "ሁልጊዜ ከፍተኛውን መብራት በማብራት" } }
+    - { text: { am: "ከፊት የሚመጣ ተሽከርካሪ ሲኖር ብቻ በማብራት" } }
+    - { text: { am: "መብራቱን እያበሩና እያጠፉ በመጓዝ" } }
+  explanation: { am: "በምሽት የግንባር መብራትን ሌሎች አሽከርካሪዎችን በማይረብሽ መንገድ መጠቀም ያስፈልጋል። (📖 10.5)" }
+
+- code: q-10.5-016
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F17"
+  text: { am: "በምሽት ከፊት የሚመጣ ተሽከርካሪ ሲገጥምዎ ዓይንዎን በተመለከተ ምን ይመከራል?" }
+  options:
+    - { text: { am: "የሚመጣውን ተሽከርካሪ መብራት አለመመልከት" }, correct: true }
+    - { text: { am: "የሚመጣውን መብራት ትኩር ብሎ መመልከት" } }
+    - { text: { am: "ዓይንን ጨፍኖ ቶሎ ማለፍ" } }
+    - { text: { am: "የራስን ከፍተኛ መብራት አብርቶ መብራቱን መመልከት" } }
+  explanation: { am: "በምሽት ከፊት የሚመጣውን ተሽከርካሪ መብራት አለመመልከት ያስፈልጋል። (📖 10.5)" }
+
+- code: q-10.5-017
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F18"
+  text: { am: "በምሽት የውስጥ መብራቶችን በተመለከተ ምን ማረጋገጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ከመጠን በላይ እንደማያንጸባርቁ" }, correct: true }
+    - { text: { am: "ሁልጊዜ በርተው እንደሚቆዩ" } }
+    - { text: { am: "ከፍተኛ ብርሃን እንደሚሰጡ" } }
+    - { text: { am: "ቀይ ቀለም እንዳላቸው" } }
+  explanation: { am: "በምሽት የውስጥ መብራቶች ከመጠን በላይ እንደማያንጸባርቁ ማረጋገጥ ያስፈልጋል። (📖 10.5)" }
+
+- code: q-10.5-018
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.5-F19"
+  text: { am: "ድካምና እንቅልፍ በሚሰማበት ሰዓት ማሽከርከር ተገቢ አይደለም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በምሽት የሚያሽከረክሩ አሽከርካሪዎች ድካምና እንቅልፍ በሚሰማበት ሰዓት ማሽከርከር የለባቸውም። (📖 10.5)" }
+
+- code: q-10.5-019
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F20"
+  text: { am: "በምሽት ፍጥነትን በተመለከተ ምን ይመከራል?" }
+  options:
+    - { text: { am: "በከፍተኛ ፍጥነት አለማሽከርከር" }, correct: true }
+    - { text: { am: "ትራፊክ ስለሚቀንስ ፍጥነትን መጨመር" } }
+    - { text: { am: "ከቀኑ ፍጥነት በላይ መጓዝ" } }
+    - { text: { am: "ከፊት የሚመጣውን ያህል መፍጠን" } }
+  explanation: { am: "በምሽት በከፍተኛ ፍጥነት ማሽከርከር አይገባም። (📖 10.5)" }
+
+- code: q-10.5-020
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F21 fact:10.5-F22"
+  text: { am: "በምሽት ከሚደረጉ ቅድመ ሁኔታዎች ውስጥ የሚካተተው የትኛው ነው?" }
+  options:
+    - { text: { am: "ስፖኪዮን ሁልጊዜ መጠቀምና ርቀትን መጠበቅ" }, correct: true }
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ ተጠግቶ መከተል" } }
+    - { text: { am: "ስፖኪዮን ሲታጠፉ ብቻ መጠቀም" } }
+    - { text: { am: "የጋቢናውን የውስጥ መብራት አብርቶ መንዳት" } }
+  explanation: { am: "በምሽት የመመልከቻ መስታወቶችን (ስፖኪዮ) ሁልጊዜ መጠቀምና ርቀትን ጠብቆ ማሽከርከር ያስፈልጋል። (📖 10.5)" }
+
+- code: q-10.5-021
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F24"
+  text: { am: "በምሽት ከመጓዝዎ በፊት ስለ ግንባር መብራቱ ምን ማረጋገጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "አቅጣጫው ትክክል መሆኑን" }, correct: true }
+    - { text: { am: "ቀለሙ ቢጫ መሆኑን" } }
+    - { text: { am: "ሁልጊዜ ከፍተኛ ላይ መሆኑን" } }
+    - { text: { am: "አንዱ ብቻ መስራቱን" } }
+  explanation: { am: "የግንባር መብራቱ አቅጣጫ ትክክል መሆኑን ማረጋገጥና ህጎችን ማክበር ያስፈልጋል። (📖 10.5)" }
+
+- code: q-10.5-022
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.5-F07 fact:10.5-F16"
+  text: { am: "በምሽት ጠባብ መንገድ ላይ ከፍተኛ መብራት አብርተው ሲጓዙ ከፊት ተሽከርካሪ መጣ። ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሌላውን እንዳይረብሽ የግንባር መብራቱን ዝቅ አድርጎ መጠቀም" }, correct: true }
+    - { text: { am: "ሌላው አሽከርካሪ እንዲያይዎ ከፍተኛውን መብራት መቀጠል" } }
+    - { text: { am: "የግንባር መብራቱን ሙሉ በሙሉ አጥፍቶ መጓዝ" } }
+    - { text: { am: "መንገዱን ለማየት የሚመጣውን ተሽከርካሪ መብራት ትኩር ብሎ መመልከት" } }
+  explanation: { am: "ከፍተኛ መብራት የሚመጣውን አሽከርካሪ መንገዱን እንዳያይ ያደርገዋል፤ ስለዚህ የግንባር መብራትን ሌሎችን በማይረብሽ መንገድ መጠቀም ያስፈልጋል። (📖 10.5)" }

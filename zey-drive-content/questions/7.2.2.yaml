@@ -1,0 +1,78 @@
+# Questions whose primary book section is 7.2.2 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.2.2.md. Upserted by code.
+
+- code: q-7.2.2-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.2-F01"
+  text: { am: "በተሽከርካሪ ላይ በሚሰራ የማጠራቀሚያ ጋን የሚጫነው የፈሳሽ መጠን እንደ ምን ይለያያል?" }
+  options:
+    - { text: { am: "እንደ ተሽከርካሪው የፈረስ ጉልበት" }, correct: true }
+    - { text: { am: "እንደ አሽከርካሪው የስራ ልምድና ዕድሜ" } }
+    - { text: { am: "እንደ ቀኑ የአየር ሁኔታ" } }
+    - { text: { am: "እንደ ተሽከርካሪው ቀለም" } }
+  explanation: { am: "የማጠራቀሚያ ጋን የተለያየ የፈረስ ጉልበት ባላቸው ተሽከርካሪዎች ላይ በተለያየ ቅርጽና ይዘት ይሰራል፤ የሚጫነውም መጠን እንደ ተሽከርካሪው ጉልበት ይለያያል። (📖 7.2.2)" }
+
+- code: q-7.2.2-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.2-F02"
+  text: { am: "ተሳቢ ላይ የሚሰራ የማጠራቀሚያ ጋን ይዘት ሲወሰን ከግምት ውስጥ የሚገባው ምንድን ነው?" }
+  options:
+    - { text: { am: "የተሳቢው የመጫን አቅም" }, correct: true }
+    - { text: { am: "የአሽከርካሪው የግል ምርጫ" } }
+    - { text: { am: "የሚጫነው ነዳጅ የገበያ ዋጋ" } }
+    - { text: { am: "የጉዞው ርዝመት" } }
+  explanation: { am: "በተለያየ መጠን ባላቸው ተሳቢዎች ላይ የሚሰሩ ጋኖች የመጫን አቅማቸውን ከግምት ውስጥ በማስገባት በተለያየ ይዘት ይሰራሉ። (📖 7.2.2)" }
+
+- code: q-7.2.2-003
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.2-F02"
+  text: { am: "የተለያዩ ተሽከርካሪዎችና ተሳቢዎች የተለያየ መጠን ያለው ፈሳሽ ጭነት ሊጭኑ ይችላሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጋኖች እንደ ተሽከርካሪው ጉልበትና እንደ ተሳቢው የመጫን አቅም በተለያየ ይዘት ስለሚሰሩ የሚጭኑት መጠን ይለያያል። (📖 7.2.2)" }
+
+- code: q-7.2.2-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.2-F03"
+  text: { am: "አምራች ድርጅቶች ማጠራቀሚያ ጋኖችን ሲሰሩ የፈሳሹ መጠንና ክብደት እንዴት እንዲያርፍ ያደርጋሉ?" }
+  options:
+    - { text: { am: "በተሽከርካሪው አካል ላይ ተመጣጥኖ እንዲያርፍ" }, correct: true }
+    - { text: { am: "በተሽከርካሪው የኋላ ክፍል ላይ ብቻ እንዲያርፍ" } }
+    - { text: { am: "በተሽከርካሪው የፊት አክስል ላይ ብቻ እንዲያርፍ" } }
+    - { text: { am: "በተሽከርካሪው አንድ ጎን ላይ ብቻ እንዲያርፍ" } }
+  explanation: { am: "አምራች ድርጅቶች ተሽከርካሪውና ተሳቢው የሚጭኑት የፈሳሽ መጠንና ክብደት በተሽከርካሪው አካል ላይ ተመጣጥኖ እንዲያርፍ አድርገው ይሰራሉ። (📖 7.2.2)" }
+
+- code: q-7.2.2-005
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.2-F03"
+  text: { am: "ሁሉም የፈሳሽ ማጠራቀሚያ ጋኖች አንድ ዓይነት ቅርጽ አላቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጋኖች ጭነቱ በተሽከርካሪው ላይ ተመጣጥኖ እንዲያርፍ ተደርገው ይሰራሉ፤ ቅርጻቸውም ሊለያይ ይችላል። (📖 7.2.2)" }

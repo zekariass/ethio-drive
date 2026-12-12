@@ -1,0 +1,426 @@
+# Questions whose primary book section is 3.5.9 (checking brakes and steering).
+# Written in our own words against the checklist facts/3.5.9.md. Upserted by code.
+
+- code: q-3.5.9-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F01"
+  text: { am: "ፍሬን እና መሪ ዘወትር መፈተሽ ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ዋና መቆጣጠሪያ ክፍሎች በመሆናቸው ብልሽታቸው ከባድ አደጋ ሊያስከትል ስለሚችል" }, correct: true }
+    - { text: { am: "በየቀኑ ጠዋት በአዲስ መተካት ያለባቸውና ዋጋቸው በጣም ርካሽ የሆነ ክፍሎች ስለሆኑ" } }
+    - { text: { am: "ነዳጅ ለመቆጠብና የሞተሩን ሙቀት ለመቀነስ ብቻ የሚያገለግሉ ዋና ክፍሎች ስለሆኑ" } }
+    - { text: { am: "የተሽከርካሪውን ከፍተኛ ፍጥነትና የሞተሩን ኃይል የሚወስኑ ክፍሎች ስለሆኑ" } }
+  explanation: { am: "ፍሬን እና መሪ የተሽከርካሪው ዋና መቆጣጠሪያ ክፍሎች ናቸው፤ ቢበላሹ የሚደርሰው አደጋ ከባድ ስለሆነ ዘወትር ይፈተሻሉ። (📖 3.5.9)" }
+
+- code: q-3.5.9-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F03"
+  text: { am: "የፍሬን ብቃት ሲፈተሽ ከሚረጋገጡት አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የፍሬን ዘይት አለመጉደሉ" }, correct: true }
+    - { text: { am: "የፍሬን ፔዳሉ ምንም ነጻ እንቅስቃሴ የሌለው መሆኑ" } }
+    - { text: { am: "የፍሬን ሸራው ሙሉ በሙሉ ማለቁ" } }
+    - { text: { am: "የእጅ ፍሬኑ ከስራ ውጭ መሆኑ" } }
+  explanation: { am: "በፍሬን ፍተሻ የፍሬን ዘይት አለመጉደሉ ይረጋገጣል፤ ፔዳሉ ነጻ እንቅስቃሴ ያለው፣ ሸራው ያላለቀ እና የእጅ ፍሬኑ የሚሰራ መሆን አለበት። (📖 3.5.9)" }
+
+- code: q-3.5.9-003
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.9-F02"
+  text: { am: "የፍሬን ብቃት ሲፈተሽ የፍሬን ንፋስ አለመጉደሉ መረጋገጥ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የፍሬን ንፋስ አለመጉደሉ ከፍሬን ብቃት ፍተሻዎች አንዱ ነው። (📖 3.5.9)" }
+
+- code: q-3.5.9-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F04"
+  text: { am: "የፍሬን መርገጫ ፔዳል ሲፈተሽ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ነጻ እንቅስቃሴ ያለው መሆኑ" }, correct: true }
+    - { text: { am: "ምንም እንቅስቃሴ የሌለው መሆኑ" } }
+    - { text: { am: "ከፍሪሲዮን ፔዳሉ ጋር መያያዙ" } }
+    - { text: { am: "ያለ ምንም ተቃውሞ እስከ ወለሉ መውረዱ" } }
+  explanation: { am: "የፍሬን መርገጫ ፔዳሉ ነጻ እንቅስቃሴ ያለው መሆኑ መረጋገጥ አለበት። (📖 3.5.9)" }
+
+- code: q-3.5.9-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F05"
+  text: { am: "የፍሬን ሸራን በተመለከተ በፍተሻ ወቅት ምን ይረጋገጣል?" }
+  options:
+    - { text: { am: "ሸራው አለማለቁ" }, correct: true }
+    - { text: { am: "ሸራው በዘይት መቀባቱ" } }
+    - { text: { am: "ሸራው በውሃ መርጠቡ" } }
+    - { text: { am: "ሸራው ከመሪው ጋር መገናኘቱ" } }
+  explanation: { am: "የፍሬን ሸራ አለማለቁ ከፍሬን ብቃት ፍተሻዎች አንዱ ነው። (📖 3.5.9)" }
+
+- code: q-3.5.9-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F06 fact:3.5.9-F07"
+  text: { am: "በፍሬን ፍተሻ ወቅት አለመኖራቸው መረጋገጥ ያለባቸው ፍሳሾች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የዘይት እና የአየር (የንፋስ) ፍሳሽ" }, correct: true }
+    - { text: { am: "የነዳጅ ፍሳሽ እና የጭስ ማውጫ ፍሳሽ" } }
+    - { text: { am: "የባትሪ ውሃ ፍሳሽ እና የአሲድ ፍሳሽ" } }
+    - { text: { am: "የራዲያተር ውሃ ፍሳሽ እና የነዳጅ ፍሳሽ" } }
+  explanation: { am: "በፍሬን ፍተሻ የዘይት ፍሳሽም የአየር (የንፋስ) ፍሳሽም አለመኖሩ መረጋገጥ አለበት። (📖 3.5.9)" }
+
+- code: q-3.5.9-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F09"
+  text: { am: "የእግር ፍሬኑ ብቃት የሚፈተሸው እንዴት ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን በማንቀሳቀስ" }, correct: true }
+    - { text: { am: "ሞተሩን አጥፍቶ ብቻ" } }
+    - { text: { am: "የፍሬን ፔዳሉን በእጅ በመጫን ብቻ" } }
+    - { text: { am: "የእጅ ፍሬኑን በመያዝ" } }
+  explanation: { am: "የእግር ፍሬኑ ብቃት የሚፈተሸው ተሽከርካሪውን በማንቀሳቀስ ነው። (📖 3.5.9)" }
+
+- code: q-3.5.9-008
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.9-F08"
+  text: { am: "የፍሬን ብቃት ሲፈተሽ የእጅ ፍሬኑ የሚሰራ መሆኑም መረጋገጥ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የእጅ ፍሬኑ የሚሰራ መሆኑ ከፍሬን ብቃት ፍተሻዎች አንዱ ነው። (📖 3.5.9)" }
+
+- code: q-3.5.9-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F10"
+  text: { am: "የተሽከርካሪ መሪ በየትኞቹ ሁለት ዓይነት ሲስተሞች ሊሰራ ይችላል?" }
+  options:
+    - { text: { am: "በሜካኒካል ወይም በዘይት ኃይል በሚታገዝ ሲስተም" }, correct: true }
+    - { text: { am: "በንፋስ ግፊት ወይም በውሃ ኃይል በሚታገዝ ሲስተም" } }
+    - { text: { am: "በነዳጅ ግፊት ወይም በፍሬን ንፋስ በሚታገዝ ሲስተም" } }
+    - { text: { am: "በፍሪሲዮን ወይም በካምቢዮ ኃይል በሚታገዝ ሲስተም" } }
+  explanation: { am: "መሪ በሜካኒካል ወይም በዘይት ኃይል በሚታገዝ ሲስተም ሊሰራ ይችላል፤ ሁለቱም ዓይነቶች መፈተሽ አለባቸው። (📖 3.5.9)" }
+
+- code: q-3.5.9-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F11 fact:3.5.9-F12"
+  text: { am: "በዘይት ኃይል የሚታገዝ መሪ ሲፈተሽ መረጋገጥ ካለባቸው ውስጥ የትኛው ነው?" }
+  options:
+    - { text: { am: "በቂ የመሪ ዘይት መኖሩ እና የሚያፈስ የዘይት መስመር አለመኖሩ" }, correct: true }
+    - { text: { am: "የመሪው ዘይት ከፍሬን ዘይት ጋር በደንብ መቀላቀሉና መሞላቱ" } }
+    - { text: { am: "የመሪው የዘይት መስመር ከጭስ ማውጫው ጋር ተጠግቶ መታሰሩ" } }
+    - { text: { am: "የመሪ ዘይት ጋኑ ሙሉ በሙሉ ባዶ መሆኑና መድረቁ" } }
+  explanation: { am: "በመሪ ፍተሻ በቂ የመሪ ዘይት መኖሩ እና የሚያንጠባጥብ ወይም የሚያፈስ የዘይት መስመር አለመኖሩ ይረጋገጣል። (📖 3.5.9)" }
+
+- code: q-3.5.9-011
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F13"
+  text: { am: "የመሪ አገናኝ ዘንጎች ሲፈተሹ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ዘንጎቹ አለመጣመማቸው" }, correct: true }
+    - { text: { am: "ዘንጎቹ በቀለም መቀባታቸው" } }
+    - { text: { am: "ዘንጎቹ መላላታቸው" } }
+    - { text: { am: "ዘንጎቹ ከጭስ ማውጫው ጋር መጠጋታቸው" } }
+  explanation: { am: "የመሪ አገናኝ ዘንጎች አለመጣመማቸው መፈተሽ አለበት። (📖 3.5.9)" }
+
+- code: q-3.5.9-012
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F15"
+  text: { am: "በመሪ ፍተሻ ወቅት ችግር እንዳለ የሚያሳየው የትኛው ነው?" }
+  options:
+    - { text: { am: "የመሪው እንቅስቃሴ መክበዱ" }, correct: true }
+    - { text: { am: "በቂ የመሪ ዘይት መኖሩ" } }
+    - { text: { am: "የመሪ አገናኝ ዘንጎች ቀጥ ያሉ መሆናቸው" } }
+    - { text: { am: "የመሪ መገጣጠሚያዎች በትክክል መጥበቃቸው" } }
+  explanation: { am: "የመሪው እንቅስቃሴ መክበድ የለበትም፤ መክበዱ መታየት ያለበት ጉድለት ነው። (📖 3.5.9)" }
+
+- code: q-3.5.9-013
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.9-F14"
+  text: { am: "የመሪ መገጣጠሚያ ክፍሎች መላላት በመሪ ፍተሻ ወቅት መታየት ካለባቸው ጉድለቶች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የመሪ መገጣጠሚያ ክፍሎች አለመላላታቸው መፈተሽ አለበት። (📖 3.5.9)" }
+
+- code: q-3.5.9-014
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F16"
+  text: { am: "ፍሬን እና መሪ መፈተሽ ያለባቸው በምን ሁኔታ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ቆሞም እየተንቀሳቀሰም" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ቆሞ ብቻ" } }
+    - { text: { am: "ተሽከርካሪው በከፍተኛ ፍጥነት ሲሄድ ብቻ" } }
+    - { text: { am: "ተሽከርካሪው ጭነት ሲጫን ብቻ" } }
+  explanation: { am: "ፍሬን እና መሪ ተሽከርካሪው ቆሞ ብቻ ሳይሆን እየተንቀሳቀሰም አደጋ በማያስከትል ሁኔታ ይፈተሻሉ። (📖 3.5.9)" }
+
+- code: q-3.5.9-015
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.9-F16"
+  text: { am: "ፍሬንና መሪ ተሽከርካሪው ቆሞ ከተፈተሹ እየተንቀሳቀሰ መፈተሽ አያስፈልጋቸውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ፍሬን እና መሪ ተሽከርካሪው እየተንቀሳቀሰም መፈተሽ አለባቸው። (📖 3.5.9)" }
+
+- code: q-3.5.9-016
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F17"
+  text: { am: "ፍሬንና መሪን ተሽከርካሪውን በማንቀሳቀስ ለመፈተሽ የመጀመሪያው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ሜዳማ እና ከትራፊክ ነጻ የሆነ መንገድ መምረጥ" }, correct: true }
+    - { text: { am: "በመካከለኛ ፍጥነት ፍሬኑን መሞከር" } }
+    - { text: { am: "መሪውን ለቆ ተሽከርካሪው ወደ አንድ ጎን መጎተቱን ማየት" } }
+    - { text: { am: "መሪውን ወደ ቀኝና ወደ ግራ ማዞር" } }
+  explanation: { am: "የመጀመሪያው እርምጃ ሜዳማ እና ከትራፊክ ነጻ የሆነ መንገድ መምረጥ ነው። (📖 3.5.9)" }
+
+- code: q-3.5.9-017
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F17"
+  text: { am: "ፍሬንና መሪን በማንቀሳቀስ ለመፈተሽ የሚመረጠው የትኛው ዓይነት መንገድ ነው?" }
+  options:
+    - { text: { am: "ሜዳማ እና ከትራፊክ ነጻ የሆነ መንገድ" }, correct: true }
+    - { text: { am: "ቁልቁለታማ እና ጠመዝማዛ መንገድ" } }
+    - { text: { am: "ብዙ ተሽከርካሪ የሚተላለፍበት ዋና መንገድ" } }
+    - { text: { am: "አቧራማ እና ወጣ ገባ መንገድ" } }
+  explanation: { am: "ፍተሻው አደጋ እንዳያስከትል ሜዳማ እና ከትራፊክ ነጻ የሆነ መንገድ ይመረጣል። (📖 3.5.9)" }
+
+- code: q-3.5.9-018
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F18"
+  text: { am: "በሚንቀሳቀስ ተሽከርካሪ ፍሬኑ የሚፈተሸው በየትኛው ቅደም ተከተል ነው?" }
+  options:
+    - { text: { am: "በመጀመሪያ በዝቅተኛ ፍጥነት፣ ከዚያም በመካከለኛ ፍጥነት" }, correct: true }
+    - { text: { am: "በመጀመሪያ በከፍተኛ ፍጥነት፣ ከዚያም በዝቅተኛ ፍጥነት" } }
+    - { text: { am: "በመጀመሪያ በመካከለኛ ፍጥነት፣ ከዚያም በከፍተኛ ፍጥነት" } }
+    - { text: { am: "በከፍተኛ ፍጥነት ብቻ፣ አንድ ጊዜ" } }
+  explanation: { am: "ፍሬኑ በመጀመሪያ በዝቅተኛ ፍጥነት፣ ቀጥሎ በመካከለኛ ፍጥነት ይፈተሻል። (📖 3.5.9)" }
+
+- code: q-3.5.9-019
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F19"
+  text: { am: "በሚንቀሳቀስ ተሽከርካሪ የመሪው ብቃት የሚፈተሸው እንዴት ነው?" }
+  options:
+    - { text: { am: "መሪውን ወደ ቀኝና ወደ ግራ በማዞር" }, correct: true }
+    - { text: { am: "መሪውን በአንድ አቅጣጫ ብቻ በሙሉ ኃይል በማዞር" } }
+    - { text: { am: "ተሽከርካሪውን አቁሞ መሪውን በመፍታት" } }
+    - { text: { am: "የመሪ ዘይቱን በማፍሰስ" } }
+  explanation: { am: "በእንቅስቃሴ ላይ የመሪው ብቃት የሚፈተሸው መሪውን ወደ ቀኝና ወደ ግራ በማዞር ነው። (📖 3.5.9)" }
+
+- code: q-3.5.9-020
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F20"
+  text: { am: "በሚንቀሳቀስ ተሽከርካሪ መሪውን ለቅቆ መፈተሽ ምን ለማረጋገጥ ነው?" }
+  options:
+    - { text: { am: "ወደ አንድ አቅጣጫ የማይጎትት መሆኑን" }, correct: true }
+    - { text: { am: "የፍሬን ሸራው ያላለቀና ያልተበላ መሆኑን" } }
+    - { text: { am: "የመሪ ዘይቱ በቂና ንጹህ መሆኑን" } }
+    - { text: { am: "ሞተሩ በትክክለኛ የስራ ሙቀት ላይ መድረሱን" } }
+  explanation: { am: "መሪው ሲለቀቅ ተሽከርካሪው ወደ አንድ አቅጣጫ የማይጎትት መሆኑ ይረጋገጣል። (📖 3.5.9)" }
+
+- code: q-3.5.9-021
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F21"
+  text: { am: "በሚንቀሳቀስ ተሽከርካሪ ፍሬንና መሪ ሲፈተሹ ከሚከታተሉት ውስጥ የትኛው ነው?" }
+  options:
+    - { text: { am: "በፍሬኑና በመሪው ላይ ያልተለመደ ድምጽ አለመኖሩን" }, correct: true }
+    - { text: { am: "የሬዲዮውና የድምጽ ማጉያዎቹ ድምጽ ጥራትን" } }
+    - { text: { am: "በመንገዱ ላይ ያሉ የነዳጅ ማደያዎችን ርቀት" } }
+    - { text: { am: "የተሳፋሪዎችን ብዛትና የሻንጣዎቻቸውን ክብደት" } }
+  explanation: { am: "በእንቅስቃሴ ፍተሻው መጨረሻ ላይ በፍሬኑ እና በመሪው ላይ ያልተለመደ ድምጽ አለመኖሩ ይከታተላል። (📖 3.5.9)" }
+
+- code: q-3.5.9-022
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F17 fact:3.5.9-F18 fact:3.5.9-F19 fact:3.5.9-F20"
+  text: { am: "ፍሬንና መሪን ተሽከርካሪውን በማንቀሳቀስ የመፈተሽ ትክክለኛ ቅደም ተከተል የቱ ነው?" }
+  options:
+    - { text: { am: "መንገድ መምረጥ፣ ፍሬን በዝቅተኛ ፍጥነት፣ ፍሬን በመካከለኛ ፍጥነት፣ መሪን ወደ ቀኝና ግራ ማዞር፣ መሪን መልቀቅ" }, correct: true }
+    - { text: { am: "ፍሬን በመካከለኛ ፍጥነት፣ መንገድ መምረጥ፣ መሪን መልቀቅ፣ ፍሬን በዝቅተኛ ፍጥነት፣ መሪን ወደ ቀኝና ግራ ማዞር" } }
+    - { text: { am: "መሪን መልቀቅ፣ መሪን ወደ ቀኝና ግራ ማዞር፣ መንገድ መምረጥ፣ ፍሬን በመካከለኛ ፍጥነት፣ ፍሬን በዝቅተኛ ፍጥነት" } }
+    - { text: { am: "መንገድ መምረጥ፣ ፍሬን በመካከለኛ ፍጥነት፣ ፍሬን በዝቅተኛ ፍጥነት፣ መሪን መልቀቅ፣ መሪን ወደ ቀኝና ግራ ማዞር" } }
+  explanation: { am: "መጀመሪያ ሜዳማና ከትራፊክ ነጻ መንገድ ይመረጣል፤ ፍሬን በዝቅተኛ ከዚያም በመካከለኛ ፍጥነት ይፈተሻል፤ መሪ ወደ ቀኝና ግራ ተዞሮ ከዚያም ተለቅቆ ይፈተሻል። (📖 3.5.9)" }
+
+- code: q-3.5.9-023
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F18"
+  text: { am: "አንድ አሽከርካሪ ከትራፊክ ነጻ በሆነ ሜዳማ መንገድ ላይ ፍሬኑን በዝቅተኛ ፍጥነት ሞክሮ ብቁ ሆኖ አገኘው። ቀጥሎ ምን መሞከር አለበት?" }
+  options:
+    - { text: { am: "ፍሬኑን በመካከለኛ ፍጥነት" }, correct: true }
+    - { text: { am: "ፍሬኑን በከፍተኛ ፍጥነት" } }
+    - { text: { am: "መሪውን ለቆ መጎተቱን" } }
+    - { text: { am: "የእጅ ፍሬኑን በእንቅስቃሴ ላይ" } }
+  explanation: { am: "ከዝቅተኛ ፍጥነት ሙከራ ቀጥሎ የሚመጣው ፍሬኑን በመካከለኛ ፍጥነት መፈተሽ ነው፤ ከዚያ በኋላ መሪው ይፈተሻል። (📖 3.5.9)" }
+
+- code: q-3.5.9-024
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F22"
+  text: { am: "በፍተሻ የተገኘው የፍሬን ብልሽት በቀላል ጥገና ተስተካክሎ ተሽከርካሪው ለጉዞ ዝግጁ ሊሆን የሚችል ከሆነ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "አሽከርካሪው ብልሽቱን ያስተካክለዋል" }, correct: true }
+    - { text: { am: "ብልሽቱ ሳይስተካከል ጉዞ ይጀመራል" } }
+    - { text: { am: "ተሽከርካሪው ለዘለቄታው ከአገልግሎት ይወጣል" } }
+    - { text: { am: "ብልሽቱ እስከ ዓመታዊ ምርመራ ይቆያል" } }
+  explanation: { am: "ብልሽቱ በቀላል ጥገና ሊስተካከልና ተሽከርካሪው ለጉዞ ዝግጁ ሊሆን ከቻለ አሽከርካሪው ያስተካክለዋል። (📖 3.5.9)" }
+
+- code: q-3.5.9-025
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F23"
+  text: { am: "የመሪው ብልሽት ከባድ እና ከአሽከርካሪው አቅም በላይ ከሆነ ተገቢው ውሳኔ የቱ ነው?" }
+  options:
+    - { text: { am: "ለባለሙያ ማሳወቅ" }, correct: true }
+    - { text: { am: "በዝግታ እየነዱ ጉዞውን መቀጠል" } }
+    - { text: { am: "ራሱ ለመጠገን መሞከር" } }
+    - { text: { am: "ብልሽቱን ችላ ማለት" } }
+  explanation: { am: "ብልሽቱ ከባድ እና ከአሽከርካሪው አቅም በላይ ከሆነ ለባለሙያ መነገር አለበት። (📖 3.5.9)" }
+
+- code: q-3.5.9-026
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F05 fact:3.5.9-F23"
+  text: { am: "አንድ አሽከርካሪ ጉዞ ከመጀመሩ በፊት የፍሬን ሸራው ማለቁን አገኘ፤ ሸራውን መቀየር ግን ከአቅሙ በላይ ነው። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ጉዞ ሳይጀምር ብልሽቱን ለባለሙያ ማሳወቅ" }, correct: true }
+    - { text: { am: "በዝቅተኛ ፍጥነት እየነዳ ጉዞውን መጀመር" } }
+    - { text: { am: "የእጅ ፍሬኑን ብቻ ተጠቅሞ መጓዝ" } }
+    - { text: { am: "ጉዞውን ጨርሶ ሲመለስ ብቻ በጋራዥ ማስጠገን" } }
+  explanation: { am: "ብቃት ያለው ፍሬን ጉዞ ለመጀመር ወሳኝ ነው፤ ከአቅም በላይ የሆነ የፍሬን ብልሽት ለባለሙያ መነገር አለበት። (📖 3.5.9)" }
+
+- code: q-3.5.9-027
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.9"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.9-F20 fact:3.5.9-F22 fact:3.5.9-F23"
+  text: { am: "በእንቅስቃሴ ፍተሻ ወቅት አሽከርካሪው መሪውን ሲለቅ ተሽከርካሪው ወደ ግራ ይጎትታል። ትክክለኛው ውሳኔ የቱ ነው?" }
+  options:
+    - { text: { am: "በቀላል ጥገና ማስተካከል፣ ካልተቻለ ለባለሙያ ማሳወቅ" }, correct: true }
+    - { text: { am: "ተሽከርካሪዎች ሁሉ ትንሽ ስለሚጎትቱ ችላ ብሎ ጉዞውን እንደተለመደው መጀመር" } }
+    - { text: { am: "መሪውን በሁለት እጅ አጥብቆ እየያዘ ብቻ ጉዞውን መቀጠል" } }
+    - { text: { am: "ፍሬኑን በከፍተኛ ፍጥነት ደጋግሞ በመያዝ መሞከር" } }
+  explanation: { am: "መሪው ሲለቀቅ ተሽከርካሪው ወደ አንድ አቅጣጫ መጎተት የለበትም፤ ጉድለቱ በቀላል ጥገና የሚስተካከል ከሆነ ይስተካከላል፣ ከአቅም በላይ ከሆነ ለባለሙያ ይነገራል። (📖 3.5.9)" }

@@ -1,0 +1,316 @@
+# Questions whose primary book section is 3.5.3 (checking electrical wiring).
+# Written in our own words against the checklist facts/3.5.3.md. Upserted by code.
+
+- code: q-3.5.3-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F01"
+  text: { am: "አሽከርካሪዎች የተሽከርካሪውን የኤሌክትሪክ እና የመብራት ክፍሎች በየጊዜው መፈተሽ ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በኤሌክትሪክ ክፍሎች ላይ የሚደርስ ብልሽት ከፍተኛ ጉዳት ሊያስከትል ስለሚችል" }, correct: true }
+    - { text: { am: "የኤሌክትሪክ ክፍሎች ሞተሩን የሚያቀዘቅዙና ዘይቱን የሚያሰራጩ ዋና ክፍሎች ስለሆኑ" } }
+    - { text: { am: "ፍተሻው የተሽከርካሪውን ከፍተኛ ፍጥነትና የሞተሩን ጉልበት ስለሚጨምር" } }
+    - { text: { am: "ባትሪውን በየሳምንቱ በአዲስ መቀየር በህግ የተደነገገ ግዴታ ስለሆነ" } }
+  explanation: { am: "በኤሌክትሪክ ክፍሎች ላይ የሚደርስ ብልሽት ከፍተኛ ጉዳት ሊያስከትል ስለሚችል በየጊዜው መፈተሽና ማስተካከል ያስፈልጋል። (📖 3.5.3)" }
+
+- code: q-3.5.3-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F02"
+  text: { am: "በመብራት፣ በባትሪ መሙያ፣ በሞተር ማስነሻ እና በማቀጣጠያ ክፍሎች ያሉ የኤሌክትሪክ ገመዶች ሲፈተሹ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ያልተላጡ፣ ከቦታቸው ያልተላቀቁ እና ያልላሉ መሆናቸው" }, correct: true }
+    - { text: { am: "በሞተር ዘይት በደንብ የተቀቡ እና የረጠቡ መሆናቸው" } }
+    - { text: { am: "ከሞተሩ ሙቅ ክፍሎች ጋር በጥብቅ የተጣበቁና የተጠመጠሙ መሆናቸው" } }
+    - { text: { am: "በየወሩ ተፈትተው በአዲስ ገመድ የተቀየሩ መሆናቸው" } }
+  explanation: { am: "የኤሌክትሪክ ገመዶች ያልተላጡ፣ ከቦታቸው ያልተላቀቁ እና ያልላሉ መሆናቸው መታየት አለበት። (📖 3.5.3)" }
+
+- code: q-3.5.3-003
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.3-F02"
+  text: { am: "በፍተሻ ወቅት የኤሌክትሪክ ገመዶች ያልተላጡ እና ያልላሉ መሆናቸው መታየት አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የተላጠ፣ የተላቀቀ ወይም የላላ ገመድ ብልሽት ስለሚያስከትል መፈተሽ አለበት። (📖 3.5.3)" }
+
+- code: q-3.5.3-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F03"
+  text: { am: "የባትሪ ጫፎችን በተመለከተ ትክክለኛው አያያዝ የቱ ነው?" }
+  options:
+    - { text: { am: "በየጊዜው ማጽዳት እና በአግባቡ ማሰር" }, correct: true }
+    - { text: { am: "ዝገት እስኪታይባቸው ድረስ ሳይነኩ መተው" } }
+    - { text: { am: "በውሃ አጥቦ ሳይታሰሩ ልቅ አድርጎ መተው" } }
+    - { text: { am: "በዓመት አንድ ጊዜ ብቻ ማየት" } }
+  explanation: { am: "የባትሪ ጫፎች በየጊዜው መጽዳት፣ ንጽህናቸው መጠበቅ እና በአግባቡ መታሰር አለባቸው። (📖 3.5.3)" }
+
+- code: q-3.5.3-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F05 fact:3.5.3-F06"
+  text: { am: "የመብራት ክፍሎች ሲፈተሹ ከሚደረጉት አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "አምፖሎቹ ያልተቃጠሉ መሆናቸውን ማየት" }, correct: true }
+    - { text: { am: "የመብራት መስታወቶችን በሞተር ዘይት መቀባት" } }
+    - { text: { am: "ሁሉንም አምፖሎች በየቀኑ በአዲስ መቀየር" } }
+    - { text: { am: "የመብራት ገመዶችን ከሞተሩ ጋር ማጠጋት" } }
+  explanation: { am: "በመብራት ክፍሎች ፍተሻ መስታወቶቹ ይጸዳሉ፣ አምፖሎቹ ያልተቃጠሉ መሆናቸው ይታያል፣ የገመድ ጫፎች ይፈተሻሉ። (📖 3.5.3)" }
+
+- code: q-3.5.3-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F05"
+  text: { am: "በመብራት ክፍሎች ፍተሻ ወቅት የመብራት መስታወቶች ምን ይደረጋሉ?" }
+  options:
+    - { text: { am: "ይጸዳሉ" }, correct: true }
+    - { text: { am: "ቀለም ይቀባሉ" } }
+    - { text: { am: "በፕላስቲክ ይሸፈናሉ" } }
+    - { text: { am: "በዘይት ይወለወላሉ" } }
+  explanation: { am: "ከመብራት ክፍሎች ፍተሻ አንዱ የመብራት መስታወቶችን ማጽዳት ነው። (📖 3.5.3)" }
+
+- code: q-3.5.3-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F07"
+  text: { am: "በመብራት ክፍሎች ፍተሻ ወቅት የኤሌክትሪክ ገመድ ጫፎች ምን መሆናቸው ይፈተሻል?" }
+  options:
+    - { text: { am: "ያልላሉ መሆናቸው" }, correct: true }
+    - { text: { am: "በቀለም የተቀቡ መሆናቸው" } }
+    - { text: { am: "ከባትሪው የተላቀቁ መሆናቸው" } }
+    - { text: { am: "በውሃ የረጠቡ መሆናቸው" } }
+  explanation: { am: "የመብራት ገመድ ጫፎች ያልላሉ መሆናቸው መፈተሽ አለበት፤ የላላ ጫፍ መብራቱ እንዳይሰራ ያደርጋል። (📖 3.5.3)" }
+
+- code: q-3.5.3-008
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.3-F08"
+  text: { am: "የመብራት ክፍሎች ሲፈተሹ ሁሉም መብራቶች በትክክል መስራታቸው መረጋገጥ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ከመብራት ክፍሎች ፍተሻ አንዱ ሁሉም መብራቶች በትክክል መስራታቸውን ማረጋገጥ ነው። (📖 3.5.3)" }
+
+- code: q-3.5.3-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F09"
+  text: { am: "ዲናሞውን፣ ስታርተር ሞተሩን (ሞቶሪኖ) እና የሞተር ማስነሻ ቁልፉን የሚያገናኙት ገመዶች የየትኛው ክፍል ናቸው?" }
+  options:
+    - { text: { am: "የሞተር ማስነሻ ክፍሎች" }, correct: true }
+    - { text: { am: "የፊት እና የኋላ መብራት ክፍሎች" } }
+    - { text: { am: "የፊውዝ ቦርድ ክፍሎች" } }
+    - { text: { am: "የሞተር ማቀዝቀዣ ክፍሎች" } }
+  explanation: { am: "ዲናሞውን፣ ስታርተር ሞተሩን እና የማስነሻ ቁልፉን የሚያገናኙት ገመዶች የሞተር ማስነሻ ክፍሎች ናቸው። (📖 3.5.3)" }
+
+- code: q-3.5.3-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F11"
+  text: { am: "የሞተር ማስነሻ ገመዶች ሲፈተሹ ከሚከተሉት ውስጥ ጉድለት ተብሎ የሚለየው የትኛው ነው?" }
+  options:
+    - { text: { am: "ገመዱ ሙቀት ካለው ክፍል ጋር መጠጋቱ" }, correct: true }
+    - { text: { am: "ገመዱ በትክክለኛው ቦታው በአግባቡ መታሰሩ" } }
+    - { text: { am: "የገመዱ ሽፋን ሙሉና ምንም ያልተላጠ መሆኑ" } }
+    - { text: { am: "ገመዱ ያልተበጠሰና ከቦታው ያልላላ መሆኑ" } }
+  explanation: { am: "የማስነሻ ገመዶች ያልተላጡ፣ ያልተበጠሱ፣ ያልላሉ እና ሙቀት ካለው ክፍል ጋር ያልተጠጉ መሆን አለባቸው። (📖 3.5.3)" }
+
+- code: q-3.5.3-011
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F09 fact:3.5.3-F10"
+  text: { am: "ስታርተር ሞተሩን (ሞቶሪኖ) ከማስነሻ ቁልፉ ጋር የሚያገናኘው ገመድ ሲፈተሽ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ያልተላጠ፣ ያልተበጠሰ እና ያልላላ መሆኑ" }, correct: true }
+    - { text: { am: "በሞተሩ ሙቅ ክፍል ላይ በጥብቅ የተጠመጠመ መሆኑ" } }
+    - { text: { am: "በየሳምንቱ ተፈትቶ በአዲስ የሚቀየር መሆኑ" } }
+    - { text: { am: "በሞተር ዘይት የተቀባ እና በውሃ የረጠበ መሆኑ" } }
+  explanation: { am: "የማስነሻ ገመዶች ያልተላጡ፣ ያልተበጠሱ እና ያልላሉ መሆናቸው መፈተሽ አለበት። (📖 3.5.3)" }
+
+- code: q-3.5.3-012
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F12"
+  text: { am: "በፍተሻ የተገኙ የኤሌክትሪክ ጉድለቶችን በወቅቱ በቀላል ማስተካከያ ማረም ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ከባድ ብልሽት እንዳይደርስ ይከላከላል" }, correct: true }
+    - { text: { am: "የባትሪውን የአገልግሎት ጊዜ ያሳጥራል" } }
+    - { text: { am: "ፊውዞች በተደጋጋሚ እንዲቃጠሉ ያደርጋል" } }
+    - { text: { am: "ተሽከርካሪውን ከቴክኒክ ምርመራ ነጻ ያደርጋል" } }
+  explanation: { am: "ትንሽ ጉድለትን በወቅቱ በአነስተኛ ጥገና ማረም ወደ ከባድ ብልሽት እንዳያድግ ይከላከላል። (📖 3.5.3)" }
+
+- code: q-3.5.3-013
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F13"
+  text: { am: "የፊውዝ ቦርድ ዋና ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "የኤሌክትሪክ ክፍሎችን ከጉዳት መጠበቅ" }, correct: true }
+    - { text: { am: "ሞተሩ ሲሰራ ለባትሪው የኤሌክትሪክ ኃይል መሙላት" } }
+    - { text: { am: "ሞተሩን በቁልፍ ማስነሳት" } }
+    - { text: { am: "የፊት መብራቶችን የብርሃን ኃይል መጨመር" } }
+  explanation: { am: "ፊውዝ ቦርድ የተሰራው የኤሌክትሪክ ክፍሎችን ከጉዳት ለመጠበቅ ነው። (📖 3.5.3)" }
+
+- code: q-3.5.3-014
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F14"
+  text: { am: "በፊውዝ ቦርድ ውስጥ እያንዳንዱ የኤሌክትሪክ ክፍል የሚገናኘው በምን ዓይነት ፊውዝ ነው?" }
+  options:
+    - { text: { am: "ለራሱ በሚመጥን የአምፒር መጠን ባለው ፊውዝ" }, correct: true }
+    - { text: { am: "ለሁሉም ክፍሎች በሚያገለግል አንድ ትልቅ ፊውዝ" } }
+    - { text: { am: "ከሁሉም ከፍተኛ አምፒር ባለው ጠንካራ ፊውዝ" } }
+    - { text: { am: "ከሁሉም ዝቅተኛ አምፒር ባለው ቀጭን የመስታወት ፊውዝ" } }
+  explanation: { am: "እያንዳንዱ የኤሌክትሪክ ክፍል ለራሱ በሚመጥን የአምፒር መጠን ባለው ፊውዝ በኩል ይገናኛል። (📖 3.5.3)" }
+
+- code: q-3.5.3-015
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F15"
+  text: { am: "ፊውዝ ቦርድ ሲፈተሽ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "በትክክለኛው ቦታው መቀመጡ እና ፊውዞቹ ከቦታቸው ያልለቀቁ መሆናቸው" }, correct: true }
+    - { text: { am: "ሁሉም ፊውዞች ለሁሉም ክፍሎች አንድ ዓይነት አምፒር ያላቸው መሆናቸው" } }
+    - { text: { am: "ፊውዞቹ በሙሉ በየጉዞው መጨረሻ ተፈትተው በአዲስ መቀየራቸው" } }
+    - { text: { am: "ፊውዝ ቦርዱ እንዲሞቅ ከሞተሩ ሙቅ ክፍል ጋር ተጠግቶ መቀመጡ" } }
+  explanation: { am: "ፊውዝ ቦርዱ በትክክለኛው ቦታው መቀመጡ እና የተለያየ መጠን ያላቸው ፊውዞች ከቦታቸው ያልለቀቁ መሆናቸው ይፈተሻል። (📖 3.5.3)" }
+
+- code: q-3.5.3-016
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F16"
+  text: { am: "አሽከርካሪዎች በጉዞ ላይ ተጠባባቂ ፊውዝ መያዝ ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ፊውዞች የኤሌክትሪክ ክፍሎችን ለመጠበቅ ራሳቸው ሊቃጠሉ ስለሚችሉ" }, correct: true }
+    - { text: { am: "ፊውዞች ነዳጅ ለመቆጠብ ሲባል በየጉዞው በአዲስ መቀየር ስላለባቸው" } }
+    - { text: { am: "ፊውዞች የሞተር ዘይት እንዳይጎድልና እንዳይፈስ ስለሚከላከሉ" } }
+    - { text: { am: "ፊውዞች የባትሪ ውሃ እንዳይፈላና እንዳይቀንስ ስለሚከላከሉ" } }
+  explanation: { am: "ፊውዞች የኤሌክትሪክ ክፍሎችን ለመጠበቅ ራሳቸው ሊቃጠሉ ስለሚችሉ ተጠባባቂ ፊውዝ መያዝ ያስፈልጋል። (📖 3.5.3)" }
+
+- code: q-3.5.3-017
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F17"
+  text: { am: "የተቃጠለ ፊውዝ በምን ዓይነት ፊውዝ መተካት አለበት?" }
+  options:
+    - { text: { am: "ከተቃጠለው ጋር እኩል አምፒር ባለው ፊውዝ" }, correct: true }
+    - { text: { am: "ከተቃጠለው የበለጠ አምፒር ባለው ጠንካራ ፊውዝ" } }
+    - { text: { am: "ከተቃጠለው ያነሰ አምፒር ባለው ቀጭን ፊውዝ" } }
+    - { text: { am: "በእጅ በተገኘ ማንኛውም ፊውዝ" } }
+  explanation: { am: "አዲሱ ፊውዝ ከተቃጠለው ጋር ተመሳሳይ አምፒር ሊኖረው ይገባል። (📖 3.5.3)" }
+
+- code: q-3.5.3-018
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F17"
+  text: { am: "አንድ አሽከርካሪ በጉዞ ላይ የፊት መብራቱ ፊውዝ ተቃጥሎ አገኘ፤ የያዛቸው ተጠባባቂ ፊውዞች ግን የተለያየ አምፒር አላቸው። የትኛውን መጠቀም አለበት?" }
+  options:
+    - { text: { am: "ከተቃጠለው ጋር ተመሳሳይ አምፒር ያለውን" }, correct: true }
+    - { text: { am: "ብርሃኑ እንዲጨምር ከሁሉም ከፍተኛ አምፒር ያለውን" } }
+    - { text: { am: "እንዳይቃጠል ከሁሉም ዝቅተኛ አምፒር ያለውን" } }
+    - { text: { am: "መጀመሪያ እጁ ላይ የገባውን ማንኛውንም ፊውዝ" } }
+  explanation: { am: "የተቃጠለ ፊውዝ የሚተካው ከተቀየረው ጋር ተመሳሳይ አምፒር ባለው ፊውዝ ብቻ ነው፤ እያንዳንዱ ክፍል ለራሱ የሚመጥን አምፒር አለው። (📖 3.5.3)" }
+
+- code: q-3.5.3-019
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.3-F17"
+  text: { am: "የተቃጠለ ፊውዝ ሲቀየር የበለጠ አምፒር ያለው ፊውዝ መጠቀም ለኤሌክትሪክ ክፍሎቹ የተሻለ ጥበቃ ይሰጣል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አዲሱ ፊውዝ ከተቃጠለው ጋር ተመሳሳይ አምፒር ሊኖረው ይገባል። (📖 3.5.3)" }
+
+- code: q-3.5.3-020
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.3-F07 fact:3.5.3-F15"
+  text: { am: "አንድ አሽከርካሪ የፊት መብራቱ እንደማይበራ አስተዋለ፤ አምፖሉን ሲፈትሽ ግን ያልተቃጠለ ሆኖ አገኘው። ቀጥሎ መፈተሽ ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "የገመድ ጫፎቹ አለመላላታቸውን እና የፊውዙን ሁኔታ" }, correct: true }
+    - { text: { am: "የራዲያተሩን የውሃ መጠንና የውሃ ቱቦዎቹን ፍሳሽ መኖር" } }
+    - { text: { am: "የሞተሩን የዘይት መጠንና የዘይቱን ቀለምና ውፍረት" } }
+    - { text: { am: "የአየር ማጣሪያውን ንጽህና እና የነዳጅ ፓምፑን ግፊት" } }
+  explanation: { am: "የመብራት ክፍሎች ሲፈተሹ የገመድ ጫፎች ያልላሉ መሆናቸው ይታያል፤ የኤሌክትሪክ ክፍሎችን የሚጠብቁት ፊውዞችም ከቦታቸው ያልለቀቁ መሆን አለባቸው። (📖 3.5.3)" }

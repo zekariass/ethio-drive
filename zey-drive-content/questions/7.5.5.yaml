@@ -1,0 +1,188 @@
+# Questions whose primary book section is 7.5.5 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.5.5.md. Upserted by code.
+
+- code: q-7.5.5-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.5-F01"
+  text: { am: "በጉዞ ወቅት የተለያዩ የመንገድና የአየር ሁኔታዎች ሲያጋጥሙ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የማሽከርከር ዘዴውን እንደ ሁኔታው ማስተካከል" }, correct: true }
+    - { text: { am: "በሁሉም መንገድና አየር ሁኔታ አንድ ዓይነት ፍጥነት መያዝ" } }
+    - { text: { am: "ጉዞውን ሙሉ በሙሉ መሰረዝ" } }
+    - { text: { am: "ጭነቱን በግማሽ መቀነስ" } }
+  explanation: { am: "የተለያዩ የመንገድና የአየር ሁኔታዎች ሊያጋጥሙ ስለሚችሉ አሽከርካሪው አደጋን ለመከላከል የማሽከርከር ዘዴውን እንደ ሁኔታው ማስተካከል አለበት። (📖 7.5.5)" }
+
+- code: q-7.5.5-002
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.5-F02"
+  text: { am: "ተሽከርካሪውን እንደ መንገዱ ሁኔታ እየመራ ጉዞውን የተሳካና ሰላማዊ ማድረግ የአሽከርካሪው ኃላፊነት ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጉዞውን እንደ መንገዱ ሁኔታ በማሽከርከር የተሳካና ሰላማዊ ማድረግ ከአሽከርካሪው የሚጠበቅ ኃላፊነት ነው። (📖 7.5.5)" }
+
+- code: q-7.5.5-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.5-F03"
+  text: { am: "የመንገዱን ሁኔታ ሲገነዘብ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ፍጥነትን ቀንሶ መንገዱን እንዴት ማለፍ እንደሚገባ ማሰብ" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ የተበላሸውን የመንገድ ክፍል በፍጥነት ማለፍ" } }
+    - { text: { am: "ሌሎች ተሽከርካሪዎችን በቅርብ ርቀት መከተል" } }
+    - { text: { am: "እይታውን ከተሽከርካሪው ፊት ለፊት ብቻ ማድረግ" } }
+  explanation: { am: "አሽከርካሪዎች የመንገዱን ሁኔታ ተገንዝበው ፍጥነትን መቀነስና መንገዱን እንዴት ማለፍ እንደሚገባ ማሰብ አለባቸው። (📖 7.5.5)" }
+
+- code: q-7.5.5-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.5-F04"
+  text: { am: "በጉዞ ላይ እይታን ማስፋት ለምን ይጠቅማል?" }
+  options:
+    - { text: { am: "ከፊት ባሉ የመንገድ ተጠቃሚዎች ላይ ትኩረት ለመስጠት" }, correct: true }
+    - { text: { am: "ያለ ስጋት ፍጥነትን ለመጨመር" } }
+    - { text: { am: "በመስታወት ከኋላ ያሉትን ተሽከርካሪዎች ብቻ ለማየት" } }
+    - { text: { am: "የመንገድ ዳር ምልክቶችንና መብራቶችን ችላ ለማለት" } }
+  explanation: { am: "እይታን በማስፋት ከፊት ባሉ የመንገድ ተጠቃሚዎች ላይ ትኩረት መስጠት ያስፈልጋል። (📖 7.5.5)" }
+
+- code: q-7.5.5-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.5-F05"
+  text: { am: "የተበላሸ መንገድ ላይ ከመድረሱ በፊት አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በቂ ቦታ እንዲኖረው ማድረግ" }, correct: true }
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ ተጠግቶ መከተል" } }
+    - { text: { am: "ፍጥነቱን መጨመር" } }
+    - { text: { am: "ጥሩንባ ደጋግሞ መንፋት" } }
+  explanation: { am: "የተበላሸ መንገድ ላይ ከመድረስ በፊት በቂ ቦታ እንዲኖር ማድረግ ያስፈልጋል። (📖 7.5.5)" }
+
+- code: q-7.5.5-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.5-F06 fact:7.5.5-F07"
+  text: { am: "ልዩ የአየር ሁኔታ ሲያጋጥም ፍጥነትን መቀነስና አስፈላጊውን ጥንቃቄ ማድረግ በምን ላይ የሚደርስን አደጋ ይቀንሳል?" }
+  options:
+    - { text: { am: "በንብረት፣ በሰው ሕይወትና በአካባቢ ላይ" }, correct: true }
+    - { text: { am: "በተሽከርካሪው አካልና ቀለም ላይ ብቻ" } }
+    - { text: { am: "በነዳጁ ዋጋና በጉዞው ሰዓት ላይ ብቻ" } }
+    - { text: { am: "በጭነት ሰነዶቹና በፈቃዱ ላይ ብቻ" } }
+  explanation: { am: "ልዩ የአየር ሁኔታ ሲያጋጥም ፍጥነትን በመቀነስና ጥንቃቄ በማድረግ በንብረት፣ በሰው ሕይወትና በአካባቢ ላይ የሚደርስን አደጋ መቀነስ ይቻላል። (📖 7.5.5)" }
+
+- code: q-7.5.5-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.5-F08"
+  text: { am: "ልዩ የአየር ሁኔታ ሲያጋጥም ከፊት ካለው ተሽከርካሪ ጋር ያለው ርቀት እንዴት መሆን አለበት?" }
+  options:
+    - { text: { am: "በእጥፍ የጨመረ" }, correct: true }
+    - { text: { am: "በግማሽ የቀነሰ" } }
+    - { text: { am: "እንደተለመደው ያልተቀየረ" } }
+    - { text: { am: "ተጠግቶ የሚከተል" } }
+  explanation: { am: "ልዩ የአየር ሁኔታ ሲያጋጥም ርቀትን በእጥፍ ጠብቆ ማሽከርከር ያስፈልጋል። (📖 7.5.5)" }
+
+- code: q-7.5.5-008
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.5-F08"
+  text: { am: "ልዩ የአየር ሁኔታ ሲያጋጥም የተለመደውን ርቀት በእጥፍ ጠብቆ ማሽከርከር ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በልዩ የአየር ሁኔታ ፍጥነትን መቀነስና ርቀትን በእጥፍ መጠበቅ አደጋን ይቀንሳል። (📖 7.5.5)" }
+
+- code: q-7.5.5-009
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.5-F09"
+  text: { am: "ልዩ የአየር ሁኔታ ሲያጋጥም መስራታቸው መረጋገጥ ያለባቸው የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የዝናብ መጥረጊያ፣ ኤር ኮንዲሽነርና መብራቶች" }, correct: true }
+    - { text: { am: "ሬዲዮ፣ የሙዚቃ ማጫወቻና የሞባይል ስልክ ቻርጀር" } }
+    - { text: { am: "የነዳጅ ማስገቢያ ክዳንና የማራገፊያ ሆዝ" } }
+    - { text: { am: "የመቀመጫ መሸፈኛ፣ ምንጣፍና መጋረጃ" } }
+  explanation: { am: "ልዩ የአየር ሁኔታ ሲያጋጥም የዝናብ መጥረጊያ፣ ኤር ኮንዲሽነርና መብራቶች መስራታቸው ይረጋገጣል፤ እይታን በማስፋትም ከሌሎች አሽከርካሪዎች ጋር መግባባት ያስፈልጋል። (📖 7.5.5)" }
+
+- code: q-7.5.5-010
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.5-F10"
+  text: { am: "ኃይለኛ የጸሐይ ጨረር ሲኖር ወደ ዓይን የሚደርስን ብርሃን ለመከላከል አሽከርካሪው ምን መጠቀም አለበት?" }
+  options:
+    - { text: { am: "የጸሐይ መከላከያ ወይም ባርኔጣ" }, correct: true }
+    - { text: { am: "የዝናብ መጥረጊያና የመስታወት ውሃ" } }
+    - { text: { am: "የፊት መብራት" } }
+    - { text: { am: "ጥሩንባ ወይም ፍላሸር" } }
+  explanation: { am: "ኃይለኛ የጸሐይ ጨረር ባለበት ወቅት የጸሐይ መከላከያ ወይም ባርኔጣ በመጠቀም ወደ ዓይን የሚደርስን ብርሃን መከላከል ያስፈልጋል። (📖 7.5.5)" }
+
+- code: q-7.5.5-011
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.5-F12"
+  text: { am: "በጉዞ ላይ እይታን የሚቀንስ ጭስ መሰል ደመና ሲያጋጥም ምን ማድረግ ይገባል?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን አቁሞ አስፈላጊውን ዝግጅት ማድረግ" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ ከጭሱ ደመና ውስጥ በፍጥነት መውጣት" } }
+    - { text: { am: "መብራቶችን አጥፍቶ መቀጠል" } }
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ ተጠግቶ መከተል" } }
+  explanation: { am: "ጭስ መሰል ደመና እይታን ስለሚቀንስ ሲያጋጥም ተሽከርካሪውን አቁሞ አስፈላጊውን ዝግጅት ማድረግ ያስፈልጋል። (📖 7.5.5)" }
+
+- code: q-7.5.5-012
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.5-F12"
+  text: { am: "ጭስ መሰል ደመና እይታን ስለሚቀንስ ሲያጋጥም ተሽከርካሪውን አቁሞ መዘጋጀት ይገባል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። እይታ ሲቀንስ ተሽከርካሪውን አቁሞ አስፈላጊውን ዝግጅት ማድረግ አደጋን ይከላከላል። (📖 7.5.5)" }

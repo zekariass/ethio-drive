@@ -1,0 +1,284 @@
+# Questions whose primary book section is 9.4 (controlling accident-related behaviour, motorcycle).
+# Written in our own words against facts/9.4.md. Upserted by code.
+
+- code: q-9.4-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F01"
+  text: { am: "አንድ አሽከርካሪ ለአደጋ ከሚያጋልጡ ሁኔታዎችና ባህሪያት ጋር በተያያዘ ምን ማድረግ መቻል አለበት?" }
+  options:
+    - { text: { am: "ራሱን አስቀድሞ መጠበቅና መቆጣጠር" }, correct: true }
+    - { text: { am: "አደጋ ከደረሰ በኋላ ብቻ ማስተካከል" } }
+    - { text: { am: "ጉዳዩን ሙሉ በሙሉ ለትራፊክ ፖሊስ መተው" } }
+    - { text: { am: "በረጅም የማሽከርከር ልምዱ ላይ ብቻ መተማመን" } }
+  explanation: { am: "አሽከርካሪው ለአደጋ ከሚያጋልጡ ሁኔታዎችና ባህሪያት ራሱን አስቀድሞ መጠበቅና መቆጣጠር መቻል አለበት፤ አደጋ ከደረሰ በኋላ ማስተካከል ዘግይቷል። (📖 9.4)" }
+
+- code: q-9.4-002
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.4-F02"
+  text: { am: "ማሽከርከር እንደማንኛውም ሙያ መልካም ባህሪያት የሚዳብሩበትና አላስፈላጊ ባህሪያት የሚወገዱበት ሙያ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። እንደ ሌሎች ሙያዎች ሁሉ በማሽከርከርም መልካም ባህሪያት ይዳብራሉ፤ አላስፈላጊዎቹ ደግሞ ይወገዳሉ። (📖 9.4)" }
+
+- code: q-9.4-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F03"
+  text: { am: "ከሚከተሉት ውስጥ ከአደጋ ጋር ግንኙነት ካላቸው የአሽከርካሪ ባህሪያት አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ሞገደኝነት" }, correct: true }
+    - { text: { am: "ትዕግስተኝነት" } }
+    - { text: { am: "ጠንቃቃነት" } }
+    - { text: { am: "ኃላፊነት መሰማት" } }
+  explanation: { am: "ሞገደኝነት ከአደጋ ጋር ግንኙነት ካላቸው አላስፈላጊ ባህሪያት አንዱ ነው፤ የተቀሩት መልካም ባህሪያት ናቸው። (📖 9.4)" }
+
+- code: q-9.4-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F04"
+  text: { am: "ከአደጋ ጋር ግንኙነት ካላቸው ባህሪያት መካከል የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከመጠን ያለፈ ራስ ወዳድነት" }, correct: true }
+    - { text: { am: "ለሌሎች ደህንነት መጨነቅ" } }
+    - { text: { am: "ስሜትን መቆጣጠር መቻል" } }
+    - { text: { am: "በንቃት ማሽከርከር" } }
+  explanation: { am: "ከመጠን ያለፈ ራስ ወዳድነት የሌሎችን ደህንነት ስለሚያስረሳ ከአደጋ ጋር ግንኙነት ካላቸው ባህሪያት አንዱ ነው። (📖 9.4)" }
+
+- code: q-9.4-005
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F05 fact:9.4-F06"
+  text: { am: "ከሚከተሉት ጥንዶች ውስጥ ከአደጋ ጋር ግንኙነት ያላቸው ባህሪያት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ስሜታዊነትና አለመረጋጋት" }, correct: true }
+    - { text: { am: "ትዕግስተኝነትና የተረጋጋ ስሜት" } }
+    - { text: { am: "ንቃትና ቅልጥፍና" } }
+    - { text: { am: "ጥንቃቄና አስተዋይነት" } }
+  explanation: { am: "ስሜታዊነትና አለመረጋጋት አሽከርካሪውን ለአደጋ ከሚያጋልጡ ባህሪያት መካከል ይገኛሉ። (📖 9.4)" }
+
+- code: q-9.4-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F07"
+  text: { am: "አንድ ሞተረኛ ምንም አይሆንም እያለ የፍሬኑን ብልሽት ለሳምንታት ሳያሰራ ያሽከረክራል። ይህ ከአደጋ ጋር ግንኙነት ካላቸው ባህሪያት የትኛውን ያሳያል?" }
+  options:
+    - { text: { am: "ቸልተኝነትን" }, correct: true }
+    - { text: { am: "ሱሰኝነትን" } }
+    - { text: { am: "ትኩረት ለመሳብ መሞከርን" } }
+    - { text: { am: "ስሜታዊነትን" } }
+  explanation: { am: "የሚታወቅን ብልሽት ችላ ብሎ ማሽከርከር ቸልተኝነት ነው፤ ቸልተኝነት ከአደጋ ጋር ግንኙነት ካላቸው ባህሪያት አንዱ ነው። (📖 9.4)" }
+
+- code: q-9.4-007
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F08"
+  text: { am: "አንድ ሞተረኛ ጓደኞቹ እንዲያደንቁት የፊት ጎማውን አንስቶ በአንድ ጎማ ያሽከረክራል። ይህ የትኛውን አደገኛ ባህሪ ያሳያል?" }
+  options:
+    - { text: { am: "ትኩረት ለመሳብ መሞከርን" }, correct: true }
+    - { text: { am: "ሱሰኝነትን" } }
+    - { text: { am: "ለሌሎች ደህንነት መጨነቅን" } }
+    - { text: { am: "ጠንቃቃና ትዕግስተኛ መሆንን" } }
+  explanation: { am: "ሌሎች እንዲያደንቁት አደገኛ ትርዒት ማሳየት ትኩረት ለመሳብ መሞከር ነው፤ ይህም ከአደጋ ጋር ግንኙነት ካላቸው ባህሪያት አንዱ ነው። (📖 9.4)" }
+
+- code: q-9.4-008
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F09 fact:9.4-F10 fact:9.4-F07"
+  text: { am: "ከሚከተሉት ውስጥ ከአደጋ ጋር ግንኙነት ካላቸው ባህሪያት የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ትዕግስተኛ መሆን" }, correct: true }
+    - { text: { am: "ኃላፊነትን መዘንጋት" } }
+    - { text: { am: "ሱሰኝነት" } }
+    - { text: { am: "ቸልተኝነት" } }
+  explanation: { am: "ኃላፊነትን መዘንጋት፣ ሱሰኝነትና ቸልተኝነት ከአደጋ ጋር ግንኙነት ያላቸው ባህሪያት ናቸው፤ ትዕግስት ግን መልካም ባህሪ ነው። (📖 9.4)" }
+
+- code: q-9.4-009
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F11"
+  text: { am: "ከአደጋ ጋር ግንኙነት ያላቸውን አላስፈላጊ ባህሪያት የሚያሳዩ አሽከርካሪዎች ማንን ለአደጋ ያጋልጣሉ?" }
+  options:
+    - { text: { am: "ራሳቸውንም ሆነ ሌሎችን" }, correct: true }
+    - { text: { am: "ራሳቸውን ብቻ" } }
+    - { text: { am: "ሌሎችን ብቻ" } }
+    - { text: { am: "ተሳፋሪዎቻቸውን ብቻ" } }
+  explanation: { am: "እነዚህን ባህሪያት የሚያሳዩ አሽከርካሪዎች ራሳቸውንም ሆነ ሌሎችን ለአደጋ ያጋልጣሉ፤ ስለዚህ መልካም ልማዶችን መተግበር አለባቸው። (📖 9.4)" }
+
+- code: q-9.4-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F14"
+  text: { am: "የአልኮል መጠጥ በአሽከርካሪው አእምሮ ላይ ምን ተጽእኖ ያደርጋል?" }
+  options:
+    - { text: { am: "የአእምሮን መደበኛ ተግባርና የመወሰን ብቃትን ይቀንሳል" }, correct: true }
+    - { text: { am: "ንቃትን በመጨመር ውሳኔን የበለጠ ያፋጥናል" } }
+    - { text: { am: "በአእምሮ ተግባር ላይ ምንም ዓይነት ተጽእኖ አያደርግም" } }
+    - { text: { am: "የማተኮርና የማገናዘብ ችሎታን በከፍተኛ ደረጃ ያሻሽላል" } }
+  explanation: { am: "አልኮል የአእምሮን መደበኛ ተግባር ይቀንሳል፤ ውሳኔ የመስጠት ብቃትን፣ ስሜትንና ባህሪንም ይጎዳል። (📖 9.4)" }
+
+- code: q-9.4-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F15"
+  text: { am: "አልኮል የአሽከርካሪውን የትኞቹን ችሎታዎች ይቀንሳል?" }
+  options:
+    - { text: { am: "የማየት፣ የማተኮርና የመወሰን ችሎታን" }, correct: true }
+    - { text: { am: "የማሽተትና የመቅመስ ችሎታን ብቻ" } }
+    - { text: { am: "የእጅና የእግር ጡንቻዎችን ጥንካሬ ብቻ" } }
+    - { text: { am: "የረሀብና የጥማት ስሜትን ብቻ" } }
+  explanation: { am: "አልኮል የአሽከርካሪውን የማየት፣ የማተኮር፣ የማገናዘብና የመወሰን ችሎታ እንዲሁም ቅልጥፍናውን በመቀነስ ለትራፊክ አደጋ ምክንያት ይሆናል። (📖 9.4)" }
+
+- code: q-9.4-012
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F16"
+  text: { am: "ጠጥቶ ማሽከርከር ከትራፊክ አደጋ ምክንያቶች መካከል ምን ቦታ አለው?" }
+  options:
+    - { text: { am: "ከዋነኛ ምክንያቶች አንዱ ነው" }, correct: true }
+    - { text: { am: "አልፎ አልፎ ብቻ የሚታይ ጥቃቅን ምክንያት ነው" } }
+    - { text: { am: "ለመኪና እንጂ ለሞተር ሳይክል ምክንያት አይደለም" } }
+    - { text: { am: "ከአደጋ ጋር ምንም ግንኙነት የለውም" } }
+  explanation: { am: "ጠጥቶ ማሽከርከር ለትራፊክ አደጋ ከሚዳርጉ ዋነኛ ምክንያቶች አንዱ ነው፤ ስለዚህ አሽከርካሪዎች አልኮል ጠጥተው ማሽከርከር የለባቸውም። (📖 9.4)" }
+
+- code: q-9.4-013
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.4-F15 fact:9.4-F16"
+  text: { am: "አልኮል የጠጣ ሞተረኛ በዝግታ እስካሽከረከረ ድረስ ለአደጋ አይጋለጥም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አልኮል የማየት፣ የማተኮርና የመወሰን ችሎታን ስለሚቀንስ በዝግታም ቢሆን ጠጥቶ ማሽከርከር ለአደጋ ያጋልጣል። (📖 9.4)" }
+
+- code: q-9.4-014
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F17"
+  text: { am: "ሞተረኛ በተረበሸ ስሜት ውስጥ ሆኖ ማሽከርከር የሌለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "በሌሎች ላይ የሚደርሰውን አደጋ ለመቀነስ" }, correct: true }
+    - { text: { am: "ሞተር ሳይክሉ ቶሎ እንዳያረጅና እንዳይበላሽ" } }
+    - { text: { am: "ከኋላ የተቀመጠው ተሳፋሪው በረጅሙ ጉዞ እንዳይሰለች" } }
+    - { text: { am: "የጉዞ ሰዓቱ ሳያስፈልግ በጣም እንዳይረዝም" } }
+  explanation: { am: "በተረበሸ ስሜት ውስጥ ሆኖ ማሽከርከር ለአደጋ ያጋልጣል፤ ሞተረኛው በሌሎች ላይ የሚደርሰውን አደጋ ለመቀነስ እንደዚህ ባለ ስሜት ውስጥ ሆኖ ማሽከርከር የለበትም። (📖 9.4)" }
+
+- code: q-9.4-015
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F17 fact:9.4-F18"
+  text: { am: "አንድ ሞተረኛ ከሰው ጋር ተጣልቶ በጣም ተናዷል፤ ወዲያውኑ ለጉዞ ሊነሳ ነው። ከሚከተሉት የተሻለው ውሳኔ የትኛው ነው?" }
+  options:
+    - { text: { am: "ስሜቱ እስኪረጋጋ ድረስ ሳያሽከረክር መቆየት" }, correct: true }
+    - { text: { am: "ቁጣውን ለማብረድ ረጅም መንገድ በፍጥነት ማሽከርከር" } }
+    - { text: { am: "ተሳፋሪ ይዞ ስለ ጉዳዩ እያወራ መጓዝ" } }
+    - { text: { am: "የራስ ቆብና ጓንት ስላደረገ ሳይዘገይ መነሳት" } }
+  explanation: { am: "ተናዶ ወይም ተቆጥቶ ማሽከርከር ለአደጋ ያጋልጣል፤ ስለዚህ ስሜቱ እስኪረጋጋ ድረስ አለማሽከርከር ትክክለኛው ውሳኔ ነው። (📖 9.4)" }
+
+- code: q-9.4-016
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F18"
+  text: { am: "ከሚከተሉት ስሜቶች ውስጥ ሞተረኛውን ለአደጋ የሚያጋልጡት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ፍርሃትና ጭንቀት" }, correct: true }
+    - { text: { am: "መረጋጋትና ትዕግስት" } }
+    - { text: { am: "ንቃትና ትኩረት" } }
+    - { text: { am: "ጥንቃቄና አስተዋይነት" } }
+  explanation: { am: "ፈርቶ ወይም ተጨንቆ፣ ተናዶ ወይም ትዕግስት አጥቶ ማሽከርከር ለአደጋ ያጋልጣል። (📖 9.4)" }
+
+- code: q-9.4-017
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.4-F19"
+  text: { am: "አደንዛዥ እጽ የተጠቀመ አሽከርካሪ ማሽከርከር የሌለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "መደበኛውን የአስተሳሰብና የውሳኔ አሰጣጥ ሂደት ስለሚጎዳ" }, correct: true }
+    - { text: { am: "በሞተር ሳይክሉ ሞተር ላይ የቴክኒክ ብልሽት ስለሚያደርስ" } }
+    - { text: { am: "የመንጃ ፈቃዱ የሚያገለግልበትን ጊዜ ስለሚያሳጥር" } }
+    - { text: { am: "የሞተር ሳይክሉን የነዳጅ ፍጆታ ስለሚጨምር" } }
+  explanation: { am: "አደንዛዥ እጽ መደበኛውን የአስተሳሰብና የውሳኔ አሰጣጥ ሂደት በመጉዳት አሽከርካሪው መደበኛ የአነዳድ ባህሪ እንዳይከተል ያደርጋል። (📖 9.4)" }
+
+- code: q-9.4-018
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.4-F19"
+  text: { am: "አደንዛዥ እጽ ተጠቅሞ ማሽከርከር የሚፈቀደው ለአጭር ርቀት ጉዞ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ማንኛውም አሽከርካሪ አደንዛዥ እጽ ተጠቅሞ ማሽከርከር የለበትም፤ ለአጭር ርቀትም ቢሆን አይፈቀድም። (📖 9.4)" }

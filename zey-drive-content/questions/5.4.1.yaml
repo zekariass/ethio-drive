@@ -1,0 +1,98 @@
+# Questions whose primary book section is 5.4.1 (personal identification documents).
+# Written in our own words against facts/5.4.1.md. Upserted by code.
+
+- code: q-5.4.1-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.1-F01"
+  text: { am: "ከሚከተሉት ውስጥ የአሽከርካሪው የግል መገለጫ ማስረጃ የሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "መንጃ ፈቃድ" }, correct: true }
+    - { text: { am: "የጭነት ዓይነት መግለጫ" } }
+    - { text: { am: "ለጭነቱ የተሰጠ የይለፍ ፈቃድ" } }
+    - { text: { am: "የስራ ሁኔታ መግለጫ" } }
+  explanation: { am: "የግል መገለጫ ማስረጃዎች የአሽከርካሪውን የግል ሁኔታ የሚገልጹ እንደ ፓስፖርት፣ መንጃ ፈቃድና መታወቂያ ካርድ ያሉ ሰነዶች ናቸው። ሌሎቹ ስለ ጭነቱና ስለ ስራው የሚገልጹ ሰነዶች ናቸው። (📖 5.4.1)" }
+
+- code: q-5.4.1-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.1-F01"
+  text: { am: "ከሚከተሉት ውስጥ የግል መገለጫ ማስረጃ ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የኢንሹራንስ ምስክር ወረቀት" }, correct: true }
+    - { text: { am: "የጉዞ ፓስፖርት" } }
+    - { text: { am: "የአሽከርካሪው መንጃ ፈቃድ" } }
+    - { text: { am: "የነዋሪነት መታወቂያ ካርድ" } }
+  explanation: { am: "ፓስፖርት፣ መንጃ ፈቃድና መታወቂያ ካርድ የአሽከርካሪውን የግል ሁኔታ የሚገልጹ ናቸው፤ የኢንሹራንስ ምስክር ወረቀት ግን ከስራ ጋር ግንኙነት ካላቸው ሰነዶች ይመደባል። (📖 5.4.1)" }
+
+- code: q-5.4.1-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.1-F02"
+  text: { am: "የግል መገለጫ ማስረጃዎች ስለ አሽከርካሪው ምን ያሳያሉ?" }
+  options:
+    - { text: { am: "የማሽከርከር ፈቃዱንና ህጋዊ ማንነቱን" }, correct: true }
+    - { text: { am: "የተጫነው ጭነት ዓይነትና ህጋዊ መሆኑን" } }
+    - { text: { am: "የሚሰራበትን ድርጅት የስራ መመሪያዎች" } }
+    - { text: { am: "የጉዞውን ርቀትና መድረሻ" } }
+  explanation: { am: "የግል መገለጫ ሰነዶች አሽከርካሪው የማሽከርከር ፈቃድ እንዳለውና ህጋዊ ማንነቱን ያሳያሉ፤ የጭነቱን ህጋዊነት የሚያሳዩት ከስራ ጋር የተያያዙ ሰነዶች ናቸው። (📖 5.4.1)" }
+
+- code: q-5.4.1-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.1-F03"
+  text: { am: "የትራፊክ ፖሊስ በመንገድ ላይ አንድ አሽከርካሪን አስቁሞ ማንነቱንና የማሽከርከር ፈቃዱን ቢጠይቅ፣ አሽከርካሪው በቂ ምላሽ እንዲሰጥ የሚረዳው የቱ ነው?" }
+  options:
+    - { text: { am: "የግል መገለጫ ማስረጃዎቹን ይዞ መጓዙ" }, correct: true }
+    - { text: { am: "የጉዞ ሪፖርት ቅጹን ከጉዞው በፊት አስቀድሞ መሙላቱ" } }
+    - { text: { am: "የመስመሩን የመንገድ ካርታ ይዞ መጓዙ" } }
+    - { text: { am: "የነዳጅ ማደያዎችን ስልክ መያዙ" } }
+  explanation: { am: "ፓስፖርት፣ መንጃ ፈቃድና መታወቂያን ሙሉ በሙሉ ይዞ መጓዝ የትራፊክ ፖሊስ ወይም ሌሎች የሚመለከታቸው አካላት ሲጠይቁ በቂ ምላሽ ለመስጠት ይረዳል። (📖 5.4.1)" }
+
+- code: q-5.4.1-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.1-F05"
+  text: { am: "አሽከርካሪው የግል መገለጫ ማስረጃዎቹን ይዞ መጓዙ አደጋ ቢያጋጥም ምን ይረዳል?" }
+  options:
+    - { text: { am: "የአሽከርካሪውን ማንነት ለመለየት" }, correct: true }
+    - { text: { am: "የአደጋውን ካሳ መጠን ለመወሰን" } }
+    - { text: { am: "የተሽከርካሪውን ጉዳት ለመጠገን" } }
+    - { text: { am: "አደጋው የደረሰበትን ምክንያት ለማወቅ" } }
+  explanation: { am: "አደጋ ሲያጋጥም አሽከርካሪው የያዛቸው የግል ማስረጃዎች ማንነቱን ለመለየት ያገለግላሉ። (📖 5.4.1)" }
+
+- code: q-5.4.1-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.1-F03 fact:5.4.1-F04 fact:5.4.1-F05"
+  text: { am: "የግል መገለጫ ማስረጃዎችን ሙሉ በሙሉ ይዞ መጓዝ ከሚሰጣቸው ጥቅሞች መካከል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ጭነቱ ፍተሻ እንደማያስፈልገው ለማሳየት" }, correct: true }
+    - { text: { am: "ህጋዊ ሰው መሆንን ለማሳየት" } }
+    - { text: { am: "ፖሊስ ሲጠይቅ በቂ ምላሽ ለመስጠት" } }
+    - { text: { am: "አደጋ ቢያጋጥም የአሽከርካሪውን ማንነት ለመለየት" } }
+  explanation: { am: "የግል ማስረጃዎች ህጋዊ ሰው መሆንን ለማሳየት፣ ሲጠየቁ በቂ ምላሽ ለመስጠትና በአደጋ ጊዜ ማንነትን ለመለየት ይረዳሉ። ጭነቱ ፍተሻ እንደማያስፈልገው የሚያሳየው ከስራ ጋር የተያያዘ ደብዳቤ ነው። (📖 5.4.1)" }

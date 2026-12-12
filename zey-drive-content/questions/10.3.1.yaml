@@ -1,0 +1,284 @@
+# Questions whose primary book section is 10.3.1 (driving uphill and downhill).
+# Written in our own words against facts/10.3.1.md. Upserted by code.
+
+- code: q-10.3.1-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F01"
+  text: { am: "በዳገትና በቁልቁለት መንገድ ላይ በተለይ ለአደጋ የመጋለጥ እድላቸው ከፍተኛ የሆነው የትኞቹ ተሽከርካሪዎች ናቸው?" }
+  options:
+    - { text: { am: "ከባድ ተሽከርካሪዎች" }, correct: true }
+    - { text: { am: "አነስተኛ አውቶሞቢሎች" } }
+    - { text: { am: "ባለሁለት እግር ብስክሌቶች" } }
+    - { text: { am: "ጭነት የሌላቸው ቀላል መኪኖች" } }
+  explanation: { am: "በዳገትና በቁልቁለት መንገድ ላይ በተለይ ከባድ ተሽከርካሪዎች በቀላሉ ለአደጋ ስለሚጋለጡ በቂ ጥንቃቄ ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-002
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.1-F01"
+  text: { am: "በዳገትና በቁልቁለት መንገድ ላይ ከባድ ተሽከርካሪዎች ለአደጋ የመጋለጥ እድላቸው ዝቅተኛ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በዳገትና በቁልቁለት ላይ በተለይ ከባድ ተሽከርካሪዎች ለአደጋ የመጋለጥ እድላቸው ከፍተኛ ነው። (📖 10.3.1)" }
+
+- code: q-10.3.1-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F03"
+  text: { am: "ዳገት ሲወጡ ምን ዓይነት ማርሽ መጠቀም ያስፈልጋል?" }
+  options:
+    - { text: { am: "ለዳገቱ መጠንና ለተሽከርካሪው ጉልበት የሚመጥን ማርሽ" }, correct: true }
+    - { text: { am: "ዳገቱ ምንም ያህል ቢሆን ሁልጊዜ ከፍተኛውን 5ኛ ማርሽ" } }
+    - { text: { am: "ነጻ (ዜሮ) ማርሽ አድርጎ በነዳጅ ኃይል ብቻ" } }
+    - { text: { am: "ከፊት ያለው ተሽከርካሪ የሚጠቀመውን ተመሳሳይ ማርሽ ሁልጊዜ" } }
+  explanation: { am: "ዳገት ሲወጡ ለዳገቱ መጠንና ለተሽከርካሪው ጉልበት የሚመጥን ማርሽ መጠቀም ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F04"
+  text: { am: "ዳገት ሲወጡ ነዳጅ እንዴት መሰጠት አለበት?" }
+  options:
+    - { text: { am: "በተገቢውና በተመጣጠነ መንገድ" }, correct: true }
+    - { text: { am: "እስከ መጨረሻው ረግጦ በከፍተኛ መጠን" } }
+    - { text: { am: "ጨርሶ ሳይሰጡ በማርሽ ብቻ" } }
+    - { text: { am: "እያቋረጡ በድንገት በመስጠት" } }
+  explanation: { am: "ዳገት ሲወጡ ነዳጅ በተገቢውና በተመጣጠነ መንገድ መሰጠት አለበት። (📖 10.3.1)" }
+
+- code: q-10.3.1-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F06"
+  text: { am: "ዳገት ላይ ተሽከርካሪው ወደ ኋላ መሄድ ቢጀምር አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሞተሩን ሳያጠፋ ተሽከርካሪውን ሙሉ በሙሉ አቁሞ በታኮ ማገድ" }, correct: true }
+    - { text: { am: "ሞተሩን አጥፍቶ ተሽከርካሪው በራሱ ጊዜ እንዲቆም መተው" } }
+    - { text: { am: "ማርሹን ነጻ አድርጎ ወደ ኋላ እንዲሄድ መፍቀድ" } }
+    - { text: { am: "ፍሪሲዮኑን ለቆ ነዳጅ በከፍተኛ ሁኔታ ሰጥቶ ወደፊት መግፋት" } }
+  explanation: { am: "ተሽከርካሪው ወደ ኋላ መሄድ ከጀመረ ሞተሩን ሳያጠፉ ሙሉ በሙሉ ማቆምና በታኮ ማገድ ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-006
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.1-F06"
+  text: { am: "ዳገት ላይ ተሽከርካሪው ወደ ኋላ መሄድ ከጀመረ በመጀመሪያ ሞተሩን ማጥፋት ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሞተሩን ሳያጠፉ ተሽከርካሪውን ሙሉ በሙሉ አቁሞ በታኮ ማገድ ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F07"
+  text: { am: "ዳገት ላይ ከቆመበት ለመነሳት ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ከባድ ማርሽ አስገብቶ ሚዛን (ባላንስ) በመስራት መነሳት" }, correct: true }
+    - { text: { am: "ማርሹን ነጻ አድርጎ ፍሬኑን በአንድ ጊዜ በመልቀቅ መነሳት" } }
+    - { text: { am: "የኋላ ማርሽ አስገብቶ በፍጥነት መነሳት" } }
+    - { text: { am: "ሞተሩን አጥፍቶ ተሽከርካሪው በራሱ ክብደት እንዲንቀሳቀስ መተው" } }
+  explanation: { am: "ዳገት ላይ ከባድ ማርሽ አስገብቶ ሚዛን (ባላንስ) በመስራት መነሳት ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F08"
+  text: { am: "ቁልቁለት ከመጀመሩ በፊት አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ፍጥነቱን ቀንሶ ከባድ ማርሽ ማስገባት" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ ማርሹን ነጻ ማድረግ" } }
+    - { text: { am: "ሞተሩን አጥፍቶ በፍሬን ብቻ መውረድ" } }
+    - { text: { am: "ፍሪሲዮኑን ረግጦ ይዞ መውረድ" } }
+  explanation: { am: "ቁልቁለቱ ከመጀመሩ በፊት የተሽከርካሪውን ፍጥነት ቀንሶ ከባድ ማርሽ ማስገባት ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F09"
+  text: { am: "ቁልቁለት እየወረደ ያለ አሽከርካሪ ዳገት እየወጣ ካለ ተሽከርካሪ ጋር ሲገናኝ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ዳገት ለሚወጣው ተሽከርካሪ ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ቁልቁለት ስለሚወርድ ቅድሚያውን መውሰድ" } }
+    - { text: { am: "ጥሩንባ አሰምቶ ዳገት የሚወጣው እንዲቆም ማድረግ" } }
+    - { text: { am: "ዳገት የሚወጣው ወደ ኋላ እንዲመለስ ምልክት መስጠት" } }
+  explanation: { am: "ቁልቁለት የሚወርድ አሽከርካሪ ዳገት ለሚወጣ ተሽከርካሪ ቅድሚያ መስጠት አለበት። (📖 10.3.1)" }
+
+- code: q-10.3.1-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F10"
+  text: { am: "ቁልቁለት ሲወርዱ ስለ መንገዱ በሚገባ ማጤንና መረዳት ያለባቸው ምንን ነው?" }
+  options:
+    - { text: { am: "የመንገዱን ስፋትና ባህሪ" }, correct: true }
+    - { text: { am: "መንገዱ የተሰራበትን ዓመት" } }
+    - { text: { am: "በመንገዱ ዳር ያሉትን ከተሞች ስም" } }
+    - { text: { am: "መንገዱን የሰራውን ድርጅት" } }
+  explanation: { am: "ቁልቁለት ሲወርዱ የመንገዱን ስፋትና ባህሪ በሚገባ ማጤንና መረዳት ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F11"
+  text: { am: "ቁልቁለት ላይ ሲያሽከረክሩ እግርን በተመለከተ የሚመከረው የትኛው ነው?" }
+  options:
+    - { text: { am: "እግርን ከፍሪሲዮን ሙሉ በሙሉ ማንሳት" }, correct: true }
+    - { text: { am: "እግርን በፍሪሲዮን ላይ አሳርፎ መሄድ" } }
+    - { text: { am: "ፍሪሲዮንን ግማሽ ረግጦ መያዝ" } }
+    - { text: { am: "ፍሪሲዮንን ሙሉ በሙሉ ረግጦ መውረድ" } }
+  explanation: { am: "ጉዞውን ፍሪሲዮንን ለቆ ከጀመሩ በኋላ ቁልቁለቱ ላይ እግርን ከፍሪሲዮን ሙሉ በሙሉ ማንሳት ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F12"
+  text: { am: "ቁልቁለት ሲወርዱ ነዳጅ የሚሰጠው በምን ያህል መጠን ነው?" }
+  options:
+    - { text: { am: "ቁልቁለቱን ለመቆጣጠር በሚያስችል መጠን" }, correct: true }
+    - { text: { am: "ፍጥነት እንዲጨምር በከፍተኛ መጠን" } }
+    - { text: { am: "ዳገት ሲወጡ እንደሚሰጡት እኩል መጠን" } }
+    - { text: { am: "ሞተሩ በደንብ እስኪሞቅ ድረስ በብዛት" } }
+  explanation: { am: "ቁልቁለት ላይ ነዳጅ የሚሰጠው ቁልቁለቱን ለመቆጣጠር በሚያስችል መጠን ነው። (📖 10.3.1)" }
+
+- code: q-10.3.1-013
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F14"
+  text: { am: "ቁልቁለት ላይ ጊዜንና ፍጥነትን አገናዝቦ በተገቢው መጠቀም ያለባቸው የትኞቹን ነው?" }
+  options:
+    - { text: { am: "ፍሬንንና ሞተሩን" }, correct: true }
+    - { text: { am: "ጥሩንባንና መብራትን" } }
+    - { text: { am: "ፍሬቻንና ስፖኪዮን" } }
+    - { text: { am: "ፍሪሲዮንንና ነጻ ማርሽን" } }
+  explanation: { am: "ቁልቁለት ላይ ጊዜንና ፍጥነትን አገናዝቦ ፍሬንንና ሞተሩን በተገቢው መጠቀም ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-014
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F16"
+  text: { am: "ቁልቁለት ላይ መሪው እንዴት መያዝ አለበት?" }
+  options:
+    - { text: { am: "ሁልጊዜ በሁለት እጅ" }, correct: true }
+    - { text: { am: "በአንድ እጅ፣ ሌላውን በማርሽ ማንሻው ላይ አድርጎ" } }
+    - { text: { am: "መንገዱ ቀጥ ሲሆን በአንድ እጅ" } }
+    - { text: { am: "ከውስጥ በኩል በአንድ እጅ" } }
+  explanation: { am: "ቁልቁለት ላይ መሪውን ሁልጊዜ በሁለት እጅ መያዝ ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-015
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.1-F16"
+  text: { am: "ቁልቁለቱ ቀጥ ያለ ከሆነ መሪውን በአንድ እጅ መያዝ ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቁልቁለት ላይ መሪው ሁልጊዜ በሁለት እጅ መያዝ አለበት። (📖 10.3.1)" }
+
+- code: q-10.3.1-016
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F17"
+  text: { am: "ቁልቁለት ሲወርዱ በስፖኪዮ በሚገባ መከታተል ያለባቸው የትኞቹን ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን አካልና ጭነት፣ ትራፊኩንና መንገዱን" }, correct: true }
+    - { text: { am: "የሞተሩን ሙቀትና በታንከሩ ያለውን የነዳጅ መጠን ብቻ" } }
+    - { text: { am: "ከፊት ለፊት የሚመጡ ተሽከርካሪዎችን የፊት መብራት ብቻ" } }
+    - { text: { am: "በተሽከርካሪው ውስጥ ያሉ ተሳፋሪዎችን ብቻ" } }
+  explanation: { am: "ቁልቁለት ላይ የተሽከርካሪውን አካልና ጭነት፣ የትራፊኩን እንቅስቃሴና መንገዱን በስፖኪዮ በሚገባ መከታተል ያስፈልጋል። (📖 10.3.1)" }
+
+- code: q-10.3.1-017
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F18"
+  text: { am: "ቁልቁለቱ እጅግ አስቸጋሪ ሲሆንና የተሽከርካሪው የቴክኒክ ሁኔታ አስተማማኝ ካልሆነ ምን ማድረግ ይገባል?" }
+  options:
+    - { text: { am: "አለማሽከርከር" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነት ቶሎ ማለፍ" } }
+    - { text: { am: "ማርሹን ነጻ አድርጎ መውረድ" } }
+    - { text: { am: "ሞተሩን አጥፍቶ በፍሬን ብቻ መውረድ" } }
+  explanation: { am: "ቁልቁለቱ እጅግ አስቸጋሪ ከሆነና የተሽከርካሪው የቴክኒክ ሁኔታ አስተማማኝ ካልሆነ ማሽከርከር አይገባም። (📖 10.3.1)" }
+
+- code: q-10.3.1-018
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.1-F08 fact:10.3.1-F11 fact:10.3.1-F16"
+  text: { am: "አንድ የጭነት ተሽከርካሪ አሽከርካሪ ረጅም ቁልቁለት ሊወርድ ነው። ከሚከተሉት ውስጥ ትክክለኛው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ቀድሞ ፍጥነት ቀንሶ ከባድ ማርሽ ማስገባትና መሪውን በሁለት እጅ መያዝ" }, correct: true }
+    - { text: { am: "ቁልቁለቱ ላይ ፍሪሲዮኑን ረግጦ ይዞ ፍጥነቱን በእግር ፍሬን ብቻ መቆጣጠር" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ቁልቁለቱን በአጭር ጊዜ ውስጥ መጨረስ" } }
+    - { text: { am: "ማርሹን ነጻ አድርጎ መሪውን በአንድ እጅ ይዞ መውረድ" } }
+  explanation: { am: "ቁልቁለቱ ከመጀመሩ በፊት ፍጥነትን ቀንሶ ከባድ ማርሽ ማስገባት፣ ቁልቁለቱ ላይ እግርን ከፍሪሲዮን ማንሳትና መሪውን በሁለት እጅ መያዝ ያስፈልጋል። (📖 10.3.1)" }

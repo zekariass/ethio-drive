@@ -1,0 +1,34 @@
+# Questions whose primary book section is 4.1 (workplace safety).
+# Written in our own words against facts/4.1.md. Upserted by code.
+
+- code: q-4.1-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1-F01"
+  text: { am: "የስራ ላይ ደህንነት ማለት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ከስራውና ከተሽከርካሪው ጋር የተያያዘ አደጋን ቀድሞ ተረድቶ መጠንቀቅ" }, correct: true }
+    - { text: { am: "አደጋ ከደረሰ በኋላ ብቻ የተጎዱትን በፍጥነት ወደ ህክምና ተቋም ማድረስ" } }
+    - { text: { am: "የተሽከርካሪውን ጥገናና ፍተሻ ሙሉ በሙሉ ለሌሎች ባለሙያዎች መተው" } }
+    - { text: { am: "ጉዞውን በተቻለ ፍጥነት አጠናቆ ስለ ጉዞው ለአሰሪው ሪፖርት ማድረግ" } }
+  explanation: { am: "የስራ ላይ ደህንነት አሽከርካሪው ከማሽከርከር ስራውና ከተሽከርካሪው ሁኔታ ጋር የተያያዙ ተግባራት ሊያስከትሉ የሚችሉትን አደጋ ቀድሞ ተረድቶ የሚጠነቀቅበት አሰራር ነው። (📖 4.1)" }
+
+- code: q-4.1-002
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1-F01"
+  text: { am: "አንድ አሽከርካሪ ጉዞ ከመጀመሩ በፊት ስራውና የተሽከርካሪው ሁኔታ ሊያስከትሉ የሚችሉትን አደጋ አስቀድሞ ተረድቶ ጥንቃቄ ቢያደርግ ይህ አሰራር ምን ይባላል?" }
+  options:
+    - { text: { am: "የስራ ላይ ደህንነት" }, correct: true }
+    - { text: { am: "የአደጋ ግምገማ" } }
+    - { text: { am: "ቁስለኛን ማጓጓዝ" } }
+    - { text: { am: "የጉዞ ሰሌዳ ግምገማ" } }
+  explanation: { am: "የስራ ላይ ደህንነት አደጋ ከመድረሱ በፊት ሊፈጠር የሚችለውን አደጋ ተረድቶ መጠንቀቅ ነው፤ የአደጋ ግምገማ ግን አደጋ ከደረሰ በኋላ የሚደረግ ነው። (📖 4.1)" }

@@ -1,0 +1,302 @@
+# Questions whose primary book section is 9.2.6 (letting others overtake and overtaking, motorcycle).
+# Written in our own words against facts/9.2.6.md. Upserted by code.
+
+- code: q-9.2.6-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F02"
+  text: { am: "ሞተረኛ ሌላ ተሽከርካሪን ለማስቀደም ሲዘጋጅ በኋላ መመልከቻ መስታወት (ስፖኪዮ) ምን መመልከት አለበት?" }
+  options:
+    - { text: { am: "ምልክት የሰጠውንና በፍጥነት የሚመጣውን ተሽከርካሪ" }, correct: true }
+    - { text: { am: "ከፊት ለፊት በተቃራኒ አቅጣጫ የሚመጣውን ተሽከርካሪ" } }
+    - { text: { am: "የራሱን የራስ ቆብ አቀማመጥና የፊቱን ሁኔታ" } }
+    - { text: { am: "በመንገዱ ዳር ቆመው ያሉትን ተሽከርካሪዎች" } }
+  explanation: { am: "ማስቀደም የሚጀምረው ለማለፍ ምልክት የሰጠውንና በፍጥነት እየመጣ ያለውን ተሽከርካሪ በኋላ መመልከቻ መስታወት በማየት ነው። (📖 9.2.6)" }
+
+- code: q-9.2.6-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F03"
+  text: { am: "ሞተረኛ ከኋላው ያለው ተሽከርካሪ እንዲያልፈው ፈቃደኛ መሆኑን እንዴት ያሳያል?" }
+  options:
+    - { text: { am: "የእጅ ምልክት በማሳየት" }, correct: true }
+    - { text: { am: "ፍጥነቱን በመጨመር" } }
+    - { text: { am: "ወደ መንገዱ መሀል በመጠጋት" } }
+    - { text: { am: "የግንባር መብራቱን በማጥፋት" } }
+  explanation: { am: "ሞተረኛው ተሽከርካሪው እንዲያልፍ ፈቃደኛ መሆኑን በእጅ ምልክት ያሳውቃል። (📖 9.2.6)" }
+
+- code: q-9.2.6-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F04"
+  text: { am: "ሌላ ተሽከርካሪን የሚያስቀድም ሞተረኛ ሌሎች ተሽከርካሪዎች አለመኖራቸውን እንዴት ያረጋግጣል?" }
+  options:
+    - { text: { am: "በቀኝ ጎን ስፖኪዮ ወይም አንገቱን አዙሮ በማየት" }, correct: true }
+    - { text: { am: "ጡሩንባ ደጋግሞ አሰምቶ የሌሎችን መልስ በማዳመጥ" } }
+    - { text: { am: "ከኋላው የተቀመጠውን ሰው ጠይቆ በማረጋገጥ" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ወደ ፊት ብቻ በማየት" } }
+  explanation: { am: "የሚያስቀድም ሞተረኛ በቀኝ ጎን መመልከቻ ስፖኪዮ ወይም አንገቱን አዙሮ በማየት ሌሎች ተሽከርካሪዎች አለመኖራቸውን ያረጋግጣል። (📖 9.2.6)" }
+
+- code: q-9.2.6-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F05"
+  text: { am: "ሞተረኛ ሌላ ተሽከርካሪ እንዲያልፈው ከፈቀደ በኋላ እስከ መቼ ፍጥነቱን ቀንሶ መቆየት አለበት?" }
+  options:
+    - { text: { am: "የቀደመው ተሽከርካሪ ትክክለኛውን ረድፍ እስኪይዝ ድረስ" }, correct: true }
+    - { text: { am: "የቀደመው ተሽከርካሪ ከእይታው እስኪሰወር ድረስ" } }
+    - { text: { am: "የቀደመው ተሽከርካሪ ጡሩንባ እስኪያሰማ ድረስ" } }
+    - { text: { am: "ቀጣዩ መስቀለኛ መንገድ ላይ እስኪደርስ ድረስ" } }
+  explanation: { am: "የሚያስቀድም ሞተረኛ የቀደመው ተሽከርካሪ ትክክለኛውን ረድፍ እስኪይዝ ድረስ ፍጥነቱን ይቀንሳል፤ ይህም ቀዳሚው በሰላም ወደ ረድፉ እንዲመለስ ቦታ ይሰጣል። (📖 9.2.6)" }
+
+- code: q-9.2.6-005
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F06"
+  text: { am: "ሞተረኛ ከፊት ለፊት ከሚመጣ ተሽከርካሪ ጋር ሲተላለፍ እንዴት ማሽከርከር አለበት?" }
+  options:
+    - { text: { am: "ወደ መንገዱ የቀኝ ጠርዝ ተጠግቶ በግራ በኩል በቂ ቦታ በመተው" }, correct: true }
+    - { text: { am: "ወደ መንገዱ የግራ ጠርዝ ተጠግቶ በቀኝ በኩል በቂ ቦታ በመተው" } }
+    - { text: { am: "ወደ መንገዱ መሀል መስመር ተጠግቶ ፍጥነቱን በመጨመር" } }
+    - { text: { am: "የሚመጣው ተሽከርካሪ ቦታ እስኪለቅ በረድፉ መሀል በመቆም" } }
+  explanation: { am: "ከፊት ለፊት ከሚመጣ ተሽከርካሪ ጋር ለመተላለፍ ሞተረኛው ወደ መንገዱ የቀኝ ጠርዝ ተጠግቶ በግራ በኩል በቂ የማለፊያ ቦታ ይተዋል። (📖 9.2.6)" }
+
+- code: q-9.2.6-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F07"
+  text: { am: "ጠባብ መንገድ ላይ የሚጓዝ ሞተረኛ ከኋላው የሚመጣ ተሽከርካሪ ማለፍ እንደሚፈልግ አውቋል፤ ነገር ግን በቂና አመቺ የማለፊያ ቦታ የለም። ሞተረኛው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ፍጥነቱን መቀነስ፤ ካስፈለገም ቆም ብሎ ማሳለፍ" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ ከኋላው ካለው ተሽከርካሪ መራቅ" } }
+    - { text: { am: "ወደ መንገዱ መሀል ወጥቶ ተሽከርካሪው እንዳያልፍ መከልከል" } }
+    - { text: { am: "ጡሩንባ እያሰማ በዚያው ፍጥነት ረድፉን ይዞ መቀጠል" } }
+  explanation: { am: "በቂና አመቺ የማለፊያ ቦታ ከሌለ ሞተረኛው እንደ አስፈላጊነቱ ፍጥነቱን ይቀንሳል፤ ካስፈለገም ቆም ብሎ ያሳልፋል። (📖 9.2.6)" }
+
+- code: q-9.2.6-007
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F06 fact:9.2.6-F07"
+  text: { am: "ጠባብ መንገድ ላይ የሚጓዝ ሞተረኛ ከፊት ለፊት የሚመጣ ሰፊ የጭነት መኪና አጋጠመው፤ የቀኝ ጠርዙን ቢጠጋም ለመተላለፍ የሚበቃ ቦታ የለም። ሞተረኛው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ፍጥነቱን ቀንሶ፣ ካስፈለገም ቆሞ ማሳለፍ" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ ቦታው ሳይጠብ ቶሎ ማለፍ" } }
+    - { text: { am: "ወደ መሀል ወጥቶ መኪናው እንዲቆም ማስገደድ" } }
+    - { text: { am: "ጡሩንባ እያሰማ በዚያው ፍጥነት መቀጠል" } }
+  explanation: { am: "ለመተላለፍ ሞተረኛው የቀኝ ጠርዙን ይጠጋል፤ በቂና አመቺ ቦታ ከሌለ ግን ፍጥነቱን ቀንሶ፣ ካስፈለገም ቆሞ ያሳልፋል። (📖 9.2.6)" }
+
+- code: q-9.2.6-008
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F09"
+  text: { am: "ባለሁለት አቅጣጫና ጠባብ በሆነ መንገድ ላይ ለመቅደም ያሰበ ሞተረኛ የማንን ፍጥነት ማገናዘብና መገመት አለበት?" }
+  options:
+    - { text: { am: "ከፊት በተቃራኒ አቅጣጫ የሚመጣውን ተሽከርካሪ" }, correct: true }
+    - { text: { am: "በመንገዱ ዳር በእግር የሚጓዙ እግረኞችን" } }
+    - { text: { am: "በሌላ መንገድ ላይ የሚጓዙ ተሽከርካሪዎችን" } }
+    - { text: { am: "ከሩቅ በሜዳ ላይ የሚታዩ እንስሳትን" } }
+  explanation: { am: "በጠባብ ባለሁለት አቅጣጫ መንገድ ላይ መቅደም ከመጀመሩ በፊት ሞተረኛው በተቃራኒ አቅጣጫ የሚመጣውን ተሽከርካሪ ፍጥነት ማገናዘብና መገመት አለበት። (📖 9.2.6)" }
+
+- code: q-9.2.6-009
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F10"
+  text: { am: "ለመቅደም የተዘጋጀ ሞተረኛ ከኋላውና ከጎኑ ተሽከርካሪ አለመኖሩን እንዴት ያረጋግጣል?" }
+  options:
+    - { text: { am: "በግራና በመሀል ስፖኪዮ እንዲሁም ጭንቅላቱን በማዞር" }, correct: true }
+    - { text: { am: "በቀኝ ጎን ስፖኪዮ ብቻ በመመልከት" } }
+    - { text: { am: "ጡሩንባ በማሰማትና የሌሎችን መልስ በማዳመጥ" } }
+    - { text: { am: "ከፊት ያለውን አሽከርካሪ በእጅ ምልክት በመጠየቅ" } }
+  explanation: { am: "ለመቅደም ሲዘጋጅ ሞተረኛው በግራና በመሀል ስፖኪዮ ተመልክቶ ጭንቅላቱንም አዙሮ ከኋላና ከጎን ተሽከርካሪ አለመኖሩን ያረጋግጣል። (📖 9.2.6)" }
+
+- code: q-9.2.6-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F11"
+  text: { am: "ለመቅደም ያሰበ ሞተረኛ ከያዘው ረድፍ በጥቂቱ ወደ ግራ ወጣ የሚለው ምን ለማረጋገጥ ነው?" }
+  options:
+    - { text: { am: "ከፊት የሚመጣ ተሽከርካሪም ለመቅደም እየሞከረ አለመሆኑን" }, correct: true }
+    - { text: { am: "የሞተር ሳይክሉ የፊትና የኋላ ፍሬን በትክክል እየሰራ መሆኑን" } }
+    - { text: { am: "ከኋላው የሚመጣው ተሽከርካሪ ፍጥነቱን በበቂ ሁኔታ መቀነሱን" } }
+    - { text: { am: "የመንገዱ ቀኝ ጠርዝ ለድንገተኛ ማቆም አመቺ መሆኑን" } }
+  explanation: { am: "በጥቂቱ ወደ ግራ ወጣ ማለት ወደ ፊት ያለውን መንገድ ለማየት ያስችላል፤ ከፊት የሚመጣ ተሽከርካሪም በተራው ሌላውን ለመቅደም እየሞከረ አለመሆኑ ይረጋገጣል። (📖 9.2.6)" }
+
+- code: q-9.2.6-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F12 fact:9.2.6-F21"
+  text: { am: "ለመቅደም የሚዘጋጅ ሞተረኛ የእጅ ምልክቱን መቼ ማሳየት አለበት?" }
+  options:
+    - { text: { am: "በቂ ጊዜና ርቀት ቀድሞ" }, correct: true }
+    - { text: { am: "ከፊት ካለው ተሽከርካሪ ጎን ሲደርስ" } }
+    - { text: { am: "ቀድሞ ወደ ረድፉ ከተመለሰ በኋላ" } }
+    - { text: { am: "ከፊት ያለው ተሽከርካሪ ሲቆም ብቻ" } }
+  explanation: { am: "ምልክቱ ሌሎች ዓላማውን አውቀው እንዲዘጋጁ ስለሆነ በቂ ጊዜና ርቀት ቀድሞ መሰጠት አለበት። (📖 9.2.6)" }
+
+- code: q-9.2.6-012
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F13"
+  text: { am: "ለመቅደም የሚዘጋጅ ሞተረኛ በጡሩንባ የማስጠንቀቂያ ምልክት የሚሰጠው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ከፊት ያለው ድንገት አቅጣጫ ቀይሮ አደጋ እንዳያደርስ" }, correct: true }
+    - { text: { am: "ከፊት ለፊት የሚመጣው ተሽከርካሪ ቆሞ እንዲጠብቀው ለማድረግ" } }
+    - { text: { am: "ከኋላው ያለው ተሽከርካሪ ፍጥነቱን እንዲጨምር ለማሳወቅ" } }
+    - { text: { am: "በመንገዱ ዳር የቆሙ እግረኞች መንገዱን ቶሎ እንዲያቋርጡ" } }
+  explanation: { am: "የጡሩንባ ማስጠንቀቂያ ከፊት ያለው አሽከርካሪ እየተቀደመ መሆኑን አውቆ በድንገት አቅጣጫ እንዳይቀይር ያደርጋል። (📖 9.2.6)" }
+
+- code: q-9.2.6-013
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F14"
+  text: { am: "ባለሁለት አቅጣጫ መንገድ ላይ ለመቅደም ከመወሰኑ በፊት ሞተረኛው መንገዱ በምን አይነት መስመር የተከፈለ መሆኑን ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "በተቆራረጠ መስመር" }, correct: true }
+    - { text: { am: "ባልተቆራረጠ ተከታታይ መስመር" } }
+    - { text: { am: "በድርብ ተከታታይ መስመር" } }
+    - { text: { am: "በቢጫ ተከታታይ መስመር" } }
+  explanation: { am: "መቅደም የሚቻለው ባለሁለት አቅጣጫው መንገድ በተቆራረጠ መስመር የተከፈለ ሲሆን ነው፤ ሞተረኛው ይህንን ከመቅደሙ በፊት ማረጋገጥ አለበት። (📖 9.2.6)" }
+
+- code: q-9.2.6-014
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.6-F14"
+  text: { am: "ሞተረኛ ለመቅደም ሲያስብ ባለሁለት አቅጣጫው መንገድ በምን አይነት መስመር እንደተከፈለ ማየት አያስፈልገውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከመቅደሙ በፊት መንገዱ በተቆራረጠ መስመር የተከፈለ መሆኑን ማረጋገጥ አለበት። (📖 9.2.6)" }
+
+- code: q-9.2.6-015
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F17"
+  text: { am: "ሞተረኛ ፍጥነቱን ጨምሮ ከፊቱ ያለውን ተሽከርካሪ ካለፈ በኋላ ወደ ረድፉ ከመመለሱ በፊት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የተወሰነ ርቀት ሄዶ የተቀደመውን ተሽከርካሪ ፍጥነትና ርቀት መመልከት" }, correct: true }
+    - { text: { am: "ወዲያውኑ ከተቀደመው ተሽከርካሪ ፊት ለፊት ተጠግቶ ወደ ረድፉ መግባት" } }
+    - { text: { am: "ፍጥነቱን በድንገት ቀንሶ የተቀደመውን ተሽከርካሪ መልሶ እንዲያልፍ ማድረግ" } }
+    - { text: { am: "ጡሩንባ እያሰማ በግራው ረድፍ ላይ ሳይመለስ ጉዞውን መቀጠል" } }
+  explanation: { am: "ከቀደመ በኋላ የተወሰነ ርቀት ሄዶ የተቀደመውን ተሽከርካሪ ፍጥነትና ርቀት አይቶ፣ አደጋ በማያስከትል ሁኔታ ወደ ረድፉ ይመለሳል። (📖 9.2.6)" }
+
+- code: q-9.2.6-016
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.6-F16"
+  text: { am: "ሞተረኛ ከመቅደሙ በፊት በስፖኪዮ ወይም ጭንቅላቱን አዙሮ አካባቢውን በድጋሚ ማረጋገጥ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ፍጥነቱን ጨምሮ ከመቅደሙ በፊት ሞተረኛው በስፖኪዮ ወይም ጭንቅላቱን አዙሮ አካባቢውን በድጋሚ ያረጋግጣል። (📖 9.2.6)" }
+
+- code: q-9.2.6-017
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F19"
+  text: { am: "ሞተረኛ ከመቅደሙ በፊት ስለሚቀድምበት ቦታ ምን ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ቦታው መቅደም የተከለከለበት አለመሆኑን" }, correct: true }
+    - { text: { am: "ቦታው ከነዳጅ ማደያና ከገበያ አጠገብ መሆኑን" } }
+    - { text: { am: "ቦታው ረጅምና ቀጥ ያለ ቁልቁለት መንገድ መሆኑን" } }
+    - { text: { am: "ቦታው ሹል ኩርባ ወይም ድልድይ መሆኑን" } }
+  explanation: { am: "መቅደም የተከለከለባቸው ቦታዎች አሉ፤ ሞተረኛው ቦታው ከእነዚህ አንዱ አለመሆኑን ሳያረጋግጥ መቅደም የለበትም። (📖 9.2.6)" }
+
+- code: q-9.2.6-018
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F20"
+  text: { am: "አንድ ሞተረኛ ባለሁለት አቅጣጫ መንገድ ላይ የጭነት መኪና ለመቅደም አስቧል፤ በተቃራኒ አቅጣጫም አንድ ተሽከርካሪ እየመጣ ነው። ሞተረኛው መቅደም የሚችለው ምን ሲገምት ነው?" }
+  options:
+    - { text: { am: "ተቃራኒው ሳይደርስ ወደ ቀኝ ረድፍ ለመመለስ በቂ ርቀት እንዳለ" }, correct: true }
+    - { text: { am: "ተቃራኒው ተሽከርካሪ ለእሱ ሲል ፍጥነቱን ቀንሶ እንደሚጠብቀው" } }
+    - { text: { am: "የጭነት መኪናው ሾፌር ወደ ዳር አስጠግቶ በፈቃዱ እንደሚያሳልፈው" } }
+    - { text: { am: "በሁለቱ ተሽከርካሪዎች መሀል ሾልኮ በሰላም ማለፍ እንደሚችል" } }
+  explanation: { am: "ሞተረኛው መቅደም የሚችለው ተቃራኒው ተሽከርካሪ ሳይደርስ ቀድሞ ወደ ቀኝ ረድፉ ለመመለስ የሚያስችል በቂ ርቀት እንዳለ ሲገምት ብቻ ነው፤ በሌሎች ፈቃድ ላይ መተማመን አደገኛ ነው። (📖 9.2.6)" }
+
+- code: q-9.2.6-019
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.6-F21 fact:9.2.6-F19 fact:9.2.6-F09"
+  text: { am: "ከሚከተሉት ውስጥ ሞተረኛ ሲቀድም ከሚከተላቸው የጥንቃቄ እርምጃዎች የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ምልክት ሳይሰጡ በድንገት ወደ ግራ መውጣት" }, correct: true }
+    - { text: { am: "መስታወት መመልከትና ትክክለኛ ምልክት መስጠት" } }
+    - { text: { am: "ቦታው መቅደም የተከለከለበት አለመሆኑን ማረጋገጥ" } }
+    - { text: { am: "የሚመጣውን ተሽከርካሪ ፍጥነት መገመት" } }
+  explanation: { am: "ሲቀድሙ መስታወት ተመልክቶ ትክክለኛውን ምልክት በበቂ ርቀትና ጊዜ መስጠት ያስፈልጋል፤ ምልክት ሳይሰጡ በድንገት መውጣት ሌሎችን ያስደነግጣል። (📖 9.2.6)" }

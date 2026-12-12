@@ -1,0 +1,32 @@
+# Questions whose primary book section is 6.1 (types of dry cargo).
+# Written in our own words against facts/6.1.md. Upserted by code.
+
+- code: q-6.1-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1-F01"
+  text: { am: "ስለ ደረቅ ጭነት ዓይነቶች ትክክለኛው አባባል የቱ ነው?" }
+  options:
+    - { text: { am: "እያንዳንዱ ዓይነት የራሱ ባህሪና የራሱ የጥንቃቄ መስፈርት አለው" }, correct: true }
+    - { text: { am: "ሁሉም ዓይነቶች ተመሳሳይ ባህሪ ስላላቸው አንድ ዓይነት ጥንቃቄ ይበቃቸዋል" } }
+    - { text: { am: "ጥንቃቄ የሚያስፈልገው ለአደገኛ ጭነት ብቻ ነው" } }
+    - { text: { am: "የጭነቱ ዓይነት በአጫጫኑ ላይ ምንም ለውጥ አያመጣም" } }
+  explanation: { am: "ደረቅ ጭነት የተለያዩ ዓይነቶች አሉት፤ እያንዳንዱ ዓይነት የራሱ ባህሪ ስላለው የሚያስፈልገው ጥንቃቄም ይለያያል። (📖 6.1)" }
+
+- code: q-6.1-002
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.1-F01"
+  text: { am: "ሁሉም የደረቅ ጭነት ዓይነቶች ተመሳሳይ ባህሪ ስላላቸው አንድ ዓይነት ጥንቃቄ ይበቃቸዋል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እያንዳንዱ የደረቅ ጭነት ዓይነት የራሱ ባህሪና የራሱ የጥንቃቄ መስፈርት አለው። (📖 6.1)" }

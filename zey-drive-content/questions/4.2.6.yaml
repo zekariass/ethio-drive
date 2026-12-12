@@ -1,0 +1,410 @@
+# Questions whose primary book section is 4.2.6 (comfort and fatigue).
+# Written in our own words against facts/4.2.6.md. Upserted by code.
+
+- code: q-4.2.6-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F01"
+  text: { am: "አደጋን ለመከላከልና ለመቀነስ ከሚረዱ መንገዶች አንዱ ለአሽከርካሪዎች ምን ማሟላት ነው?" }
+  options:
+    - { text: { am: "በስራ ላይና በስራ ቦታ ምቾት የሚሰጡ ሁኔታዎችን" }, correct: true }
+    - { text: { am: "ረጅም የስራ ሰዓትና በቀን ውስጥ ተጨማሪ ጉዞዎችን" } }
+    - { text: { am: "ያለ እረፍት ተከታታይ ሆኖ የሚሰራ የጊዜ ሰሌዳን" } }
+    - { text: { am: "ከፍተኛ ፍጥነት የሚፈቅዱ ሰፋፊ መንገዶችን" } }
+  explanation: { am: "በስራ ላይና በስራ ቦታ ለአሽከርካሪዎች ምቾት የሚሰጡ ሁኔታዎችን በአግባቡ ማሟላት አደጋን ለመከላከልና ለመቀነስ ይረዳል። (📖 4.2.6)" }
+
+- code: q-4.2.6-002
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.6-F02"
+  text: { am: "አሽከርካሪዎች ምቾትን የመጠበቅ መርህን በተግባር ማዋል ያለባቸው በሚያሽከረክሩበት ጊዜ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ምቾትን መጠበቅ በማሽከርከር ወቅትም ሆነ ተሽከርካሪ በሚጠገንበት ጊዜ በተግባር መዋል አለበት። (📖 4.2.6)" }
+
+- code: q-4.2.6-003
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F03"
+  text: { am: "አሽከርካሪዎች የራሳቸውን ምቾት ሲጠብቁ ምን ማስታወስ አለባቸው?" }
+  options:
+    - { text: { am: "በሌሎች ላይ ጫና መፍጠር እንደሌለባቸው" }, correct: true }
+    - { text: { am: "ተሳፋሪዎች ምቾታቸውን መተው እንዳለባቸው" } }
+    - { text: { am: "የራሳቸው ምቾት ከሁሉም እንደሚቀድም" } }
+    - { text: { am: "ሌሎች ምቾታቸውን ሊያስጠብቁላቸው እንደሚገባ" } }
+  explanation: { am: "አሽከርካሪዎች የራሳቸውን ምቾት ለመጠበቅ ሲሉ በሌሎች ላይ ጫና መፍጠር የለባቸውም። (📖 4.2.6)" }
+
+- code: q-4.2.6-004
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F03 fact:4.2.6-F17"
+  text: { am: "አንድ አሽከርካሪ ብርድ ስለተሰማው፣ ተሳፋሪዎች በሙቀት እየተጨናነቁ እያለ ሁሉንም መስኮቶችና ቬንትሌተሩን ዘጋ። ይህ ድርጊት የትኛውን መርህ ይጥሳል?" }
+  options:
+    - { text: { am: "ለራስ ምቾት ሲሉ በሌሎች ላይ ጫና አለመፍጠር" }, correct: true }
+    - { text: { am: "ለቀጣይ ጉዞ የጉዞ ሰሌዳን አዋጭነት መገምገም" } }
+    - { text: { am: "ከጉዞ በፊት የጉዞውን ርቀት በኪሎ ሜትር ማወቅ" } }
+    - { text: { am: "ተሽከርካሪው ሲቆም ታኮን ዘወትር መጠቀም" } }
+  explanation: { am: "አሽከርካሪው ለራሱ ምቾት ብሎ በተሳፋሪዎች ላይ ጫና መፍጠር የለበትም፤ ተሳፋሪዎች ሲጨናነቁ መስኮት መክፈትና ቬንትሌተር መጠቀም ይገባል። (📖 4.2.6)" }
+
+- code: q-4.2.6-005
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F04"
+  text: { am: "የጉዞ መስመርንና የጊዜ ሰሌዳን ሲያቅዱ ለእያንዳንዱ ጉዞ በቂ ጊዜ የሚመደበው በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "እንደ መንገዱና እንደ አየር ጠባዩ" }, correct: true }
+    - { text: { am: "እንደ ተሳፋሪዎቹ ፍላጎትና ጥያቄ" } }
+    - { text: { am: "እንደ ትኬቱ ዋጋና እንደ ገቢው" } }
+    - { text: { am: "እንደ ተሽከርካሪው ዕድሜና ሞዴል" } }
+  explanation: { am: "የጉዞ ዕቅድ ለእያንዳንዱ ጉዞ እንደ መንገዱና እንደ አየር ጠባዩ ሁኔታ በቂ ጊዜ በመመደብ ጉዞው በስኬት እንዲጠናቀቅ ያግዛል። (📖 4.2.6)" }
+
+- code: q-4.2.6-006
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F05"
+  text: { am: "በጊዜ ሰሌዳ የሚመራ ጉዞ ምን ይቀንሳል?" }
+  options:
+    - { text: { am: "የአሽከርካሪውንና የተሳፋሪዎችን ድካም" }, correct: true }
+    - { text: { am: "የጉዞውን ርቀት በኪሎ ሜትር" } }
+    - { text: { am: "በመንገዱ ላይ የሚጫኑ ተሳፋሪዎችን ቁጥር" } }
+    - { text: { am: "የመንገዱን ስፋትና ርዝመት" } }
+  explanation: { am: "በጊዜ ሰሌዳ የሚመራ ጉዞ የአሽከርካሪውንና የተሳፋሪዎችን ድካም ይቀንሳል። (📖 4.2.6)" }
+
+- code: q-4.2.6-007
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.6-F06"
+  text: { am: "ያለ ዕቅድ በመጓዝ ሊከሰቱ የሚችሉ አደጋዎች የጉዞ መስመርንና የጊዜ ሰሌዳን በማቀድ ሊቀነሱ ይችላሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በዕቅድ የሚመራ ጉዞ ያለ ዕቅድ በመጓዝ የሚከሰቱ አደጋዎችን ይቀንሳል። (📖 4.2.6)" }
+
+- code: q-4.2.6-008
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F08"
+  text: { am: "የጉዞ መስመርንና የጊዜ ሰሌዳን ማቀድ ለጉዞው የሚያስፈልገውን ምን ለማወቅ ይረዳል?" }
+  options:
+    - { text: { am: "የነዳጅ መጠን" }, correct: true }
+    - { text: { am: "የተሳፋሪዎችን ስም" } }
+    - { text: { am: "የተሽከርካሪውን የገበያ ዋጋ" } }
+    - { text: { am: "የሌሎች አሽከርካሪዎችን ፍጥነት" } }
+  explanation: { am: "ጉዞን ማቀድ ለጉዞው የሚያስፈልገውን የነዳጅ መጠን ለማወቅ ይረዳል። (📖 4.2.6)" }
+
+- code: q-4.2.6-009
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F07"
+  text: { am: "ጉዞን ማቀድ የጉዞውን ርቀት በምን መለኪያ ለማወቅ ይረዳል?" }
+  options:
+    - { text: { am: "በኪሎ ሜትር" }, correct: true }
+    - { text: { am: "በሊትር" } }
+    - { text: { am: "በኪሎ ግራም" } }
+    - { text: { am: "በዲግሪ" } }
+  explanation: { am: "የጉዞ ዕቅድ የጉዞውን ርቀት በኪሎ ሜትር ለማወቅ ይረዳል። (📖 4.2.6)" }
+
+- code: q-4.2.6-010
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F09 fact:4.2.6-F10 fact:4.2.6-F11"
+  text: { am: "ከሚከተሉት ውስጥ የጉዞ መስመርንና የጊዜ ሰሌዳን ማቀድ ከሚያስገኛቸው ጥቅሞች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከፍጥነት ገደብ በላይ ለመጓዝ ያስችላል" }, correct: true }
+    - { text: { am: "ጊዜን በአግባቡ ለመጠቀም ያስችላል" } }
+    - { text: { am: "ንብረትን ከብልሽት ይጠብቃል" } }
+    - { text: { am: "ተሳፋሪዎችን ከድካምና ከእንግልት ይጠብቃል" } }
+  explanation: { am: "ጉዞን ማቀድ ጊዜን በአግባቡ ለመጠቀም፣ ንብረትን ከብልሽትና ተሳፋሪዎችን ከድካምና ከእንግልት ለመጠበቅ ይረዳል፤ ከፍጥነት ገደብ በላይ መጓዝን አይፈቅድም። (📖 4.2.6)" }
+
+- code: q-4.2.6-011
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F10"
+  text: { am: "አንድ አሽከርካሪ መንገዱን ሳያጠና ባልታቀደ መስመር በመጓዙ ተሽከርካሪው ባልተመቸ መንገድ ላይ ተጎዳ። ጉዞውን ቢያቅድ ኖሮ ከየትኛው ጥቅም ይጠቀም ነበር?" }
+  options:
+    - { text: { am: "ንብረትን ከብልሽት መጠበቅ" }, correct: true }
+    - { text: { am: "ከፍጥነት ገደብ በላይ መጓዝ" } }
+    - { text: { am: "የተሳፋሪዎችን ቁጥር መጨመር" } }
+    - { text: { am: "የመንጃ ፈቃድ ደረጃን ማሳደግ" } }
+  explanation: { am: "የጉዞ መስመርንና የጊዜ ሰሌዳን ማቀድ ከሚያስገኛቸው ጥቅሞች አንዱ ንብረትን ከብልሽት መጠበቅ ነው። (📖 4.2.6)" }
+
+- code: q-4.2.6-012
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F12"
+  text: { am: "ጉዞን አስቀድሞ ማቀድ አሽከርካሪው በጉዞው መስመር ስለሚገኙ ማህበረሰቦች ምን እንዲያውቅ ይረዳል?" }
+  options:
+    - { text: { am: "ባህላቸውን፣ እምነታቸውንና የመንገድ አጠቃቀማቸውን" }, correct: true }
+    - { text: { am: "የቤት ኪራይ ዋጋቸውንና የሳምንቱን የገበያ ቀናቸውን" } }
+    - { text: { am: "የግል ስልክ ቁጥራቸውንና አድራሻቸውን" } }
+    - { text: { am: "የወርሃዊ ገቢ መጠናቸውንና የቤተሰብ ሀብት ደረጃቸውን" } }
+  explanation: { am: "የጉዞ ዕቅድ አሽከርካሪው በመስመሩ የሚገኙ ማህበረሰቦችን ባህል፣ እምነትና የመንገድ አጠቃቀም አስቀድሞ እንዲያውቅ ይረዳል። (📖 4.2.6)" }
+
+- code: q-4.2.6-013
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F14"
+  text: { am: "አንድ ጊዜ የተዘጋጀ የጉዞ ሰሌዳን ለሚቀጥለው ጉዞ ከመጠቀሙ በፊት አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "አዋጭነቱን ገምግሞ አስፈላጊ ከሆነ ማሻሻል" }, correct: true }
+    - { text: { am: "ሳይገመግም ለብዙ ጉዞዎች እንዳለ መጠቀም" } }
+    - { text: { am: "ሰሌዳውን ትቶ ያለ ዕቅድ መጓዝ" } }
+    - { text: { am: "ሰሌዳውን ለሌላ አሽከርካሪ መስጠት" } }
+  explanation: { am: "አሽከርካሪዎች የተጠቀሙበትን የጉዞ ሰሌዳ ለሚቀጥለው ጉዞ ከመጠቀማቸው በፊት አዋጭነቱን ገምግመው እያሻሻሉ መሄድ አለባቸው። (📖 4.2.6)" }
+
+- code: q-4.2.6-014
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.6-F13"
+  text: { am: "አንድ ጊዜ የታቀደ የጊዜ ሰሌዳና የጉዞ መስመር በተደጋጋሚ ሲሰራበት ሁልጊዜ አዋጭ ሆኖ ይቀጥላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የታቀደ ሰሌዳና መስመር በተደጋጋሚ ሲሰራበት አዋጭ የማይሆንበት አጋጣሚ ስላለ በየጊዜው መገምገም ያስፈልጋል። (📖 4.2.6)" }
+
+- code: q-4.2.6-015
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F15"
+  text: { am: "በጉዞ ወቅት አሽከርካሪውንና ተሳፋሪዎችን ለጭንቀት ከሚያጋልጡ ሁኔታዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ከመጠን ያለፈ ሙቀት ወይም ቅዝቃዜ" }, correct: true }
+    - { text: { am: "የተስተካከለና ለመቀመጥ ሰፊ ወንበር" } }
+    - { text: { am: "በአግባቡ የሚከፈትና የሚዘጋ መስኮት" } }
+    - { text: { am: "ተሳፋሪዎችን ዘና የሚያደርግ ሙዚቃ" } }
+  explanation: { am: "ከመጠን ያለፈ ሙቀት ወይም ቅዝቃዜ፣ መተፋፈን (መጨናነቅ) እና ድካም በጉዞ ወቅት ለጭንቀት ከሚያጋልጡ ሁኔታዎች ውስጥ ናቸው። (📖 4.2.6)" }
+
+- code: q-4.2.6-016
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F16"
+  text: { am: "በጉዞ ወቅት ለድካምና ለጭንቀት የሚያጋልጡ ሁኔታዎችን ለይቶ መፍትሄ የመፈለግ ኃላፊነት የማን ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው" }, correct: true }
+    - { text: { am: "የተሳፋሪዎቹ" } }
+    - { text: { am: "የትራፊክ ፖሊስ" } }
+    - { text: { am: "የመናኸሪያ ሰራተኞች" } }
+  explanation: { am: "ምቾትን የሚነሱ ሁኔታዎችን ለይቶ መፍትሄ መፈለግ የአሽከርካሪው ኃላፊነት ነው። (📖 4.2.6)" }
+
+- code: q-4.2.6-017
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F17"
+  text: { am: "በጉዞ ወቅት በተሳፋሪዎች ላይ ድካምና መጨናነቅ ሲታይ ለመቀነስ ከሚወሰዱ እርምጃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "መስኮቶችን መክፈትና ቬንትሌተር መጠቀም" }, correct: true }
+    - { text: { am: "ሁሉንም መስኮቶች ዘግቶ ፍጥነት መጨመር" } }
+    - { text: { am: "ምንም እረፍት ሳያደርጉ ጉዞውን መቀጠል" } }
+    - { text: { am: "በመንገድ ላይ ተጨማሪ ተሳፋሪዎችን መጫን" } }
+  explanation: { am: "መስኮቶችን መክፈት፣ ቬንትሌተር መጠቀምና በተመረጡ ቦታዎች እረፍት ማድረግ ድካምን ይቀንሳሉ። (📖 4.2.6)" }
+
+- code: q-4.2.6-018
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F17"
+  text: { am: "በረጅም ጉዞ ላይ ተሳፋሪዎችም ሆኑ አሽከርካሪው ድካም እንደተሰማቸው ቢታወቅ ተገቢው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "በተመረጠ ቦታ ቆሞ እረፍት ማድረግ" }, correct: true }
+    - { text: { am: "ጉዞውን ቶሎ ለመጨረስ ፍጥነት መጨመር" } }
+    - { text: { am: "ተሳፋሪዎች እንዲተኙ መብራት አጥፍቶ መቀጠል" } }
+    - { text: { am: "ምልክቶቹን ችላ ብሎ ጉዞውን መቀጠል" } }
+  explanation: { am: "የድካም ምልክቶች ሲታዩ ወዲያውኑ እርምጃ መውሰድ ያስፈልጋል፤ በተመረጡ ቦታዎች ላይ እረፍት ማድረግ ድካምን ይቀንሳል። (📖 4.2.6)" }
+
+- code: q-4.2.6-019
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F18"
+  text: { am: "ተሳፋሪዎች የመጨናነቅና ምቾት የማጣት ስሜትን ሊያሳዩበት ከሚችሉ ምልክቶች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የእንቅልፍ ስሜት መግለጽ" }, correct: true }
+    - { text: { am: "በደስታ መጨዋወት" } }
+    - { text: { am: "ዘና ብሎ ሙዚቃ ማዳመጥ" } }
+    - { text: { am: "በንቃት መንገዱን መመልከት" } }
+  explanation: { am: "ተሳፋሪዎች ምቾት ማጣታቸውን የመጨናነቅ ስሜት በማሳየት፣ ራሳቸውን በመሳት ወይም የእንቅልፍ ስሜት በመግለጽ ሊያሳዩ ይችላሉ። (📖 4.2.6)" }
+
+- code: q-4.2.6-020
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.6-F18"
+  text: { am: "ተሳፋሪዎች ራሳቸውን መሳታቸው የመጨናነቅና ምቾት የማጣት ምልክት ሊሆን ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ራስን መሳት የመጨናነቅና ምቾት የማጣት ጠቋሚ ከሆኑ ምልክቶች አንዱ ነው። (📖 4.2.6)" }
+
+- code: q-4.2.6-021
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F19"
+  text: { am: "አሽከርካሪው በተሳፋሪዎች ላይ የመጨናነቅና የመሰልቸት ምልክቶችን ሲያይ ፈጥኖ ምን ማመቻቸት አለበት?" }
+  options:
+    - { text: { am: "ሙዚቃንና ሌሎች ዘና የሚያደርጉ ነገሮችን" }, correct: true }
+    - { text: { am: "በመንገድ ላይ የሚጫኑ ተጨማሪ ተሳፋሪዎችን" } }
+    - { text: { am: "ቶሎ ለመድረስ ከፍተኛ ፍጥነትን" } }
+    - { text: { am: "ረጅምና እረፍት የሌለው የጉዞ መስመርን" } }
+  explanation: { am: "አሽከርካሪው የመጨናነቅ ምልክቶችን ሲረዳ ተሳፋሪዎች ሙዚቃንና ሌሎች ዘና የሚያደርጉ ነገሮችን የሚያገኙበትን መንገድ ማመቻቸት አለበት። (📖 4.2.6)" }
+
+- code: q-4.2.6-022
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F20"
+  text: { am: "የአሽከርካሪውንም ሆነ የተሳፋሪውን የግል ምቾት ከሚቀንሱ ሁኔታዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ያልተስተካከለና ጠባብ ወንበር" }, correct: true }
+    - { text: { am: "የተስተካከለና ሰፊ ወንበር" } }
+    - { text: { am: "በአግባቡ የሚከፈትና የሚዘጋ መስኮት" } }
+    - { text: { am: "ንጹህና ጸጥ ያለ አካባቢ" } }
+  explanation: { am: "ያልተስተካከለና ጠባብ ወንበር የግል ምቾትን ከሚቀንሱ ሁኔታዎች አንዱ ነው። (📖 4.2.6)" }
+
+- code: q-4.2.6-023
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F20"
+  text: { am: "ከሚከተሉት ውስጥ የግል ምቾትን ከሚቀንሱ ሁኔታዎች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ዘና የሚያደርግ ሙዚቃ" }, correct: true }
+    - { text: { am: "በአግባቡ የማይከፈትና የማይዘጋ መስኮት" } }
+    - { text: { am: "በአካባቢው ያለ መጥፎ ሽታ" } }
+    - { text: { am: "የሚረብሽ ድምጽ" } }
+  explanation: { am: "የማይሰራ መስኮት፣ መጥፎ ሽታና የሚረብሽ ድምጽ የግል ምቾትን ይቀንሳሉ፤ ዘና የሚያደርግ ሙዚቃ ግን ተሳፋሪዎችን ለማዝናናት የሚመከር ነው። (📖 4.2.6)" }
+
+- code: q-4.2.6-024
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F21"
+  text: { am: "የግል ምቾትን የሚቀንሱ ሁኔታዎችን በተመለከተ የአሽከርካሪው ኃላፊነት ምንድን ነው?" }
+  options:
+    - { text: { am: "ዘወትር ተከታትሎ እንዲስተካከሉ ማመቻቸት" }, correct: true }
+    - { text: { am: "ተሳፋሪዎች ሲያማርሩ ብቻ ሁኔታውን ማየት" } }
+    - { text: { am: "ጉዳዩን ለሌሎች ትቶ ችላ ማለት" } }
+    - { text: { am: "በዓመት አንድ ጊዜ ብቻ መፈተሽ" } }
+  explanation: { am: "አሽከርካሪው ምቾትን የሚቀንሱ ሁኔታዎችን ዘወትር በመከታተልና በመቆጣጠር የሚስተካከሉበትን መንገድ ማመቻቸት አለበት። (📖 4.2.6)" }
+
+- code: q-4.2.6-025
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F04 fact:4.2.6-F14"
+  text: { am: "አንድ አሽከርካሪ በዝናባማ ወቅት ወደማያውቀው ሩቅ ከተማ ሊጓዝ ነው። ከጉዞው በፊት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "እንደ መንገዱና አየር ጠባዩ በቂ ጊዜ መድቦ ማቀድ" }, correct: true }
+    - { text: { am: "ያለ ዕቅድ ተነስቶ መንገዱን በጉዞ ላይ ሰዎችን መጠየቅ" } }
+    - { text: { am: "ጊዜ ለመቆጠብ ምንም እረፍት የሌለው ሰሌዳ ማውጣት" } }
+    - { text: { am: "ለሌላ መስመር የተዘጋጀውን የቀድሞ ሰሌዳ እንዳለ መጠቀም" } }
+  explanation: { am: "የጉዞ ዕቅድ እንደ መንገዱና እንደ አየር ጠባዩ በቂ ጊዜ ይመድባል፤ የቀድሞ ሰሌዳም ከመጠቀሙ በፊት መገምገም አለበት። (📖 4.2.6)" }
+
+- code: q-4.2.6-026
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.6-F20 fact:4.2.6-F21"
+  text: { am: "የአንድ ሚኒባስ መስኮት በአግባቡ የማይዘጋ ሲሆን ተሳፋሪዎችም በብርድ እየተቸገሩ ነው። አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "መስኮቱ እንዲስተካከል ተከታትሎ ማመቻቸት" }, correct: true }
+    - { text: { am: "ተሳፋሪዎች ብርዱን እንዲለምዱት ብሎ መተው" } }
+    - { text: { am: "ጉዳዩ የተሳፋሪዎች ስለሆነ ምንም ሳይል ዝም ማለት" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ጉዞውን በአጭር ጊዜ መጨረስ" } }
+  explanation: { am: "በአግባቡ የማይከፈትና የማይዘጋ መስኮት የግል ምቾትን ይቀንሳል፤ አሽከርካሪው ዘወትር ተከታትሎ እንዲስተካከል ማመቻቸት አለበት። (📖 4.2.6)" }

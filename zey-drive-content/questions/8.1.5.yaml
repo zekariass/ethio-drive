@@ -1,0 +1,190 @@
+# Questions whose primary book section is 8.1.5 (professional behaviour at work).
+# Written in our own words against facts/8.1.5.md. Upserted by code.
+
+- code: q-8.1.5-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.5-F01"
+  text: { am: "በማንኛውም የስራ መስክ ስራን በስኬትና በውጤታማነት ለማከናወን ቁልፉ መሰረታዊ መርህ ምንድን ነው?" }
+  options:
+    - { text: { am: "ከአካባቢው ህብረተሰብ ጋር ተግባብቶና ተከባብሮ መስራት" }, correct: true }
+    - { text: { am: "ከሌሎች ሰራተኞች ጋር ሳይገናኙ ለብቻ ተነጥሎ መስራት" } }
+    - { text: { am: "በሁሉም ነገር ለራስ የግል ጥቅም ቅድሚያ መስጠት" } }
+    - { text: { am: "ብዙ ሰዓት ያለ እረፍት መስራት" } }
+  explanation: { am: "በማንኛውም የስራ መስክ ስኬታማ ለመሆን መሰረታዊው መርህ ከአካባቢው ህብረተሰብ ጋር ተግባብቶና ተከባብሮ መስራት ነው። (📖 8.1.5)" }
+
+- code: q-8.1.5-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.5-F01 fact:8.1.5-F05"
+  text: { am: "አንድ አሽከርካሪ ከረዳቱና ከተሳፋሪዎች ጋር ዘወትር ይጨቃጨቃል፤ ለሀሳባቸውም ክብር አይሰጥም። ይህ አሽከርካሪ የትኛውን መሰረታዊ የስራ መርህ እየጣሰ ነው?" }
+  options:
+    - { text: { am: "ተግባብቶና ተከባብሮ የመስራት መርህ" }, correct: true }
+    - { text: { am: "የፍጥነት ወሰንን የማክበር መርህ" } }
+    - { text: { am: "እቃን በአወራረድ ተራ የመጫን መርህ" } }
+    - { text: { am: "የጉዞ መስመር ካርታ የመያዝ መርህ" } }
+  explanation: { am: "ስራን በስኬት ለማከናወን ከሁሉም ጋር ተግባብቶና ተከባብሮ መስራት ያስፈልጋል፤ ዘወትር መጨቃጨቅና አለመከባበር ይህን መርህ ይጥሳል። (📖 8.1.5)" }
+
+- code: q-8.1.5-003
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.5-F02"
+  text: { am: "በትራንስፖርት አገልግሎት ዘርፍ ያለ ሰው ከሁሉም ጋር ተግባብቶ መስራት ያለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "በዘርፉ የተለያዩ አካላት ስለሚሰማሩ" }, correct: true }
+    - { text: { am: "ዘርፉ አንድ አካል ብቻ የሚሰራበት ስለሆነ" } }
+    - { text: { am: "ስራው ከተሳፋሪዎች ጋር መነጋገርን ስለማይጠይቅ" } }
+    - { text: { am: "ተግባቦት የሚያስፈልገው ለባለንብረቱ ብቻ ስለሆነ" } }
+  explanation: { am: "በትራንስፖርት ዘርፍ የተለያዩ አካላት ስለሚሰማሩ በዚህ ስራ ውስጥ ያለ ማንኛውም ሰው ከሁሉም ጋር ተግባብቶ መስራት አለበት። (📖 8.1.5)" }
+
+- code: q-8.1.5-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.5-F03"
+  text: { am: "ከተሳፋሪዎችና ከረዳቶች ጋር የሚፈጠር መልካም ግንኙነት ከሚይዛቸው ባህሪያት አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ቅንነትና ታማኝነት" }, correct: true }
+    - { text: { am: "ማንአለብኝነትና ግትርነት" } }
+    - { text: { am: "ሚስጥራዊነትና መደበቅ" } }
+    - { text: { am: "ቸልተኝነትና ግዴለሽነት" } }
+  explanation: { am: "ከተሳፋሪዎችና ከረዳቶች ጋር የሚኖር መልካም ግንኙነት ቅንነትንና ታማኝነትን፣ ተጠያቂነትንና ግልጽነትን እንዲሁም መከባበርን ይይዛል። (📖 8.1.5)" }
+
+- code: q-8.1.5-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.5-F04"
+  text: { am: "ከሚከተሉት ጥንዶች ውስጥ ከተሳፋሪዎችና ከረዳቶች ጋር ሊኖር የሚገባው መልካም ግንኙነት አካል የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ተጠያቂነትና ግልጽነት" }, correct: true }
+    - { text: { am: "ምስጢራዊነትና ፍጹም ዝምታ" } }
+    - { text: { am: "ፉክክርና ብልጣብልጥነት" } }
+    - { text: { am: "ቁጣና ትዕዛዝ" } }
+  explanation: { am: "ተጠያቂነትና ግልጽነት ከተሳፋሪዎችና ከረዳቶች ጋር ሊኖር ከሚገባው መልካም ግንኙነት አካላት አንዱ ነው። (📖 8.1.5)" }
+
+- code: q-8.1.5-006
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.1.5-F05"
+  text: { am: "መከባበር ከተሳፋሪዎችና ከረዳቶች ጋር ሊኖር ከሚገባው መልካም ግንኙነት አካላት አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። መልካም ግንኙነት ቅንነትና ታማኝነት፣ ተጠያቂነትና ግልጽነት እንዲሁም መከባበር ያለበት ነው። (📖 8.1.5)" }
+
+- code: q-8.1.5-007
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.5-F03 fact:8.1.5-F04 fact:8.1.5-F05 fact:8.1.5-F06"
+  text: { am: "ከተሳፋሪዎችና ከረዳቶች ጋር ሊኖር ከሚገባው መልካም ግንኙነት ባህሪያት መካከል የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የግል ጥቅምን ማስቀደም" }, correct: true }
+    - { text: { am: "መከባበር" } }
+    - { text: { am: "ተጠያቂነትና ግልጽነት" } }
+    - { text: { am: "ቅንነትና ታማኝነት" } }
+  explanation: { am: "መልካም ግንኙነት ቅንነትን፣ ታማኝነትን፣ ተጠያቂነትን፣ ግልጽነትንና መከባበርን ይይዛል፤ ሰራተኛው ስለ ግል ጥቅሙ ሳይሆን ስለሚያገለግለው ህብረተሰብ ማሰብ አለበት። (📖 8.1.5)" }
+
+- code: q-8.1.5-008
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.5-F06"
+  text: { am: "በትራንስፖርት ዘርፍ የሚሰራ ሰው ሁልጊዜ በዋናነት ሊያስብለትና ሊቆረቆርለት የሚገባው ለማን ነው?" }
+  options:
+    - { text: { am: "ለሚያገለግለው ህብረተሰብ" }, correct: true }
+    - { text: { am: "ለራሱ የግል ጥቅም" } }
+    - { text: { am: "ለዕለቱ ገቢ ብቻ" } }
+    - { text: { am: "ለስራ ባልደረቦቹና ለአለቃው ብቻ" } }
+  explanation: { am: "በዘርፉ የሚሰራ ሰው ሁልጊዜ ስለራሱ የግል ጥቅም ሳይሆን ስለሚያገለግለው ህብረተሰብ ማሰብና መቆርቆር አለበት። (📖 8.1.5)" }
+
+- code: q-8.1.5-009
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.5-F07"
+  text: { am: "በትራንስፖርት ዘርፍ የሚሰራ ሰው እንዲኖረው ከሚጠበቀው ባህሪ የትኛው ነው?" }
+  options:
+    - { text: { am: "ቀና አመለካከት ያለውና ሙያዊ ስነ ምግባሩን የሚወጣ መሆን" }, correct: true }
+    - { text: { am: "ስራውን ብቻ እንጂ ሙያዊ ስነ ምግባርን ግድ የማይሰጠው መሆን" } }
+    - { text: { am: "ከተሳፋሪዎችና ከረዳቶች ጋር ፈጽሞ የማይነጋገር መሆን" } }
+    - { text: { am: "አገልግሎቱን እንደ ስሜቱ ብቻ የሚሰጥ መሆን" } }
+  explanation: { am: "በዘርፉ የሚሰራ ሰው ቀና አመለካከት ያለውና ሙያዊ ስነ ምግባሩን በአግባቡ የሚወጣ ቅን ዜጋ መሆን ይጠበቅበታል። (📖 8.1.5)" }
+
+- code: q-8.1.5-010
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.5-F08"
+  text: { am: "በትራንስፖርት ዘርፍ ለሙያቸው ታማኝ ሆነው ለህብረተሰቡ የተቃና አገልግሎት መስጠት ያለባቸው እነማን ናቸው?" }
+  options:
+    - { text: { am: "ከባለንብረቱ እስከ ትኬት ቆራጩ በዘርፉ ያሉ ሁሉ" }, correct: true }
+    - { text: { am: "በመሪ ላይ ያሉ አሽከርካሪዎች ብቻ" } }
+    - { text: { am: "አሽከርካሪዎች፣ ረዳቶችና ትኬት ቆራጮች ብቻ" } }
+    - { text: { am: "ባለንብረቶች፣ ሱፐርቫይዘሮችና የስምሪት ሰራተኞች ብቻ" } }
+  explanation: { am: "ባለንብረቱ፣ ረዳቶች፣ አሽከርካሪዎች፣ ሱፐርቫይዘሮች፣ የስምሪት ሰራተኞችና ትኬት ቆራጮች ሁሉ ለሙያቸው ታማኝ ሆነው የተቃና አገልግሎት መስጠት አለባቸው። (📖 8.1.5)" }
+
+- code: q-8.1.5-011
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.1.5-F08"
+  text: { am: "ለሙያ ታማኝ ሆኖ የተቃና አገልግሎት የመስጠት ግዴታ የሚመለከተው አሽከርካሪዎችን ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ይህ ግዴታ ከባለንብረቱ ጀምሮ ረዳቶችን፣ ሱፐርቫይዘሮችን፣ የስምሪት ሰራተኞችንና ትኬት ቆራጮችን ጨምሮ በዘርፉ ያሉትን ሁሉ ይመለከታል። (📖 8.1.5)" }
+
+- code: q-8.1.5-012
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1.5-F09"
+  text: { am: "በስራ አካባቢ ሊኖር ከሚገባው ሙያዊ ስነ ምግባር ዋነኛው ተብሎ የተገለጸው የትኛው ነው?" }
+  options:
+    - { text: { am: "ለሙያ ታማኝ ሆኖ ለህብረተሰቡ የተቃና አገልግሎት መስጠት" }, correct: true }
+    - { text: { am: "የዕለት ገቢን ለመጨመር ሲባል ከአቅም በላይ ተሳፋሪ መጫን" } }
+    - { text: { am: "የስራ ሰዓትን ለማሳጠር ጉዞውን ማፍጠን" } }
+    - { text: { am: "ከተሳፋሪ ይልቅ ከስራ ባልደረቦች ጋር ብቻ መልካም ግንኙነት መፍጠር" } }
+  explanation: { am: "ለሙያ ታማኝ ሆኖ ዘወትር ለህብረተሰቡ የተቃና አገልግሎት መስጠት በስራ አካባቢ ሊኖር ከሚገባው ሙያዊ ስነ ምግባር ዋነኛው ነው። (📖 8.1.5)" }

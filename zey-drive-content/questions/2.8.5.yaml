@@ -1,0 +1,112 @@
+# Questions whose primary book section is 2.8.5 (internal and external causes of traffic accidents).
+# Written in our own words against facts/2.8.5.md. Upserted by code.
+
+- code: q-2.8.5-001
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5-F01"
+  text: { am: "የትራፊክ አደጋ ውስጣዊ ምክንያቶች የሚባሉት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ከአሽከርካሪው ራሱ የሚመነጩ ምክንያቶች" }, correct: true }
+    - { text: { am: "ከአሽከርካሪው ቁጥጥር ውጭ የሆኑ ምክንያቶች" } }
+    - { text: { am: "ከተሽከርካሪው ሞተር ውስጥ የሚነሱ ብልሽቶች" } }
+    - { text: { am: "ከመንገዱ ዳር የሚመጡ አደጋዎች" } }
+  explanation: { am: "ውስጣዊ ምክንያቶች ከአሽከርካሪው ራሱ የሚመነጩ ናቸው፤ የተሽከርካሪ ብልሽትና የመንገድ ሁኔታ ግን ውጫዊ ምክንያቶች ናቸው። (📖 2.8.5)" }
+
+- code: q-2.8.5-002
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5-F01"
+  text: { am: "የትራፊክ አደጋ ውጫዊ ምክንያቶች የሚባሉት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ከአሽከርካሪው ቁጥጥር ውጭ የሆኑ ምክንያቶች" }, correct: true }
+    - { text: { am: "ከአሽከርካሪው ራሱ ውስጥ የሚመነጩ ምክንያቶች" } }
+    - { text: { am: "ከአሽከርካሪው ዕድሜ ጋር የሚያያዙ ምክንያቶች" } }
+    - { text: { am: "ከአሽከርካሪው ጤናና ድካም ጋር የሚያያዙ ምክንያቶች" } }
+  explanation: { am: "ውጫዊ ምክንያቶች ከአሽከርካሪው ቁጥጥር ውጭ የሆኑ ናቸው፤ ዕድሜና ጤና ግን ከአሽከርካሪው ራሱ የሚመነጩ ውስጣዊ ምክንያቶች ናቸው። (📖 2.8.5)" }
+
+- code: q-2.8.5-003
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5-F02"
+  text: { am: "ከሚከተሉት ውስጥ የትራፊክ አደጋ ውስጣዊ ምክንያት የሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው ድካም" }, correct: true }
+    - { text: { am: "የመንገዱ ብልሽት" } }
+    - { text: { am: "የፍሬን የቴክኒክ ችግር" } }
+    - { text: { am: "የእግረኞች የግንዛቤ እጥረት" } }
+  explanation: { am: "ድካም ከአሽከርካሪው ራሱ የሚመነጭ ውስጣዊ ምክንያት ነው፤ ሌሎቹ የአካባቢ፣ የተሽከርካሪና የእግረኞች ሁኔታ የሆኑ ውጫዊ ምክንያቶች ናቸው። (📖 2.8.5)" }
+
+- code: q-2.8.5-004
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5-F03"
+  text: { am: "ከሚከተሉት ውስጥ የትራፊክ አደጋ ውጫዊ ምክንያት የሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "መጥፎ የአየር ሁኔታ" }, correct: true }
+    - { text: { am: "የአሽከርካሪው ዕድሜ መግፋት" } }
+    - { text: { am: "ጫት ወስዶ ማሽከርከር" } }
+    - { text: { am: "የአሽከርካሪው ድንገተኛ ህመም" } }
+  explanation: { am: "የአየር ሁኔታ የአካባቢ ሁኔታ አካል በመሆኑ ውጫዊ ምክንያት ነው፤ ዕድሜ፣ ጫትና ህመም ግን ውስጣዊ ምክንያቶች ናቸው። (📖 2.8.5)" }
+
+- code: q-2.8.5-005
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5-F02 fact:2.8.5-F03"
+  text: { am: "ከሚከተሉት ውስጥ የትራፊክ አደጋ ውስጣዊ ምክንያት ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የህግ አስፈጻሚ አካላት የአቅም ማነስ" }, correct: true }
+    - { text: { am: "የአሽከርካሪው ዕድሜና የጀብደኝነት ስሜት" } }
+    - { text: { am: "አልኮል ወይም ጫት ወስዶ ማሽከርከር" } }
+    - { text: { am: "የአሽከርካሪው ጤናና የድካም ስሜት" } }
+  explanation: { am: "የህግ አስፈጻሚ አካላት የአቅም ማነስ ከአሽከርካሪው ቁጥጥር ውጭ ስለሆነ ውጫዊ ምክንያት ነው፤ ዕድሜ፣ አልኮልና ጤና ውስጣዊ ምክንያቶች ናቸው። (📖 2.8.5)" }
+
+- code: q-2.8.5-006
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.8.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.5-F03"
+  text: { am: "የተሽከርካሪ ክፍሎች የቴክኒክ ችግር ከትራፊክ አደጋ ውስጣዊ ምክንያቶች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የተሽከርካሪ ሁኔታ ከውጫዊ ምክንያቶች ውስጥ ይመደባል፤ ውስጣዊ ምክንያቶች ዕድሜ፣ ጤና፣ አልኮል፣ ጫትና አደንዛዥ ዕጽ እንዲሁም ድካም ናቸው። (📖 2.8.5)" }
+
+- code: q-2.8.5-007
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5-F01 fact:2.8.5-F02 fact:2.8.5-F03"
+  text: { am: "አንድ አሽከርካሪ ሌሊቱን ሙሉ ሳይተኛ ጉዞ ጀመረ፤ መንገዱም በዝናብ ምክንያት አዳላጭ ሆኗል። ከእነዚህ ሁኔታዎች ውስጥ ውስጣዊ የአደጋ ምክንያት የሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው ድካም" }, correct: true }
+    - { text: { am: "የመንገዱ አዳላጭነት" } }
+    - { text: { am: "የዝናቡ መጣል" } }
+    - { text: { am: "የትራፊኩ መጨናነቅ" } }
+  explanation: { am: "ሳይተኛ ማሽከርከር የሚያመጣው ድካም ከአሽከርካሪው ራሱ የሚመነጭ ውስጣዊ ምክንያት ነው፤ የመንገድ፣ የአየርና የትራፊክ ሁኔታ ግን ውጫዊ ምክንያቶች ናቸው። (📖 2.8.5)" }

@@ -1,0 +1,32 @@
+# Questions whose primary book section is 7.5 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.5.md. Upserted by code.
+
+- code: q-7.5-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5-F01"
+  text: { am: "የነዳጅ ውጤቶች በሚጓጓዙበት ወቅት በጥንቃቄ መከታተል የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የእሳት አደጋ እንዳይነሳና ጭነቱ እንዳይበከል" }, correct: true }
+    - { text: { am: "ጭነቱ በታቀደው ሰዓት በፍጥነት እንዲደርስ ብቻ" } }
+    - { text: { am: "የነዳጁ የመለያ ቀለም በጉዞ ላይ እንዳይቀየር ብቻ" } }
+    - { text: { am: "የአሽከርካሪው የቀን የስራ ሰዓት ገደብ እንዳያልፍ ብቻ" } }
+  explanation: { am: "የነዳጅ ውጤቶች በሚጓጓዙበት ወቅት የእሳት አደጋ እንዳይነሳና ጭነቱ በባዕድ ነገሮች እንዳይበከል በጥንቃቄ መከታተል ያስፈልጋል። (📖 7.5)" }
+
+- code: q-7.5-002
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5-F01"
+  text: { am: "የነዳጅ ውጤቶችን በጉዞ ወቅት በጥንቃቄ መከታተል በጉዞ ላይ ሊደርስ የሚችልን አደጋና ጉዳት ለመከላከል ይረዳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጭነቱን በጥንቃቄ በመከታተል እሳትና ብክለትን እንዲሁም በጉዞ ላይ ሊደርስ የሚችልን ጉዳት መከላከል ይቻላል። (📖 7.5)" }

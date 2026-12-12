@@ -1,0 +1,96 @@
+# Questions whose primary book section is 5.6.2 (choosing the route).
+# Written in our own words against facts/5.6.2.md. Upserted by code.
+
+- code: q-5.6.2-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6.2-F01"
+  text: { am: "አሽከርካሪዎች ጉዞ ከመጀመራቸው በፊት የተሻለ የመንገድ ዓይነትና ሁኔታ የሚመርጡት በዋናነት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ለአደጋ የመጋለጥ እድላቸውን ለመቀነስ" }, correct: true }
+    - { text: { am: "ብዙ ተሳፋሪ ለመጫን" } }
+    - { text: { am: "የጉዞ ሰነዶችን ላለመያዝ" } }
+    - { text: { am: "የፍጥነት ወሰን የሌለበት መንገድ ለማግኘት" } }
+  explanation: { am: "የተሻለ የመንገድ ዓይነትና ሁኔታ መምረጥ አሽከርካሪዎች ለአደጋ የሚጋለጡበትን እድል ይቀንሳል። (📖 5.6.2)" }
+
+- code: q-5.6.2-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6.2-F02"
+  text: { am: "የሚመረጠው የጉዞ መንገድ በተቻለ መጠን ምን ዓይነት መሆን አለበት?" }
+  options:
+    - { text: { am: "አጭር፣ ምቹና የተለያዩ አገልግሎቶች የሚገኙበት" }, correct: true }
+    - { text: { am: "ረጅም፣ ጭር ያለና ከከተሞችና ከአገልግሎቶች የራቀ" } }
+    - { text: { am: "አዲስ የተከፈተና ማንም ያልተጓዘበት" } }
+    - { text: { am: "ብዙ ዳገት፣ ቁልቁለትና ኩርባ ያለበት" } }
+  explanation: { am: "የሚመረጠው መንገድ በተቻለ መጠን አጭር፣ ምቹና የተለያዩ አገልግሎቶች የሚገኙበት መሆን አለበት። (📖 5.6.2)" }
+
+- code: q-5.6.2-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6.2-F05"
+  text: { am: "ከባድ ጭነት የጫነ አሽከርካሪ የጉዞ መስመር ሲመርጥ ስለ መስመሩ ድልድዮች ማወቅ ያለበት በተለይ ምንን ነው?" }
+  options:
+    - { text: { am: "ድልድዮቹ የሚሸከሙትን የጭነት መጠን" }, correct: true }
+    - { text: { am: "ድልድዮቹ የተሰሩበትን ዓመት" } }
+    - { text: { am: "ድልድዮቹ የተቀቡበትን ቀለም" } }
+    - { text: { am: "ድልድዮቹን የሰራውን ድርጅት ስም" } }
+  explanation: { am: "የጉዞ መስመር ሲመረጥ በመንገዱ ላይ ያሉ ድልድዮች የሚሸከሙት የጭነት መጠን መረጃ ይሰበሰባል፤ ይህ በተለይ ለከባድ ጭነት ወሳኝ ነው። (📖 5.6.2)" }
+
+- code: q-5.6.2-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6.2-F03 fact:5.6.2-F04 fact:5.6.2-F06"
+  text: { am: "አሽከርካሪዎች የጉዞ መስመር ሲመርጡ መረጃ መሰብሰብ ካለባቸው ጉዳዮች መካከል ያልተጠቀሰው የቱ ነው?" }
+  options:
+    - { text: { am: "በመንገዱ ዳር ያሉ ዛፎች ዓይነት" }, correct: true }
+    - { text: { am: "የመንገዱ ስፋት" } }
+    - { text: { am: "የመንገዱ ዓይነት" } }
+    - { text: { am: "በመንገዱ ላይ የሚገኙ አገልግሎት ሰጪ ተቋማት" } }
+  explanation: { am: "መስመር ሲመረጥ የመንገዱ ስፋት፣ ዓይነት፣ የድልድዮች የመሸከም አቅምና አገልግሎት ሰጪ ተቋማት መረጃ ይሰበሰባል፤ የዛፎች ዓይነት አልተጠቀሰም። (📖 5.6.2)" }
+
+- code: q-5.6.2-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.6.2-F07"
+  text: { am: "ስለ መንገዱ ስፋት፣ ዓይነት፣ ድልድዮችና አገልግሎቶች መረጃ ሰብስቦ መስመርን መምረጥ ጉዞውን በምን ይበልጥ ምቹ ያደርገዋል?" }
+  options:
+    - { text: { am: "በነዳጅና በጊዜ አጠቃቀም" }, correct: true }
+    - { text: { am: "በሚጫኑ ተሳፋሪዎች ብዛት" } }
+    - { text: { am: "በሚጫነው ጭነት የገበያ ዋጋ" } }
+    - { text: { am: "በተሽከርካሪው ቀለም" } }
+  explanation: { am: "በተሰበሰበው መረጃ መሰረት የተመረጠ መስመር ጉዞውን በነዳጅም ሆነ በጊዜ አጠቃቀም ይበልጥ ምቹ ያደርገዋል። (📖 5.6.2)" }
+
+- code: q-5.6.2-006
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.6.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.6.2-F02"
+  text: { am: "የጉዞ መስመር ሲመረጥ የተለያዩ አገልግሎቶች ከሚገኙበት መንገድ ይልቅ አገልግሎት የሌለበት ጭር ያለ መንገድ ይመረጣል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የሚመረጠው መንገድ በተቻለ መጠን አጭር፣ ምቹና የተለያዩ አገልግሎቶች የሚገኙበት መሆን አለበት። (📖 5.6.2)" }

@@ -1,0 +1,159 @@
+# Questions whose primary book section is 3.3.3 (truck semi-trailer).
+# Written in our own words against the checklist facts/3.3.3.md. Upserted by code.
+# F01 (load split) and F03 (number of wheels) are [CONFIRM] and are not asked.
+
+- code: q-3.3.3-001
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.3-F02"
+  text: { am: "ግማሽ ተሳቢ ከሚጎትተው ተሽከርካሪ ጋር የሚቀጠለው የት ነው?" }
+  options:
+    - { text: { am: "በተሽከርካሪው የላይኛው አካል ላይ" }, correct: true }
+    - { text: { am: "በተሽከርካሪው የኋላ መጨረሻ ጫፍ ላይ በፒን" } }
+    - { text: { am: "በተሽከርካሪው ጎን ከኋላ እግሩ ጎን ለጎን" } }
+    - { text: { am: "በተሽከርካሪው የፊት መከላከያ ላይ" } }
+  explanation: { am: "ግማሽ ተሳቢ የሚቀጠለው በተሽከርካሪው የኋላ መጨረሻ ላይ ሳይሆን በተሽከርካሪው የላይኛው አካል ላይ ነው። በኋላ መጨረሻ ጫፍ ላይ በፒን የሚቀጠለው ሙሉ ተሳቢ ነው። (📖 3.3.3)" }
+
+- code: q-3.3.3-002
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.3.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.3.3-F02"
+  text: { am: "ግማሽ ተሳቢ የሚቀጠለው በሚጎትተው ተሽከርካሪ የኋላ መጨረሻ ጫፍ ላይ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ግማሽ ተሳቢ የሚቀጠለው በተሽከርካሪው የላይኛው አካል ላይ ነው እንጂ በኋላ መጨረሻው ላይ አይደለም። (📖 3.3.3)" }
+
+- code: q-3.3.3-003
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.3-F04"
+  text: { am: "የግማሽ ተሳቢ ጎማዎች የሚገኙት የት ብቻ ነው?" }
+  options:
+    - { text: { am: "በተሳቢው የኋላ አካል ላይ" }, correct: true }
+    - { text: { am: "በተሳቢው የፊት አካል ላይ" } }
+    - { text: { am: "በተሳቢው የፊትና የኋላ አካል ላይ" } }
+    - { text: { am: "በተሳቢው መሀል ላይ" } }
+  explanation: { am: "የግማሽ ተሳቢ ጎማዎች የሚገኙት በተሳቢው የኋላ አካል ላይ ብቻ ነው፤ የፊት ጎማ የለውም። (📖 3.3.3)" }
+
+- code: q-3.3.3-004
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.3-F05"
+  text: { am: "ግማሽ ተሳቢ ከተሽከርካሪው ጋር ሲገናኝ የትኞቹ መስመሮቹ መገናኘት አለባቸው?" }
+  options:
+    - { text: { am: "የንፋስ (የአየር) እና የኤሌክትሪክ መስመሮቹ" }, correct: true }
+    - { text: { am: "የኤሌክትሪክ (የመብራት) መስመሩ ብቻ" } }
+    - { text: { am: "የነዳጅ (የናፍጣ) እና የኤሌክትሪክ መስመሮቹ" } }
+    - { text: { am: "የመሪ ዘይትና የሞተር ማቀዝቀዣ ውሃ መስመሮቹ" } }
+  explanation: { am: "ግማሽ ተሳቢ የፍሬንና የመብራት ክፍሎች ስላሉት መስመሮቹ ከተሽከርካሪው ከሚወጡት የንፋስ (የአየር) እና የኤሌክትሪክ መስመሮች ጫፍ ጋር መገናኘት አለባቸው። (📖 3.3.3)" }
+
+- code: q-3.3.3-005
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.3-F06"
+  text: { am: "ግማሽ ተሳቢን ከተሽከርካሪው ጋር ሲያገናኙ ምን ማረጋገጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ዊሉ (ምጣዱ) እና የተሳቢው ፒን ሙሉ በሙሉ መያያዛቸውንና መቆለፋቸውን" }, correct: true }
+    - { text: { am: "የተሳቢው መርገጫ እግር (ላንዲንግ ጊር) መሬት ላይ ሙሉ በሙሉ ማረፉንና መቆለፉን" } }
+    - { text: { am: "የተሳቢው የፊት እግሮች ከተሽከርካሪው መሪ ጋር አብረው መዞራቸውን" } }
+    - { text: { am: "ተሳቢው ከመገናኘቱ በፊት ጭነቱን ሙሉ በሙሉ መጫኑን" } }
+  explanation: { am: "ግማሽ ተሳቢ ሲገናኝ በተሽከርካሪው አካል ላይ ያለው ዊል (ምጣድ) እና በተሳቢው ላይ ያለው ፒን ሙሉ በሙሉ መያያዛቸውንና መቆለፋቸውን ማረጋገጥ ያስፈልጋል። (📖 3.3.3)" }
+
+- code: q-3.3.3-006
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.3-F07"
+  text: { am: "ግማሽ ተሳቢን ከተሽከርካሪው ሲያላቅቁ በመጀመሪያ መደረግ ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "መርገጫ እግሩን መሬት ላይ ሙሉ በሙሉ ማሳረፍ" }, correct: true }
+    - { text: { am: "መቆለፊያውን ቀድሞ መልቀቅና ፒኑን ማላቀቅ" } }
+    - { text: { am: "ተሽከርካሪውን በዝቅተኛ ፍጥነት ወደ ፊት ማንቀሳቀስ" } }
+    - { text: { am: "ተሽከርካሪውን ወደ ኋላ በመንዳት ከተሳቢው ስር ማውጣት" } }
+  explanation: { am: "ግማሽ ተሳቢ ሲላቀቅ በመጀመሪያ መርገጫ እግሩ (ላንዲንግ ጊር) መሬት ላይ ሙሉ በሙሉ እንዲያርፍ ይደረጋል፤ ከዚያ በኋላ ነው መቆለፊያው የሚለቀቀው። (📖 3.3.3)" }
+
+- code: q-3.3.3-007
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.3-F07 fact:3.3.3-F08"
+  text: { am: "ግማሽ ተሳቢን ከተሽከርካሪው ለማላቀቅ ትክክለኛው ቅደም ተከተል የቱ ነው?" }
+  options:
+    - { text: { am: "መርገጫ እግሩን ማሳረፍ፣ መቆለፊያውን መልቀቅ፣ ተሽከርካሪውን በዝቅተኛ ፍጥነት ወደ ፊት ማንቀሳቀስ" }, correct: true }
+    - { text: { am: "መቆለፊያውን መልቀቅ፣ ተሽከርካሪውን ወደ ፊት ማንቀሳቀስ፣ መርገጫ እግሩን ማሳረፍ" } }
+    - { text: { am: "ተሽከርካሪውን ወደ ፊት ማንቀሳቀስ፣ መርገጫ እግሩን ማሳረፍ፣ መቆለፊያውን መልቀቅ" } }
+    - { text: { am: "መቆለፊያውን መልቀቅ፣ መርገጫ እግሩን ማሳረፍ፣ ተሽከርካሪውን በከፍተኛ ፍጥነት ወደ ፊት ማንቀሳቀስ" } }
+  explanation: { am: "በመጀመሪያ መርገጫ እግሩ (ላንዲንግ ጊር) መሬት ላይ ሙሉ በሙሉ ያርፋል፤ ቀጥሎ መቆለፊያው ይለቀቃል፤ በመጨረሻ ተሽከርካሪው በጥንቃቄና በዝቅተኛ ፍጥነት ወደ ፊት እየተንቀሳቀሰ ከተሳቢው ይላቀቃል። (📖 3.3.3)" }
+
+- code: q-3.3.3-008
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.3-F08"
+  text: { am: "የግማሽ ተሳቢው መርገጫ እግር መሬት ላይ አርፎ መቆለፊያው ከተለቀቀ በኋላ ተሽከርካሪው ከተሳቢው የሚላቀቀው እንዴት ነው?" }
+  options:
+    - { text: { am: "በጥንቃቄና በዝቅተኛ ፍጥነት ወደ ፊት እየተንቀሳቀሰ" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነትና በድንገት ወደ ፊት በኃይል እየተንቀሳቀሰ" } }
+    - { text: { am: "ተሳቢውን እየገፋ ወደ ኋላ እየተንቀሳቀሰ" } }
+    - { text: { am: "ሞተሩ ጠፍቶ ተሳቢው በሰዎች በእጅ እየተገፋ" } }
+  explanation: { am: "መቆለፊያው ከተለቀቀ በኋላ ተሽከርካሪው በጥንቃቄና በዝቅተኛ ፍጥነት ወደ ፊት እየተንቀሳቀሰ ከተሳቢው ይላቀቃል። (📖 3.3.3)" }
+
+- code: q-3.3.3-009
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.3.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.3.3-F09"
+  text: { am: "ግማሽ ተሳቢን በተመለከተ ከሚከተሉት ውስጥ አደገኛ የሆነው ተግባር የቱ ነው?" }
+  options:
+    - { text: { am: "ጭነት እያለበት ከተሽከርካሪው ማላቀቅ" }, correct: true }
+    - { text: { am: "ዊሉ (ምጣዱ) እና ፒኑ መቆለፋቸውን ማረጋገጥ" } }
+    - { text: { am: "ከማላቀቅ በፊት መርገጫ እግሩን መሬት ላይ ማሳረፍ" } }
+    - { text: { am: "የአየርና የኤሌክትሪክ መስመሮቹን ማገናኘት" } }
+  explanation: { am: "ግማሽ ተሳቢን ጭነት እያለበት ከተሽከርካሪው ማላቀቅ ወይም ከተሽከርካሪው ጋር ሳይገናኝ ጭነት መጫን አደገኛ ስለሆነ ከፍተኛ ጥንቃቄ ያስፈልገዋል። ሌሎቹ ሶስቱ ትክክለኛ የማገናኘትና የማላቀቅ እርምጃዎች ናቸው። (📖 3.3.3)" }
+
+- code: q-3.3.3-010
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.3.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.3.3-F09"
+  text: { am: "ግማሽ ተሳቢ ከተሽከርካሪው ጋር ሳይገናኝ ጭነት መጫን አደገኛ ስለሆነ ከፍተኛ ጥንቃቄ ያስፈልገዋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ግማሽ ተሳቢ የፊት ጎማ የለውም፤ ከተሽከርካሪው ጋር ሳይገናኝ ጭነት መጫን ወይም ጭነት እያለበት ማላቀቅ አደገኛ ነው። (📖 3.3.3)" }

@@ -1,0 +1,190 @@
+# Questions whose primary book section is 10.2.6 (following another vehicle).
+# Written in our own words against facts/10.2.6.md. Upserted by code.
+
+- code: q-10.2.6-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.6-F01"
+  text: { am: "ሌላን ተሽከርካሪ ተከትሎ የሚያሽከረክር አሽከርካሪ ከፊቱ ካለው ተሽከርካሪ በቂ ርቀት መጠበቅ ያለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "በማንኛውም ጊዜ ያለ አደጋ ማቆም እንዲችል" }, correct: true }
+    - { text: { am: "ከፊቱ ያለውን ተሽከርካሪ በቀላሉ ለመቅደም እንዲችል" } }
+    - { text: { am: "ከኋላው የሚመጡት እንዲቀድሙት ቦታ እንዲኖር" } }
+    - { text: { am: "የፊተኛውን ተሽከርካሪ ፍጥነት ለመለካት እንዲችል" } }
+  explanation: { am: "ተከትሎ የሚያሽከረክር አሽከርካሪ በማንኛውም ጊዜ ያለ አደጋ ማቆም እንዲችል ከፊቱ ካለው ተሽከርካሪ በቂ ርቀት ጠብቆ መጓዝ አለበት። (📖 10.2.6)" }
+
+- code: q-10.2.6-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.6-F02"
+  text: { am: "ተከትሎ ሲያሽከረክሩ የሚጠበቀውን ርቀት ለመወሰን ከሚመዘኑት ውስጥ የማይካተተው የትኛው ነው?" }
+  options:
+    - { text: { am: "የጉዞው መድረሻ ርቀት" }, correct: true }
+    - { text: { am: "የራስ ተሽከርካሪ ፍጥነት" } }
+    - { text: { am: "ከፊት ያለው ተሽከርካሪ ፍጥነት" } }
+    - { text: { am: "የትራፊኩ ብዛትና ሁኔታ" } }
+  explanation: { am: "ርቀቱን ለመወሰን የራስን ፍጥነት፣ የፊተኛውን ተሽከርካሪ ፍጥነት፣ የመንገዱን ግልጽነትና የትራፊኩን ብዛትና ሁኔታ ማመዛዘን ያስፈልጋል፤ የመድረሻው ርቀት ከዚህ ጋር አይገናኝም። (📖 10.2.6)" }
+
+- code: q-10.2.6-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.6-F02"
+  text: { am: "የመከተያ ርቀትን ለመወሰን ከሚመዘኑት ነገሮች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የመንገዱ ግልጽነት" }, correct: true }
+    - { text: { am: "የሞተሩ የሙቀት መጠን" } }
+    - { text: { am: "የነዳጅ ታንከሩ መጠን" } }
+    - { text: { am: "የተሽከርካሪው ቀለም" } }
+  explanation: { am: "የመንገዱ ግልጽነት ከራስና ከፊተኛው ተሽከርካሪ ፍጥነት፣ እንዲሁም ከትራፊኩ ብዛትና ሁኔታ ጋር ርቀቱን ለመወሰን ይመዘናል። (📖 10.2.6)" }
+
+- code: q-10.2.6-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.6-F03"
+  text: { am: "ከኋላ የሚደርሱ ግጭቶች አብዛኞቹ በምን ምክንያት ይከሰታሉ?" }
+  options:
+    - { text: { am: "በቂ ርቀት ጠብቆ ባለመከተል" }, correct: true }
+    - { text: { am: "የግንባር መብራትን ባለመጠቀም" } }
+    - { text: { am: "በግራ በኩል በመቅደም" } }
+    - { text: { am: "ጥሩንባ ባለማሰማት" } }
+  explanation: { am: "ከኋላ የሚደርሱ ግጭቶች አብዛኞቹ የሚከሰቱት አሽከርካሪዎች በቂ ርቀት ጠብቀው ባለመከተላቸው ነው። (📖 10.2.6)" }
+
+- code: q-10.2.6-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.6-F04"
+  text: { am: "የሚከተሉትን ተሽከርካሪ በስንት ሰከንድ ውስጥ የሚደርሱበት ከሆነ በጣም ተጠግተው እየተከተሉ ነው?" }
+  options:
+    - { text: { am: "በ2 ሰከንድ" }, correct: true }
+    - { text: { am: "በ6 ሰከንድ" } }
+    - { text: { am: "በ10 ሰከንድ" } }
+    - { text: { am: "በ30 ሰከንድ" } }
+  explanation: { am: "የሚከተሉትን ተሽከርካሪ በ2 ሰከንድ ውስጥ የሚደርሱበት ከሆነ በጣም ተጠግተው እየተከተሉ ነው፤ ፍጥነትን መቀነስ ያስፈልጋል። (📖 10.2.6)" }
+
+- code: q-10.2.6-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.6-F04"
+  text: { am: "አንድ አሽከርካሪ የሚከተለውን ተሽከርካሪ በ2 ሰከንድ ውስጥ እንደሚደርስበት አስተዋለ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ፍጥነቱን መቀነስ" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ መቅደም" } }
+    - { text: { am: "ጥሩንባ አሰምቶ ማስጠንቀቅ" } }
+    - { text: { am: "በዚያው ፍጥነት መቀጠል" } }
+  explanation: { am: "በ2 ሰከንድ ውስጥ መድረስ በጣም ተጠግቶ መከተሉን ያሳያል፤ ስለዚህ ፍጥነትን ቀንሶ ርቀቱን ማስፋት ያስፈልጋል። (📖 10.2.6)" }
+
+- code: q-10.2.6-007
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.6-F04"
+  text: { am: "የሚከተሉትን ተሽከርካሪ በ2 ሰከንድ ውስጥ የሚደርሱበት ከሆነ ተገቢውን ርቀት ጠብቀዋል ማለት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በ2 ሰከንድ ውስጥ መድረስ በጣም ተጠግቶ መከተልን ያሳያል፤ ፍጥነትን መቀነስ ያስፈልጋል። (📖 10.2.6)" }
+
+- code: q-10.2.6-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.6-F05"
+  text: { am: "ከፊት ያለው ተሽከርካሪ በድንገት ቢቆም፣ በጣም ተጠግቶ የሚከተል አሽከርካሪ ምን ሊያጋጥመው ይችላል?" }
+  options:
+    - { text: { am: "ከፊት ያለውን ተሽከርካሪ የመግጨት አደጋ" }, correct: true }
+    - { text: { am: "ምንም ችግር አይገጥመውም፤ ፍሬኑ ይበቃዋል" } }
+    - { text: { am: "የሚገጥመው የነዳጅ ፍጆታ መጨመር ብቻ ነው" } }
+    - { text: { am: "የሚገጥመው የፍሬን ሸራ ማለቅ ብቻ ነው" } }
+  explanation: { am: "በጣም ተጠግቶ መከተል ከፊት ያለው ተሽከርካሪ በድንገት ቢቆም ለግጭት ምክንያት ይሆናል። (📖 10.2.6)" }
+
+- code: q-10.2.6-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.6-F06"
+  text: { am: "በጣም ተጠግቶ መከተል ከሚያስከትላቸው ችግሮች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የፊተኛው ተሽከርካሪ ፊት ያለውን ሁኔታ መደበቁ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን መሪ ለመዞር እንዲከብድ ማድረጉ" } }
+    - { text: { am: "የጎማዎቹ የአየር ግፊት እንዲቀንስ ማድረጉ" } }
+    - { text: { am: "የስፖኪዮው አቀማመጥ እንዲበላሽ ማድረጉ" } }
+  explanation: { am: "በጣም ተጠግቶ የሚከተል አሽከርካሪ ከፊተኛው ተሽከርካሪ ፊት ያለውን ሁኔታ ማየትና መገመት አይችልም። (📖 10.2.6)" }
+
+- code: q-10.2.6-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.6-F07"
+  text: { am: "በበቂ ርቀት የሚከተል አሽከርካሪ ፊት ለፊቱ ድንገተኛ አደጋ ቢፈጠር ምን ጥቅም ያገኛል?" }
+  options:
+    - { text: { am: "በመሪ ተጠቅሞ የሚያመልጥበትን መንገድ ያገኛል" }, correct: true }
+    - { text: { am: "ፍሬን መያዝ ፈጽሞ አያስፈልገውም" } }
+    - { text: { am: "ከፊት ያለው ተሽከርካሪ ቆሞ ይጠብቀዋል" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ ማለፍ ግዴታ ይሆንበታል" } }
+  explanation: { am: "በበቂ ርቀት የሚከተል አሽከርካሪ አደጋ ቢመጣ በመሪ ተጠቅሞ የሚያመልጥበትን መንገድ ያገኛል። (📖 10.2.6)" }
+
+- code: q-10.2.6-011
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.6-F07"
+  text: { am: "በበቂ ርቀት የሚከተል አሽከርካሪ ፍሬን መያዝ ቢያስፈልገው እንኳ የሚደርሰው ጉዳት ከባድ አይሆንም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በቂ ርቀት ማቆሚያ ቦታና ጊዜ ስለሚሰጥ፣ ፍሬን መያዝ ቢያስፈልግም ጉዳቱ ከባድ አይሆንም። (📖 10.2.6)" }
+
+- code: q-10.2.6-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.6-F01 fact:10.2.6-F02"
+  text: { am: "ዝናብ በሚዘንብበትና ትራፊኩ በበዛበት መንገድ ላይ አንድ አሽከርካሪ የጭነት ተሽከርካሪን እየተከተለ ነው። የመከተያ ርቀቱን እንዴት መወሰን አለበት?" }
+  options:
+    - { text: { am: "የራሱንና የፊተኛውን ፍጥነት፣ የመንገዱን ግልጽነትና ትራፊኩን አመዛዝኖ" }, correct: true }
+    - { text: { am: "በደረቅ መንገድ ላይ የሚጠብቀውን ርቀት ምንም ሳይቀይር ይዞ" } }
+    - { text: { am: "ከኋላው ያሉት ተሽከርካሪዎች በሚፈቅዱለት መጠን ብቻ ተመርኩዞ" } }
+    - { text: { am: "የፊተኛውን ተሽከርካሪ ፍጥነት ብቻ አይቶ፣ ሌላውን ሳያገናዝብ" } }
+  explanation: { am: "የመከተያ ርቀት የሚወሰነው የራስንና የፊተኛውን ተሽከርካሪ ፍጥነት፣ የመንገዱን ግልጽነትና የትራፊኩን ብዛትና ሁኔታ በማመዛዘን ነው። (📖 10.2.6)" }

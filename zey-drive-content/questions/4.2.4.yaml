@@ -1,0 +1,396 @@
+# Questions whose primary book section is 4.2.4 (workplace safety and precautions).
+# Written in our own words against facts/4.2.4.md. Upserted by code.
+
+- code: q-4.2.4-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F01"
+  text: { am: "የስራ ላይ ደህንነትና የጥንቃቄ መመሪያዎች በዝርዝር የሚያሳውቁት ምንድን ነው?" }
+  options:
+    - { text: { am: "ቅድመ ጥንቃቄዎችን፣ የስራ ቦታ ሁኔታዎችንና የሚደረጉና የማይደረጉ ተግባራትን" }, correct: true }
+    - { text: { am: "የተሽከርካሪዎችን የገበያ ዋጋ፣ የመለዋወጫ ዕቃዎችን ዓይነትና የሚገኙበትን ቦታ" } }
+    - { text: { am: "የአሽከርካሪዎችን ወርሃዊ ደመወዝ፣ የትርፍ ሰዓት ክፍያና የዓመት እረፍት ፈቃድ" } }
+    - { text: { am: "የመንገዶችን ርቀት፣ የነዳጅ ማደያዎችንና የሆቴሎችን አድራሻ" } }
+  explanation: { am: "መመሪያዎቹ በስራ ቦታ አስቀድሞ መወሰድ ያለባቸውን ጥንቃቄዎች፣ የስራ ቦታ ሊያሟላቸው የሚገቡ ሁኔታዎችንና መደረግ ያለባቸውንና የሌለባቸውን ተግባራት ያሳውቃሉ። (📖 4.2.4)" }
+
+- code: q-4.2.4-002
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F02"
+  text: { am: "ስራ ከመጀመሩ በፊት ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ለስራው የሚያስፈልጉ ግብዓቶች መሟላታቸው" }, correct: true }
+    - { text: { am: "የስራው ሙሉ ክፍያ ከአሰሪው አስቀድሞ መከፈሉ" } }
+    - { text: { am: "ሌሎች ሰራተኞች በሙሉ ከስራ ቦታው መሄዳቸው" } }
+    - { text: { am: "ስራው በምሽት ብቻ የሚሰራ መሆኑ" } }
+  explanation: { am: "ስራ ከመጀመሩ በፊት ለስራው የሚያስፈልጉ ግብዓቶች በአግባቡ መሟላታቸው አስቀድሞ መረጋገጥ አለበት። (📖 4.2.4)" }
+
+- code: q-4.2.4-003
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F03"
+  text: { am: "ትክክለኛ የስራ ቦታ ምን ዓይነት መሆን አለበት?" }
+  options:
+    - { text: { am: "ለስራ አመቺና በአካባቢ፣ በሰውና በንብረት ላይ ጉዳት የሌለው" }, correct: true }
+    - { text: { am: "ከሰዎች የራቀ፣ ጨለማ፣ ጠባብና ለክትትል የማይመች" } }
+    - { text: { am: "በዋናው መንገድ መሀል የሚገኝና ለሚያልፍ ትራፊክ የተጋለጠ" } }
+    - { text: { am: "ማንኛውም ክፍት ቦታ ሆኖ የቦታው ሁኔታ አስቀድሞ የማይታይ" } }
+  explanation: { am: "የስራ ቦታ ለስራው አመቺ፣ በአካባቢ፣ በሰውና በንብረት ላይ ምንም ጉዳት የማያደርስ መሆን አለበት። (📖 4.2.4)" }
+
+- code: q-4.2.4-004
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F04"
+  text: { am: "ትክክለኛ የስራ ቦታ ስራው እንዴት እንዲከናወን ያስችላል?" }
+  options:
+    - { text: { am: "በጊዜ፣ በጥራትና በአነስተኛ ወጪ" }, correct: true }
+    - { text: { am: "በዘገየ ጊዜና በከፍተኛ ወጪ" } }
+    - { text: { am: "በችኮላና ያለ ጥራት" } }
+    - { text: { am: "በብዙ ሰራተኛ፣ በረጅም ጊዜና በከፍተኛ ወጪ" } }
+  explanation: { am: "ትክክለኛ የስራ ቦታ ሰራተኛውን ያነሳሳል፤ ስራውም በጊዜ፣ በጥራትና በአነስተኛ ወጪ እንዲከናወን ያስችላል። (📖 4.2.4)" }
+
+- code: q-4.2.4-005
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F04"
+  text: { am: "ትክክለኛ የስራ ቦታ በሰራተኛው ላይ ምን ዓይነት ተጽዕኖ ሊኖረው ይገባል?" }
+  options:
+    - { text: { am: "ሰራተኛውን ለስራ የሚያነሳሳ" }, correct: true }
+    - { text: { am: "ሰራተኛውን የሚያሰለች" } }
+    - { text: { am: "ሰራተኛውን ለጉዳት የሚያጋልጥ" } }
+    - { text: { am: "ሰራተኛውን የሚያስጨንቅ" } }
+  explanation: { am: "ትክክለኛ የስራ ቦታ ሰራተኛውን ያነሳሳል፤ ስራውም በጊዜ፣ በጥራትና በአነስተኛ ወጪ እንዲከናወን ይረዳል። (📖 4.2.4)" }
+
+- code: q-4.2.4-006
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F08 fact:4.2.4-F05 fact:4.2.4-F06 fact:4.2.4-F07"
+  text: { am: "ከሚከተሉት ውስጥ ሊከሰቱ የሚችሉ አደጋዎችን ለመከላከል ከተጠቀሱት ጉዳትን የመቆጣጠር ተግባራት ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የአደጋ መረጃዎችን ሰብስቦ ማጥፋት" }, correct: true }
+    - { text: { am: "ሊደርሱ የሚችሉ አደጋዎችን መገምገም" } }
+    - { text: { am: "ስራው የሚጠይቀውን ጥንቃቄ መረዳት" } }
+    - { text: { am: "መደረግ ያለባቸውን ተግባራት እንደ ባህል መተግበር" } }
+  explanation: { am: "የአደጋ መረጃዎች መሰብሰብና መያዝ እንጂ መጥፋት የለባቸውም፤ ሌሎቹ አደጋን የመከላከያ መንገዶች ናቸው። (📖 4.2.4)" }
+
+- code: q-4.2.4-007
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F08"
+  text: { am: "አደጋን ለመከላከል አስፈላጊ የአደጋ መረጃዎችን በተመለከተ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "መሰብሰብና መያዝ" }, correct: true }
+    - { text: { am: "ከሰራተኞች መደበቅ" } }
+    - { text: { am: "ከጊዜ በኋላ ማስወገድ" } }
+    - { text: { am: "ችላ ብሎ ማለፍ" } }
+  explanation: { am: "አስፈላጊ የአደጋ መረጃዎችን መሰብሰብና መያዝ ሊከሰቱ የሚችሉ አደጋዎችን ለመከላከል ይረዳል። (📖 4.2.4)" }
+
+- code: q-4.2.4-008
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F07"
+  text: { am: "ሊከሰት የሚችል አደጋን ለመከላከል መደረግ ያለባቸው ተግባራት እንዴት መተግበር አለባቸው?" }
+  options:
+    - { text: { am: "ሁልጊዜ እንደ ባህል" }, correct: true }
+    - { text: { am: "ተቆጣጣሪ በሚኖርበት ቀን" } }
+    - { text: { am: "አደጋ ከደረሰ በኋላ" } }
+    - { text: { am: "በዓመታዊ ምርመራ ወቅት" } }
+  explanation: { am: "መደረግ ያለባቸውን ተግባራት ሁልጊዜ እንደ ባህል መተግበር ጉዳትን ከመቆጣጠሪያ መንገዶች አንዱ ነው። (📖 4.2.4)" }
+
+- code: q-4.2.4-009
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.4-F05 fact:4.2.4-F06"
+  text: { am: "ሊደርሱ የሚችሉ አደጋዎችን መገምገምና ስራው የሚጠይቀውን ጥንቃቄ መረዳት አደጋን ለመከላከል ይረዳሉ።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አደጋዎችን መገምገምና የስራውን ጥንቃቄና ስርዓት መረዳት ጉዳትን ለመቆጣጠር ከሚረዱ መንገዶች ናቸው። (📖 4.2.4)" }
+
+- code: q-4.2.4-010
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F09"
+  text: { am: "ደህንነቱ የተጠበቀ የስራ አፈጻጸም ማለት አሽከርካሪው ስራውን በምን መሰረት ማከናወኑ ነው?" }
+  options:
+    - { text: { am: "በስራ መመሪያዎችና በተሽከርካሪው አምራች ማንዋል መሰረት" }, correct: true }
+    - { text: { am: "በራሱ የቆየ ልምድና በሌሎች አሽከርካሪዎች ምክር መሰረት" } }
+    - { text: { am: "በተሳፋሪዎች ፍላጎትና ትዕዛዝ መሰረት" } }
+    - { text: { am: "በጊዜ ገደብና በዕለታዊ የገቢ ዕቅድ መሰረት" } }
+  explanation: { am: "ደህንነቱ የተጠበቀ የስራ እንቅስቃሴ ስራን የስራ መመሪያዎች በሚፈቅዱትና የአምራቹ ማንዋል በሚያዘው መሰረት ማከናወን ነው። (📖 4.2.4)" }
+
+- code: q-4.2.4-011
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F09"
+  text: { am: "አንድ አሽከርካሪ ተሽከርካሪውን የሚጠቀምበትን ትክክለኛ አሰራር ለማወቅ ቢፈልግ በደህንነቱ የተጠበቀ የስራ አፈጻጸም መሰረት የትኛውን መከተል አለበት?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን አምራች ማንዋል" }, correct: true }
+    - { text: { am: "የሌሎች ልምድ ያላቸው አሽከርካሪዎችን ግምት" } }
+    - { text: { am: "የተሳፋሪዎችን ፍላጎት" } }
+    - { text: { am: "የራሱን የቆየ ልምድና ግምት" } }
+  explanation: { am: "ደህንነቱ የተጠበቀ ስራ የተሽከርካሪው አምራች ማንዋል በሚያዘውና የስራ መመሪያዎች በሚፈቅዱት መሰረት ይከናወናል። (📖 4.2.4)" }
+
+- code: q-4.2.4-012
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F10"
+  text: { am: "ደህንነቱ የተጠበቀ የስራ አፈጻጸም አደጋ ሊያስከትሉ የሚችሉ ሁኔታዎችን በተመለከተ ምን ይጠይቃል?" }
+  options:
+    - { text: { am: "አስቀድሞ ለይቶና ገምቶ የሚጠብቅ አሰራር መተግበር" }, correct: true }
+    - { text: { am: "አደጋ ከደረሰ በኋላ ብቻ ምክንያቱን መመርመር" } }
+    - { text: { am: "ሁኔታዎቹን ለአሰሪው ትቶ መጓዝ" } }
+    - { text: { am: "የራስን ደህንነት ብቻ የሚጠብቅ አሰራር መከተል" } }
+  explanation: { am: "አደጋ ሊያስከትሉ የሚችሉ ሁኔታዎችን አስቀድሞ ለይቶና ገምቶ የራስንና የሌሎችን ደህንነት የሚጠብቅ አሰራር መንደፍና መተግበር ያስፈልጋል። (📖 4.2.4)" }
+
+- code: q-4.2.4-013
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F12"
+  text: { am: "ተሳፋሪዎች እንዲሳፈሩ የሚፈቀደው መቼ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ለመጫን የሚያስፈልጉትን ቅድመ ሁኔታዎች ሲያሟላ" }, correct: true }
+    - { text: { am: "አሽከርካሪው ከዕለቱ ዕቅድ በላይ ተጨማሪ ገቢ ማግኘት ሲፈልግ" } }
+    - { text: { am: "ተሳፋሪዎቹ ቸኩለው በመንገድ ላይ ሲጠይቁ" } }
+    - { text: { am: "በአካባቢው የትራፊክ ፖሊስ ወይም ተቆጣጣሪ በማይኖርበት ጊዜ" } }
+  explanation: { am: "ተሳፋሪዎች እንዲሳፈሩ የሚፈቀደው ተሽከርካሪው ተሳፋሪ ለመጫን የሚያስፈልጉትን ቅድመ ሁኔታዎች ሲያሟላ ብቻ ነው። (📖 4.2.4)" }
+
+- code: q-4.2.4-014
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F13"
+  text: { am: "በተሽከርካሪው ውስጥ የሚንቀሳቀሱ ሰዎችን በተመለከተ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ጥንቃቄ እንዲያደርጉ አስቀድሞ ማስጠንቀቅ" }, correct: true }
+    - { text: { am: "ምንም ሳይናገር እንደፈለጉ እንዲንቀሳቀሱ መተው" } }
+    - { text: { am: "አደጋ ከደረሰባቸው በኋላ ብቻ ማስጠንቀቅ" } }
+    - { text: { am: "ከተሽከርካሪው እንዲወርዱ ማስገደድ" } }
+  explanation: { am: "አሽከርካሪው በተሽከርካሪው ውስጥ የሚንቀሳቀሱ ሰዎች አደጋ እንዳይደርስባቸው ጥንቃቄ እንዲያደርጉ አስቀድሞ ማስጠንቀቅ አለበት። (📖 4.2.4)" }
+
+- code: q-4.2.4-015
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F14"
+  text: { am: "ከተሳፋሪዎች ጋር አብረው መጫን የሌለባቸው ዕቃዎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "አደጋ ሊያስከትሉ የሚችሉ ዕቃዎች" }, correct: true }
+    - { text: { am: "የተሳፋሪዎች የእጅ ቦርሳዎችና ሻንጣዎች" } }
+    - { text: { am: "ቀላል የምግብ ዕቃዎች" } }
+    - { text: { am: "የመጀመሪያ እርዳታ ሳጥን" } }
+  explanation: { am: "አሽከርካሪው አደጋ ሊያስከትሉ የሚችሉ ዕቃዎች ከተሳፋሪዎች ጋር አለመጫናቸውን ማረጋገጥ አለበት። (📖 4.2.4)" }
+
+- code: q-4.2.4-016
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F14"
+  text: { am: "አንድ ተሳፋሪ በጀሪካን ቤንዚን ይዞ ሚኒባሱ ውስጥ ለመሳፈር ቢፈልግ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ጀሪካኑን ከተሳፋሪዎች ጋር እንዳይጫን መከልከል" }, correct: true }
+    - { text: { am: "ጀሪካኑን ዘግቶ ከወንበሩ ስር አስቀምጦ መጫን" } }
+    - { text: { am: "ለጀሪካኑ ተጨማሪ ክፍያ አስከፍሎ መጫን" } }
+    - { text: { am: "ሽታው እንዲወጣ መስኮቶቹን ከፍቶ መጫን" } }
+  explanation: { am: "ቤንዚን አደጋ ሊያስከትል የሚችል ዕቃ ስለሆነ ከተሳፋሪዎች ጋር መጫን የለበትም። (📖 4.2.4)" }
+
+- code: q-4.2.4-017
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F15"
+  text: { am: "አሽከርካሪው የተሽከርካሪው የቴክኒክ ብቃት አስተማማኝ መሆኑን መቼ ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ስራ ከመጀመሩ በፊት" }, correct: true }
+    - { text: { am: "ብልሽት ከተፈጠረ በኋላ" } }
+    - { text: { am: "ጉዞው ከተጠናቀቀ በኋላ" } }
+    - { text: { am: "የትራፊክ ፖሊስ ሲያስቆመው" } }
+  explanation: { am: "የተሽከርካሪው የቴክኒክ ብቃት አስተማማኝ መሆኑ አስቀድሞ መረጋገጥ አለበት። (📖 4.2.4)" }
+
+- code: q-4.2.4-018
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F16"
+  text: { am: "በተሽከርካሪና በጋቢና ውስጥ ተሳፋሪዎች የሚወድቁበት አደጋ ብዙውን ጊዜ የሚከሰተው በምን ምክንያት ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪው ውስጣዊ ንጽህና ባለመጠበቁ" }, correct: true }
+    - { text: { am: "በጉዞ ላይ የተሽከርካሪው መስኮቶች በመከፈታቸው" } }
+    - { text: { am: "ተሽከርካሪው በከተማ ውስጥ በዝግታ በመጓዙ" } }
+    - { text: { am: "በተሽከርካሪው ውስጥ ሙዚቃ ጮክ ብሎ በመከፈቱ" } }
+  explanation: { am: "በተሽከርካሪና በጋቢና ውስጥ ተሳፋሪዎች የሚወድቁበት አደጋ ብዙውን ጊዜ የውስጥ ክፍሉ ንጽህና ባለመጠበቁ ይከሰታል። (📖 4.2.4)" }
+
+- code: q-4.2.4-019
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.4-F16 fact:4.2.4-F17"
+  text: { am: "የተሽከርካሪውን ውስጣዊ ክፍል ንጽህና መጠበቅ ተሳፋሪዎች እንዳይወድቁ ከመከላከል ጋር ምንም ግንኙነት የለውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ተሳፋሪዎች የሚወድቁበት አደጋ ብዙውን ጊዜ የውስጥ ክፍሉ ንጽህና ባለመጠበቁ ስለሚከሰት ንጽህናን መጠበቅ ይከላከለዋል። (📖 4.2.4)" }
+
+- code: q-4.2.4-020
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F17 fact:4.2.4-F16"
+  text: { am: "አንድ የአውቶቡስ አሽከርካሪ በተሽከርካሪው ወለል ላይ ዘይት ፈሶ ተመለከተ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ተሳፋሪዎች እንዳይወድቁ ወለሉን ወዲያውኑ ማጽዳት" }, correct: true }
+    - { text: { am: "ቀኑ እስኪያልቅ ድረስ ለማጽዳት ማቆየት" } }
+    - { text: { am: "ተሳፋሪዎች እንዲጠነቀቁ ብቻ ነግሮ ዘይቱን እንዳለ መተው" } }
+    - { text: { am: "ዘይቱ ላይ ወረቀት አንጥፎ መተው" } }
+  explanation: { am: "የተሽከርካሪው ውስጣዊ ክፍል ንጹህ ካልሆነ ተሳፋሪዎች ሊወድቁ ስለሚችሉ አሽከርካሪው ዘወትር ንጽህናውን መጠበቅ አለበት። (📖 4.2.4)" }
+
+- code: q-4.2.4-021
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F18"
+  text: { am: "የተሽከርካሪ መወጣጫን የሚጠቀሙት እነማን ናቸው?" }
+  options:
+    - { text: { am: "ተሳፋሪዎችና የተሳፋሪ ዕቃ የሚጭኑ ሰራተኞች" }, correct: true }
+    - { text: { am: "የትራፊክ ፖሊሶችና የመንገድ ተቆጣጣሪዎች" } }
+    - { text: { am: "የነዳጅ ማደያ ሰራተኞችና የጋራዥ ባለሙያዎች" } }
+    - { text: { am: "የተሽከርካሪ አምራቾችና ሻጮች" } }
+  explanation: { am: "መወጣጫ ተሳፋሪዎች ወደ ተሽከርካሪው ለመግባት፣ የህዝብ ትራንስፖርት ዕቃ ጫኞችም የተሳፋሪ ዕቃ ለመጫን የሚጠቀሙበት ክፍል ነው። (📖 4.2.4)" }
+
+- code: q-4.2.4-022
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F19"
+  text: { am: "መወጣጫ ከሚሸከመው በላይ ክብደት ቢጫንበት ምን ሊከሰት ይችላል?" }
+  options:
+    - { text: { am: "ሊሰበርና ጉዳት ሊያደርስ ይችላል" }, correct: true }
+    - { text: { am: "ክብደቱን ተሸክሞ የበለጠ ይጠነክራል" } }
+    - { text: { am: "ምንም ለውጥ አይኖርም" } }
+    - { text: { am: "ተሽከርካሪው ይበልጥ የተረጋጋ ይሆናል" } }
+  explanation: { am: "መወጣጫዎች ከሚሸከሙት በላይ ክብደት ከተጫነባቸው ሊሰበሩና ጉዳት ሊያደርሱ ይችላሉ። (📖 4.2.4)" }
+
+- code: q-4.2.4-023
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F20"
+  text: { am: "ሰዎች ወደ ተሽከርካሪ ሲሳፈሩም ሆነ ሲወርዱ ራሳቸውን ከአደጋ ለመጠበቅ ምን መጠቀም አለባቸው?" }
+  options:
+    - { text: { am: "ደረጃውን የጠበቀ መወጣጫ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ጎማ" } }
+    - { text: { am: "በአጠገቡ ያለ ድንጋይ ወይም ሳጥን" } }
+    - { text: { am: "የተሽከርካሪውን መከላከያ (ባምፐር)" } }
+  explanation: { am: "ሰዎች ሲሳፈሩም ሆነ ሲወርዱ ደረጃውን የጠበቀ መወጣጫ በመጠቀም ራሳቸውን ከአደጋ መጠበቅ አለባቸው። (📖 4.2.4)" }
+
+- code: q-4.2.4-024
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.4-F20"
+  text: { am: "ለመሳፈርና ለመውረድ ደረጃውን ያልጠበቀ ጊዜያዊ መወጣጫ መጠቀም ተቀባይነት አለው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሰዎች ራሳቸውን ከአደጋ ለመጠበቅ ደረጃውን የጠበቀ መወጣጫ መጠቀም አለባቸው። (📖 4.2.4)" }
+
+- code: q-4.2.4-025
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.4-F13"
+  text: { am: "አንድ የአውቶቡስ አሽከርካሪ ተሳፋሪዎች በጉዞ ላይ ተነስተው በመተላለፊያው ሲንቀሳቀሱ ተመለከተ። ተገቢው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ጥንቃቄ እንዲያደርጉ ማስጠንቀቅ" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ ቶሎ መድረሻቸው ማድረስ" } }
+    - { text: { am: "ችላ ብሎ ጉዞውን መቀጠል" } }
+    - { text: { am: "እንዲቀመጡ ድንገት ፍሬን ይዞ ማስደንገጥ" } }
+  explanation: { am: "አሽከርካሪው በተሽከርካሪው ውስጥ የሚንቀሳቀሱ ሰዎች አደጋ እንዳይደርስባቸው ጥንቃቄ እንዲያደርጉ አስቀድሞ ማስጠንቀቅ አለበት። (📖 4.2.4)" }

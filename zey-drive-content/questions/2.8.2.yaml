@@ -1,0 +1,80 @@
+# Questions whose primary book section is 2.8.2 (preventing and controlling conflict with other road users).
+# Written in our own words against facts/2.8.2.md. Upserted by code.
+
+- code: q-2.8.2-001
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.2-F02"
+  text: { am: "በመንገድ ላይ አለመግባባት እንዳይፈጠር አሽከርካሪዎች በትክክል መረዳት ያለባቸው ምንድን ነው?" }
+  options:
+    - { text: { am: "የሌሎችን የመንገድ ተጠቃሚዎች ፍላጎትና እንቅስቃሴ" }, correct: true }
+    - { text: { am: "የሌሎችን ተሽከርካሪዎች የሞተር ዓይነትና የፈረስ ጉልበት" } }
+    - { text: { am: "የሌሎችን አሽከርካሪዎች የመንጃ ፈቃድ ደረጃ" } }
+    - { text: { am: "የሌሎችን ተሽከርካሪዎች የተመረቱበትን ዓመት" } }
+  explanation: { am: "አለመግባባትን ለማስወገድ አሽከርካሪዎች የሌሎች የመንገድ ተጠቃሚዎችን ፍላጎትና እንቅስቃሴ በትክክል መረዳት አለባቸው። (📖 2.8.2)" }
+
+- code: q-2.8.2-002
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.2-F03"
+  text: { am: "አሽከርካሪዎች የሌሎችን ፍላጎትና እንቅስቃሴ ከተረዱ በኋላ እንዴት ምላሽ መስጠት አለባቸው?" }
+  options:
+    - { text: { am: "በበጎና በገንቢ መንገድ፣ ፍሰቱ እንዲስተካከል በማገዝ" }, correct: true }
+    - { text: { am: "በፍጥነት ቀድሞ በማለፍ፣ ቦታውን ለሌሎች ቶሎ በመልቀቅ" } }
+    - { text: { am: "በጥሩምባ በማስጠንቀቅ፣ የራስን የቅድሚያ መብት አጥብቆ በማስከበር" } }
+    - { text: { am: "ምንም ምላሽ ሳይሰጡ፣ በራስ መንገድ በመቀጠል" } }
+  explanation: { am: "የሌሎችን ፍላጎት የተረዳ አሽከርካሪ በበጎና በገንቢ መንገድ ምላሽ በመስጠት የትራፊክ ፍሰቱ የተስተካከለ እንዲሆን ያግዛል። (📖 2.8.2)" }
+
+- code: q-2.8.2-003
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.2-F02 fact:2.8.2-F03"
+  text: { am: "አንድ አሽከርካሪ ከጎኑ ያለው ተሽከርካሪ ረድፍ ለመቀየር ፍሬቻ ሲያበራ አየ። ግጭትን ለመከላከል የሚረዳው ምላሽ የቱ ነው?" }
+  options:
+    - { text: { am: "ፍላጎቱን ተረድቶ ፍጥነቱን በማስተካከል ቦታ መስጠት" }, correct: true }
+    - { text: { am: "ቦታውን እንዳይወስድበት ፍጥነቱን መጨመር" } }
+    - { text: { am: "ጥሩምባ ደጋግሞ በማሰማት ረድፍ እንዳይቀይር ማስጠንቀቅ" } }
+    - { text: { am: "ወደዚያው ረድፍ ተጠግቶ መንገዱን መዝጋት" } }
+  explanation: { am: "የሌላውን ፍላጎትና እንቅስቃሴ ተረድቶ በገንቢ መንገድ ምላሽ መስጠት ግጭትን ይከላከላል፤ ቦታ መከልከል ግን አለመግባባትና አደጋ ይፈጥራል። (📖 2.8.2)" }
+
+- code: q-2.8.2-004
+  type: SINGLE_CHOICE
+  topic: behaviour.cooperation
+  sections: ["2.8.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.2-F04"
+  text: { am: "የሌሎችን ፍላጎት በመረዳት ግጭትን መከላከል በተግባር እንዲሳካ አሽከርካሪዎች የትኛውን ልማድ ማዳበር አለባቸው?" }
+  options:
+    - { text: { am: "ቅድሚያ የመስጠትን ልማድ" }, correct: true }
+    - { text: { am: "ቀድሞ የማለፍን ልማድ" } }
+    - { text: { am: "ጥሩምባ ደጋግሞ የማሰማትን ልማድ" } }
+    - { text: { am: "ረድፍ ደጋግሞ የመቀየርን ልማድ" } }
+  explanation: { am: "ግጭትን መከላከል በተግባር እንዲሳካ አሽከርካሪዎች የሌሎችን ፍላጎት እየተረዱ ቅድሚያ የመስጠትን ልማድ ማዳበር ይገባቸዋል። (📖 2.8.2)" }
+
+- code: q-2.8.2-005
+  type: TRUE_FALSE
+  topic: behaviour.cooperation
+  sections: ["2.8.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.2-F03"
+  text: { am: "የትራፊክ ፍሰቱ የተስተካከለ እንዲሆን አሽከርካሪዎች ለሌሎች የመንገድ ተጠቃሚዎች እንቅስቃሴ በበጎና በገንቢ መንገድ ምላሽ መስጠት ይጠበቅባቸዋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የሌሎችን ፍላጎትና እንቅስቃሴ ተረድቶ በገንቢ መንገድ ምላሽ መስጠት አለመግባባትን ያስቀራል፤ ፍሰቱንም ያስተካክላል። (📖 2.8.2)" }

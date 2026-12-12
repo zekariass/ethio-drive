@@ -1,0 +1,446 @@
+# Questions whose primary book section is 3.5.4 (battery, lights, oil, water, air, fuel check).
+# Written in our own words against the checklist facts/3.5.4.md. Upserted by code.
+
+- code: q-3.5.4-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F01"
+  text: { am: "አሽከርካሪው በፍተሻ ጊዜ ትኩረት ሊሰጣቸው የሚገቡ ዋና ዋና ክፍሎች ስንት ናቸው?" }
+  options:
+    - { text: { am: "ስድስት" }, correct: true }
+    - { text: { am: "አራት" } }
+    - { text: { am: "ስምንት" } }
+    - { text: { am: "አስራ ሁለት" } }
+  explanation: { am: "በፍተሻ ጊዜ ትኩረት የሚሰጣቸው ዋና ዋና ክፍሎች ስድስት ናቸው፤ ባትሪ፣ መብራት፣ ዘይት፣ ውሃ፣ አየር (ንፋስ) እና ነዳጅ። (📖 3.5.4)" }
+
+- code: q-3.5.4-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F03"
+  text: { am: "በፍተሻ ጊዜ ትኩረት ከሚሰጣቸው ስድስቱ ዋና ዋና ክፍሎች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የደህንነት ቀበቶ" }, correct: true }
+    - { text: { am: "ባትሪ (የኤሌክትሪክ ምንጭ)" } }
+    - { text: { am: "ነዳጅ" } }
+    - { text: { am: "አየር (ንፋስ)" } }
+  explanation: { am: "ስድስቱ ዋና ዋና ክፍሎች ባትሪ፣ መብራት፣ ዘይት፣ ውሃ፣ አየር እና ነዳጅ ናቸው፤ የደህንነት ቀበቶ ከእነዚህ ውስጥ አይደለም። (📖 3.5.4)" }
+
+- code: q-3.5.4-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F03"
+  text: { am: "ከሚከተሉት ውስጥ በፍተሻ ጊዜ ትኩረት ከሚሰጣቸው ስድስቱ ዋና ዋና ክፍሎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ውሃ" }, correct: true }
+    - { text: { am: "የመስታወት መጥረጊያ" } }
+    - { text: { am: "ጡሩምባ" } }
+    - { text: { am: "የወንበር ማስተካከያ" } }
+  explanation: { am: "ውሃ ከስድስቱ ዋና ዋና የፍተሻ ክፍሎች አንዱ ነው፤ ሌሎቹ ባትሪ፣ መብራት፣ ዘይት፣ አየር እና ነዳጅ ናቸው። (📖 3.5.4)" }
+
+- code: q-3.5.4-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F04"
+  text: { am: "የተሽከርካሪው የኤሌክትሪክ ምንጭ የትኛው ነው?" }
+  options:
+    - { text: { am: "ባትሪ" }, correct: true }
+    - { text: { am: "ፊውዝ ቦርድ" } }
+    - { text: { am: "የሞተር ማስነሻ ቁልፍ" } }
+    - { text: { am: "የፍሬቻ መብራት" } }
+  explanation: { am: "ባትሪ የተሽከርካሪው የኤሌክትሪክ ምንጭ ነው። (📖 3.5.4)" }
+
+- code: q-3.5.4-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F04"
+  text: { am: "በባትሪ ውስጥ የሚገኘው ውህድ ምንድን ነው?" }
+  options:
+    - { text: { am: "የተጣራ ውሃ እና የሰልፈሪክ አሲድ" }, correct: true }
+    - { text: { am: "የሞተር ዘይት እና የተጣራ የቧንቧ ውሃ" } }
+    - { text: { am: "የራዲያተር ውሃ እና የናፍጣ ነዳጅ" } }
+    - { text: { am: "የፍሬን ዘይት እና የሰልፈሪክ አሲድ" } }
+  explanation: { am: "በባትሪ ውስጥ የተጣራ ውሃ እና የሰልፈሪክ አሲድ ውህድ ይገኛል። (📖 3.5.4)" }
+
+- code: q-3.5.4-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F05"
+  text: { am: "የባትሪ ውሃ ከሚፈለገው መጠን በታች ሆኖ ቢገኝ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ንጹህ ዕቃ ተጠቅሞ የተጣራ የባትሪ ውሃ መጨመር" }, correct: true }
+    - { text: { am: "የቧንቧ ውሃ በማንኛውም ዕቃ ቀድቶ እስከ አፉ መጨመር" } }
+    - { text: { am: "ከራዲያተሩ ውሃ ቀድቶ በባትሪው ሴሎች ውስጥ መጨመር" } }
+    - { text: { am: "የሰልፈሪክ አሲድ ብቻ እስከ ምልክቱ ድረስ መጨመር" } }
+  explanation: { am: "የባትሪ ውሃ ሲጎድል ንጹህ ዕቃ ተጠቅሞ የተጣራ የባትሪ ውሃ በመጨመር ይስተካከላል። (📖 3.5.4)" }
+
+- code: q-3.5.4-007
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.4-F05"
+  text: { am: "የባትሪ ውሃ ሲጎድል ማንኛውንም የቧንቧ ውሃ መጨመር ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የሚጨመረው የተጣራ የባትሪ ውሃ ነው፤ ሲጨመርም ንጹህ ዕቃ መጠቀም ያስፈልጋል። (📖 3.5.4)" }
+
+- code: q-3.5.4-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F06"
+  text: { am: "በፍተሻ ወቅት የባትሪው ውሃ እየፈላ ቢገኝ ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ብልሽቱ በወቅቱ እንዲስተካከል ለባለሙያ ማሳየት" }, correct: true }
+    - { text: { am: "ተጨማሪ የሰልፈሪክ አሲድ በባትሪው ውስጥ መጨመር" } }
+    - { text: { am: "ባትሪውን በቀዝቃዛ ውሃ አቀዝቅዞ ጉዞውን መቀጠል" } }
+    - { text: { am: "ምንም ሳያደርጉ ጉዞውን እንደተለመደው መቀጠል" } }
+  explanation: { am: "የሚፈላ የባትሪ ውሃ የብልሽት ምልክት ነው፤ በወቅቱ እንዲስተካከል ለባለሙያ መታየት አለበት። (📖 3.5.4)" }
+
+- code: q-3.5.4-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F07 fact:3.5.4-F03"
+  text: { am: "የግንባር፣ የጎን፣ የፍሬቻ እና የማቆሚያ መብራቶች ፍተሻ ከስድስቱ ዋና ዋና የፍተሻ ክፍሎች የትኛው ውስጥ ይመደባል?" }
+  options:
+    - { text: { am: "መብራት" }, correct: true }
+    - { text: { am: "ባትሪ" } }
+    - { text: { am: "ነዳጅ" } }
+    - { text: { am: "አየር (ንፋስ)" } }
+  explanation: { am: "የግንባር፣ የጎን፣ የፍሬቻ እና የማቆሚያ መብራቶች የተሽከርካሪው የተለያዩ መብራቶች ምሳሌዎች ናቸው። (📖 3.5.4)" }
+
+- code: q-3.5.4-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F08"
+  text: { am: "ጉዞ ከመጀመሩ በፊት እያንዳንዱ መብራት ሲፈተሽ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ያልተሰበረ፣ ያልቆሸሸ እና በትክክል የሚሰራ መሆኑ" }, correct: true }
+    - { text: { am: "በሌሊት ብቻ የሚሰራ እና በቀን የሚጠፋ መሆኑ" } }
+    - { text: { am: "ከሌሎቹ መብራቶች የበለጠ ደማቅና አንጸባራቂ መሆኑ" } }
+    - { text: { am: "መስታወቱ ብርሃን እንዳያንጸባርቅ በቀለም የተቀባ መሆኑ" } }
+  explanation: { am: "ከጉዞ በፊት እያንዳንዱ መብራት ያልተሰበረ፣ ያልቆሸሸ እና በትክክል የሚሰራ መሆኑ ይረጋገጣል። (📖 3.5.4)" }
+
+- code: q-3.5.4-011
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F09"
+  text: { am: "ዘይት ከሚያገለግልባቸው የተሽከርካሪ ክፍሎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የመሪ ክፍል" }, correct: true }
+    - { text: { am: "ፊውዝ ቦርድ" } }
+    - { text: { am: "የመብራት መስታወት" } }
+    - { text: { am: "የነዳጅ መጠን ጠቋሚ ጌጅ" } }
+  explanation: { am: "ዘይት በሞተሩ፣ በኃይል አስተላላፊ ክፍሎች፣ በመሪ ክፍል እና በሌሎች ተንቀሳቃሽ ክፍሎች ውስጥ ያገለግላል። (📖 3.5.4)" }
+
+- code: q-3.5.4-012
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F10"
+  text: { am: "የዘይት ዋና ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "ሰበቃን በመቀነስ ክፍሎችን ከጉዳት መጠበቅ" }, correct: true }
+    - { text: { am: "ሞተሩን ለማስነሳት የኤሌክትሪክ ኃይል መስጠት" } }
+    - { text: { am: "ለፍሬን የሚያስፈልገውን አየር በጋኑ ውስጥ ማጠራቀም" } }
+    - { text: { am: "ነዳጅን ከቆሻሻና ከውሃ ማጣራት" } }
+  explanation: { am: "የዘይት ዋና ተግባር በተንቀሳቃሽ ክፍሎች መካከል ያለውን ሰበቃ በመቀነስ ክፍሎቹን ከጉዳት መጠበቅ ነው። (📖 3.5.4)" }
+
+- code: q-3.5.4-013
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F13"
+  text: { am: "ዘይት የሚጠቀሙ ክፍሎች ሲፈተሹ ችግር እንዳለ የሚያሳየው የትኛው ነው?" }
+  options:
+    - { text: { am: "ዘይቱ ከባዕድ ነገር ጋር መቀላቀሉ" }, correct: true }
+    - { text: { am: "ዘይቱ በትክክለኛው ደረጃ ላይ መሆኑ" } }
+    - { text: { am: "ምንም ዓይነት የዘይት ፍሳሽ አለመኖሩ" } }
+    - { text: { am: "ዘይቱ ንጹህ መሆኑ" } }
+  explanation: { am: "ዘይቱ ፍሳሽ የሌለበት፣ ያልቆሸሸ፣ ያልጎደለ እና ከባዕድ ነገር ጋር ያልተቀላቀለ መሆን አለበት። (📖 3.5.4)" }
+
+- code: q-3.5.4-014
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F12"
+  text: { am: "የሞተር ዘይት ሲፈተሽ መረጋገጥ ካለባቸው ነገሮች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ዘይቱ አለመቆሸሹ እና አለመጉደሉ" }, correct: true }
+    - { text: { am: "ዘይቱ ከውሃ ጋር መቀላቀሉ" } }
+    - { text: { am: "ዘይቱ ከከፍተኛው ምልክት በላይ መሙላቱ" } }
+    - { text: { am: "ዘይቱ ከፍሬን ዘይት ጋር መመሳሰሉ" } }
+  explanation: { am: "ዘይት የሚጠቀሙ ክፍሎች ሲፈተሹ ዘይቱ አለመቆሸሹ እና አለመጉደሉ ይረጋገጣል። (📖 3.5.4)" }
+
+- code: q-3.5.4-015
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.4-F11"
+  text: { am: "ዘይት የሚጠቀሙ ክፍሎች ሲፈተሹ የዘይት ፍሳሽ አለመኖሩ መረጋገጥ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የዘይት ፍሳሽ አለመኖሩን ማረጋገጥ ተሽከርካሪውን ከብልሽት ይጠብቃል። (📖 3.5.4)" }
+
+- code: q-3.5.4-016
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F14"
+  text: { am: "ሞተሩ ከሚቀዘቅዝባቸው መንገዶች አንዱ በምንድን ነው?" }
+  options:
+    - { text: { am: "በውሃ" }, correct: true }
+    - { text: { am: "በነዳጅ" } }
+    - { text: { am: "በባትሪ" } }
+    - { text: { am: "በፍሬን ዘይት" } }
+  explanation: { am: "ሞተሩ ከሚቀዘቅዝባቸው መንገዶች አንዱ በውሃ ነው። (📖 3.5.4)" }
+
+- code: q-3.5.4-017
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F15"
+  text: { am: "የሞተር ማቀዝቀዣ ውሃ የሚፈተሸው የት ነው?" }
+  options:
+    - { text: { am: "በራዲያተሩ ወይም በኤክስፓንሽን ታንኩ ውስጥ" }, correct: true }
+    - { text: { am: "በባትሪው ሴሎች ውስጥ" } }
+    - { text: { am: "በፍሬን አየር ማጠራቀሚያ ጋኑ ውስጥ" } }
+    - { text: { am: "በነዳጅ ማጠራቀሚያ ጋኑ (በሰልቫትዮ) ውስጥ" } }
+  explanation: { am: "የሞተሩ ማቀዝቀዣ ውሃ የሚፈተሸው በራዲያተሩ ወይም በኤክስፓንሽን ታንኩ ውስጥ ነው። (📖 3.5.4)" }
+
+- code: q-3.5.4-018
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F15 fact:3.5.4-F16"
+  text: { am: "የሞተር ውሃ ሲፈተሽ መረጋገጥ ያለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "ውሃው ያልጎደለና ያልቆሸሸ፣ ፍሳሽም አለመኖሩ" }, correct: true }
+    - { text: { am: "ውሃው ከሞተር ዘይት ጋር በደንብ መቀላቀሉና መወፈሩ" } }
+    - { text: { am: "ውሃው ከሰልፈሪክ አሲድ ጋር በትክክል መቀላቀሉ" } }
+    - { text: { am: "ራዲያተሩ ሙሉ በሙሉ ባዶና ደረቅ መሆኑ" } }
+  explanation: { am: "ውሃው ያልጎደለ እና ያልቆሸሸ መሆኑ፣ የሚያንጠባጥብ ክፍልም አለመኖሩ መፈተሽ አለበት። (📖 3.5.4)" }
+
+- code: q-3.5.4-019
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F17"
+  text: { am: "በውሃ ፍተሻ ወቅት ከአሽከርካሪው አቅም በላይ የሆነ ጉድለት ቢገኝ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ለባለሙያ ይነገራል" }, correct: true }
+    - { text: { am: "ጉዞው ሳይስተካከል ይቀጥላል" } }
+    - { text: { am: "ራዲያተሩ በነዳጅ ይሞላል" } }
+    - { text: { am: "ጉድለቱ እስከ ዓመታዊ ምርመራ ይቆያል" } }
+  explanation: { am: "በፍተሻ የተገኙ ጉድለቶች ይስተካከላሉ፤ ከአሽከርካሪው አቅም በላይ የሆኑት ለባለሙያ ይነገራሉ። (📖 3.5.4)" }
+
+- code: q-3.5.4-020
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F18"
+  text: { am: "ብዙ መለስተኛ እና ከባድ ተሽከርካሪዎች አየር (ንፋስ) የሚጠቀሙት ለየትኞቹ ክፍሎች ነው?" }
+  options:
+    - { text: { am: "ለፍሬን፣ ለፍሪሲዮን እና ለሌሎች ክፍሎች" }, correct: true }
+    - { text: { am: "ለራዲያተር፣ ለባትሪ እና ለግንባር መብራት" } }
+    - { text: { am: "ለነዳጅ ጋን፣ ለፊውዝ ቦርድ እና ለአምፖል" } }
+    - { text: { am: "ለወንበር፣ ለበር እጀታ እና ለመስታወት" } }
+  explanation: { am: "ብዙ መለስተኛ እና ከባድ ተሽከርካሪዎች ለፍሬን፣ ለፍሪሲዮን እና ለሌሎች ክፍሎች አየር ይጠቀማሉ። (📖 3.5.4)" }
+
+- code: q-3.5.4-021
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F19"
+  text: { am: "በአየር የሚሰራ ፍሬን ባለው ተሽከርካሪ ላይ በአየር ማጠራቀሚያ ጋኑ ውስጥ ያደረው እርጥበት አዘል አየር ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ሞተሩ ተነስቶ በማስተንፈሻው በኩል እንዲወጣ ይደረጋል" }, correct: true }
+    - { text: { am: "ሞተሩ ሳይነሳ እንደነበረ በጋኑ ውስጥ እንዲቆይ ይደረጋል" } }
+    - { text: { am: "ከነዳጅ ጋር ተቀላቅሎ በሞተሩ ውስጥ እንዲቃጠል ይደረጋል" } }
+    - { text: { am: "ወደ ፍሬን ዘይት ጋኑ በቱቦ ተመልሶ እንዲገባ ይደረጋል" } }
+  explanation: { am: "ሞተሩ ተነስቶ በአየር ማጠራቀሚያ ጋኑ ውስጥ ያደረው እርጥበት አዘል አየር በማስተንፈሻው በኩል ይወጣል። (📖 3.5.4)" }
+
+- code: q-3.5.4-022
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F19"
+  text: { am: "በአየር ማጠራቀሚያ ጋን ውስጥ ያደረውን እርጥበት አዘል አየር ማስወጣት ዋና ጥቅሙ ምንድን ነው?" }
+  options:
+    - { text: { am: "የንፋስ ክፍሎች እንዳይበላሹ ይከላከላል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ ፍጆታ በግማሽ ይቀንሳል" } }
+    - { text: { am: "ባትሪውን በአጭር ጊዜ ውስጥ ሙሉ ያደርጋል" } }
+    - { text: { am: "የሞተሩን ሙቀትና ጉልበት በእጅጉ ይጨምራል" } }
+  explanation: { am: "እርጥበት አዘሉን አየር ማስወጣት የንፋስ (የአየር) ክፍሎች እንዳይበላሹ ይከላከላል። (📖 3.5.4)" }
+
+- code: q-3.5.4-023
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F20"
+  text: { am: "በቂ ንፋስ መሞላቱን አሽከርካሪው በምን ያረጋግጣል?" }
+  options:
+    - { text: { am: "የንፋስ ግፊት ጠቋሚ ጌጁን በመከታተል" }, correct: true }
+    - { text: { am: "የነዳጅ መጠን ጠቋሚ ጌጁን ብቻ በመከታተል" } }
+    - { text: { am: "የሞተር ሙቀት ጠቋሚ ጌጁን ብቻ በመከታተል" } }
+    - { text: { am: "የፍጥነት መለኪያውን ንባብ ብቻ በመከታተል" } }
+  explanation: { am: "በቂ ንፋስ መሞላቱ የሚረጋገጠው የንፋስ ግፊት ጠቋሚ ጌጁን በመከታተል ነው። (📖 3.5.4)" }
+
+- code: q-3.5.4-024
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F19 fact:3.5.4-F20"
+  text: { am: "አንድ አሽከርካሪ በአየር የሚሰራ ፍሬን ያለውን ተሽከርካሪ ጠዋት ከማንቀሳቀሱ በፊት የአየር ክፍሉን ይፈትሻል። ትክክለኛው አሰራር የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተሩን አስነስቶ እርጥበቱን ማስወጣት፣ በቂ ንፋስ መሞላቱንም በጌጁ ማየት" }, correct: true }
+    - { text: { am: "ሞተሩን ሳያስነሳ የጋኑን ማስተንፈሻ ዘግቶ ወዲያውኑ መንቀሳቀስ" } }
+    - { text: { am: "እርጥበት አዘሉን አየር በጋኑ ውስጥ ትቶ የፍሬን ዘይቱን መጠን ብቻ መመልከት" } }
+    - { text: { am: "የንፋስ ጌጁን ሳያይ የነዳጅ ጌጁን ብቻ አይቶ ወዲያውኑ መንቀሳቀስ" } }
+  explanation: { am: "ሞተሩ ተነስቶ ያደረው እርጥበት አዘል አየር በማስተንፈሻው ይወጣል፤ ከዚያም በቂ ንፋስ መሞላቱ በንፋስ ግፊት ጌጁ ይረጋገጣል። (📖 3.5.4)" }
+
+- code: q-3.5.4-025
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F21"
+  text: { am: "ጉዞ ከመጀመሩ በፊት በነዳጅ ማጠራቀሚያ ጋኑ (ሰልቫትዮ) ውስጥ ስላለው ነዳጅ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ለጉዞው በቂ መሆኑ" }, correct: true }
+    - { text: { am: "ከጋኑ አፍ በላይ ሞልቶ መፍሰሱ" } }
+    - { text: { am: "ከውሃ ጋር መቀላቀሉ" } }
+    - { text: { am: "ከሞተር ዘይት ጋር መቀላቀሉ" } }
+  explanation: { am: "በነዳጅ ጋኑ ውስጥ ያለው ነዳጅ ለጉዞው በቂ መሆኑ መታየት አለበት። (📖 3.5.4)" }
+
+- code: q-3.5.4-026
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F22"
+  text: { am: "በነዳጅ ፍተሻ ወቅት ከሚረጋገጡት ውስጥ አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የሚያንጠባጥብ ወይም የሚያፈስ ቦታ አለመኖሩ" }, correct: true }
+    - { text: { am: "ነዳጁ ከባትሪ ውሃ ጋር በትክክል መቀላቀሉና መቅጠኑ" } }
+    - { text: { am: "የነዳጅ ጋኑ ክዳን ለአየር ዘወትር ክፍት መሆኑ" } }
+    - { text: { am: "ነዳጁ ከራዲያተር ውሃ ጋር በእኩል መጠን መቀላቀሉ" } }
+  explanation: { am: "የነዳጅ ፍተሻ ነዳጁ ለጉዞ በቂ መሆኑን እና የሚያንጠባጥብ ወይም የሚያፈስ ቦታ አለመኖሩን ያካትታል። (📖 3.5.4)" }
+
+- code: q-3.5.4-027
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F15 fact:3.5.4-F16 fact:3.5.4-F17"
+  text: { am: "አንድ አሽከርካሪ ከጉዞ በፊት ሲፈትሽ የራዲያተሩ ውሃ መጉደሉን እና ከራዲያተሩ ስር ውሃ እንደሚያንጠባጥብ አገኘ፤ የሚያንጠባጥበውን ክፍል መጠገን ግን ከአቅሙ በላይ ነው። ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "የጎደለውን ውሃ ሞልቶ ፍሳሹን ለባለሙያ ማሳወቅ" }, correct: true }
+    - { text: { am: "ውሃ ሳይሞላ እና ለማንም ሳያሳውቅ ጉዞውን እንደተለመደው መጀመር" } }
+    - { text: { am: "በውሃ ፋንታ ነዳጅ ጨምሮ ጉዞውን መቀጠል" } }
+    - { text: { am: "ውሃውን ብቻ ሞልቶ የሚያንጠባጥበውን ክፍል ችላ ብሎ መጓዝ" } }
+  explanation: { am: "በፍተሻ የተገኙ ጉድለቶች በአሽከርካሪው አቅም ይስተካከላሉ፤ ከአቅም በላይ የሆነው ፍሳሽ ደግሞ ለባለሙያ ይነገራል። (📖 3.5.4)" }
+
+- code: q-3.5.4-028
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.4-F08"
+  text: { am: "አንድ አሽከርካሪ ጉዞ ከመጀመሩ በፊት የማቆሚያ መብራቱ መስታወት በጭቃ መቆሸሹን እና አንዱ የፍሬቻ መብራት እንደማይሰራ አስተዋለ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ከጉዞ በፊት መስታወቱን አጽድቶ የፍሬቻ መብራቱን ማስጠገን" }, correct: true }
+    - { text: { am: "የፍሬቻ መብራት በቀን ስለማያስፈልግ ጉዞውን እንደተለመደው መጀመር" } }
+    - { text: { am: "የማቆሚያ መብራቱ እስከ ምሽት ስለማያስፈልግ ሁለቱንም እንዳሉ መተው" } }
+    - { text: { am: "በፍሬቻ ፋንታ ጡሩምባ ብቻ እየተጠቀመ ጉዞውን መቀጠል" } }
+  explanation: { am: "ከጉዞ በፊት እያንዳንዱ መብራት ያልተሰበረ፣ ያልቆሸሸ እና በትክክል የሚሰራ መሆኑ መረጋገጥ አለበት። (📖 3.5.4)" }

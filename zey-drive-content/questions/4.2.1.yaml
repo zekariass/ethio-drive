@@ -1,0 +1,284 @@
+# Questions whose primary book section is 4.2.1 (personal protective equipment).
+# Written in our own words against facts/4.2.1.md. Upserted by code.
+
+- code: q-4.2.1-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F01"
+  text: { am: "የግል የደህንነት መጠበቂያ መሳሪያዎች ምንድን ናቸው?" }
+  options:
+    - { text: { am: "አሽከርካሪው ሰውነቱን ከጉዳት የሚከላከልባቸው አልባሳትና ቁሳቁሶች" }, correct: true }
+    - { text: { am: "ድንገተኛ አደጋ ሲያጋጥም ከውጭ እርዳታ ለማግኘት የሚያገለግሉ ቁሳቁሶች" } }
+    - { text: { am: "ተሽከርካሪው በቆመበት ከስርቆት የሚጠብቁት መሳሪያዎችና ቁልፎች" } }
+    - { text: { am: "የሞተሩን ሙቀት የሚቆጣጠሩና የሚያቀዘቅዙ የተሽከርካሪ ክፍሎች" } }
+  explanation: { am: "የግል የደህንነት መጠበቂያ መሳሪያዎች አሽከርካሪው በስራ ላይ ሰውነቱን ከተለያዩ ጉዳቶች የሚከላከልባቸው አልባሳትና ቁሳቁሶች ናቸው። (📖 4.2.1)" }
+
+- code: q-4.2.1-002
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F01 fact:4.2.1-F08"
+  text: { am: "ከሚከተሉት ውስጥ የግል የደህንነት መጠበቂያ መሳሪያ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "አንጸባራቂ ልብስ" }, correct: true }
+    - { text: { am: "ታኮ" } }
+    - { text: { am: "የእሳት ማጥፊያ መሳሪያ" } }
+    - { text: { am: "የመገናኛ ሬዲዮ" } }
+  explanation: { am: "አንጸባራቂ ልብስ አሽከርካሪው የሚለብሰው የግል መጠበቂያ ነው፤ ታኮ፣ የእሳት ማጥፊያና የመገናኛ ሬዲዮ የጥንቃቄ መሳሪያዎች ናቸው። (📖 4.2.1)" }
+
+- code: q-4.2.1-003
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.1-F02"
+  text: { am: "የእጅ ጓንት ከተለያዩ ባህሪያት ካላቸው ቁሶች ይሰራል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጓንቶች ለተለያየ ጥቅም ስለሚውሉ ከተለያዩ ባህሪያት ካላቸው ቁሶች ይሰራሉ። (📖 4.2.1)" }
+
+- code: q-4.2.1-004
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F03"
+  text: { am: "የእጅ ጓንት መዳፍንና ጣቶችን ከምን ይከላከላል?" }
+  options:
+    - { text: { am: "ከእሳት፣ ከመርዛማ ነገሮችና ከቅዝቃዜ" }, correct: true }
+    - { text: { am: "ከመርዛማ ጭስና ከተላላፊ በሽታዎች" } }
+    - { text: { am: "ከከባድ ግጭት፣ ከመውደቅና ከአጥንት ስብራት" } }
+    - { text: { am: "ከዝናብና ከልብስ መቆሸሽ" } }
+  explanation: { am: "የእጅ ጓንት መዳፍንና ጣቶችን ከእሳት፣ ከመርዛማ ነገሮችና በጣም በሚቀዘቅዝ አካባቢ ከቅዝቃዜ ይከላከላል። (📖 4.2.1)" }
+
+- code: q-4.2.1-005
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F04"
+  text: { am: "የመጀመሪያ ደረጃ የህክምና እርዳታ በሚሰጥበት ጊዜ የእጅ ጓንት ማድረግ ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "እጅ ከደም ጋር እንዳይነካካ ያደርጋል" }, correct: true }
+    - { text: { am: "ተጎጂውን በፍጥነት ለማንሳት ያስችላል" } }
+    - { text: { am: "ቁስሉ ቶሎ እንዲድን ያደርጋል" } }
+    - { text: { am: "ተጎጂው እንዳይበርደው ያደርጋል" } }
+  explanation: { am: "የመጀመሪያ ደረጃ እርዳታ ሲሰጥ ጓንት እጅ ከደም ጋር እንዳይነካካ ይከላከላል። (📖 4.2.1)" }
+
+- code: q-4.2.1-006
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.1-F04"
+  text: { am: "የእጅ ጓንት የሚያገለግለው በጥገና ስራ ወቅት ብቻ ሲሆን የመጀመሪያ እርዳታ ሲሰጥ ጥቅም የለውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጓንት የመጀመሪያ እርዳታ ሲሰጥ እጅ ከደም ጋር እንዳይነካካም ይጠቅማል። (📖 4.2.1)" }
+
+- code: q-4.2.1-007
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F05"
+  text: { am: "አሽከርካሪዎች የሚያደርጉት የደህንነት ጫማ ምን ዓይነት መሆን አለበት?" }
+  options:
+    - { text: { am: "ቁመቱ ከፍ ያለ፣ ቁርጭምጭሚትን የሚሸፍንና ክብደት የሚሸከም" }, correct: true }
+    - { text: { am: "ዝቅተኛ፣ ቀላል ክብደት ያለውና ቁርጭምጭሚትን ጨርሶ የማይሸፍን" } }
+    - { text: { am: "ክፍት፣ ለስላሳና ለእግር አየር በቀላሉ የሚያስገባ" } }
+    - { text: { am: "ረጅም ተረከዝ ያለው፣ ለስላሳና ለእይታ የሚያምር" } }
+  explanation: { am: "የደህንነት ጫማ እግርን ከጉዳት ለመጠበቅ ቁመቱ ከፍ ያለ፣ ቁርጭምጭሚትን የሚሸፍንና ክብደትን የመሸከም አቅም ያለው መሆን አለበት። (📖 4.2.1)" }
+
+- code: q-4.2.1-008
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F05"
+  text: { am: "አንድ የጭነት ተሽከርካሪ አሽከርካሪ ከባድ ዕቃ በሚወርድበት ቦታ ሲሰራ እግሩን ከጉዳት ለመጠበቅ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ቁርጭምጭሚትን የሚሸፍን የደህንነት ጫማ" }, correct: true }
+    - { text: { am: "ቀላልና ክፍት የሆነ ነጠላ ጫማ" } }
+    - { text: { am: "ቀላልና ለመራመድ ምቹ የሆነ የስፖርት ጫማ" } }
+    - { text: { am: "ዝቅተኛና ምቹ የቤት ውስጥ ጫማ" } }
+  explanation: { am: "በስራ ላይ እግር እንዳይጎዳ ቁርጭምጭሚትን የሚሸፍንና ክብደት የሚሸከም የደህንነት ጫማ ማድረግ ያስፈልጋል። (📖 4.2.1)" }
+
+- code: q-4.2.1-009
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F06"
+  text: { am: "ካፖርት በየትኛው የአየር ጠባይ ይለበሳል?" }
+  options:
+    - { text: { am: "በዝናባማና በጣም ቀዝቃዛ የአየር ጠባይ" }, correct: true }
+    - { text: { am: "በሞቃትና በደረቅ የበጋ ወራት የአየር ጠባይ" } }
+    - { text: { am: "በነፋሻማና ሞቃታማ የበጋ ቀን" } }
+    - { text: { am: "ሙቀት በሚበዛበት በማንኛውም ቀን" } }
+  explanation: { am: "ካፖርት በዝናባማና በጣም ቀዝቃዛ የአየር ጠባይ የሚለበስ ልብስ ነው። (📖 4.2.1)" }
+
+- code: q-4.2.1-010
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F08"
+  text: { am: "አንጸባራቂ ልብስ ዋና ጥቅሙ ምንድን ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው በሌሎች በቀላሉ እንዲታይ ያደርጋል" }, correct: true }
+    - { text: { am: "የመተንፈሻ አካላትን ከመርዛማ ጭስና ከበሽታ ይከላከላል" } }
+    - { text: { am: "ጭንቅላትንና አንገትን ከግጭትና ከመውደቅ ጉዳት ይጠብቃል" } }
+    - { text: { am: "እርዳታ ሲሰጥ እጅን ከደም ንክኪ ይከላከላል" } }
+  explanation: { am: "አንጸባራቂ ልብስ አሽከርካሪው በሌሎች አሽከርካሪዎችና የመንገድ ተጠቃሚዎች በቀላሉ እንዲታይና እንዲለይ ያደርጋል። (📖 4.2.1)" }
+
+- code: q-4.2.1-011
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F08"
+  text: { am: "ተሽከርካሪው በምሽት መንገድ ዳር ተበላሽቶ ቢቆምና አሽከርካሪው ወርዶ መስራት ቢኖርበት በሌሎች አሽከርካሪዎች በቀላሉ እንዲታይ የሚረዳው የትኛው ነው?" }
+  options:
+    - { text: { am: "አንጸባራቂ ልብስ" }, correct: true }
+    - { text: { am: "የክረምት ካፖርት" } }
+    - { text: { am: "ጭንብል" } }
+    - { text: { am: "የስራ የእጅ ጓንት" } }
+  explanation: { am: "አንጸባራቂ ልብስ አሽከርካሪው በሌሎች የመንገድ ተጠቃሚዎች በቀላሉ እንዲታይና እንዲለይ ያደርጋል። (📖 4.2.1)" }
+
+- code: q-4.2.1-012
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.1-F09"
+  text: { am: "አንጸባራቂ ልብስ ሌሎች አሽከርካሪው ያለበትን ሁኔታ እንዲረዱ ያግዛል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አንጸባራቂ ልብስ አሽከርካሪው እንዲታይ ከማድረጉም በላይ ያለበትን ሁኔታ ለመረዳት ያግዛል። (📖 4.2.1)" }
+
+- code: q-4.2.1-013
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F10"
+  text: { am: "የጭንቅላት መከላከያ (ሄልሜት) በአብዛኛው የሚጠቀሙበት እነማን ናቸው?" }
+  options:
+    - { text: { am: "የሞተር ሳይክልና የልዩ ተንቀሳቃሽ መሳሪያ አሽከርካሪዎች" }, correct: true }
+    - { text: { am: "የከተማ አውቶቡስና የሚኒባስ ታክሲ አሽከርካሪዎች" } }
+    - { text: { am: "የቤት መኪናና የኮንትራት ታክሲ አሽከርካሪዎች" } }
+    - { text: { am: "የነዳጅ ቦቴና የውሃ ቦቴ ተሽከርካሪ አሽከርካሪዎች" } }
+  explanation: { am: "ሄልሜት በአብዛኛው የሞተር ሳይክልና የልዩ ተንቀሳቃሽ መሳሪያ አሽከርካሪዎች የሚጠቀሙበት የግል መጠበቂያ ነው። (📖 4.2.1)" }
+
+- code: q-4.2.1-014
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F11"
+  text: { am: "ሄልሜት ግጭት ወይም አደጋ ሲደርስ የትኛውን የሰውነት ክፍል ይጠብቃል?" }
+  options:
+    - { text: { am: "ጭንቅላትንና ከአንገት በላይ ያለውን ክፍል" }, correct: true }
+    - { text: { am: "መዳፍንና ጣቶችን ጨምሮ እጅን በሙሉ" } }
+    - { text: { am: "ከወገብ በታች ያለውን እግርንና ቁርጭምጭሚትን" } }
+    - { text: { am: "ከአንገት በታች ያለውን ደረትን፣ ሆድንና ጀርባን" } }
+  explanation: { am: "ሄልሜት ግጭት ወይም አደጋ ሲደርስ ጭንቅላትንና ከአንገት በላይ ያለውን የሰውነት ክፍል ከጉዳት ይጠብቃል። (📖 4.2.1)" }
+
+- code: q-4.2.1-015
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F12"
+  text: { am: "ጭንብል ከምን ለመከላከል ያገለግላል?" }
+  options:
+    - { text: { am: "ከመርዛማ ጭስ፣ ከእሳት ለብለባና ከተላላፊ በሽታዎች" }, correct: true }
+    - { text: { am: "ልብስን ከዝናብ፣ ከቆሻሻና ከከፍተኛ ቅዝቃዜ" } }
+    - { text: { am: "ጭንቅላትንና አንገትን ከግጭት፣ ከመውደቅና ከስብራት" } }
+    - { text: { am: "እርዳታ ሲሰጥ ከደም ንክኪና ከእጅ መቁሰል" } }
+  explanation: { am: "ጭንብል ከመርዛማ ጭስ፣ ፊትን በእሳት ከመለብለብና የመተንፈሻ አካላትን ከተላላፊ በሽታዎች ይከላከላል። (📖 4.2.1)" }
+
+- code: q-4.2.1-016
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F12"
+  text: { am: "አሽከርካሪው መርዛማ ጭስ ባለበት ቦታ ለመስራት ቢገደድ የመተንፈሻ አካላቱን ለመጠበቅ የትኛውን መጠቀም አለበት?" }
+  options:
+    - { text: { am: "ጭንብል" }, correct: true }
+    - { text: { am: "አንጸባራቂ ልብስ" } }
+    - { text: { am: "የደህንነት ጫማ" } }
+    - { text: { am: "ካፖርት" } }
+  explanation: { am: "ጭንብል የመተንፈሻ አካላትን ከመርዛማ ጭስና ከተላላፊ በሽታዎች ለመከላከል ያገለግላል። (📖 4.2.1)" }
+
+- code: q-4.2.1-017
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F04"
+  text: { am: "አንድ አሽከርካሪ በአደጋ ቦታ ደም የሚፈሰውን ተጎጂ ሊረዳ ነው። እጁን ከደም ንክኪ ለመጠበቅ የትኛውን መጠቀም አለበት?" }
+  options:
+    - { text: { am: "የእጅ ጓንት" }, correct: true }
+    - { text: { am: "ጭንብል" } }
+    - { text: { am: "አንጸባራቂ ልብስ" } }
+    - { text: { am: "ሄልሜት" } }
+  explanation: { am: "የእጅ ጓንት የመጀመሪያ ደረጃ እርዳታ በሚሰጥበት ጊዜ እጅ ከደም ጋር እንዳይነካካ ያደርጋል። (📖 4.2.1)" }
+
+- code: q-4.2.1-018
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.1-F10 fact:4.2.1-F11"
+  text: { am: "ልዩ ተንቀሳቃሽ መሳሪያ የሚያሽከረክር ሰው ግጭት ቢደርስበት ጭንቅላቱን ከጉዳት ለመጠበቅ የትኛውን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሄልሜት" }, correct: true }
+    - { text: { am: "ጭንብል" } }
+    - { text: { am: "ካፖርት" } }
+    - { text: { am: "የደህንነት ጫማ" } }
+  explanation: { am: "ሄልሜት በአብዛኛው የሞተር ሳይክልና የልዩ ተንቀሳቃሽ መሳሪያ አሽከርካሪዎች የሚጠቀሙበት ሲሆን ጭንቅላትንና ከአንገት በላይ ያለውን ክፍል ይጠብቃል። (📖 4.2.1)" }

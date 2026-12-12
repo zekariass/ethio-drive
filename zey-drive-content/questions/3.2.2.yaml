@@ -1,0 +1,1365 @@
+# Questions whose primary book section is 3.2.2 (brake types and functions; care of brake and control parts).
+# Written in our own words against the checklist facts/3.2.2.md. Upserted by code.
+# Diagram questions use media figures/3.2/01.png (air-brake system, parts 1–12; part 5 is [CONFIRM] and is not asked).
+
+- code: q-3.2.2-001
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F01"
+  text: { am: "ፍሬን በተሽከርካሪ ላይ የሚያገለግለው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ፍጥነትን ለመቀነስ፣ ተሽከርካሪውን ሙሉ በሙሉ ለማቆምና አቁሞ ለመሄድ" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ወደ ግራ ወይም ወደ ቀኝ በማዞር ወደሚፈለገው አቅጣጫ ለመምራት ብቻ" } }
+    - { text: { am: "የሞተሩን ኃይል ወደ ጎማዎች ለማስተላለፍ" } }
+    - { text: { am: "ማርሽ በሚቀየርበት ጊዜ የሞተሩን ኃይል ከኃይል አስተላላፊ ክፍሎች ለጊዜው ለመለየት" } }
+  explanation: { am: "ፍሬን የተሽከርካሪውን ፍጥነት ለመቀነስ፣ ተሽከርካሪውን ሙሉ በሙሉ ለማቆምና አቁሞ ለመሄድ የሚያገለግል መሳሪያ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-002
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F02"
+  text: { am: "በተሽከርካሪዎች ላይ የሚገኙት ሶስቱ የፍሬን ዓይነቶች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የእግር ፍሬን፣ የእጅ ፍሬን እና ፍሬና ሞተር (ኢንጅን ብሬክ)" }, correct: true }
+    - { text: { am: "የእግር ፍሬን፣ የእጅ ፍሬን እና ፍሪሲዮን" } }
+    - { text: { am: "የእጅ ፍሬን፣ ፍሬና ሞተር እና የነዳጅ መስጫ ፔዳል (አክሰለሬተር)" } }
+    - { text: { am: "የእግር ፍሬን፣ ፍሬና ሞተር እና የመሪ ጥርስ ሳጥን" } }
+  explanation: { am: "በተሽከርካሪዎች ላይ የእግር ፍሬን፣ የእጅ ፍሬን እና ፍሬና ሞተር (ኢንጅን ብሬክ) የሚባሉ የፍሬን ዓይነቶች ይገኛሉ። (📖 3.2.2)" }
+
+- code: q-3.2.2-003
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F03"
+  text: { am: "አሽከርካሪው በጉዞ ላይ እያለ ፍጥነቱን ለመቀነስና ተሽከርካሪውን ለማቆም በዋናነት የሚጠቀመው ፍሬን የቱ ነው?" }
+  options:
+    - { text: { am: "የእግር ፍሬን" }, correct: true }
+    - { text: { am: "የእጅ ፍሬን" } }
+    - { text: { am: "የእጅ ፍሬን ሴፍቲ ቫልቭ" } }
+    - { text: { am: "ሎድ ሴንሲንግ ቫልቭ" } }
+  explanation: { am: "የእግር ፍሬን ፍጥነትን ለመቀነስና ተሽከርካሪን ለማቆም ይረዳል። የእጅ ፍሬን ደግሞ ተሽከርካሪን አቁሞ ለመሄድ ያገለግላል። (📖 3.2.2)" }
+
+- code: q-3.2.2-004
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F04"
+  text: { am: "የእግር ፍሬን እንደ አሰራሩ በስንት ዘዴዎች ሊሰራ ይችላል?" }
+  options:
+    - { text: { am: "በአራት" }, correct: true }
+    - { text: { am: "በሁለት" } }
+    - { text: { am: "በሶስት" } }
+    - { text: { am: "በአምስት" } }
+  explanation: { am: "የእግር ፍሬን በሜካኒካል፣ በዘይት፣ በዘይትና በአየር ቅንብር እንዲሁም በአየር ብቻ፣ በአጠቃላይ በአራት ዘዴዎች ሊሰራ ይችላል። (📖 3.2.2)" }
+
+- code: q-3.2.2-005
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F04"
+  text: { am: "ከሚከተሉት ውስጥ የእግር ፍሬን ከሚሰራባቸው ዘዴዎች ውስጥ የማይመደበው የቱ ነው?" }
+  options:
+    - { text: { am: "በኤሌክትሪክ ብቻ" }, correct: true }
+    - { text: { am: "በዘይትና በአየር ቅንብር" } }
+    - { text: { am: "በአየር ብቻ" } }
+    - { text: { am: "በሜካኒካል" } }
+  explanation: { am: "የእግር ፍሬን በሜካኒካል፣ በዘይት፣ በዘይትና በአየር ቅንብር ወይም በአየር ብቻ ይሰራል። በኤሌክትሪክ ሊሰራ እንደሚችል የተጠቀሰው ፍሬና ሞተር ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-006
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F05"
+  text: { am: "በሜካኒካል የሚሰራ የእግር ፍሬን ፍሬኑ እንዲይዝ የሚያደርገው እንዴት ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪውን ጉልበት ብቻ በመጠቀም በካቦ ወይም በቀጭን የብረት ዘንግ" }, correct: true }
+    - { text: { am: "ማስተር ሲሊንደሩ የፈጠረውን የዘይት ግፊት በፍሬን መስመር በኩል በመጠቀም" } }
+    - { text: { am: "በሞተር ኃይል በሚሰራ ኮምፕሬሰር ተጨምቆ በማጠራቀሚያ ጋኑ የተጠራቀመውን አየር በመጠቀም" } }
+    - { text: { am: "ከሞተሩ የሚወጣውን ጭስ በማፈን" } }
+  explanation: { am: "በሜካኒካል የሚሰራ የእግር ፍሬን የአሽከርካሪውን ጉልበት ብቻ ይጠቀማል፤ ኃይሉ ወደ ፍሬኑ የሚደርሰው በካቦ ወይም በቀጭን የብረት ዘንግ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-007
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F06"
+  text: { am: "በዘይት በሚሰራ የእግር ፍሬን ላይ አሽከርካሪው ፔዳሉን ሲረግጥ የሚገፋውን ዘይት ወደ ከፍተኛ ግፊት የሚቀይረው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "ማስተር ሲሊንደር" }, correct: true }
+    - { text: { am: "ዊል ሲሊንደር" } }
+    - { text: { am: "መላሽ ሞላ (ሪተርን ስፕሪንግ)" } }
+    - { text: { am: "የፍሬን ድራም (ታምቡር)" } }
+  explanation: { am: "ማስተር ሲሊንደር አሽከርካሪው ፔዳሉን ሲረግጥ የሚገፋውን ዘይት ወደ ከፍተኛ ግፊት ይቀይራል፤ ይህ ግፊት በፍሬን ዘይት መስመር በኩል ወደ ዊል ሲሊንደር ይሄዳል። (📖 3.2.2)" }
+
+- code: q-3.2.2-008
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F06 fact:3.2.2-F07 fact:3.2.2-F08"
+  text: { am: "በዘይት በሚሰራ የእግር ፍሬን ላይ ፔዳሉ ሲረገጥ የዘይቱ ግፊት የሚያልፍበት ትክክለኛ ቅደም ተከተል የቱ ነው?" }
+  options:
+    - { text: { am: "ማስተር ሲሊንደር፣ የፍሬን ዘይት መስመር፣ ዊል ሲሊንደር፣ የፍሬን ሸራ" }, correct: true }
+    - { text: { am: "ዊል ሲሊንደር፣ የፍሬን ዘይት መስመር፣ ማስተር ሲሊንደር፣ የፍሬን ሸራ" } }
+    - { text: { am: "የፍሬን ዘይት መስመር፣ ማስተር ሲሊንደር፣ የፍሬን ሸራ፣ ዊል ሲሊንደር" } }
+    - { text: { am: "ማስተር ሲሊንደር፣ ዊል ሲሊንደር፣ የፍሬን ሸራ፣ የፍሬን ዘይት መስመር" } }
+  explanation: { am: "ማስተር ሲሊንደር ዘይቱን ወደ ከፍተኛ ግፊት ይቀይራል፤ ዘይቱ በፍሬን ዘይት መስመር ወደ ዊል ሲሊንደር ይደርሳል፤ የዊል ሲሊንደሩ ፒስተን ደግሞ የፍሬን ሸራውን ይገፋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-009
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F07"
+  text: { am: "በዘይት በሚሰራ የእግር ፍሬን ላይ የፍሬን ዘይት የሚጓጓዝበት ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የፍሬን ዘይት መስመር" }, correct: true }
+    - { text: { am: "መላሽ ሞላ (ሪተርን ስፕሪንግ)" } }
+    - { text: { am: "የፍሬን ድራም (ታምቡር)" } }
+    - { text: { am: "ብሬክ ቻምበር" } }
+  explanation: { am: "የፍሬን ዘይት መስመር የፍሬን ዘይቱ የሚጓጓዝበት መስመር ነው፤ በግፊት የተገፋው ዘይት በዚህ መስመር ወደ ዊል ሲሊንደር ይደርሳል። (📖 3.2.2)" }
+
+- code: q-3.2.2-010
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F08"
+  text: { am: "በዘይት በሚሰራ የእግር ፍሬን ላይ በግፊት የመጣው ዘይት ፒስተኑን ሲያንቀሳቅስ የፍሬን ሸራውን የሚገፋው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "ዊል ሲሊንደር" }, correct: true }
+    - { text: { am: "ማስተር ሲሊንደር" } }
+    - { text: { am: "የፍሬን ዘይት መስመር" } }
+    - { text: { am: "መላሽ ሞላ (ሪተርን ስፕሪንግ)" } }
+  explanation: { am: "በዊል ሲሊንደር ውስጥ በግፊት የመጣው ዘይት ፒስተኑን ያንቀሳቅሳል፤ ፒስተኑም የፍሬን ሸራውን ገፍቶ የፍሬን ድራሙ ወይም ዲስኩ እንዳይዞር ያደርጋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-011
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F08"
+  text: { am: "የዊል ሲሊንደሩ ፒስተን የፍሬን ሸራውን ሲገፋ ምን ይከሰታል?" }
+  options:
+    - { text: { am: "የፍሬን ድራሙ ወይም ዲስኩ እንዳይዞር ይደረጋል" }, correct: true }
+    - { text: { am: "የፍሬን ዘይቱ ወደ ማስተር ሲሊንደር ይመለሳል" } }
+    - { text: { am: "ትርፍ አየር ወደ ውጭ ይወጣል" } }
+    - { text: { am: "የሞተሩ ጭስ እንዳይወጣ ይታፈናል" } }
+  explanation: { am: "የተገፋው የፍሬን ሸራ ከድራሙ ወይም ከዲስኩ ጋር ይጣበቃል፤ በዚህም ድራሙ ወይም ዲስኩ እንዳይዞር ተደርጎ ተሽከርካሪው ፍጥነቱን ይቀንሳል። (📖 3.2.2)" }
+
+- code: q-3.2.2-012
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F09"
+  text: { am: "ወደ ድራሙ ወይም ዲስኩ ተገፍቶ የነበረውን የፍሬን ሸራ ወደ ቦታው የሚመልሰው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "መላሽ ሞላ (ሪተርን ስፕሪንግ)" }, correct: true }
+    - { text: { am: "ዊል ሲሊንደር" } }
+    - { text: { am: "የፍሬን ማስተር ሲሊንደር ፒስተን" } }
+    - { text: { am: "የፍሬን ዘይት መስመር" } }
+  explanation: { am: "መላሽ ሞላ (ሪተርን ስፕሪንግ) ፍሬኑ ሲለቀቅ ወደ ድራሙ ወይም ዲስኩ ተገፍቶ የነበረውን ሸራ ወደ ቦታው ይመልሰዋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-013
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F10"
+  text: { am: "የፍሬን ድራም (ታምቡር) ወይም ዲስክ ተሽከርካሪውን እንዲቆም የሚያደርገው እንዴት ነው?" }
+  options:
+    - { text: { am: "የፍሬን ሸራ በሚፈጥረው የሰበቃ ኃይል ፍጥነቱ በመቀነሱ" }, correct: true }
+    - { text: { am: "ፔዳሉ ሲረገጥ የሚገፋውን ዘይት ወደ ከፍተኛ ግፊት በመቀየር" } }
+    - { text: { am: "ከብሬክ ቻምበር የሚመጣውን አየር ወደ ሜካኒካል ኃይል በመቀየር" } }
+    - { text: { am: "ከሞተሩ የሚወጣውን ጭስ በጭስ ማውጫው አንገት ላይ በማፈን" } }
+  explanation: { am: "የፍሬን ድራሙ ወይም ዲስኩ ከጎማው ጋር የተገናኘ ነው፤ የፍሬን ሸራ ሲጣበቅበት የሚፈጠረው የሰበቃ ኃይል ፍጥነቱን ቀንሶ ተሽከርካሪውን ያቆማል። (📖 3.2.2)" }
+
+- code: q-3.2.2-014
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F11"
+  text: { am: "በአየር በሚሰራ ፍሬን ላይ ከውጭ አየር ስቦ ግፊቱን በመጨመር ወደ አየር ማጠራቀሚያ ጋን የሚልከው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "ኮምፕሬሰር (አየር አማቂ)" }, correct: true }
+    - { text: { am: "የእግር ፍሬን ቫልቭ" } }
+    - { text: { am: "አየር ማስተንፈሻ (ዲስቻርጅ ቫልቭ)" } }
+    - { text: { am: "ብሬክ ቻምበር" } }
+  explanation: { am: "ኮምፕሬሰር (አየር አማቂ) ከውጭ አየር ይስባል፣ ግፊቱን ይጨምራል፣ ከዚያም ወደ አየር ማጠራቀሚያ ጋን ይልከዋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-015
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F11"
+  text: { am: "በአየር የሚሰራ ፍሬን ኮምፕሬሰር (አየር አማቂ) የሚንቀሳቀሰው በምን ኃይል ነው?" }
+  options:
+    - { text: { am: "በሞተር ኃይል" }, correct: true }
+    - { text: { am: "በአሽከርካሪው የእግር ኃይል" } }
+    - { text: { am: "በአየር ማጠራቀሚያ ጋኑ ግፊት" } }
+    - { text: { am: "በፍሬን ዘይት ግፊት" } }
+  explanation: { am: "ኮምፕሬሰሩ በሞተር ኃይል እየተንቀሳቀሰ ከውጭ አየር ይስባል፤ ስለዚህ ሞተሩ ሲሰራ ነው አየር የሚጠራቀመው። (📖 3.2.2)" }
+
+- code: q-3.2.2-016
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F12"
+  text: { am: "በአየር በሚሰራ ፍሬን ላይ ከኮምፕሬሰሩ የሚወጣውን አየር በበቂ መጠን አጠራቅሞ የሚይዘው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "አየር ማጠራቀሚያ ጋን" }, correct: true }
+    - { text: { am: "ብሬክ ቻምበር" } }
+    - { text: { am: "የእግር ፍሬን ቫልቭ" } }
+    - { text: { am: "አየር ማስተንፈሻ (ዲስቻርጅ ቫልቭ)" } }
+  explanation: { am: "አየር ማጠራቀሚያ ጋን ከኮምፕሬሰሩ የሚመጣውን አየር በበቂ መጠን አጠራቅሞ ይይዛል፤ ፍሬን ሲያዝ የሚላከው አየር ከዚህ ጋን ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-017
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F13"
+  text: { am: "በአየር በሚሰራ ፍሬን ላይ የአየር ማስተንፈሻ (ዲስቻርጅ ቫልቭ) ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "ከሚፈለገው በላይ ግፊት እንዳይፈጠር ትርፍ አየሩን ወደ ውጭ ማስወጣት" }, correct: true }
+    - { text: { am: "በሞተር ኃይል ከውጭ አየር ስቦ ግፊቱን በመጨመር ወደ ጋኑ መላክ" } }
+    - { text: { am: "አየሩን ወደ ሜካኒካል ኃይል መቀየር" } }
+    - { text: { am: "በጋኑ የተጠራቀመውን አየር በከፍተኛ ግፊት መስመር ወደ ብሬክ ቻምበር ማስተላለፍ" } }
+  explanation: { am: "የአየር ማስተንፈሻ (ዲስቻርጅ ቫልቭ) በአየር መስመሮችና በማጠራቀሚያ ጋኑ ውስጥ ከሚፈለገው በላይ ግፊት እንዳይፈጠር ትርፍ አየሩን ወደ ውጭ ያስወጣል። (📖 3.2.2)" }
+
+- code: q-3.2.2-018
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F13"
+  text: { am: "በአየር መስመሮችና በአየር ማጠራቀሚያ ጋኑ ውስጥ የአየሩ ግፊት ከሚፈለገው በላይ እንዳይሆን የሚከላከለው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "አየር ማስተንፈሻ ቫልቭ" }, correct: true }
+    - { text: { am: "ኮምፕሬሰር (አየር አማቂ)" } }
+    - { text: { am: "የእግር ፍሬን ቫልቭ" } }
+    - { text: { am: "የፍሬን ማስተር ሲሊንደር" } }
+  explanation: { am: "ትርፍ ግፊትን የሚከላከለው የአየር ማስተንፈሻ (ዲስቻርጅ ቫልቭ) ነው፤ ከሚፈለገው በላይ የሆነውን አየር ወደ ውጭ ያስወጣል። (📖 3.2.2)" }
+
+- code: q-3.2.2-019
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F14"
+  text: { am: "በአየር በሚሰራ ፍሬን ላይ አሽከርካሪው ፔዳሉን ሲረግጥ በጋኑ የተጠራቀመውን አየር ወደ ብሬክ ቻምበር የሚያስተላልፈው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የእግር ፍሬን ቫልቭ" }, correct: true }
+    - { text: { am: "ኮምፕሬሰር (አየር አማቂ)" } }
+    - { text: { am: "አየር ማስተንፈሻ (ዲስቻርጅ ቫልቭ)" } }
+    - { text: { am: "ማስተር ሲሊንደር" } }
+  explanation: { am: "የእግር ፍሬን ቫልቭ አሽከርካሪው ፔዳሉን ሲረግጥ በጋኑ የተጠራቀመውን አየር በከፍተኛ የአየር ግፊት መስመር ወደ ብሬክ ቻምበር ያስተላልፋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-020
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F11 fact:3.2.2-F12 fact:3.2.2-F14 fact:3.2.2-F15"
+  text: { am: "በአየር በሚሰራ የእግር ፍሬን ውስጥ አየሩ የሚያልፍበት ትክክለኛ ቅደም ተከተል የቱ ነው?" }
+  options:
+    - { text: { am: "ኮምፕሬሰር፣ አየር ማጠራቀሚያ ጋን፣ የእግር ፍሬን ቫልቭ፣ ብሬክ ቻምበር" }, correct: true }
+    - { text: { am: "አየር ማጠራቀሚያ ጋን፣ ኮምፕሬሰር፣ ብሬክ ቻምበር፣ የእግር ፍሬን ቫልቭ" } }
+    - { text: { am: "ኮምፕሬሰር፣ የእግር ፍሬን ቫልቭ፣ አየር ማጠራቀሚያ ጋን፣ ብሬክ ቻምበር" } }
+    - { text: { am: "የእግር ፍሬን ቫልቭ፣ ኮምፕሬሰር፣ ብሬክ ቻምበር፣ አየር ማጠራቀሚያ ጋን" } }
+  explanation: { am: "ኮምፕሬሰሩ አየሩን በግፊት ወደ ማጠራቀሚያ ጋኑ ይልካል፤ ፔዳሉ ሲረገጥ የእግር ፍሬን ቫልቭ የተጠራቀመውን አየር ወደ ብሬክ ቻምበር ያስተላልፋል፤ ብሬክ ቻምበሩም ፍሬኑን ያሲዛል። (📖 3.2.2)" }
+
+- code: q-3.2.2-021
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F15"
+  text: { am: "በአየር በሚሰራ ፍሬን ላይ የመጣለትን አየር ወደ ሜካኒካል ኃይል የሚቀይረው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "ብሬክ ቻምበር" }, correct: true }
+    - { text: { am: "የእግር ፍሬን ቫልቭ" } }
+    - { text: { am: "አየር ማጠራቀሚያ ጋን" } }
+    - { text: { am: "ኮምፕሬሰር (አየር አማቂ)" } }
+  explanation: { am: "ብሬክ ቻምበር በከፍተኛ ግፊት መስመር የመጣለትን አየር ወደ ሜካኒካል ኃይል ይቀይራል፤ ይህ ኃይል የፍሬን ሸራውን ይገፋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-022
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F15"
+  text: { am: "ብሬክ ቻምበሩ የጎማውን ፍጥነት የሚቀንሰው እንዴት ነው?" }
+  options:
+    - { text: { am: "የፍሬን ሸራውን ወደ ሁለት አቅጣጫ ገፍቶ ከታምቡሩ ጋር እንዲጣበቅ በማድረግ" }, correct: true }
+    - { text: { am: "ከሞተሩ የሚወጣውን ጭስ በጭስ ማውጫው አንገት ላይ አፍኖ የሞተሩን ዙር በመቀነስ" } }
+    - { text: { am: "የፍሬን ዘይቱን በማስተር ሲሊንደር ወደ ከፍተኛ ግፊት በመቀየር" } }
+    - { text: { am: "ትርፍ አየሩን ወደ ውጭ በማስወጣት" } }
+  explanation: { am: "ብሬክ ቻምበሩ ከአየሩ ያገኘውን ሜካኒካል ኃይል ተጠቅሞ የፍሬን ሸራውን ወደ ሁለት አቅጣጫ ይገፋል፤ ሸራው ከታምቡሩ ጋር ሲጣበቅ የጎማው ፍጥነት ይቀንሳል። (📖 3.2.2)" }
+
+- code: q-3.2.2-023
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F17"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ ቁጥር 1 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "ኮምፕሬሰር" }, correct: true }
+    - { text: { am: "አየር ማድረቂያ ካርትሬጅ" } }
+    - { text: { am: "የእግር ፍሬን ቫልቭ" } }
+    - { text: { am: "ሎድ ሴንሲንግ ቫልቭ" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 1 ኮምፕሬሰር ነው፤ የአየር ፍሬን ስርዓቱ የሚጀምረውም አየር ከሚያመርተው ከዚህ ክፍል ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-024
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F18"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ ቁጥር 2 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "አየር ማስተንፈሻ ቫልቭ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬን ሴፍቲ ቫልቭ" } }
+    - { text: { am: "ኮምፕሬሰር" } }
+    - { text: { am: "የኋላ ጎማዎች ብሬክ ቻምበር" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 2 ከኮምፕሬሰሩ ቀጥሎ ያለው አየር ማስተንፈሻ ቫልቭ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-025
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F19"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ ቁጥር 3 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "አየር ማድረቂያ ካርትሬጅ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬን መቆጣጠሪያ ቫልቭ" } }
+    - { text: { am: "ሎድ ሴንሲንግ ቫልቭ" } }
+    - { text: { am: "የፊት ጎማዎች ብሬክ ቻምበር" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 3 አየር ማድረቂያ ካርትሬጅ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-026
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F20"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ ቁጥር 4 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የሪጀነሬሽን አየር ማጠራቀሚያ ጋን" }, correct: true }
+    - { text: { am: "አየር ማድረቂያ ካርትሬጅ" } }
+    - { text: { am: "የኋላ ጎማዎች ብሬክ ቻምበር (ሰፌቶ)" } }
+    - { text: { am: "የእጅ ፍሬን ሴፍቲ ቫልቭ" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 4 ከአየር ማድረቂያ ካርትሬጁ ስር የሚገኘው የሪጀነሬሽን አየር ማጠራቀሚያ ጋን ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-027
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F22"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ በሁለት ቦታ የሚታየው ቁጥር 6 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "አየር ማጠራቀሚያ ጋን" }, correct: true }
+    - { text: { am: "ኮምፕሬሰር" } }
+    - { text: { am: "ሎድ ሴንሲንግ ቫልቭ" } }
+    - { text: { am: "የፊት ጎማዎች ብሬክ ቻምበር" } }
+  explanation: { am: "ቁጥር 6 አየር ማጠራቀሚያ ጋን ነው፤ በንድፉ ላይ ሁለት የአየር ማጠራቀሚያ ጋኖች ይታያሉ። (📖 3.2.2)" }
+
+- code: q-3.2.2-028
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F23"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ እጀታ ያለው ቁጥር 7 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬን መቆጣጠሪያ ቫልቭ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬን ሴፍቲ ቫልቭ" } }
+    - { text: { am: "የእግር ፍሬን ቫልቭ" } }
+    - { text: { am: "የሪጀነሬሽን አየር ማጠራቀሚያ ጋን" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 7 የእጅ ፍሬን መቆጣጠሪያ ቫልቭ ነው፤ ቁጥር 8 ደግሞ የእጅ ፍሬን ሴፍቲ ቫልቭ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-029
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F24"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ ቁጥር 8 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬን ሴፍቲ ቫልቭ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬን መቆጣጠሪያ ቫልቭ" } }
+    - { text: { am: "ሎድ ሴንሲንግ ቫልቭ" } }
+    - { text: { am: "አየር ማድረቂያ ካርትሬጅ" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 8 የእጅ ፍሬን ሴፍቲ ቫልቭ ነው፤ የእጅ ፍሬን መቆጣጠሪያ ቫልቩ ደግሞ ቁጥር 7 ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-030
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F25"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ ፔዳል ያለው ቁጥር 9 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የእግር ፍሬን ቫልቭ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬን መቆጣጠሪያ ቫልቭ" } }
+    - { text: { am: "አየር ማስተንፈሻ ቫልቭ" } }
+    - { text: { am: "ሎድ ሴንሲንግ ቫልቭ" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 9 የእግር ፍሬን ቫልቭ ነው፤ አሽከርካሪው ፔዳሉን ሲረግጥ የተጠራቀመውን አየር ወደ ብሬክ ቻምበሮቹ ያስተላልፋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-031
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F26"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ ቁጥር 10 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የፊት ጎማዎች ብሬክ ቻምበር" }, correct: true }
+    - { text: { am: "የኋላ ጎማዎች ብሬክ ቻምበር" } }
+    - { text: { am: "አየር ማጠራቀሚያ ጋን" } }
+    - { text: { am: "ኮምፕሬሰር" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 10 የፊት ጎማዎች ብሬክ ቻምበር ነው፤ የኋላ ጎማዎቹ ብሬክ ቻምበር ቁጥር 12 ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-032
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F27"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ ቁጥር 11 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "ሎድ ሴንሲንግ ቫልቭ" }, correct: true }
+    - { text: { am: "የእግር ፍሬን ቫልቭ" } }
+    - { text: { am: "የእጅ ፍሬን ሴፍቲ ቫልቭ" } }
+    - { text: { am: "አየር ማስተንፈሻ ቫልቭ" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 11 ሎድ ሴንሲንግ ቫልቭ ነው። ቁጥር 9 የእግር ፍሬን ቫልቭ፣ ቁጥር 8 ደግሞ የእጅ ፍሬን ሴፍቲ ቫልቭ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-033
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F28"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ ቁጥር 12 የሚያመለክተው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የኋላ ጎማዎች ብሬክ ቻምበር" }, correct: true }
+    - { text: { am: "የፊት ጎማዎች ብሬክ ቻምበር" } }
+    - { text: { am: "የሪጀነሬሽን አየር ማጠራቀሚያ ጋን" } }
+    - { text: { am: "የእጅ ፍሬን መቆጣጠሪያ ቫልቭ" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 12 የኋላ ጎማዎች ብሬክ ቻምበር ነው፤ የፊት ጎማዎቹ ብሬክ ቻምበር ቁጥር 10 ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-034
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  media: figures/3.2/01.png
+  status: published
+  sourceRef: "fact:3.2.2-F17 fact:3.2.2-F25 fact:3.2.2-F26"
+  text: { am: "ምስሉ በአየር የሚሰራ የከባድ ተሽከርካሪ የፍሬን ስርዓትን ያሳያል። በንድፉ ላይ ከቁጥሮቹ እና ከክፍሎቹ ስሞች በትክክል የተዛመደው የቱ ነው?" }
+  options:
+    - { text: { am: "1 ኮምፕሬሰር፣ 9 የእግር ፍሬን ቫልቭ፣ 10 የፊት ጎማዎች ብሬክ ቻምበር" }, correct: true }
+    - { text: { am: "1 ኮምፕሬሰር፣ 9 የእጅ ፍሬን ሴፍቲ ቫልቭ፣ 10 የኋላ ጎማዎች ብሬክ ቻምበር" } }
+    - { text: { am: "1 አየር ማስተንፈሻ ቫልቭ፣ 9 የእግር ፍሬን ቫልቭ፣ 10 ሎድ ሴንሲንግ ቫልቭ" } }
+    - { text: { am: "1 አየር ማድረቂያ ካርትሬጅ፣ 9 ሎድ ሴንሲንግ ቫልቭ፣ 10 የፊት ጎማዎች ብሬክ ቻምበር" } }
+  explanation: { am: "በንድፉ ላይ ቁጥር 1 ኮምፕሬሰር፣ ቁጥር 9 የእግር ፍሬን ቫልቭ፣ ቁጥር 10 ደግሞ የፊት ጎማዎች ብሬክ ቻምበር ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-035
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F29"
+  text: { am: "የእጅ ፍሬን ዋና አገልግሎት ምንድን ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪን ለአጭርም ሆነ ለረጅም ጊዜ አቁሞ ለመሄድ" }, correct: true }
+    - { text: { am: "በቁልቁለት መንገድ ላይ ፍጥነትን ደጋግሞ ለመቀነስ" } }
+    - { text: { am: "በጉዞ ላይ ተሽከርካሪውን በድንገት ለማቆም" } }
+    - { text: { am: "ማርሽ በሚቀየርበት ጊዜ ሞተሩን ከጎማዎች ለመለየት" } }
+  explanation: { am: "የእጅ ፍሬን ተሽከርካሪን ለአጭርም ሆነ ለረጅም ጊዜ አቁሞ ለመሄድ የሚያገለግል መሳሪያ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-036
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F30"
+  text: { am: "የእጅ ፍሬን በምን ዘዴዎች ሊሰራ ይችላል?" }
+  options:
+    - { text: { am: "በሜካኒካል (በካቦ) ወይም በአየር" }, correct: true }
+    - { text: { am: "በዘይት ወይም በኤሌክትሪክ ብቻ" } }
+    - { text: { am: "ከሞተሩ የሚወጣውን ጭስ በማፈን ብቻ" } }
+    - { text: { am: "በዘይትና በአየር ቅንብር ብቻ" } }
+  explanation: { am: "የእጅ ፍሬን በሜካኒካል (በካቦ) ወይም በአየር ሊሰራ ይችላል። (📖 3.2.2)" }
+
+- code: q-3.2.2-037
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F31"
+  text: { am: "ፍሬና ሞተር (ኢንጅን ብሬክ) በብዛት የሚገኘው በምን ዓይነት ተሽከርካሪዎች ላይ ነው?" }
+  options:
+    - { text: { am: "በከባድ ተሽከርካሪዎች ላይ" }, correct: true }
+    - { text: { am: "በባለሁለት እግር ሞተር ሳይክሎች ላይ" } }
+    - { text: { am: "በትናንሽ አውቶሞቢሎች ላይ" } }
+    - { text: { am: "በቀላል ተሳቢዎች ላይ" } }
+  explanation: { am: "ፍሬና ሞተር በብዛት የሚገኘው በከባድ ተሽከርካሪዎች ላይ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-038
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F32"
+  text: { am: "ፍሬና ሞተር (ኢንጅን ብሬክ) የተሽከርካሪውን ፍጥነት ለመቆጣጠር የሚረዳው እንዴት ነው?" }
+  options:
+    - { text: { am: "ከሞተሩ የሚወጣውን ጭስ አፍኖ የሞተሩን ዙር በመቀነስ" }, correct: true }
+    - { text: { am: "የፍሬን ሸራውን በዘይት ግፊት ከድራሙ ጋር በማጣበቅ" } }
+    - { text: { am: "የኋላ ጎማዎችን በካቦ አጥብቆ በመያዝ" } }
+    - { text: { am: "ማርሹን በራሱ ወደ ዜሮ በማድረግ" } }
+  explanation: { am: "ፍሬና ሞተር በቁልቁለት መንገድ ላይ ከሞተሩ የሚወጣውን ጭስ በማፈን የሞተሩን ዙር ይቀንሳል፤ በዚህም የእግር ፍሬንን እያገዘ የተሽከርካሪውን ፍጥነት ይቆጣጠራል። (📖 3.2.2)" }
+
+- code: q-3.2.2-039
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F32"
+  text: { am: "አንድ ከባድ ተሽከርካሪ ረጅም ቁልቁለት መንገድ ሲወርድ የእግር ፍሬኑን ለማገዝ የተሰራው የፍሬን ዓይነት የቱ ነው?" }
+  options:
+    - { text: { am: "ፍሬና ሞተር (ኢንጅን ብሬክ)" }, correct: true }
+    - { text: { am: "የእጅ ፍሬን" } }
+    - { text: { am: "ሎድ ሴንሲንግ ቫልቭ" } }
+    - { text: { am: "መላሽ ሞላ (ሪተርን ስፕሪንግ)" } }
+  explanation: { am: "ፍሬና ሞተር በቁልቁለት መንገድ ላይ የሞተሩን ዙር በመቀነስ ለእግር ፍሬን ተጨማሪ እገዛ ይሰጣል። (📖 3.2.2)" }
+
+- code: q-3.2.2-040
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F33"
+  text: { am: "ፍሬና ሞተር (ኢንጅን ብሬክ) በምን ዘዴዎች ሊሰራ ይችላል?" }
+  options:
+    - { text: { am: "በሜካኒካል፣ በአየር ወይም በኤሌክትሪክ" }, correct: true }
+    - { text: { am: "በዘይት ግፊት፣ በአየር ወይም በካቦ ብቻ" } }
+    - { text: { am: "በሜካኒካል ወይም በዘይት ብቻ" } }
+    - { text: { am: "በዘይትና በአየር ቅንብር ወይም በካቦ ብቻ" } }
+  explanation: { am: "ፍሬና ሞተር በሜካኒካል፣ በአየር ወይም በኤሌክትሪክ ሊሰራ ይችላል። (📖 3.2.2)" }
+
+- code: q-3.2.2-041
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F34"
+  text: { am: "በሜካኒካል ዘዴ በሚሰራ ፍሬና ሞተር ላይ አሽከርካሪው የሞተሩን ፍጥነት ለመቀነስ የሚስበውና የሚመልሰው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የኢንጅን ብሬክ እጀታ" }, correct: true }
+    - { text: { am: "የኢንጅን ብሬክ ኬብል (ዘንግ)" } }
+    - { text: { am: "ኤግዞስት ፓይፕ ቫልቭ" } }
+    - { text: { am: "የእጅ ፍሬን ሴፍቲ ቫልቭ" } }
+  explanation: { am: "የኢንጅን ብሬክ እጀታ አሽከርካሪው የሚስበውና የሚመልሰው ክፍል ነው፤ በጭስ ማውጫው አንገት ላይ ያለውን ቫልቭ ይዘጋል ወይም ይከፍታል። (📖 3.2.2)" }
+
+- code: q-3.2.2-042
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F35"
+  text: { am: "በሜካኒካል ፍሬና ሞተር ላይ የኢንጅን ብሬክ ኬብል (ዘንግ) ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "እጀታውን ከኤግዞስት ቫልቩ ጋር ማገናኘት" }, correct: true }
+    - { text: { am: "ኮምፕሬሰሩን ከአየር ማጠራቀሚያ ጋኑ ጋር ማገናኘት" } }
+    - { text: { am: "የፍሬን ፔዳሉን ከማስተር ሲሊንደሩ ጋር ማገናኘት" } }
+    - { text: { am: "ተሳቢውን ከተሽከርካሪው ጋር ማገናኘት" } }
+  explanation: { am: "የኢንጅን ብሬክ ኬብል (ዘንግ) እጀታውን ከኤግዞስት ቫልቩ ጋር የሚያገናኝ ተጣማጅ ሽቦ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-043
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F36 fact:3.2.2-F39"
+  text: { am: "የፍሬና ሞተር ኤግዞስት ፓይፕ ቫልቭ የሚገኘው የት ነው?" }
+  options:
+    - { text: { am: "ኤግዞስት ማኒፎልዱና ኤግዞስት ፓይፑ በሚገናኙበት ቦታ" }, correct: true }
+    - { text: { am: "በጋቢናው ውስጥ ከፍሬንና ከፍሪሲዮን ፔዳሎቹ አጠገብ" } }
+    - { text: { am: "በአየር ማጠራቀሚያ ጋኑና በኮምፕሬሰሩ መካከል ባለው መስመር ላይ" } }
+    - { text: { am: "በኋላ ጎማዎቹ ብሬክ ቻምበር (ሰፌቶ) ላይ" } }
+  explanation: { am: "ኤግዞስት ፓይፕ ቫልቭ የሚገኘው ኤግዞስት ማኒፎልዱና ኤግዞስት ፓይፑ በሚገናኙበት ቦታ ነው። በጋቢና ውስጥ የሚገኘው ደግሞ የፍሬና ሞተር ፉት ቫልቭ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-044
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F36"
+  text: { am: "አሽከርካሪው ፍሬና ሞተር ሲይዝ ኤግዞስት ፓይፕ ቫልቩ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "የጭስ ማውጫውን አንገት ዘግቶ ጭሱ እንዳይወጣ ያደርጋል" }, correct: true }
+    - { text: { am: "ትርፍ አየሩን ከአየር ማጠራቀሚያ ጋኑ ያስወጣል" } }
+    - { text: { am: "የፍሬን ሸራውን ወደ ታምቡሩ ይገፋል" } }
+    - { text: { am: "ለሞተሩ የሚሰጠውን ነዳጅ ይጨምራል" } }
+  explanation: { am: "ፍሬና ሞተር ሲያዝ ኤግዞስት ፓይፕ ቫልቩ የጭስ ማውጫውን አንገት ይዘጋል፤ ጭሱ መውጣት ስለማይችል የሞተሩ ዙር ይቀንሳል። (📖 3.2.2)" }
+
+- code: q-3.2.2-045
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F37"
+  text: { am: "በአየር ዘዴ በሚሰራ ፍሬና ሞተር ላይ በጋቢና ውስጥ የሚገኘውና አሽከርካሪው የሚረግጠው ቫልቭ የቱ ነው?" }
+  options:
+    - { text: { am: "የፍሬና ሞተር ፉት ቫልቭ" }, correct: true }
+    - { text: { am: "ኤግዞስት ፓይፕ ቫልቭ" } }
+    - { text: { am: "የአየር ማስተንፈሻ ቫልቭ" } }
+    - { text: { am: "ሎድ ሴንሲንግ ቫልቭ" } }
+  explanation: { am: "የፍሬና ሞተር ፉት ቫልቭ በጋቢና ውስጥ ይገኛል፤ አሽከርካሪው ሲረግጠው ከፍተኛ ግፊት ያለው አየር ተልኮ የኤግዞስት ቫልቩ ይዘጋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-046
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F38"
+  text: { am: "በአየር የሚሰራ ፍሬና ሞተር የኤግዞስት ቫልቩን ከዘጋ በኋላ የጎማዎቹ ፍጥነት የሚቀንሰው እንዴት ነው?" }
+  options:
+    - { text: { am: "በሲሊንደሩ ውስጥ የአየርና የጋዝ መጨናነቅ ተፈጥሮ የሞተሩ ፍጥነት ሲቀንስ በኃይል አስተላላፊ ክፍሎች በኩል" }, correct: true }
+    - { text: { am: "ብሬክ ቻምበሩ አየሩን ወደ ሜካኒካል ኃይል ቀይሮ የፍሬን ሸራውን ወደ ሁለት አቅጣጫ ገፍቶ ከታምቡሩ ጋር ሲያጣብቅ" } }
+    - { text: { am: "ማስተር ሲሊንደሩ የፍሬን ዘይቱን ወደ ከፍተኛ ግፊት ቀይሮ በፍሬን ዘይት መስመር በኩል ወደ ዊል ሲሊንደሮች ሲልክ" } }
+    - { text: { am: "የእጅ ፍሬን መቆጣጠሪያ ቫልቩ በካቦ አማካኝነት የኋላ ጎማዎቹን አጥብቆ ሲይዝ" } }
+  explanation: { am: "የኤግዞስት ቫልቩ ሲዘጋ በሲሊንደሩ ውስጥ የአየርና የጋዝ መጨናነቅ ይፈጠራል፤ የሞተሩ ፍጥነት ይቀንሳል፤ ይህም በኃይል አስተላላፊ ክፍሎች በኩል የጎማዎቹን ፍጥነት ይቀንሳል። (📖 3.2.2)" }
+
+- code: q-3.2.2-047
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F39"
+  text: { am: "በአየር ዘዴ በሚሰራ ፍሬና ሞተር ላይ የአየር መተላለፊያ ቱቦ ምን ያገለግላል?" }
+  options:
+    - { text: { am: "የኤግዞስት ቫልቩን ለመዝጋት አየር የሚሄድበት መስመር ነው" }, correct: true }
+    - { text: { am: "ከሞተሩ የሚወጣው ጭስ ወደ ውጭ የሚወጣበት መስመር ነው" } }
+    - { text: { am: "የፍሬን ዘይት ከማስተር ሲሊንደር ወደ ዊል ሲሊንደር የሚሄድበት መስመር ነው" } }
+    - { text: { am: "ከውጭ የሚሳብ አየር ወደ ኮምፕሬሰሩ የሚገባበት መስመር ነው" } }
+  explanation: { am: "የአየር መተላለፊያ ቱቦው ኢንጅን ብሬክ ሲያዝ በኤግዞስት ማኒፎልዱና በኤግዞስት ፓይፑ መካከል ያለውን ቫልቭ ለመዝጋት አየር የሚሄድበት መስመር ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-048
+  type: TRUE_FALSE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.2.2-F40"
+  text: { am: "በአየር ዘዴ በሚሰራ ፍሬና ሞተር ላይ ኤግዞስት ፓይፕ ቫልቩ ኢንጅን ብሬክ ሲያዝ ይዘጋል፤ ሲለቀቅ ደግሞ ይከፈታል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ኢንጅን ብሬክ ሲያዝ ቫልቩ ተዘግቶ ጭሱን ያፍናል፤ ሲለቀቅ ደግሞ ተከፍቶ ጭሱ እንደተለመደው ይወጣል። (📖 3.2.2)" }
+
+- code: q-3.2.2-049
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F42"
+  text: { am: "በአየር ዘዴ በሚሰራ ፍሬና ሞተር ላይ ኢንጅን ብሬኩ ሲለቀቅ ወደ ኤግዞስት ፓይፑ የሄደውን አየር ወደ ውጭ የሚያስወጣው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የአየር ማስተንፈሻ ቫልቭ" }, correct: true }
+    - { text: { am: "የፍሬና ሞተር ፉት ቫልቭ" } }
+    - { text: { am: "የአየር መተላለፊያ ቱቦ" } }
+    - { text: { am: "የኢንጅን ብሬክ እጀታ" } }
+  explanation: { am: "ኢንጅን ብሬኩ ሲለቀቅ የአየር ማስተንፈሻ ቫልቩ ወደ ኤግዞስት ፓይፑ የሄደውን አየር ወደ ውጭ ያስወጣል። (📖 3.2.2)" }
+
+- code: q-3.2.2-050
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F43"
+  text: { am: "በዘይት የሚሰራ ፍሬን ያለው ተሽከርካሪ የፍሬን ዘይቱ በቂ ካልሆነ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በቂ ዘይት እስኪኖረው ድረስ ተሽከርካሪውን አለማሽከርከር" }, correct: true }
+    - { text: { am: "ፍጥነቱን ቀንሶ ጉዞውን መቀጠል" } }
+    - { text: { am: "የእግር ፍሬኑን ትቶ በእጅ ፍሬን ብቻ እየተጠቀመ ጉዞውን መቀጠል" } }
+    - { text: { am: "የእግር ፍሬኑን ሳይጠቀም ፍሬና ሞተርን ብቻ እየተጠቀመ መንዳት" } }
+  explanation: { am: "በዘይት የሚሰራ ፍሬን በቂ ዘይት ሳይኖረው ተሽከርካሪውን ማሽከርከር አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-051
+  type: TRUE_FALSE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.2.2-F44"
+  text: { am: "የፍሬን ዘይት እያፈሰሰ ቢሆንም ፍሬኑ እስከያዘ ድረስ ተሽከርካሪውን ማሽከርከር ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የፍሬን ዘይት እያፈሰሰ ተሽከርካሪውን ማሽከርከር አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-052
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F45"
+  text: { am: "አንድ አሽከርካሪ በዘይት በሚሰራ ፍሬን ላይ የፍሬን ፔዳሉ ላልቶ እንዳለ አስተዋለ። ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ችግሩ እስኪስተካከል ተሽከርካሪውን አለማሽከርከር" }, correct: true }
+    - { text: { am: "ፔዳሉን ደጋግሞ እየረገጠ ጉዞውን መቀጠል" } }
+    - { text: { am: "የእጅ ፍሬኑን ብቻ እየተጠቀመ መንዳት" } }
+    - { text: { am: "ማርሹን ዜሮ ላይ አድርጎ በዝግታ መንዳት" } }
+  explanation: { am: "በዘይት በሚሰራ ፍሬን ላይ ፔዳሉ ላልቶ እያለ ማሽከርከር አይገባም፤ ፍሬኑ በሚገባ ላይዝ ይችላል። (📖 3.2.2)" }
+
+- code: q-3.2.2-053
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F46"
+  text: { am: "በአየር የሚሰራ ፍሬን ያለው ተሽከርካሪ ጉዞ ከመጀመሩ በፊት አሽከርካሪው በዳሽ ቦርዱ ላይ ምን ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "የአየር ግፊት ጌጁ በቂ አየር ማሳየቱን" }, correct: true }
+    - { text: { am: "የአየር ግፊት ጌጁ ዜሮ ወይም ዝቅተኛ ማሳየቱን" } }
+    - { text: { am: "የሞተሩ ዙር መለኪያ ከፍተኛ ዙር ማሳየቱን" } }
+    - { text: { am: "የእጅ ፍሬን አመልካች መብራቱ መጥፋቱን ብቻ" } }
+  explanation: { am: "የአየር ግፊት ጌጁ በቂ አየር መኖሩን ሳያሳይ ማሽከርከር አይገባም፤ በቂ አየር ከሌለ የአየር ፍሬኑ በሚገባ አይሰራም። (📖 3.2.2)" }
+
+- code: q-3.2.2-054
+  type: SINGLE_CHOICE
+  topic: technology.air-brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F47"
+  text: { am: "በአየር ፍሬን ተሽከርካሪ ላይ ጉዞ ከመጀመሩ በፊት ስለ አየር ግፊት ማስተንፈሻው ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "በተገቢው ጊዜ እያስተነፈሰ መሆኑ" }, correct: true }
+    - { text: { am: "ሁልጊዜ ተዘግቶ ምንም አየር እንዳይወጣ ማድረጉ" } }
+    - { text: { am: "ሁልጊዜ ተከፍቶ አየሩን በሙሉ ማስወጣቱ" } }
+    - { text: { am: "ከኮምፕሬሰሩ ተነቅሎ መቀመጡ" } }
+  explanation: { am: "የአየር ግፊት ማስተንፈሻው በተገቢው ጊዜ እያስተነፈሰ መሆኑን ሳያረጋግጡ ጉዞ መጀመር አይገባም፤ ተግባሩ ከሚፈለገው በላይ ግፊት እንዳይፈጠር ትርፍ አየሩን ማስወጣት ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-055
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F48"
+  text: { am: "በቁልቁለት መንገድ ላይ ከሚደረጉ የፍሬን ጥንቃቄዎች ውስጥ መወገድ ያለበት ልምድ የቱ ነው?" }
+  options:
+    - { text: { am: "የእግር ፍሬንን ደጋግሞ መጠቀም" }, correct: true }
+    - { text: { am: "ፍሬና ሞተርን ያዝ ለቀቅ እያደረጉ መጠቀም" } }
+    - { text: { am: "ማርሽ አስገብቶ መውረድ" } }
+    - { text: { am: "ሞተሩን አስነስቶ መውረድ" } }
+  explanation: { am: "በቁልቁለት መንገድ ላይ የእግር ፍሬንን ደጋግሞ መጠቀም አይገባም፤ ይልቁንም ፍሬና ሞተርን ያዝ ለቀቅ እያደረጉ መጠቀም ይመከራል። (📖 3.2.2)" }
+
+- code: q-3.2.2-056
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F49"
+  text: { am: "ፍሬኑ በሞተር ኃይል የሚታገዝ ተሽከርካሪ ላይ ከማይፈቀዱት ተግባሮች አንዱ የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተሩን አጥፍቶ ማሽከርከር" }, correct: true }
+    - { text: { am: "የፍሬን ዘይቱን መጠን መፈተሽ" } }
+    - { text: { am: "ማርሽ አስገብቶ የእጅ ፍሬኑን መልቀቅ" } }
+    - { text: { am: "ሙሉ በሙሉ ከቆመ በኋላ የእጅ ፍሬን መያዝ" } }
+  explanation: { am: "በሞተር ኃይል የሚታገዝ ፍሬን ባለው ተሽከርካሪ ላይ ሞተሩን አጥፍቶ ማሽከርከር አይገባም፤ ሞተሩ ሲጠፋ ፍሬኑ የሚያገኘው እገዛ ይቋረጣል። (📖 3.2.2)" }
+
+- code: q-3.2.2-057
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F50"
+  text: { am: "በቁልቁለት መንገድ ላይ ማርሹን በተመለከተ ትክክለኛው አሰራር የቱ ነው?" }
+  options:
+    - { text: { am: "ማርሹን ዜሮ (ነጻ) ላይ አድርጎ አለማሽከርከር" }, correct: true }
+    - { text: { am: "ነዳጅ ለመቆጠብ ማርሹን ዜሮ ላይ ማድረግ" } }
+    - { text: { am: "ማርሹን ዜሮ ላይ አድርጎ የእግር ፍሬንን ብቻ መጠቀም" } }
+    - { text: { am: "ማርሹን ዜሮ ላይ አድርጎ ሞተሩን ማጥፋት" } }
+  explanation: { am: "በቁልቁለት መንገድ ላይ ማርሹን ዜሮ (ነጻ) ላይ አድርጎ ማሽከርከር አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-058
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F51"
+  text: { am: "አንድ አሽከርካሪ በጉዞ ላይ እያለ የፍሬን አካባቢውና የፍሬን ድራሙ (ታምቡሩ) ከመጠን በላይ መሞቁን አስተዋለ። ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ማሽከርከሩን አለመቀጠል" }, correct: true }
+    - { text: { am: "ፍሬኑን ደጋግሞ እየረገጠ ጉዞውን መቀጠል" } }
+    - { text: { am: "ማርሹን ዜሮ ላይ አድርጎ መቀጠል" } }
+    - { text: { am: "ፍጥነቱን ጨምሮ መድረሻው ቶሎ መድረስ" } }
+  explanation: { am: "በጉዞ ላይ የፍሬን አካባቢውና የፍሬን ድራሙ ከመጠን በላይ ሲሞቁ ማሽከርከሩን መቀጠል አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-059
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F52"
+  text: { am: "አሽከርካሪው የእጅ ፍሬንን መያዝ ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ሙሉ በሙሉ ከቆመ በኋላ" }, correct: true }
+    - { text: { am: "ተሽከርካሪው እየተንቀሳቀሰ ፍጥነቱን ለመቀነስ" } }
+    - { text: { am: "በቁልቁለት መንገድ ላይ እየወረደ እያለ" } }
+    - { text: { am: "ማርሽ በሚቀይርበት ጊዜ" } }
+  explanation: { am: "ተሽከርካሪው ሙሉ በሙሉ ሳይቆም የእጅ ፍሬንን መያዝ አይገባም፤ የእጅ ፍሬን የቆመን ተሽከርካሪ አቁሞ ለመሄድ የሚያገለግል ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-060
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F53"
+  text: { am: "አሽከርካሪው ተሽከርካሪውን አቁሞ ከመሄዱ በፊት ምን ማረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "የእጅ ፍሬኑ በደንብ መያዙን" }, correct: true }
+    - { text: { am: "የአየር ግፊት ጌጁ ዜሮ ማሳየቱን" } }
+    - { text: { am: "ፍሬና ሞተሩ መያዙን" } }
+    - { text: { am: "የፍሬን ፔዳሉ ላልቶ መቅረቱን" } }
+  explanation: { am: "የእጅ ፍሬኑ በደንብ መያዙን ሳያረጋግጡ ተሽከርካሪውን አቁሞ መሄድ አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-061
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F54"
+  text: { am: "አሽከርካሪው ጉዞ ሲጀምር የእጅ ፍሬኑን መልቀቅ ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ማርሽ ካስገባ በኋላ" }, correct: true }
+    - { text: { am: "ሞተሩን ከማስነሳቱ በፊት" } }
+    - { text: { am: "ማርሹን ዜሮ ላይ እንዳደረገ" } }
+    - { text: { am: "ተሽከርካሪው መንቀሳቀስ ከጀመረ በኋላ" } }
+  explanation: { am: "ጉዞ ሲጀመር ማርሽ ሳይገባ የእጅ ፍሬንን መልቀቅ አይገባም፤ በመጀመሪያ ማርሽ ይገባል፤ ከዚያ የእጅ ፍሬኑ ይለቀቃል። (📖 3.2.2)" }
+
+- code: q-3.2.2-062
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F55"
+  text: { am: "በቁልቁለት መንገድ ላይ ፍሬና ሞተርን (ኢንጅን ብሬክን) እንዴት መጠቀም ይገባል?" }
+  options:
+    - { text: { am: "ያዝ ለቀቅ እያደረጉ" }, correct: true }
+    - { text: { am: "ቁልቁለቱ እስኪያልቅ ሳይለቁ ይዞ" } }
+    - { text: { am: "ማርሹን ዜሮ ላይ አድርጎ" } }
+    - { text: { am: "ሞተሩን አጥፍቶ" } }
+  explanation: { am: "በቁልቁለት መንገድ ላይ ፍሬና ሞተርን ያዝ ለቀቅ እያደረጉ መጠቀም ይገባል። (📖 3.2.2)" }
+
+- code: q-3.2.2-063
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F55 fact:3.2.2-F48 fact:3.2.2-F50"
+  text: { am: "አንድ ከባድ ተሽከርካሪ ረጅም ቁልቁለት መንገድ እየወረደ ነው። ከሚከተሉት ውስጥ ትክክለኛው አነዳድ የቱ ነው?" }
+  options:
+    - { text: { am: "ማርሽ ይዞ ፍሬና ሞተርን ያዝ ለቀቅ እያደረጉ መጠቀም" }, correct: true }
+    - { text: { am: "ማርሹን ዜሮ ላይ አድርጎ የእግር ፍሬንን ደጋግሞ መጠቀም" } }
+    - { text: { am: "ሞተሩን አጥፍቶ በእጅ ፍሬን መቆጣጠር" } }
+    - { text: { am: "የእግር ፍሬኑን ሳይለቁ ረግጦ መውረድ" } }
+  explanation: { am: "በቁልቁለት ላይ ማርሹን ዜሮ ማድረግ፣ የእግር ፍሬንን ደጋግሞ መጠቀምና ሞተሩን ማጥፋት አይገባም። ፍሬና ሞተርን ያዝ ለቀቅ እያደረጉ መጠቀም ይገባል። (📖 3.2.2)" }
+
+- code: q-3.2.2-064
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F56"
+  text: { am: "የፍሬን ዘይት እንዴት መቀመጥ አለበት?" }
+  options:
+    - { text: { am: "ከውሃና ከርጥበት ርቆ" }, correct: true }
+    - { text: { am: "ከውሃ ጋር ተቀላቅሎ" } }
+    - { text: { am: "ክዳኑ ተከፍቶ እንዲናፈስ" } }
+    - { text: { am: "ከመሪ ዘይት ጋር በአንድ ዕቃ" } }
+  explanation: { am: "የፍሬን ዘይት ከውሃና ከርጥበት ርቆ መቀመጥ አለበት። (📖 3.2.2)" }
+
+- code: q-3.2.2-065
+  type: TRUE_FALSE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.2.2-F57"
+  text: { am: "አገልግሎቱን የጨረሰ የፍሬን ዘይትን አጣርቶ መልሶ መጠቀም ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አገልግሎቱን የጨረሰ የፍሬን ዘይትን መልሶ መጠቀም አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-066
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F58"
+  text: { am: "የፍሬን ዘይትን በተመለከተ ከሚከተሉት ውስጥ መደረግ የሌለበት የቱ ነው?" }
+  options:
+    - { text: { am: "የተለያዩ ዓይነት የፍሬን ዘይቶችን ማደባለቅ" }, correct: true }
+    - { text: { am: "ዘይቱን ከውሃና ከርጥበት አርቆ ማስቀመጥ" } }
+    - { text: { am: "የዘይቱ መጠን በቂ መሆኑን መፈተሽ" } }
+    - { text: { am: "ዘይት እያፈሰሰ መሆኑን መመልከት" } }
+  explanation: { am: "የተለያዩ ዓይነት የፍሬን ዘይቶችን ማደባለቅ አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-067
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F59"
+  text: { am: "ሞተርን ለማስነሳት ወይም ለማጥፋት በተመለከተ ከሚከተሉት ውስጥ መሞከር የሌለበት የቱ ነው?" }
+  options:
+    - { text: { am: "የኤሌክትሪክ ገመዶችን በማቀጣጠል ሞተሩን ማስነሳት ወይም ማጥፋት" }, correct: true }
+    - { text: { am: "ቁልፉን ተጠቅሞ ሞተሩን ማስነሳት" } }
+    - { text: { am: "ማርሹን ዜሮ ላይ አድርጎ ፍሪሲዮን ረግጦ ሞተሩን በቁልፍ ማስነሳት" } }
+    - { text: { am: "ተሽከርካሪው ሙሉ በሙሉ ከቆመ በኋላ ሞተሩን በቁልፍ ማጥፋት" } }
+  explanation: { am: "የኤሌክትሪክ ገመዶችን በማቀጣጠል ሞተርን ለማስነሳትም ሆነ ለማጥፋት መሞከር አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-068
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F60"
+  text: { am: "በነዳጅ መስጫ ፔዳሉ ላይ የፕላስቲክ ጎሚኒ የሚደረገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "እግር እንዳያዳልጥ" }, correct: true }
+    - { text: { am: "ፔዳሉ እንዳይሞቅ" } }
+    - { text: { am: "ነዳጅ እንዲቆጠብ" } }
+    - { text: { am: "ፔዳሉ ቀለሙን እንዳይለቅ" } }
+  explanation: { am: "በነዳጅ መስጫ ፔዳሉ ላይ የፕላስቲክ ጎሚኒ የሚደረገው የአሽከርካሪው እግር እንዳያዳልጥ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-069
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F61"
+  text: { am: "የነዳጅ መስጫ ፔዳሉ ስፕሪንግ ውጥረት መፈተሽ ያለበት ምን አደጋ ለመከላከል ነው?" }
+  options:
+    - { text: { am: "ፔዳሉ ነዳጅ እንደሰጠ እንዳይቀር" }, correct: true }
+    - { text: { am: "የፍሬን ዘይቱ ከመስመሩ እንዳያፈስ" } }
+    - { text: { am: "የፍሪሲዮን ሸራው በፍጥነት እንዳይበላ" } }
+    - { text: { am: "የመሪ ዘይቱ ከቋቱ ውስጥ እንዳይቀንስ" } }
+  explanation: { am: "የነዳጅ መስጫ ፔዳሉ ስፕሪንግ ከወለቀ ፔዳሉ ነዳጅ እንደሰጠ ሊቀር ይችላል፤ ስለዚህ የስፕሪንጉን ውጥረት መፈተሽ ያስፈልጋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-070
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F62"
+  text: { am: "ማርሽን በተመለከተ ትክክለኛው አጠቃቀም የቱ ነው?" }
+  options:
+    - { text: { am: "በአግባቡና በቅደም ተከተል መጨመርና መቀነስ" }, correct: true }
+    - { text: { am: "ማርሾችን እየዘለሉ በፍጥነት መቀየር" } }
+    - { text: { am: "ሁልጊዜ በአንድ ማርሽ ብቻ መንዳት" } }
+    - { text: { am: "ፍሪሲዮን ሳይረግጡ ማርሽ መቀየር" } }
+  explanation: { am: "ማርሽን በአግባቡና በቅደም ተከተል መጨመርና መቀነስ ለመቆጣጠሪያ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-071
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F63"
+  text: { am: "አሽከርካሪው ማርሽ በሚቀይርበት ጊዜ የፍሪሲዮን ፔዳሉን እንዴት መጠቀም አለበት?" }
+  options:
+    - { text: { am: "በአግባቡ መርገጥና መልቀቅ" }, correct: true }
+    - { text: { am: "ሳይረግጡ ማርሹን ብቻ መቀየር" } }
+    - { text: { am: "ረግጦ ሳይለቁ መንዳቱን መቀጠል" } }
+    - { text: { am: "በግማሽ ረግጦ ነዳጅ መጨመር" } }
+  explanation: { am: "ማርሽ ሲቀየር የፍሪሲዮን ፔዳሉን በአግባቡ መርገጥና መልቀቅ ያስፈልጋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-072
+  type: TRUE_FALSE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.2.2-F64"
+  text: { am: "በጉዞ ላይ እግርን በፍሪሲዮን ፔዳል ላይ አሳርፎ ማሽከርከር ተገቢ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እግርን በፍሪሲዮን ፔዳል ላይ አሳርፎ ማሽከርከር አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-073
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F65"
+  text: { am: "ለመሪ ክፍሎች ከሚደረጉ ጥንቃቄዎች ውስጥ ትክክለኛው የቱ ነው?" }
+  options:
+    - { text: { am: "ንጹህ አድርጎ መያዝና መገናኛዎቻቸው ላይ በቂ ግሪስ ማድረግ" }, correct: true }
+    - { text: { am: "ግሪስ አቧራ ስለሚስብ መገናኛ ቦታዎቻቸውን ከግሪስ ነጻ ማድረግ" } }
+    - { text: { am: "ክፍሎቹን በየጊዜው በፍሬን ዘይት አጥቦ እርጥብ ማድረግ" } }
+    - { text: { am: "የላሉ ክፍሎችን ሳያጠብቁ እስከ ዓመታዊ ምርመራ መተው" } }
+  explanation: { am: "የመሪ ክፍሎችን ንጹህ አድርጎ መያዝና መገናኛ ቦታዎቻቸው ላይ በቂ ግሪስ ማድረግ ያስፈልጋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-074
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F66"
+  text: { am: "በማንዋል (ሜካኒካል) በሚሰራ መሪ ላይ በተወሰነ ጊዜ እየተፈተሸ ዘይት መጨመር ያለበት የት ነው?" }
+  options:
+    - { text: { am: "በመሪ ጥርስ ሳጥኑ ውስጥ" }, correct: true }
+    - { text: { am: "በመሪ መዘውሩ ውስጥ" } }
+    - { text: { am: "በማስተር ሲሊንደሩ ውስጥ" } }
+    - { text: { am: "በአየር ማጠራቀሚያ ጋኑ ውስጥ" } }
+  explanation: { am: "በማንዋል በሚሰራ መሪ ላይ የመሪ ጥርስ ሳጥኑን ዘይት በተወሰነ ጊዜ እየፈተሹ መጨመር ያስፈልጋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-075
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F67"
+  text: { am: "የፊት ጎማዎችን በተመለከተ ለመሪ ደህንነት ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "አቀማመጣቸው ትክክል መሆኑን ማየትና የላሉ ክፍሎች ካሉ ማጥበቅ" }, correct: true }
+    - { text: { am: "የላሉ ክፍሎችን ሳይነኩ እስከሚቀጥለው ዓመታዊ የቴክኒክ ምርመራ መጠበቅ" } }
+    - { text: { am: "ንፋሳቸውን ከሚመከረው በታች ማድረግ" } }
+    - { text: { am: "አቀማመጣቸውን ሳያዩ ያረጁትን ጎማዎች ብቻ በአዲስ መቀየር" } }
+  explanation: { am: "የፊት ጎማዎች አቀማመጥ ትክክለኛነት መታየት አለበት፤ የላሉ ክፍሎች ካሉም መጥበቅ አለባቸው። (📖 3.2.2)" }
+
+- code: q-3.2.2-076
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F68"
+  text: { am: "በመሪው ላይ ተጽዕኖ ስለሚያሳድሩ ጎማዎችን ዘወትር መፈተሽ የሚያስፈልገው በምን ምክንያት ነው?" }
+  options:
+    - { text: { am: "የጎማ ንፋስ ማነስና የጎማ ጥርስ ያልተመጣጠነ መበላት" }, correct: true }
+    - { text: { am: "የፍሬን ዘይት ከውሃና ከርጥበት ጋር መቀላቀል" } }
+    - { text: { am: "የአየር ማጠራቀሚያ ጋን ግፊት ከሚፈለገው በላይ መጨመር" } }
+    - { text: { am: "የነዳጅ መስጫ ፔዳል ስፕሪንግ ውጥረት መጨመርና መቀነስ" } }
+  explanation: { am: "የጎማ ንፋስ ማነስና የጎማ ጥርስ ያልተመጣጠነ መበላት በመሪው ላይ ተጽዕኖ ያሳድራሉ፤ ስለዚህ ጎማዎችን ዘወትር መፈተሽና በየጊዜው ማዟዟር ያስፈልጋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-077
+  type: TRUE_FALSE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.2.2-F68"
+  text: { am: "የጎማዎች ንፋስ መጠንና የጥርሳቸው አበላል በመሪው ላይ ምንም ተጽዕኖ የለውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የጎማ ንፋስ ማነስና የጎማ ጥርስ ያልተመጣጠነ መበላት በመሪው ላይ ተጽዕኖ ያሳድራሉ፤ ጎማዎችን ዘወትር መፈተሽና ማዟዟር ያስፈልጋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-078
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F69"
+  text: { am: "ጭነትን በተመለከተ ለመሪ ደህንነት ትክክለኛው አሰራር የቱ ነው?" }
+  options:
+    - { text: { am: "ከተፈቀደው በላይ አለመጫንና ጭነቱን አስተካክሎ መጫን" }, correct: true }
+    - { text: { am: "ጭነቱን ለማውረድ እንዲመች በአንድ ጎን ብቻ ማከማቸት" } }
+    - { text: { am: "መንገዱ አስፋልትና ጥሩ ከሆነ ከተፈቀደው በላይ ደርቦ መጫን" } }
+    - { text: { am: "ጭነቱን ሳያስሩ ልቅ አድርጎ በፍጥነት ለማውረድ መጫን" } }
+  explanation: { am: "ተሽከርካሪው ከተፈቀደለት በላይ መጫን የለበትም፤ ጭነቱም ተስተካክሎ መጫን አለበት። (📖 3.2.2)" }
+
+- code: q-3.2.2-079
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F70"
+  text: { am: "አሽከርካሪው መሪውን በድንገት ማዞር የሚችለው መቼ ብቻ ነው?" }
+  options:
+    - { text: { am: "አደገኛ ሁኔታ ሲገጥመው" }, correct: true }
+    - { text: { am: "ወጣ ገባ መንገድ ላይ በፍጥነት ሲጓዝ" } }
+    - { text: { am: "ኃይድሮሊክ መሪ ያለው ተሽከርካሪ ሲያሽከረክር" } }
+    - { text: { am: "ተሽከርካሪው ከተፈቀደለት በላይ ሲጫን" } }
+  explanation: { am: "አደገኛ ሁኔታ ካልገጠመ በስተቀር መሪን በድንገት ማዞር አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-080
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F71"
+  text: { am: "በዘይት (ኃይድሮሊክ) በሚሰራ መሪ ላይ በዘይት መያዣ ቋቱ ውስጥ ምን መፈተሽ አለበት?" }
+  options:
+    - { text: { am: "በቂ ዘይት መኖሩን" }, correct: true }
+    - { text: { am: "በቂ አየር መኖሩን" } }
+    - { text: { am: "የፍሬን ዘይት መጨመሩን" } }
+    - { text: { am: "ውሃ መቀላቀሉን" } }
+  explanation: { am: "በዘይት በሚሰራ መሪ ላይ በዘይት መያዣ ቋቱ ውስጥ በቂ ዘይት መኖሩን መፈተሽ ያስፈልጋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-081
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F72"
+  text: { am: "በዘይት በሚሰራ መሪ ላይ የዘይት መተላለፊያ ቱቦዎችን በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ዘይት እንደማያፈሱ" }, correct: true }
+    - { text: { am: "ሁልጊዜ ባዶ መሆናቸውን" } }
+    - { text: { am: "ከአየር መስመሮች ጋር መገናኘታቸውን" } }
+    - { text: { am: "በግሪስ መሞላታቸውን" } }
+  explanation: { am: "የዘይት መተላለፊያ ቱቦዎች ዘይት እንደማያፈሱ ማረጋገጥ ከመሪ ጥንቃቄዎች አንዱ ነው። (📖 3.2.2)" }
+
+- code: q-3.2.2-082
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F73"
+  text: { am: "የመሪ ዘይት ፓምፕ ቺንጋን በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "አለመበጠሱን፣ ከመጠን በላይ አለመጥበቁንና አለመላላቱን" }, correct: true }
+    - { text: { am: "መሪው እንዳይከብድ ቺንጋው በተቻለ መጠን ተወጥሮ መጥበቁን ብቻ" } }
+    - { text: { am: "እንዳይጮህ በዘይት ወይም በግሪስ ተቀብቶ መለስለሱን" } }
+    - { text: { am: "ላላ ብሎ በነጻ መንቀሳቀሱን" } }
+  explanation: { am: "የመሪ ዘይት ፓምፕ ቺንጋ አለመበጠሱን፣ ከመጠን በላይ አለመጥበቁንና አለመላላቱን ማረጋገጥ ያስፈልጋል። (📖 3.2.2)" }
+
+- code: q-3.2.2-083
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F74"
+  text: { am: "ወጣ ገባ በሆነ መንገድ ላይ ለመሪ ደህንነት ሲባል መወገድ ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "በፍጥነት ማሽከርከር" }, correct: true }
+    - { text: { am: "መሪውን በጥንቃቄ መያዝ" } }
+    - { text: { am: "ፍጥነትን ቀንሶ መንዳት" } }
+    - { text: { am: "ጭነቱን አስተካክሎ መጫን" } }
+  explanation: { am: "ወጣ ገባ በሆነ መንገድ ላይ በፍጥነት ማሽከርከር አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-084
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F43 fact:3.2.2-F44 fact:3.2.2-F45"
+  text: { am: "በዘይት የሚሰራ ፍሬን ካለው ተሽከርካሪ ጋር በተያያዘ ከሚከተሉት ውስጥ ለማሽከርከር የሚፈቀደው ሁኔታ የቱ ነው?" }
+  options:
+    - { text: { am: "የፍሬን ዘይቱ በቂ፣ ፔዳሉ ጠንካራ እና ፍሳሽ የሌለው ሲሆን" }, correct: true }
+    - { text: { am: "የፍሬን ዘይቱ በቂ ቢሆንም ፔዳሉ ላልቶ ሲገኝ" } }
+    - { text: { am: "ፔዳሉ ጠንካራ ቢሆንም የፍሬን ዘይት እያፈሰሰ ሲሆን" } }
+    - { text: { am: "ፍሳሽ ባይኖርም የፍሬን ዘይቱ በቋቱ ውስጥ ከሚያስፈልገው በታች ሲሆን" } }
+  explanation: { am: "በዘይት የሚሰራ ፍሬን በቂ ዘይት ሳይኖረው፣ ዘይት እያፈሰሰ ወይም ፔዳሉ ላልቶ እያለ ማሽከርከር አይገባም። (📖 3.2.2)" }
+
+- code: q-3.2.2-085
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.2-F52 fact:3.2.2-F53 fact:3.2.2-F54"
+  text: { am: "የእጅ ፍሬንን በተመለከተ ከሚከተሉት ውስጥ ትክክል ያልሆነው አጠቃቀም የቱ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ገና እየተንቀሳቀሰ የእጅ ፍሬንን መያዝ" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ሙሉ በሙሉ ከቆመ በኋላ የእጅ ፍሬንን መያዝ" } }
+    - { text: { am: "አቁሞ ከመሄድ በፊት የእጅ ፍሬኑ በደንብ መያዙን ማረጋገጥ" } }
+    - { text: { am: "ጉዞ ሲጀመር ማርሽ ካስገቡ በኋላ የእጅ ፍሬንን መልቀቅ" } }
+  explanation: { am: "ተሽከርካሪው ሙሉ በሙሉ ሳይቆም የእጅ ፍሬንን መያዝ አይገባም። ሌሎቹ ሶስቱ ትክክለኛ የእጅ ፍሬን አጠቃቀሞች ናቸው። (📖 3.2.2)" }

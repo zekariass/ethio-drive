@@ -1,0 +1,724 @@
+# Questions whose primary book section is 3.1.2 (power-train parts).
+# Written in our own words against facts/3.1.2.md. Upserted by code.
+
+- code: q-3.1.2-001
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F01"
+  text: { am: "የኃይል አስተላላፊ ክፍሎች ዋና ስራ ምንድን ነው?" }
+  options:
+    - { text: { am: "ሞተሩ ያመነጨውን ኃይል (ዙር) ወደ ጎማዎች ማድረስ" }, correct: true }
+    - { text: { am: "ሞተሩ ያመነጨውን ሙቀት ወደ ራዲያተሩና ወደ ቬንትሌተሩ ማድረስ" } }
+    - { text: { am: "ባትሪው ያጠራቀመውን ኃይል ወደ መብራቶች ማድረስ" } }
+    - { text: { am: "በተሽከርካሪው አካል ላይ ያረፈውን ጭነት መሸከም" } }
+  explanation: { am: "የኃይል አስተላላፊ ክፍሎች የሞተሩን ኃይል (ዙር) ወደ ጎማዎች ያደርሳሉ፤ በዚህም ተሽከርካሪው በተለያየ ዓይነትና ሁኔታ ባለው መንገድ ላይ ይንቀሳቀሳል። (📖 3.1.2)" }
+
+- code: q-3.1.2-002
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F02 fact:3.1.2-F03 fact:3.1.2-F05"
+  text: { am: "ከሚከተሉት ውስጥ የኃይል አስተላላፊ ክፍሎች ተግባር የማይሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ባትሪው ከመጠን በላይ እንዳይሞላ መቆጣጠር" }, correct: true }
+    - { text: { am: "የሞተሩን ኃይል ማስተላለፍና ማቋረጥ" } }
+    - { text: { am: "ተሽከርካሪው የተለያየ ጉልበትና ፍጥነት እንዲኖረው ማድረግ" } }
+    - { text: { am: "ኩርባ ሲዞር በጎማዎቹ መካከል የዙር ልዩነት መፍጠር" } }
+  explanation: { am: "ባትሪው ከመጠን በላይ እንዳይሞላ የሚቆጣጠረው ሬጉሌተር ነው። የኃይል አስተላላፊ ክፍሎች ኃይልን ያስተላልፋሉ፣ ያቋርጣሉ፣ የተለያየ ጉልበትና ፍጥነት ይሰጣሉ፣ በኩርባም የዙር ልዩነት ይፈጥራሉ። (📖 3.1.2)" }
+
+- code: q-3.1.2-003
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F03"
+  text: { am: "ተሽከርካሪው የተለያየ ጉልበትና ፍጥነት እንዲኖረው የሚያደርጉት የትኞቹ ክፍሎች ናቸው?" }
+  options:
+    - { text: { am: "የኃይል አስተላላፊ ክፍሎች" }, correct: true }
+    - { text: { am: "የተሸካሚ (አረግራጊ) ክፍሎች" } }
+    - { text: { am: "የባትሪ መሙያ ክፍሎች" } }
+    - { text: { am: "የሞተር ማስነሻ ክፍሎች" } }
+  explanation: { am: "ተሽከርካሪው እንደ መንገዱ የተለያየ ጉልበትና ፍጥነት እንዲኖረው ማድረግ ከኃይል አስተላላፊ ክፍሎች ተግባራት አንዱ ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-004
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F04"
+  text: { am: "ከሚከተሉት ውስጥ የኃይል አስተላላፊ ክፍሎች ተግባር የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ኃይልን ከአንዱ ክፍል ወደ ሌላው ማስተላለፍ" }, correct: true }
+    - { text: { am: "የሞተሩን ዙር በደቂቃ ለአሽከርካሪው ማሳየት" } }
+    - { text: { am: "የስፕሪንጎችን የማስፈንጠር ባህሪ መቀነስ" } }
+    - { text: { am: "ከአቅም በላይ ኃይል ሲፈጠር መስመሩን ማቋረጥ" } }
+  explanation: { am: "የኃይል አስተላላፊ ክፍሎች ኃይልን ከአንዱ ክፍል ወደ ሌላው ያስተላልፋሉ። የሞተሩን ዙር የሚያሳየው ታኮ ሜትር፣ ማስፈንጠርን የሚቀንሰው ሾክ አብዞርበር፣ መስመሩን የሚያቋርጠው ደግሞ ፊውዝ ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-005
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F05"
+  text: { am: "ተሽከርካሪው ኩርባ በሚዞርበት ጊዜ የኃይል አስተላላፊ ክፍሎች በጎማዎቹ መካከል ምን እንዲኖር ያደርጋሉ?" }
+  options:
+    - { text: { am: "የዙር ልዩነት" }, correct: true }
+    - { text: { am: "እኩል ዙር" } }
+    - { text: { am: "የንፋስ ግፊት ልዩነት" } }
+    - { text: { am: "የኃይል መቋረጥ" } }
+  explanation: { am: "ተሽከርካሪው ኩርባ በሚዞርበት ጊዜ በጎማዎቹ መካከል የዙር ልዩነት እንዲኖር ማድረግ ከኃይል አስተላላፊ ክፍሎች ተግባራት አንዱ ነው፤ ቀጥ ባለ መንገድ ላይ ግን ዙሩ እኩል ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-006
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F06"
+  text: { am: "ፍሪሲዮን (ክለች) በተሽከርካሪው ላይ የሚገኘው የት ነው?" }
+  options:
+    - { text: { am: "በሞተሩና በካምቢዮው መካከል" }, correct: true }
+    - { text: { am: "በካምቢዮውና በዲፈረንሻሉ መካከል" } }
+    - { text: { am: "በዲፈረንሻሉና በጎማዎቹ መካከል" } }
+    - { text: { am: "በፕሮፔለር ሻፍቱ መሃል ላይ" } }
+  explanation: { am: "ፍሪሲዮን በሞተሩና በካምቢዮው መካከል ይገኛል፤ የሞተሩን ዙር ወደ ካምቢዮ ያስተላልፋል ወይም ያቋርጣል። (📖 3.1.2)" }
+
+- code: q-3.1.2-007
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F07"
+  text: { am: "አሽከርካሪው የፍሪሲዮን ፔዳሉን ሲረግጥ ምን ይሆናል?" }
+  options:
+    - { text: { am: "የሞተሩ ኃይል ወደ ካምቢዮ መተላለፉ ይቋረጣል" }, correct: true }
+    - { text: { am: "የሞተሩ ኃይል ሙሉ በሙሉ ወደ ካምቢዮ ይተላለፋል" } }
+    - { text: { am: "ካምቢዮው ማርሹን በራሱ ወደ ከፍተኛ ማርሽ ይቀይራል" } }
+    - { text: { am: "ዲፈረንሻሉ የዙሩን አቅጣጫ ይቀይራል" } }
+  explanation: { am: "የፍሪሲዮን ፔዳሉ ሲረገጥ የሞተሩ ኃይል ወደ ካምቢዮ መሄዱ ይቋረጣል፤ ፔዳሉ ሲለቀቅ ደግሞ ኃይሉ እንደገና ይተላለፋል። (📖 3.1.2)" }
+
+- code: q-3.1.2-008
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.2-F07"
+  text: { am: "የፍሪሲዮን ፔዳሉ ሲለቀቅ የሞተሩ ኃይል ወደ ካምቢዮ ይተላለፋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ፔዳሉ ሲረገጥ ኃይሉ ይቋረጣል፤ ሲለቀቅ ደግሞ የሞተሩ ኃይል ወደ ካምቢዮ ይተላለፋል። (📖 3.1.2)" }
+
+- code: q-3.1.2-009
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F08"
+  text: { am: "ፍሪሲዮን የሞተሩን ኃይል ለጊዜው የሚያቋርጠው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ማርሽ ማስገባት እንዲቻል" }, correct: true }
+    - { text: { am: "ሞተሩ እንዳይሞቅ" } }
+    - { text: { am: "ባትሪው እንዲሞላ" } }
+    - { text: { am: "ፍሬኑ በፍጥነትና በኃይል እንዲይዝ" } }
+  explanation: { am: "ፍሪሲዮን የሞተሩን ኃይል ለጊዜው የሚያቋርጠው ማርሽ ማስገባትና መለወጥ እንዲቻል ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-010
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F09"
+  text: { am: "ፍሪሲዮን በየትኞቹ ዘዴዎች ሊሰራ ይችላል?" }
+  options:
+    - { text: { am: "በሜካኒካል (በካቦ)፣ በዘይት፣ ወይም በዘይትና በአየር ጥምር" }, correct: true }
+    - { text: { am: "በጥርስ፣ በሰንሰለት፣ ወይም በጥርስና በሰንሰለት ጥምር" } }
+    - { text: { am: "በዲናሞ፣ በባትሪ፣ ወይም በዲናሞና በባትሪ ጥምር" } }
+    - { text: { am: "በስፕሪንግ፣ በሾክ አብዞርበር፣ ወይም በሁለቱ ጥምር" } }
+  explanation: { am: "ፍሪሲዮን በሜካኒካል (በካቦ)፣ በዘይት፣ ወይም በዘይትና በአየር ጥምር ዘዴ ሊሰራ ይችላል። (📖 3.1.2)" }
+
+- code: q-3.1.2-011
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F10"
+  text: { am: "ጊርቦክስ (ካምቢዮ) ከፍሪሲዮን የተቀበለውን ኃይል ወደሚፈለገው ፍጥነትና ጉልበት የሚቀይረው በምን አማካኝነት ነው?" }
+  options:
+    - { text: { am: "በውስጡ ባሉት ነጂና ተነጂ ጥርሶች" }, correct: true }
+    - { text: { am: "በሁለቱ ጫፎቹ ባሉት ዩኒቨርሳል ጆይንቶች" } }
+    - { text: { am: "በመሃሉ ባለው ስሊፕ ጆይንት" } }
+    - { text: { am: "በሽምያሶቹ (አክስሎቹ)" } }
+  explanation: { am: "ጊርቦክስ በውስጡ ባሉት ነጂና ተነጂ ጥርሶች አማካኝነት ኃይሉን ወደሚፈለገው ፍጥነትና ጉልበት ይቀይራል። ዩኒቨርሳልና ስሊፕ ጆይንት የፕሮፔለር ሻፍት ክፍሎች ናቸው። (📖 3.1.2)" }
+
+- code: q-3.1.2-012
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F10"
+  text: { am: "ተሽከርካሪውን ወደፊትም ወደኋላም ለማሽከርከር የሚያስችለው የትኛው የኃይል አስተላላፊ ክፍል ነው?" }
+  options:
+    - { text: { am: "ጊርቦክስ (ካምቢዮ)" }, correct: true }
+    - { text: { am: "ፕሮፔለር ሻፍትና ጆይንቶቹ" } }
+    - { text: { am: "ሬዱታ (የጉልበት መጨመሪያ)" } }
+    - { text: { am: "ፍሪሲዮን" } }
+  explanation: { am: "ጊርቦክስ ኃይሉን ወደሚፈለገው ፍጥነትና ጉልበት ከመቀየሩም በላይ ተሽከርካሪውን ወደፊትና ወደኋላ ለማሽከርከር ያስችላል። (📖 3.1.2)" }
+
+- code: q-3.1.2-013
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F11"
+  text: { am: "ጊርቦክስ በስንት ዓይነት ይመደባል?" }
+  options:
+    - { text: { am: "በሁለት፤ ማንዋልና አውቶማቲክ" }, correct: true }
+    - { text: { am: "በሁለት፤ በካቦና በዘይት የሚሰራ" } }
+    - { text: { am: "በሶስት፤ ማንዋል፣ አውቶማቲክና ሬዱታ" } }
+    - { text: { am: "በአራት፤ D፣ R፣ N እና P" } }
+  explanation: { am: "ጊርቦክስ ማንዋል ጊርቦክስና አውቶማቲክ ጊርቦክስ ተብሎ በሁለት ዓይነት ይመደባል። D፣ R፣ N እና P የአውቶማቲክ ካምቢዮ እጀታ ቦታዎች ናቸው። (📖 3.1.2)" }
+
+- code: q-3.1.2-014
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F12"
+  text: { am: "ማንዋል ጊርቦክስ ባለው ተሽከርካሪ ላይ አሽከርካሪው ማርሽ ለማስገባት ወይም ለመለወጥ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "የፍሪሲዮን ፔዳሉን ረግጦ የማርሽ እጀታውን በእጁ ያንቀሳቅሳል" }, correct: true }
+    - { text: { am: "የነዳጅ ፔዳሉን ረግጦ ካምቢዮው በራሱ እንዲቀይር ይጠብቃል" } }
+    - { text: { am: "የማርሽ እጀታውን ወደ \"D\" አስገብቶ ነዳጅ ይሰጣል" } }
+    - { text: { am: "የፍሬን ፔዳሉን ረግጦ እጀታውን ወደ \"P\" ያስገባል" } }
+  explanation: { am: "በማንዋል ጊርቦክስ አሽከርካሪው የፍሪሲዮን ፔዳሉን ረግጦ የማርሽ እጀታውን በላዩ ላይ ባለው የአቅጣጫ አመልካች መሰረት በእጁ ያንቀሳቅሳል። \"D\" እና \"P\" የአውቶማቲክ ካምቢዮ ቦታዎች ናቸው። (📖 3.1.2)" }
+
+- code: q-3.1.2-015
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.2-F12"
+  text: { am: "ማንዋል ጊርቦክስ ባለው ተሽከርካሪ ላይ ማርሽ ለመለወጥ የፍሪሲዮን ፔዳሉን መርገጥ አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በማንዋል ጊርቦክስ ማርሽ ለማስገባት ወይም ለመለወጥ አሽከርካሪው መጀመሪያ የፍሪሲዮን ፔዳሉን መርገጥ አለበት። (📖 3.1.2)" }
+
+- code: q-3.1.2-016
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.2-F13"
+  text: { am: "አውቶማቲክ ካምቢዮ ያለው ተሽከርካሪ የፍሪሲዮን ፔዳል አያስፈልገውም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አውቶማቲክ ካምቢዮ የፍሪሲዮን ፔዳል አያስፈልገውም፤ ማርሹ የሚመረጠው በእጀታው ቦታዎች ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-017
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F14"
+  text: { am: "አውቶማቲክ ካምቢዮ ባለው ተሽከርካሪ ወደፊት ለመሄድ የማርሽ እጀታው ወደየትኛው ቦታ ይገባል?" }
+  options:
+    - { text: { am: "\"D\"" }, correct: true }
+    - { text: { am: "\"R\"" } }
+    - { text: { am: "\"N\"" } }
+    - { text: { am: "\"P\"" } }
+  explanation: { am: "ወደፊት ለመሄድ እጀታው ወደ \"D\" ገብቶ ነዳጅ ይሰጣል። \"R\" ወደኋላ፣ \"N\" ዜሮ (ነጻ)፣ \"P\" ደግሞ ማርሹን መቆለፊያ ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-018
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F15"
+  text: { am: "አውቶማቲክ ካምቢዮ ባለው ተሽከርካሪ ወደኋላ ለማሽከርከር የማርሽ እጀታው ወደየትኛው ቦታ ይገባል?" }
+  options:
+    - { text: { am: "\"R\"" }, correct: true }
+    - { text: { am: "\"D\"" } }
+    - { text: { am: "\"N\"" } }
+    - { text: { am: "\"P\"" } }
+  explanation: { am: "ወደኋላ ለማሽከርከር የማርሽ እጀታው ወደ \"R\" ይገባል። (📖 3.1.2)" }
+
+- code: q-3.1.2-019
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F16"
+  text: { am: "የአውቶማቲክ ካምቢዮ እጀታ \"N\" ላይ ሲሆን ካምቢዮው በምን ሁኔታ ላይ ነው?" }
+  options:
+    - { text: { am: "ዜሮ (ነጻ) ሆኗል" }, correct: true }
+    - { text: { am: "ማርሹ ተቆልፏል" } }
+    - { text: { am: "ወደኋላ ለመሄድ ተዘጋጅቷል" } }
+    - { text: { am: "ወደፊት ለመሄድ ተዘጋጅቷል" } }
+  explanation: { am: "\"N\" ካምቢዮውን ዜሮ (ነጻ) የሚያደርግ ቦታ ነው። ማርሹ የሚቆለፈው በ\"P\"፣ ወደኋላ የሚኬደው በ\"R\"፣ ወደፊት ደግሞ በ\"D\" ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-020
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F17"
+  text: { am: "አንድ አሽከርካሪ አውቶማቲክ ካምቢዮ ያለውን ተሽከርካሪ አቁሞ ሊወርድ ነው። ማርሹ እንዲቆለፍ እጀታውን ወደየትኛው ቦታ ማስገባት አለበት?" }
+  options:
+    - { text: { am: "\"P\"" }, correct: true }
+    - { text: { am: "\"N\"" } }
+    - { text: { am: "\"D\"" } }
+    - { text: { am: "\"R\"" } }
+  explanation: { am: "ተሽከርካሪው ሲቆም እጀታው ወደ \"P\" ገብቶ ማርሹ ይቆለፋል። \"N\" ካምቢዮውን ነጻ ብቻ ያደርጋል እንጂ ማርሹን አይቆልፍም። (📖 3.1.2)" }
+
+- code: q-3.1.2-021
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F18"
+  text: { am: "አውቶማቲክ ካምቢዮ በጉዞ ላይ ማርሹን በራሱ የሚቀያይረው በምን መሰረት ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪው በሚረግጠው የነዳጅ መጠን" }, correct: true }
+    - { text: { am: "አሽከርካሪው የፍሪሲዮን ፔዳሉን በሚረግጥበት ጊዜ" } }
+    - { text: { am: "በእጀታው ላይ ባለው የአቅጣጫ አመልካች" } }
+    - { text: { am: "ኦዶ ሜትሩ በመዘገበው ርቀት" } }
+  explanation: { am: "በጉዞ ላይ አውቶማቲክ ካምቢዮ አሽከርካሪው በሚረግጠው የነዳጅ መጠን መሰረት ማርሹን በራሱ እየቀያየረ ተገቢውን ፍጥነትና ጉልበት ይፈጥራል። (📖 3.1.2)" }
+
+- code: q-3.1.2-022
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.2-F18"
+  text: { am: "አውቶማቲክ ካምቢዮ ባለው ተሽከርካሪ በጉዞ ላይ አሽከርካሪው እያንዳንዱን ማርሽ በእጁ መቀየር አለበት።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አውቶማቲክ ካምቢዮ በጉዞ ላይ እንደ ነዳጅ አሰጣጡ ማርሹን በራሱ ይቀያይራል። (📖 3.1.2)" }
+
+- code: q-3.1.2-023
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F19"
+  text: { am: "በአቀማመጥ የተራራቁትን የኃይል አስተላላፊ ክፍሎች አገናኝቶ ዙሩን ከአንዱ ወደ ሌላው የሚያስተላልፈው የትኛው ክፍል ነው?" }
+  options:
+    - { text: { am: "ፕሮፔለር ሻፍት" }, correct: true }
+    - { text: { am: "የዲፈረንሻል ጥርሶች" } }
+    - { text: { am: "ሬዱታ" } }
+    - { text: { am: "ፍሪሲዮን (ክለች)" } }
+  explanation: { am: "የኃይል አስተላላፊ ክፍሎቹ በአቀማመጥ ስለሚራራቁ ፕሮፔለር ሻፍት በመካከላቸው ያለውን ክፍተት አገናኝቶ ዙሩን ያስተላልፋል። (📖 3.1.2)" }
+
+- code: q-3.1.2-024
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F20"
+  text: { am: "ተሽከርካሪው በወጣ ገባ መንገድ ሲጓዝ ፕሮፔለር ሻፍቱ እንዳይጣመም ወይም እንዳይሰበር በሁለቱ ጫፎቹ ላይ ምን ተገጥሞለታል?" }
+  options:
+    - { text: { am: "ዩኒቨርሳል ጆይንት" }, correct: true }
+    - { text: { am: "ስሊፕ ጆይንት" } }
+    - { text: { am: "ሾክ አብዞርበር እና ስፕሪንግ" } }
+    - { text: { am: "ሬዱታ" } }
+  explanation: { am: "በፕሮፔለር ሻፍቱ ሁለት ጫፎች ላይ የተገጠሙት ዩኒቨርሳል ጆይንቶች ሻፍቱ በወጣ ገባ መንገድ ላይ እንዳይጣመም ወይም እንዳይሰበር ይከላከላሉ። ስሊፕ ጆይንት የሚገኘው በመሃሉ ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-025
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F21"
+  text: { am: "ፕሮፔለር ሻፍቱ ማጠርና መርዘም እንዲችል በመሃሉ የተገጠመው ክፍል ምን ይባላል?" }
+  options:
+    - { text: { am: "ስሊፕ ጆይንት" }, correct: true }
+    - { text: { am: "ዩኒቨርሳል ጆይንት" } }
+    - { text: { am: "ዲፈረንሻል" } }
+    - { text: { am: "ሽምያ (አክስል)" } }
+  explanation: { am: "በፕሮፔለር ሻፍቱ መሃል ያለው ስሊፕ ጆይንት ሻፍቱ እንደ አስፈላጊነቱ እንዲያጥርና እንዲረዝም ያስችለዋል። (📖 3.1.2)" }
+
+- code: q-3.1.2-026
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.2-F20 fact:3.1.2-F21"
+  text: { am: "ዩኒቨርሳል ጆይንት የሚገኘው በፕሮፔለር ሻፍቱ መሃል ሲሆን ሻፍቱ ማጠርና መርዘም እንዲችል ያደርጋል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ዩኒቨርሳል ጆይንቶቹ በሻፍቱ ሁለት ጫፎች ላይ ሆነው እንዳይጣመምና እንዳይሰበር ይከላከላሉ፤ ማጠርና መርዘም የሚያስችለው በመሃል ያለው ስሊፕ ጆይንት ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-027
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F22"
+  text: { am: "ዲፈረንሻል የተቀበለውን ዙር ለጎማዎቹ የሚያስተላልፈው በምን አማካኝነት ነው?" }
+  options:
+    - { text: { am: "በሽምያሶቹ (አክስሎቹ)" }, correct: true }
+    - { text: { am: "በፕሮፔለር ሻፍቱና በጆይንቶቹ" } }
+    - { text: { am: "በዩኒቨርሳል ጆይንቶቹ" } }
+    - { text: { am: "በፍሪሲዮኑ" } }
+  explanation: { am: "ዲፈረንሻል ዙሩን ከካምቢዮ ወይም ከፕሮፔለር ሻፍት ተቀብሎ በሽምያሶቹ (አክስሎቹ) አማካኝነት ለጎማዎቹ ያስተላልፋል። (📖 3.1.2)" }
+
+- code: q-3.1.2-028
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F22"
+  text: { am: "ዲፈረንሻል ዙሩን የሚቀበለው ከየት ነው?" }
+  options:
+    - { text: { am: "እንደ አወቃቀሩ ከካምቢዮ ወይም ከፕሮፔለር ሻፍት" }, correct: true }
+    - { text: { am: "እንደ አወቃቀሩ ከጎማዎቹ ወይም ከአክስሎቹ" } }
+    - { text: { am: "እንደ አወቃቀሩ ከዲናሞ ወይም ከስታርተር ሞተር" } }
+    - { text: { am: "እንደ አወቃቀሩ ከስፕሪንግ ወይም ከሾክ አብዞርበር" } }
+  explanation: { am: "እንደ ተሽከርካሪው የኃይል አስተላላፊ አወቃቀር ዲፈረንሻል ዙሩን ከካምቢዮ ወይም ከፕሮፔለር ሻፍት ይቀበላል፤ ከዚያም ለአክስሎቹ ያስተላልፋል። (📖 3.1.2)" }
+
+- code: q-3.1.2-029
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F23"
+  text: { am: "ዲፈረንሻል የተቀበለውን ዙር አቅጣጫ በስንት ዲግሪ ማዕዘን ቀይሮ ወደ ሁለት አቅጣጫ ያስተላልፋል?" }
+  options:
+    - { text: { am: "90°" }, correct: true }
+    - { text: { am: "45°" } }
+    - { text: { am: "180°" } }
+    - { text: { am: "360°" } }
+  explanation: { am: "ዲፈረንሻል ከካምቢዮ ወይም ከፕሮፔለር ሻፍት የመጣውን ዙር አቅጣጫ በ90° ማዕዘን ቀይሮ ወደ ሁለቱ አክስሎች ያስተላልፋል። (📖 3.1.2)" }
+
+- code: q-3.1.2-030
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F24"
+  text: { am: "ዲፈረንሻል በውስጡ ባሉት ጥርሶች አማካኝነት በፍጥነትና በጉልበት ላይ ምን ለውጥ ያመጣል?" }
+  options:
+    - { text: { am: "ፍጥነትን ቀንሶ ጉልበትን ይጨምራል" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ ጉልበትን ይቀንሳል" } }
+    - { text: { am: "ፍጥነትንም ጉልበትንም በእኩል ይጨምራል" } }
+    - { text: { am: "ፍጥነትንም ጉልበትንም ይቀንሳል" } }
+  explanation: { am: "ዲፈረንሻል በውስጡ ባሉት ጥርሶች አማካኝነት ፍጥነትን በመቀነስ ጉልበትን ይጨምራል። (📖 3.1.2)" }
+
+- code: q-3.1.2-031
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F25"
+  text: { am: "ተሽከርካሪው ቀጥ ብሎ ሲሄድ ዲፈረንሻል ዙሩን ለሁለቱ አቅጣጫዎች እንዴት ያስተላልፋል?" }
+  options:
+    - { text: { am: "ለሁለቱም እኩል" }, correct: true }
+    - { text: { am: "ለቀኙ አክስል የበለጠ" } }
+    - { text: { am: "ለግራው አክስል የበለጠ" } }
+    - { text: { am: "ለአንዱ አክስል ብቻ" } }
+  explanation: { am: "ቀጥ ባለ መንገድ ዲፈረንሻል ለሁለቱም አቅጣጫዎች እኩል ዙር ያስተላልፋል፤ ልዩነት የሚፈጥረው ኩርባ ሲዞር ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-032
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F26"
+  text: { am: "ተሽከርካሪው በጠመዝማዛ መንገድ ላይ ሲዞር ዲፈረንሻል ምን ያደርጋል?" }
+  options:
+    - { text: { am: "በውስጠኛውና በውጨኛው አክስል መካከል የዙር ልዩነት እንዲኖር ያደርጋል" }, correct: true }
+    - { text: { am: "ለውስጠኛውና ለውጨኛው አክስል በሁሉም ሁኔታ ሁልጊዜ እኩል ዙር ያስተላልፋል" } }
+    - { text: { am: "ዙሩን ለውጨኛው አክስል ብቻ አስተላልፎ ውስጠኛውን ያቆማል" } }
+    - { text: { am: "ወደ አክስሎቹ የሚሄደውን ዙር ሙሉ በሙሉ ያቋርጣል" } }
+  explanation: { am: "በጠመዝማዛ መንገድ ላይ ዲፈረንሻል በውስጠኛውና በውጨኛው አክስል መካከል የዙር ልዩነት እንዲኖር ያደርጋል፤ እኩል ዙር የሚያስተላልፈው ተሽከርካሪው ቀጥ ብሎ ሲሄድ ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-033
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F23 fact:3.1.2-F24 fact:3.1.2-F26 fact:3.1.2-F08"
+  text: { am: "ከሚከተሉት ውስጥ የዲፈረንሻል ተግባር የማይሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ማርሽ ማስገባት እንዲቻል የሞተሩን ኃይል ለጊዜው ማቋረጥ" }, correct: true }
+    - { text: { am: "የተቀበለውን ዙር አቅጣጫ በ90° ቀይሮ ወደ ሁለት አቅጣጫ ማስተላለፍ" } }
+    - { text: { am: "በውስጡ ባሉት ጥርሶች ፍጥነትን ቀንሶ ጉልበትን መጨመር" } }
+    - { text: { am: "በኩርባ ላይ በውስጠኛውና በውጨኛው አክስል መካከል የዙር ልዩነት መፍጠር" } }
+  explanation: { am: "ማርሽ ለማስገባት የሞተሩን ኃይል የሚያቋርጠው ፍሪሲዮን ነው። ሌሎቹ ሶስቱ የዲፈረንሻል ተግባራት ናቸው። (📖 3.1.2)" }
+
+- code: q-3.1.2-034
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F27"
+  text: { am: "ሬዱታ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ከካምቢዮ የመጣውን ፍጥነት ቀንሶ ጉልበትን ይጨምራል" }, correct: true }
+    - { text: { am: "ከካምቢዮ የመጣውን ፍጥነት ጨምሮ ጉልበትን ይቀንሳል" } }
+    - { text: { am: "የፕሮፔለር ሻፍቱ እንደ አስፈላጊነቱ ማጠርና መርዘም እንዲችል ያደርጋል" } }
+    - { text: { am: "ማርሽ ለማስገባት የሞተሩን ኃይል ያቋርጣል" } }
+  explanation: { am: "ሬዱታ ከካምቢዮ የመጣውን ፍጥነት በመቀነስ ጉልበትን የሚጨምር ክፍል ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-035
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F28"
+  text: { am: "አንድ አሽከርካሪ በጭቃማ መንገድና በከባድ ዳገት ላይ በካምቢዮ ማርሽ ብቻ ማሽከርከር አስቸግሮታል። የትኛውን ክፍል መጠቀም ይኖርበታል?" }
+  options:
+    - { text: { am: "ሬዱታ" }, correct: true }
+    - { text: { am: "ስሊፕ ጆይንት" } }
+    - { text: { am: "ዩኒቨርሳል ጆይንት" } }
+    - { text: { am: "ፍሪሲዮን" } }
+  explanation: { am: "ሬዱታ ፍጥነትን ቀንሶ ጉልበትን ስለሚጨምር ተሽከርካሪውን በጭቃ፣ በከባድ ዳገትና በሌሎች አስቸጋሪ መንገዶች ላይ ለማሽከርከር ያገለግላል። (📖 3.1.2)" }
+
+- code: q-3.1.2-036
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F29"
+  text: { am: "አንድ አሽከርካሪ ሬዱታ ተጠቅሞ አስቸጋሪውን ዳገት አልፏል፤ ከፊቱ ደረቅና ደልዳላ መንገድ አለ። ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "ሬዱታውን መጠቀም አቁሞ በካምቢዮ ማርሽ መቀጠል" }, correct: true }
+    - { text: { am: "ጉዞው እስኪያልቅ ድረስ በሬዱታ መቀጠል" } }
+    - { text: { am: "ሬዱታውን ይዞ ነዳጅ በብዛት በመስጠት በፍጥነት መቀጠል" } }
+    - { text: { am: "ቀጣዩ ከተማ እስኪደርስ በሬዱታ መቀጠል" } }
+  explanation: { am: "ሬዱታ የሚያስፈልገው በካምቢዮ ማርሽ ብቻ ማሽከርከር በሚያስቸግርበት ቦታ ብቻ ነው፤ አስቸጋሪው ቦታ ከታለፈ በኋላ መጠቀም አይገባም። (📖 3.1.2)" }
+
+- code: q-3.1.2-037
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.2-F29"
+  text: { am: "ሬዱታ የሚያስፈልገው በካምቢዮ ማርሽ ብቻ ማሽከርከር በሚያስቸግርበት መንገድ ላይ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሬዱታ ለአስቸጋሪ ቦታዎች ብቻ የሚውል ሲሆን ቦታው ከታለፈ በኋላ መጠቀም አይገባም። (📖 3.1.2)" }
+
+- code: q-3.1.2-038
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F30"
+  text: { am: "ማርሽ ሲገባና ሲወጣ የፍሪሲዮን ፔዳሉ እንዴት መረገጥ አለበት?" }
+  options:
+    - { text: { am: "ሙሉ ለሙሉ" }, correct: true }
+    - { text: { am: "እስከ ግማሽ ድረስ ብቻ" } }
+    - { text: { am: "በትንሹ ብቻ" } }
+    - { text: { am: "መረገጥ አያስፈልገውም" } }
+  explanation: { am: "የኃይል አስተላላፊ ክፍሎች እንዳይጎዱ ማርሽ ሲገባና ሲወጣ የፍሪሲዮን ፔዳሉ ሙሉ ለሙሉ መረገጥ አለበት። (📖 3.1.2)" }
+
+- code: q-3.1.2-039
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F31"
+  text: { am: "አሽከርካሪው ማርሽ ካስገባ በኋላ ፍሪሲዮኑን እንዴት መልቀቅ አለበት?" }
+  options:
+    - { text: { am: "ሳይነጭ፣ በድንገት ሳይለቅ" }, correct: true }
+    - { text: { am: "በአንድ ጊዜ ነጭቶ በመልቀቅ" } }
+    - { text: { am: "ነዳጅ በብዛት እየሰጠ ነጭቶ በመልቀቅ" } }
+    - { text: { am: "ጨርሶ ሳይለቅ ረግጦ በመሄድ" } }
+  explanation: { am: "ማርሽ ከገባ በኋላ ፍሪሲዮኑን በድንገት መልቀቅ (መንጨት) የለበትም። ፔዳሉን ረግጦ ማሽከርከርም የተከለከለ ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-040
+  type: TRUE_FALSE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1.2-F32"
+  text: { am: "የፍሪሲዮን ፔዳሉን እንደረገጡ ማሽከርከር ለኃይል አስተላላፊ ክፍሎች ተገቢ ጥንቃቄ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የፍሪሲዮን ፔዳሉን እንደረገጡ አለማሽከርከር ለኃይል አስተላላፊ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-041
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F33"
+  text: { am: "አሽከርካሪው ፍሪሲዮኑን ረግጦ ማርሽ ካስገባ በኋላ ማድረግ የማይገባው የትኛው ነው?" }
+  options:
+    - { text: { am: "ነዳጅ በብዛት መስጠት" }, correct: true }
+    - { text: { am: "ፍሪሲዮኑን ሳይነጩ መልቀቅ" } }
+    - { text: { am: "ለመንገዱ ሁኔታ የሚስማማ ማርሽ መምረጡን ማረጋገጥ" } }
+    - { text: { am: "ኩርባ ሲደርስ ፍጥነት መቀነስ" } }
+  explanation: { am: "ፍሪሲዮኑን ረግጠው ማርሽ ካስገቡ በኋላ ነዳጅ በብዛት አለመስጠት ለኃይል አስተላላፊ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-042
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F34"
+  text: { am: "ለኃይል አስተላላፊ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የመገናኛ (መገጣጠሚያ) ቦታዎችን ማለስለስ" }, correct: true }
+    - { text: { am: "የፍሪሲዮን ፔዳሉን በግማሽ ረግጦ ማርሽ ማስገባት" } }
+    - { text: { am: "በኩርባ መንገድ ላይ ፍጥነት መጨመር" } }
+    - { text: { am: "ማርሽ እንደገባ ፍሪሲዮኑን መንጨት" } }
+  explanation: { am: "የኃይል አስተላላፊ ክፍሎች የመገናኛ ቦታዎች መለስለስ አለባቸው። ፔዳሉን በግማሽ መርገጥ፣ በኩርባ መፍጠንና ፍሪሲዮን መንጨት ግን የሚከለከሉ ናቸው። (📖 3.1.2)" }
+
+- code: q-3.1.2-043
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F35"
+  text: { am: "አሽከርካሪው የሚጠቀምበትን ማርሽ የሚመርጠው በምን መሰረት መሆን አለበት?" }
+  options:
+    - { text: { am: "እንደ መንገዱ ሁኔታ" }, correct: true }
+    - { text: { am: "ሁልጊዜ ከፍተኛውን ማርሽ በመያዝ" } }
+    - { text: { am: "ሁልጊዜ ሬዱታ በማስገባት" } }
+    - { text: { am: "እንደ ተሳፋሪዎቹ ፍላጎት" } }
+  explanation: { am: "ለኃይል አስተላላፊ ክፍሎች ደህንነት አሽከርካሪው እንደ መንገዱ ሁኔታ ተገቢውን ማርሽ መጠቀም አለበት። (📖 3.1.2)" }
+
+- code: q-3.1.2-044
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F36"
+  text: { am: "አንድ አሽከርካሪ ወደ ኩርባ መንገድ እየቀረበ ነው። የኃይል አስተላላፊ ክፍሎችን ለመጠበቅ ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "በፍጥነት አለማሽከርከር" }, correct: true }
+    - { text: { am: "ፍሪሲዮኑን ረግጦ መዞር" } }
+    - { text: { am: "ፍጥነት ጨምሮ ቶሎ ማለፍ" } }
+    - { text: { am: "ሬዱታ አስገብቶ ነዳጅ በብዛት መስጠት" } }
+  explanation: { am: "በኩርባ መንገድ ላይ በፍጥነት አለማሽከርከር ለኃይል አስተላላፊ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው። ፍሪሲዮኑን ረግጦ ማሽከርከርም የተከለከለ ነው። (📖 3.1.2)" }
+
+- code: q-3.1.2-045
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F30 fact:3.1.2-F32 fact:3.1.2-F34 fact:3.1.2-F35"
+  text: { am: "ለኃይል አስተላላፊ ክፍሎች ከሚደረጉ ጥንቃቄዎች ውስጥ ትክክል ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የፍሪሲዮን ፔዳሉን እንደረገጡ ማሽከርከር" }, correct: true }
+    - { text: { am: "ማርሽ ሲገባና ሲወጣ ፍሪሲዮኑን ሙሉ ለሙሉ መርገጥ" } }
+    - { text: { am: "የመገናኛ ቦታዎችን ማለስለስ" } }
+    - { text: { am: "እንደ መንገዱ ሁኔታ ተገቢውን ማርሽ መጠቀም" } }
+  explanation: { am: "የፍሪሲዮን ፔዳሉን እንደረገጡ ማሽከርከር አይገባም። ፔዳሉን ሙሉ ለሙሉ መርገጥ፣ መገናኛ ቦታዎችን ማለስለስና ተገቢውን ማርሽ መጠቀም ግን የሚመከሩ ጥንቃቄዎች ናቸው። (📖 3.1.2)" }
+
+- code: q-3.1.2-046
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1.2-F06 fact:3.1.2-F19 fact:3.1.2-F22"
+  text: { am: "ፕሮፔለር ሻፍት ባለው ተሽከርካሪ ላይ የሞተሩ ዙር ወደ ጎማዎቹ ሲደርስ የሚያልፍባቸው ክፍሎች ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍሪሲዮን፣ ካምቢዮ፣ ፕሮፔለር ሻፍት፣ ዲፈረንሻል፣ አክስል" }, correct: true }
+    - { text: { am: "ካምቢዮ፣ ፍሪሲዮን፣ ዲፈረንሻል፣ ፕሮፔለር ሻፍት፣ አክስል" } }
+    - { text: { am: "ፍሪሲዮን፣ ዲፈረንሻል፣ ካምቢዮ፣ አክስል፣ ፕሮፔለር ሻፍት" } }
+    - { text: { am: "ፕሮፔለር ሻፍት፣ ፍሪሲዮን፣ ካምቢዮ፣ አክስል፣ ዲፈረንሻል" } }
+  explanation: { am: "ፍሪሲዮን በሞተሩና በካምቢዮው መካከል ነው፤ ፕሮፔለር ሻፍት ከካምቢዮ የመጣውን ዙር ያስተላልፋል፤ ዲፈረንሻል ዙሩን ተቀብሎ በአክስሎቹ በኩል ለጎማዎቹ ያደርሳል። (📖 3.1.2)" }

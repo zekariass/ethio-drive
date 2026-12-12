@@ -1,0 +1,222 @@
+# Questions whose primary book section is 8.1 (people with disabilities).
+# Written in our own words against facts/8.1.md. Upserted by code.
+
+- code: q-8.1-001
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F01"
+  text: { am: "አካል ጉዳተኞች በህዝብ ትራንስፖርት አገልግሎት ውስጥ እንዴት ሊስተናገዱ ይገባል?" }
+  options:
+    - { text: { am: "በተለየ ቅድሚያና ከፍተኛ ትኩረት ተሰጥቷቸው" }, correct: true }
+    - { text: { am: "እንደማንኛውም ተሳፋሪ ሰልፍ ጠብቀውና ተራ ይዘው ብቻ" } }
+    - { text: { am: "ተሽከርካሪው ባዶ በሚሆንበት ሰዓት ብቻ" } }
+    - { text: { am: "ሌሎች ተሳፋሪዎች በሙሉ ከተሳፈሩ በኋላ በመጨረሻ" } }
+  explanation: { am: "አካል ጉዳተኞች የትራንስፖርት አገልግሎት ተጠቃሚ እንዲሆኑ ከሌሎች በተለየ ቅድሚያ ሊሰጣቸውና ከሁሉም አካላት ከፍተኛ ትኩረት ሊደረግላቸው ይገባል። (📖 8.1)" }
+
+- code: q-8.1-002
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F01"
+  text: { am: "አካል ጉዳተኞች ከሌሎች በተለየ ቅድሚያና ከፍተኛ ትኩረት ሊሰጣቸው የሚገባው ለምን ዓላማ ነው?" }
+  options:
+    - { text: { am: "የትራንስፖርት አገልግሎቱ ተጠቃሚ እንዲሆኑ" }, correct: true }
+    - { text: { am: "ከሌሎች ተሳፋሪዎች ተለይተው ለብቻቸው እንዲጓዙ" } }
+    - { text: { am: "ለአሽከርካሪው ተጨማሪ ገቢ እንዲያስገኙ" } }
+    - { text: { am: "የህዝብ ትራንስፖርትን መጠቀም እንዲያቆሙ" } }
+  explanation: { am: "አካል ጉዳተኞችም የትራንስፖርት አገልግሎትን ከሚጠቀሙ የህብረተሰብ ክፍሎች ናቸው፤ ቅድሚያና ትኩረት የሚሰጣቸው የአገልግሎቱ ተጠቃሚ እንዲሆኑ ነው። (📖 8.1)" }
+
+- code: q-8.1-003
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F02"
+  text: { am: "በብዙ የአለም ሀገራት፣ በተለይም ባደጉት ሀገራት፣ ለአካል ጉዳተኞች ምን ዓይነት አገልግሎት ስራ ላይ ውሏል?" }
+  options:
+    - { text: { am: "ለእነሱ ተብለው የተዘጋጁ ልዩ አገልግሎት ያላቸው ባቡሮችና አውቶቡሶች" }, correct: true }
+    - { text: { am: "ከህዝብ ትራንስፖርት ሙሉ በሙሉ የሚያግዳቸው ጥብቅ ህግና ደንብ" } }
+    - { text: { am: "ለእነሱ ብቻ የሚጣል ተጨማሪ የትራንስፖርት ክፍያ" } }
+    - { text: { am: "ያለ ምንም ልዩ ዝግጅት የተለመደው የህዝብ ትራንስፖርት ብቻ" } }
+  explanation: { am: "ባደጉት ሀገራት ለአካል ጉዳተኞች ተብለው የተዘጋጁ ልዩ አገልግሎት ያላቸው ባቡሮች፣ አውቶቡሶችና የመሳሰሉት ስራ ላይ ውለዋል። (📖 8.1)" }
+
+- code: q-8.1-004
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F03"
+  text: { am: "በታዳጊ ሀገራት አካል ጉዳተኞች ከሌላው ህብረተሰብ ጋር አብረው የህዝብ ትራንስፖርትን የሚጠቀሙት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ልዩ አገልግሎቶችን ለማቅረብ አቅም ውስን በመሆኑ" }, correct: true }
+    - { text: { am: "ልዩ አገልግሎት እንዲኖር ስለማይፈልጉ" } }
+    - { text: { am: "የአገሪቱ ህግ ልዩ አገልግሎትን በግልጽ ስለሚከለክል" } }
+    - { text: { am: "ልዩ አገልግሎት ከህዝብ ትራንስፖርት ስለሚወደድ" } }
+  explanation: { am: "በታዳጊ ሀገራት ልዩ አገልግሎቶችን ለማቅረብ አቅም ውስን በመሆኑ አካል ጉዳተኞች ከሌላው ህብረተሰብ ጋር አብረው የህዝብ ትራንስፖርትን ለመጠቀም ይገደዳሉ። (📖 8.1)" }
+
+- code: q-8.1-005
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F04"
+  text: { am: "አካል ጉዳተኛ ተሳፋሪ ትኬት ለመቁረጥና ለመሳፈር ሲመጣ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሰልፍ ሳይጠብቅ ቅድሚያ ትኬት አግኝቶ እንዲሳፈር ማድረግ" }, correct: true }
+    - { text: { am: "እንደማንኛውም ተሳፋሪ ሰልፍ እንዲጠብቅ ማድረግ" } }
+    - { text: { am: "ሌሎቹ ተሳፋሪዎች በሙሉ ከተሳፈሩ በኋላ በመጨረሻ እንዲሳፈር ማድረግ" } }
+    - { text: { am: "በሚቀጥለው ተሽከርካሪ እንዲሄድ መምከር" } }
+  explanation: { am: "አሽከርካሪው አካል ጉዳተኞች ሰልፍ ሳይጠብቁ ቅድሚያ ትኬት አግኝተው እንዲሳፈሩ ማድረግ አለበት። (📖 8.1)" }
+
+- code: q-8.1-006
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.1-F04"
+  text: { am: "አካል ጉዳተኞች ትኬት ለማግኘት እንደሌሎቹ ተሳፋሪዎች ሰልፍ ጠብቀው መሳፈር አለባቸው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አካል ጉዳተኞች ሰልፍ ሳይጠብቁ ቅድሚያ ትኬት አግኝተው እንዲሳፈሩ ይደረጋል። (📖 8.1)" }
+
+- code: q-8.1-007
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F05"
+  text: { am: "አካል ጉዳተኞች ሲሳፈሩና ሲወርዱ አሽከርካሪው በተለይ ምን መጠንቀቅ አለበት?" }
+  options:
+    - { text: { am: "እንዳይወድቁ በጥንቃቄ ማሳፈርና ማውረድ" }, correct: true }
+    - { text: { am: "ጊዜ እንዳይባክን በፍጥነት እንዲሳፈሩ ማጣደፍ" } }
+    - { text: { am: "ያለ እርዳታ ብቻቸውን እንዲሳፈሩና እንዲወርዱ መተው" } }
+    - { text: { am: "ከፌርማታው ርቆ በሚገኝ ቦታ ማውረድ" } }
+  explanation: { am: "አካል ጉዳተኞች ሲሳፈሩና ሲወርዱ እንዳይወድቁ በጥንቃቄ ማሳፈርና ማውረድ ያስፈልጋል። (📖 8.1)" }
+
+- code: q-8.1-008
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F06"
+  text: { am: "አካል ጉዳተኛ ተሳፋሪ ተሽከርካሪው ውስጥ ከገባ በኋላ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ወንበር ላይ እንዲቀመጥ ማድረግ" }, correct: true }
+    - { text: { am: "ወንበር እስኪለቀቅ ቆሞ እንዲጠብቅ መተው" } }
+    - { text: { am: "በተሽከርካሪው በር አጠገብ ቆሞ እንዲጓዝ ማድረግ" } }
+    - { text: { am: "በእቃ መጫኛው ክፍል እንዲቀመጥ ማድረግ" } }
+  explanation: { am: "አካል ጉዳተኞች ተሽከርካሪው ውስጥ ከገቡ በኋላ ወንበር ላይ እንዲቀመጡ ማድረግ የአሽከርካሪው ኃላፊነት ነው። (📖 8.1)" }
+
+- code: q-8.1-009
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F07"
+  text: { am: "አካል ጉዳተኛ ተሳፋሪ ከተሽከርካሪው ወርዶ አስፋልቱን መሻገር ቢፈልግ አሽከርካሪው ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "የትራፊኩን ፍሰት አይቶ እንዲሻገር አስፈላጊውን ትብብር ማድረግ" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን አንቀሳቅሶ ወዲያውኑ መሄድ" } }
+    - { text: { am: "ትራፊኩን ሳያይ በፍጥነት እንዲሮጥና እንዲሻገር መምከር" } }
+    - { text: { am: "ሌሎች እግረኞች መጥተው እስኪያግዙት ድረስ ብቻውን መተው" } }
+  explanation: { am: "አካል ጉዳተኞች ወርደው መንገድ የሚሻገሩ ከሆነ አሽከርካሪው የትራፊኩን ፍሰት አይቶ እንዲሻገሩ አስፈላጊውን ትብብር ማድረግ አለበት። (📖 8.1)" }
+
+- code: q-8.1-010
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F08"
+  text: { am: "መንገዱ ምቹ ባልሆነበትና የተሽከርካሪው እንቅስቃሴ አካል ጉዳተኛ ተሳፋሪዎችን ሊያንገላታ በሚችልበት ሁኔታ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ረጋ ብሎ በማሽከርከር ምቾታቸውን መጠበቅ" }, correct: true }
+    - { text: { am: "መጥፎውን መንገድ ቶሎ ለማለፍ ፍጥነቱን መጨመር" } }
+    - { text: { am: "ተሳፋሪዎቹን ምቹ ባልሆነው መንገድ ላይ ማውረድ" } }
+    - { text: { am: "ጉዞውን ሙሉ በሙሉ ማቋረጥ" } }
+  explanation: { am: "መንገዱ ምቹ ካልሆነ አሽከርካሪው ረጋ ብሎ በማሽከርከር የአካል ጉዳተኛ ተሳፋሪዎችን ምቾት መጠበቅ አለበት። (📖 8.1)" }
+
+- code: q-8.1-011
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F08"
+  text: { am: "አንድ የህዝብ ትራንስፖርት አሽከርካሪ አካል ጉዳተኛ ተሳፋሪ ይዞ ጉድጓድ በበዛበትና በሚያንገጫግጭ መንገድ ላይ እየነዳ ነው። ትክክለኛው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍጥነቱን ቀንሶ ረጋ ብሎ ማሽከርከር" }, correct: true }
+    - { text: { am: "በሰዓቱ ለመድረስ ፍጥነቱን ጠብቆ መቀጠል" } }
+    - { text: { am: "ተሳፋሪው አጥብቆ እንዲይዝ ብቻ ነግሮ መቀጠል" } }
+    - { text: { am: "ሌሎቹ ተሳፋሪዎች ስላልተቸገሩ ምንም ለውጥ አለማድረግ" } }
+  explanation: { am: "የተሽከርካሪው እንቅስቃሴ አካል ጉዳተኛውን ሊያንገላታ በሚችልበት መንገድ ላይ ረጋ ብሎ ማሽከርከር ምቾታቸውን ይጠብቃል። (📖 8.1)" }
+
+- code: q-8.1-012
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F04 fact:8.1-F05 fact:8.1-F06"
+  text: { am: "ከሚከተሉት ውስጥ የህዝብ ትራንስፖርት አሽከርካሪ ለአካል ጉዳተኞች ከሚሰጣቸው አገልግሎቶች መካከል የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሌሎች ከተሳፈሩ በኋላ በመጨረሻ እንዲሳፈሩ ማድረግ" }, correct: true }
+    - { text: { am: "ሰልፍ ሳይጠብቁ ቅድሚያ ትኬት አግኝተው እንዲሳፈሩ ማድረግ" } }
+    - { text: { am: "ተሽከርካሪው ውስጥ ከገቡ በኋላ ወንበር ላይ እንዲቀመጡ ማድረግ" } }
+    - { text: { am: "ሲሳፈሩና ሲወርዱ እንዳይወድቁ በጥንቃቄ ማሳፈርና ማውረድ" } }
+  explanation: { am: "አካል ጉዳተኞች በቅድሚያ ይሳፈራሉ እንጂ በመጨረሻ አይደለም፤ ቅድሚያ ትኬት፣ ወንበርና በጥንቃቄ ማሳፈር ከሚሰጧቸው አገልግሎቶች ናቸው። (📖 8.1)" }
+
+- code: q-8.1-013
+  type: SINGLE_CHOICE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:8.1-F09"
+  text: { am: "ለአካል ጉዳተኞች አስፈላጊውን ትብብር የማድረግ ኃላፊነት ያለበት ማን ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪውም ሆነ ረዳቱ" }, correct: true }
+    - { text: { am: "አሽከርካሪው ብቻ" } }
+    - { text: { am: "ረዳቱ ብቻ" } }
+    - { text: { am: "የመናኸሪያው ሰራተኛ ብቻ" } }
+  explanation: { am: "የህዝብ ትራንስፖርት አሽከርካሪም ሆነ ረዳት ለአካል ጉዳተኞች አስፈላጊውን ትብብር ሁሉ ማድረግ ይገባቸዋል። (📖 8.1)" }
+
+- code: q-8.1-014
+  type: TRUE_FALSE
+  topic: passenger
+  sections: ["8.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:8.1-F09"
+  text: { am: "ለአካል ጉዳተኞች ትብብር ማድረግ የሚጠበቀው ተሽከርካሪው በሰው ባልተጨናነቀበት ሰዓት ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አሽከርካሪውም ሆነ ረዳቱ ለአካል ጉዳተኞች አስፈላጊውን ትብብር በማንኛውም ሰዓትና ጊዜ ማድረግ ይገባቸዋል። (📖 8.1)" }

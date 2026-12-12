@@ -1,0 +1,162 @@
+# Questions whose primary book section is 7.6.1 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.6.1.md. Upserted by code.
+
+- code: q-7.6.1-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.1-F01"
+  text: { am: "የትራፊክ አደጋ ሲያጋጥም አሽከርካሪዎች ተጨማሪ አደጋ እንዳይደርስ እንዴት መስራት አለባቸው?" }
+  options:
+    - { text: { am: "ተረጋግተው" }, correct: true }
+    - { text: { am: "ተደናግጠው ቦታውን ለቀው በመሄድ" } }
+    - { text: { am: "ከሌሎች ጋር በመጨቃጨቅ" } }
+    - { text: { am: "ፖሊስ እስኪመጣ ምንም ሳያደርጉ" } }
+  explanation: { am: "የትራፊክ አደጋ ሲያጋጥም አሽከርካሪዎች ተረጋግተው በሕይወትና በንብረት ላይ ተጨማሪ አደጋ እንዳይደርስ መስራት አለባቸው። (📖 7.6.1)" }
+
+- code: q-7.6.1-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.1-F02"
+  text: { am: "አደጋ የደረሰበትን ተሽከርካሪ ማንቀሳቀስ ከተቻለ ምን ማድረግ ይገባል?" }
+  options:
+    - { text: { am: "አስተማማኝ ቦታ ላይ ማቆም" }, correct: true }
+    - { text: { am: "ወደ መጣበት ቦታ በፍጥነት መመለስ" } }
+    - { text: { am: "በመንገዱ መሀል ትቶ መሄድ" } }
+    - { text: { am: "ሞተሩን አስነስቶ እንዲሞቅ መተው" } }
+  explanation: { am: "ተሽከርካሪውን ማንቀሳቀስ ከተቻለ አስተማማኝ ቦታ ላይ ማቆም ያስፈልጋል። (📖 7.6.1)" }
+
+- code: q-7.6.1-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.1-F03"
+  text: { am: "ነዳጅ የጫነ ተሽከርካሪ አደጋ ሲደርስበት ነዳጁን በተመለከተ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "የሚያንጠባጥብ ወይም የሚያፈስ ነዳጅ መኖር አለመኖሩ" }, correct: true }
+    - { text: { am: "የፈሰሰው ነዳጅ የገበያ ዋጋ ስንት እንደሆነ" } }
+    - { text: { am: "ነዳጁ ከዴፖ የተጫነበት ቀንና ሰዓት" } }
+    - { text: { am: "በጋኑ ላይ ያለው የነዳጁ የቀለም መለያ ትክክለኛ መሆኑ" } }
+  explanation: { am: "አደጋ ሲደርስ የሚያንጠባጥብ ወይም የሚያፈስ ነዳጅ መኖር አለመኖሩ መረጋገጥ አለበት። (📖 7.6.1)" }
+
+- code: q-7.6.1-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.1-F04"
+  text: { am: "ከአደጋ በኋላ ተሽከርካሪው ከቆመ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ሞተሩ ይጠፋል፤ የእጅ ፍሬን ይያዛል፤ በጎማ ላይ ታኮ ይደረጋል" }, correct: true }
+    - { text: { am: "ሞተሩ እንዲሰራ ይተዋል፤ የእጅ ፍሬን ይለቀቃል" } }
+    - { text: { am: "ሞተሩ ይጠፋል፤ ተሽከርካሪው ያለ ታኮና ያለ እጅ ፍሬን ይተዋል" } }
+    - { text: { am: "ሞተሩ እየሰራ በጎማ ላይ ታኮ ብቻ ይደረጋል" } }
+  explanation: { am: "ከአደጋ በኋላ ሞተሩን አጥፍቶ የእጅ ፍሬን መያዝና በጎማ ላይ ታኮ ማድረግ ያስፈልጋል። (📖 7.6.1)" }
+
+- code: q-7.6.1-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.1-F05"
+  text: { am: "የትራፊክ አደጋ ሲያጋጥም በመንገዱ ላይ ምን ዓይነት ምልክት ማስቀመጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "የአደጋ ማስጠንቀቂያ ወይም አንጸባራቂ ምልክት" }, correct: true }
+    - { text: { am: "የተሽከርካሪው መለዋወጫ ጎማና መፍቻ" } }
+    - { text: { am: "ከመያዣው የተላቀቀ የእሳት ማጥፊያ" } }
+    - { text: { am: "የተዘረጋ የነዳጅ ማራገፊያ ሆዝና አዳብተር" } }
+  explanation: { am: "አደጋ ሲያጋጥም የአደጋ ማስጠንቀቂያ ምልክት ወይም አንጸባራቂ ምልክት ማስቀመጥ ያስፈልጋል። (📖 7.6.1)" }
+
+- code: q-7.6.1-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.1-F06"
+  text: { am: "ነዳጅ የጫነ ተሽከርካሪ አደጋ ሲደርስበት በአካባቢው ምን አለመኖሩን ማረጋገጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "የሚያጨስ ሰው ወይም የእሳት ምንጭ" }, correct: true }
+    - { text: { am: "በመንገዱ ላይ የተቀመጠ የአደጋ ማስጠንቀቂያ ምልክት" } }
+    - { text: { am: "በቅርብ የተዘጋጀ የእሳት ማጥፊያ መሳሪያ" } }
+    - { text: { am: "በተሽከርካሪው ጎማ ላይ የተደረገ ታኮ" } }
+  explanation: { am: "አደጋ በደረሰበት አካባቢ ሲጋራ የሚያጨስ ሰው ወይም እሳት ሊያስነሳ የሚችል ነገር አለመኖሩ መረጋገጥ አለበት። (📖 7.6.1)" }
+
+- code: q-7.6.1-007
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.1-F06"
+  text: { am: "ነዳጅ የጫነ ቦቴ አደጋ ደርሶበት ነዳጅ እያንጠባጠበ ነው። አንድ ተመልካች አጠገቡ ሲጋራ ሊለኩስ ሲል አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ሲጋራውን እንዳይለኩስ አስቁሞ ከአካባቢው እንዲርቅ ማድረግ" }, correct: true }
+    - { text: { am: "ተመልካቹ ከተሽከርካሪው ፊት ለፊት ጥቂት ርቆ ከሆነ ችላ ማለት" } }
+    - { text: { am: "ሲጋራ የሚከለከለው በነዳጅ ዴፖ ውስጥ ብቻ ስለሆነ ዝም ብሎ መተው" } }
+    - { text: { am: "የፈሰሰውን ነዳጅ በውሃ ማጠብ መጀመር" } }
+  explanation: { am: "አደጋ በደረሰበት ቦታ ሲጋራ የሚያጨስ ሰው ወይም እሳት ሊያስነሳ የሚችል ነገር መኖር የለበትም፤ የሚያንጠባጥብ ነዳጅ በቀላሉ ሊቀጣጠል ይችላል። (📖 7.6.1)" }
+
+- code: q-7.6.1-008
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.1-F07"
+  text: { am: "በትራፊክ አደጋ በሰው አካል ላይ ጉዳት ከደረሰ አሽከርካሪው ለማን ፈጥኖ መደወል አለበት?" }
+  options:
+    - { text: { am: "ለቀይ መስቀልና ለጤና ማዕከላት" }, correct: true }
+    - { text: { am: "ለተሽከርካሪው ባለቤትና ለድርጅቱ ብቻ" } }
+    - { text: { am: "ለነዳጅ ዴፖው ብቻ" } }
+    - { text: { am: "ለደንበኛው ብቻ" } }
+  explanation: { am: "በሰው አካል ላይ ጉዳት ከደረሰ ለቀይ መስቀልና ለጤና ማዕከላት ፈጥኖ በመደወል ድጋፍ እንዲገኝ ማድረግ ያስፈልጋል። (📖 7.6.1)" }
+
+- code: q-7.6.1-009
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.1-F08"
+  text: { am: "የትራፊክ አደጋ ሲደርስ ለፖሊስ ምን ማሳወቅ ያስፈልጋል?" }
+  options:
+    - { text: { am: "አደጋው የደረሰበትን ቦታና ምክንያቱን በትክክል" }, correct: true }
+    - { text: { am: "የአሽከርካሪውን የደመወዝ መጠንና የስራ ልምድ" } }
+    - { text: { am: "የተጫነውን ነዳጅ የገበያ ዋጋ ብቻ" } }
+    - { text: { am: "የጉዞውን መነሻ ሰዓት ብቻ" } }
+  explanation: { am: "አደጋው የደረሰበትን ቦታና ምክንያቱን በትክክል አረጋግጦ ለፖሊስ ማሳወቅ ያስፈልጋል። (📖 7.6.1)" }
+
+- code: q-7.6.1-010
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.1-F02 fact:7.6.1-F03 fact:7.6.1-F05"
+  text: { am: "ነዳጅ የጫነ ተሽከርካሪ የትራፊክ አደጋ ሲያጋጥመው ከሚደረጉት ተግባራት ውስጥ የማይገባው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሞተሩን እንዲሰራ ትቶ በአካባቢው ሲጋራ ማጨስ" }, correct: true }
+    - { text: { am: "የሚያንጠባጥብ ነዳጅ መኖሩን ማረጋገጥ" } }
+    - { text: { am: "የአደጋ ማስጠንቀቂያ ምልክት ማስቀመጥ" } }
+    - { text: { am: "ተሽከርካሪውን ማንቀሳቀስ ከተቻለ አስተማማኝ ቦታ ማቆም" } }
+  explanation: { am: "ከአደጋ በኋላ ሞተሩ ይጠፋል፤ በአካባቢው ሲጋራ የሚያጨስ እንዳይኖርም ይረጋገጣል። የነዳጅ ፍሳሽን ማየት፣ ምልክት ማስቀመጥና በአስተማማኝ ቦታ ማቆም ተገቢ ተግባራት ናቸው። (📖 7.6.1)" }

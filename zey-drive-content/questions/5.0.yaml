@@ -1,0 +1,96 @@
+# Questions whose primary book section is 5.0 (chapter 5 introduction: handling trip information and the tools for it).
+# Written in our own words against facts/5.0.md. Upserted by code.
+
+- code: q-5.0-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.0-F01"
+  text: { am: "አሽከርካሪዎች መረጃን በአግባቡ ለመፈለግ፣ ለመያዝና ለማስተላለፍ ከፍተኛ ትኩረት መስጠት ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ለተሽከርካሪው፣ ለተሳፋሪዎችና ለጭነቱ ደህንነት ወሳኝ ስለሆነ" }, correct: true }
+    - { text: { am: "የመንጃ ፈቃዳቸውን በየዓመቱ ለማሳደስ የሚጠየቅ ብቸኛ መስፈርት ስለሆነ" } }
+    - { text: { am: "ተሽከርካሪው በጉዞ ላይ የሚጠቀመውን የነዳጅ ዓይነት ለመቀየር ስለሚያስችል" } }
+    - { text: { am: "የጉዞውን ርቀት ከእጥፍ በላይ ለማሳጠር ስለሚያስችል" } }
+  explanation: { am: "መረጃን በአግባቡ መፈለግ፣ መያዝና ማስተላለፍ የተሽከርካሪውን፣ የተሳፋሪዎችንና የጭነቱን ደህንነት ለመጠበቅ ትልቅ ድርሻ አለው፤ ስለዚህ አሽከርካሪዎች ለዚህ ተግባር ከፍተኛ ትኩረት ይሰጣሉ። (📖 5.0)" }
+
+- code: q-5.0-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.0-F02"
+  text: { am: "አሽከርካሪው ከተለያዩ አካላት መረጃ ከሰበሰበ በኋላ በመረጃው ምን ማድረግ ይጠበቅበታል?" }
+  options:
+    - { text: { am: "አደራጅቶ፣ ተንትኖና አረጋግጦ ለሚመለከታቸው በወቅቱ ማስተላለፍ" }, correct: true }
+    - { text: { am: "ማንም እንዳያየው በሚስጥር አስቀምጦ ለራሱ ብቻ መያዝ" } }
+    - { text: { am: "ትክክለኛነቱን ሳያረጋግጥና ሳያደራጅ ለሁሉም ተሳፋሪዎች ወዲያውኑ ማሰራጨት" } }
+    - { text: { am: "ሳያደራጅ ይዞ ጉዞው ካለቀ ከብዙ ወራት በኋላ ብቻ ለድርጅቱ መስጠት" } }
+  explanation: { am: "መረጃ መሰብሰብ ብቻ በቂ አይደለም፤ አሽከርካሪው መረጃውን አደራጅቶ፣ ተንትኖና ትክክለኛነቱን አረጋግጦ ለሚመለከታቸው አካላት በወቅቱ ያስተላልፋል፤ ራሱም በአግባቡ ይጠቀምበታል። (📖 5.0)" }
+
+- code: q-5.0-003
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.0"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.0-F02"
+  text: { am: "አሽከርካሪዎች ከተለያዩ አካላት መረጃ መሰብሰባቸው ብቻ በቂ ነው፤ መረጃውን ማደራጀትና ማረጋገጥ አያስፈልጋቸውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የተሰበሰበው መረጃ መደራጀት፣ መተንተንና ትክክለኛነቱ መረጋገጥ አለበት፤ ከዚያም ለሚመለከታቸው በወቅቱ ይተላለፋል። (📖 5.0)" }
+
+- code: q-5.0-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.0-F03"
+  text: { am: "መረጃን በአግባቡ ሰብስቦ፣ አረጋግጦና በወቅቱ አስተላልፎ መጠቀም አሽከርካሪውን በዋናነት ምን ያስችለዋል?" }
+  options:
+    - { text: { am: "በጉዞ ላይ አደጋዎችንና ችግሮችን ለመከላከልና መፍትሄ ለመውሰድ" }, correct: true }
+    - { text: { am: "ከጉዞ በፊት የሚደረገውን የተሽከርካሪውን የቴክኒክ ምርመራ ሙሉ በሙሉ ለማስቀረት" } }
+    - { text: { am: "የትራፊክ ህጎችንና ምልክቶችን ሳይከተል በፈለገው መስመር ለመጓዝ" } }
+    - { text: { am: "ተሳፋሪዎችን ከተፈቀደው ቁጥር በላይ ለመጫን" } }
+  explanation: { am: "በአግባቡ የተያዘና የተላለፈ መረጃ በጉዞ ወቅት ሊደርሱ የሚችሉ አደጋዎችንና ችግሮችን ለመከላከል፣ ሲከሰቱም የመፍትሄ እርምጃ ለመውሰድ ይረዳል። (📖 5.0)" }
+
+- code: q-5.0-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.0"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.0-F04"
+  text: { am: "ከሚከተሉት ውስጥ መረጃን ለመሰብሰብና ለማስተላለፍ ከሚጠቅሙ መሳሪያዎች መካከል የተጠቀሰው የቱ ነው?" }
+  options:
+    - { text: { am: "ቪዲዮ ካሜራ" }, correct: true }
+    - { text: { am: "የእሳት ማጥፊያ" } }
+    - { text: { am: "የጎማ መፍቻ" } }
+    - { text: { am: "የፍጥነት መለኪያ" } }
+  explanation: { am: "መረጃን ለመሰብሰብና ለማስተላለፍ የማስታወሻ ደብተር፣ ሬዲዮና ሞባይል ስልክ፣ ቪዲዮ ካሜራና ፎቶ ካሜራ መጠቀም ይቻላል። (📖 5.0)" }
+
+- code: q-5.0-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.0"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.0-F04"
+  text: { am: "ከሚከተሉት ውስጥ መረጃ ለመሰብሰብና ለማስተላለፍ ከሚያገለግሉ መሳሪያዎች መካከል ያልተጠቀሰው የቱ ነው?" }
+  options:
+    - { text: { am: "የመጀመሪያ እርዳታ ሳጥን" }, correct: true }
+    - { text: { am: "የማስታወሻ ደብተር" } }
+    - { text: { am: "ሬዲዮና የሞባይል ስልክ" } }
+    - { text: { am: "ፎቶ ካሜራና ቪዲዮ ካሜራ" } }
+  explanation: { am: "የተጠቀሱት መሳሪያዎች የማስታወሻ ደብተር፣ ሬዲዮና ሞባይል ስልክ፣ ቪዲዮ ካሜራና ፎቶ ካሜራ ናቸው። የመጀመሪያ እርዳታ ሳጥን ለህክምና እንጂ መረጃ ለመሰብሰብ አያገለግልም። (📖 5.0)" }

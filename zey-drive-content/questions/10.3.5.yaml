@@ -1,0 +1,222 @@
+# Questions whose primary book section is 10.3.5 (parking and moving off).
+# Written in our own words against facts/10.3.5.md. Upserted by code.
+
+- code: q-10.3.5-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F02"
+  text: { am: "ከሚከተሉት ውስጥ ተሽከርካሪን ሲያቆሙ ማረጋገጥ የሚያስፈልገው የትኛው ነው?" }
+  options:
+    - { text: { am: "ለማቆም የሚበቃ ቦታ መኖሩን" }, correct: true }
+    - { text: { am: "ከፊት ያለው ተሽከርካሪ መውጣት እንዳይችል መጠጋቱን" } }
+    - { text: { am: "ተሽከርካሪው በእግረኛ መንገድ ላይ መሆኑን" } }
+    - { text: { am: "በሮቹ እንዳይከፈቱ ተጠግቶ መቆሙን" } }
+  explanation: { am: "ተሽከርካሪን ከማቆም በፊት ለማቆም የሚበቃ ቦታ መኖሩን ማረጋገጥ ያስፈልጋል። (📖 10.3.5)" }
+
+- code: q-10.3.5-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F03"
+  text: { am: "መንገድ ዳር ሲያቆሙ ተሽከርካሪው ከመንገዱ ጠርዝ ከስንት ሳንቲ ሜትር በላይ መራቅ የለበትም?" }
+  options:
+    - { text: { am: "40 ሳንቲ ሜትር" }, correct: true }
+    - { text: { am: "20 ሳንቲ ሜትር" } }
+    - { text: { am: "60 ሳንቲ ሜትር" } }
+    - { text: { am: "100 ሳንቲ ሜትር" } }
+  explanation: { am: "መንገድ ዳር ሲያቆሙ ተሽከርካሪው ከመንገዱ ጠርዝ ከ40 ሳንቲ ሜትር በማይበልጥ ርቀት ላይ መሆን አለበት። (📖 10.3.5)" }
+
+- code: q-10.3.5-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F03"
+  text: { am: "አንድ አሽከርካሪ መንገድ ዳር አቁሞ ተሽከርካሪው ከመንገዱ ጠርዝ 70 ሳንቲ ሜትር ርቆ እንደቆመ አስተዋለ። ይህ እንዴት ይታያል?" }
+  options:
+    - { text: { am: "ትክክል አይደለም፤ ከ40 ሳንቲ ሜትር መብለጥ የለበትም" }, correct: true }
+    - { text: { am: "ትክክል ነው፤ ከ1 ሜትር እስካልበለጠ ድረስ ይፈቀዳል" } }
+    - { text: { am: "ትክክል ነው፤ በቀን ጊዜ ርቀቱ አይወሰንም" } }
+    - { text: { am: "ትክክል አይደለም፤ ቢያንስ 1 ሜትር መራቅ አለበት" } }
+  explanation: { am: "መንገድ ዳር የቆመ ተሽከርካሪ ከመንገዱ ጠርዝ ከ40 ሳንቲ ሜትር በላይ መራቅ የለበትም፤ 70 ሳንቲ ሜትር ይህን ገደብ ያልፋል። (📖 10.3.5)" }
+
+- code: q-10.3.5-004
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.5-F03"
+  text: { am: "መንገድ ዳር ሲያቆሙ ተሽከርካሪው ከመንገዱ ጠርዝ ከ40 ሳንቲ ሜትር በማይበልጥ ርቀት ላይ መሆን አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ከመንገዱ ጠርዝ ያለው ርቀት ከ40 ሳንቲ ሜትር መብለጥ የለበትም። (📖 10.3.5)" }
+
+- code: q-10.3.5-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F04 fact:10.3.5-F05"
+  text: { am: "በሁለት ተሽከርካሪዎች መካከል መንገድ ዳር ሲያቆሙ ከፊትና ከኋላ ቦታ መተው የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ከፊትና ከኋላ ያሉት ተንቀሳቅሰው መውጣት እንዲችሉ" }, correct: true }
+    - { text: { am: "እግረኞች በተሽከርካሪዎቹ መካከል በሰላም እንዲሻገሩ" } }
+    - { text: { am: "የሁሉም ተሽከርካሪዎች የማቆሚያ መብራቶች እንዲታዩ" } }
+    - { text: { am: "የትራፊክ ፖሊስ የሁሉንም የሰሌዳ ቁጥር በቀላሉ እንዲያይ" } }
+  explanation: { am: "ከኋላ ያለው ተሽከርካሪ ወደፊት፣ ከፊት ያለው ደግሞ ወደ ኋላ ተንቀሳቅሰው መውጣት እንዲችሉ ቦታ መተው ያስፈልጋል። (📖 10.3.5)" }
+
+- code: q-10.3.5-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F05"
+  text: { am: "መንገድ ዳር ሲያቆሙ ከፊትዎ ለቆመው ተሽከርካሪ ቦታ መተው የሚያስፈልገው ምን ማድረግ እንዲችል ነው?" }
+  options:
+    - { text: { am: "ወደ ኋላ ተንቀሳቅሶ መውጣት እንዲችል" }, correct: true }
+    - { text: { am: "በሮቹን ብቻ መክፈት እንዲችል" } }
+    - { text: { am: "የማቆሚያ መብራቱን ማብራት እንዲችል" } }
+    - { text: { am: "ጎማውን መቀየር እንዲችል ብቻ" } }
+  explanation: { am: "ከፊት ያለው ተሽከርካሪ ወደ ኋላ ተንቀሳቅሶ መውጣት እንዲችል ቦታ መተው ያስፈልጋል። (📖 10.3.5)" }
+
+- code: q-10.3.5-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F06"
+  text: { am: "ማታ ተሽከርካሪን መንገድ ላይ ሲያቆሙ የትኛውን መብራት ይጠቀማሉ?" }
+  options:
+    - { text: { am: "የማቆሚያ (ፓርኪንግ) መብራት" }, correct: true }
+    - { text: { am: "ከፍተኛ የግንባር (ረጅም) መብራት" } }
+    - { text: { am: "የጋቢና ውስጥ መብራት ብቻ" } }
+    - { text: { am: "የኋላ ማርሽ መብራት" } }
+  explanation: { am: "ማታ ተሽከርካሪን ሲያቆሙ የማቆሚያ (ፓርኪንግ) መብራት መጠቀም ያስፈልጋል። (📖 10.3.5)" }
+
+- code: q-10.3.5-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F07"
+  text: { am: "ተሽከርካሪን ማቆም የማይገባው በየትኛው ቦታ ነው?" }
+  options:
+    - { text: { am: "በእግረኛ መንገድ ላይ" }, correct: true }
+    - { text: { am: "ለማቆሚያ በተከለለ ቦታ" } }
+    - { text: { am: "በተሰመረ የማቆሚያ ቦታ ውስጥ" } }
+    - { text: { am: "በቂ ቦታ ባለው የመንገድ ዳር" } }
+  explanation: { am: "በእግረኛ መንገድ ላይ ተሽከርካሪን ማቆም አይገባም። (📖 10.3.5)" }
+
+- code: q-10.3.5-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F08"
+  text: { am: "በአግድም መስመር በተሰመረ የማቆሚያ ቦታ ላይ እንዴት ያቆማሉ?" }
+  options:
+    - { text: { am: "መስመሩን ጠብቆ" }, correct: true }
+    - { text: { am: "ሁለት ቦታዎችን ይዞ" } }
+    - { text: { am: "መስመሩን አቋርጦ በሰያፍ" } }
+    - { text: { am: "ግማሹን መስመሩ ላይ አድርጎ" } }
+  explanation: { am: "በአግድም መስመር በተሰመረ የማቆሚያ ቦታ ላይ መስመሩን ጠብቆ ማቆም ያስፈልጋል። (📖 10.3.5)" }
+
+- code: q-10.3.5-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F09"
+  text: { am: "ወደ ኋላ እያሽከረከሩ ለማቆም ሲፈልጉ የትኞቹን መስታወቶች መመልከት ያስፈልጋል?" }
+  options:
+    - { text: { am: "የግራና የቀኝ የኋላ መመልከቻ መስታወቶችን" }, correct: true }
+    - { text: { am: "የግራውን የኋላ መመልከቻ መስታወት ብቻ" } }
+    - { text: { am: "የቀኙን የኋላ መመልከቻ መስታወት ብቻ" } }
+    - { text: { am: "የመሃሉን መስታወት ብቻ" } }
+  explanation: { am: "ወደ ኋላ እያሽከረከሩ ለማቆም ሲፈልጉ የግራና የቀኝ የኋላ መመልከቻ መስታወቶችን መመልከት ያስፈልጋል። (📖 10.3.5)" }
+
+- code: q-10.3.5-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F10"
+  text: { am: "በሁለት ተሽከርካሪዎች መካከል ጎን ለጎን ሲያቆሙ ምን ግምት ውስጥ መግባት አለበት?" }
+  options:
+    - { text: { am: "የተሽከርካሪዎቹ በሮች መከፈት እንዲችሉ" }, correct: true }
+    - { text: { am: "ተሽከርካሪዎቹ እንዲነካኩ ተጠግቶ መቆም" } }
+    - { text: { am: "የአንደኛውን አሽከርካሪ በር ዘግቶ መቆም" } }
+    - { text: { am: "ሞተሩን ሳያጠፉ መቆም" } }
+  explanation: { am: "በሁለት ተሽከርካሪዎች መካከል ጎን ለጎን ሲያቆሙ በሮች መከፈት እንዲችሉ አድርጎ ማቆም ያስፈልጋል። (📖 10.3.5)" }
+
+- code: q-10.3.5-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F11"
+  text: { am: "በብልሽት ምክንያት ማቆም በተከለከለ ቦታ ላይ ለመቆም ቢገደዱ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "አንጸባራቂ አስቀምጦ የማስጠንቀቂያ መብራት መጠቀም" }, correct: true }
+    - { text: { am: "ምንም ምልክት ሳያደርጉ ቶሎ መጠገን" } }
+    - { text: { am: "በቀንም ሆነ በማታ የፓርኪንግ መብራት ብቻ ማብራት" } }
+    - { text: { am: "ተሽከርካሪውን ቆልፎ ትቶ ከአካባቢው በፍጥነት መራቅ" } }
+  explanation: { am: "በብልሽት ወይም በትራፊክ አደጋ ምክንያት ማቆም በተከለከለ ቦታ ለመቆም ከተገደዱ አንጸባራቂ ማስቀመጥና የማስጠንቀቂያ መብራት መጠቀም ያስፈልጋል። (📖 10.3.5)" }
+
+- code: q-10.3.5-013
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.5-F11"
+  text: { am: "በትራፊክ አደጋ ምክንያት ማቆም በተከለከለ ቦታ ለመቆም የተገደደ አሽከርካሪ የማስጠንቀቂያ መብራት መጠቀም አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አንጸባራቂ ከማስቀመጥ ጋር የማስጠንቀቂያ መብራት መጠቀም ሌሎች አሽከርካሪዎችን ያስጠነቅቃል። (📖 10.3.5)" }
+
+- code: q-10.3.5-014
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.5-F02 fact:10.3.5-F04 fact:10.3.5-F05"
+  text: { am: "መንገድ ዳር ሁለት የቆሙ ተሽከርካሪዎች መካከል ለማቆም ቦታ አገኙ። ከሚከተሉት ውስጥ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "ቦታው መብቃቱን አረጋግጦ ከፊትና ከኋላ መውጫ መተው" }, correct: true }
+    - { text: { am: "ቦታው ባይበቃም ሁለቱንም ተሽከርካሪዎች እስኪነኩ ድረስ ተጠግቶ መግባት" } }
+    - { text: { am: "ከኋላ ያለው እንዳይወጣ ተጠግቶ ከፊት ብቻ ቦታ መተው" } }
+    - { text: { am: "ከመንገዱ ጠርዝ 1 ሜትር ያህል ርቆ በመንገዱ በኩል ማቆም" } }
+  explanation: { am: "ለማቆም የሚበቃ ቦታ መኖሩን አረጋግጦ ከፊትና ከኋላ ያሉት ተሽከርካሪዎች መውጣት እንዲችሉ ቦታ መተው ያስፈልጋል። (📖 10.3.5)" }

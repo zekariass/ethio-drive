@@ -1,0 +1,206 @@
+# Questions whose primary book section is 9.2.4 (keeping a lane, motorcycle).
+# Written in our own words against facts/9.2.4.md. Upserted by code.
+
+- code: q-9.2.4-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F01"
+  text: { am: "የሞተር ሳይክል አሽከርካሪ ወደሚሄድበት አቅጣጫ ሲጓዝ እንዴት ማሽከርከር አለበት?" }
+  options:
+    - { text: { am: "የመሀል መስመሩን ህግ አክብሮ የራሱን ረድፍ ይዞ" }, correct: true }
+    - { text: { am: "ትራፊኩ ወደ ቀነሰበት ረድፍ እየቀያየረ" } }
+    - { text: { am: "በመንገዱ መሀል መስመር ላይ እየተጓዘ" } }
+    - { text: { am: "ከፊቱ ያለውን ተሽከርካሪ በማንኛውም ረድፍ እየተከተለ" } }
+  explanation: { am: "ሞተረኛው የመንገዱን መሀል መስመር ህግና ደንብ አክብሮ የራሱን ረድፍ ይዞ መጓዝ አለበት፤ ረድፍ እየቀያየሩ መሄድ ሌሎችን ግራ ያጋባል። (📖 9.2.4)" }
+
+- code: q-9.2.4-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F02"
+  text: { am: "ረድፍ ለመያዝ ሲዘጋጅም ሆነ ረድፉን ከያዘ በኋላ ሞተረኛው አካባቢውን እንዴት መመልከት አለበት?" }
+  options:
+    - { text: { am: "ስፖኪዮውን በመጠቀምና ጭንቅላቱን በማዞር" }, correct: true }
+    - { text: { am: "ጭንቅላቱን ሳያዞር ወደ ፊት ብቻ በማየት" } }
+    - { text: { am: "ከኋላው የተቀመጠውን ሰው በመጠየቅ" } }
+    - { text: { am: "ጡሩንባ እያሰማ በማዳመጥ" } }
+  explanation: { am: "ረድፍ ከመያዙ በፊትም ሆነ ከያዘ በኋላ ሞተረኛው ስፖኪዮውን ተጠቅሞና ጭንቅላቱን አዙሮ አካባቢውን በሚገባ መመልከትና መቆጣጠር አለበት። (📖 9.2.4)" }
+
+- code: q-9.2.4-003
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.4-F03"
+  text: { am: "ረድፉን ይዞ የሚጓዝ ሞተረኛ ከመንገዱ መሀል መስመር አልፎ ማሽከርከር ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ረድፍ ሲያዝ ከመንገዱ መሀል መስመር ሳይወጡ ማሽከርከር ያስፈልጋል። (📖 9.2.4)" }
+
+- code: q-9.2.4-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F04"
+  text: { am: "ረድፉን ይዞ የሚጓዝ ሞተረኛ ፍጥነቱን ከትራፊኩ ሁኔታ ጋር ማመጣጠን ያለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "መሪውንና ፍሬኑን በቀላሉ መቆጣጠር እንዲችል" }, correct: true }
+    - { text: { am: "ከፊቱ ያሉትን ተሽከርካሪዎች በቀላሉ እንዲቀድም" } }
+    - { text: { am: "ከኋላው ያሉት አሽከርካሪዎች ከሩቅ ቶሎ እንዲያዩት" } }
+    - { text: { am: "ወደ መድረሻው በተቻለ መጠን በአጭር ጊዜ እንዲደርስ" } }
+  explanation: { am: "ፍጥነት ከትራፊኩ ሁኔታ ጋር ሲመጣጠን ሞተረኛው መሪውንና ፍሬኑን በቀላሉ ይቆጣጠራል፤ ይህም ድንገተኛ ሁኔታ ሲፈጠር በጊዜ ለመቆጣጠር ይረዳል። (📖 9.2.4)" }
+
+- code: q-9.2.4-005
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F05"
+  text: { am: "ሞተረኛ ሌላ ተሽከርካሪን ሲከተል፣ ሌላው ሲከተለው ወይም ጎን ለጎን ሲጓዝ ፈጽሞ የማይመከረው የትኛው ነው?" }
+  options:
+    - { text: { am: "መሪን ማወላወልና በድንገት ፍሬን መያዝ" }, correct: true }
+    - { text: { am: "ስፖኪዮውንና ዙሪያውን በየጊዜው መመልከት" } }
+    - { text: { am: "ፍጥነትን ከትራፊኩ ጋር ማመጣጠን" } }
+    - { text: { am: "ከፊት ካለው ተሽከርካሪ ተገቢውን ርቀት መጠበቅ" } }
+  explanation: { am: "ተሽከርካሪዎች ሲከታተሉ ወይም ጎን ለጎን ሲጓዙ መሪን ማወላወል፣ በድንገት ፍሬን መያዝና ፍጥነትን በከፍተኛ ሁኔታ መጨመር ግጭት ስለሚያስከትሉ ፈጽሞ አይመከሩም። (📖 9.2.4)" }
+
+- code: q-9.2.4-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F05"
+  text: { am: "አንድ ሞተረኛ ከአንድ መኪና ጎን ለጎን እየተጓዘ ነው። ከሚከተሉት ውስጥ ትክክለኛው አነዳድ የትኛው ነው?" }
+  options:
+    - { text: { am: "መሪውን ሳያወላውል በተረጋጋ ፍጥነት መጓዝ" }, correct: true }
+    - { text: { am: "ቶሎ ለመላቀቅ ፍጥነቱን በከፍተኛ ሁኔታ መጨመር" } }
+    - { text: { am: "መኪናውን ለማሳለፍ በድንገት ፍሬን መያዝ" } }
+    - { text: { am: "ቦታ ለማግኘት መሪውን ወዲያ ወዲህ ማወላወል" } }
+  explanation: { am: "ጎን ለጎን ሲጓዙ መሪን ማወላወል፣ ድንገት ፍሬን መያዝና ፍጥነትን በከፍተኛ ሁኔታ መጨመር አይመከሩም፤ ትክክለኛው መሪውን ሳያወላውሉ በተረጋጋ ሁኔታ መጓዝ ነው። (📖 9.2.4)" }
+
+- code: q-9.2.4-007
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F06"
+  text: { am: "ረድፉን ይዞ የሚጓዝ ሞተረኛ ከፊቱ ካለው ተሽከርካሪ ምን ያህል ተገቢ ርቀት ጠብቆ መጓዝ አለበት?" }
+  options:
+    - { text: { am: "የ3 ሰከንድ ርቀት" }, correct: true }
+    - { text: { am: "የ1 ሰከንድ ርቀት" } }
+    - { text: { am: "የ2 ሰከንድ ርቀት" } }
+    - { text: { am: "የ3 ሜትር ርቀት" } }
+  explanation: { am: "ከፊት ካለው ተሽከርካሪ ተገቢው ርቀት የ3 ሰከንድ ርቀት ነው፤ ይህም ከፊት ያለው በድንገት ቢቆም ለማሰብና ለመወሰን ጊዜ ይሰጣል። (📖 9.2.4)" }
+
+- code: q-9.2.4-008
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.4-F06"
+  text: { am: "ረድፍ ይዞ የሚጓዝ ሞተረኛ ከፊቱ ካለው ተሽከርካሪ ጋር ሊጠብቀው የሚገባው ተገቢ ርቀት የ3 ሰከንድ ርቀት ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሞተረኛው ከፊቱ ካለው ተሽከርካሪ የ3 ሰከንድ ርቀት ጠብቆ ማሽከርከር አለበት። (📖 9.2.4)" }
+
+- code: q-9.2.4-009
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F06"
+  text: { am: "አንድ ሞተረኛ በጥሩ የአየር ሁኔታ ከአንድ የጭነት መኪና ኋላ እየተጓዘ ነው። የጭነት መኪናው አንድ የመንገድ ዳር ምሰሶን ካለፈ በኋላ ሞተረኛው ያንኑ ምሰሶ ለማለፍ ቢያንስ ምን ያህል ጊዜ ሊወስድበት ይገባል?" }
+  options:
+    - { text: { am: "3 ሰከንድ" }, correct: true }
+    - { text: { am: "1 ሰከንድ" } }
+    - { text: { am: "2 ሰከንድ" } }
+    - { text: { am: "ግማሽ ሰከንድ" } }
+  explanation: { am: "የ3 ሰከንድ ርቀት ማለት ከፊት ያለው ተሽከርካሪ ያለፈውን ቦታ ሞተረኛው ቢያንስ ከ3 ሰከንድ በኋላ የሚደርስበት ርቀት ነው፤ ከዚያ ቀድሞ ከደረሰ በጣም ተጠግቷል። (📖 9.2.4)" }
+
+- code: q-9.2.4-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F07"
+  text: { am: "ረድፉን ይዞ የሚጓዝ ሞተረኛ ከፊቱ ከሚጓዘው ተሽከርካሪ ምን ማስተዋልና መከታተል አለበት?" }
+  options:
+    - { text: { am: "የሚሰጣቸውን ምልክቶችና የመገናኛ መሳሪያዎቹን" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የሰሌዳ ቁጥርና የተሰራበትን ዘመን" } }
+    - { text: { am: "በውስጡ የተሳፈሩትን ሰዎች ብዛት፣ ዕድሜና ማንነት" } }
+    - { text: { am: "የተሽከርካሪውን ቀለምና የጭነቱን አይነት" } }
+  explanation: { am: "ከፊት ያለው ተሽከርካሪ የሚሰጣቸው ምልክቶችና የሚጠቀምባቸው የመገናኛ መሳሪያዎች ቀጥሎ ምን እንደሚያደርግ ስለሚያሳዩ ሞተረኛው በጥንቃቄ ሊከታተላቸው ይገባል። (📖 9.2.4)" }
+
+- code: q-9.2.4-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F08"
+  text: { am: "ረድፍ ይዞ የሚጓዝ ሞተረኛ በአካባቢው ስለሚያሽከረክሩ ሌሎች አሽከርካሪዎች ምን መረዳት ያስፈልገዋል?" }
+  options:
+    - { text: { am: "የአነዳድ ባህሪያቸውንና የተሽከርካሪዎቻቸውን የቴክኒክ ሁኔታ" }, correct: true }
+    - { text: { am: "የሚሄዱበትን የመጨረሻ መድረሻና የጉዞአቸውን ዋና ዓላማ" } }
+    - { text: { am: "የመንጃ ፈቃዳቸውን ደረጃና የወሰዱበትን ትክክለኛ ዓመት" } }
+    - { text: { am: "የተሽከርካሪዎቻቸውን የገበያ ዋጋና የተገዙበትን ቦታ" } }
+  explanation: { am: "የሌሎችን የአነዳድ ባህሪና የተሽከርካሪዎቻቸውን የቴክኒክ ሁኔታ መረዳት ሞተረኛው ሊፈጠር የሚችለውን አደጋ አስቀድሞ እንዲገምት ይረዳዋል። (📖 9.2.4)" }
+
+- code: q-9.2.4-012
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F09"
+  text: { am: "ረድፍ ይዞ የሚጓዝ ሞተረኛ የትኛውን የፍጥነት ወሰን ማክበር አለበት?" }
+  options:
+    - { text: { am: "በመንገዱ ላይ የተቀመጠውን የፍጥነት ወሰን" }, correct: true }
+    - { text: { am: "ሞተር ሳይክሉ ሊደርስበት የሚችለውን ከፍተኛ ፍጥነት" } }
+    - { text: { am: "ራሱ ተገቢ ነው ብሎ የሚያስበውን ፍጥነት" } }
+    - { text: { am: "ከኋላው ያለው አሽከርካሪ የሚፈልገውን ፍጥነት" } }
+  explanation: { am: "ሞተረኛው በመንገዱ ላይ የተቀመጠውን የፍጥነት ወሰን ማክበር አለበት፤ የሞተሩ አቅም ወይም የግል ምርጫ ወሰኑን አይቀይረውም። (📖 9.2.4)" }
+
+- code: q-9.2.4-013
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.4-F02 fact:9.2.4-F03 fact:9.2.4-F05 fact:9.2.4-F09"
+  text: { am: "ሞተረኛ ረድፍ ሲይዝ ከሚጠበቁበት ተግባራት ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍጥነትን በከፍተኛ ሁኔታ ጨምሮ ከፊት ያለውን መጠጋት" }, correct: true }
+    - { text: { am: "ስፖኪዮ በመጠቀምና ጭንቅላትን በማዞር አካባቢውን መመልከት" } }
+    - { text: { am: "ከመንገዱ መሀል መስመር ሳይወጡ ማሽከርከር" } }
+    - { text: { am: "በመንገዱ ላይ የተቀመጠውን የፍጥነት ወሰን ማክበር" } }
+  explanation: { am: "ፍጥነትን በከፍተኛ ሁኔታ መጨመርና ከፊት ያለውን መጠጋት አይመከርም፤ የተቀሩት ሶስቱ ረድፍ ሲያዝ የሚጠበቁ ተግባራት ናቸው። (📖 9.2.4)" }

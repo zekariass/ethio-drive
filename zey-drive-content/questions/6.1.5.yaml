@@ -1,0 +1,144 @@
+# Questions whose primary book section is 6.1.5 (carrying a trailer piggyback).
+# Written in our own words against facts/6.1.5.md. Upserted by code.
+
+- code: q-6.1.5-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.5-F01"
+  text: { am: "ጭነት ያልጫነ ተሽከርካሪ የሚያሽከረክር አሽከርካሪ ተሳቢውን እንዴት ቢያጓጉዝ ብዙ ጥቅም ያገኛል?" }
+  options:
+    - { text: { am: "በራሱ ተሽከርካሪ ላይ ጭኖ (አዝሎ)" }, correct: true }
+    - { text: { am: "በረጅም ገመድ እየጎተተ" } }
+    - { text: { am: "ከሌላ ተሽከርካሪ ጋር አጣምሮ እየገፋ" } }
+    - { text: { am: "ጎማዎቹን አውልቆ እየጎተተ" } }
+  explanation: { am: "ጭነት ያልጫነ ተሽከርካሪ ተሳቢውን እየጎተተ ከመሄድ ይልቅ በራሱ ላይ ጭኖ (አዝሎ) ቢጓዝ ብዙ ጥቅም አለው። (📖 6.1.5)" }
+
+- code: q-6.1.5-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.5-F02"
+  text: { am: "ተሳቢን አዝሎ መጓዝ የትኛውን የተሳቢውን ክፍል ይቆጥባል?" }
+  options:
+    - { text: { am: "ጎማውን" }, correct: true }
+    - { text: { am: "የጎን መከለያውን" } }
+    - { text: { am: "መብራቶቹን" } }
+    - { text: { am: "ሸራውን" } }
+  explanation: { am: "ተሳቢውን እየጎተቱ ከመሄድ ይልቅ አዝሎ መጓዝ የተሳቢውን ጎማ ይቆጥባል። (📖 6.1.5)" }
+
+- code: q-6.1.5-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.5-F03"
+  text: { am: "ተሳቢን አዝሎ መጓዝ ለጉዞው ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ጉዞውን አመቺ ያደርጋል" }, correct: true }
+    - { text: { am: "ጉዞውን ያራዝማል" } }
+    - { text: { am: "ጉዞውን አደገኛ ያደርጋል" } }
+    - { text: { am: "ጉዞውን ውድ ያደርጋል" } }
+  explanation: { am: "ተሳቢን አዝሎ መጓዝ ጉዞውን አመቺ ያደርጋል። (📖 6.1.5)" }
+
+- code: q-6.1.5-004
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.1.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.1.5-F04"
+  text: { am: "ተሳቢን በተሽከርካሪ ላይ አዝሎ መጓዝ የትራፊክ መጨናነቅን ይቀንሳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተሳቢን አዝሎ መጓዝ የትራፊክ መጨናነቅን ከሚቀንሱ ጥቅሞቹ አንዱ ነው። (📖 6.1.5)" }
+
+- code: q-6.1.5-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.5-F05"
+  text: { am: "ተሳቢን እየጎተቱ ከመሄድ ይልቅ አዝሎ መጓዝ በነዳጅ ፍጆታ ላይ ምን ውጤት አለው?" }
+  options:
+    - { text: { am: "ፍጆታውን ይቀንሳል" }, correct: true }
+    - { text: { am: "ፍጆታውን ይጨምራል" } }
+    - { text: { am: "ምንም ለውጥ አያመጣም" } }
+    - { text: { am: "ፍጆታውን እጥፍ ያደርጋል" } }
+  explanation: { am: "ተሳቢን አዝሎ መጓዝ የነዳጅ ፍጆታን ይቀንሳል። (📖 6.1.5)" }
+
+- code: q-6.1.5-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.5-F03 fact:6.1.5-F04 fact:6.1.5-F05"
+  text: { am: "ተሳቢን አዝሎ መጓዝ ከሚያስገኛቸው ጥቅሞች ውስጥ የማይካተተው የቱ ነው?" }
+  options:
+    - { text: { am: "የመጫን አቅምን ይጨምራል" }, correct: true }
+    - { text: { am: "የትራፊክ መጨናነቅን በመንገድ ላይ ይቀንሳል" } }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ ፍጆታ ይቀንሳል" } }
+    - { text: { am: "ጉዞውን አመቺ ያደርጋል" } }
+  explanation: { am: "ተሳቢን ማዘል የተሳቢውን ጎማ ይቆጥባል፣ ጉዞውን አመቺ ያደርጋል፣ መጨናነቅንና የነዳጅ ፍጆታን ይቀንሳል፤ የመጫን አቅምን ግን አይጨምርም። (📖 6.1.5)" }
+
+- code: q-6.1.5-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.5-F06"
+  text: { am: "ተሳቢን ለማዘል ከመወሰኑ በፊት አስቀድሞ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ለማዘልም ሆነ ለማውረድ የሚመች ቦታ መኖሩ" }, correct: true }
+    - { text: { am: "ተሳቢው ከመታዘሉ በፊት ሙሉ ጭነት መጫኑና መታሰሩ" } }
+    - { text: { am: "የተሳቢው ጎማዎች በሙሉ አዲስና ያልተነኩ መሆናቸው" } }
+    - { text: { am: "ጉዞው በምሽት መሆኑ" } }
+  explanation: { am: "ተሳቢውን ለማዘልም ሆነ ለማውረድ የሚመች ቦታ መኖሩ አስቀድሞ መረጋገጥ አለበት። (📖 6.1.5)" }
+
+- code: q-6.1.5-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.5-F07"
+  text: { am: "ተሳቢ ከታዘለ በኋላ ከጉዞ በፊት ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "በጉዞ ላይ እንዳይወድቅ በሚገባ መታሰሩ" }, correct: true }
+    - { text: { am: "የተሳቢው ጎማዎች መሬት መንካታቸው" } }
+    - { text: { am: "የተሳቢው ፍሬን መለቀቁ ብቻ" } }
+    - { text: { am: "በተሳቢው ላይ ተጨማሪ ጭነት መጫኑ" } }
+  explanation: { am: "ተሳቢው ከታዘለ በኋላ በጉዞ ላይ እንዳይወድቅ በሚገባ መታሰሩ መረጋገጥ አለበት። (📖 6.1.5)" }
+
+- code: q-6.1.5-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.5-F01 fact:6.1.5-F06 fact:6.1.5-F07"
+  text: { am: "አንድ አሽከርካሪ ጭነቱን አራግፎ ባዶውን ሲመለስ ተሳቢውን ማዘል ፈለገ። ትክክለኛው አካሄድ የቱ ነው?" }
+  options:
+    - { text: { am: "የሚመች ቦታ አረጋግጦ ተሳቢውን አዝሎ በሚገባ ማሰር" }, correct: true }
+    - { text: { am: "ተሳቢውን ሳያስር በዝግታ እየነዳ መጓዝ" } }
+    - { text: { am: "ተሳቢውን አዝሎ ገቢ ለማግኘት ተጨማሪ ጭነት በላዩ መጫን" } }
+    - { text: { am: "ተሳቢውን ለብቻው መንገድ ዳር ትቶ መሄድ" } }
+  explanation: { am: "ተሳቢን ለማዘል የሚመች ቦታ አስቀድሞ መረጋገጥ አለበት፤ ከታዘለ በኋላም እንዳይወድቅ በሚገባ መታሰር አለበት። (📖 6.1.5)" }

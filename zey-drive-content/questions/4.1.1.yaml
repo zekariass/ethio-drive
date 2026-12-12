@@ -1,0 +1,428 @@
+# Questions whose primary book section is 4.1.1 (hazards and injury types).
+# Written in our own words against facts/4.1.1.md. Upserted by code.
+
+- code: q-4.1.1-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F02"
+  text: { am: "የስራ ላይ ደህንነት ህጎች በዋናነት ምን ይወስናሉ?" }
+  options:
+    - { text: { am: "አንድ ስራ ከደህንነት አንጻር በምን ቅደም ተከተል መከናወን እንዳለበት" }, correct: true }
+    - { text: { am: "ለአደጋ ተጎጂዎች በአሰሪው ወይም በመድን የሚከፈለውን የካሳ መጠን" } }
+    - { text: { am: "የተሽከርካሪ መለዋወጫ ዕቃዎችን የመሸጫ ዋጋ" } }
+    - { text: { am: "አሽከርካሪው ማሽከርከር የሚችላቸውን የተሽከርካሪ ዓይነቶች" } }
+  explanation: { am: "የስራ ላይ ደህንነት ህጎች በዋናነት አንድ ስራ ከደህንነት አንጻር በምን ቅደም ተከተል መሰራት እንዳለበት ይወስናሉ። (📖 4.1.1)" }
+
+- code: q-4.1.1-002
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F03"
+  text: { am: "የስራ ላይ ደህንነት ህጎች በዋናነት ከየትኞቹ ተግባራት ጋር የተያያዙ ናቸው?" }
+  options:
+    - { text: { am: "ከማሽከርከር ተግባርና ከጥገና ስራ ጋር" }, correct: true }
+    - { text: { am: "ከነዳጅ ሽያጭና ከመንገድ ግንባታ ጋር" } }
+    - { text: { am: "ከመንጃ ፈቃድ ፈተናና ከምዝገባ ጋር" } }
+    - { text: { am: "ከተሽከርካሪ ግዢና ከመድን ዋስትና ጋር" } }
+  explanation: { am: "የደህንነት መጠበቂያ መርሆች ለሁለት ተግባራት ተዘርዝረዋል፤ በማሽከርከር ወቅትና በተሽከርካሪ ጥገና ወቅት። (📖 4.1.1)" }
+
+- code: q-4.1.1-003
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F05"
+  text: { am: "በማሽከርከር ወቅት አሽከርካሪው ሊጠብቃቸው ከሚገቡ የደህንነት ተግባራት አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የድካም ስሜት መኖሩን መለየትና ማስወገድ" }, correct: true }
+    - { text: { am: "ድካም ቢሰማውም ጉዞውን ሳያቋርጥ በፍጥነት መቀጠል" } }
+    - { text: { am: "የጉዞ እቅድ ሳያወጣ በቀጥታ መነሳት" } }
+    - { text: { am: "ምቾቱን ትቶ ረጅም ሰዓት ያለ እረፍት ማሽከርከር" } }
+  explanation: { am: "ድካም መኖሩን ለይቶ ማስወገድ በማሽከርከር ወቅት ከሚጠበቁ የደህንነት ተግባራት አንዱ ነው፤ ደክሞ መቀጠል ለአደጋ ያጋልጣል። (📖 4.1.1)" }
+
+- code: q-4.1.1-004
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F09 fact:4.1.1-F04 fact:4.1.1-F07 fact:4.1.1-F08"
+  text: { am: "ከሚከተሉት ውስጥ በማሽከርከር ወቅት ከሚጠበቁ የደህንነት ተግባራት ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "አነቃቂ ዕጽ ወስዶ ማሽከርከር" }, correct: true }
+    - { text: { am: "ከጉዞ በፊት የራስን ጤንነት ማረጋገጥ" } }
+    - { text: { am: "ለስራው የሚመጥን አልባሳት መልበስ" } }
+    - { text: { am: "ለጉዞው አስቀድሞ ጥሩ እቅድ ማዘጋጀት" } }
+  explanation: { am: "አሽከርካሪው ከአደንዛዥ እጾችና ከአልኮል ነጻ ሆኖ ማሽከርከር አለበት፤ ጤንነትን ማረጋገጥ፣ ተገቢ አልባሳት መልበስና ጉዞን ማቀድ ደግሞ ከሚጠበቁት ተግባራት ውስጥ ናቸው። (📖 4.1.1)" }
+
+- code: q-4.1.1-005
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.1-F09"
+  text: { am: "ከአደንዛዥ እጾችና ከአልኮል መጠጥ ነጻ ሆኖ ማሽከርከር በማሽከርከር ወቅት ከሚጠበቁ የደህንነት ተግባራት አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አልኮልም ሆነ አደንዛዥ ዕጽ የአሽከርካሪውን ብቃት ስለሚቀንሱ ከእነሱ ነጻ ሆኖ ማሽከርከር ይገባል። (📖 4.1.1)" }
+
+- code: q-4.1.1-006
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F04 fact:4.1.1-F06"
+  text: { am: "አንድ አሽከርካሪ ረጅም ጉዞ ከመጀመሩ በፊት ጤንነቱን ማረጋገጥና ምቾቱን መጠበቅ የሚገባው በየትኛው የደህንነት መርህ ስር ነው?" }
+  options:
+    - { text: { am: "በማሽከርከር ወቅት የሚጠበቁ የደህንነት ተግባራት" }, correct: true }
+    - { text: { am: "በተሽከርካሪ ጥገና ወቅት የሚጠበቁ የደህንነት ተግባራት" } }
+    - { text: { am: "በስራ ላይ የሚደርስ አደጋን የመገምገምና የማሳወቅ ሂደት" } }
+    - { text: { am: "ከአደጋ በኋላ ቁስለኛን የማጓጓዝ ስርዓት" } }
+  explanation: { am: "የራስን ጤንነት ማረጋገጥና ምቾትን መጠበቅ በማሽከርከር ወቅት አሽከርካሪው ከሚጠብቃቸው የደህንነት ተግባራት ውስጥ ተዘርዝረዋል። (📖 4.1.1)" }
+
+- code: q-4.1.1-007
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F07"
+  text: { am: "አሽከርካሪው በማሽከርከር ወቅት የሚለብሰውን ልብስ በተመለከተ የደህንነት መርሁ ምን ይላል?" }
+  options:
+    - { text: { am: "ለስራው የሚመጥን አልባሳት መልበስ አለበት" }, correct: true }
+    - { text: { am: "ልብሱ በደህንነት ላይ ምንም ተጽዕኖ የለውም" } }
+    - { text: { am: "ማንኛውንም ያገኘውን ልብስ መልበስ ይችላል" } }
+    - { text: { am: "ልዩ አልባሳት የሚያስፈልገው በጥገና ወቅት ነው" } }
+  explanation: { am: "ለስራው የሚመጥን አልባሳት መልበስ በማሽከርከርም ሆነ በጥገና ወቅት ከሚጠበቁ የደህንነት ተግባራት አንዱ ነው። (📖 4.1.1)" }
+
+- code: q-4.1.1-008
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F08"
+  text: { am: "ለጉዞው ጥሩ እቅድ ማዘጋጀት በየትኛው ወቅት ከሚጠበቁ የደህንነት ተግባራት ውስጥ ይመደባል?" }
+  options:
+    - { text: { am: "በማሽከርከር ወቅት" }, correct: true }
+    - { text: { am: "በተሽከርካሪ ጥገና ወቅት" } }
+    - { text: { am: "በአደጋ ግምገማ ወቅት" } }
+    - { text: { am: "ቁስለኛን በማጓጓዝ ወቅት" } }
+  explanation: { am: "ለጉዞው ጥሩ እቅድ ማዘጋጀት በማሽከርከር ወቅት አሽከርካሪው ሊጠብቃቸው ከሚገቡ የደህንነት ተግባራት ውስጥ ይገኛል። (📖 4.1.1)" }
+
+- code: q-4.1.1-009
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F10"
+  text: { am: "በተሽከርካሪ ጥገና ወቅት አሽከርካሪው ስራውን ከመጀመሩ በፊት ከግምት ውስጥ ማስገባት ያለበት የራሱ ጉዳይ የትኛው ነው?" }
+  options:
+    - { text: { am: "ስለሚሰራው ስራ ያለውን እውቀት" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የገበያ ዋጋ" } }
+    - { text: { am: "የሚጭናቸውን ተሳፋሪዎች ብዛት" } }
+    - { text: { am: "የሚቀጥለውን ጉዞ ርቀትና መዳረሻ" } }
+  explanation: { am: "በጥገና ወቅት አሽከርካሪው ስለሚሰራው ስራ ያለውን እውቀት ከግምት ማስገባት አለበት፤ ከአቅሙ በላይ የሆነ ስራ ለአደጋ ሊያጋልጠው ይችላል። (📖 4.1.1)" }
+
+- code: q-4.1.1-010
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F11"
+  text: { am: "በተሽከርካሪ ጥገና ወቅት መሳሪያን በተመለከተ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የሚያስፈልገውን መሳሪያ አዘጋጅቶ በአግባቡ መጠቀም" }, correct: true }
+    - { text: { am: "ለስራው ባይመጥንም በእጁ የሚገኘውን ማንኛውንም መሳሪያ መጠቀም" } }
+    - { text: { am: "መሳሪያ ሳያዘጋጅ ስራውን ጀምሮ ሲያስፈልግ በኋላ መፈለግ" } }
+    - { text: { am: "ለሁሉም ስራ አንድ ዓይነት መሳሪያ መጠቀም" } }
+  explanation: { am: "በጥገና ወቅት ለስራው የሚያስፈልገውን መሳሪያ አስቀድሞ አዘጋጅቶ በአግባቡ መጠቀም ከደህንነት መርሆች አንዱ ነው። (📖 4.1.1)" }
+
+- code: q-4.1.1-011
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F12"
+  text: { am: "በተሽከርካሪ ጥገና ወቅት ስራው ሊፈጥረው የሚችለውን ጫና በተመለከተ የሚጠበቀው የትኛው ነው?" }
+  options:
+    - { text: { am: "ጫናውን አስቀድሞ አውቆ መዘጋጀት" }, correct: true }
+    - { text: { am: "ጫና ሲፈጠር ብቻ መፍትሄ መፈለግ" } }
+    - { text: { am: "ጫናውን ችላ ብሎ ስራውን መቀጠል" } }
+    - { text: { am: "ጫናውን ለመቀነስ ስራውን በችኮላ መጨረስ" } }
+  explanation: { am: "አሽከርካሪው ጥገናው ሊፈጥረው የሚችለውን ጫና ቀድሞ አውቆ መዘጋጀት አለበት። (📖 4.1.1)" }
+
+- code: q-4.1.1-012
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F13"
+  text: { am: "በጥገና ስራ ምክንያት በአካባቢ ላይ ሊደርስ የሚችለውን ብክለት በተመለከተ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ብክለቱን ማስወገድ" }, correct: true }
+    - { text: { am: "ብክለቱ ጥቂት ከሆነ ችላ ማለት" } }
+    - { text: { am: "ብክለቱን በአቅራቢያ ባለ ቦይ መልቀቅ" } }
+    - { text: { am: "ብክለቱን በአፈር ሸፍኖ መተው" } }
+  explanation: { am: "ጥገና በአካባቢ ላይ ሊያደርሰው የሚችለውን ብክለት ማስወገድ በጥገና ወቅት ከሚጠበቁ የደህንነት ተግባራት አንዱ ነው። (📖 4.1.1)" }
+
+- code: q-4.1.1-013
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.1-F14 fact:4.1.1-F07"
+  text: { am: "ለስራው የሚያስፈልግ አልባሳት መልበስ የሚጠበቀው በማሽከርከር ወቅት ብቻ ሲሆን በተሽከርካሪ ጥገና ወቅት አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ለስራው የሚመጥን አልባሳት መልበስ በማሽከርከር ወቅትም ሆነ በጥገና ወቅት ከሚጠበቁ ተግባራት ውስጥ ይገኛል። (📖 4.1.1)" }
+
+- code: q-4.1.1-014
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F13 fact:4.1.1-F10 fact:4.1.1-F14 fact:4.1.1-F11"
+  text: { am: "ከሚከተሉት ውስጥ በተሽከርካሪ ጥገና ወቅት አሽከርካሪው ሊጠብቃቸው ከሚገቡ ተግባራት ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ስራው የሚፈጥረውን ብክለት በአካባቢው ላይ መተው" }, correct: true }
+    - { text: { am: "ስለሚሰራው ስራ ያለውን እውቀት ከግምት ማስገባት" } }
+    - { text: { am: "ለስራው የሚያስፈልገውን አልባሳት መልበስ" } }
+    - { text: { am: "ለስራው የሚያስፈልገውን መሳሪያ ማዘጋጀት" } }
+  explanation: { am: "በጥገና ወቅት ብክለትን ማስወገድ እንጂ በአካባቢው መተው አይገባም፤ ሌሎቹ በጥገና ወቅት ከሚጠበቁ ተግባራት ውስጥ ናቸው። (📖 4.1.1)" }
+
+- code: q-4.1.1-015
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F15 fact:4.1.1-F16 fact:4.1.1-F17"
+  text: { am: "በተሽከርካሪ ምክንያት የሚደርሱ የአደጋ ውጤቶች ተብለው የተዘረዘሩት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የሞት አደጋ፣ የአካል ጉዳትና የንብረት ውድመት" }, correct: true }
+    - { text: { am: "የነዳጅ ዋጋ ጭማሪ፣ የትራፊክ መጨናነቅና መዘግየት" } }
+    - { text: { am: "የጎማ ማለቅ፣ የሞተር ዘይት መቀነስና የፍሬን ማለቅ" } }
+    - { text: { am: "የመንገድ መበላሸት፣ የምልክት መውደቅና የመብራት መጥፋት" } }
+  explanation: { am: "በተሽከርካሪ ምክንያት የሚደርሱ የአደጋ ውጤቶች የሰው ህይወት ማለፍ፣ የአካል ጉዳትና የንብረት ውድመት ናቸው። (📖 4.1.1)" }
+
+- code: q-4.1.1-016
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F17"
+  text: { am: "በተሽከርካሪ አደጋ ምክንያት ተሽከርካሪዎችና ሌሎች ንብረቶች መውደማቸው በየትኛው የአደጋ ውጤት ስር ይመደባል?" }
+  options:
+    - { text: { am: "የንብረት ውድመት" }, correct: true }
+    - { text: { am: "የአካል ጉዳት" } }
+    - { text: { am: "ደረቅ ቃጠሎ" } }
+    - { text: { am: "የሰውነት ስብራት" } }
+  explanation: { am: "ንብረት መውደም በተሽከርካሪ ምክንያት ከሚደርሱ ሶስቱ የአደጋ ውጤቶች አንዱ የሆነው የንብረት ውድመት ነው። (📖 4.1.1)" }
+
+- code: q-4.1.1-017
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F16 fact:4.1.1-F15"
+  text: { am: "ከሚከተሉት ውስጥ በተሽከርካሪ ምክንያት ከሚደርሱ የአደጋ ውጤቶች አንዱ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የአካል ጉዳት" }, correct: true }
+    - { text: { am: "የመንገድ መጨናነቅ" } }
+    - { text: { am: "የነዳጅ ፍጆታ መጨመር" } }
+    - { text: { am: "የጉዞ ታሪፍ መጨመር" } }
+  explanation: { am: "የተሽከርካሪ አደጋ የሰው ህይወት ሊያጠፋ፣ የአካል ጉዳት ሊያደርስና ንብረት ሊያወድም ይችላል። (📖 4.1.1)" }
+
+- code: q-4.1.1-018
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F18"
+  text: { am: "ከሚከተሉት ውስጥ ከቃጠሎ ዓይነቶች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ትንታ" }, correct: true }
+    - { text: { am: "ደረቅ ቃጠሎ" } }
+    - { text: { am: "እርጥብ ቃጠሎ" } }
+    - { text: { am: "የኬሚካል ቃጠሎ" } }
+  explanation: { am: "ትንታ ከቃጠሎ ውጭ ካሉ ሌሎች ድንገተኛ አደጋዎች ውስጥ ይመደባል፤ ደረቅ፣ እርጥብና የኬሚካል ቃጠሎ ግን የቃጠሎ ዓይነቶች ናቸው። (📖 4.1.1)" }
+
+- code: q-4.1.1-019
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F19"
+  text: { am: "በእሳት ወይም በጋለ ብረት የሚደርስ ቃጠሎ ምን ይባላል?" }
+  options:
+    - { text: { am: "ደረቅ ቃጠሎ" }, correct: true }
+    - { text: { am: "እርጥብ ቃጠሎ" } }
+    - { text: { am: "የኬሚካል ቃጠሎ" } }
+    - { text: { am: "የመርዝ ቃጠሎ" } }
+  explanation: { am: "ደረቅ ቃጠሎ በእሳት፣ በጋለ ብረት ወይም በሌላ በጋለ ዕቃ የሚደርስ ቃጠሎ ነው። (📖 4.1.1)" }
+
+- code: q-4.1.1-020
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F19"
+  text: { am: "አንድ አሽከርካሪ በጥገና ወቅት የጋለውን የብረት ጭስ ማውጫ ቱቦ በእጁ ቢነካና ቢቃጠል ይህ ምን ዓይነት ቃጠሎ ነው?" }
+  options:
+    - { text: { am: "ደረቅ ቃጠሎ" }, correct: true }
+    - { text: { am: "እርጥብ ቃጠሎ" } }
+    - { text: { am: "የኬሚካል ቃጠሎ" } }
+    - { text: { am: "የመርዝ ቃጠሎ" } }
+  explanation: { am: "የጋለ ብረት በመንካት የሚደርስ ቃጠሎ ደረቅ ቃጠሎ ነው፤ እርጥብ ቃጠሎ የሚደርሰው ትኩስ ፈሳሽ ሰውነት ላይ ሲፈስ ነው። (📖 4.1.1)" }
+
+- code: q-4.1.1-021
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F20"
+  text: { am: "እንደ ፈላ ውሃ ወይም ትኩስ ቅባት ያሉ ፈሳሾች ሰውነት ላይ ሲፈሱ የሚደርሰው ቃጠሎ ምን ይባላል?" }
+  options:
+    - { text: { am: "እርጥብ ቃጠሎ" }, correct: true }
+    - { text: { am: "ደረቅ ቃጠሎ" } }
+    - { text: { am: "የኬሚካል ቃጠሎ" } }
+    - { text: { am: "የመርዝ ቃጠሎ" } }
+  explanation: { am: "እርጥብ ቃጠሎ እንደ ፈላ ውሃ ወይም ትኩስ ቅባት ያሉ ፈሳሾች ሰውነት ላይ ሲፈሱ የሚደርስ ቃጠሎ ነው። (📖 4.1.1)" }
+
+- code: q-4.1.1-022
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F20"
+  text: { am: "በጥገና ወቅት ትኩስ ቅባት በአሽከርካሪው እጅ ላይ ፈሶ ቢያቃጥለው ይህ ምን ዓይነት ቃጠሎ ነው?" }
+  options:
+    - { text: { am: "እርጥብ ቃጠሎ" }, correct: true }
+    - { text: { am: "ደረቅ ቃጠሎ" } }
+    - { text: { am: "የኬሚካል ቃጠሎ" } }
+    - { text: { am: "የመርዝ ቃጠሎ" } }
+  explanation: { am: "ትኩስ ቅባትና ፈላ ውሃ የመሳሰሉ ፈሳሾች ሲፈሱ የሚደርሰው ቃጠሎ እርጥብ ቃጠሎ ይባላል። (📖 4.1.1)" }
+
+- code: q-4.1.1-023
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.1.1-F22"
+  text: { am: "በተለያዩ ኬሚካሎች አማካይነት የሚደርስ ቃጠሎ ደረቅ ቃጠሎ ይባላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በኬሚካሎች አማካይነት የሚደርሰው የኬሚካል ቃጠሎ ይባላል፤ ደረቅ ቃጠሎ በእሳት ወይም በጋለ ዕቃ የሚደርስ ነው። (📖 4.1.1)" }
+
+- code: q-4.1.1-024
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F24 fact:4.1.1-F23 fact:4.1.1-F25"
+  text: { am: "ራስን መሳትና የሰውነት ስብራት ከተዘረዘሩበት የሌሎች ድንገተኛ አደጋዎች ዝርዝር ውስጥ የሚገኘው ሌላው የትኛው ነው?" }
+  options:
+    - { text: { am: "ትንታ" }, correct: true }
+    - { text: { am: "የንብረት ውድመት" } }
+    - { text: { am: "የተሽከርካሪ ብልሽት" } }
+    - { text: { am: "የአካባቢ ብክለት" } }
+  explanation: { am: "ከቃጠሎ ውጭ የተዘረዘሩት ሌሎች ድንገተኛ አደጋዎች ራስን መሳት፣ ትንታና የሰውነት (የአጥንት) ስብራት ናቸው። (📖 4.1.1)" }
+
+- code: q-4.1.1-025
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F23"
+  text: { am: "አንድ ተሳፋሪ በጉዞ ላይ ራሱን ቢስት ይህ ሁኔታ ከየትኛው ምድብ ውስጥ ይመደባል?" }
+  options:
+    - { text: { am: "ከሌሎች ድንገተኛ አደጋዎች" }, correct: true }
+    - { text: { am: "ከቃጠሎ የጉዳት ዓይነቶች" } }
+    - { text: { am: "ከንብረት ውድመት" } }
+    - { text: { am: "ከጥገና ወቅት የአካባቢ ብክለት" } }
+  explanation: { am: "ራስን መሳት ከትንታና ከስብራት ጋር ከቃጠሎ ውጭ ባሉ ሌሎች ድንገተኛ አደጋዎች ውስጥ ተዘርዝሯል። (📖 4.1.1)" }
+
+- code: q-4.1.1-026
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F25"
+  text: { am: "አንድ ተሳፋሪ ተሽከርካሪው ውስጥ ወድቆ እጁ ቢሰበር ይህ ከየትኛው የድንገተኛ አደጋ ምድብ ውስጥ ይመደባል?" }
+  options:
+    - { text: { am: "ከሌሎች ድንገተኛ አደጋዎች" }, correct: true }
+    - { text: { am: "ከደረቅ ቃጠሎ ዓይነት አደጋዎች" } }
+    - { text: { am: "ከእርጥብ ቃጠሎ ዓይነት አደጋዎች" } }
+    - { text: { am: "ከኬሚካል ቃጠሎ ዓይነት አደጋዎች" } }
+  explanation: { am: "የሰውነት (የአጥንት) ስብራት ከራስን መሳትና ከትንታ ጋር ከቃጠሎ ውጭ ባሉ ሌሎች ድንገተኛ አደጋዎች ውስጥ ተዘርዝሯል። (📖 4.1.1)" }
+
+- code: q-4.1.1-027
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.1.1-F05 fact:4.1.1-F09"
+  text: { am: "አንድ አሽከርካሪ ሌሊቱን በደንብ ሳይተኛ ድካም እየተሰማው ረጅም ጉዞ ሊጀምር ነው። በማሽከርከር ወቅት ከሚጠበቁ የደህንነት ተግባራት አንጻር ተገቢው የትኛው ነው?" }
+  options:
+    - { text: { am: "ድካሙን ለይቶ በማረፍ ካስወገደ በኋላ መጓዝ" }, correct: true }
+    - { text: { am: "ለንቃት አነቃቂ ዕጽ ወስዶ መጓዝ" } }
+    - { text: { am: "ድካሙን ችላ ብሎ ቶሎ ለመድረስ መጓዝ" } }
+    - { text: { am: "ድካሙን ለማስረሳት አልኮል ጠጥቶ መጓዝ" } }
+  explanation: { am: "አሽከርካሪው ድካምን ለይቶ ማስወገድና ከአደንዛዥ እጾችና ከአልኮል ነጻ ሆኖ ማሽከርከር አለበት። (📖 4.1.1)" }

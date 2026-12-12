@@ -1,0 +1,334 @@
+# Questions whose primary book section is 3.2.1 (steering types and parts).
+# Written in our own words against the checklist facts/3.2.1.md. Upserted by code.
+
+- code: q-3.2.1-001
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F01"
+  text: { am: "ተሽከርካሪውን አሽከርካሪው ወደሚፈልገው አቅጣጫ የሚያዞረው የመቆጣጠሪያ መሳሪያ የቱ ነው?" }
+  options:
+    - { text: { am: "መሪ" }, correct: true }
+    - { text: { am: "ፍሪሲዮን" } }
+    - { text: { am: "የእጅ ፍሬን" } }
+    - { text: { am: "የነዳጅ መስጫ ፔዳል" } }
+  explanation: { am: "መሪ ተሽከርካሪውን አሽከርካሪው ወደሚፈልገው አቅጣጫ የሚያዞር የመቆጣጠሪያ መሳሪያ ነው። (📖 3.2.1)" }
+
+- code: q-3.2.1-002
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F02"
+  text: { am: "በተሽከርካሪዎች ላይ የሚገኙት ሁለቱ የመሪ ዓይነቶች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ሜካኒካል (ማንዋል) መሪ እና ኃይድሮሊክ መሪ" }, correct: true }
+    - { text: { am: "ሜካኒካል መሪ እና በታመቀ አየር የሚሰራ መሪ" } }
+    - { text: { am: "ኃይድሮሊክ መሪ እና በኤሌክትሪክ የሚሰራ መሪ" } }
+    - { text: { am: "በካቦ የሚሰራ መሪ እና በአየር የሚሰራ መሪ" } }
+  explanation: { am: "መሪ በሁለት ዓይነት ይገኛል፤ በእጅ ኃይል ብቻ የሚሰራው ሜካኒካል (ማንዋል) መሪ እና በዘይት ግፊት የሚታገዘው ኃይድሮሊክ መሪ። (📖 3.2.1)" }
+
+- code: q-3.2.1-003
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F03"
+  text: { am: "ሜካኒካል (ማንዋል) መሪ ጎማዎቹን ለማዞር የሚጠቀመው በምን ኃይል ነው?" }
+  options:
+    - { text: { am: "ከአሽከርካሪው እጅ በሚመጣው ኃይል ብቻ" }, correct: true }
+    - { text: { am: "በሞተር ኃይል በሚገፋ ከፍተኛ የዘይት ግፊት" } }
+    - { text: { am: "ከአየር ማጠራቀሚያ ጋን በሚመጣ የታመቀ አየር" } }
+    - { text: { am: "ከባትሪው በሚመጣ የኤሌክትሪክ ኃይል" } }
+  explanation: { am: "ሜካኒካል መሪ ምንም ተጨማሪ እገዛ ሳይኖረው ከአሽከርካሪው እጅ የሚመጣውን ኃይል ብቻ ተጠቅሞ ጎማዎቹን ወደ ግራ ወይም ወደ ቀኝ ያዞራል። (📖 3.2.1)" }
+
+- code: q-3.2.1-004
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F04"
+  text: { am: "ኃይድሮሊክ መሪ መሪውን ለማዞር የሚያግዘው በምንድን ነው?" }
+  options:
+    - { text: { am: "በሞተር ኃይል በሚገፋ ዘይት" }, correct: true }
+    - { text: { am: "በኮምፕሬሰር በሚገፋ አየር" } }
+    - { text: { am: "ከባትሪው በሚመጣ የኤሌክትሪክ ኃይል" } }
+    - { text: { am: "በካቦ በሚተላለፍ የእግር ኃይል" } }
+  explanation: { am: "ኃይድሮሊክ መሪ በሞተር ኃይል የሚገፋ ዘይት ይጠቀማል፤ የዘይቱ ግፊት አሽከርካሪውን ያግዛል። (📖 3.2.1)" }
+
+- code: q-3.2.1-005
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F05"
+  text: { am: "ኃይድሮሊክ መሪ ለአሽከርካሪው የሚሰጠው ዋና ጥቅም ምንድን ነው?" }
+  options:
+    - { text: { am: "መሪው በቀላሉ እንዲዞርና አሽከርካሪው የሚያወጣው ኃይል እንዲቀንስ ያደርጋል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ፍጥነት በቁልቁለት መንገድ ላይ ፍሬን ሳይያዝ በራሱ ይቀንሳል" } }
+    - { text: { am: "ሞተሩ ሳይነሳና ፓምፑ ሳይሰራ ተሽከርካሪውን በቀላሉ ለማዞር ያስችላል" } }
+    - { text: { am: "የፊት ጎማዎች ጥርስ እንዳይበላ ይከላከላል" } }
+  explanation: { am: "በኃይድሮሊክ መሪ ላይ አሽከርካሪው በመሪ መዘውሩ ላይ የሚያሳርፈው ጉልበት በከፍተኛ የዘይት ግፊት ይታገዛል፤ ስለዚህ መሪው በቀላሉ ይዞራል፤ የሚያስፈልገው የመጠምዘዝ ኃይልም ይቀንሳል። (📖 3.2.1)" }
+
+- code: q-3.2.1-006
+  type: TRUE_FALSE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.2.1-F05"
+  text: { am: "በኃይድሮሊክ መሪ ላይ አሽከርካሪው መሪውን ለማዞር የሚያወጣው ኃይል ከሜካኒካል መሪ ይልቅ ይጨምራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በኃይድሮሊክ መሪ ላይ የአሽከርካሪው ጉልበት በዘይት ግፊት ስለሚታገዝ ለመጠምዘዝ የሚያወጣው ኃይል ይቀንሳል እንጂ አይጨምርም። (📖 3.2.1)" }
+
+- code: q-3.2.1-007
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F06"
+  text: { am: "አሽከርካሪው በእጁ የሚያዞረውና የእጅ ኃይሉ የሚያርፍበት የመሪ ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የመሪ መዘውር" }, correct: true }
+    - { text: { am: "የመሪ ዘንግ" } }
+    - { text: { am: "የመሪ ጥርስ ሳጥን" } }
+    - { text: { am: "ቦልጆይንት (ቴስቲኒ)" } }
+  explanation: { am: "የመሪ መዘውር አሽከርካሪው የሚያዞረው ክፍል ነው፤ የእጅ ኃይል የሚያርፍበትና ተሽከርካሪውን ወደ ቀኝ ወይም ወደ ግራ በቀላሉ ለማዞር የሚያስችል ነው። (📖 3.2.1)" }
+
+- code: q-3.2.1-008
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F07"
+  text: { am: "የመሪ ዘንግ ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "ከመሪ መዘውሩ የሚመጣውን ኃይል ወደ መሪ ጥርስ ሳጥን ማድረስ" }, correct: true }
+    - { text: { am: "የተቀበለውን ኃይል አባዝቶ ወደ ቀጥታ እንቅስቃሴ ለውጦ ለፒትማን አርም ማስተላለፍ" } }
+    - { text: { am: "በመሪ ክፍሎች መካከል ነጻ እንቅስቃሴ እንዲኖር በማድረግ መጣመምን መከላከል" } }
+    - { text: { am: "የመሪ ዘይቱን ከቋቱ ወስዶ በግፊት ወደ መሪ ጥርስ ክፍል መላክ" } }
+  explanation: { am: "የመሪ ዘንግ ከመሪ መዘውሩ የሚመጣውን አነስተኛ ኃይል ወደ መሪ ጥርስ ሳጥን ያደርሳል፤ ኃይሉን የሚያባዛው ግን የመሪ ጥርስ ሳጥኑ ነው። (📖 3.2.1)" }
+
+- code: q-3.2.1-009
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F08"
+  text: { am: "ከመሪ ዘንጉ የተቀበለውን አነስተኛ ኃይል አባዝቶ ለፒትማን አርም የሚያስተላልፈው የመሪ ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የመሪ ጥርስ ሳጥን" }, correct: true }
+    - { text: { am: "የመሪ መዘውር" } }
+    - { text: { am: "የመሪ ዘይት መያዣ ቋት" } }
+    - { text: { am: "ቦልጆይንት (ቴስቲኒ)" } }
+  explanation: { am: "የመሪ ጥርስ ሳጥን ከመሪ ዘንጉ የሚመጣውን አነስተኛ ኃይል አባዝቶ ለፒትማን አርም ያስተላልፋል። (📖 3.2.1)" }
+
+- code: q-3.2.1-010
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F06 fact:3.2.1-F07 fact:3.2.1-F08"
+  text: { am: "አሽከርካሪው መሪውን ሲያዞር ኃይሉ በመሪ ክፍሎች ውስጥ የሚተላለፍበት ትክክለኛ ቅደም ተከተል የቱ ነው?" }
+  options:
+    - { text: { am: "የመሪ መዘውር፣ የመሪ ዘንግ፣ የመሪ ጥርስ ሳጥን፣ ፒትማን አርም" }, correct: true }
+    - { text: { am: "የመሪ ዘንግ፣ የመሪ መዘውር፣ ፒትማን አርም፣ የመሪ ጥርስ ሳጥን" } }
+    - { text: { am: "የመሪ መዘውር፣ የመሪ ጥርስ ሳጥን፣ የመሪ ዘንግ፣ ፒትማን አርም" } }
+    - { text: { am: "ፒትማን አርም፣ የመሪ ጥርስ ሳጥን፣ የመሪ ዘንግ፣ የመሪ መዘውር" } }
+  explanation: { am: "ኃይሉ ከመሪ መዘውሩ ተነስቶ በመሪ ዘንጉ በኩል ወደ መሪ ጥርስ ሳጥን ይደርሳል፤ ሳጥኑም ኃይሉን አባዝቶ ለፒትማን አርም ያስተላልፋል። (📖 3.2.1)" }
+
+- code: q-3.2.1-011
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F10"
+  text: { am: "ቦልጆይንት (ቴስቲኒ) በመሪ ላይ የሚሰጠው ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "ክፍሎቹ ነጻ እንቅስቃሴ እንዲኖራቸው በማድረግ እንዳይጣመሙና እንዳይሰበሩ ይከላከላል" }, correct: true }
+    - { text: { am: "ከመሪ ዘንጉ የሚመጣውን አነስተኛ ኃይል አባዝቶ ወደ ቀጥታ እንቅስቃሴ ለውጦ ለፒትማን አርም ያስተላልፋል" } }
+    - { text: { am: "መሪው በቀላሉ እንዲዞር የሚያስፈልገውን ዘይት ይይዛል" } }
+    - { text: { am: "ከመሪ መዘውሩ የሚመጣውን አነስተኛ ኃይል ተቀብሎ ወደ መሪ ጥርስ ሳጥን ያደርሳል" } }
+  explanation: { am: "ቦልጆይንት በመሪ ክፍሎች መካከል ነጻ እንቅስቃሴ እንዲኖር ያደርጋል፤ በዚህም ክፍሎቹ በሚንቀሳቀሱበት ጊዜ እንዳይጣመሙና እንዳይሰበሩ ይከላከላል። (📖 3.2.1)" }
+
+- code: q-3.2.1-012
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F10"
+  text: { am: "የመሪ ክፍሎች በሚንቀሳቀሱበት ጊዜ እንዳይጣመሙና እንዳይሰበሩ የሚከላከለው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "ቦልጆይንት (ቴስቲኒ)" }, correct: true }
+    - { text: { am: "የመሪ ዘይት ፓምፕ" } }
+    - { text: { am: "የመሪ ዘንግ" } }
+    - { text: { am: "ወሳጅ እና መላሽ መስመር" } }
+  explanation: { am: "ቦልጆይንት (ቴስቲኒ) በመሪ ክፍሎች መካከል ነጻ እንቅስቃሴ ስለሚፈጥር ክፍሎቹ እንዳይጣመሙና እንዳይሰበሩ ይጠብቃቸዋል። (📖 3.2.1)" }
+
+- code: q-3.2.1-013
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F11"
+  text: { am: "በኃይድሮሊክ መሪ ላይ መሪው በቀላሉ እንዲዞር የሚያስፈልገውን ዘይት የሚይዘው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የመሪ ዘይት መያዣ ቋት" }, correct: true }
+    - { text: { am: "የመሪው የጥርስ ሳጥን ክፍል" } }
+    - { text: { am: "የመሪ ዘይት ፓምፕና ቤልቱ" } }
+    - { text: { am: "የፍሬን ማስተር ሲሊንደር" } }
+  explanation: { am: "የመሪ ዘይት መያዣ ቋት መሪው በቀላሉ እንዲዞር የሚያስፈልገውን ዘይት ይይዛል፤ ፓምፑ ዘይቱን የሚገፋው ከዚህ ቋት ነው። (📖 3.2.1)" }
+
+- code: q-3.2.1-014
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F12"
+  text: { am: "በኃይድሮሊክ መሪ ላይ የመሪ ዘይቱን በግፊት ወደ መሪ ጥርስ ክፍል የሚልከው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የመሪ ዘይት ፓምፕ" }, correct: true }
+    - { text: { am: "የመሪ ዘይት መያዣ ቋት" } }
+    - { text: { am: "ቦልጆይንት (ቴስቲኒ)" } }
+    - { text: { am: "የመሪ መዘውር" } }
+  explanation: { am: "የመሪ ዘይት ፓምፕ ዘይቱን በግፊት ወደ መሪ ጥርስ ክፍል ይልካል። (📖 3.2.1)" }
+
+- code: q-3.2.1-015
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F12"
+  text: { am: "የመሪ ዘይት ፓምፕ የሚንቀሳቀሰው ከየት በሚያገኘው ኃይል ነው?" }
+  options:
+    - { text: { am: "ከሞተሩ" }, correct: true }
+    - { text: { am: "ከአሽከርካሪው እጅ" } }
+    - { text: { am: "ከአየር ማጠራቀሚያ ጋን" } }
+    - { text: { am: "ከፍሬን ፔዳሉ" } }
+  explanation: { am: "የመሪ ዘይት ፓምፕ የሚንቀሳቀሰው ከሞተሩ በሚያገኘው ኃይል ነው፤ ኃይድሮሊክ መሪ በሞተር ኃይል የሚገፋ ዘይት የሚጠቀመውም በዚህ ምክንያት ነው። (📖 3.2.1)" }
+
+- code: q-3.2.1-016
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F13"
+  text: { am: "በኃይድሮሊክ መሪ ላይ ወሳጅ እና መላሽ መስመሮች ምን ያገለግላሉ?" }
+  options:
+    - { text: { am: "ፓምፑ የሚገፋው ዘይት ወደ መሪ ጥርስ ክፍል እንዲሄድና ስራውን ጨርሶ ወደ ቋቱ እንዲመለስ" }, correct: true }
+    - { text: { am: "ከመሪ መዘውሩ የሚመጣው አነስተኛ ኃይል በመሪ ዘንግ በኩል ወደ መሪ ጥርስ ሳጥን እንዲደርስ" } }
+    - { text: { am: "ከሞተሩ የሚወጣው ጭስ ወደ ውጭ እንዲወጣ" } }
+    - { text: { am: "የፍሬን ዘይት ከማስተር ሲሊንደር ወደ ዊል ሲሊንደሮች እንዲሄድና ወደ ማስተሩ እንዲመለስ" } }
+  explanation: { am: "ወሳጅ መስመሩ ፓምፑ የሚገፋውን ዘይት ወደ መሪ ጥርስ ክፍል ይወስዳል፤ መላሽ መስመሩ ደግሞ ዘይቱ ስራውን ከጨረሰ በኋላ ወደ ቋቱ ይመልሰዋል። (📖 3.2.1)" }
+
+- code: q-3.2.1-017
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F11 fact:3.2.1-F12 fact:3.2.1-F13"
+  text: { am: "ከሚከተሉት ውስጥ በኃይድሮሊክ መሪ ላይ ብቻ የሚገኘው ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "የመሪ ዘይት ፓምፕ" }, correct: true }
+    - { text: { am: "የመሪ መዘውር" } }
+    - { text: { am: "የመሪ ዘንግ" } }
+    - { text: { am: "ቦልጆይንት (ቴስቲኒ)" } }
+  explanation: { am: "የመሪ መዘውር፣ የመሪ ዘንግ እና ቦልጆይንት የሁሉም መሪ ዋና ክፍሎች ናቸው። የመሪ ዘይት ፓምፕ፣ የዘይት መያዣ ቋትና ወሳጅ እና መላሽ መስመሮች ግን በኃይድሮሊክ መሪ ላይ የሚገኙ ክፍሎች ናቸው። (📖 3.2.1)" }
+
+- code: q-3.2.1-018
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F15"
+  text: { am: "ለመሪ ክፍሎች ከሚደረጉ ጥንቃቄዎች ውስጥ በየጊዜው መከታተል የሚገባው የቱ ነው?" }
+  options:
+    - { text: { am: "የመሪውን ቦልጆይንት (ቴስቲኒ) ሁኔታ" }, correct: true }
+    - { text: { am: "የራዲያተሩን የማቀዝቀዣ ውሃ ቀለምና ሽታ" } }
+    - { text: { am: "የአየር ከረጢቱን (ኤርባግ) መጠንና ቀለም" } }
+    - { text: { am: "የአሽከርካሪውን ወንበር ቁመት" } }
+  explanation: { am: "ቦልጆይንት በመሪ ክፍሎች መካከል ነጻ እንቅስቃሴ የሚፈጥር ክፍል በመሆኑ ሁኔታው በየጊዜው መከታተል አለበት። (📖 3.2.1)" }
+
+- code: q-3.2.1-019
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F16"
+  text: { am: "ኃይድሮሊክ መሪ ያለው ተሽከርካሪ የሚያሽከረክር አሽከርካሪ ዘወትር መፈተሽ ያለበት የቱን ነው?" }
+  options:
+    - { text: { am: "የመሪ ዘይቱን መጠን" }, correct: true }
+    - { text: { am: "የፍሬን ሸራውን ውፍረት" } }
+    - { text: { am: "የአየር ማድረቂያ ካርትሬጁን" } }
+    - { text: { am: "የተሳቢውን መርገጫ እግር" } }
+  explanation: { am: "መሪው በቀላሉ እንዲዞር በቂ ዘይት ያስፈልገዋል፤ ስለዚህ የመሪ ዘይቱን መጠን ዘወትር መፈተሽ ከመሪ ጥንቃቄዎች አንዱ ነው። (📖 3.2.1)" }
+
+- code: q-3.2.1-020
+  type: SINGLE_CHOICE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.2.1-F17"
+  text: { am: "አሽከርካሪው ወጣ ገባ በሆነ መንገድ ላይ ሲያሽከረክር መሪውን እንዴት መያዝ አለበት?" }
+  options:
+    - { text: { am: "መሪውን በጥንቃቄ ይዞ መጠቀም" }, correct: true }
+    - { text: { am: "መሪውን በአንድ እጅ ብቻ በቀላሉ መያዝ" } }
+    - { text: { am: "መሪውን ለቆ ተሽከርካሪው በራሱ እንዲሄድ መተው" } }
+    - { text: { am: "መሪውን በፍጥነት ወደ ግራና ቀኝ ማዞር" } }
+  explanation: { am: "ወጣ ገባ በሆኑ መንገዶች ላይ መሪን በጥንቃቄ መያዝና መጠቀም ለመሪ ክፍሎች ከሚደረጉ ጥንቃቄዎች አንዱ ነው፤ መሪውን በድንገት ወይም በግድየለሽነት መጠቀም አይገባም። (📖 3.2.1)" }
+
+- code: q-3.2.1-021
+  type: TRUE_FALSE
+  topic: technology.brakes
+  sections: ["3.2.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.2.1-F03"
+  text: { am: "ሜካኒካል (ማንዋል) መሪ በሞተር ኃይል በሚገፋ ዘይት ይታገዛል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሜካኒካል መሪ የሚሰራው በአሽከርካሪው የእጅ ኃይል ብቻ ነው፤ በሞተር ኃይል በሚገፋ ዘይት የሚታገዘው ኃይድሮሊክ መሪ ነው። (📖 3.2.1)" }

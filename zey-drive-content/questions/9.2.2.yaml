@@ -1,0 +1,96 @@
+# Questions whose primary book section is 9.2.2 (moving off).
+# Written in our own words against the checklist facts/9.2.2.md. Upserted by code.
+
+- code: q-9.2.2-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.2-F01"
+  text: { am: "ሞተር ሳይክሉን ከቆመበት አንቀሳቅሶ ጉዞ ከመጀመሩ በፊት አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በዙሪያው ያለውን ሁኔታ በሚገባ መቃኘት" }, correct: true }
+    - { text: { am: "ነዳጅ በብዛት ሰጥቶ ሞተሩን ማሞቅ" } }
+    - { text: { am: "ፍሬቻውን አብርቶ ወዲያውኑ መንቀሳቀስ" } }
+    - { text: { am: "የትሪፕ ኦዶ ሜትሩን መመልከት ብቻ" } }
+  explanation: { am: "ከቆመበት ከመንቀሳቀሱ በፊት አሽከርካሪው በዙሪያው ያለውን ሁኔታ በሚገባ መቃኘት አለበት። (📖 9.2.2)" }
+
+- code: q-9.2.2-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.2-F02"
+  text: { am: "ሞተረኛ ከመንቀሳቀሱ በፊት እንቅፋት አለመኖሩን የሚያረጋግጠው የት ነው?" }
+  options:
+    - { text: { am: "ከፊትና ከኋላ" }, correct: true }
+    - { text: { am: "ከፊት ብቻ" } }
+    - { text: { am: "ከኋላ ብቻ" } }
+    - { text: { am: "ከግራ በኩል ብቻ" } }
+  explanation: { am: "ከመንቀሳቀሱ በፊት ከፊትም ከኋላም ምንም እንቅፋት አለመኖሩን ማረጋገጥ አለበት። (📖 9.2.2)" }
+
+- code: q-9.2.2-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.2-F03"
+  text: { am: "ሞተረኛ ከመንቀሳቀሱ በፊት ከኋላ ያለውን የመንገድ ሁኔታ የሚቃኘው በምንድን ነው?" }
+  options:
+    - { text: { am: "በኋላ መመልከቻ መስታወት" }, correct: true }
+    - { text: { am: "በሞተር ሳይክሉ የግንባር መስታወት" } }
+    - { text: { am: "በዳሽ ቦርዱ ላይ ባለው ታኮ ሜትር" } }
+    - { text: { am: "በዳሽ ቦርዱ ላይ ባለው የፍሬቻ አመልካች" } }
+  explanation: { am: "ከኋላ ያለውን የመንገድ ሁኔታ በኋላ መመልከቻ መስታወት (ስፖኪዮ) መቃኘት ያስፈልጋል። (📖 9.2.2)" }
+
+- code: q-9.2.2-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.2-F04"
+  text: { am: "ሞተረኛ ስፖኪዮውን ከተመለከተ በኋላ ከመንቀሳቀሱ በፊት ሌላ ምን ማድረግ ይጠበቅበታል?" }
+  options:
+    - { text: { am: "ጭንቅላቱን አዙሮ የአካባቢውንና የትራፊኩን ሁኔታ ማየት" }, correct: true }
+    - { text: { am: "ስፖኪዮው በቂ ስለሆነ ሌላ ነገር ሳያይ ወዲያውኑ መንቀሳቀስ" } }
+    - { text: { am: "ጡሩምባ እያሰማ ዙሪያውን ሳይመለከት መንቀሳቀስ" } }
+    - { text: { am: "ነዳጅ በብዛት ሰጥቶ በፍጥነት መንቀሳቀስ" } }
+  explanation: { am: "ከስፖኪዮ በተጨማሪ ጭንቅላትን አዙሮ አጠቃላይ የአካባቢውንና የትራፊኩን ሁኔታ ማየትና መከታተል ያስፈልጋል። (📖 9.2.2)" }
+
+- code: q-9.2.2-005
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.2-F04"
+  text: { am: "ሞተረኛ ከመንቀሳቀሱ በፊት በስፖኪዮ ብቻ መመልከቱ በቂ ስለሆነ ጭንቅላቱን ማዞር አያስፈልገውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከስፖኪዮ በተጨማሪ ጭንቅላትን አዙሮ አጠቃላይ የአካባቢውንና የትራፊኩን ሁኔታ ማየት ያስፈልጋል። (📖 9.2.2)" }
+
+- code: q-9.2.2-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.2-F02 fact:9.2.2-F03 fact:9.2.2-F04"
+  text: { am: "ሞተረኛ ከቆመበት ከመንቀሳቀሱ በፊት ከሚያደርጋቸው ፍተሻዎች መካከል የማይገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሞተሩን የታኮ ሜትሩ ቀይ መስመር ላይ እስኪደርስ ማዞር" }, correct: true }
+    - { text: { am: "ከፊትና ከኋላ እንቅፋት አለመኖሩን ማረጋገጥ" } }
+    - { text: { am: "በስፖኪዮ ከኋላ ያለውን መንገድ መቃኘት" } }
+    - { text: { am: "ጭንቅላትን አዙሮ የአካባቢውንና የትራፊኩን ሁኔታ ማየት" } }
+  explanation: { am: "ከመንቀሳቀሱ በፊት ከፊትና ከኋላ እንቅፋት አለመኖሩን ማረጋገጥ፣ በስፖኪዮ ከኋላ ያለውን መንገድ መቃኘትና ጭንቅላትን አዙሮ የትራፊኩን ሁኔታ ማየት ያስፈልጋል። ሞተሩን እስከ ቀዩ መስመር ማዞር ተገቢ አይደለም። (📖 9.2.2)" }

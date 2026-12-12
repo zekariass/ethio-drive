@@ -1,0 +1,176 @@
+# Questions whose primary book section is 6.2 (oversize loads).
+# Written in our own words against facts/6.2.md. Upserted by code.
+
+- code: q-6.2-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.2-F01"
+  text: { am: "ከልክ በላይ የሆነ ጭነት የሚባለው የትኛው ነው?" }
+  options:
+    - { text: { am: "ርዝመቱ፣ ስፋቱ፣ ከፍታው ወይም ክብደቱ ከተፈቀደው ልክ በላይ የሆነ" }, correct: true }
+    - { text: { am: "ሳይታሸግ በብዛት የሚጓጓዝና በቀላሉ የሚፈስ ማንኛውም ዓይነት ጥቅል ጭነት" } }
+    - { text: { am: "ለጤና፣ ለደህንነትና ለንብረት አደገኛ የሆነ ማንኛውም የሚጓጓዝ ጭነት" } }
+    - { text: { am: "በኮንቴነር ታሽጎ ከወደብ ወደ ሀገር ውስጥ የሚመጣ ጭነት" } }
+  explanation: { am: "ርዝመቱ፣ ስፋቱ፣ ከፍታው ወይም ክብደቱ ከተፈቀደው ልክ በላይ የሆነ ግዙፍ ጭነት ከልክ በላይ ጭነት ይባላል፤ ማጓጓዙም ልዩ ጥንቃቄ ይጠይቃል። (📖 6.2)" }
+
+- code: q-6.2-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.2-F02"
+  text: { am: "ከልክ በላይ የሆነ ጭነት ይዞ ጠመዝማዛና አጭር መታጠፊያ በሚበዛበት መንገድ ላይ ሲጓዙ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ፍጥነትን ቀንሶ በሙሉ ጥንቃቄ ማሽከርከር" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ መታጠፊያዎቹን ቶሎ ማለፍ" } }
+    - { text: { am: "የመንገዱን መሀል ይዞ በፍጥነት መሄድ" } }
+    - { text: { am: "ፍጥነቱን ሳይቀይር ጡሩምባ ማሰማት" } }
+  explanation: { am: "በጠመዝማዛና አጭር መታጠፊያ በሚበዛበት መንገድ ላይ ከልክ በላይ የሆነ ጭነት ሊንሸራተት ስለሚችል ፍጥነትን ቀንሶ በሙሉ ጥንቃቄ ማሽከርከር ያስፈልጋል። (📖 6.2)" }
+
+- code: q-6.2-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.2-F02"
+  text: { am: "በጠመዝማዛ መንገድ ላይ ከልክ በላይ የሆነ ጭነትን ማጓጓዝ አደገኛ የሚሆነው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ጭነቱ ወደ ተለያየ አቅጣጫ ሊንሸራተት ስለሚችል" }, correct: true }
+    - { text: { am: "የጭነቱ ክብደት በመታጠፊያው ላይ በድንገት ስለሚቀንስ" } }
+    - { text: { am: "የመንገዱ ምልክቶች በሙሉ ስለሚጠፉ" } }
+    - { text: { am: "የተሽከርካሪው ሞተር በፍጥነት ስለሚጠፋ" } }
+  explanation: { am: "በጠመዝማዛና አጭር መታጠፊያዎች ላይ ግዙፍ ጭነት ወደ ተለያየ አቅጣጫ ሊንሸራተት ይችላል። (📖 6.2)" }
+
+- code: q-6.2-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.2-F03"
+  text: { am: "ከልክ በላይ የሆነ ጭነትን ለማጓጓዝ ምን ያስፈልጋል?" }
+  options:
+    - { text: { am: "ልዩ የማጓጓዣ ፈቃድ" }, correct: true }
+    - { text: { am: "የደንበኛው የቃል ስምምነት ብቻ" } }
+    - { text: { am: "ተራ የመንጃ ፈቃድ ብቻ" } }
+    - { text: { am: "የጭነቱ የግዢ ደረሰኝ ብቻ" } }
+  explanation: { am: "ከልክ በላይ የሆነ ጭነትን ለማጓጓዝ ልዩ የማጓጓዣ ፈቃድ ያስፈልጋል። (📖 6.2)" }
+
+- code: q-6.2-005
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.2-F03"
+  text: { am: "ከልክ በላይ የሆነ ጭነትን ያለ ልዩ የማጓጓዣ ፈቃድ ማጓጓዝ ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከልክ በላይ የሆነ ጭነትን ለማጓጓዝ ልዩ የማጓጓዣ ፈቃድ ያስፈልጋል። (📖 6.2)" }
+
+- code: q-6.2-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.2-F04"
+  text: { am: "ከልክ በላይ የሆነ ጭነት የሚጓጓዘው መቼ ነው?" }
+  options:
+    - { text: { am: "ሁልጊዜ በተወሰነ ሰዓት ብቻ" }, correct: true }
+    - { text: { am: "በማንኛውም ሰዓት ያለገደብ" } }
+    - { text: { am: "አሽከርካሪው በፈለገው ጊዜ" } }
+    - { text: { am: "መንገዱ በሚጨናነቅበት ሰዓት" } }
+  explanation: { am: "ከልክ በላይ የሆነ ጭነት የሚጓጓዘው ሁልጊዜ በተወሰነ ሰዓት ብቻ ነው። (📖 6.2)" }
+
+- code: q-6.2-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.2-F05"
+  text: { am: "ጭነቱ ከመጠን በላይ መሆኑን ለማሳየት ከሚደረጉ ምልክቶች ውስጥ የቱ ነው?" }
+  options:
+    - { text: { am: "የሚውለበለብ ባንዲራ" }, correct: true }
+    - { text: { am: "ወደ ላይ የሚያመለክቱ ሁለት ቀስቶች" } }
+    - { text: { am: "የተሰነጠቀ ብርጭቆ ምልክት" } }
+    - { text: { am: "የጃንጥላ ምልክት" } }
+  explanation: { am: "ጭነቱ ከመጠን በላይ መሆኑን ለማሳየት ብልጭ ድርግም የሚል መብራት ወይም የሚውለበለብ ባንዲራ ይደረጋል። ሌሎቹ በካርቶን ላይ የሚለጠፉ የጭነት ምልክቶች ናቸው። (📖 6.2)" }
+
+- code: q-6.2-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.2-F05"
+  text: { am: "በከልክ በላይ ጭነት ላይ ብልጭ ድርግም የሚል መብራት ወይም የሚውለበለብ ባንዲራ የሚደረገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ጭነቱ ከመጠን በላይ መሆኑን ለማሳየት" }, correct: true }
+    - { text: { am: "ጭነቱ በቀላሉ የሚሰበር መሆኑን ለማሳየት" } }
+    - { text: { am: "ጭነቱ በዝናብ የሚበላሽ መሆኑን ለማሳየት" } }
+    - { text: { am: "ተሽከርካሪው ነዳጅ እየሞላ መሆኑን ለማሳየት" } }
+  explanation: { am: "ብልጭ ድርግም የሚል መብራትና የሚውለበለብ ባንዲራ ጭነቱ ከመጠን በላይ መሆኑን ለሌሎች ያሳያሉ። (📖 6.2)" }
+
+- code: q-6.2-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.2-F06"
+  text: { am: "አንዳንድ ከልክ በላይ የሆኑ ጭነቶች ሲጓጓዙ ምን ሊያስፈልጋቸው ይችላል?" }
+  options:
+    - { text: { am: "የፖሊስ አጀብ ወይም ምልክት የሚሰጥ መሪ ተሽከርካሪ" }, correct: true }
+    - { text: { am: "ከኋላ የሚከተል ባዶ ተሳቢ ያለው ሁለተኛ ተሽከርካሪ" } }
+    - { text: { am: "በጭነቱ ላይ የሚሳፈሩ ተጨማሪ ሰራተኞች" } }
+    - { text: { am: "ጭነቱን ከኋላ የሚገፋ ሁለተኛ ተሽከርካሪ" } }
+  explanation: { am: "አንዳንድ ጭነቶች በፖሊስ ታጅበው ወይም ከፊት እየሄደ ምልክት በሚሰጥ ተሽከርካሪ ተመርተው መጓዝ ሊኖርባቸው ይችላል፤ ይህ አስቀድሞ መዘጋጀት አለበት። (📖 6.2)" }
+
+- code: q-6.2-010
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.2-F03 fact:6.2-F05"
+  text: { am: "አንድ አሽከርካሪ ከተፈቀደው ስፋት በላይ የሆነ ግዙፍ ማሽን እንዲያጓጉዝ ታዘዘ። ከሚከተሉት ውስጥ ትክክለኛው ዝግጅት የቱ ነው?" }
+  options:
+    - { text: { am: "ልዩ ፈቃድ ማውጣትና ከመጠን በላይ መሆኑን የሚያሳይ ምልክት ማድረግ" }, correct: true }
+    - { text: { am: "ፈቃድ ሳያወጣ ብልጭ ድርግም የሚል መብራት ብቻ አድርጎ ማጓጓዝ" } }
+    - { text: { am: "ፈቃድ ሳያወጣ በማንኛውም ሰዓት ያለ ምልክት ማጓጓዝ" } }
+    - { text: { am: "በሸራ ሸፍኖ እንደ ተራ ጭነት ያለ ፈቃድ ማጓጓዝ" } }
+  explanation: { am: "ከልክ በላይ የሆነ ጭነት ልዩ የማጓጓዣ ፈቃድና ከመጠን በላይ መሆኑን የሚያሳይ ምልክት (መብራት ወይም ባንዲራ) ይፈልጋል። (📖 6.2)" }
+
+- code: q-6.2-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.2-F06"
+  text: { am: "ከልክ በላይ የሆነ ጭነት በፖሊስ ታጅቦ መጓዝ እንዳለበት የተነገረው አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "አጀቡ አስቀድሞ መዘጋጀቱን አረጋግጦ መጓዝ" }, correct: true }
+    - { text: { am: "አጀቡን ሳይጠብቅ ለብቻው መጓዝ" } }
+    - { text: { am: "አጀቡ በመንገድ ላይ ያገኘኛል ብሎ መነሳት" } }
+    - { text: { am: "ምልክት ብቻ አድርጎ ያለ አጀብ መጓዝ" } }
+  explanation: { am: "አንዳንድ ጭነቶች በፖሊስ ታጅበው መጓዝ ስለሚኖርባቸው ይህ ቅድመ ሁኔታ ከጉዞው በፊት መሟላት አለበት። (📖 6.2)" }

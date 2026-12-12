@@ -1,0 +1,190 @@
+# Questions whose primary book section is 6.5.1 (load weight and size).
+# Written in our own words against facts/6.5.1.md. Upserted by code.
+
+- code: q-6.5.1-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.1-F01"
+  text: { am: "አንድ ተሽከርካሪ ሊጭን የሚችለው የጭነት ክብደትና መጠን የሚወሰነው በምንድን ነው?" }
+  options:
+    - { text: { am: "ህጋዊ ስልጣን ባለው አካል በሚሰጥ ፈቃድ" }, correct: true }
+    - { text: { am: "በአሽከርካሪው የግል ግምትና የረጅም ጊዜ ልምድ" } }
+    - { text: { am: "በጭነቱ ባለቤት ፍላጎትና ጥያቄ" } }
+    - { text: { am: "በተሽከርካሪው ወለል ስፋት ብቻ" } }
+  explanation: { am: "የጭነት ክብደትና መጠን የሚወሰነው በሀገሪቱ ህጋዊ ስልጣን ባለው አካል ወይም መስሪያ ቤት በሚሰጥ ፈቃድ ነው። (📖 6.5.1)" }
+
+- code: q-6.5.1-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.1-F01"
+  text: { am: "ህጋዊ ስልጣን ያለው አካል የሚሰጠው የጭነት ፈቃድ ምን ያመለክታል?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን የመጫን ሁኔታ" }, correct: true }
+    - { text: { am: "የአሽከርካሪውን የስራ ልምድና ብቃት" } }
+    - { text: { am: "የጭነቱን የገበያ ዋጋ" } }
+    - { text: { am: "ተሽከርካሪው የተመረተበትን ዓመት" } }
+  explanation: { am: "ፈቃዱ ተሽከርካሪው ምን ያህል መጫን እንደሚችል ይፈቅዳል፤ ስለዚህ የተሽከርካሪውን የመጫን ሁኔታ ያመለክታል። (📖 6.5.1)" }
+
+- code: q-6.5.1-003
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.5.1-F02"
+  text: { am: "አሽከርካሪው ተሽከርካሪው በህግ የተፈቀደለትን የመጫን አቅም ማወቅ ይኖርበታል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ከፈቃዱ በላይ እንዳይጭን አሽከርካሪው ተሽከርካሪው በህግ የተፈቀደለትን የመጫን አቅም ማወቅ አለበት። (📖 6.5.1)" }
+
+- code: q-6.5.1-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.1-F04"
+  text: { am: "የሚጫነውን ጭነት አስቀድሞ ማወቅ ከሚያስገኛቸው ጥቅሞች ውስጥ የቱ ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን ደህንነት ይጠብቃል" }, correct: true }
+    - { text: { am: "የጭነቱን ዋጋ ይጨምራል" } }
+    - { text: { am: "የጉዞውን ርቀት ያሳጥራል" } }
+    - { text: { am: "የአሽከርካሪውን ወርሃዊ ደመወዝ ይጨምራል" } }
+  explanation: { am: "ጭነቱን አስቀድሞ ማወቅ የተሽከርካሪውን ደህንነት ከሚጠብቁ ነገሮች አንዱ ነው። (📖 6.5.1)" }
+
+- code: q-6.5.1-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.1-F05"
+  text: { am: "ጭነትን አስቀድሞ ማወቅ ከተሽከርካሪው በተጨማሪ የየትኞቹን ደህንነት ይጠብቃል?" }
+  options:
+    - { text: { am: "የመንገዶችንና የድልድዮችን" }, correct: true }
+    - { text: { am: "የነዳጅ ማደያዎችን" } }
+    - { text: { am: "የመኪና ማቆሚያዎችን" } }
+    - { text: { am: "የጋራዦችንና የመጋዘኖችን" } }
+  explanation: { am: "ከአቅም በላይ ያልተጫነ ተሽከርካሪ መንገዶችንና ድልድዮችን አይጎዳም፤ ስለዚህ ጭነትን አስቀድሞ ማወቅ የእነሱንም ደህንነት ይጠብቃል። (📖 6.5.1)" }
+
+- code: q-6.5.1-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.1-F06"
+  text: { am: "ጭነትን አስቀድሞ ማወቅ ከአቅም በላይ በመጫን ምክንያት የሚደርሰውን ምን ይቀንሳል?" }
+  options:
+    - { text: { am: "የትራፊክ አደጋ" }, correct: true }
+    - { text: { am: "የመንገዱን የፍጥነት ወሰን" } }
+    - { text: { am: "የሚዛን ጣቢያዎችን ብዛት" } }
+    - { text: { am: "የደንበኞችን ቁጥር" } }
+  explanation: { am: "ጭነትን አስቀድሞ ማወቅ ከአቅም በላይ በመጫን የሚደርስን የትራፊክ አደጋ ይቀንሳል። (📖 6.5.1)" }
+
+- code: q-6.5.1-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.1-F07"
+  text: { am: "አሽከርካሪው የሚጭነውን ጭነት አስቀድሞ ማወቁ ከሚዛን ተቆጣጣሪ ሰራተኞች ጋር ምን ያስቀራል?" }
+  options:
+    - { text: { am: "አላስፈላጊ ክርክርና የጊዜ ብክነት" }, correct: true }
+    - { text: { am: "በሚዛን ጣቢያ የመመዘን ግዴታን በሙሉ" } }
+    - { text: { am: "የጭነት ፈቃድ ማውጣትን" } }
+    - { text: { am: "የመንገድ መጠቀሚያ ክፍያን" } }
+  explanation: { am: "ጭነቱን አስቀድሞ ማወቅ ከሚዛን ተቆጣጣሪ ሰራተኞች ጋር የሚፈጠርን አላስፈላጊ ክርክርና የጊዜ ብክነት ያስቀራል። (📖 6.5.1)" }
+
+- code: q-6.5.1-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.1-F05 fact:6.5.1-F07 fact:6.5.1-F08"
+  text: { am: "የሚጫነውን ጭነት አስቀድሞ ማወቅ ከሚያስገኛቸው ጥቅሞች ውስጥ የማይካተተው የቱ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ከፈቃዱ በላይ እንዲጭን ያስችላል" }, correct: true }
+    - { text: { am: "የመንገዶችንና የድልድዮችን ደህንነት ይጠብቃል" } }
+    - { text: { am: "በንብረትና በሰው ላይ የሚደርስን አደጋ ይቀንሳል" } }
+    - { text: { am: "ከሚዛን ተቆጣጣሪዎች ጋር አላስፈላጊ ክርክርን ያስቀራል" } }
+  explanation: { am: "ጭነትን አስቀድሞ ማወቅ ከመጠን በላይ መጫንን ለመከላከል ነው እንጂ ከፈቃድ በላይ ለመጫን አይደለም፤ ሌሎቹ ሶስቱ ጥቅሞቹ ናቸው። (📖 6.5.1)" }
+
+- code: q-6.5.1-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.1-F09"
+  text: { am: "አሽከርካሪዎች ጭነት ሲጭኑ መሰረት ማድረግ ያለባቸው ምንድን ነው?" }
+  options:
+    - { text: { am: "ህጉንና የተሽከርካሪያቸውን የመጫን አቅም" }, correct: true }
+    - { text: { am: "ያገኙትን ጭነት ሁሉ የመጫን ፍላጎታቸውን" } }
+    - { text: { am: "የደንበኛውን የክፍያ መጠን" } }
+    - { text: { am: "የመጫኛ ወለሉ እስኪሞላ ያለውን ቦታ" } }
+  explanation: { am: "አሽከርካሪዎች ያገኙትን ጭነት ሁሉ ከመጫን ይልቅ ህጉንና የተሽከርካሪያቸውን የመጫን አቅም መሰረት አድርገው መጫን አለባቸው። (📖 6.5.1)" }
+
+- code: q-6.5.1-010
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.1-F09"
+  text: { am: "አንድ ደንበኛ ተጨማሪ ክፍያ እየሰጠ አሽከርካሪው ከተፈቀደው በላይ እንዲጭን ጠየቀ። አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በህጉና በተሽከርካሪው የመጫን አቅም ልክ ብቻ መጫን" }, correct: true }
+    - { text: { am: "ክፍያው ከተጨመረ ተጨማሪውን መጫን" } }
+    - { text: { am: "ተጨማሪውን ጭኖ በዝግታ ማሽከርከር" } }
+    - { text: { am: "ተጨማሪውን ጭኖ ሚዛን ጣቢያን በሌላ መንገድ ዞሮ ማለፍ" } }
+  explanation: { am: "ክፍያ ቢጨመርም ከህጉና ከተሽከርካሪው የመጫን አቅም በላይ መጫን አይፈቀድም፤ ከመጠን በላይ መጫን በንብረትና በሰው ላይ አደጋ ያስከትላል። (📖 6.5.1)" }
+
+- code: q-6.5.1-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.1-F10"
+  text: { am: "ከመጠን በላይ በሆነ ክብደት ምክንያት በንብረት፣ በሰውና በመንገድ ላይ የሚደርስን ጉዳት የመከላከል ኃላፊነት እንዳለባቸው ማወቅ ያለባቸው እነማን ናቸው?" }
+  options:
+    - { text: { am: "አሽከርካሪዎች" }, correct: true }
+    - { text: { am: "የመንገድ ሰሪ ድርጅቶች ብቻ" } }
+    - { text: { am: "የጭነቱ ባለቤቶች ብቻ" } }
+    - { text: { am: "የትራፊክ ፖሊሶች ብቻ" } }
+  explanation: { am: "አሽከርካሪዎች ከመጠን በላይ በሆነ ክብደት የሚደርስን ጉዳት የመከላከል ኃላፊነት እንዳለባቸው አስቀድመው ማወቅ አለባቸው። (📖 6.5.1)" }
+
+- code: q-6.5.1-012
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.5.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.5.1-F09"
+  text: { am: "አሽከርካሪዎች ያገኙትን ጭነት ሁሉ መጫን ይችላሉ፤ የመጫን አቅሙን የመከታተል ኃላፊነት የሚዛን ተቆጣጣሪዎች ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አሽከርካሪዎች ያገኙትን ሁሉ ከመጫን ይልቅ በህጉና በተሽከርካሪያቸው የመጫን አቅም መሰረት መጫን አለባቸው። (📖 6.5.1)" }

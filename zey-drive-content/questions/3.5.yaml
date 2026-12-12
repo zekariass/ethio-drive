@@ -1,0 +1,176 @@
+# Questions whose primary book section is 3.5 (vehicle technical inspection, overview).
+# Written in our own words against the checklist facts/3.5.md. Upserted by code.
+
+- code: q-3.5-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5-F01"
+  text: { am: "ተሽከርካሪው ለጉዞ ብቁ መሆኑን ማረጋገጥ የማን የዕለት ተዕለት ኃላፊነት ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው" }, correct: true }
+    - { text: { am: "የትራፊክ ፖሊሱ" } }
+    - { text: { am: "የጋራዡ ባለሙያ" } }
+    - { text: { am: "የተሽከርካሪ ምርመራ ተቋሙ" } }
+  explanation: { am: "ተሽከርካሪው ለጉዞ ብቁ መሆኑን ማረጋገጥ የአሽከርካሪው የዕለት ተዕለት ኃላፊነት ነው። ባለሙያ የሚያስፈልገው ከአሽከርካሪው አቅም በላይ ለሆነ ብልሽት ነው። (📖 3.5)" }
+
+- code: q-3.5-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5-F02"
+  text: { am: "አሽከርካሪው የተሽከርካሪውን የቴክኒክ ሁኔታ መከታተል ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "ጉዞ ከመጀመሩ በፊት፣ በጉዞ ላይ እና ጉዞ ካጠናቀቀ በኋላ" }, correct: true }
+    - { text: { am: "ጉዞ ከመጀመሩ በፊት እና ብልሽት ሲያጋጥም ብቻ" } }
+    - { text: { am: "ጉዞ ካጠናቀቀ በኋላ እና በዓመታዊ የቴክኒክ ምርመራ ወቅት ብቻ" } }
+    - { text: { am: "በጉዞ ላይ ያልተለመደ ድምጽ ሲሰማ ብቻ" } }
+  explanation: { am: "የቴክኒክ ሁኔታው ክትትል በሶስት ጊዜያት ይደረጋል፤ ጉዞ ከመጀመር በፊት፣ በጉዞ ላይ እና ጉዞ ከተጠናቀቀ በኋላ። (📖 3.5)" }
+
+- code: q-3.5-003
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5-F02"
+  text: { am: "የተሽከርካሪን የቴክኒክ ሁኔታ መከታተል የሚያስፈልገው ጉዞ ከመጀመር በፊት ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ክትትሉ ከጉዞ በፊት ብቻ ሳይሆን በጉዞ ላይ እና ከጉዞ በኋላም መደረግ አለበት። (📖 3.5)" }
+
+- code: q-3.5-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5-F03"
+  text: { am: "አሽከርካሪው በፍተሻ ወቅት ከራሱ አቅም በላይ የሆነ ብልሽት ቢያገኝ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ብልሽቱን ለባለሙያ ማሳወቅ" }, correct: true }
+    - { text: { am: "ብልሽቱን ችላ ብሎ ጉዞውን መቀጠል" } }
+    - { text: { am: "ብልሽቱን በራሱ ለመጠገን መሞከር" } }
+    - { text: { am: "ቀጣዩ ዓመታዊ ምርመራ እስኪደርስ መጠበቅ" } }
+  explanation: { am: "አሽከርካሪው በራሱ አቅም የሚጠገነውን ያስተካክላል፤ ከአቅሙ በላይ የሆነውን ግን ለባለሙያ ማሳወቅ አለበት። (📖 3.5)" }
+
+- code: q-3.5-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5-F03"
+  text: { am: "አሽከርካሪው በፍተሻ ወቅት በራሱ አቅም ሊጠገን የሚችል ብልሽት ቢያገኝ ምን ይጠበቅበታል?" }
+  options:
+    - { text: { am: "ብልሽቱን ራሱ ማስተካከል" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን ለዘለቄታው ከአገልግሎት ማስወጣት" } }
+    - { text: { am: "ብልሽቱን ለትራፊክ ፖሊስ ሪፖርት ማድረግ" } }
+    - { text: { am: "ብልሽቱን ሳያስተካክል ጉዞ መጀመር" } }
+  explanation: { am: "በአሽከርካሪው አቅም ሊጠገን የሚችል ብልሽት በራሱ መስተካከል አለበት፤ ለባለሙያ የሚተላለፈው ከአቅም በላይ የሆነው ብቻ ነው። (📖 3.5)" }
+
+- code: q-3.5-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5-F04"
+  text: { am: "የተሽከርካሪን የቴክኒክ ሁኔታ ዘወትር መከታተል ከሚያስገኛቸው ጥቅሞች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "ጉዞ በብልሽት ምክንያት እንዳይቋረጥ ማድረግ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ከፍተኛ ፍጥነት ከአምራቹ ወሰን በላይ መጨመር" } }
+    - { text: { am: "የመንጃ ፈቃድ እድሳትን ማስቀረት" } }
+    - { text: { am: "የመድን ክፍያን ሙሉ በሙሉ ማስቀረት" } }
+  explanation: { am: "ተሽከርካሪውን ዘወትር መከታተል ብልሽትን አስቀድሞ ስለሚከላከል ጉዞ በብልሽት ምክንያት እንዳይቋረጥ ያደርጋል። (📖 3.5)" }
+
+- code: q-3.5-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5-F05"
+  text: { am: "ተሽከርካሪን ዘወትር መከታተል የትኞቹን አላስፈላጊ ወጪዎች ይቆጥባል?" }
+  options:
+    - { text: { am: "የገንዘብ፣ የጊዜ እና የጉልበት ወጪ" }, correct: true }
+    - { text: { am: "የነዳጅ ዋጋ ጭማሪን ብቻ" } }
+    - { text: { am: "የመንገድ ክፍያ እና የቅጣት ወጪ" } }
+    - { text: { am: "የአሽከርካሪውን ወርሃዊ የደመወዝ ወጪ" } }
+  explanation: { am: "ብልሽት አስቀድሞ ሲከላከል አላስፈላጊ የገንዘብ፣ የጊዜ እና የጉልበት ወጪ ይቀራል። (📖 3.5)" }
+
+- code: q-3.5-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5-F06"
+  text: { am: "የተሽከርካሪውን የቴክኒክ ሁኔታ ዘወትር መከታተል ከደህንነት አንጻር ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "በቴክኒክ ብልሽት ሊደርስ የሚችልን አደጋ ይከላከላል" }, correct: true }
+    - { text: { am: "አሽከርካሪው ፍጥነቱን እንዲጨምር ያስችለዋል" } }
+    - { text: { am: "የትራፊክ ምልክቶችንና ደንቦችን መከተል አላስፈላጊ ያደርጋል" } }
+    - { text: { am: "ተሽከርካሪው ከተፈቀደው በላይ እንዲጭን ያስችላል" } }
+  explanation: { am: "ብዙ አደጋዎች በቴክኒክ ብልሽት ይከሰታሉ፤ ዘወትር መከታተል እነዚህን አደጋዎች አስቀድሞ ይከላከላል። (📖 3.5)" }
+
+- code: q-3.5-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5-F07"
+  text: { am: "ተሽከርካሪን ዘወትር መፈተሽ ለተሳፋሪዎች ምን ጥቅም ያስገኛል?" }
+  options:
+    - { text: { am: "ምቾታቸውን እና የንብረታቸውን ደህንነት ይጠብቃል" }, correct: true }
+    - { text: { am: "የጉዞ ክፍያቸውን በየጉዞው በግማሽ እንዲቀንስ ያደርጋል" } }
+    - { text: { am: "ከሚፈልጉት ቦታ ቀድመው እንዲወርዱ ያደርጋል" } }
+    - { text: { am: "የሚጓዙበትን ጊዜ በእጥፍ ያሳጥራል" } }
+  explanation: { am: "በብቃት የሚሰራ ተሽከርካሪ የተሳፋሪዎችን ምቾት እና የንብረታቸውን ደህንነት ይጠብቃል። (📖 3.5)" }
+
+- code: q-3.5-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5-F08"
+  text: { am: "አንድ አሽከርካሪ ተሽከርካሪውን ዘወትር ስለሚፈትሽ በገደላማና ሰው በማይገኝበት መንገድ ላይ በብልሽት ተገድዶ አልቆመም። ይህ የትኛውን የፍተሻ ጥቅም ያሳያል?" }
+  options:
+    - { text: { am: "ተሽከርካሪው አስቸጋሪ ቦታ ላይ በብልሽት ተገድዶ እንዳይቆም ማድረጉን" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የገበያ ዋጋ በእጥፍ መጨመሩን" } }
+    - { text: { am: "የነዳጅ ፍጆታን በግማሽ መቀነሱን" } }
+    - { text: { am: "አሽከርካሪውን ከትራፊክ ህጎችና ከዓመታዊ የቴክኒክ ምርመራ ነጻ ማድረጉን" } }
+  explanation: { am: "ዘወትር የሚደረግ ክትትል ተሽከርካሪው አስቸጋሪ በሆነ ሁኔታ ወይም ቦታ ላይ በብልሽት ተገድዶ እንዳይቆም ያደርጋል። (📖 3.5)" }
+
+- code: q-3.5-011
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5-F05 fact:3.5-F06 fact:3.5-F07"
+  text: { am: "የተሽከርካሪን የቴክኒክ ሁኔታ ዘወትር መከታተል ከሚያስገኛቸው ጥቅሞች ውስጥ የማይመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው በተፈቀደው ፍጥነት ሳይወሰን እንዲሽከረከር ማስቻል" }, correct: true }
+    - { text: { am: "በቴክኒክ ብልሽት ሊደርስ የሚችልን አደጋ መከላከል" } }
+    - { text: { am: "አላስፈላጊ የገንዘብ፣ የጊዜ እና የጉልበት ወጪን መቆጠብ" } }
+    - { text: { am: "የተሳፋሪዎችን ምቾት እና የንብረታቸውን ደህንነት መጠበቅ" } }
+  explanation: { am: "ዘወትር መከታተል አደጋን ይከላከላል፣ ወጪን ይቆጥባል፣ የተሳፋሪዎችን ምቾት ይጠብቃል፤ ከፍጥነት ወሰን ነጻ ማድረግ ግን ከጥቅሞቹ አንዱ አይደለም። (📖 3.5)" }

@@ -1,0 +1,96 @@
+# Questions whose primary book section is 7.2.6 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.2.6.md. Upserted by code.
+
+- code: q-7.2.6-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.6-F01"
+  text: { am: "አሽከርካሪዎች የፈሳሽ ጭነት ሲጭኑና ሲያራግፉ ከሰነድ ጋር በተያያዘ ምን ማድረግ አለባቸው?" }
+  options:
+    - { text: { am: "ተገቢውን ሰነድ መያዝና የርክክብ ስርዓቱን ማከናወን" }, correct: true }
+    - { text: { am: "ሰነዱን ለደንበኛው ብቻ መተው" } }
+    - { text: { am: "ሰነድ የሚያዘው ሲጫን ብቻ ነው ብሎ ሲያራግፉ መተው" } }
+    - { text: { am: "ሰነዱን ከጉዞው በኋላ በግምት ማዘጋጀት" } }
+  explanation: { am: "የፈሳሽ ጭነት ሲጫንም ሲራገፍም አሽከርካሪዎች ተገቢውን ሰነድ መያዝና የርክክብ ስርዓቱን ማከናወን አለባቸው። (📖 7.2.6)" }
+
+- code: q-7.2.6-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.6-F02"
+  text: { am: "የሰነድ ርክክብ ስርዓት አሽከርካሪውን በምን ይረዳዋል?" }
+  options:
+    - { text: { am: "የተረከበውን ንብረት በአግባቡ አስረክቦ ኃላፊነቱን እንዲወጣ" }, correct: true }
+    - { text: { am: "በጉዞ ላይ የተሽከርካሪውን ፍጥነት እንዲጨምርና ቶሎ እንዲደርስ" } }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ ፍጆታ እንዲቀንስ" } }
+    - { text: { am: "አጭር መንገድ መርጦ የጉዞውን ርቀት እንዲያሳጥር" } }
+  explanation: { am: "የርክክብ ስርዓቱ አሽከርካሪዎች የተረከቡትን ንብረት በአግባቡ እንዲያስረክቡና ግዴታቸውንና ኃላፊነታቸውን እንዲወጡ ይረዳቸዋል። (📖 7.2.6)" }
+
+- code: q-7.2.6-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.6-F03"
+  text: { am: "ተገቢ ሰነዶችን የመረካከብ ስርዓት ከደንበኞች ጋር ባለው ግንኙነት ላይ ምን ፋይዳ አለው?" }
+  options:
+    - { text: { am: "ግንኙነቱ መልካም እንዲሆን ያግዛል" }, correct: true }
+    - { text: { am: "ደንበኞች እንዲርቁ ያደርጋል" } }
+    - { text: { am: "በግንኙነቱ ላይ ምንም ፋይዳ የለውም" } }
+    - { text: { am: "ደንበኞች ነዳጁን ራሳቸው እንዲያራግፉ ያደርጋል" } }
+  explanation: { am: "ትክክለኛ የሰነድ ርክክብ ከደንበኞች ጋር ያለው ግንኙነት መልካም እንዲሆን ያግዛል። (📖 7.2.6)" }
+
+- code: q-7.2.6-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.6-F04"
+  text: { am: "የፈሳሽ ጭነት አሽከርካሪ የስራ ምደባ ሲሰጠው ከመረጃ ጋር በተያያዘ ምን ይጠበቅበታል?" }
+  options:
+    - { text: { am: "በቂ የመረጃ አያያዝ እውቀት ኖሮት መረጃን በአግባቡ መያዝ" }, correct: true }
+    - { text: { am: "መረጃ መያዝ የቢሮ ሰራተኞች ስራ ብቻ ነው ብሎ መተው" } }
+    - { text: { am: "ሰነድ ሳይዝ መረጃን ለደንበኛው በቃል ብቻ ማስተላለፍ" } }
+    - { text: { am: "ቅጹን ከጉዞው በኋላ በግምትና በማስታወስ ብቻ መሙላት" } }
+  explanation: { am: "የፈሳሽ ጭነት አሽከርካሪ በቂ የመረጃ አያያዝ እውቀት ሊኖረው ይገባል፤ የስራ ምደባ ሲሰጠውም መረጃን በአግባቡ መያዝ አለበት። (📖 7.2.6)" }
+
+- code: q-7.2.6-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2.6-F05"
+  text: { am: "ለሰነድ ርክክብ የሚያገለግሉ ፎርሞች (ቅጾች) የሚዘጋጁት በእነማን ነው?" }
+  options:
+    - { text: { am: "በትራንስፖርት ድርጅቶችና በነዳጅ ኩባንያዎች" }, correct: true }
+    - { text: { am: "በአሽከርካሪዎቹና በረዳቶቻቸው ብቻ" } }
+    - { text: { am: "በትራፊክ ፖሊስና በመንገዶች ባለስልጣን ብቻ" } }
+    - { text: { am: "በተሽከርካሪና በጋን አምራች ድርጅቶች" } }
+  explanation: { am: "ለሰነድ ርክክብ የሚያገለግሉ የተለያዩ ፎርሞች ወይም ቅጾች በትራንስፖርት ድርጅቶችና በነዳጅ ኩባንያዎች ይዘጋጃሉ። (📖 7.2.6)" }
+
+- code: q-7.2.6-006
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2.6"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2.6-F06"
+  text: { am: "በሰነድ ርክክብ ወቅት ትክክለኛና ወቅታዊ መረጃ መያዝ ስራውን ስኬታማ ለማድረግ ይረዳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ትክክለኛና ወቅታዊ መረጃ ለመያዝ በሰነድ ርክክብ ወቅት ስራውን በጥንቃቄ ማከናወን ያስፈልጋል። (📖 7.2.6)" }

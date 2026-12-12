@@ -1,0 +1,115 @@
+# Questions whose primary book section is 5.8.3 (criteria for choosing a convenient route).
+# Written in our own words against facts/5.8.3.md. Upserted by code.
+# F01 (uncertain word "አማራጭ") and F08 (rest and stopping places) are [CONFIRM]: no question uses them.
+
+- code: q-5.8.3-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.3-F04"
+  text: { am: "አንድ አሽከርካሪ ከሁለት መስመሮች አንዱን መምረጥ አለበት፤ አንደኛው መስመር በተደጋጋሚ አደጋ የሚደርስበት ነው። በምቹ መስመር መስፈርቶች መሰረት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በተደጋጋሚ አደጋ የማይደርስበትን መስመር መምረጥ" }, correct: true }
+    - { text: { am: "አደጋ የሚደርስበትን መስመር ፍጥነት ጨምሮ መጓዝ" } }
+    - { text: { am: "አጭር ከሆነ አደጋ የሚደርስበትን መስመር መምረጥ" } }
+    - { text: { am: "ሁለቱም መስመሮች እኩል ስለሆኑ በዘፈቀደ መምረጥ" } }
+  explanation: { am: "ምቹ መስመር በተደጋጋሚ አደጋ የማይደርስበትና ለአደጋ የማያጋልጥ መሆን አለበት። (📖 5.8.3)" }
+
+- code: q-5.8.3-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.3-F05"
+  text: { am: "ከትራፊክ እንቅስቃሴ አንጻር ምቹ የጉዞ መስመር የትኛው ነው?" }
+  options:
+    - { text: { am: "የተጨናነቀ የትራፊክ እንቅስቃሴ የሌለበት" }, correct: true }
+    - { text: { am: "ሁልጊዜ በትራፊክ የተጨናነቀ" } }
+    - { text: { am: "በከባድ ተሽከርካሪዎች ብቻ የሚዘወተር" } }
+    - { text: { am: "ምንም ዓይነት የትራፊክ ምልክት የሌለበት" } }
+  explanation: { am: "የተጨናነቀ የትራፊክ እንቅስቃሴ አለመኖሩ ምቹ መስመርን ከሚለዩት መስፈርቶች አንዱ ነው። (📖 5.8.3)" }
+
+- code: q-5.8.3-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.3-F03"
+  text: { am: "ከአገልግሎት ደረጃ አንጻር ምቹ የሚባለው የጉዞ መስመር የትኛው ነው?" }
+  options:
+    - { text: { am: "ህጋዊና ደረጃውን የጠበቀ አገልግሎት የጀመረ" }, correct: true }
+    - { text: { am: "ግንባታው ገና ያላለቀና ለትራፊክ በይፋ ያልተከፈተ" } }
+    - { text: { am: "ህጋዊ ፈቃድ ሳይኖረው የተከፈተ" } }
+    - { text: { am: "አገልግሎት ማቆሙ የተገለጸ" } }
+  explanation: { am: "ምቹ መስመር ህጋዊና ደረጃውን የጠበቀ አገልግሎት መስጠት የጀመረ መሆን አለበት። (📖 5.8.3)" }
+
+- code: q-5.8.3-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.3-F06"
+  text: { am: "ምቹ የጉዞ መስመር ከተሽከርካሪው አንጻር በምን መመዘን አለበት?" }
+  options:
+    - { text: { am: "በተሽከርካሪው ጥንካሬ፣ እድሜና ምቾት" }, correct: true }
+    - { text: { am: "በተሽከርካሪው ቀለምና ሞዴል ስም" } }
+    - { text: { am: "በተሽከርካሪው የሰሌዳ ቁጥርና ዓይነት" } }
+    - { text: { am: "በተሽከርካሪው የገበያ ዋጋ" } }
+  explanation: { am: "መስመሩ ከተሽከርካሪው ጥንካሬ፣ እድሜና ምቾት አንጻር ተስማሚ መሆን አለበት። (📖 5.8.3)" }
+
+- code: q-5.8.3-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.3-F07"
+  text: { am: "ምቹ መስመር ሲመረጥ ከጭነቱ ጋር በተያያዘ መለየት ያለበት የቱ ነው?" }
+  options:
+    - { text: { am: "ጭነቱ ሊሄድበት የሚገባው መንገድና ደረጃው" }, correct: true }
+    - { text: { am: "የጭነቱ ባለቤት ስምና የስልክ ቁጥር ብቻ" } }
+    - { text: { am: "ጭነቱ የተገዛበት ዋጋና ቦታ" } }
+    - { text: { am: "ጭነቱን የጫኑትና የሚያራግፉት ሰራተኞች ብዛት" } }
+  explanation: { am: "የተጫነው ጭነት ዓይነት ሊሸከመውና ሊሄድበት የሚገባው መንገድና ደረጃው መለየቱ ምቹ መስመርን ከሚወስኑ መስፈርቶች አንዱ ነው። (📖 5.8.3)" }
+
+- code: q-5.8.3-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.3-F02"
+  text: { am: "ምቹ መስመርን ለመለየት የመንገዱ ጥራትና ብቃት ከምን አንጻር ይገመገማል?" }
+  options:
+    - { text: { am: "ለደህንነት ተስማሚ ከመሆኑ አንጻር" }, correct: true }
+    - { text: { am: "ከመንገዱ ውበት አንጻር ብቻ" } }
+    - { text: { am: "መንገዱ ከተሰራበት ወጪ አንጻር" } }
+    - { text: { am: "መንገዱን ከሰራው ተቋም ዝና አንጻር" } }
+  explanation: { am: "የመንገዱ ጥራትና ብቃት ለደህንነት ተስማሚ መሆኑ ሲገመገም መስመሩ ምቹ ይባላል። (📖 5.8.3)" }
+
+- code: q-5.8.3-007
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8.3-F02 fact:5.8.3-F03 fact:5.8.3-F04 fact:5.8.3-F05"
+  text: { am: "ከሚከተሉት ውስጥ ምቹ የጉዞ መስመርን የመምረጫ መስፈርት ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የተጨናነቀ የትራፊክ እንቅስቃሴ ያለበት መሆኑ" }, correct: true }
+    - { text: { am: "የመንገዱ ጥራትና ብቃት ለደህንነት ተስማሚ መሆኑ" } }
+    - { text: { am: "ህጋዊና ደረጃውን የጠበቀ አገልግሎት መስጠት የጀመረ መሆኑ" } }
+    - { text: { am: "በተደጋጋሚ አደጋ የማይደርስበት መሆኑ" } }
+  explanation: { am: "ምቹ መስመር ለደህንነት ተስማሚ፣ ህጋዊና ደረጃውን የጠበቀ፣ በተደጋጋሚ አደጋ የማይደርስበትና የተጨናነቀ ትራፊክ የሌለበት ነው፤ መጨናነቅ መስፈርት ሳይሆን ጉድለት ነው። (📖 5.8.3)" }

@@ -1,0 +1,96 @@
+# Questions whose primary book section is 7.6.2 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.6.2.md. Upserted by code.
+
+- code: q-7.6.2-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.2-F01"
+  text: { am: "የነዳጅ ምርቶችን የሚጭኑ አሽከርካሪዎች አካባቢን ከብክለት ለመጠበቅ ከፍተኛ ጥንቃቄ ማድረግ ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የነዳጅ ምርቶች በሕይወት ባላቸው ነገሮች ላይ ከፍተኛ ጉዳት ስለሚያስከትሉ" }, correct: true }
+    - { text: { am: "የፈሰሱ የነዳጅ ምርቶች ለአፈርና ለእጽዋት ማዳበሪያነት ስለሚውሉ" } }
+    - { text: { am: "የአካባቢ ብክለት የሚያስቀጣው በከተማ ውስጥ ብቻ ስለሆነ" } }
+    - { text: { am: "የነዳጅ ዋጋ ውድ ስለሆነ ብቻ" } }
+  explanation: { am: "የነዳጅ ምርቶች በሕይወት ባላቸው ነገሮች ላይ ከፍተኛ ጉዳት ስለሚያስከትሉ አካባቢን ከብክለትና ከአደጋ ለመጠበቅ ከፍተኛ ጥንቃቄ ያስፈልጋል። (📖 7.6.2)" }
+
+- code: q-7.6.2-002
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.2-F02"
+  text: { am: "ከሚከተሉት ውስጥ አካባቢን ለመጠበቅ ነዳጅ የሚያጓጉዝ አሽከርካሪ የሚያደርገው ትክክለኛ ተግባር የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን በወንዝና በሐይቅ አጠገብ አለማጠብ" }, correct: true }
+    - { text: { am: "ውሃ በቅርብ ስለሚገኝ ተሽከርካሪውን በሐይቅ ዳር ማጠብ" } }
+    - { text: { am: "ያገለገለ የቅባት ዘይትን በአቅራቢያ ወንዝ ውስጥ መድፋት" } }
+    - { text: { am: "ለእረፍት በመጠጥ ውሃ ግድብ አጠገብ ማቆም" } }
+  explanation: { am: "አካባቢን ለመጠበቅ ተሽከርካሪን በወንዝና በሐይቅ አጠገብ አለማጠብ፣ በመጠጥ ውሃ ግድብ አጠገብ አለማቆምና ዘይቶችን በአግባቡ ማስወገድ ያስፈልጋል። (📖 7.6.2)" }
+
+- code: q-7.6.2-003
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.6.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.6.2-F02"
+  text: { am: "ነዳጅ የሚያጓጉዝ ተሽከርካሪን በወንዝ ወይም በሐይቅ አጠገብ ማጠብ አካባቢን ሊበክል ስለሚችል አይገባም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ተሽከርካሪን በወንዝና በሐይቅ አጠገብ አለማጠብ አካባቢን ከብክለት ከሚጠብቁ ተግባራት አንዱ ነው። (📖 7.6.2)" }
+
+- code: q-7.6.2-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.2-F03"
+  text: { am: "ነዳጅ የሚያጓጉዝ ተሽከርካሪ በየትኛው ቦታ አጠገብ መቆም የለበትም?" }
+  options:
+    - { text: { am: "የመጠጥ ውሃ ያለበት ግድብና ከርሰ ምድር" }, correct: true }
+    - { text: { am: "በመንገድ ዳር በተፈቀደ የእረፍት ቦታ ላይ" } }
+    - { text: { am: "በነዳጅ ዴፖ ውስጥ በተዘጋጀ ማቆሚያ" } }
+    - { text: { am: "በድርጅቱ ጋራዥና የጥገና ቦታ ውስጥ" } }
+  explanation: { am: "የመጠጥ ውሃ በሚገኝበት ግድብና ከርሰ ምድር አጠገብ ተሽከርካሪን አለማቆም ውሃን ከነዳጅ ብክለት ይጠብቃል። (📖 7.6.2)" }
+
+- code: q-7.6.2-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.2-F04"
+  text: { am: "ከተሽከርካሪው የሚወጡ የነዳጅና የቅባት ዘይቶችን በተመለከተ ትክክለኛው አሰራር የትኛው ነው?" }
+  options:
+    - { text: { am: "በእቃ ተቀብሎ በአግባቡ ማስወገድ" }, correct: true }
+    - { text: { am: "ከማቆሚያው ርቆ መሬት ላይ ማፍሰስ" } }
+    - { text: { am: "ውሃ ስለሚያጥበው ወደ ወንዝ መልቀቅ" } }
+    - { text: { am: "በተሽከርካሪው ዙሪያ ሰብስቦ ማቃጠል" } }
+  explanation: { am: "የነዳጅና የቅባት ዘይቶች በማጠራቀሚያ እቃ ተቀብለው በአግባቡ መወገድ አለባቸው። (📖 7.6.2)" }
+
+- code: q-7.6.2-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.6.2-F05"
+  text: { am: "እንስሳትና እጽዋት ባሉበት አካባቢ የነዳጅ ውጤቶች እንዴት መቀመጥ አለባቸው?" }
+  options:
+    - { text: { am: "በጥንቃቄ" }, correct: true }
+    - { text: { am: "በግልጽ ሜዳ ላይ ክፍት ሆነው" } }
+    - { text: { am: "ከእንስሳት መጠጥ ውሃ አጠገብ" } }
+    - { text: { am: "ክዳናቸው ተከፍቶ" } }
+  explanation: { am: "እንስሳትና እጽዋት ባሉበት አካባቢ የነዳጅ ውጤቶች በጥንቃቄ መቀመጥ አለባቸው፤ ለሕይወት ያላቸው ነገሮች ጎጂ ናቸውና። (📖 7.6.2)" }

@@ -1,0 +1,48 @@
+# Questions whose primary book section is 9.1 (riding a motorcycle (introduction)).
+# Written in our own words against the checklist facts/9.1.md. Upserted by code.
+
+- code: q-9.1-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1-F01"
+  text: { am: "ሞተር ሳይክል ማሽከርከር እጅግ ከፍተኛ ጥንቃቄ የሚጠይቀው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ከሌሎች ተሽከርካሪዎች ይልቅ ለአደጋ የሚያጋልጥ ስለሆነ" }, correct: true }
+    - { text: { am: "ከሌሎች ተሽከርካሪዎች ይልቅ ብዙ ነዳጅ ስለሚጠቀም" } }
+    - { text: { am: "ከሌሎች ተሽከርካሪዎች ይልቅ ፍጥነቱ በጣም ዝቅተኛ ስለሆነ" } }
+    - { text: { am: "ከሌሎች ተሽከርካሪዎች ይልቅ ጥገናው ውድ ስለሆነ" } }
+  explanation: { am: "ሞተር ሳይክል ማሽከርከር ከሌሎች ተሽከርካሪዎች በበለጠ ለአደጋ ያጋልጣል፤ ስለዚህ እጅግ ከፍተኛ ጥንቃቄ ያስፈልገዋል። (📖 9.1)" }
+
+- code: q-9.1-002
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.1-F01"
+  text: { am: "ሞተር ሳይክል ማሽከርከር ከሌሎች ተሽከርካሪዎች ይልቅ ለአደጋ የሚያጋልጠው ያነሰ በመሆኑ ልዩ ጥንቃቄ አያስፈልገውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሞተር ሳይክል ከሌሎች ተሽከርካሪዎች ይልቅ ለአደጋ የሚያጋልጥ በመሆኑ እጅግ ከፍተኛ ጥንቃቄ ይጠይቃል። (📖 9.1)" }
+
+- code: q-9.1-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.1-F01"
+  text: { am: "ለዓመታት መኪና ያሽከረከረ ሰው ሞተር ሳይክል ማሽከርከር ሲጀምር ከመኪና ጋር ሲነጻጸር ምን ያህል ጥንቃቄ ያስፈልገዋል?" }
+  options:
+    - { text: { am: "የበለጠ ጥንቃቄ፤ ሞተር ሳይክል ለአደጋ ይበልጥ ያጋልጣልና" }, correct: true }
+    - { text: { am: "ያነሰ ጥንቃቄ፤ ሞተር ሳይክል ከመኪና ይልቅ ቀላልና ትንሽ ነውና" } }
+    - { text: { am: "ተመሳሳይ ጥንቃቄ፤ በሁለቱ ተሽከርካሪዎች መካከል ልዩነት የለምና" } }
+    - { text: { am: "ያነሰ ጥንቃቄ፤ የመኪና ልምዱ በቂ ነውና" } }
+  explanation: { am: "የመኪና ልምድ ቢኖርም ሞተር ሳይክል ከሌሎች ተሽከርካሪዎች ይልቅ ለአደጋ ስለሚያጋልጥ እጅግ ከፍተኛ ጥንቃቄ ያስፈልገዋል። (📖 9.1)" }

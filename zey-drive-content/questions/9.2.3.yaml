@@ -1,0 +1,882 @@
+# Questions whose primary book section is 9.2.3 (using the controls: steering, brakes, gears, starting, clutch, throttle).
+# Written in our own words against the checklist facts/9.2.3.md. Upserted by code.
+
+- code: q-9.2.3-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F01"
+  text: { am: "ሞተር ሳይክሉን በደህንነት ለመቆጣጠር መሰረታዊ የሆነው ምንድን ነው?" }
+  options:
+    - { text: { am: "መሪን፣ ፍሬንን፣ ማርሽን፣ ፍሪሲዮንንና ነዳጅ መስጫን በትክክል መጠቀም" }, correct: true }
+    - { text: { am: "በማንኛውም መንገድ ላይ ሁልጊዜ ከፍተኛ ማርሽ ይዞ በከፍተኛ ፍጥነት ማሽከርከር" } }
+    - { text: { am: "መንገዱን ሳይሆን የዳሽ ቦርዱን አመልካቾች ብቻ ዘወትር እየተከታተሉ ማሽከርከር" } }
+    - { text: { am: "ፍሪሲዮንን ፈጽሞ ሳይጠቀሙ ማርሽ በፍጥነት እየቀያየሩ ማሽከርከር" } }
+  explanation: { am: "መሪን፣ ፍሬንን፣ ማርሽን፣ ፍሪሲዮንንና ነዳጅ መስጫን በትክክል መጠቀም ሞተር ሳይክሉን በደህንነት ለመቆጣጠር መሰረታዊ ነው። (📖 9.2.3)" }
+
+- code: q-9.2.3-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F02"
+  text: { am: "የሞተር ሳይክል መሪ ዋና አገልግሎት ምንድን ነው?" }
+  options:
+    - { text: { am: "ሞተር ሳይክሉን ወደሚፈለገው አቅጣጫ መምራት" }, correct: true }
+    - { text: { am: "ከሞተሩ ወደ ካምቢዮ የሚተላለፈውን ኃይል ማቋረጥ" } }
+    - { text: { am: "ሞተሩ በደቂቃ የሚዞረውን ዙር መለካት" } }
+    - { text: { am: "ወደ ሞተሩ የሚሄደውን የነዳጅ መጠን በራሱ መጨመር" } }
+  explanation: { am: "መሪው ሞተር ሳይክሉን ወደሚፈለገው አቅጣጫ ለመምራት ወይም ለማዞር ያገለግላል። (📖 9.2.3)" }
+
+- code: q-9.2.3-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F03"
+  text: { am: "በመሪ ተጠቅሞ አቅጣጫ ሲቀየር ከፍተኛ ጥንቃቄ የሚያስፈልገው ለምን እንደሆነ መጽሐፉ ይገልጻል?" }
+  options:
+    - { text: { am: "ሞተር ሳይክል ሁለት ጎማ ብቻ ስላለው" }, correct: true }
+    - { text: { am: "የሞተር ሳይክል መሪ በጣም ከባድ ስለሆነ" } }
+    - { text: { am: "ሞተር ሳይክል ፍሬቻ ስለሌለው" } }
+    - { text: { am: "ሞተር ሳይክል የኋላ መመልከቻ መስታወት ስለሌለው" } }
+  explanation: { am: "ሞተር ሳይክል ሁለት ጎማ ብቻ ስላለው በመሪ ተጠቅሞ አቅጣጫ ሲቀየር ከፍተኛ ጥንቃቄ ያስፈልጋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F04"
+  text: { am: "በዝቅተኛ ፍጥነት የሚሄድ ሞተር ሳይክልን ለማዞር አሽከርካሪው ምን ያደርጋል?" }
+  options:
+    - { text: { am: "የመሪውን እጀታ ወደሚዞርበት አቅጣጫ ያዘነብላል" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ ወደ ከፍተኛ ማርሽ ይቀይራል" } }
+    - { text: { am: "ፍሪሲዮኑን ጨምቆ ይዞ ሞተሩን ለጥቂት ሰከንዶች ያጠፋል" } }
+    - { text: { am: "ሁለቱንም ፍሬኖች በአንድ ጊዜ አጥብቆ ጨምቆ ይይዛል" } }
+  explanation: { am: "በዝቅተኛ ፍጥነት ማዞር ብዙም አስቸጋሪ አይደለም፤ የመሪውን እጀታ ወደሚዞርበት አቅጣጫ በማዘንበል በቀላሉ አቅጣጫ መቀየር ይቻላል። (📖 9.2.3)" }
+
+- code: q-9.2.3-005
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.3-F04"
+  text: { am: "በዝቅተኛ ፍጥነት የሚሄድን ሞተር ሳይክል ማዞር ብዙም አስቸጋሪ አይደለም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በዝቅተኛ ፍጥነት የመሪውን እጀታ ወደሚዞርበት አቅጣጫ በማዘንበል በቀላሉ አቅጣጫ መቀየር ይቻላል። (📖 9.2.3)" }
+
+- code: q-9.2.3-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F05 fact:9.2.3-F20"
+  text: { am: "በከፍተኛ ፍጥነት የሚሄድ ሞተረኛ ወደ መታጠፊያ ሲቃረብ ምን እንዲያደርግ ይመከራል?" }
+  options:
+    - { text: { am: "ከመታጠፉ በፊት ፍጥነቱን መቀነስ" }, correct: true }
+    - { text: { am: "በመታጠፊያው መሃል ፍጥነቱን መቀነስ" } }
+    - { text: { am: "በመታጠፊያው ላይ ማርሽ ቀይሮ ፍጥነት መጨመር" } }
+    - { text: { am: "ፍጥነቱን ሳይቀንስ መታጠፍ" } }
+  explanation: { am: "በከፍተኛ ፍጥነት የሚሄድን ሞተር ሳይክል ማዞር ከባድ ስለሆነ ፍጥነት መቀነስ ያለበት መታጠፊያው ከመድረሱ በፊት ነው። (📖 9.2.3)" }
+
+- code: q-9.2.3-007
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F05"
+  text: { am: "በከፍተኛ ፍጥነት የሚሄድን ሞተር ሳይክል ማዞርን በተመለከተ ትክክል የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ከባድ ስለሆነ ከመታጠፍ በፊት ፍጥነትን መቀነስ ይመከራል" }, correct: true }
+    - { text: { am: "ከዝቅተኛ ፍጥነት ይልቅ ቀላል ስለሆነ ፍጥነት መቀነስ አያስፈልግም" } }
+    - { text: { am: "ምንም ልዩ ጥንቃቄ ስለማይጠይቅ እንደተለመደው ፍጥነቱን ሳይቀንስ ይታጠፋል" } }
+    - { text: { am: "ፍሪሲዮኑን ይዞ ሞተሩን በማጥፋት ብቻ ይታጠፋል" } }
+  explanation: { am: "በከፍተኛ ፍጥነት የሚሄድን ሞተር ሳይክል ማዞር ከባድ ነው፤ ስለዚህ ከመታጠፍ በፊት ፍጥነትን መቀነስ ይመከራል። (📖 9.2.3)" }
+
+- code: q-9.2.3-008
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F06"
+  text: { am: "ፍጥነትን መቀነስ በማይቻልበት ሁኔታ በከፍተኛ ፍጥነት መታጠፍ የግድ ከሆነ መጽሐፉ ምን ይላል?" }
+  options:
+    - { text: { am: "በዝቅተኛ ፍጥነት ከሚሰራው የተለየ የመሪ አዟዟር ዘዴ ያስፈልጋል" }, correct: true }
+    - { text: { am: "በዝቅተኛ ፍጥነት የሚሰራው የመሪ አዟዟር ዘዴ ብቻ ይበቃል" } }
+    - { text: { am: "ፍሪሲዮኑን ይዞ ሞተሩን አጥፍቶ መታጠፍ ያስፈልጋል" } }
+    - { text: { am: "ማርሹን ዜሮ አድርጎ በነጻ እየሄደ መታጠፍ ያስፈልጋል" } }
+  explanation: { am: "ፍጥነትን መቀነስ ሳይቻል መታጠፍ የግድ ከሆነ በዝቅተኛ ፍጥነት ከሚሰራው የተለየ የመሪ አዟዟር ዘዴ መጠቀም ያስፈልጋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-009
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F09"
+  text: { am: "ፍሬን ለሞተር ሳይክል የሚሰጠው አገልግሎት ምንድን ነው?" }
+  options:
+    - { text: { am: "ለማቆም፣ ፍጥነት ለመቀነስና ተቆጣጥሮ ለማሽከርከር" }, correct: true }
+    - { text: { am: "ማርሽ ሲቀየር ከሞተሩ ወደ ካምቢዮ ኃይል ለማስተላለፍ" } }
+    - { text: { am: "ዳገት ሲወጣ የሞተሩን ዙርና የሚያስፈልገውን ኃይል ለመጨመር" } }
+    - { text: { am: "ሞተሩን ለማስነሳትና ሚኒሞውን ለማስተካከል" } }
+  explanation: { am: "ፍሬን በእንቅስቃሴ ላይ ያለን ሞተር ሳይክል ለማቆም፣ ፍጥነት ለመቀነስና እንደ አስፈላጊነቱ ተቆጣጥሮ ለማሽከርከር ትልቅ ድርሻ አለው። (📖 9.2.3)" }
+
+- code: q-9.2.3-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F10"
+  text: { am: "ሞተር ሳይክል ስንት ፍሬን አለው፤ የት የት ይገጠማሉ?" }
+  options:
+    - { text: { am: "ሁለት፤ አንዱ በፊት ሌላው በኋላ ጎማ" }, correct: true }
+    - { text: { am: "አንድ፤ በኋላ ጎማ ላይ ብቻ የሚገጠም" } }
+    - { text: { am: "ሁለት፤ ሁለቱም በኋላ ጎማ ግራና ቀኝ" } }
+    - { text: { am: "ሶስት፤ ሁለቱ በፊት ጎማ አንዱ በኋላ ጎማ" } }
+  explanation: { am: "ሞተር ሳይክል ተመሳሳይ አገልግሎት የሚሰጡ ሁለት ፍሬኖች አሉት፤ አንዱ በፊት ጎማ፣ ሌላው በኋላ ጎማ ላይ ይገጠማል። (📖 9.2.3)" }
+
+- code: q-9.2.3-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F12"
+  text: { am: "ፍጥነትን ለመቀነስ ወይም ለማቆም ሞተረኛ ፍሬኖቹን እንዴት እንዲጠቀም ይመከራል?" }
+  options:
+    - { text: { am: "ሁለቱንም ፍሬኖች በአንድ ጊዜ" }, correct: true }
+    - { text: { am: "ጠንካራውን የፊት ፍሬን ብቻ" } }
+    - { text: { am: "የኋላ ፍሬንን ብቻ" } }
+    - { text: { am: "መጀመሪያ የኋላውን ከዚያ የፊቱን በተራ" } }
+  explanation: { am: "ፍጥነትን ለመቀነስ ወይም ለማቆም ሁለቱንም ፍሬኖች በአንድ ጊዜ መጠቀም ይመከራል። (📖 9.2.3)" }
+
+- code: q-9.2.3-012
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F12"
+  text: { am: "ሁለቱንም ፍሬኖች በአንድ ጊዜ መጠቀም የሚመከረው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ፍሬን አያያዙን አስተማማኝ ስለሚያደርግ" }, correct: true }
+    - { text: { am: "የፊት ፍሬኑ ሸራ ቶሎ እንዳያልቅ ስለሚያደርግ" } }
+    - { text: { am: "ነዳጅና የፍሬን ሸራ በእጅጉ ስለሚቆጥብ" } }
+    - { text: { am: "ፍጥነት ሲቀንስ ማርሽ መቀየርን ስለሚያቀል" } }
+  explanation: { am: "ሁለቱንም ፍሬኖች በአንድ ጊዜ መጠቀም ፍሬን አያያዙን አስተማማኝ ስለሚያደርግ ይመከራል። (📖 9.2.3)" }
+
+- code: q-9.2.3-013
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F13"
+  text: { am: "አንዳንድ ሞተረኞች በፍጥነት ላይ ሁለቱን ፍሬኖች አመጣጥነው መያዝ የማይችሉት በምን ምክንያት እንደሆነ መጽሐፉ ይገልጻል?" }
+  options:
+    - { text: { am: "የፍሬን አያያዝን ካለመረዳት ወይም ከልምድ ማነስ" }, correct: true }
+    - { text: { am: "ፍሬኖቹ በፊትና በኋላ በተለያዩ ጎማዎች ላይ ስለሚገጠሙ" } }
+    - { text: { am: "ወፍራም የቆዳ ጓንት ስለሚያደርጉ" } }
+    - { text: { am: "በከፍተኛ ፍጥነት ላይ ማርሹ ሁልጊዜ ዜሮ ላይ ስለሚሆን" } }
+  explanation: { am: "የፍሬን አያያዝን በትክክል ካለመረዳት ወይም ከልምድ ማነስ የተነሳ አንዳንድ ሞተረኞች ሁለቱን ፍሬኖች አመጣጥነው መያዝ አይችሉም፤ ይህም ለድንገተኛ አደጋ ያጋልጣቸዋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-014
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.3-F13"
+  text: { am: "በፍጥነት ላይ ሁለቱን ፍሬኖች አመጣጥኖ መያዝ አለመቻል ሞተረኛውን ለድንገተኛ አደጋ ሊያጋልጠው ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሁለቱን ፍሬኖች አመጣጥኖ አለመያዝ ለድንገተኛ አደጋ ያጋልጣል። (📖 9.2.3)" }
+
+- code: q-9.2.3-015
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F14"
+  text: { am: "የፊት ፍሬን ከኋላው ፍሬን በበለጠ ኃይል ከተያዘ ሞተር ሳይክሉ ምን ዓይነት ባህሪ ሊያሳይ ይችላል?" }
+  options:
+    - { text: { am: "ወደ ላይ የመነሳት ወይም የመዝለል" }, correct: true }
+    - { text: { am: "ፍጥነቱን በድንገት የመጨመር" } }
+    - { text: { am: "ማርሹ በራሱ ወደ ዜሮ የመግባት" } }
+    - { text: { am: "የግንባር መብራቱ ብልጭ ብሎ የመጥፋት" } }
+  explanation: { am: "የፊት ፍሬን ከኋላው በበለጠ ኃይል ከተያዘ ሞተር ሳይክሉ ወደ ላይ የመነሳት ወይም የመዝለል ባህሪ ያሳያል፤ አሽከርካሪውም ቁጥጥሩን ሊያጣ ይችላል። (📖 9.2.3)" }
+
+- code: q-9.2.3-016
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F14"
+  text: { am: "አንድ ጀማሪ ሞተረኛ በፍጥነት እየሄደ ድንገት የፊት ፍሬኑን ከኋላው በጣም አብልጦ በኃይል ጨመቀው። መጽሐፉ እንደሚለው ምን ሊከተል ይችላል?" }
+  options:
+    - { text: { am: "ወደ ላይ ተነስቶ ወይም ዘሎ ቁጥጥሩ ሊጠፋ ይችላል" }, correct: true }
+    - { text: { am: "ሞተር ሳይክሉ ፍጥነቱን ጨምሮ ቀጥ ብሎ ወደፊት ይወረወራል" } }
+    - { text: { am: "ማርሹ በራሱ ወደ ዜሮ ገብቶ ሞተሩ ይጠፋል" } }
+    - { text: { am: "የፊት ፍሬን ብቻውን ስለማይሰራ ምንም ዓይነት ለውጥ አይፈጠርም" } }
+  explanation: { am: "የፊት ፍሬን ከኋላው በበለጠ ኃይል ሲያዝ ሞተር ሳይክሉ ወደ ላይ የመነሳት ወይም የመዝለል ባህሪ ስለሚያሳይ አሽከርካሪው ቁጥጥሩን ሊያጣ ይችላል። (📖 9.2.3)" }
+
+- code: q-9.2.3-017
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F15"
+  text: { am: "በአንዳንድ ሞተር ሳይክሎች የኋላ ፍሬን ሲያዝ የፊቱም አብሮ የሚይዘው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ሁለቱ ፍሬኖች አብረው እንዲይዙ ተደርገው ስለተሰሩ" }, correct: true }
+    - { text: { am: "የፍሬኑ ዘይት ስላለቀና ሸራው ስለተበላ" } }
+    - { text: { am: "አሽከርካሪው በግራ እጁ ፍሪሲዮኑን ጨምቆ ስለያዘ" } }
+    - { text: { am: "ማርሹ ዜሮ ላይ ሳይሆን የመጀመሪያው ላይ ስለሆነ" } }
+  explanation: { am: "በአንዳንድ ሞተር ሳይክሎች ሁለቱ ፍሬኖች በአንድ ላይ እንዲይዙ ተደርገው ስለሚሰሩ የኋላው ሲያዝ የፊቱም አብሮ ይይዛል። (📖 9.2.3)" }
+
+- code: q-9.2.3-018
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F16"
+  text: { am: "አንዳንድ ሞተር ሳይክሎች ሁለቱ ፍሬኖች አብረው እንዲይዙ ተደርገው ስለሚሰሩ ሞተረኛው አስቀድሞ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የሞተር ሳይክሉን ማንዋል በደንብ ማንበብ" }, correct: true }
+    - { text: { am: "የፊት ፍሬኑን ከኋላው ፍሬን ለይቶ ማላቀቅ" } }
+    - { text: { am: "የፊቱን ትቶ የኋላ ፍሬኑን ብቻ መጠቀም" } }
+    - { text: { am: "ፍሬኖቹን በየሳምንቱ ጋራዥ ወስዶ ማስቀየር" } }
+  explanation: { am: "ሞተር ሳይክሎች በአሰራር ስለሚለያዩ አሽከርካሪዎች ስለ መቆጣጠሪያ ክፍሎቹ አስቀድመው የሞተር ሳይክሉን መመሪያ መጽሐፍ (ማንዋል) በደንብ ማንበብ አለባቸው። (📖 9.2.3)" }
+
+- code: q-9.2.3-019
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.3-F16"
+  text: { am: "ሞተረኛ ስለ ሞተር ሳይክሉ መቆጣጠሪያ ክፍሎች አስቀድሞ የሞተር ሳይክሉን መመሪያ መጽሐፍ (ማንዋል) ማንበብ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ለምሳሌ በአንዳንድ ሞተር ሳይክሎች ሁለቱ ፍሬኖች አብረው እንዲይዙ ተደርገው ይሰራሉ፤ ይህን ለማወቅ ማንዋሉን ማንበብ ያስፈልጋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-020
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F17"
+  text: { am: "በከፍተኛ ማርሽ እየሄደ ፍጥነቱን መቀነስ የፈለገ ሞተረኛ ማርሹን እንዴት ማውረድ አለበት?" }
+  options:
+    - { text: { am: "ቅደም ተከተሉን ጠብቆ ደረጃ በደረጃ" }, correct: true }
+    - { text: { am: "ሳይቆም በአንዴ ወደ መጀመሪያው ማርሽ" } }
+    - { text: { am: "ፍሪሲዮኑን ይዞ በአንዴ ወደ ዜሮ (ነጻ)" } }
+    - { text: { am: "ማርሹን ሳይቀይር ሞተሩን ድንገት በማጥፋት" } }
+  explanation: { am: "ከከፍተኛ ማርሽ በአንዴ ወደ ዝቅተኛ ማርሽ መውረድ አይገባም፤ ቅደም ተከተሉን ጠብቆ ማውረድ ያስፈልጋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-021
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F17"
+  text: { am: "ፍጥነት ለመቀነስ ማርሽ ሲወርድ ማርሹ መድረስ ያለበት ደረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "የሞተር ዙርና የጎማ ፍጥነት የሚመጣጠኑበት ማርሽ" }, correct: true }
+    - { text: { am: "የታኮ ሜትሩ መርፌ ቀዩ መስመር ላይ የሚደርስበት ማርሽ" } }
+    - { text: { am: "ሁልጊዜ ዝቅተኛው (የመጀመሪያው) ማርሽ" } }
+    - { text: { am: "የማርሽ ሁኔታ አመልካቹ አረንጓዴ የሚያበራበት ዜሮ (ነጻ)" } }
+  explanation: { am: "ማርሽ ደረጃ በደረጃ የሚወርደው የሞተር ዙርና የጎማ ፍጥነት ወደሚመጣጠኑበት ማርሽ ነው። (📖 9.2.3)" }
+
+- code: q-9.2.3-022
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.3-F17"
+  text: { am: "ፍጥነትን ለመቀነስ ሲፈለግ ከከፍተኛ ማርሽ በአንዴ ወደ ዝቅተኛ ማርሽ መውረድ ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ማርሽ በአንዴ ሳይሆን ቅደም ተከተሉን ጠብቆ የሞተር ዙርና የጎማ ፍጥነት ወደሚመጣጠኑበት ማርሽ መውረድ አለበት። (📖 9.2.3)" }
+
+- code: q-9.2.3-023
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F18"
+  text: { am: "ማርሽ ከዝቅተኛ ወደ ከፍተኛ የሚጨመረው መቼ ነው?" }
+  options:
+    - { text: { am: "የሞተር ዙር ከፍ ሲል" }, correct: true }
+    - { text: { am: "የሞተር ዙር ሲቀንስ" } }
+    - { text: { am: "ሞተር ሳይክሉ መታጠፊያ ውስጥ ሲሆን" } }
+    - { text: { am: "ሞተር ሳይክሉ ሊቆም ሲል" } }
+  explanation: { am: "ማርሽ ከዝቅተኛ ወደ ከፍተኛ የሚጨመረው የሞተር ዙር ከፍ ሲል ነው። (📖 9.2.3)" }
+
+- code: q-9.2.3-024
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F19"
+  text: { am: "ማርሽ ከከፍተኛ ወደ ዝቅተኛ የሚቀየረው መቼና ለምንድን ነው?" }
+  options:
+    - { text: { am: "የሞተር ዙር ሲቀንስ፣ የጎማውንና የሞተሩን ፍጥነት ለማመጣጠን" }, correct: true }
+    - { text: { am: "የሞተር ዙር ሲጨምር፣ ፍጥነትን የበለጠ ለመጨመር" } }
+    - { text: { am: "የሞተር ዙር ሲጨምር፣ ነዳጅ ለመቆጠብና ሞተሩን ለማቀዝቀዝ" } }
+    - { text: { am: "ሞተሩ ሲነሳ፣ ከፍ ያለውን ሚኒሞ ቶሎ ለማስተካከል" } }
+  explanation: { am: "ከከፍተኛ ወደ ዝቅተኛ ማርሽ የሚቀየረው የሞተር ዙር ሲቀንስ የጎማውንና የሞተሩን ፍጥነት ለማመጣጠን ነው። (📖 9.2.3)" }
+
+- code: q-9.2.3-025
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F20"
+  text: { am: "በከፍተኛ ፍጥነት የሚሄድ ሞተረኛ ፍጥነቱን መቀነስ ያለበት መቼ ነው?" }
+  options:
+    - { text: { am: "መታጠፊያው ቦታ ከመድረሱ በፊት" }, correct: true }
+    - { text: { am: "በመታጠፊያው መሃል ዘንበል እያለ" } }
+    - { text: { am: "ከመታጠፊያው ሙሉ በሙሉ ከወጣ በኋላ" } }
+    - { text: { am: "መታጠፊያው ውስጥ እንደገባ ወዲያውኑ" } }
+  explanation: { am: "በከፍተኛ ፍጥነት ያለን ሞተር ሳይክል ፍጥነት መቀነስ የሚገባው መታጠፊያው ቦታ ከመድረሱ በፊት ነው። (📖 9.2.3)" }
+
+- code: q-9.2.3-026
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F21"
+  text: { am: "በመታጠፍ ላይ እያለ ፍጥነት ለመጨመር ማርሽ መቀየርን በተመለከተ ትክክል የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "አይመከርም፤ የግድ ከሆነ በከፍተኛ ጥንቃቄ መሆን አለበት" }, correct: true }
+    - { text: { am: "ሁልጊዜ ይመከራል፤ ፍጥነት መጨመር ሚዛን ይጠብቃል" } }
+    - { text: { am: "ይመከራል፤ ግን ፍሪሲዮን ሳይያዝ መሆን አለበት" } }
+    - { text: { am: "ይመከራል፤ ማርሽ መቀየር ያለበት በመታጠፊያ ላይ ብቻ ነው" } }
+  explanation: { am: "በመታጠፍ ላይ እያሉ ፍጥነት ለመጨመር ማርሽ መቀየር አይመከርም፤ የግድ አስፈላጊ ከሆነ ግን በከፍተኛ ጥንቃቄ መሆን አለበት። (📖 9.2.3)" }
+
+- code: q-9.2.3-027
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F22"
+  text: { am: "ድንገተኛ የማርሽ ለውጥ በኋላ ጎማ ላይ ምን ሊያስከትል ይችላል?" }
+  options:
+    - { text: { am: "ጎማው እንዲቆለፍ ወይም እንዲንሸራተት" }, correct: true }
+    - { text: { am: "ጎማው ቀስ በቀስ አየር እያጣ እንዲተነፍስ" } }
+    - { text: { am: "የፊት ፍሬኑ በራሱ እንዲይዝ" } }
+    - { text: { am: "ታኮ ሜትሩና ስፒዶ ሜትሩ መስራት እንዲያቆሙ" } }
+  explanation: { am: "ድንገተኛ የማርሽ ለውጥ በኋላ ጎማ ላይ ድንገተኛ የኃይል ልዩነት ይፈጥራል፤ ይህም ጎማው እንዲቆለፍ ወይም መሬት መያዝ አቅቶት እንዲንሸራተት ያደርጋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-028
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F22 fact:9.2.3-F23"
+  text: { am: "ሞተረኛ በመታጠፊያ መሃል ድንገት ማርሽ ቀየረ፤ የኋላ ጎማው ተንሸራተተ። መጽሐፉ እንደሚለው ዋናው ምክንያት ምንድን ነው?" }
+  options:
+    - { text: { am: "ድንገተኛው የማርሽ ለውጥ በኋላ ጎማ ላይ የኃይል ልዩነት ስለፈጠረ" }, correct: true }
+    - { text: { am: "በሚታጠፍበት ጊዜ ጉልበቶቹ ከነዳጅ ታንከሩ ጎን ተጠግተው ስለነበረ" } }
+    - { text: { am: "ከታጠፈ በኋላም የፍሬቻ አመልካቹ ሳይጠፋ በርቶ ስለነበረ" } }
+    - { text: { am: "ጉዞ ሲጀምር ሞተሩ ሲነሳ ሚኒሞው ከፍ ብሎ ስለነበረ" } }
+  explanation: { am: "ድንገተኛ የማርሽ ለውጥ በኋላ ጎማ ላይ ድንገተኛ የኃይል ልዩነት ፈጥሮ ጎማው እንዲንሸራተት ያደርጋል። ስለዚህ ማርሽ መቀየር ወደ መታጠፊያ ከመግባት በፊት ቢሆን ይመረጣል። (📖 9.2.3)" }
+
+- code: q-9.2.3-029
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F17 fact:9.2.3-F20 fact:9.2.3-F23"
+  text: { am: "ሞተረኛ ቀጥ ባለ መንገድ ላይ በከፍተኛ ፍጥነት እየሄደ ከፊቱ ሹል መታጠፊያ አየ። በመጽሐፉ መሰረት ትክክለኛው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ከመታጠፊያው በፊት ፍጥነቱን ቀንሶ ማርሹን ደረጃ በደረጃ ማውረድ" }, correct: true }
+    - { text: { am: "ወደ መታጠፊያው ገብቶ ዘንበል እያለ ማርሹን ማውረድ" } }
+    - { text: { am: "ፍጥነቱን ሳይቀንስ ወደ መታጠፊያው ገብቶ በመሃሉ ማርሽ መቀየር" } }
+    - { text: { am: "ከመታጠፊያው በፊት ከከፍተኛ ማርሽ በአንዴ ወደ መጀመሪያው መውረድ" } }
+  explanation: { am: "ፍጥነት መቀነስ ያለበት መታጠፊያው ከመድረሱ በፊት ነው፤ ማርሽም በአንዴ ሳይሆን ደረጃ በደረጃ ይወርዳል፤ ማርሽ መቀየርም ወደ መታጠፊያ ከመግባት በፊት ቢሆን ይመረጣል። (📖 9.2.3)" }
+
+- code: q-9.2.3-030
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F23"
+  text: { am: "ማርሽን ወደ ላይም ሆነ ወደ ታች መቀየር የሚመረጠው መቼ ነው?" }
+  options:
+    - { text: { am: "ወደ መታጠፊያ ከመግባት በፊት" }, correct: true }
+    - { text: { am: "በመታጠፊያው መሃል" } }
+    - { text: { am: "ሞተር ሳይክሉ በመታጠፊያው ላይ ዘንበል እንዳለ" } }
+    - { text: { am: "በመታጠፊያው ውስጥ ፍሬን እየያዙ" } }
+  explanation: { am: "ድንገተኛ የማርሽ ለውጥ ጎማ ሊያንሸራትት ስለሚችል ማርሽን መቀየር ወደ መታጠፊያ ከመግባት በፊት ቢሆን ይመረጣል። (📖 9.2.3)" }
+
+- code: q-9.2.3-031
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.3-F23"
+  text: { am: "ማርሽ መቀየር የሚመረጠው ሞተር ሳይክሉ መታጠፊያ ውስጥ ገብቶ ዘንበል ባለበት ጊዜ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ማርሽን ወደ ላይም ሆነ ወደ ታች መቀየር ወደ መታጠፊያ ከመግባት በፊት ቢሆን ይመረጣል። (📖 9.2.3)" }
+
+- code: q-9.2.3-032
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.3-F30"
+  text: { am: "ሁሉም ሞተር ሳይክሎች በአንድ ዓይነት መንገድ ይነሳሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሁሉም ሞተር ሳይክሎች በአንድ ዓይነት መንገድ አይነሱም፤ አብዛኞቹ ግን ተመሳሳይ ቅደም ተከተል ይከተላሉ። (📖 9.2.3)" }
+
+- code: q-9.2.3-033
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F31 fact:9.2.3-F32"
+  text: { am: "አብዛኞቹን ሞተር ሳይክሎች ለማስነሳት ከሚከተሉት ደረጃዎች መካከል የመጀመሪያው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሞተር ሳይክሉ ላይ መቀመጥ" }, correct: true }
+    - { text: { am: "ቁልፉን 'On' ምልክት ላይ ማድረግ" } }
+    - { text: { am: "የፍሪሲዮን እጀታውን መጨመቅ" } }
+    - { text: { am: "የማስነሻውን ቁልፍ መጫን" } }
+  explanation: { am: "የሞተር አነሳሱ የሚጀምረው አሽከርካሪው ሞተር ሳይክሉ ላይ በመቀመጥ ነው፤ ከዚያ ቁልፉን አስገብቶ 'On' ላይ ያደርጋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-034
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F33"
+  text: { am: "ሞተሩን ከማስነሳቱ በፊት ማርሹ የት ላይ መሆኑን ማረጋገጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ዜሮ (ነጻ) ላይ" }, correct: true }
+    - { text: { am: "የመጀመሪያው ማርሽ ላይ" } }
+    - { text: { am: "ሁለተኛው ማርሽ ላይ" } }
+    - { text: { am: "ከፍተኛው ማርሽ ላይ" } }
+  explanation: { am: "ቁልፉን 'On' ካደረገ በኋላ ሞተሩን ከማስነሳቱ በፊት ማርሹ ዜሮ ላይ መሆኑን ማረጋገጥ ያስፈልጋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-035
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F32 fact:9.2.3-F33 fact:9.2.3-F34 fact:9.2.3-F35"
+  text: { am: "አብዛኞቹን ሞተር ሳይክሎች ለማስነሳት ትክክለኛው ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "ቁልፉን 'On' ማድረግ፤ ማርሹ ዜሮ መሆኑን ማረጋገጥ፤ ፍሪሲዮኑን መጨመቅ፤ ማስነሻውን መጫን" }, correct: true }
+    - { text: { am: "ማስነሻውን መጫን፤ ቁልፉን 'On' ማድረግ፤ ማርሹ ዜሮ መሆኑን ማረጋገጥ፤ ፍሪሲዮኑን መጨመቅ" } }
+    - { text: { am: "ፍሪሲዮኑን መጨመቅ፤ ማስነሻውን መጫን፤ ቁልፉን 'On' ማድረግ፤ ማርሹ ዜሮ መሆኑን ማረጋገጥ" } }
+    - { text: { am: "ማርሹ ዜሮ መሆኑን ማረጋገጥ፤ ማስነሻውን መጫን፤ ፍሪሲዮኑን መጨመቅ፤ ቁልፉን 'On' ማድረግ" } }
+  explanation: { am: "ሞተር ሳይክሉ ላይ ከተቀመጡና ቁልፉን ካስገቡ በኋላ ቁልፉን 'On' ማድረግ፣ ማርሹ ዜሮ መሆኑን ማረጋገጥ፣ ፍሪሲዮኑን በግራ እጅ መጨመቅና ማስነሻውን መጫን ነው ቅደም ተከተሉ። (📖 9.2.3)" }
+
+- code: q-9.2.3-036
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F33 fact:9.2.3-F34"
+  text: { am: "አንድ ሞተረኛ ሞተር ሳይክሉ ላይ ተቀምጦ ቁልፉን 'On' አደረገ። የማስነሻውን ቁልፍ ከመጫኑ በፊት ቀጥሎ ማድረግ ያለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "ማርሹ ዜሮ መሆኑን አረጋግጦ የፍሪሲዮን እጀታውን በግራ እጅ መጨመቅ" }, correct: true }
+    - { text: { am: "የመጀመሪያውን ማርሽ አስገብቶ የፍሪሲዮን እጀታውን መልቀቅ" } }
+    - { text: { am: "ነዳጅ መስጫውን ሙሉ በሙሉ ወደ ኋላ አዙሮ መያዝ" } }
+    - { text: { am: "ማርሹ ዜሮ መሆኑን አረጋግጦ የፍሪሲዮን እጀታውን በቀኝ እጅ መጨመቅ" } }
+  explanation: { am: "ቁልፉ 'On' ከሆነ በኋላ ማርሹ ዜሮ መሆኑን ማረጋገጥና የፍሪሲዮን እጀታውን በግራ እጅ ጨምቆ መያዝ ይከተላል፤ ከዚያ ማስነሻው በቀኝ እጅ ጣት ይጫናል። (📖 9.2.3)" }
+
+- code: q-9.2.3-037
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F34"
+  text: { am: "ሞተሩን ሲያስነሳ ሞተረኛው የፍሪሲዮን እጀታውን በየትኛው እጅ ጨምቆ ይይዛል?" }
+  options:
+    - { text: { am: "በግራ እጅ" }, correct: true }
+    - { text: { am: "በቀኝ እጅ" } }
+    - { text: { am: "በሁለቱም እጆች" } }
+    - { text: { am: "በእጅ ሳይሆን በእግር" } }
+  explanation: { am: "ሞተሩን ከማስነሳቱ በፊት የፍሪሲዮን እጀታውን በግራ እጅ ጨምቆ ይይዛል። (📖 9.2.3)" }
+
+- code: q-9.2.3-038
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F35"
+  text: { am: "ሞተረኛ የሞተር ሳይክሉን የማስነሻ ቁልፍ የሚጫነው በየትኛው እጅ ጣት ነው?" }
+  options:
+    - { text: { am: "በቀኝ እጅ ጣት" }, correct: true }
+    - { text: { am: "በግራ እጅ ጣት" } }
+    - { text: { am: "በሁለቱም እጆች ጣቶች" } }
+    - { text: { am: "በግራ እጅ መዳፍ" } }
+  explanation: { am: "የፍሪሲዮን እጀታው በግራ እጅ ተጨምቆ እያለ የማስነሻውን ቁልፍ በቀኝ እጅ ጣት ይጫናል። (📖 9.2.3)" }
+
+- code: q-9.2.3-039
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F35"
+  text: { am: "በእግር የሚነሳ ሞተር ሳይክልን ለማስነሳት ሞተረኛው ምን ያደርጋል?" }
+  options:
+    - { text: { am: "የማስነሻውን ሊቨር ደጋግሞ ይረግጣል" }, correct: true }
+    - { text: { am: "የማስነሻውን ቁልፍ በግራ እጅ ጣት ደጋግሞ ይጫናል" } }
+    - { text: { am: "ሞተሩ እስኪነሳ ነዳጅ መስጫውን ወደፊት ደጋግሞ ያዞራል" } }
+    - { text: { am: "የፍሪሲዮን እጀታውን በግራ እጅ ደጋግሞ ጨምቆ ይለቃል" } }
+  explanation: { am: "በእግር የሚነሳ ሞተር ከሆነ ሞተሩ እስኪነሳ ድረስ የማስነሻውን ሊቨር ደጋግሞ መርገጥ ያስፈልጋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-040
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F36"
+  text: { am: "ሞተሩ እንደተነሳ ሞተረኛው ወዲያውኑ ጉዞ የማይጀምረው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ሚኒሞው ከፍ ያለ ስለሆነ እስኪስተካከል መጠበቅ ስላለበት" }, correct: true }
+    - { text: { am: "የትሪፕ ኦዶ ሜትሩ ቆጣሪ በራሱ ዜሮ እስኪሆን መጠበቅ ስላለበት" } }
+    - { text: { am: "የግንባር መብራቱ በራሱ እስኪበራና እስኪረጋጋ መጠበቅ ስላለበት" } }
+    - { text: { am: "የፍሬቻ አመልካቹ ብልጭ ብሎ አረንጓዴ እስኪሆን መጠበቅ ስላለበት" } }
+  explanation: { am: "ሞተሩ ሲነሳ የስራ ፈት ዙሩ (ሚኒሞ) ከፍ ያለ ስለሆነ እስኪስተካከል መጠበቅ ያስፈልጋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-041
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F37"
+  text: { am: "ሞተሩ ከተነሳ በኋላ ሞተር ሳይክሉ ለጉዞ ዝግጁ የሚሆነው መቼ ነው?" }
+  options:
+    - { text: { am: "ሚኒሞው ወደ ትክክለኛው ደረጃ ሲመለስ" }, correct: true }
+    - { text: { am: "ሞተሩ እንደተነሳ ሚኒሞው ከፍ ብሎ እያለ" } }
+    - { text: { am: "የታኮ ሜትሩ መርፌ ቀዩ መስመር ላይ ሲደርስ" } }
+    - { text: { am: "ሞተሩ እንደተነሳ ፍሪሲዮኑ በአንዴ ሲለቀቅ" } }
+  explanation: { am: "ሚኒሞው ወደ ትክክለኛው ደረጃ ሲመለስ ሞተር ሳይክሉ ለጉዞ ዝግጁ ይሆናል፤ ጉዞውም ይጀመራል። (📖 9.2.3)" }
+
+- code: q-9.2.3-042
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F38"
+  text: { am: "የሞተር ሳይክል ፍሪሲዮን 'እርጥብ' የሚባለው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ከካምቢዮ ዘይት ጋር ስለሚገናኝ" }, correct: true }
+    - { text: { am: "በሞተሩ ውስጥ በውሃ ስለሚቀዘቅዝ" } }
+    - { text: { am: "ከነዳጅ ታንከሩ ጋር ስለሚገናኝ" } }
+    - { text: { am: "በዝናብ ጊዜ ብቻ ስለሚሰራ" } }
+  explanation: { am: "የሞተር ሳይክል ፍሪሲዮን ከካምቢዮ ዘይት ጋር የሚገናኝ 'እርጥብ' የሚባል የፍሪሲዮን ዓይነት ነው። (📖 9.2.3)" }
+
+- code: q-9.2.3-043
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F39"
+  text: { am: "አብዛኛው የሞተር ሳይክል ፍሪሲዮን ክፍል ከምን የተሰራ ነው?" }
+  options:
+    - { text: { am: "ከተደራረቡ ጠፍጣፋ ብረቶችና የሸራ ባህሪ ካላቸው ቁሶች" }, correct: true }
+    - { text: { am: "ከአንድ ወፍራምና ጠንካራ የጎማ ቀለበትና ከበርካታ የብረት ምንጮች" } }
+    - { text: { am: "ከተደራረቡ የፕላስቲክ ማርሾችና ከትናንሽ የብረት ምንጮች" } }
+    - { text: { am: "ከቆዳና ከሰው ሰራሽ ጨርቅ የተሰፉ ቀለበቶች" } }
+  explanation: { am: "አብዛኛው የፍሪሲዮን ክፍል አንድ ላይ ከተደራረቡ ጠፍጣፋ ብረቶችና የሸራ ባህሪ ካላቸው ቁሶች የተሰራ ነው። (📖 9.2.3)" }
+
+- code: q-9.2.3-044
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F40"
+  text: { am: "የፍሪሲዮን ጠፍጣፋ ብረቶች ወጣ ያሉ ጫፎች በአንድ በኩልና በሌላው በኩል ከምን ጋር ይገናኛሉ?" }
+  options:
+    - { text: { am: "ከክራንክ ሻፍትና ከካምቢዮ ሻፍት" }, correct: true }
+    - { text: { am: "ከፊት ጎማ ዘንግና ከኋላ ጎማ ዘንግ" } }
+    - { text: { am: "ከነዳጅ መስጫው ሽቦና ከፍሬኑ ማንሻ" } }
+    - { text: { am: "ከታኮ ሜትሩና ከስፒዶ ሜትሩ" } }
+  explanation: { am: "ጠፍጣፋ ብረቶቹ በአንድ በኩል ከሞተሩ ክራንክ ሻፍት፣ በሌላው በኩል ከካምቢዮ ሻፍት ጋር የሚገናኙባቸው ወጣ ያሉ ጫፎች አሏቸው። (📖 9.2.3)" }
+
+- code: q-9.2.3-045
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F41"
+  text: { am: "በአብዛኞቹ ሞተር ሳይክሎች ማርሽ ለማስገባት ወይም ዜሮ ለማድረግ የሚጠቀሙበት የፍሪሲዮን እጀታ የት ይገኛል?" }
+  options:
+    - { text: { am: "በግራ የመሪ እጀታ ላይ" }, correct: true }
+    - { text: { am: "በቀኝ የመሪ እጀታ ላይ" } }
+    - { text: { am: "በቀኝ እግር ማስቀመጫ አጠገብ" } }
+    - { text: { am: "በዳሽ ቦርዱ ላይ" } }
+  explanation: { am: "በአብዛኞቹ ሞተር ሳይክሎች ማርሽ ለማስገባት ወይም ዜሮ ለማድረግ በግራ የመሪ እጀታ ላይ ያለውን የፍሪሲዮን እጀታ ይጠቀማሉ። (📖 9.2.3)" }
+
+- code: q-9.2.3-046
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F42"
+  text: { am: "ሞተረኛ የፍሪሲዮን እጀታውን ወደ ኋላ ሲስበው ምን ይሆናል?" }
+  options:
+    - { text: { am: "ከሞተሩ ወደ ካምቢዮ የሚተላለፈው ዙር ይቋረጣል" }, correct: true }
+    - { text: { am: "ከሞተሩ ወደ ካምቢዮ ሙሉ ኃይል ያለማቋረጥ ይተላለፋል" } }
+    - { text: { am: "የፊትና የኋላ ፍሬኖቹ አብረው ይይዛሉ" } }
+    - { text: { am: "ወደ ሞተሩ የሚሄደው ነዳጅ በራሱ ቀስ በቀስ ይጨምራል" } }
+  explanation: { am: "የፍሪሲዮን እጀታው ወደ ኋላ ሲሳብ ከሞተሩ ወደ ካምቢዮ የሚተላለፈው ዙር ይቋረጣል። (📖 9.2.3)" }
+
+- code: q-9.2.3-047
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F43"
+  text: { am: "የፍሪሲዮን እጀታው ሲለቀቅ ምን ይሆናል?" }
+  options:
+    - { text: { am: "ከሞተሩ ወደ ካምቢዮ ኃይል ይተላለፋል" }, correct: true }
+    - { text: { am: "ከሞተሩ ወደ ካምቢዮ የሚተላለፈው ዙር ይቋረጣል" } }
+    - { text: { am: "ማርሹ በራሱ ወደ ዜሮ ይመለሳል" } }
+    - { text: { am: "የኋላ ፍሬኑ ይይዛል" } }
+  explanation: { am: "የፍሪሲዮን እጀታው ሲለቀቅ ከሞተሩ ወደ ካምቢዮ ኃይል ይተላለፋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-048
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F41 fact:9.2.3-F42"
+  text: { am: "ሞተሩ እየሰራ እያለ ሞተረኛው ከሞተሩ ወደ ካምቢዮ የሚተላለፈውን ዙር ማቋረጥ ፈለገ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በግራ የመሪ እጀታ ላይ ያለውን የፍሪሲዮን እጀታ ወደ ኋላ መሳብ" }, correct: true }
+    - { text: { am: "በቀኝ የመሪ እጀታ ላይ ያለውን ነዳጅ መስጫ ወደ ኋላ ማዞር" } }
+    - { text: { am: "በግራ የመሪ እጀታ ላይ ያለውን የፍሪሲዮን እጀታ መልቀቅ" } }
+    - { text: { am: "በቀኝ የመሪ እጀታ ላይ ያለውን የፍሪሲዮን እጀታ ወደፊት መግፋት" } }
+  explanation: { am: "የፍሪሲዮን እጀታው በግራ የመሪ እጀታ ላይ ነው፤ ወደ ኋላ ሲሳብ ከሞተሩ ወደ ካምቢዮ የሚተላለፈው ዙር ይቋረጣል፤ ሲለቀቅ ደግሞ ኃይል ይተላለፋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-049
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.3-F42"
+  text: { am: "የፍሪሲዮን እጀታውን ወደ ኋላ መሳብ ከሞተሩ ወደ ካምቢዮ የሚተላለፈውን ኃይል ይጨምራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እጀታውን ወደ ኋላ መሳብ ከሞተሩ ወደ ካምቢዮ የሚተላለፈውን ዙር ያቋርጣል፤ ኃይል የሚተላለፈው እጀታው ሲለቀቅ ነው። (📖 9.2.3)" }
+
+- code: q-9.2.3-050
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.3-F44"
+  text: { am: "የነዳጅ አሰጣጥ የሞተር ሳይክሉን እንቅስቃሴ በመቆጣጠር ረገድ ትልቅ ድርሻ አለው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የሞተር ሳይክሉን እንቅስቃሴ ለመቆጣጠር የነዳጅ አሰጣጥ ትልቅ ድርሻ አለው። (📖 9.2.3)" }
+
+- code: q-9.2.3-051
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F45"
+  text: { am: "ሞተረኛ ነዳጅ ሲጨምርም ሆነ ሲቀንስ ምን ማገናዘብ አለበት?" }
+  options:
+    - { text: { am: "የመንገዱን፣ የትራፊኩን፣ የሞተሩን ጉልበትና የአየር ሁኔታውን" }, correct: true }
+    - { text: { am: "የተጓዘውን ጠቅላላ ርቀት፣ የሰርቪስ ጊዜውንና የነዳጅ ዋጋውን" } }
+    - { text: { am: "የሞተሩን ቀለም፣ የሞተሩን ዕድሜና የጎማውን ብራንድ" } }
+    - { text: { am: "የሌሎች ሞተረኞችን ፍጥነት፣ የቀጠሮውን ሰዓትና የቀኑን ሙቀት" } }
+  explanation: { am: "ነዳጅ መጨመርም ሆነ መቀነስ የመንገዱን፣ የትራፊኩን፣ የሞተሩን ጉልበትና የአየር ሁኔታውን ያገናዘበ መሆን አለበት። (📖 9.2.3)" }
+
+- code: q-9.2.3-052
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F46"
+  text: { am: "በሚያንሸራትት መንገድ ላይ አቅጣጫ እየቀየረ ያለ ሞተረኛ ሁኔታውን ሳያገናዝብ ነዳጅ ቢሰጥ መጽሐፉ እንደሚለው ምን ይሆናል?" }
+  options:
+    - { text: { am: "ሞተር ሳይክሉን የመቆጣጠር አቅሙ ይቀንሳል" }, correct: true }
+    - { text: { am: "ሞተር ሳይክሉ ይበልጥ ይረጋጋል" } }
+    - { text: { am: "ጎማዎቹ መሬቱን ይበልጥ አጥብቀው ይይዛሉ" } }
+    - { text: { am: "ምንም ዓይነት ለውጥ አይፈጠርም" } }
+  explanation: { am: "በወጣ ገባና በሚያንሸራትት መንገድ ላይ ወይም አቅጣጫ ሲቀየር ነዳጅ አሰጣጡ ሁኔታዎቹን ካላገናዘበ ሞተር ሳይክሉን የመቆጣጠር አቅምን ይቀንሳል፤ ስለዚህ ከፍተኛ ጥንቃቄ ያስፈልጋል። (📖 9.2.3)" }
+
+- code: q-9.2.3-053
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F47"
+  text: { am: "የሞተር ሳይክል ነዳጅ መስጫ የሚገኘው የት ነው?" }
+  options:
+    - { text: { am: "በቀኝ የመሪ እጀታ ላይ" }, correct: true }
+    - { text: { am: "በግራ የመሪ እጀታ ላይ" } }
+    - { text: { am: "በቀኝ እግር ማስቀመጫ አጠገብ" } }
+    - { text: { am: "በዳሽ ቦርዱ ላይ" } }
+  explanation: { am: "ነዳጅ የሚሰጠው በቀኝ በኩል ያለውን የእጀታ ነዳጅ መስጫ በማዞር ነው። (📖 9.2.3)" }
+
+- code: q-9.2.3-054
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F48"
+  text: { am: "ነዳጅ ለመጨመር የነዳጅ መስጫውን በቀኝ እጅ ወደ የትኛው አቅጣጫ ማዞር ያስፈልጋል?" }
+  options:
+    - { text: { am: "ወደ ኋላ" }, correct: true }
+    - { text: { am: "ወደፊት" } }
+    - { text: { am: "ወደ ላይ" } }
+    - { text: { am: "ወደ ታች" } }
+  explanation: { am: "ነዳጅ ለመጨመር መስጫውን በቀኝ እጅ ወደ ኋላ ማዞር ያስፈልጋል፤ ለመቀነስ ደግሞ ወደፊት። (📖 9.2.3)" }
+
+- code: q-9.2.3-055
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F49"
+  text: { am: "ሞተረኛ ፍጥነቱን ለመቀነስ ነዳጅ መቀነስ ፈለገ። ነዳጅ መስጫውን ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ወደፊት ማዞር" }, correct: true }
+    - { text: { am: "ወደ ኋላ ማዞር" } }
+    - { text: { am: "በግራ እጅ ወደ ኋላ ማዞር" } }
+    - { text: { am: "ወደ ውስጥ መጫን" } }
+  explanation: { am: "ነዳጅ ለመቀነስ የቀኙን የእጀታ ነዳጅ መስጫ ወደፊት ማዞር ነው፤ ወደ ኋላ ማዞር ነዳጅ ይጨምራል። (📖 9.2.3)" }
+
+- code: q-9.2.3-056
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.3-F41 fact:9.2.3-F47"
+  text: { am: "በአብዛኞቹ ሞተር ሳይክሎች በግራና በቀኝ የመሪ እጀታዎች ላይ የሚገኙት መቆጣጠሪያዎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ግራ፦ የፍሪሲዮን እጀታ፤ ቀኝ፦ ነዳጅ መስጫ" }, correct: true }
+    - { text: { am: "ግራ፦ ነዳጅ መስጫ፤ ቀኝ፦ የፍሪሲዮን እጀታ" } }
+    - { text: { am: "ግራ፦ ነዳጅ መስጫ፤ ቀኝ፦ የማስነሻ ቁልፍ" } }
+    - { text: { am: "ግራ፦ የማስነሻ ቁልፍ፤ ቀኝ፦ የፍሪሲዮን እጀታ" } }
+  explanation: { am: "የፍሪሲዮን እጀታው በግራ የመሪ እጀታ ላይ ሲሆን ነዳጅ መስጫው በቀኝ በኩል ነው፤ የማስነሻ ቁልፉም በቀኝ እጅ ጣት ይጫናል። (📖 9.2.3)" }

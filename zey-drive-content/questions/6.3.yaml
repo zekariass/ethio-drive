@@ -1,0 +1,208 @@
+# Questions whose primary book section is 6.3 (loads that need special marks).
+# Written in our own words against facts/6.3.md. Upserted by code.
+
+- code: q-6.3-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F01"
+  text: { am: "የደረቅ ጭነት አሽከርካሪ የሚያጓጉዘው ጭነት ምን ዓይነት እንደሆነ ለማወቅ የሚረዳው ምንድን ነው?" }
+  options:
+    - { text: { am: "በእሽጉ ላይ የሚለጠፉ ልዩ ምልክቶች" }, correct: true }
+    - { text: { am: "የተሽከርካሪው የመመዝገቢያ ሰሌዳና ቁጥር" } }
+    - { text: { am: "የአሽከርካሪው መንጃ ፈቃድ" } }
+    - { text: { am: "በመንገድ ዳር የሚተከሉ የትራፊክ ምልክቶች" } }
+  explanation: { am: "አሽከርካሪው የሚያጓጉዘውን ጭነት ማወቅ አለበት፤ ለዚህም በእሽጉ ላይ የሚለጠፉ ልዩ ምልክቶች ይረዳሉ። (📖 6.3)" }
+
+- code: q-6.3-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F02"
+  text: { am: "አንዳንድ ጭነቶች በካርቶን ወይም በኮንቴነር የሚታሸጉት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ራሳቸው እንዳይጎዱና ሌላ ጉዳት እንዳያደርሱ" }, correct: true }
+    - { text: { am: "ክብደታቸው ከተፈቀደው በላይ እንዲሆን" } }
+    - { text: { am: "በሚዛን ጣቢያ ክብደታቸው እንዳይለካና እንዳይታይ" } }
+    - { text: { am: "ቀረጥ እንዳይከፈልባቸው" } }
+  explanation: { am: "አንዳንድ ጭነቶች ራሳቸው እንዳይጎዱም ሆነ ሌላ ጉዳት እንዳያደርሱ በካርቶን ወይም በኮንቴነር ይታሸጋሉ። (📖 6.3)" }
+
+- code: q-6.3-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F03"
+  text: { am: "የጭነቱን ምንነት የሚገልጽ ልዩ ምልክት በካርቶኑ ላይ የሚለጠፈው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ጭነቱን በቀላሉ ለይቶ ተገቢውን ጥንቃቄ ለማድረግ" }, correct: true }
+    - { text: { am: "የጭነቱን የገበያ ዋጋ ለገዢዎች ለማሳወቅ" } }
+    - { text: { am: "ካርቶኑን ለማስዋብና ለማሳመር" } }
+    - { text: { am: "የአምራቹን ስምና ማስታወቂያ በመንገድ ላይ ለህዝብ ለማሳየት" } }
+  explanation: { am: "ልዩ ምልክቱ ጭነቱን በቀላሉ ለመለየትና የሚያስፈልገውን ጥንቃቄ ለማድረግ ያስችላል። (📖 6.3)" }
+
+- code: q-6.3-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F04"
+  text: { am: "በጭነት ካርቶን ላይ ያሉ ወደ ላይ የሚያመለክቱ ሁለት ቀስቶች ምን ያመለክታሉ?" }
+  options:
+    - { text: { am: "ጭነቱ ቀስቶቹ ወደሚያመለክቱት አቅጣጫ መቀመጥ አለበት" }, correct: true }
+    - { text: { am: "ጭነቱ በቀላሉ የሚሰበር ነው" } }
+    - { text: { am: "ጭነቱ በዝናብ (በውሃ) ይበላሻል" } }
+    - { text: { am: "በጭነቱ ላይ ምንም ዓይነት ሌላ ከባድ ጭነት መደረብ የለበትም" } }
+  explanation: { am: "ወደ ላይ የሚያመለክቱ ሁለት ቀስቶች ጭነቱ መቀመጥ ያለበት ቀስቶቹ ወደሚያመለክቱት አቅጣጫ መሆኑን ያሳያሉ። (📖 6.3)" }
+
+- code: q-6.3-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F04"
+  text: { am: "ጭነቱ በተወሰነ አቅጣጫ (ወደ ላይ ተደርጎ) መቀመጥ እንዳለበት የሚያሳየው የትኛው የካርቶን ምልክት ነው?" }
+  options:
+    - { text: { am: "ወደ ላይ የሚያመለክቱ ሁለት ቀስቶች" }, correct: true }
+    - { text: { am: "የተሰነጠቀ ብርጭቆ" } }
+    - { text: { am: "ጃንጥላ" } }
+    - { text: { am: "ከእሽጉ በላይ የተደረገ X ምልክት" } }
+  explanation: { am: "ሁለት ወደ ላይ የሚያመለክቱ ቀስቶች ጭነቱ በቀስቶቹ አቅጣጫ መቀመጥ እንዳለበት ያሳያሉ። (📖 6.3)" }
+
+- code: q-6.3-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F05"
+  text: { am: "በጭነት ካርቶን ላይ ያለ የተሰነጠቀ ብርጭቆ ምልክት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ጭነቱ በቀላሉ የሚሰበር ነው" }, correct: true }
+    - { text: { am: "ጭነቱ ቀስቶቹ ወደሚያመለክቱት አቅጣጫ መቀመጥ አለበት" } }
+    - { text: { am: "ጭነቱ በዝናብ (በውሃ) ይበላሻል" } }
+    - { text: { am: "በጭነቱ ላይ ሌላ ጭነት መደረብ የለበትም" } }
+  explanation: { am: "የተሰነጠቀ ብርጭቆ ምልክት ጭነቱ በቀላሉ የሚሰበር መሆኑን ያሳያል። (📖 6.3)" }
+
+- code: q-6.3-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F05"
+  text: { am: "ጭነቱ በቀላሉ የሚሰበር መሆኑን የሚያሳየው የትኛው የካርቶን ምልክት ነው?" }
+  options:
+    - { text: { am: "የተሰነጠቀ ብርጭቆ" }, correct: true }
+    - { text: { am: "ወደ ላይ የሚያመለክቱ ሁለት ቀስቶች" } }
+    - { text: { am: "ጃንጥላ" } }
+    - { text: { am: "ከእሽጉ በላይ የተደረገ X ምልክት" } }
+  explanation: { am: "በቀላሉ የሚሰበር ጭነት በተሰነጠቀ ብርጭቆ ምልክት ይለያል። (📖 6.3)" }
+
+- code: q-6.3-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F06"
+  text: { am: "በጭነት ካርቶን ላይ ያለ የጃንጥላ ምልክት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ጭነቱ በዝናብ (በውሃ) ይበላሻል" }, correct: true }
+    - { text: { am: "ጭነቱ ቀስቶቹ ወደሚያመለክቱት አቅጣጫ መቀመጥ አለበት" } }
+    - { text: { am: "ጭነቱ በቀላሉ የሚሰበር ነው" } }
+    - { text: { am: "በጭነቱ ላይ ሌላ ጭነት መደረብ የለበትም" } }
+  explanation: { am: "የጃንጥላ ምልክት ጭነቱ በዝናብ (በውሃ) እንደሚበላሽ ያሳያል። (📖 6.3)" }
+
+- code: q-6.3-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F06"
+  text: { am: "ጭነቱ በዝናብ (በውሃ) እንደሚበላሽ የሚያሳየው የትኛው የካርቶን ምልክት ነው?" }
+  options:
+    - { text: { am: "ጃንጥላ" }, correct: true }
+    - { text: { am: "ወደ ላይ የሚያመለክቱ ሁለት ቀስቶች" } }
+    - { text: { am: "የተሰነጠቀ ብርጭቆ" } }
+    - { text: { am: "ከእሽጉ በላይ የተደረገ X ምልክት" } }
+  explanation: { am: "ጃንጥላ ጭነቱን ከዝናብና ከውሃ መጠበቅ እንደሚያስፈልግ ያሳያል። (📖 6.3)" }
+
+- code: q-6.3-010
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F07"
+  text: { am: "በጭነት ካርቶን ላይ ከእሽጉ በላይ የተደረገ X ምልክት ምን ማለት ነው?" }
+  options:
+    - { text: { am: "በጭነቱ ላይ ሌላ ጭነት መደረብ የለበትም" }, correct: true }
+    - { text: { am: "ጭነቱ ቀስቶቹ ወደሚያመለክቱት አቅጣጫ መቀመጥ አለበት" } }
+    - { text: { am: "ጭነቱ በቀላሉ የሚሰበር ነው" } }
+    - { text: { am: "ጭነቱ በዝናብ (በውሃ) ይበላሻል" } }
+  explanation: { am: "ከእሽጉ በላይ የተደረገ X ምልክት በዚያ ጭነት ላይ ሌላ ጭነት መደረብ እንደሌለበት ያሳያል። (📖 6.3)" }
+
+- code: q-6.3-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F07"
+  text: { am: "ከእሽጉ በላይ X ምልክት ያለበት ካርቶን ሲጫን የጭነት ቦታው ጠበበ። አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በዚህ ካርቶን ላይ ምንም ጭነት አለመደረብ" }, correct: true }
+    - { text: { am: "በላዩ ላይ ቀላል ካርቶኖችን ብቻ መደርደር" } }
+    - { text: { am: "በላዩ ላይ ከባድ ጭነት አድርጎ ማጠንከር" } }
+    - { text: { am: "ምልክቱን ችላ ብሎ እንደሌላው መደርደር" } }
+  explanation: { am: "የX ምልክቱ በጭነቱ ላይ ሌላ ጭነት መደረብ እንደሌለበት ያሳያል፤ ቦታ ቢጠብም በላዩ ምንም መደረብ የለበትም። (📖 6.3)" }
+
+- code: q-6.3-012
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.3-F06"
+  text: { am: "የጃንጥላ ምልክት ያለበትን ካርቶን በዝናባማ ወቅት የሚያጓጉዝ አሽከርካሪ ምን ጥንቃቄ ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ጭነቱን ውሃ እንዳይነካው መሸፈን" }, correct: true }
+    - { text: { am: "ጭነቱን ያለ ሽፋን ጠርዝ ላይ ማስቀመጥ" } }
+    - { text: { am: "በካርቶኑ ላይ ከባድ ጭነት መደርደር" } }
+    - { text: { am: "ካርቶኑን ከፍቶ ጭነቱን ማናፈስ" } }
+  explanation: { am: "የጃንጥላ ምልክት ጭነቱ በዝናብ እንደሚበላሽ ስለሚያሳይ ውሃ እንዳይነካው መሸፈን ያስፈልጋል። (📖 6.3)" }
+
+- code: q-6.3-013
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.3-F08"
+  text: { am: "አሽከርካሪዎች በታሸገ ጭነት ላይ ያለውን ምልክት ትርጉም የማወቅ ኃላፊነት የለባቸውም፤ ይህ የጫኚዎች ስራ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አሽከርካሪዎች ጭነቱ ምልክት ያለው መሆኑን ማየት፣ የምልክቱን ትርጉም ተረድተው ጭነቱ የሚፈልገውን ጥንቃቄ ማድረግ አለባቸው። (📖 6.3)" }

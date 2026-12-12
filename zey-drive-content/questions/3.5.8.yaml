@@ -1,0 +1,286 @@
+# Questions whose primary book section is 3.5.8 (checking dashboard gauges and indicators).
+# Written in our own words against the checklist facts/3.5.8.md. Upserted by code.
+
+- code: q-3.5.8-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F01"
+  text: { am: "በዳሽ ቦርዱ ላይ ያሉ ጌጆችና ጠቋሚ መብራቶች ምን ያሳያሉ?" }
+  options:
+    - { text: { am: "የሞተሩንና የሌሎች ክፍሎችን ሁኔታ" }, correct: true }
+    - { text: { am: "የመንገዱን ርቀትና የጉዞውን አቅጣጫ ብቻ" } }
+    - { text: { am: "የተሳፋሪዎችን ብዛትና ክብደት" } }
+    - { text: { am: "የመንገድ ዳር የትራፊክ ምልክቶችን ትርጉም" } }
+  explanation: { am: "የዳሽ ቦርድ ጌጆችና ጠቋሚ መብራቶች የሞተሩንና የሌሎች ክፍሎችን ሁኔታ ያሳያሉ። (📖 3.5.8)" }
+
+- code: q-3.5.8-002
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.8-F01"
+  text: { am: "የዳሽ ቦርድ ጌጆችንና ጠቋሚ መብራቶችን መከታተል ብልሽትን አስቀድሞ ለማወቅ ይረዳል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ጌጆቹ የክፍሎችን ሁኔታ ስለሚያሳዩ መከታተላቸው ብልሽትን አስቀድሞ ለማወቅ ይረዳል። (📖 3.5.8)" }
+
+- code: q-3.5.8-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F02"
+  text: { am: "ሞተሩ በሚኒሞ (በዝቅተኛ ዙር) ሲሰራ የሞተር ሙቀት ጠቋሚ ጌጁ ንባብ ከምን ጋር መመሳሰል አለበት?" }
+  options:
+    - { text: { am: "በማንዋሉ ከተቀመጠው ንባብ ጋር" }, correct: true }
+    - { text: { am: "ከነዳጅ መጠን ጠቋሚ ጌጁ ንባብ ጋር" } }
+    - { text: { am: "ከፍጥነት መለኪያው የኪሎ ሜትር ንባብ ጋር" } }
+    - { text: { am: "ከሌላ ተሽከርካሪ ጌጅ ንባብ ጋር" } }
+  explanation: { am: "ሞተሩ በሚኒሞ ሲሰራ የሙቀት ጌጁ ንባብ በማንዋሉ ከተቀመጠው ጋር መመሳሰል አለበት። (📖 3.5.8)" }
+
+- code: q-3.5.8-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F03"
+  text: { am: "ሞተሩ በሚኒሞ ሲሰራ የሙቀት ጠቋሚ ጌጁ በጣም ከፍ ያለ ንባብ ቢያሳይ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "የችግሩን መንስኤ መፈለግ" }, correct: true }
+    - { text: { am: "ሞተሩን በከፍተኛ ዙር ማሰራት" } }
+    - { text: { am: "ጌጁን ችላ ብሎ ጉዞ መቀጠል" } }
+    - { text: { am: "ጌጁን ፈትቶ ማውጣት" } }
+  explanation: { am: "ንባቡ በጣም ዝቅ ወይም ከፍ ካለ የችግሩ መንስኤ መፈለግ አለበት። (📖 3.5.8)" }
+
+- code: q-3.5.8-005
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F02 fact:3.5.8-F03"
+  text: { am: "አንድ አሽከርካሪ ሞተሩን በሚኒሞ ሲያሰራ የሙቀት ጌጁ ከማንዋሉ በጣም ዝቅ ያለ ንባብ አሳየ። ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ንባቡ ከማንዋሉ ስለተለየ የችግሩን መንስኤ መፈለግ" }, correct: true }
+    - { text: { am: "ዝቅተኛ ሙቀት ምንም ችግር ስለሌለው ጉዞውን መቀጠል" } }
+    - { text: { am: "ሞተሩን በከፍተኛ ዙር ለረጅም ጊዜ አሰርቶ ንባቡን ማሳደግ" } }
+    - { text: { am: "የሙቀት ጌጁን ፈትቶ ማውጣት" } }
+  explanation: { am: "ንባቡ ከማንዋሉ በጣም ዝቅ ማለቱም እንደ ከፍ ማለቱ ችግር ነው፤ መንስኤው መፈለግ አለበት። (📖 3.5.8)" }
+
+- code: q-3.5.8-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F04"
+  text: { am: "የዳሽ ቦርድ መቆጣጠሪያና ጠቋሚ መሳሪያዎች ከማንዋሉ የተለየ ነገር ሲያሳዩ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ለሚመለከተው አካል ማሳወቅ" }, correct: true }
+    - { text: { am: "መሳሪያዎቹን ፈትቶ ማስወገድ" } }
+    - { text: { am: "ምንም ሳያደርግ መከታተሉን ብቻ መቀጠል" } }
+    - { text: { am: "ማንዋሉን ትቶ በግምት መስራት" } }
+  explanation: { am: "አሽከርካሪዎች ጌጆቹ በማንዋሉ መሰረት እየሰሩ መሆናቸውን ዘወትር ይከታተላሉ፤ የተለየ ነገር ሲያጋጥም ለሚመለከተው አካል ያሳውቃሉ። (📖 3.5.8)" }
+
+- code: q-3.5.8-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F05"
+  text: { am: "የተሳሳተ መልዕክት የሚያሳይ ጠቋሚ መሳሪያ ወደ መደበኛ (ስታንዳርድ) ንባብ መመለስ ካልተቻለ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ተለይቶ እንዲጠገን ወይም እንዲቀየር ይደረጋል" }, correct: true }
+    - { text: { am: "በተሳሳተ ንባቡ እንዳለ መጠቀሙ ለረጅም ጊዜ ይቀጥላል" } }
+    - { text: { am: "በወረቀት ወይም በፕላስተር ተሸፍኖ እንዳይታይ ይደረጋል" } }
+    - { text: { am: "ሌሎቹ ጌጆችም በሙሉ ተፈትተው ከቦታቸው ይወገዳሉ" } }
+  explanation: { am: "ወደ ስታንዳርድ ንባብ መመለስ ያልቻለ ጠቋሚ መሳሪያ ተለይቶ እንዲጠገን ወይም እንዲቀየር ይደረጋል። (📖 3.5.8)" }
+
+- code: q-3.5.8-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F07"
+  text: { am: "ከተበላሹ ጠቋሚ መሳሪያዎች ማስተካከያ ምሳሌዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የተቃጠለ አምፖል መቀየር" }, correct: true }
+    - { text: { am: "የሞተሩን ሲሊንደር መቀየር" } }
+    - { text: { am: "ጊርቦክሱን ሙሉ በሙሉ ፈትቶ ማደስ" } }
+    - { text: { am: "የጎማውን ጥርስ በቢላ መቁረጥ" } }
+  explanation: { am: "የተቃጠለ ፊውዝ ወይም አምፖል መቀየር፣ የተላቀቀ ገመድ ማገናኘት እና የጎደለ ውሃ ወይም ዘይት መጨመር የማስተካከያ ምሳሌዎች ናቸው። (📖 3.5.8)" }
+
+- code: q-3.5.8-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F06"
+  text: { am: "አንድ ጠቋሚ መሳሪያ የማይሰራው ፊውዙ በመቃጠሉ ምክንያት ከሆነ ማስተካከያው ምንድን ነው?" }
+  options:
+    - { text: { am: "የተቃጠለውን ፊውዝ መቀየር" }, correct: true }
+    - { text: { am: "ባትሪውን በአዲስ ባትሪ መቀየር" } }
+    - { text: { am: "የሞተር ዘይት መጨመር" } }
+    - { text: { am: "የራዲያተር ውሃ እስከ አፉ መጨመር" } }
+  explanation: { am: "ፊውዝ በመቃጠሉ የማይሰራ ጠቋሚ መሳሪያ የተቃጠለውን ፊውዝ በመቀየር ይስተካከላል። (📖 3.5.8)" }
+
+- code: q-3.5.8-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F08"
+  text: { am: "አንድ ጠቋሚ መሳሪያ የማይሰራው ገመዱ በመላቀቁ ከሆነ ተገቢው ማስተካከያ የቱ ነው?" }
+  options:
+    - { text: { am: "የተላቀቀውን ገመድ ማገናኘት" }, correct: true }
+    - { text: { am: "ፊውዝ ቦርዱን በሙሉ በአዲስ መቀየር" } }
+    - { text: { am: "የሞተር ውሃ እስከ አፉ መጨመር" } }
+    - { text: { am: "ጠቋሚ መሳሪያውን ፈትቶ መጣል" } }
+  explanation: { am: "ከማስተካከያ ምሳሌዎች አንዱ የተላቀቀ የኤሌክትሪክ ገመድ ማገናኘት ነው። (📖 3.5.8)" }
+
+- code: q-3.5.8-011
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F09"
+  text: { am: "ጠቋሚ መሳሪያው የሞተር ዘይት ወይም ውሃ መጉደሉን ካሳየ ተገቢው ማስተካከያ የቱ ነው?" }
+  options:
+    - { text: { am: "የጎደለውን ዘይት ወይም ውሃ መጨመር" }, correct: true }
+    - { text: { am: "ጠቋሚ መብራቱን ፈትቶ ከቦታው ማውጣት" } }
+    - { text: { am: "የተቃጠለውን ፊውዝ በአዲስ ፊውዝ መቀየር" } }
+    - { text: { am: "የነዳጅ ጋኑን ሙሉ በሙሉ መሙላት" } }
+  explanation: { am: "የሞተር ዘይት ወይም ውሃ መጉደሉ ከታየ የጎደለውን መጨመር ተገቢው ማስተካከያ ነው። (📖 3.5.8)" }
+
+- code: q-3.5.8-012
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F10"
+  text: { am: "በፍተሻ የተገኘው የጌጅ ንባብ ከምን ጋር ይነጻጸራል?" }
+  options:
+    - { text: { am: "በማንዋሉ ከተቀመጠው ስታንዳርድ ጋር" }, correct: true }
+    - { text: { am: "ከሌላ ተመሳሳይ ተሽከርካሪ ጌጅ ንባብ ጋር" } }
+    - { text: { am: "ከአሽከርካሪው ግምት ጋር" } }
+    - { text: { am: "ከመንገድ ዳር ካለ የፍጥነት ወሰን ምልክት ጋር" } }
+  explanation: { am: "የጌጅ ንባብ በማንዋሉ ከተቀመጠው ስታንዳርድ ጋር ተነጻጽሮ ልዩነቱ ይታወቃል፤ ከዚያ የማስተካከያ እርምጃ ይወሰዳል። (📖 3.5.8)" }
+
+- code: q-3.5.8-013
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.5.8-F10"
+  text: { am: "የጌጅ ንባብ ከማንዋሉ ስታንዳርድ ጋር ሲነጻጸር ልዩነት ከተገኘ የማስተካከያ እርምጃ መውሰድ ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ንባቡን ከስታንዳርዱ ጋር ማነጻጸር የሚደረገው ልዩነቱን አውቆ ለማስተካከል ነው። (📖 3.5.8)" }
+
+- code: q-3.5.8-014
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F11"
+  text: { am: "የጌጅ ንባብ ከስታንዳርዱ ጋር ተነጻጽሮ ልዩነት ሲገኝ ከሚወሰዱ እርምጃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "የሞተሩን የውሃና የዘይት መጠን ማስተካከል" }, correct: true }
+    - { text: { am: "የጎማዎቹን መጠንና የአየር ግፊታቸውን መቀየር" } }
+    - { text: { am: "የወንበሮቹን አቀማመጥና የጀርባ ከፍታ መቀየር" } }
+    - { text: { am: "የተሽከርካሪውን የሰሌዳ ቁጥርና ቀለም መቀየር" } }
+  explanation: { am: "የማስተካከያ እርምጃዎች የሞተሩን የውሃና የዘይት መጠን ማስተካከልን ያካትታሉ። (📖 3.5.8)" }
+
+- code: q-3.5.8-015
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F12"
+  text: { am: "የንፋስ ግፊት ጌጁ ከስታንዳርዱ በታች ቢያሳይና የሚያፈስ አየር ቢገኝ ተገቢው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "የአየሩን ፍሳሽ መዝጋት" }, correct: true }
+    - { text: { am: "የሞተር ዘይት መጨመር" } }
+    - { text: { am: "የተቃጠለ አምፖል መቀየር" } }
+    - { text: { am: "የነዳጅ መጠን ማስተካከል" } }
+  explanation: { am: "የሚያፈስ አየር ካለ ፍሳሹን መዝጋት ከማስተካከያ እርምጃዎቹ አንዱ ነው። (📖 3.5.8)" }
+
+- code: q-3.5.8-016
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F13"
+  text: { am: "በፍተሻ ወቅት አንድ ጠቋሚ መብራት ተቃጥሎ ቢገኝ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "በአዲስ ይቀየራል" }, correct: true }
+    - { text: { am: "በቀለም ይቀባል" } }
+    - { text: { am: "ተፈትቶ ከቦታው ይወገዳል" } }
+    - { text: { am: "ሳይቀየር እንዳለ ይቆያል" } }
+  explanation: { am: "ጠቋሚ መብራቶች ያልተቃጠሉ መሆናቸው ይታያል፤ የተቃጠሉት ይቀየራሉ። (📖 3.5.8)" }
+
+- code: q-3.5.8-017
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F14"
+  text: { am: "የነዳጅ ጌጁን በተመለከተ ከሚወሰዱ የማስተካከያ እርምጃዎች አንዱ የትኛው ነው?" }
+  options:
+    - { text: { am: "በጋኑ ውስጥ ያለውን የነዳጅ መጠን አይቶ ማስተካከል" }, correct: true }
+    - { text: { am: "የነዳጅ ጌጁን ፊውዝ ፈትቶ ከፊውዝ ቦርዱ ላይ ማስወገድ" } }
+    - { text: { am: "የነዳጅ ጋኑን በውሃና በሳሙና ማጠብ" } }
+    - { text: { am: "የሞተር ዘይቱን በነዳጅ መተካትና ጌጁን ማጥፋት" } }
+  explanation: { am: "ከማስተካከያ እርምጃዎቹ አንዱ በነዳጅ ጋኑ ውስጥ ያለውን የነዳጅ መጠን አይቶ ማስተካከል ነው። (📖 3.5.8)" }
+
+- code: q-3.5.8-018
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.5.8"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.5.8-F05"
+  text: { am: "አንድ አሽከርካሪ ነዳጅ ሙሉ አስሞልቶ እያለ የነዳጅ ጌጁ ባዶ ያሳያል። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ጌጁን ማስተካከል፤ ካልተቻለ እንዲጠገን ወይም እንዲቀየር ማድረግ" }, correct: true }
+    - { text: { am: "ጌጁ ብዙም ስለማይጠቅም ሳያስተካክል እንደተለመደው ማሽከርከሩን መቀጠል" } }
+    - { text: { am: "ጌጁ ሙሉ እስኪያሳይ ድረስ በየማደያው ተጨማሪ ነዳጅ እያስሞሉ መሄድ" } }
+    - { text: { am: "የሞተር ዘይት ጨምሮ ጌጁ በራሱ ጊዜ እስኪስተካከል ድረስ ዝም ብሎ መጠበቅ" } }
+  explanation: { am: "የተሳሳተ መልዕክት የሚያሳይ ጠቋሚ መሳሪያ መስተካከል አለበት፤ ወደ ስታንዳርድ ንባብ መመለስ ካልተቻለ እንዲጠገን ወይም እንዲቀየር ይደረጋል። (📖 3.5.8)" }

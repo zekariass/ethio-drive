@@ -1,0 +1,348 @@
+# Questions whose primary book section is 2.6 (motivation for careful driving: values, feeling, personal wants).
+# Written in our own words against facts/2.6.md. Upserted by code.
+
+- code: q-2.6-001
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F01"
+  text: { am: "ጥንቃቄ የተሞላበት አነዳድ መጀመሪያ የሚጠይቀው ምንድን ነው?" }
+  options:
+    - { text: { am: "መልካም ባህሪን የሚደግፉ እሴቶችንና ስሜቶችን በንቃት መተግበር" }, correct: true }
+    - { text: { am: "በከፍተኛ ፍጥነት የማሽከርከር ልምድን በተደጋጋሚ ማዳበር" } }
+    - { text: { am: "የተሽከርካሪውን የሞተር ክፍሎችና አሰራራቸውን ማወቅ ብቻ" } }
+    - { text: { am: "የመንገድ ህግጋትንና ቅጣቶቻቸውን በሙሉ አጥንቶ በቃል መያዝ ብቻ" } }
+  explanation: { am: "ጥንቃቄ የተሞላበት አነዳድ መጀመሪያ መልካም የማሽከርከር ባህሪን የሚደግፉ ወይም የሚያነሳሱ እሴቶችንና ስሜቶችን በንቃት መተግበርን ይጠይቃል። (📖 2.6)" }
+
+- code: q-2.6-002
+  type: TRUE_FALSE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.6-F02"
+  text: { am: "መልካም ባህሪን የሚደግፉ እሴቶችንና ስሜቶችን በንቃት መተግበር አሽከርካሪው በማሽከርከር ሂደት ውስጥ አዎንታዊ ሚና እንዲጫወት ያበረታታል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። እነዚህን እሴቶችና ስሜቶች መተግበር አሽከርካሪው በማሽከርከር ሂደት ውስጥ አዎንታዊ ሚና እንዲጫወት ያበረታታል። (📖 2.6)" }
+
+- code: q-2.6-003
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F03"
+  text: { am: "ለጠንቃቃ አነዳድ መነሳሳት ውጤታማ እንዲሆን ትኩረት የሚደረግባቸው ሶስቱ ጉዳዮች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "እሴቶች፣ ስሜትና የግል ፍላጎት" }, correct: true }
+    - { text: { am: "ዝግጁነት፣ መነቃቃትና ሙሉ ትኩረት" } }
+    - { text: { am: "ስሜት ህዋሳት፣ ትኩረትና ማስተዋል" } }
+    - { text: { am: "ትዕግስት፣ ትኩረትና ጥንቃቄ" } }
+  explanation: { am: "ሂደቱ ውጤታማ እንዲሆን በእሴቶች፣ በስሜትና በግል ፍላጎት ላይ ትኩረት ማድረግ ያስፈልጋል። (📖 2.6)" }
+
+- code: q-2.6-004
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F03"
+  text: { am: "ለጠንቃቃ አነዳድ መነሳሳት ትኩረት ከሚደረግባቸው ሶስት ጉዳዮች ውስጥ ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ዝግጁነት" }, correct: true }
+    - { text: { am: "እሴቶች" } }
+    - { text: { am: "ስሜት" } }
+    - { text: { am: "የግል ፍላጎት" } }
+  explanation: { am: "ለጠንቃቃ አነዳድ መነሳሳት ትኩረት የሚደረግባቸው እሴቶች፣ ስሜትና የግል ፍላጎት ናቸው። ዝግጁነት በሌላ ክፍል የቀረበ የስነ-ባህሪ ጉዳይ ነው። (📖 2.6)" }
+
+- code: q-2.6-005
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F04"
+  text: { am: "በማሽከርከር ስነ-ባህሪ \"እሴቶች\" የሚባሉት ምንድን ናቸው?" }
+  options:
+    - { text: { am: "አሽከርካሪው በጥንቃቄ ለማሽከርከር የሚከተላቸው መሰረታዊ መርሆዎች" }, correct: true }
+    - { text: { am: "በባለስልጣኑ የሚደነገጉ የቅጣት ደንቦች" } }
+    - { text: { am: "የብስለት፣ የችሎታ፣ የትምህርትና የመነሳሳት የጋራ ውጤት" } }
+    - { text: { am: "የስሜት ህዋሳት ከአካባቢ ጋር የሚያደርጉት የመጀመሪያ ግንኙነት" } }
+  explanation: { am: "እሴቶች አሽከርካሪው በጥንቃቄ ለማሽከርከር የሚከተላቸው መሰረታዊ መርሆዎች ናቸው። (📖 2.6)" }
+
+- code: q-2.6-006
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F05"
+  text: { am: "የማሽከርከር ስነ-ባህሪ መሰረታዊ እሴቶች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ኃላፊነት፣ ደህንነት (ጥንቃቄ) እና ብቃት" }, correct: true }
+    - { text: { am: "ብስለት፣ ችሎታ፣ ትምህርትና መነሳሳት" } }
+    - { text: { am: "ፍላጎት፣ አመለካከት (ዝንባሌ) እና መነሳሳት" } }
+    - { text: { am: "መረዳት፣ ማሰብ፣ መወሰንና መተግበር" } }
+  explanation: { am: "የማሽከርከር ስነ-ባህሪ መሰረታዊ እሴቶች ኃላፊነት፣ ደህንነት (ጥንቃቄ) እና ብቃት ናቸው። (📖 2.6)" }
+
+- code: q-2.6-007
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F05"
+  text: { am: "ከሚከተሉት ውስጥ ከማሽከርከር ስነ-ባህሪ መሰረታዊ እሴቶች አንዱ ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ተወዳዳሪነት" }, correct: true }
+    - { text: { am: "ኃላፊነት" } }
+    - { text: { am: "ደህንነት (ጥንቃቄ)" } }
+    - { text: { am: "ብቃት" } }
+  explanation: { am: "መሰረታዊ እሴቶቹ ኃላፊነት፣ ደህንነት (ጥንቃቄ) እና ብቃት ናቸው፤ ተወዳዳሪነት ከነዚህ ውስጥ የለም። (📖 2.6)" }
+
+- code: q-2.6-008
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F06"
+  text: { am: "ኃላፊነት የተባለው እሴት የሚያበረታታው የትኛውን ነው?" }
+  options:
+    - { text: { am: "ስለ ሌሎች ማሰብንና ስነ-ምግባራዊነትን መላበስን" }, correct: true }
+    - { text: { am: "ሚዛናዊ የውሳኔ አሰጣጥንና የመረጋጋት ስሜትን" } }
+    - { text: { am: "እውቀትንና ግንዛቤን በየጊዜው ማዳበርን" } }
+    - { text: { am: "ደንብን ማክበርንና በራስ መተማመንን" } }
+  explanation: { am: "ኃላፊነት ስለ ሌሎች ማሰብንና ስነ-ምግባራዊነትን ያበረታታል። ሚዛናዊ ውሳኔ የደህንነት፣ እውቀትና ደንብ ማክበር ደግሞ የብቃት ክፍሎች ናቸው። (📖 2.6)" }
+
+- code: q-2.6-009
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F07"
+  text: { am: "አዎንታዊና ህሊናዊ አስተሳሰብን የሚያበረታታው የትኛው እሴት ነው?" }
+  options:
+    - { text: { am: "ኃላፊነት" }, correct: true }
+    - { text: { am: "ደህንነት (ጥንቃቄ)" } }
+    - { text: { am: "ብቃት" } }
+    - { text: { am: "ዝግጁነት" } }
+  explanation: { am: "አዎንታዊና ህሊናዊ አስተሳሰብ ኃላፊነት ከሚያበረታታቸው ሁኔታዎች አንዱ ነው። (📖 2.6)" }
+
+- code: q-2.6-010
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F09"
+  text: { am: "ራስን ማዘጋጀትንና ሚዛናዊነትን (የእኩልነት ስሜትን) የሚያበረታታው የትኛው እሴት ነው?" }
+  options:
+    - { text: { am: "ደህንነት (ጥንቃቄ)" }, correct: true }
+    - { text: { am: "ኃላፊነት (ተጠያቂነት)" } }
+    - { text: { am: "ብቃት (ችሎታ)" } }
+    - { text: { am: "መነቃቃት (ተነሳሽነት)" } }
+  explanation: { am: "ራስን ማዘጋጀትና ሚዛናዊነት ደህንነት (ጥንቃቄ) ከሚያበረታታቸው ሁኔታዎች አንዱ ነው። (📖 2.6)" }
+
+- code: q-2.6-011
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F10"
+  text: { am: "ደህንነት (ጥንቃቄ) የተባለው እሴት የሚያበረታታው የትኛውን ነው?" }
+  options:
+    - { text: { am: "ሚዛናዊ የውሳኔ አሰጣጥን" }, correct: true }
+    - { text: { am: "ስለ ሌሎች ማሰብንና ስነ-ምግባራዊነትን" } }
+    - { text: { am: "እውቀትና ግንዛቤ ማዳበርን" } }
+    - { text: { am: "ደንብን ማክበርንና በራስ መተማመንን" } }
+  explanation: { am: "ሚዛናዊ የውሳኔ አሰጣጥ ደህንነት (ጥንቃቄ) ከሚያበረታታቸው ሁኔታዎች አንዱ ነው። ስለ ሌሎች ማሰብ የኃላፊነት፣ እውቀትና ደንብ ማክበር የብቃት ክፍሎች ናቸው። (📖 2.6)" }
+
+- code: q-2.6-012
+  type: TRUE_FALSE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.6-F11"
+  text: { am: "ትህትናን ተላብሶ መግባባትና የመረጋጋት ስሜት ብቃት የተባለው እሴት ከሚያበረታታቸው ሁኔታዎች ውስጥ ይመደባሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ትህትናን ተላብሶ መግባባትና የመረጋጋት ስሜት በደህንነት (ጥንቃቄ) እሴት ስር ይመደባሉ። (📖 2.6)" }
+
+- code: q-2.6-013
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F12"
+  text: { am: "ደንብን ማክበርንና በራስ መተማመንን የሚያበረታታው የትኛው እሴት ነው?" }
+  options:
+    - { text: { am: "ብቃት" }, correct: true }
+    - { text: { am: "ኃላፊነት" } }
+    - { text: { am: "ደህንነት (ጥንቃቄ)" } }
+    - { text: { am: "መነቃቃት" } }
+  explanation: { am: "ደንብን ማክበርና በራስ መተማመን ብቃት ከሚያበረታታቸው መልካም ሁኔታዎች አንዱ ነው። (📖 2.6)" }
+
+- code: q-2.6-014
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F13"
+  text: { am: "ብቃት የተባለው እሴት የሚያበረታታው የትኛውን ነው?" }
+  options:
+    - { text: { am: "እውቀትና ግንዛቤ ማዳበርን" }, correct: true }
+    - { text: { am: "ሚዛናዊ የውሳኔ አሰጣጥን" } }
+    - { text: { am: "ስለ ሌሎች ማሰብንና ስነ-ምግባራዊነትን" } }
+    - { text: { am: "ትህትናን ተላብሶ መግባባትን" } }
+  explanation: { am: "እውቀትና ግንዛቤ ማዳበር የብቃት እሴት ክፍል ነው። ሚዛናዊ ውሳኔና ትህትና የደህንነት፣ ስለ ሌሎች ማሰብ ደግሞ የኃላፊነት ክፍሎች ናቸው። (📖 2.6)" }
+
+- code: q-2.6-015
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F14"
+  text: { am: "ትክክለኛ ተግባርንና ተነሳሽነትን (ንቁነትን) የሚያበረታታው የትኛው እሴት ነው?" }
+  options:
+    - { text: { am: "ብቃት" }, correct: true }
+    - { text: { am: "ኃላፊነት" } }
+    - { text: { am: "ደህንነት (ጥንቃቄ)" } }
+    - { text: { am: "ዝግጁነት" } }
+  explanation: { am: "ትክክለኛ ተግባርና ተነሳሽነት (ንቁነት) ብቃት ከሚያበረታታቸው መልካም ሁኔታዎች አንዱ ነው። (📖 2.6)" }
+
+- code: q-2.6-016
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F15"
+  text: { am: "አሽከርካሪዎች በመልካም ስሜትና በጥሩ ሙድ ላይ መሆን ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "አደጋን ተከላክለው ለማሽከርከርና በሙሉ ተነሳሽነት ለመስራት" }, correct: true }
+    - { text: { am: "በጉዞ ላይ ፍጥነት ጨምረው ቶሎ ለመድረስና ጊዜ ለመቆጠብ" } }
+    - { text: { am: "ከሌሎች አሽከርካሪዎች ጋር በፍጥነት ለመወዳደርና ቀድሞ ለመገኘት" } }
+    - { text: { am: "ተሳፋሪዎችን ለማዝናናትና ለማስደሰት ብቻ" } }
+  explanation: { am: "አሽከርካሪዎች አደጋን ተከላክለው ማሽከርከር እንዲችሉና በሙሉ ተነሳሽነት እንዲሰሩ በመልካም ስሜትና በጥሩ ሙድ ላይ መሆን አለባቸው። (📖 2.6)" }
+
+- code: q-2.6-017
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F16"
+  text: { am: "የአሽከርካሪዎችን ስሜት ሊጎዳ የሚችል ምሳሌ ሆኖ የቀረበው የትኛው ነው?" }
+  options:
+    - { text: { am: "አሽከርካሪዎች እርስ በርስ ኃይለኛ ቃላት ሲወራወሩና ሲሰዳደቡ" }, correct: true }
+    - { text: { am: "አሽከርካሪዎች ጉዟቸውን አስቀድመው በጥንቃቄ ሲያቅዱ" } }
+    - { text: { am: "አሽከርካሪዎች ተሽከርካሪያቸውን ከጉዞ በፊት በደንብ ሲፈትሹና ሲያጸዱ" } }
+    - { text: { am: "አሽከርካሪዎች በመገናኛ ላይ ለእግረኞችና ለሌሎች ቅድሚያ ሲሰጡ" } }
+  explanation: { am: "የአሽከርካሪዎች ስሜት በተለያዩ ምክንያቶች ይጎዳል፤ ለምሳሌ በመንገድ ላይ ስነ-ምግባር የጎደላቸው ኃይለኛ ቃላትን ሲወራወሩ፣ ሲሰዳደቡና ለድብድብ ሲጋበዙ። (📖 2.6)" }
+
+- code: q-2.6-018
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F16 fact:2.6-F17"
+  text: { am: "አንድ አሽከርካሪ ከሌላ አሽከርካሪ ጋር በመንገድ ላይ ተሰዳድቦ በተረበሸ ስሜት ማሽከርከሩን ይቀጥላል። ይህ ምን ሊያስከትል ይችላል?" }
+  options:
+    - { text: { am: "ለከፋ አደጋ ሊዳርገው ይችላል" }, correct: true }
+    - { text: { am: "ስሜቱ ስለሚያነቃው ይበልጥ ጠንቃቃ ያደርገዋል" } }
+    - { text: { am: "በአነዳዱ ላይ ምንም ተጽዕኖ አያሳድርም" } }
+    - { text: { am: "የጉዞ ጊዜውን ብቻ ያሳጥርለታል" } }
+  explanation: { am: "ከስድብና ከጠብ በሚመነጭ የስሜት መረበሽ ውስጥ ሆኖ ማሽከርከር ለከፋ አደጋ ይዳርጋል። (📖 2.6)" }
+
+- code: q-2.6-019
+  type: TRUE_FALSE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.6-F17"
+  text: { am: "በስሜት መረበሽ ውስጥ ሆኖ ማሽከርከር ለከፋ አደጋ ሊዳርግ ይችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ከጠብና ከስድብ በሚመነጭ የስሜት መረበሽ ውስጥ ሆኖ ማሽከርከር ለከፋ አደጋ እንደሚዳርግ ማወቅ ያስፈልጋል። (📖 2.6)" }
+
+- code: q-2.6-020
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F19"
+  text: { am: "የግል ፍላጎትን በተመለከተ የማሽከርከር ተግባር እንዴት መከናወን አለበት?" }
+  options:
+    - { text: { am: "ፍላጎትን ከመንገድ መርህ ጋር አስተሳስሮ የሁሉንም ደህንነት በማሰብ" }, correct: true }
+    - { text: { am: "የግል ፍላጎትን ከመንገድ መርህ በማስቀደምና የራስን ጉዳይ ብቻ በማሰብ" } }
+    - { text: { am: "የመንገድ መርህን ሌሎች የመንገድ ተጠቃሚዎች ሲኖሩ ብቻ በመከተል" } }
+    - { text: { am: "የተሳፋሪዎችን ፍላጎት ብቻ ተከትሎ የራስን ውሳኔ በመተው" } }
+  explanation: { am: "የማሽከርከር ተግባር የሚከናወነው ግላዊ ፍላጎትን ከመንገድ መርህ ጋር በማስተሳሰርና የሁሉም የመንገድ ተጠቃሚዎች ደህንነት የተረጋጋ እንዲሆን በማሰብ ነው። (📖 2.6)" }
+
+- code: q-2.6-021
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F19"
+  text: { am: "አንድ አሽከርካሪ ለቀጠሮው ዘግይቷል። ከግል ፍላጎት አንጻር ትክክለኛው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍላጎቱን ከመንገድ መርህ ጋር አስተሳስሮ በጥንቃቄ ማሽከርከር" }, correct: true }
+    - { text: { am: "ስለዘገየ ከተፈቀደው ፍጥነት በላይ እየነዳ የባከነውን ጊዜ ማካካስ" } }
+    - { text: { am: "መንገዱ ባዶ ከሆነ መቅደም በተከለከለበት ቦታም መቅደም" } }
+    - { text: { am: "ጊዜ ለመቆጠብ ቀይ የትራፊክ መብራትን ጥሶ ማለፍ" } }
+  explanation: { am: "ግላዊ ፍላጎት ከመንገድ መርህ ጋር ተስተሳስሮ፣ የሁሉም የመንገድ ተጠቃሚዎች ደህንነት እየታሰበ መሆን አለበት፤ መዘግየት ህግን ለመጣስ ምክንያት አይሆንም። (📖 2.6)" }
+
+- code: q-2.6-022
+  type: SINGLE_CHOICE
+  topic: behaviour.defensive
+  sections: ["2.6"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.6-F12 fact:2.6-F13 fact:2.6-F14"
+  text: { am: "አንድ አሽከርካሪ ደንብን ያከብራል፣ በራሱ ይተማመናል፣ እውቀቱንና ግንዛቤውን ለማሳደግ ይጥራል፤ በስራውም ንቁ ነው። እነዚህ ሁሉ በአንድነት የሚያሳዩት የትኛውን እሴት ነው?" }
+  options:
+    - { text: { am: "ብቃት" }, correct: true }
+    - { text: { am: "ኃላፊነት" } }
+    - { text: { am: "ደህንነት (ጥንቃቄ)" } }
+    - { text: { am: "የግል ፍላጎት" } }
+  explanation: { am: "ደንብን ማክበርና በራስ መተማመን፣ እውቀትና ግንዛቤ ማዳበር እንዲሁም ትክክለኛ ተግባርና ንቁነት ብቃት የተባለው እሴት የሚያበረታታቸው ናቸው። (📖 2.6)" }

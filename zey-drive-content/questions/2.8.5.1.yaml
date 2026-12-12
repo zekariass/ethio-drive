@@ -1,0 +1,504 @@
+# Questions whose primary book section is 2.8.5.1 (internal causes: age, health, alcohol, khat and drugs, fatigue).
+# Written in our own words against facts/2.8.5.1.md. Upserted by code.
+
+- code: q-2.8.5.1-001
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F01"
+  text: { am: "ከአሽከርካሪው ራሱ የሚመነጩና ለትራፊክ አደጋ ዋና ምክንያት የሆኑት ሁኔታዎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ዕድሜ፣ ጤና፣ አልኮልና አደንዛዥ ዕጽ፣ ድካም" }, correct: true }
+    - { text: { am: "የመንገድ፣ የአየርና የትራፊክ ሁኔታ" } }
+    - { text: { am: "የተሽከርካሪ ክፍሎች የቴክኒክ ችግሮች" } }
+    - { text: { am: "የእግረኞች፣ የሌሎች አሽከርካሪዎችና የህግ አስፈጻሚዎች ሁኔታ" } }
+  explanation: { am: "ከአሽከርካሪው ራሱ የሚመነጩት ዕድሜ፣ ጤና፣ አልኮልና አደንዛዥ ዕጽ እንዲሁም ድካም ናቸው፤ ሌሎቹ ከአሽከርካሪው ቁጥጥር ውጭ ያሉ ውጫዊ ምክንያቶች ናቸው። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-002
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F02"
+  text: { am: "ጥናቶች እንደሚያሳዩት ዕድሜ ለትራፊክ አደጋ የሚዳርገው በምን ምክንያት ነው?" }
+  options:
+    - { text: { am: "በዕድሜ ምክንያት በሚፈጠር የተሳሳተ ውሳኔ" }, correct: true }
+    - { text: { am: "በዕድሜ ምክንያት በሚዘገይ የመንጃ ፈቃድ እድሳት" } }
+    - { text: { am: "በዕድሜ ምክንያት በሚለወጥ የተሽከርካሪ ምርጫ" } }
+    - { text: { am: "በዕድሜ ምክንያት በሚጨምር የነዳጅ ፍጆታ" } }
+  explanation: { am: "ጥናቶች እንደሚያሳዩት በዕድሜ ምክንያት የሚፈጠር የተሳሳተ ውሳኔ ለአደጋ ይዳርጋል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-003
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F04"
+  text: { am: "ወጣት አሽከርካሪዎችን ለአደጋ የሚያጋልጣቸው ዋና ምክንያት ምንድን ነው?" }
+  options:
+    - { text: { am: "የጀብደኝነት ስሜትና የተሳሳተ የውሳኔ አሰጣጥ" }, correct: true }
+    - { text: { am: "የአካል ቅልጥፍናና የማየትና የመስማት አቅም መድከም" } }
+    - { text: { am: "የመስማትና የማስተዋል ችሎታ መቀነስ" } }
+    - { text: { am: "ከልክ ያለፈ ፍርሃትና ጥንቃቄ የተሞላበት አነዳድ" } }
+  explanation: { am: "የወጣት አሽከርካሪዎች አደጋ ከወጣትነት ጋር በሚመጣ የጀብደኝነት ስሜትና በተሳሳተ ውሳኔ ይከሰታል፤ የአካልና የማየት አቅም መድከም ግን በዕድሜ የገፉትን ይመለከታል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-004
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F05"
+  text: { am: "በዕድሜ የገፉ አሽከርካሪዎች ለአደጋ ሊጋለጡ የሚችሉት ለምንድን ነው?" }
+  options:
+    - { text: { am: "የአካል ቅልጥፍናቸውና የማየት አቅማቸው እንደ ወጣቶች ላይሆን ስለሚችል" }, correct: true }
+    - { text: { am: "የጀብደኝነት ስሜታቸው ከወጣቶች ስለሚበልጥና በችኮላ ስለሚወስኑ" } }
+    - { text: { am: "ከወጣቶች የበለጠ በፍጥነት ስለሚያሽከረክሩና መታጠፊያ ላይ ስለማይቀንሱ" } }
+    - { text: { am: "የማሽከርከር ልምዳቸው ከወጣቶች ስለሚያንስና ህጉን በደንብ ስለማያውቁ" } }
+  explanation: { am: "በዕድሜ የገፉ አሽከርካሪዎች የአካል ቅልጥፍና፣ የማየትና የመስማት አቅም እንዲሁም የማስተዋል ችሎታ እንደ ወጣቶች ላይሆን ስለሚችል አደጋ ሊያጋጥማቸው ይችላል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-005
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F05 fact:2.8.5.1-F04"
+  text: { am: "ከሚከተሉት ውስጥ በዕድሜ የገፉ አሽከርካሪዎችን ሳይሆን ወጣቶችን የሚመለከተው የአደጋ ምክንያት የቱ ነው?" }
+  options:
+    - { text: { am: "የጀብደኝነት ስሜት" }, correct: true }
+    - { text: { am: "የአካል ቅልጥፍና መቀነስ" } }
+    - { text: { am: "የመስማት አቅም መቀነስ" } }
+    - { text: { am: "የማስተዋል ችሎታ መቀነስ" } }
+  explanation: { am: "የጀብደኝነት ስሜት ከወጣትነት ጋር ይመጣል፤ የአካል ቅልጥፍና፣ የመስማትና የማስተዋል ችሎታ መቀነስ ግን በዕድሜ የገፉ አሽከርካሪዎችን ይመለከታል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-006
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F06"
+  text: { am: "ዕድሜ በማሽከርከር ላይ የሚያሳድረውን ተጽዕኖ በተመለከተ ማንኛውም አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የራሱን የማሽከርከር ሁኔታ ከእነዚህ እውነታዎች አንጻር መገምገም" }, correct: true }
+    - { text: { am: "ዕድሜ የሚነካው ሌሎችን ብቻ እንደሆነ አምኖ ችላ ማለት" } }
+    - { text: { am: "ዕድሜውን ሳይሆን የተሽከርካሪውን ዓይነት ብቻ መገምገም" } }
+    - { text: { am: "ዕድሜው ከገፋ የሚያሽከረክርበትን ፍጥነት መጨመር" } }
+  explanation: { am: "ዕድሜ በውሳኔ፣ በአካል ቅልጥፍናና በማየት አቅም ላይ ተጽዕኖ ስለሚያሳድር ማንኛውም አሽከርካሪ የራሱን ማሽከርከር ከእነዚህ እውነታዎች አንጻር መገምገም አለበት። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-007
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F07"
+  text: { am: "ሙሉ አካላዊ ጤና ላይ ያልሆነ አሽከርካሪ ለአደጋ ሊጋለጥ የሚችለው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ትኩረቱ ሊበታተን ስለሚችል" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ብዙ ነዳጅ ስለሚፈጅ" } }
+    - { text: { am: "የተሽከርካሪው ፍጥነት ስለሚቀንስ" } }
+    - { text: { am: "ተሳፋሪዎች ስለማያምኑት" } }
+  explanation: { am: "ሙሉ ጤና ላይ ያልሆነ አሽከርካሪ ትኩረቱ ሊበታተን ስለሚችል የማሽከርከር ተግባሩን በሚገባ ላያከናውን ይችላል፤ ይህም አደጋ ያስከትላል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-008
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F08"
+  text: { am: "አንድ አሽከርካሪ በጉዞ ላይ እያለ ህመም ተሰማው። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በቅርብ ባለ አመቺ ቦታ አቁሞ ሐኪም ማማከር" }, correct: true }
+    - { text: { am: "ቶሎ ለመድረስ ፍጥነቱን መጨመር" } }
+    - { text: { am: "ህመሙ እስኪያልፍ በዝግታ ማሽከርከሩን መቀጠል" } }
+    - { text: { am: "መስኮቱን ከፍቶ ማሽከርከሩን መቀጠል" } }
+  explanation: { am: "ድካም ወይም ህመም ሲሰማ ተሽከርካሪውን በቅርብ ባለ አመቺ ቦታ አቁሞ ሐኪም ማማከር ያስፈልጋል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-009
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.5.1-F08"
+  text: { am: "ድካም ወይም ህመም የተሰማው አሽከርካሪ መድረሻው እስኪደርስ ድረስ ማሽከርከሩን መቀጠል አለበት።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ድካም ወይም ህመም ሲሰማ ተሽከርካሪውን በቅርብ ባለ አመቺ ቦታ አቁሞ ሐኪም ማማከር ያስፈልጋል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-010
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F10"
+  text: { am: "የአልኮል ተጽዕኖ ከተጠጣው መጠን ጋር ያለው ግንኙነት ምንድን ነው?" }
+  options:
+    - { text: { am: "መጠጡ በጨመረ ቁጥር ተጽዕኖውም ይጨምራል" }, correct: true }
+    - { text: { am: "መጠጡ ቢጨምርም ተጽዕኖው አይለወጥም" } }
+    - { text: { am: "መጠጡ በጨመረ ቁጥር ተጽዕኖው እየቀነሰ ይሄዳል" } }
+    - { text: { am: "ተጽዕኖው የሚታየው በመጀመሪያው ብርጭቆ ብቻ ነው" } }
+  explanation: { am: "የአልኮል ተጽዕኖ የተጠጣው መጠን በጨመረ ቁጥር እየጨመረ ይሄዳል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-011
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F11"
+  text: { am: "አልኮል አሽከርካሪውን ለጉዳት የሚዳርገው በምን መንገድ ነው?" }
+  options:
+    - { text: { am: "የማሰብ፣ የማሰላሰልና ውሳኔ የመስጠት ትኩረቱን በማዛባት" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የሞተር ኃይልና የፍሬን ብቃት ቀስ በቀስ በመቀነስ" } }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ ፍጆታና የጭስ ልቀት በእጥፍ በመጨመር" } }
+    - { text: { am: "የመንገዱን ገጽታ አዳላጭ በማድረግ" } }
+  explanation: { am: "አልኮል የአሽከርካሪውን የማሰብ፣ የማሰላሰልና ውሳኔ የመስጠት ትኩረት በማዛባት ለጉዳት ይዳርገዋል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-012
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F12"
+  text: { am: "የጠጣ አሽከርካሪ የሚያሳያቸውን ምልክቶች ማወቅ ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ሌሎች አሽከርካሪዎች ጥንቃቄ እንዲያደርጉ ይረዳል" }, correct: true }
+    - { text: { am: "የጠጣውን አሽከርካሪ በቀላሉ ለመቅደም ይረዳል" } }
+    - { text: { am: "የተጠጣውን የአልኮል መጠን ለመለካት ይረዳል" } }
+    - { text: { am: "ጠጥቶ ማሽከርከር መቼ እንደሚፈቀድ ለማወቅ ይረዳል" } }
+  explanation: { am: "የጠጣ አሽከርካሪን ምልክቶች ማወቅ ሌሎች አሽከርካሪዎች አስቀድመው ጥንቃቄ እንዲያደርጉ ይረዳል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-013
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F13"
+  text: { am: "ከሚከተሉት ውስጥ አልኮል ጠጥቶ የሚያሽከረክር አሽከርካሪ ምልክት ሊሆን የሚችለው የቱ ነው?" }
+  options:
+    - { text: { am: "በጣም በዝግታ ወይም በጣም በፍጥነት ማሽከርከር" }, correct: true }
+    - { text: { am: "የፍጥነት ወሰንን ጠብቆ በተረጋጋ ሁኔታ ማሽከርከር" } }
+    - { text: { am: "ከመታጠፊያ በፊት ፍጥነቱን ቀንሶ ፍሬቻ ማብራት" } }
+    - { text: { am: "በምሽት የፊት መብራቶችን አብርቶ ማሽከርከር" } }
+  explanation: { am: "የጠጣ አሽከርካሪ ፍጥነቱን መቆጣጠር ስለሚያቅተው በጣም በዝግታ ወይም በጣም በፍጥነት ሊያሽከረክር ይችላል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-014
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F14 fact:2.8.5.1-F16 fact:2.8.5.1-F17"
+  text: { am: "ከሚከተሉት ውስጥ አልኮል ጠጥቶ የሚያሽከረክር አሽከርካሪ ከሚያሳያቸው ምልክቶች መካከል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ተገቢውን ርቀት ጠብቆ በራሱ ረድፍ ያሽከረክራል" }, correct: true }
+    - { text: { am: "መሪውን እያወላወለ ያሽከረክራል" } }
+    - { text: { am: "ፍሬቻ ሳያበራ ይታጠፋል" } }
+    - { text: { am: "ወደ ተሳሳተ የመንገድ መስመር ገብቶ ያሽከረክራል" } }
+  explanation: { am: "መሪን ማወላወል፣ ፍሬቻ ሳያበሩ መታጠፍና ወደ ተሳሳተ መስመር መግባት የጠጣ አሽከርካሪ ምልክቶች ናቸው፤ ርቀትና ረድፍ ጠብቆ መሄድ ግን የጤናማ አነዳድ ባህሪ ነው። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-015
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F15 fact:2.8.5.1-F18 fact:2.8.5.1-F20"
+  text: { am: "ከሚከተሉት ውስጥ የጠጣ አሽከርካሪ ምልክት ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ከመታጠፊያ በፊት ፍጥነቱን ቀንሶ ፍሬቻ ያበራል" }, correct: true }
+    - { text: { am: "ከልክ ባለፈ ፍርሃት ተውጦ ያሽከረክራል" } }
+    - { text: { am: "መብራት ሳያበራ ያሽከረክራል" } }
+    - { text: { am: "መታጠፊያ ላይ በፍጥነት ይታጠፋል" } }
+  explanation: { am: "ከልክ ያለፈ ፍርሃት፣ ያለ መብራት ማሽከርከርና መታጠፊያ ላይ በፍጥነት መታጠፍ የጠጣ አሽከርካሪ ምልክቶች ናቸው፤ ፍጥነት ቀንሶ ፍሬቻ ማብራት ግን ትክክለኛ አነዳድ ነው። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-016
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F15 fact:2.8.5.1-F18"
+  text: { am: "በምሽት ከፊትዎ ያለ ተሽከርካሪ መብራት ሳያበራ እየሄደ መታጠፊያዎች ላይ በፍጥነት ይታጠፋል። ይህ ምን ሊያመለክት ይችላል?" }
+  options:
+    - { text: { am: "አሽከርካሪው አልኮል ጠጥቶ ሊሆን እንደሚችል" }, correct: true }
+    - { text: { am: "አሽከርካሪው ብዙ ልምድ ያለው መሆኑን" } }
+    - { text: { am: "ተሽከርካሪው አዲስና ጠንካራ መሆኑን" } }
+    - { text: { am: "አሽከርካሪው ለእግረኞች ቅድሚያ እየሰጠ መሆኑን" } }
+  explanation: { am: "መብራት ሳያበሩ ማሽከርከርና መታጠፊያ ላይ በፍጥነት መታጠፍ የጠጣ አሽከርካሪ ምልክቶች ናቸው፤ እንዲህ ካለው አሽከርካሪ መራቅ ያስፈልጋል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-017
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.5.1-F19"
+  text: { am: "የትራፊክ መብራትንና የማቆሚያ ምልክቶችን መጣስ አልኮል ጠጥቶ የሚያሽከረክር አሽከርካሪ ሊያሳየው ከሚችል ምልክት አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የጠጣ አሽከርካሪ የትራፊክ መብራትንና የማቆሚያ ምልክቶችን ሊጥስ ይችላል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-018
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F21"
+  text: { am: "አልኮል ጠጥቶ ማሽከርከርን በተመለከተ ትክክለኛው አቋም የቱ ነው?" }
+  options:
+    - { text: { am: "የአደጋ እድልን ስለሚጨምር በፍጹም መሞከር የለበትም" }, correct: true }
+    - { text: { am: "ጥቂት ከተጠጣ በጥንቃቄና በዝግታ እየነዱ መሞከር ይቻላል" } }
+    - { text: { am: "በምሽት ትራፊክ ሲቀንስና መንገዱ ባዶ ሲሆን መሞከር ይቻላል" } }
+    - { text: { am: "ልምድ ያለው አሽከርካሪ ብቻ ሊሞክረው ይችላል" } }
+  explanation: { am: "የአልኮል ተጽዕኖዎች ለአደጋ የመጋለጥ እድልን ስለሚጨምሩ ጠጥቶ ማሽከርከር በፍጹም ሊሞከር አይገባም። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-019
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F22"
+  text: { am: "አንድ አሽከርካሪ በመንገድ ላይ መሪውን እያወላወለ በፍጥነት የሚነዳና የጠጣ የሚመስል አሽከርካሪ አየ። ምን ማድረግ ይገባዋል?" }
+  options:
+    - { text: { am: "ከእሱ ርቆ ጥንቃቄ ማድረግና ለህግ አካላት ማሳወቅ" }, correct: true }
+    - { text: { am: "ቀድሞ በማለፍ መንገዱን በተሽከርካሪው ዘግቶ ማስቆም" } }
+    - { text: { am: "ተጠግቶ እየተከተለ ጥሩምባ ማሰማት" } }
+    - { text: { am: "ምንም ሳያደርግ ከኋላው ተጠግቶ ጉዞውን መከተል" } }
+  explanation: { am: "የጠጣ የሚመስል አሽከርካሪ ያየ ሰው ከእሱ በመራቅ ጥንቃቄ ማድረግና ለህግ አካላት ማሳወቅ ይገባዋል። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-020
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F23"
+  text: { am: "በማህበረሰቡ ውስጥ ስለ አልኮል ጠጥቶ ማሽከርከር የተያዙት የተሳሳቱ አመለካከቶች ከምን የመነጩ ናቸው?" }
+  options:
+    - { text: { am: "ከግንዛቤ ማነስ" }, correct: true }
+    - { text: { am: "ከህጉ ጥብቅነት" } }
+    - { text: { am: "ከትራፊክ ፖሊሶች ብዛት" } }
+    - { text: { am: "ከመንገዶች ጥራት" } }
+  explanation: { am: "ስለ አልኮልና ማሽከርከር የተያዙት የተሳሳቱ አመለካከቶች ከግንዛቤ ማነስ የመነጩ ናቸው። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-021
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F24"
+  text: { am: "«አልኮል የማሽከርከር ችሎታን ይጨምራል» የሚለው አመለካከት የተሳሳተ ነው። እውነታው የቱ ነው?" }
+  options:
+    - { text: { am: "አልኮል ትኩረትንና ንቃትን በመቀነስ ለአደጋ ያጋልጣል" }, correct: true }
+    - { text: { am: "አልኮል ትኩረትን ይጨምራል፤ የምላሽ ፍጥነትን ግን ይቀንሳል" } }
+    - { text: { am: "አልኮል የሚጎዳው ልምድ የሌላቸውን አሽከርካሪዎች ብቻ ነው" } }
+    - { text: { am: "አልኮል በቀን ሲጠጣ ችሎታን አይነካም" } }
+  explanation: { am: "አልኮል ትኩረትንና ንቃትን ስለሚቀንስ አሽከርካሪውን ለአደጋ ያጋልጣል እንጂ ችሎታን አይጨምርም። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-022
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.5.1-F25"
+  text: { am: "አንዳንድ ሰዎች ብዙ አልኮል ቢጠጡም የአልኮልን ተጽዕኖ መቋቋም ይችላሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አልኮል የጠጣ ማንኛውም ሰው የአልኮልን ተጽዕኖ መቋቋም አይችልም። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-023
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F25"
+  text: { am: "አንድ አሽከርካሪ «ብዙ ብጠጣም አይጎዳኝም» ይላል። ትክክለኛው እውነታ የቱ ነው?" }
+  options:
+    - { text: { am: "አልኮል የጠጣ ማንኛውም ሰው ተጽዕኖውን መቋቋም አይችልም" }, correct: true }
+    - { text: { am: "መጠጣት የለመዱ ሰዎች ተጽዕኖውን መቋቋም ይችላሉ" } }
+    - { text: { am: "ተጽዕኖው የሚታየው ለመጀመሪያ ጊዜ በሚጠጡ ሰዎች ላይ ብቻ ነው" } }
+    - { text: { am: "ተጽዕኖውን ቡና በመጠጣት ማጥፋት ይቻላል" } }
+  explanation: { am: "አልኮል የጠጣ ማንም ሰው ተጽዕኖውን መቋቋም አይችልም፤ ልማድ ወይም ቡና ይህን አይለውጠውም። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-024
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F26"
+  text: { am: "ከመጠጣት በፊት ብዙ ምግብ መብላት በአልኮል ተጽዕኖ ላይ ምን ያደርጋል?" }
+  options:
+    - { text: { am: "ተጽዕኖውን ይቀንሳል እንጂ ሙሉ በሙሉ አያጠፋውም" }, correct: true }
+    - { text: { am: "ተጽዕኖውን ሙሉ በሙሉ ያጠፋዋል፤ ስካርም አይኖርም" } }
+    - { text: { am: "ተጽዕኖውን ከመቀነስ ይልቅ እጥፍ ያደርገዋል" } }
+    - { text: { am: "በተጽዕኖው ላይ ምንም ለውጥ አያመጣም" } }
+  explanation: { am: "ምግብ የአልኮልን ተጽዕኖ ቢቀንስም ሙሉ በሙሉ አያጠፋውም። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-025
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.5.1-F26"
+  text: { am: "ከመጠጣቱ በፊት ብዙ ምግብ የበላ አሽከርካሪ አልኮል ስለማያሰክረው ማሽከርከር ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ምግብ የአልኮልን ተጽዕኖ ይቀንሳል እንጂ ሙሉ በሙሉ አያጠፋውም፤ ስለዚህ የጠጣ ሰው ማሽከርከር የለበትም። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-026
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F27"
+  text: { am: "ስካር የሚቀንሰው በምንድን ነው?" }
+  options:
+    - { text: { am: "በጊዜ ሂደት ብቻ" }, correct: true }
+    - { text: { am: "ቡና በመጠጣት" } }
+    - { text: { am: "ንጹህ አየር በማግኘት" } }
+    - { text: { am: "ቀዝቃዛ ውሃ በመጠጣት" } }
+  explanation: { am: "ስካር የሚቀንሰው በጊዜ ሂደት ብቻ ነው፤ ቡና፣ ንጹህ አየር ወይም ሌላ ዘዴ አይቀንሰውም። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-027
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F27"
+  text: { am: "አንድ አሽከርካሪ አልኮል እንደጠጣ ወዲያውኑ ሁለት ስኒ ቡና ጠጥቶና ንጹህ አየር ወስዶ «ስካሩ ለቀቀኝ» ብሎ ለማሽከርከር ተዘጋጀ። ይህ አመለካከት ለምን የተሳሳተ ነው?" }
+  options:
+    - { text: { am: "ስካር የሚቀንሰው በጊዜ ሂደት ብቻ ስለሆነ" }, correct: true }
+    - { text: { am: "ቡና የአልኮልን ተጽዕኖ ወዲያውኑ እጥፍ ስለሚያደርግ" } }
+    - { text: { am: "ንጹህ አየር ስካርን ስለሚጨምር" } }
+    - { text: { am: "ቡና መጠጣት የነበረበት ከአልኮሉ በፊት ስለሆነ" } }
+  explanation: { am: "ቡናና ንጹህ አየር ስካርን አይቀንሱም፤ ስካር የሚቀንሰው በጊዜ ሂደት ብቻ ነው። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-028
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F29"
+  text: { am: "ጫትና አደንዛዥ ዕጽ በአሽከርካሪው ላይ ምን ተጽዕኖ ያሳድራሉ?" }
+  options:
+    - { text: { am: "መደበኛውን የአስተሳሰብና የውሳኔ አሰጣጥ ሂደት ያዛባሉ" }, correct: true }
+    - { text: { am: "ንቃትን ጨምረው የተሻለ እንዲያሽከረክር ያደርጋሉ" } }
+    - { text: { am: "ድካምን አጥፍተው ረጅም ሰዓት እንዲያሽከረክር ያስችላሉ" } }
+    - { text: { am: "በአነዳዱ ላይ ምንም ተጽዕኖ አያሳድሩም" } }
+  explanation: { am: "ጫትና አደንዛዥ ዕጽ መደበኛውን የአስተሳሰብና የውሳኔ አሰጣጥ ሂደት በማዛባት አሽከርካሪው ከተለመደው አነዳድ ውጭ እንዲሆን ያደርጋሉ። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-029
+  type: TRUE_FALSE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:2.8.5.1-F29 fact:2.8.5.1-F30"
+  text: { am: "ጫት የቃመ አሽከርካሪ ንቁ ስለሚሆን ረጅም ርቀት ማሽከርከር ይችላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጫት የአስተሳሰብና የውሳኔ አሰጣጥ ሂደትን ያዛባል፤ ስለዚህ ማንኛውም አሽከርካሪ ጫት ወስዶ ማሽከርከር የለበትም። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-030
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F30"
+  text: { am: "ማንኛውም አሽከርካሪ ጫት ወይም አደንዛዥ ዕጽ ወስዶ ማሽከርከር የሌለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "በራሱ፣ በሌሎችና በንብረት ላይ ሞትና ውድመት ሊያስከትል ስለሚችል" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ሞተር ስለሚያበላሽና የጥገና ወጪን በእጥፍ ስለሚጨምር" } }
+    - { text: { am: "የተሽከርካሪውን የነዳጅ ፍጆታና የጭስ ልቀት በከፍተኛ መጠን ስለሚጨምር" } }
+    - { text: { am: "የተሽከርካሪውን ውስጣዊ ክፍል ስለሚያቆሽሽ" } }
+  explanation: { am: "ጫትና አደንዛዥ ዕጽ አነዳድን ስለሚያዛቡ በራስ፣ በሌሎች ሰዎችና በንብረት ላይ ከባድ ሞትና ውድመት ሊያደርሱ ይችላሉ። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-031
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F31"
+  text: { am: "አሽከርካሪዎች በድካም ምክንያት ለአደጋ የሚጋለጡት መቼ ነው?" }
+  options:
+    - { text: { am: "በቂ እረፍት ሳያደርጉ ወይም በሚያደክም ሁኔታ ሲያሽከረክሩ" }, correct: true }
+    - { text: { am: "በቂ እረፍትና እንቅልፍ አድርገው በማለዳ ጉዞ ሲጀምሩ" } }
+    - { text: { am: "አጭር ርቀት በቀዝቃዛና ምቹ የአየር ሁኔታ ውስጥ ሲያሽከረክሩ" } }
+    - { text: { am: "ከረጅም እረፍት በኋላ ጉዞ ሲጀምሩ" } }
+  explanation: { am: "በቂ እረፍት ሳያደርጉ ወይም እጅግ በሚያደክም ሁኔታ (ለምሳሌ በጠራራ ጸሐይ) ሲያሽከረክሩ እንቅልፍ ሊጥላቸው ስለሚችል ለአደጋ ይጋለጣሉ። (📖 2.8.5.1)" }
+
+- code: q-2.8.5.1-032
+  type: SINGLE_CHOICE
+  topic: behaviour.accidents
+  sections: ["2.8.5.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:2.8.5.1-F31 fact:2.8.5.1-F32"
+  text: { am: "አንድ አሽከርካሪ በጠራራ ጸሐይ ረጅም ሰዓት አሽከርክሮ እንቅልፍ እንቅልፍ ይለዋል። ምን ቢያደርግ ይመከራል?" }
+  options:
+    - { text: { am: "ማሽከርከሩን አቁሞ ለተወሰነ ሰዓት መተኛት" }, correct: true }
+    - { text: { am: "ሙዚቃ ከፍ አድርጎ ማሽከርከሩን መቀጠል" } }
+    - { text: { am: "ቶሎ ለመድረስ ፍጥነቱን መጨመር" } }
+    - { text: { am: "መስኮቱን ከፍቶ ማሽከርከሩን መቀጠል" } }
+  explanation: { am: "በድካም እንቅልፍ የሚሰማው አሽከርካሪ ማሽከርከሩን አቁሞ ለተወሰነ ሰዓት እንዲተኛ ይመከራል። (📖 2.8.5.1)" }

@@ -1,0 +1,80 @@
+# Questions whose primary book section is 5.8 (identifying start and destination: direction signs).
+# Written in our own words against facts/5.8.md. Upserted by code.
+
+- code: q-5.8-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8-F01"
+  text: { am: "አሽከርካሪዎች የጉዟቸውን መነሻና መድረሻ በትክክል ለማወቅ በጉዞ ላይ ምን ማድረግ አለባቸው?" }
+  options:
+    - { text: { am: "የአቅጣጫ ጠቋሚ ምልክቶችን በትኩረት እየተመለከቱ ማሽከርከር" }, correct: true }
+    - { text: { am: "ምልክቶቹን ሳያዩ ከፊት ያለውን ተሽከርካሪ ብቻ መከተል" } }
+    - { text: { am: "ምልክቶችን ትተው በራሳቸው ግምትና ትውስታ ማሽከርከር" } }
+    - { text: { am: "በእያንዳንዱ መገናኛ ላይ ቆሞ አቅጣጫውን ተሳፋሪዎችን መጠየቅ" } }
+  explanation: { am: "በጉዞ ላይ የተለያዩ ከተሞችና አገናኝ መንገዶች ስለሚያጋጥሙ አሽከርካሪዎች የአቅጣጫ ጠቋሚ ምልክቶችን በትኩረት እየተመለከቱ ይነዳሉ። (📖 5.8)" }
+
+- code: q-5.8-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8-F02"
+  text: { am: "ትክክለኛውን የመነሻና የመድረሻ አመልካች ምልክቶች ተከትሎ ማሽከርከር ምን ይቀንሳል?" }
+  options:
+    - { text: { am: "አቅጣጫ በመሳት የሚባክን ጊዜና ነዳጅ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን ዓመታዊ የኢንሹራንስ ክፍያ" } }
+    - { text: { am: "የአሽከርካሪውን የመንጃ ፈቃድ እድሳት ጊዜ" } }
+    - { text: { am: "የተሽከርካሪውን የመጫን አቅም" } }
+  explanation: { am: "ትክክለኛዎቹን ምልክቶች የሚከተል አሽከርካሪ አቅጣጫ ስለማይስት አላስፈላጊ ጊዜና ነዳጅ አያባክንም። (📖 5.8)" }
+
+- code: q-5.8-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8-F03"
+  text: { am: "የአውቶቡስ አሽከርካሪ የመድረሻ አመልካች ምልክቶችን በትክክል ተከትሎ ማሽከርከሩ ለተሳፋሪዎች ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ተሳፋሪዎች እንዳይጉላሉ ያደርጋል" }, correct: true }
+    - { text: { am: "የተሳፋሪዎችን ትኬት ዋጋ ይጨምራል" } }
+    - { text: { am: "ተሳፋሪዎች እቃቸውን እንዲጠብቁ ያስገድዳል" } }
+    - { text: { am: "ተሳፋሪዎች በፈለጉበት ቦታ እንዲወርዱ ያስችላል" } }
+  explanation: { am: "አቅጣጫ ሳይሳት ትክክለኛውን መስመር መከተል ጊዜና ነዳጅ ከመቆጠቡም በላይ ተሳፋሪዎች እንዳይጉላሉ ያደርጋል። (📖 5.8)" }
+
+- code: q-5.8-004
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.8"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.8-F04"
+  text: { am: "አሽከርካሪዎች የመነሻና የመድረሻ አቅጣጫ አመልካቾችን በግልጽ ሳይረዱ ጉዞ መጀመር ይችላሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አሽከርካሪዎች የመነሻና የመድረሻ አቅጣጫ አመልካቾችን በግልጽ ሳይረዱ መጓዝ የለባቸውም። (📖 5.8)" }
+
+- code: q-5.8-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.8"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.8-F02 fact:5.8-F03"
+  text: { am: "አንድ አሽከርካሪ በመገናኛው ላይ የነበረውን የአቅጣጫ ጠቋሚ ምልክት ሳያስተውል አልፎ መንገድ ሳተ። ይህ ምን ሊያስከትል ይችላል?" }
+  options:
+    - { text: { am: "የጊዜና የነዳጅ ብክነትና የተሳፋሪዎች መጉላላት" }, correct: true }
+    - { text: { am: "የጉዞው ርቀት ማጠርና ከፍተኛ የነዳጅ መቆጠብ" } }
+    - { text: { am: "ተሳፋሪዎች ከተያዘው ሰዓት ቀድመው መድረሻቸው ላይ መድረስ" } }
+    - { text: { am: "ምንም ዓይነት ተጽእኖ አይኖረውም" } }
+  explanation: { am: "አቅጣጫ መሳት ተጨማሪ ጊዜና ነዳጅ ያባክናል፤ ተሳፋሪዎችንም ያጉላላል። ለዚህ ነው ምልክቶቹን በትኩረት መከተል የሚያስፈልገው። (📖 5.8)" }

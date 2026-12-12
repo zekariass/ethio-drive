@@ -1,0 +1,144 @@
+# Questions whose primary book section is 6.6.2 (delivery documents and procedure).
+# Written in our own words against facts/6.6.2.md. Upserted by code.
+
+- code: q-6.6.2-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.2-F01"
+  text: { am: "ማራገፉ እንደተጠናቀቀ አሽከርካሪው ጭነቱን ለደንበኛው የሚያስረክበው በምን ተጠቅሞ ነው?" }
+  options:
+    - { text: { am: "በተገቢው የማስረከቢያ ሰነድ ወይም ቅጽ" }, correct: true }
+    - { text: { am: "በደንበኛውና በአሽከርካሪው የቃል ስምምነት ብቻ" } }
+    - { text: { am: "በተሽከርካሪው ሊብሬ (ሰነድ)" } }
+    - { text: { am: "በአሽከርካሪው መንጃ ፈቃድና መታወቂያ ቅጂ" } }
+  explanation: { am: "ማራገፉ እንደተጠናቀቀ አሽከርካሪው ተገቢውን የማስረከቢያ ሰነድ ወይም ቅጽ ተጠቅሞ ጭነቱን ለደንበኛው ያስረክባል። (📖 6.6.2)" }
+
+- code: q-6.6.2-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.2-F02"
+  text: { am: "ጭነቱን ከማስረከብ በፊት በምን በምን መለየትና መቁጠር ያስፈልጋል?" }
+  options:
+    - { text: { am: "በዓይነት፣ በመለያ ቁጥርና በመጠን" }, correct: true }
+    - { text: { am: "በቀለም፣ በሽታና በጣዕም" } }
+    - { text: { am: "በዋጋ፣ በአምራች ስምና በተመረተበት ሀገር" } }
+    - { text: { am: "በባለቤት፣ በገዢና በሻጭ ስምና አድራሻ" } }
+  explanation: { am: "ከማስረከቡ በፊት ጭነቱ እንደየዓይነቱ በዓይነት፣ በመለያ ቁጥርና በመጠን ተለይቶ መቆጠርና መቆጣጠር አለበት። (📖 6.6.2)" }
+
+- code: q-6.6.2-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.2-F03"
+  text: { am: "ጭነት ሊበላሽ ወይም ሊጎዳ የሚችለው በየትኛው ወቅት ነው?" }
+  options:
+    - { text: { am: "በመጫን፣ በጉዞና በማራገፍ ወቅት" }, correct: true }
+    - { text: { am: "በመጫንና በጉዞ ወቅት ብቻ" } }
+    - { text: { am: "በጉዞና በማራገፍ ወቅት ብቻ" } }
+    - { text: { am: "በመጫንና በማራገፍ ወቅት ብቻ" } }
+  explanation: { am: "ጭነት በመጫን፣ በጉዞና በማራገፍ ወቅት በተለያዩ ምክንያቶች ሊበላሽ ወይም ሊጎዳ ይችላል። (📖 6.6.2)" }
+
+- code: q-6.6.2-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.2-F04"
+  text: { am: "የተጎዱ ወይም የተበላሹ ጭነቶች ሲያጋጥሙ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በመለያ ወይም በስም ከጉዳት መጠናቸው ጋር መዝግቦ ማስረከብ" }, correct: true }
+    - { text: { am: "ከሌሎቹ ጤናማ ጭነቶች ጋር ቀላቅሎ ምንም ሳይመዘግብ ማስረከብ" } }
+    - { text: { am: "የተጎዱትን ደብቆ ያልተጎዱትን ብቻ ቆጥሮ ማስረከብ" } }
+    - { text: { am: "ጉዳቱን ሳይመዘግብ ለደንበኛው በቃል ብቻ መንገር" } }
+  explanation: { am: "አሽከርካሪው የተጎዱ ጭነቶችን ብዛት በመለያ ቁጥራቸው ወይም በስማቸው ከጉዳታቸው መጠን ጋር ለይቶ መመዝገብና ማስረከብ አለበት። (📖 6.6.2)" }
+
+- code: q-6.6.2-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.2-F05"
+  text: { am: "የተጎዱ ጭነቶችን ለይቶ መመዝገብና ማስረከብ ለምን ይጠቅማል?" }
+  options:
+    - { text: { am: "ከደንበኛው ጋር ሊፈጠር የሚችልን አለመተማመን ያስወግዳል" }, correct: true }
+    - { text: { am: "የአሽከርካሪውን ወርሃዊ ደመወዝ ይጨምራል" } }
+    - { text: { am: "ለቀጣዩ ጉዞ የጭነት ፈቃድ ማውጣት እንዳያስፈልግ ያደርጋል" } }
+    - { text: { am: "የተጎዳውን ጭነት ጠግኖ እንደገና በገበያ ለመሸጥ ያስችላል" } }
+  explanation: { am: "የተጎዱ ጭነቶችን በግልጽ መዝግቦ ማስረከብ ከደንበኛው ጋር ሊፈጠር የሚችልን አለመተማመን ያስወግዳል። (📖 6.6.2)" }
+
+- code: q-6.6.2-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.2-F06"
+  text: { am: "የማስረከቢያ ሰነዱ ተሞልቶ ሲጠናቀቅ ማን መፈረም አለበት?" }
+  options:
+    - { text: { am: "አሽከርካሪውም ደንበኛውም" }, correct: true }
+    - { text: { am: "አሽከርካሪው ብቻ" } }
+    - { text: { am: "ደንበኛው ብቻ" } }
+    - { text: { am: "የትራፊክ ፖሊስና የሚዛን ተቆጣጣሪ ብቻ" } }
+  explanation: { am: "የማስረከቢያ ሰነዱ ሲጠናቀቅ አሽከርካሪውም ደንበኛውም መፈረም አለባቸው። (📖 6.6.2)" }
+
+- code: q-6.6.2-007
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.6.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.6.2-F06"
+  text: { am: "በማስረከቢያ ሰነዱ ላይ ደንበኛው ብቻ ከፈረመ በቂ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በሰነዱ ላይ የአሽከርካሪውም የደንበኛውም ፊርማ መኖር አለበት። (📖 6.6.2)" }
+
+- code: q-6.6.2-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.2-F07"
+  text: { am: "በማስረከቢያ ሰነዱ ላይ የሁለቱም ወገኖች ፊርማ መኖሩ ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "መተማመንን ያሳድጋል፤ ሰነዱንም ህጋዊ ያደርገዋል" }, correct: true }
+    - { text: { am: "ሰነዱን ለሌላ ሰው ለመሸጥ ያስችላል" } }
+    - { text: { am: "ጭነቱን ከቀረጥ ነጻ ያደርገዋል" } }
+    - { text: { am: "ቀጣዩን ጭነት ያለ ምንም ተጨማሪ ፈቃድ ለመጫን ያስችላል" } }
+  explanation: { am: "የሁለቱም ፊርማ በሰነዱ ላይ መኖሩ በሁለቱ ወገኖች መካከል መተማመንን ያሳድጋል፤ ሰነዱንም ህጋዊ ያደርገዋል። (📖 6.6.2)" }
+
+- code: q-6.6.2-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.2-F02 fact:6.6.2-F04 fact:6.6.2-F06"
+  text: { am: "አንድ አሽከርካሪ 100 ካርቶን አራግፎ ሶስቱ መሰበራቸውን አየ። ትክክለኛው የማስረከብ ሂደት የቱ ነው?" }
+  options:
+    - { text: { am: "ቆጥሮ የተሰበሩትን ከጉዳታቸው ጋር መዝግቦ ከደንበኛው ጋር መፈረም" }, correct: true }
+    - { text: { am: "100ዎቹም ደህና እንደሆኑ በሰነዱ ላይ አስፍሮ ሰነዱን ብቻውን መፈረም" } }
+    - { text: { am: "የተሰበሩትን ደብቆ 97 ብቻ እንደተጫኑ በሰነዱ ላይ መመዝገብ" } }
+    - { text: { am: "ሰነድ ሳይሞላ ጭነቱን ለደንበኛው ትቶ በቃል ተሰናብቶ መሄድ" } }
+  explanation: { am: "ጭነቱ ተቆጥሮ የተጎዱት በመለያቸውና በጉዳታቸው መጠን መመዝገብ አለባቸው፤ ሰነዱም በአሽከርካሪውና በደንበኛው መፈረም አለበት። (📖 6.6.2)" }

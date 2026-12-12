@@ -1,0 +1,204 @@
+# Questions whose primary book section is 9.2.1 (mounting and riding position).
+# Written in our own words against the checklist facts/9.2.1.md. Upserted by code.
+
+- code: q-9.2.1-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.1-F01"
+  text: { am: "ሞተር ሳይክል ላይ በትክክል መውጣትና እጅን፣ ጉልበትንና እግርን በትክክለኛ ቦታ ማስቀመጥ ምን ይጠቅማል?" }
+  options:
+    - { text: { am: "ሚዛንን ጠብቆ በቀላሉ ለመቆጣጠር" }, correct: true }
+    - { text: { am: "በረጅም ጉዞ ላይ ብዙ ነዳጅ ለመቆጠብ" } }
+    - { text: { am: "ዳገት ሲወጣ የሞተሩን ዙር ለመጨመር" } }
+    - { text: { am: "ፍሬቻንና የግንባር መብራትን በፍጥነት ለማብራት" } }
+  explanation: { am: "ትክክለኛ አወጣጥና የእጅ፣ የጉልበትና የእግር አቀማመጥ ሚዛንን ጠብቆ ሞተር ሳይክሉን በቀላሉ ለመቆጣጠር ይረዳል። (📖 9.2.1)" }
+
+- code: q-9.2.1-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.1-F02"
+  text: { am: "ሞተር ሳይክል ላይ ለመውጣት የሚመከረው ትክክለኛ መንገድ የትኛው ነው?" }
+  options:
+    - { text: { am: "ራስን ከፍ አድርጎ መውጣት" }, correct: true }
+    - { text: { am: "መሪውን በእጅ ይዞ ሞተር ሳይክሉን በማዞር መውጣት" } }
+    - { text: { am: "ሞተሩን አስነስቶ ነዳጅ እየሰጡ መውጣት" } }
+    - { text: { am: "መቆሚያውን እንደ መወጣጫ ረግጦ መውጣት" } }
+  explanation: { am: "መሪውን በእጅ ተጠቅሞ ሞተር ሳይክሉን በሚያዞር መንገድ ሳይሆን ራስን ከፍ አድርጎ መውጣትን መለማመድ ያስፈልጋል። (📖 9.2.1)" }
+
+- code: q-9.2.1-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.1-F03"
+  text: { am: "ሞተረኛ ከመሪው ምን ያህል ርቆ መቀመጥ አለበት?" }
+  options:
+    - { text: { am: "እጆቹ በትንሹ ታጥፈው መሪውን በምቾት እንዲይዙ" }, correct: true }
+    - { text: { am: "እጆቹ ሙሉ በሙሉ ተዘርግተው እስኪደርሱ ድረስ ርቆ" } }
+    - { text: { am: "ለቁጥጥር እንዲመች ደረቱ መሪውን እስኪነካ ድረስ ተጠግቶ" } }
+    - { text: { am: "ክርኖቹ ጉልበቶቹን እስኪነኩ ድረስ ተጠግቶ" } }
+  explanation: { am: "እጆች በትንሹ ታጥፈው መሪውን በምቾት እንዲይዙ ከመሪው በቂ ርቀት ላይ መቀመጥ ያስፈልጋል። (📖 9.2.1)" }
+
+- code: q-9.2.1-004
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.1-F04"
+  text: { am: "ትክክለኛው የሰውነት አቀማመጥ እጆችን በማጠፍ መሪው ላይ ያሉትን መሳሪያዎች ለመጠቀም ያስችላል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ከመሪው በቂ ርቀት ላይ ሲቀመጡ እጆችን በማጠፍ መሪው ላይ ያሉትን መሳሪያዎች መጠቀም ይቻላል። (📖 9.2.1)" }
+
+- code: q-9.2.1-005
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.1-F05"
+  text: { am: "የመሪውን መያዣ ሻካራው ክፍል ላይ አጥብቆ መያዝና ተስማሚ ጓንት መጠቀም ምንን ለመከላከል ይረዳል?" }
+  options:
+    - { text: { am: "በድንገተኛ ሁኔታ ሳያስቡት ብዙ ነዳጅ መስጠትን" }, correct: true }
+    - { text: { am: "የሞተር ሳይክሉ መቆሚያ መሬት መንካትን" } }
+    - { text: { am: "እግር ከእግር ማስቀመጫ መንሸራተትን" } }
+    - { text: { am: "የግንባር መብራቱ መጥፋትን" } }
+  explanation: { am: "መያዣውን ሻካራው ክፍል ላይ ሳያወላውሉ አጥብቆ መያዝና ተስማሚ ጓንት መጠቀም በድንገተኛ ሁኔታ ሳያስቡት ብዙ ነዳጅ እንዳይሰጡ ይረዳል። (📖 9.2.1)" }
+
+- code: q-9.2.1-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.1-F05"
+  text: { am: "ሞተረኛ ድንገት ከፊቱ እንቅፋት አየ፤ እጁ ከመያዣው ላይ ስለተንሸራተተ ሳያስበው ነዳጅ መስጫውን ብዙ አዞረው። በመጽሐፉ መሰረት ይህን ለመከላከል የሚረዳው የትኛው ነው?" }
+  options:
+    - { text: { am: "መያዣውን ሻካራው ክፍል ላይ አጥብቆ መያዝና ተስማሚ ጓንት መጠቀም" }, correct: true }
+    - { text: { am: "ሚዛን ለመጠበቅ ጉልበቶችን ከነዳጅ ታንከሩ አርቆ መዘርጋት" } }
+    - { text: { am: "እግሮችን ከእግር ማስቀመጫው ላይ ማንሳት" } }
+    - { text: { am: "መሪውን በአንድ እጅ ብቻ ልቅ አድርጎ ጣቶችን ዘና አድርጎ መያዝ" } }
+  explanation: { am: "በድንገተኛ ሁኔታ ሳያስቡት ብዙ ነዳጅ እንዳይሰጥ መያዣውን ሻካራው ክፍል ላይ ሳያወላውሉ አጥብቆ መያዝና ተስማሚ ጓንት መጠቀም ይረዳል። (📖 9.2.1)" }
+
+- code: q-9.2.1-007
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.1-F07"
+  text: { am: "ሞተር ሳይክሉ ሲታጠፍ ሚዛን እንዲጠበቅ ለማገዝ ጉልበቶች የት መሆን አለባቸው?" }
+  options:
+    - { text: { am: "ከነዳጅ ታንከሩ ጎን ተጠግተው" }, correct: true }
+    - { text: { am: "ከነዳጅ ታንከሩ ርቀው ወደ ውጭ ተዘርግተው" } }
+    - { text: { am: "ከመሪው እጀታ በላይ ከፍ ብለው" } }
+    - { text: { am: "ከመቀመጫው ኋላ ወደ ውጭ ተዘርግተው" } }
+  explanation: { am: "ጉልበቶችን ከነዳጅ ታንከሩ ጎን ማስጠጋት ሞተር ሳይክሉ ሲታጠፍ ሚዛን እንዲጠበቅ ያግዛል። (📖 9.2.1)" }
+
+- code: q-9.2.1-008
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.1-F07"
+  text: { am: "ጉልበቶችን ከነዳጅ ታንከሩ አርቆ መዘርጋት ሞተር ሳይክሉ ሲታጠፍ ሚዛንን ለመጠበቅ ይረዳል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሚዛንን የሚያግዘው ጉልበቶችን ከነዳጅ ታንከሩ ጎን ማስጠጋት ነው። (📖 9.2.1)" }
+
+- code: q-9.2.1-009
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.1-F07 fact:9.2.1-F08"
+  text: { am: "አንድ ጀማሪ ሞተረኛ ሲታጠፍ ሚዛኑን ያጣል፤ ጉልበቶቹ ወደ ውጭ ተዘርግተው እግሮቹም ከእግር ማስቀመጫው ይንጠለጠላሉ። ምን ቢያስተካክል ይሻለዋል?" }
+  options:
+    - { text: { am: "ጉልበቶቹን ከነዳጅ ታንከሩ ጎን አስጠግቶ እግሮቹን በማስቀመጫው ላይ ማሳረፍ" }, correct: true }
+    - { text: { am: "ጉልበቶቹን ይበልጥ አርቆ ዘርግቶ እግሮቹን መሬት እያስነካ ቀስ ብሎ መሄድ" } }
+    - { text: { am: "ሲታጠፍ የሞተር ሳይክሉን መቆሚያ አውርዶ እንደ ሚዛን ድጋፍ መጠቀም" } }
+    - { text: { am: "ከመሪው ርቆ ተቀምጦ እጆቹን ሙሉ በሙሉ መዘርጋት" } }
+  explanation: { am: "ጉልበቶችን ከነዳጅ ታንከሩ ጎን ማስጠጋት ሲታጠፉ ሚዛን እንዲጠበቅ ያግዛል፤ እግሮችን በትክክለኛው ማስቀመጫ ላይ ማሳረፍም ሚዛንን ጠብቆ ለማሽከርከር ይረዳል። በጉዞ ላይ መቆሚያው መሬት መንካት የለበትም። (📖 9.2.1)" }
+
+- code: q-9.2.1-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.1-F08 fact:9.2.1-F09"
+  text: { am: "እግሮችን በትክክለኛው የእግር ማስቀመጫ ላይ ማሳረፍ ከሚሰጣቸው ጥቅሞች መካከል የማይገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሞተሩን ዙር መጨመር" }, correct: true }
+    - { text: { am: "ሚዛንን ጠብቆ ማሽከርከር" } }
+    - { text: { am: "እግር እንቅፋት እንዳይሆን ማድረግ" } }
+    - { text: { am: "ፍሬንና ማርሽን በፍጥነት መጠቀም" } }
+  explanation: { am: "እግሮችን በትክክለኛው ማስቀመጫ ላይ ማሳረፍ ሚዛንን ይጠብቃል፣ እግር እንቅፋት እንዳይሆንና አደጋ እንዳያጋጥም ያደርጋል፣ ፍሬንና ማርሽን በፍጥነት ለመጠቀም ያስችላል። ከሞተር ዙር ጋር ግን ግንኙነት የለውም። (📖 9.2.1)" }
+
+- code: q-9.2.1-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.1-F09"
+  text: { am: "ሞተረኛው በጉዞ ላይ እግሩን ከእግር ማስቀመጫው አንስቶ ቢያንጠለጥል ምን ችግር ሊፈጠር ይችላል?" }
+  options:
+    - { text: { am: "ሞተር ሳይክሉን መቆጣጠር ሊያስቸግረው ይችላል" }, correct: true }
+    - { text: { am: "የግንባር መብራቱ ከረጅም ወደ አጭር ሊቀየር ይችላል" } }
+    - { text: { am: "የማርሽ ሁኔታ አመልካቹ በአረንጓዴ መብራት ሊያበራ ይችላል" } }
+    - { text: { am: "የታኮ ሜትሩ መርፌ ቀዩን መስመር አልፎ ሊሄድ ይችላል" } }
+  explanation: { am: "እግር በትክክለኛው ማስቀመጫ ላይ ሲያርፍ እንቅፋት አይሆንም፣ አደጋን ይከላከላል፣ ሞተር ሳይክሉን መቆጣጠርም ቀላል ይሆናል። (📖 9.2.1)" }
+
+- code: q-9.2.1-012
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2.1-F10"
+  text: { am: "በጉዞ ላይ የሞተር ሳይክሉን መቆሚያ (ማስደገፊያ) በተመለከተ ምን መጠንቀቅ ያስፈልጋል?" }
+  options:
+    - { text: { am: "መሬት እንዳይነካ መጠንቀቅ" }, correct: true }
+    - { text: { am: "ወደ ታች ወርዶ መሬት እየነካ እንዲሄድ ማድረግ" } }
+    - { text: { am: "እንደ እግር ማስቀመጫ መጠቀም" } }
+    - { text: { am: "ሚዛን እንዲጠብቅ ወደ ጎን እንዲዘረጋ ማድረግ" } }
+  explanation: { am: "በጉዞ ላይ የሞተር ሳይክሉ መቆሚያ (ማስደገፊያ) መሬት እንዳይነካ መጠንቀቅ ያስፈልጋል። (📖 9.2.1)" }
+
+- code: q-9.2.1-013
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2.1-F10"
+  text: { am: "በጉዞ ላይ የሞተር ሳይክሉ መቆሚያ መሬት ቢነካ ችግር የለውም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በጉዞ ላይ የሞተር ሳይክሉ መቆሚያ (ማስደገፊያ) መሬት እንዳይነካ መጠንቀቅ ያስፈልጋል። (📖 9.2.1)" }

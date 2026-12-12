@@ -1,0 +1,302 @@
+# Questions whose primary book section is 9.2 (dashboard instruments).
+# Written in our own words against the checklist facts/9.2.md. Upserted by code.
+
+- code: q-9.2-001
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F01"
+  text: { am: "በሞተር ሳይክል ዳሽ ቦርድ ላይ ያሉ አመልካቾች ዋና ተግባር ምንድን ነው?" }
+  options:
+    - { text: { am: "ለአሽከርካሪው መረጃ መስጠት" }, correct: true }
+    - { text: { am: "አደጋ ሲቃረብ ሞተር ሳይክሉን በራሳቸው ማቆም" } }
+    - { text: { am: "እንደ ፍጥነቱ ማርሽን በራሳቸው መቀየር" } }
+    - { text: { am: "ለትራፊክ ፖሊስ የፍጥነትና የጉዞ መረጃ መላክ" } }
+  explanation: { am: "የዳሽ ቦርድ አመልካቾች ስለ ፍሬቻ፣ ማርሽ፣ ፍጥነት፣ የተጓዘ ርቀት፣ የሞተር ዙርና የግንባር መብራት ሁኔታ ለአሽከርካሪው መረጃ ይሰጣሉ። (📖 9.2)" }
+
+- code: q-9.2-002
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F02"
+  text: { am: "የፍሬቻ (የጎን መብራት) አመልካች ለአሽከርካሪው ምን ያሳያል?" }
+  options:
+    - { text: { am: "ፍሬቻው የበራበትን አቅጣጫና ከተጠቀመ በኋላ ያለበትን ሁኔታ" }, correct: true }
+    - { text: { am: "ማርሹ ዜሮ (ነጻ) ላይ መሆኑን በአረንጓዴ መብራት እያበራ" } }
+    - { text: { am: "የግንባር መብራቱ እየሰራ መሆኑንና አጭር ወይም ረጅም መሆኑን" } }
+    - { text: { am: "ሞተሩ በደቂቃ ስንት ጊዜ እንደሚዞርና የቀይ መስመሩን ወሰን" } }
+  explanation: { am: "የፍሬቻ አመልካች ያበሩት ፍሬቻ ወደሚፈለገው አቅጣጫ መሆኑንና ከተጠቀሙበት በኋላ ያለበትን ሁኔታ ያሳያል። (📖 9.2)" }
+
+- code: q-9.2-003
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F02"
+  text: { am: "ሞተረኛ ወደ ቀኝ ታጥፎ ከጨረሰ በኋላ ዳሽ ቦርዱ ላይ የፍሬቻ አመልካቹ አሁንም ብልጭ ድርግም እያለ ነው። ይህ ምን ያሳያል?" }
+  options:
+    - { text: { am: "ፍሬቻው አሁንም በርቶ እንዳለ" }, correct: true }
+    - { text: { am: "ማርሹ ዜሮ ላይ እንደሆነ" } }
+    - { text: { am: "የግንባር መብራቱ ረጅም እንደሆነ" } }
+    - { text: { am: "ሞተሩ ከሚገባው በላይ እየዞረ እንደሆነ" } }
+  explanation: { am: "የፍሬቻ አመልካች ፍሬቻውን ከተጠቀሙበት በኋላም ያለበትን ሁኔታ ያሳያል፤ አመልካቹ ብልጭ ድርግም ማለቱ ከቀጠለ ፍሬቻው አሁንም በርቷል ማለት ነው። (📖 9.2)" }
+
+- code: q-9.2-004
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F03"
+  text: { am: "የማርሽ ሁኔታ አመልካች ማርሹ ዜሮ (ነጻ) ላይ መሆኑን በምን ቀለም መብራት ያሳውቃል?" }
+  options:
+    - { text: { am: "በአረንጓዴ" }, correct: true }
+    - { text: { am: "በብርቱካናማ" } }
+    - { text: { am: "በቢጫ" } }
+    - { text: { am: "በሰማያዊ" } }
+  explanation: { am: "የማርሽ ሁኔታ አመልካች ማርሹ ዜሮ (ነጻ) ላይ መሆኑን በአረንጓዴ መብራት ያሳውቃል። (📖 9.2)" }
+
+- code: q-9.2-005
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2-F03"
+  text: { am: "የማርሽ ሁኔታ አመልካች ማርሹ ዜሮ ላይ መሆኑን በቀይ መብራት ያሳውቃል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ማርሹ ዜሮ (ነጻ) ላይ መሆኑን የሚያሳውቀው በአረንጓዴ መብራት ነው። (📖 9.2)" }
+
+- code: q-9.2-006
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F03"
+  text: { am: "ሞተረኛ ሞተሩን ከማስነሳቱ በፊት ማርሹ ዜሮ (ነጻ) ላይ መሆኑን ከዳሽ ቦርዱ ማረጋገጥ ፈለገ። የትኛውን አመልካች ይመለከታል?" }
+  options:
+    - { text: { am: "የማርሽ ሁኔታ አመልካቹን" }, correct: true }
+    - { text: { am: "በቀይ የተሰመረውን የታኮ ሜትር ወሰን" } }
+    - { text: { am: "ብልጭ ድርግም የሚለውን የፍሬቻ (የጎን መብራት) አመልካች" } }
+    - { text: { am: "ወደ ዜሮ የሚመለሰውን የትሪፕ ኦዶ ሜትር ቆጣሪ" } }
+  explanation: { am: "ማርሹ ዜሮ (ነጻ) ላይ መሆኑን የሚያሳውቀው የማርሽ ሁኔታ አመልካች ሲሆን የሚያበራውም በአረንጓዴ መብራት ነው። (📖 9.2)" }
+
+- code: q-9.2-007
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F04"
+  text: { am: "ስፒዶ ሜትር (ፍጥነት መለኪያ) ምን ያሳያል?" }
+  options:
+    - { text: { am: "ሞተር ሳይክሉ በሰዓት ስንት ኪሎ ሜትር እየተጓዘ እንዳለ" }, correct: true }
+    - { text: { am: "ሞተሩ በደቂቃ ስንት ጊዜ እንደሚዞር" } }
+    - { text: { am: "ከመነሻ እስከ መድረሻ በአንድ ጉዞ የተሸፈነውን ርቀት" } }
+    - { text: { am: "ሞተር ሳይክሉ ከተመረተ ጀምሮ የተጓዘውን ጠቅላላ ርቀት" } }
+  explanation: { am: "ስፒዶ ሜትር ሞተር ሳይክሉ በሰዓት ስንት ኪሎ ሜትር እየተጓዘ እንዳለ ያሳያል። (📖 9.2)" }
+
+- code: q-9.2-008
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F04"
+  text: { am: "ሞተር ሳይክሉ በሰዓት ስንት ኪሎ ሜትር እየተጓዘ እንዳለ የሚያሳየው መሳሪያ የትኛው ነው?" }
+  options:
+    - { text: { am: "ስፒዶ ሜትር" }, correct: true }
+    - { text: { am: "ታኮ ሜትር" } }
+    - { text: { am: "ኦዶ ሜትር" } }
+    - { text: { am: "ትሪፕ ኦዶ ሜትር" } }
+  explanation: { am: "ፍጥነትን በሰዓት በኪሎ ሜትር የሚያሳየው ስፒዶ ሜትር (ፍጥነት መለኪያ) ነው። (📖 9.2)" }
+
+- code: q-9.2-009
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F05"
+  text: { am: "አሽከርካሪው ከፍጥነት መለኪያ ያገኘውን መረጃ ከምን ጋር አገናዝቦ ፍጥነቱን ማስተካከል አለበት?" }
+  options:
+    - { text: { am: "ከአየር ሁኔታው፣ ከመልክዓ ምድሩና ከመንገዱ የፍጥነት ወሰን ጋር" }, correct: true }
+    - { text: { am: "ከሌሎች ተሽከርካሪዎች ፍጥነት፣ ከተሳፋሪው ፍላጎትና ከሰዓቱ ጋር" } }
+    - { text: { am: "ከሞተሩ ከፍተኛ አቅም፣ ከነዳጁ መጠንና ከጎማው ዕድሜ ጋር" } }
+    - { text: { am: "ከቀረው ርቀት፣ ከቀጠሮው ሰዓትና ከመንገዱ ርዝመት ጋር" } }
+  explanation: { am: "አሽከርካሪው የፍጥነት መለኪያውን መረጃ ከአካባቢው የአየር ሁኔታ፣ ከመልክዓ ምድሩና ከመንገዱ የፍጥነት ወሰን ጋር አገናዝቦ ፍጥነቱን ማስተካከል አለበት። (📖 9.2)" }
+
+- code: q-9.2-010
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F06"
+  text: { am: "በአንድ ጉዞ የተሸፈነውን ርቀት የሚያሳየው መሳሪያ የትኛው ነው?" }
+  options:
+    - { text: { am: "ትሪፕ ኦዶ ሜትር" }, correct: true }
+    - { text: { am: "ኦዶ ሜትር" } }
+    - { text: { am: "ታኮ ሜትር" } }
+    - { text: { am: "የማርሽ ሁኔታ አመልካች" } }
+  explanation: { am: "ትሪፕ ኦዶ ሜትር (የጉዞ ርቀት መለኪያ) በአንድ ጉዞ የተሸፈነውን ርቀት ያሳያል። (📖 9.2)" }
+
+- code: q-9.2-011
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F07"
+  text: { am: "አንድ ሞተረኛ ከቤቱ እስከ ስራ ቦታው ያለውን ርቀት መለካት ፈለገ። ጉዞ ከመጀመሩ በፊት ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የትሪፕ ኦዶ ሜትሩን ቆጣሪ ወደ ዜሮ መመለስ" }, correct: true }
+    - { text: { am: "የኦዶ ሜትሩን ጠቅላላ ቆጣሪ ወደ ዜሮ መመለስ" } }
+    - { text: { am: "የታኮ ሜትሩን ቀይ መስመር መመልከት" } }
+    - { text: { am: "ማርሹን ዜሮ አድርጎ ስፒዶ ሜትሩን መመልከት" } }
+  explanation: { am: "የአንድን ቦታ ርቀት ለመለካት ጉዞ ከመጀመሩ በፊት የትሪፕ ኦዶ ሜትሩን ቆጣሪ ወደ ዜሮ መልሶ ከመጀመሪያው እንዲቆጥር ማድረግ ያስፈልጋል። ኦዶ ሜትሩ ግን ከተመረተ ጀምሮ ያለውን ጠቅላላ ርቀት ይመዘግባል። (📖 9.2)" }
+
+- code: q-9.2-012
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F08"
+  text: { am: "ኦዶ ሜትር (ጠቅላላ ርቀት መለኪያ) ምን ይመዘግባል?" }
+  options:
+    - { text: { am: "ሞተር ሳይክሉ ከተመረተ ጀምሮ የተጓዘውን ጠቅላላ ርቀት" }, correct: true }
+    - { text: { am: "ከመነሻው ጀምሮ በአንድ ጉዞ የተሸፈነውን ርቀት" } }
+    - { text: { am: "ሞተሩ በደቂቃ የሚዞረውን ዙርና የቀዩን መስመር ወሰን" } }
+    - { text: { am: "ሞተር ሳይክሉ በሰዓት የሚጓዘውን ኪሎ ሜትር" } }
+  explanation: { am: "ኦዶ ሜትር ሞተር ሳይክሉ ከተመረተበት ጊዜ ጀምሮ እስካሁን የተጓዘውን ጠቅላላ ርቀት በኪሎ ሜትር ይመዘግባል። (📖 9.2)" }
+
+- code: q-9.2-013
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F09"
+  text: { am: "የሞተር ሳይክሉን የሰርቪስና የጥገና ጊዜ በትክክል ለመከታተል የሚጠቅመው የትኛው መሳሪያ ነው?" }
+  options:
+    - { text: { am: "ኦዶ ሜትር" }, correct: true }
+    - { text: { am: "ታኮ ሜትር" } }
+    - { text: { am: "የማርሽ ሁኔታ አመልካች" } }
+    - { text: { am: "የፍሬቻ አመልካች" } }
+  explanation: { am: "ኦዶ ሜትር የተጓዘውን ጠቅላላ ርቀት ስለሚመዘግብ የሰርቪስና የጥገና ጊዜን በትክክል ለመከታተል ይጠቅማል። (📖 9.2)" }
+
+- code: q-9.2-014
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F10"
+  text: { am: "ታኮ ሜትር (የሞተር ዙር አመልካች) ምን ያሳያል?" }
+  options:
+    - { text: { am: "ሞተሩ በደቂቃ ስንት ጊዜ እንደሚዞር" }, correct: true }
+    - { text: { am: "ሞተር ሳይክሉ በሰዓት ስንት ኪሎ ሜትር እንደሚጓዝ" } }
+    - { text: { am: "በአንድ ጉዞ የተሸፈነውን ርቀት በኪሎ ሜትር" } }
+    - { text: { am: "ማርሹ ዜሮ (ነጻ) ላይ መሆኑንና አለመሆኑን" } }
+  explanation: { am: "ታኮ ሜትር ሞተሩ በደቂቃ ስንት ጊዜ እንደሚዞር ያሳያል። (📖 9.2)" }
+
+- code: q-9.2-015
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F10"
+  text: { am: "ሞተሩ በደቂቃ የሚዞረውን የዙር ብዛት የሚያሳየው መሳሪያ የትኛው ነው?" }
+  options:
+    - { text: { am: "ታኮ ሜትር" }, correct: true }
+    - { text: { am: "ስፒዶ ሜትር" } }
+    - { text: { am: "ኦዶ ሜትር" } }
+    - { text: { am: "ትሪፕ ኦዶ ሜትር" } }
+  explanation: { am: "የሞተር ዙር አመልካች (ታኮ ሜትር) ሞተሩ በደቂቃ ስንት ጊዜ እንደሚዞር ያሳያል። (📖 9.2)" }
+
+- code: q-9.2-016
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F11"
+  text: { am: "በታኮ ሜትር ላይ በቀይ ቀለም የተሰመረው መስመር ዓላማ ምንድን ነው?" }
+  options:
+    - { text: { am: "ሞተሩ ከሚገባው በላይ እንዳይዞር ወሰኑን ለማሳየት" }, correct: true }
+    - { text: { am: "ማርሹ ዜሮ ላይ መሆኑን ለማሳየት" } }
+    - { text: { am: "በከተማ ውስጥ የሚፈቀደውን የመንገዱን የፍጥነት ወሰን ለማሳየት" } }
+    - { text: { am: "የሞተር ዘይት የሚቀየርበት የሰርቪስ ጊዜ መድረሱን ለማሳየት" } }
+  explanation: { am: "ታኮ ሜትሩ አሽከርካሪው ሞተሩን ከሚገባው በላይ እንዳያዞረው በቀይ ቀለም የተሰመረ የመጨረሻ ወሰን አለው። (📖 9.2)" }
+
+- code: q-9.2-017
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F11"
+  text: { am: "ሞተረኛ ዳገት ሲወጣ የታኮ ሜትሩ መርፌ ቀዩ መስመር ላይ ደረሰ። ይህ ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ሞተሩ የሚፈቀደው የመጨረሻ ዙር ወሰን ላይ መድረሱን" }, correct: true }
+    - { text: { am: "ሞተር ሳይክሉ የመንገዱን የፍጥነት ወሰን ማለፉን" } }
+    - { text: { am: "ማርሹ ዜሮ ላይ መግባቱን" } }
+    - { text: { am: "የግንባር መብራቱ መጥፋቱን" } }
+  explanation: { am: "በታኮ ሜትሩ ላይ ያለው ቀይ መስመር የሞተር ዙሩ የመጨረሻ ወሰን ነው፤ ሞተሩን ከዚያ በላይ ማዞር አይገባም። (📖 9.2)" }
+
+- code: q-9.2-018
+  type: SINGLE_CHOICE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:9.2-F12"
+  text: { am: "የግንባር መብራት አመልካች ለአሽከርካሪው የሚያሳየው ምንድን ነው?" }
+  options:
+    - { text: { am: "መብራቱ እየሰራ መሆኑንና አጭር ወይም ረጅም መሆኑን" }, correct: true }
+    - { text: { am: "የበራው ፍሬቻ ወደየትኛው አቅጣጫ እንደሆነ" } }
+    - { text: { am: "ማርሹ ዜሮ ላይ መሆኑን በአረንጓዴ መብራት" } }
+    - { text: { am: "ሞተሩ በደቂቃ የሚዞረውን የዙር ብዛት" } }
+  explanation: { am: "የግንባር መብራት አመልካች መብራቱ እየሰራ መሆኑንና አለመሆኑን፣ እንዲሁም አጭር ወይም ረጅም መብራት መሆኑን ያሳያል። (📖 9.2)" }
+
+- code: q-9.2-019
+  type: TRUE_FALSE
+  topic: motorcycle
+  sections: ["9.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:9.2-F12"
+  text: { am: "የግንባር መብራት አመልካች የግንባር መብራቱ አጭር ወይም ረጅም መሆኑን ያሳያል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አመልካቹ መብራቱ እየሰራ መሆኑንና አጭር ወይም ረጅም መሆኑን ያሳያል። (📖 9.2)" }

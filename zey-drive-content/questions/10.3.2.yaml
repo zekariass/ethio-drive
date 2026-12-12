@@ -1,0 +1,820 @@
+# Questions whose primary book section is 10.3.2 (overtaking, letting others overtake, passing, changing direction, junctions).
+# Written in our own words against facts/10.3.2.md. Upserted by code.
+
+- code: q-10.3.2-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F02"
+  text: { am: "ባለሁለት አቅጣጫ ጠባብ መንገድ ላይ ለመቅደም ከመነሳትዎ በፊት የማንን ፍጥነት ማገናዘብና መገመት ያስፈልጋል?" }
+  options:
+    - { text: { am: "ከፊት በተቃራኒ የሚመጣውን ተሽከርካሪ" }, correct: true }
+    - { text: { am: "ከኋላ በቅርብ ርቀት የሚከተለውን ተሽከርካሪ ብቻ" } }
+    - { text: { am: "በመንገዱ ዳር የቆሙትን ተሽከርካሪዎች" } }
+    - { text: { am: "በጎን መጋቢ መንገድ ላይ የሚሄዱትን ተሽከርካሪዎች" } }
+  explanation: { am: "በባለሁለት አቅጣጫ ጠባብ መንገድ ላይ ከመቅደም በፊት ከፊት በተቃራኒ አቅጣጫ የሚመጣውን ተሽከርካሪ ፍጥነት ማገናዘብና መገመት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F03"
+  text: { am: "ለመቅደም ሲዘጋጁ ከኋላና ከጎን ተሽከርካሪ አለመኖሩን በየትኞቹ ስፖኪዮዎች ማረጋገጥ ያስፈልጋል?" }
+  options:
+    - { text: { am: "በግራና በመሃል ስፖኪዮ" }, correct: true }
+    - { text: { am: "በቀኝና በመሃል ስፖኪዮ" } }
+    - { text: { am: "በቀኝ ስፖኪዮ ብቻ" } }
+    - { text: { am: "በመሃል ስፖኪዮ ብቻ" } }
+  explanation: { am: "መቅደም የሚደረገው በግራ በኩል ስለሆነ ከኋላና ከጎን ተሽከርካሪ አለመኖሩን በግራና በመሃል ስፖኪዮ ማረጋገጥ ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F04"
+  text: { am: "ለመቅደም ሲዘጋጁ ከያዙት ረድፍ ትንሽ ወደ ግራ ወጣ የሚባለው ለምንድን ነው?" }
+  options:
+    - { text: { am: "የሚመጣ ተሽከርካሪ እንዳለና የፊተኛው ሊቀድም እንደሆነ ለማየት" }, correct: true }
+    - { text: { am: "ከኋላ የሚከተሉ ተሽከርካሪዎች በሙሉ ፍጥነታቸውን እንዲቀንሱ ለማሳወቅ" } }
+    - { text: { am: "የፊተኛው ተሽከርካሪ ወደ መንገዱ ቀኝ ጠርዝ እንዲጠጋ ለማስገደድ" } }
+    - { text: { am: "ፍጥነትን በደንብ ለመጨመር የሚያስችል ሰፊ ቦታ ለማግኘት" } }
+  explanation: { am: "ትንሽ ወደ ግራ ወጣ በማለት ከፊት የሚመጣ ሌላ ተሽከርካሪ መኖር አለመኖሩንና ከፊት ያለው ተሽከርካሪም ሌላን ለመቅደም አለመሞከሩን ማረጋገጥ ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F05"
+  text: { am: "ለመቅደም ሲዘጋጁ የትኛውን ፍሬቻ ማሳየት ያስፈልጋል?" }
+  options:
+    - { text: { am: "የግራ ፍሬቻ" }, correct: true }
+    - { text: { am: "የቀኝ ፍሬቻ" } }
+    - { text: { am: "የአደጋ ጊዜ መብራት (ሁለቱንም ፍሬቻ)" } }
+    - { text: { am: "ምንም ፍሬቻ ማሳየት አያስፈልግም" } }
+  explanation: { am: "ለመቅደም በቂ ጊዜና ርቀት ቀድሞ የግራ ፍሬቻ ማሳየት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-005
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.2-F05"
+  text: { am: "ለመቅደም የሚያሳዩት ፍሬቻ በቂ ጊዜና ርቀት ቀድሞ መሰጠት አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። መስታወትን ተመልክቶ ትክክለኛውን ምልክት በበቂ ጊዜና ርቀት መስጠት ሌሎች ዓላማዎን አስቀድመው እንዲረዱ ያደርጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F06"
+  text: { am: "ለመቅደም ሲዘጋጁ ለፊተኛው ተሽከርካሪ በጥሩንባ ወይም በመብራት ማስጠንቀቂያ የሚሰጡት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ድንገት አቅጣጫ ቀይሮ አደጋ እንዳያደርስ" }, correct: true }
+    - { text: { am: "ፍጥነቱን ጨምሮ መንገዱን ቶሎ እንዲለቅ" } }
+    - { text: { am: "ከመንገዱ ዳር ቆሞ ቅድሚያ እንዲሰጥዎ ለማስገደድ" } }
+    - { text: { am: "የግንባርና የኋላ መብራቱን እንዲያበራ ለማሳሰብ" } }
+  explanation: { am: "ከፊት ያለው ተሽከርካሪ እየተቀደመ መሆኑን ሳያውቅ ድንገት አቅጣጫ ቀይሮ አደጋ እንዳያደርስ በጥሩንባ ወይም በመብራት ማስጠንቀቂያ ይሰጠዋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F07"
+  text: { am: "ባለሁለት አቅጣጫ መንገድ ላይ መቅደም የሚቻለው ሁለቱን አቅጣጫዎች የሚለየው መስመር ምን ዓይነት ሲሆን ነው?" }
+  options:
+    - { text: { am: "የተቆራረጠ መስመር" }, correct: true }
+    - { text: { am: "ድፍን መስመር" } }
+    - { text: { am: "ድርብ ድፍን መስመር" } }
+    - { text: { am: "ቢጫ ድፍን መስመር" } }
+  explanation: { am: "መንገዱ ባለሁለት አቅጣጫ ከሆነ ከመቅደም በፊት ሁለቱን አቅጣጫዎች የሚለየው መስመር የተቆራረጠ መሆኑን ማረጋገጥ ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F08"
+  text: { am: "በአገራችን ሌላ ተሽከርካሪን መቅደም የሚቻለው በየትኛው በኩል ነው?" }
+  options:
+    - { text: { am: "በግራ በኩል" }, correct: true }
+    - { text: { am: "በቀኝ በኩል" } }
+    - { text: { am: "በሁለቱም በኩል" } }
+    - { text: { am: "ሰፊ ቦታ ባለበት በማንኛውም በኩል" } }
+  explanation: { am: "በአገራችን መቅደም የሚቻለው በግራ በኩል ብቻ ነው። (📖 10.3.2)" }
+
+- code: q-10.3.2-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F09"
+  text: { am: "ለመቅደም የግራ ፍሬቻ ካሳዩና ማስጠንቀቂያ ከሰጡ በኋላ፣ መሪውን አዙረው ከመቅደምዎ በፊት ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "አካባቢውን በድጋሚ በስፖኪዮ ተመልክቶ ማረጋገጥ" }, correct: true }
+    - { text: { am: "የግራውን ፍሬቻ አጥፍቶ በምትኩ የቀኝ ፍሬቻ ማሳየት" } }
+    - { text: { am: "ፍጥነትን በከፍተኛ ሁኔታ ቀንሶ ከኋላ መጠበቅ" } }
+    - { text: { am: "የአደጋ ጊዜ መብራቱን አብርቶ መጠበቅ" } }
+  explanation: { am: "መሪውን አዙሮ ከመቅደም በፊት አካባቢውን በድጋሚ በስፖኪዮ ተመልክቶ ማረጋገጥ ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-010
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F10"
+  text: { am: "ሁሉም ነገር ከተረጋገጠ በኋላ ከፊት ያለውን ተሽከርካሪ እንዴት ይቀድማሉ?" }
+  options:
+    - { text: { am: "መሪውን በተገቢው አዙሮ ፍጥነትን በመጨመር" }, correct: true }
+    - { text: { am: "ፍጥነትን ቀንሶ ቀስ ብሎ በማለፍ" } }
+    - { text: { am: "የመንገዱን ቀኝ ጠርዝ ይዞ በቀኝ በኩል በማለፍ" } }
+    - { text: { am: "ፍጥነትን ሳይቀይሩ ያለማቋረጥ ጥሩንባ እያሰሙ" } }
+  explanation: { am: "ከተረጋገጠ በኋላ መሪውን በተገቢው አዙሮ ፍጥነትን በመጨመር ከፊት ያለውን ተሽከርካሪ መቅደም ይቻላል። (📖 10.3.2)" }
+
+- code: q-10.3.2-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F11"
+  text: { am: "ከቀደሙ በኋላ ወደ ረድፍ ከመመለስዎ በፊት የተቀደመውን ተሽከርካሪ በየትኞቹ ስፖኪዮዎች ይመለከታሉ?" }
+  options:
+    - { text: { am: "በቀኝና በመሃል ስፖኪዮ" }, correct: true }
+    - { text: { am: "በግራና በመሃል ስፖኪዮ" } }
+    - { text: { am: "በግራ ስፖኪዮ ብቻ" } }
+    - { text: { am: "ስፖኪዮ ሳይሆን ዞሮ በማየት" } }
+  explanation: { am: "ወደ ቀኝ ረድፍ ከመመለስ በፊት የተቀደመውን ተሽከርካሪ ፍጥነትና ርቀት በቀኝና በመሃል ስፖኪዮ መመልከት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F11"
+  text: { am: "ከቀደሙ በኋላ ወደ ረድፍዎ ሲመለሱ የትኛውን ፍሬቻ ያሳያሉ?" }
+  options:
+    - { text: { am: "የቀኝ ፍሬቻ" }, correct: true }
+    - { text: { am: "የግራ ፍሬቻ" } }
+    - { text: { am: "የአደጋ ጊዜ መብራት (ሁለቱንም ፍሬቻ)" } }
+    - { text: { am: "ምንም ፍሬቻ ማሳየት አያስፈልግም" } }
+  explanation: { am: "ከቀደሙ በኋላ የቀኝ ፍሬቻ አሳይቶ፣ አደጋ በማያስከትል ሁኔታ መሪውን በማዞር ወደ ረድፍ መመለስ ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-013
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F12"
+  text: { am: "ከቀደሙ በኋላ ወደ ራስ ረድፍ ለመግባት ተገቢው ጊዜ መቼ ነው?" }
+  options:
+    - { text: { am: "የተቀደመው የግንባር መብራቶች በሙሉ በኋላ መስታወት ሲታዩ" }, correct: true }
+    - { text: { am: "የተቀደመውን ተሽከርካሪ የፊት ጎማ እንዳለፉ ወዲያውኑ ሳይዘገዩ" } }
+    - { text: { am: "ከተቀደመው ተሽከርካሪ ጎን ለጎን እንደደረሱ ወዲያውኑ መሪውን አዙሮ" } }
+    - { text: { am: "በተቃራኒ አቅጣጫ የሚመጣ ተሽከርካሪ በቅርብ ርቀት ሲታይ ብቻ" } }
+  explanation: { am: "የተቀደመው ተሽከርካሪ የግንባር መብራቶች በሙሉ በኋላ መመልከቻ መስታወት ውስጥ ሲታዩ ምልክት አሳይቶ ወደ ራስ ረድፍ መግባት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-014
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.2-F12"
+  text: { am: "ከቀደሙ በኋላ የተቀደመው ተሽከርካሪ በኋላ መመልከቻ መስታወት ውስጥ እስኪታይ ድረስ አቅጣጫ ሳይቀይሩ ቀጥ ብሎ ማሽከርከር ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ቶሎ ወደ ቀኝ መግባት የተቀደመውን ተሽከርካሪ ሊያጋጭ ስለሚችል፣ በኋላ መስታወት ውስጥ እስኪታይ ድረስ ቀጥ ብሎ መሄድ ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-015
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F12"
+  text: { am: "አንድ አሽከርካሪ የጭነት ተሽከርካሪን እንደቀደመ ወዲያውኑ ወደ ቀኝ ረድፍ ገባ። ስህተቱ ምንድን ነው?" }
+  options:
+    - { text: { am: "የተቀደመው በኋላ መስታወት ውስጥ ሳይታይ መግባቱ" }, correct: true }
+    - { text: { am: "ወደ ረድፉ ሲመለስ የግራ ፍሬቻ ማሳየት መዘንጋቱ" } }
+    - { text: { am: "የጭነት ተሽከርካሪውን በግራ በኩል አልፎ መቅደሙ" } }
+    - { text: { am: "ከቀደመ በኋላ ወዲያውኑ ፍጥነቱን አለመቀነሱ" } }
+  explanation: { am: "ከቀደሙ በኋላ የተቀደመው ተሽከርካሪ (የግንባር መብራቶቹ በሙሉ) በኋላ መስታወት ውስጥ እስኪታይ ድረስ ቀጥ ብሎ መሄድ ያስፈልጋል፤ ቶሎ መግባት ለግጭት ያጋልጣል። (📖 10.3.2)" }
+
+- code: q-10.3.2-016
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F13"
+  text: { am: "ከሚከተሉት ውስጥ የተከለከለው የትኛው ነው?" }
+  options:
+    - { text: { am: "ሶስተኛ ተደራቢ ሆኖ መቅደም" }, correct: true }
+    - { text: { am: "በግራ በኩል መቅደም" } }
+    - { text: { am: "የተቆራረጠ መስመር ባለበት መቅደም" } }
+    - { text: { am: "ፍሬቻ አሳይቶ መቅደም" } }
+  explanation: { am: "ሶስተኛ ተደራቢ ሆኖ መቅደም የተከለከለ ነው። (📖 10.3.2)" }
+
+- code: q-10.3.2-017
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F13"
+  text: { am: "አንድ ተሽከርካሪ ሌላውን እየቀደመ ባለበት ጊዜ ሶስተኛ ተሽከርካሪ ሁለቱንም ለማለፍ ከግራ ቢገባ ይህ ድርጊት እንዴት ይታያል?" }
+  options:
+    - { text: { am: "ሶስተኛ ተደራቢ መቅደም ስለሆነ የተከለከለ ነው" }, correct: true }
+    - { text: { am: "የሚለየው መስመር የተቆራረጠ ከሆነ ይፈቀዳል" } }
+    - { text: { am: "ቀድሞ የግራ ፍሬቻ ካሳየ ይፈቀዳል" } }
+    - { text: { am: "ፍጥነቱ ከሁለቱም ተሽከርካሪዎች ከበለጠ ይፈቀዳል" } }
+  explanation: { am: "እየቀደመ ያለን ተሽከርካሪ ደርቦ ማለፍ ሶስተኛ ተደራቢ ሆኖ መቅደም ነው፤ ይህም የተከለከለ ነው። (📖 10.3.2)" }
+
+- code: q-10.3.2-018
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.2-F14"
+  text: { am: "አሽከርካሪዎች መቅደም የተከለከለባቸውን ቦታዎች ማወቅ ያስፈልጋቸዋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። መቅደም የተከለከለባቸውን ቦታዎች ማወቅ ለደህንነቱ የተጠበቀ መቅደም አስፈላጊ ነው። (📖 10.3.2)" }
+
+- code: q-10.3.2-019
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F15"
+  text: { am: "መቅደም ከመጀመሩ በፊት አሽከርካሪው ምንን መገመት አለበት?" }
+  options:
+    - { text: { am: "በተቃራኒ የሚመጣው ሳይደርስ ወደ ረድፉ ለመመለስ በቂ ርቀት መኖሩን" }, correct: true }
+    - { text: { am: "የሚቀደመው ተሽከርካሪ የሚሄድበትን መድረሻና እዚያ የሚደርስበትን ሰዓት" } }
+    - { text: { am: "ቀድሞ ካለፈ በኋላ እስከ መድረሻው ድረስ ምን ያህል ነዳጅ እንደሚጨርስ" } }
+    - { text: { am: "ከኋላው የሚከተለው ተሽከርካሪ እሱን መቼና በየትኛው በኩል እንደሚቀድመው" } }
+  explanation: { am: "መቅደም ከመጀመሩ በፊት በተቃራኒ አቅጣጫ የሚመጣ ተሽከርካሪ ሳይደርስ ወደ ቀኝ ረድፍ ለመመለስ የሚያስችል በቂ ርቀት መኖሩን መገመት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-020
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F02 fact:10.3.2-F15"
+  text: { am: "ጠባብ ባለሁለት አቅጣጫ መንገድ ላይ ለመቅደም ሲዘጋጁ ከፊት የሚመጣ ተሽከርካሪ በፍጥነት እየቀረበ ነው፤ ተመልሰው ወደ ረድፍዎ ለመግባት በቂ ርቀት እንደማይኖር ገመቱ። ምን ማድረግ ይገባዎታል?" }
+  options:
+    - { text: { am: "መቅደሙን ትቶ በራስ ረድፍ መቀጠል" }, correct: true }
+    - { text: { am: "ፍጥነትን በከፍተኛ ሁኔታ ጨምሮ መቅደም" } }
+    - { text: { am: "ጥሩንባ አሰምቶ የሚመጣው እንዲቆም ማድረግ" } }
+    - { text: { am: "የፊተኛውን ተሽከርካሪ በቀኝ በኩል ማለፍ" } }
+  explanation: { am: "መቅደም የሚጀመረው በተቃራኒ የሚመጣው ሳይደርስ ወደ ረድፍ ለመመለስ በቂ ርቀት ሲኖር ብቻ ነው፤ ርቀቱ ካልበቃ መቅደም አይገባም። (📖 10.3.2)" }
+
+- code: q-10.3.2-021
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F03 fact:10.3.2-F10 fact:10.3.2-F11"
+  text: { am: "ሌላ ተሽከርካሪን ለመቅደም ከሚደረጉት ውስጥ ከሁሉም ቀድሞ መደረግ ያለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "ከኋላና ከጎን ተሽከርካሪ አለመኖሩን በግራና በመሃል ስፖኪዮ ማረጋገጥ" }, correct: true }
+    - { text: { am: "መሪውን በተገቢው አዙሮ ፍጥነትን በመጨመር ከፊት ያለውን መቅደም" } }
+    - { text: { am: "የተቀደመውን ተሽከርካሪ በቀኝና በመሃል ስፖኪዮ አይቶ የቀኝ ፍሬቻ ማሳየት" } }
+    - { text: { am: "የተቀደመው ተሽከርካሪ በኋላ መስታወት ውስጥ እስኪታይ ድረስ ቀጥ ብሎ መሄድ" } }
+  explanation: { am: "ለመቅደም መጀመሪያ ከኋላና ከጎን ተሽከርካሪ አለመኖሩን በስፖኪዮ ማረጋገጥ ያስፈልጋል፤ መቅደምና ወደ ረድፍ መመለስ ከዚያ በኋላ ይመጣሉ። (📖 10.3.2)" }
+
+- code: q-10.3.2-022
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F16"
+  text: { am: "ከኋላዎ ያለ ተሽከርካሪ ለመቅደም ምልክት ሰጥቶ በፍጥነት እየመጣ ነው። መጀመሪያ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "በኋላ መመልከቻ መስታወት (ስፖኪዮ) መከታተል" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮና መሀሉን ይዞ እንዳይቀድም መከላከል" } }
+    - { text: { am: "የግራ ፍሬቻ አሳይቶ መሀል መስመሩን መያዝ" } }
+    - { text: { am: "ድንገት ፍሬን ይዞ በመንገዱ መሀል መቆም" } }
+  explanation: { am: "ሌላ ተሽከርካሪ እንዲቀድም ሲያሳልፉ መጀመሪያ ምልክት የሰጠውንና በፍጥነት የሚመጣውን ተሽከርካሪ በኋላ መመልከቻ መስታወት መከታተል ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-023
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F17"
+  text: { am: "ሌላ ተሽከርካሪ እንዲቀድም ፈቃደኛ መሆንዎን ለማሳየት የትኛውን ፍሬቻ ያሳያሉ?" }
+  options:
+    - { text: { am: "የቀኝ ፍሬቻ" }, correct: true }
+    - { text: { am: "የግራ ፍሬቻ" } }
+    - { text: { am: "የአደጋ ጊዜ መብራት (ሁለቱንም ፍሬቻ)" } }
+    - { text: { am: "ምንም ፍሬቻ ማሳየት አያስፈልግም" } }
+  explanation: { am: "ሌላው እንዲቀድም ፈቃደኛ መሆንን ለማሳየት የቀኝ ፍሬቻ ይታያል። (📖 10.3.2)" }
+
+- code: q-10.3.2-024
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.2-F17"
+  text: { am: "ሌላ ተሽከርካሪ እንዲቀድም ሲያሳልፉ የግራ ፍሬቻ በማሳየት ፈቃደኛ መሆንዎን ያሳያሉ።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ፈቃደኛ መሆንን የሚያሳየው የቀኝ ፍሬቻ ነው፤ የግራ ፍሬቻ ለመቅደም የሚሰጥ ምልክት ነው። (📖 10.3.2)" }
+
+- code: q-10.3.2-025
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F18"
+  text: { am: "ሌላ ተሽከርካሪ እንዲቀድም ሲያሳልፉ ወደ ቀኝ ከመጠጋትዎ በፊት ሌሎች ተሽከርካሪዎች አለመኖራቸውን በየትኛው ስፖኪዮ ያረጋግጣሉ?" }
+  options:
+    - { text: { am: "በቀኝ የጎን ስፖኪዮ" }, correct: true }
+    - { text: { am: "በግራ የጎን ስፖኪዮ" } }
+    - { text: { am: "በመሃል ስፖኪዮ ብቻ" } }
+    - { text: { am: "ስፖኪዮ ማየት አያስፈልግም" } }
+  explanation: { am: "ወደ ቀኝ ከመጠጋት በፊት በቀኝ የጎን ስፖኪዮ ሌሎች ተሽከርካሪዎች አለመኖራቸውን ማረጋገጥ ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-026
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F19"
+  text: { am: "ሌላ ተሽከርካሪ እንዲቀድም ሲያሳልፉ መሪውን ወደ የትኛው በኩል አዙረው ረድፍ ይይዛሉ?" }
+  options:
+    - { text: { am: "ወደ ቀኝ" }, correct: true }
+    - { text: { am: "ወደ ግራ" } }
+    - { text: { am: "ወደ መንገዱ መሀል" } }
+    - { text: { am: "መሪውን ሳያዞሩ ፍጥነት በመጨመር" } }
+  explanation: { am: "ሌላው እንዲቀድም መሪውን ወደ ቀኝ አዙሮ ረድፍ መያዝ ያስፈልጋል፤ ይህም በግራ በኩል የማለፊያ ቦታ ይተዋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-027
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F20"
+  text: { am: "እርስዎን እየቀደመ ያለ ተሽከርካሪ ትክክለኛውን ረድፍ እስኪይዝ ድረስ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ፍጥነትን መቀነስ" }, correct: true }
+    - { text: { am: "ፍጥነትን መጨመር" } }
+    - { text: { am: "የግራ ፍሬቻ ማሳየት" } }
+    - { text: { am: "ወደ መንገዱ መሀል መጠጋት" } }
+  explanation: { am: "የቀደመው ተሽከርካሪ ትክክለኛውን ረድፍ እስኪይዝ ድረስ ፍጥነትን መቀነስ ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-028
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F16 fact:10.3.2-F17 fact:10.3.2-F18 fact:10.3.2-F19 fact:10.3.2-F20"
+  text: { am: "ሌላ ተሽከርካሪ እንዲቀድም ሲያሳልፉ ትክክለኛው ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "በኋላ መስታወት መከታተል፣ የቀኝ ፍሬቻ፣ በቀኝ ስፖኪዮ ማረጋገጥ፣ ወደ ቀኝ መጠጋት፣ ፍጥነት መቀነስ" }, correct: true }
+    - { text: { am: "የቀኝ ፍሬቻ፣ ወደ ቀኝ መጠጋት፣ በኋላ መስታወት መከታተል፣ ፍጥነት መቀነስ፣ በቀኝ ስፖኪዮ ማረጋገጥ" } }
+    - { text: { am: "ፍጥነት መቀነስ፣ በቀኝ ስፖኪዮ ማረጋገጥ፣ ወደ ቀኝ መጠጋት፣ የቀኝ ፍሬቻ፣ በኋላ መስታወት መከታተል" } }
+    - { text: { am: "በኋላ መስታወት መከታተል፣ ወደ ቀኝ መጠጋት፣ የቀኝ ፍሬቻ፣ ፍጥነት መቀነስ፣ በቀኝ ስፖኪዮ ማረጋገጥ" } }
+  explanation: { am: "መጀመሪያ የሚመጣውን በኋላ መስታወት መከታተል፣ የቀኝ ፍሬቻ ማሳየት፣ በቀኝ ስፖኪዮ ማረጋገጥ፣ ወደ ቀኝ አዙሮ ረድፍ መያዝ፣ ከዚያም የቀደመው ረድፍ እስኪይዝ ፍጥነትን መቀነስ ነው። (📖 10.3.2)" }
+
+- code: q-10.3.2-029
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F21"
+  text: { am: "ከፊት ከሚመጣ ተሽከርካሪ ጋር ለመተላለፍ እንዴት ማሽከርከር ያስፈልጋል?" }
+  options:
+    - { text: { am: "የመንገዱን ቀኝ ጠርዝ ተጠግቶ፣ በግራ በኩል በቂ ቦታ በመተው" }, correct: true }
+    - { text: { am: "የመንገዱን መሀል አጥብቆ ይዞ፣ ሌላው ወደ ዳር እንዲጠጋ በመጠበቅ" } }
+    - { text: { am: "የመንገዱን ግራ ጠርዝ ተጠግቶ፣ በቀኝ በኩል ሰፊ የማለፊያ ቦታ በመተው" } }
+    - { text: { am: "ፍጥነትን ጨምሮ፣ ቦታውን ቀድሞ በመያዝ" } }
+  explanation: { am: "ከፊት ከሚመጣ ተሽከርካሪ ጋር ለመተላለፍ የመንገዱን ቀኝ ጠርዝ ተጠግቶ በግራ በኩል በቂ የማለፊያ ቦታ መተው ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-030
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F22"
+  text: { am: "ከፊት ከሚመጣ ተሽከርካሪ ጋር ለመተላለፍ ቦታው የማይመች ቢሆን ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ፍጥነትን ቀንሶ፣ ካስፈለገም ቆሞ ማሳለፍ" }, correct: true }
+    - { text: { am: "ፍጥነትን ጨምሮ ቦታውን ቀድሞ ማለፍ" } }
+    - { text: { am: "ጥሩንባ አሰምቶ ሌላው እንዲቆም ማድረግ" } }
+    - { text: { am: "ፍጥነት ሳይቀንሱ የመንገዱን መሀል ይዞ መቀጠል" } }
+  explanation: { am: "ቦታው የማይመች ከሆነ እንደ አስፈላጊነቱ ፍጥነትን ቀንሶ፣ ካስፈለገም ቆም ብሎ ማሳለፍ ይገባል። (📖 10.3.2)" }
+
+- code: q-10.3.2-031
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F23 fact:10.3.2-F32"
+  text: { am: "በተራራማና በዳገታማ ቦታ ሁለት ተሽከርካሪዎች ሲተላለፉ ቅድሚያ የመስጠት ግዴታ ያለበት የትኛው አሽከርካሪ ነው?" }
+  options:
+    - { text: { am: "ቁልቁለቱን የሚወርደው" }, correct: true }
+    - { text: { am: "ዳገቱን የሚወጣው" } }
+    - { text: { am: "ትልቅ ተሽከርካሪ የሚያሽከረክረው" } }
+    - { text: { am: "ቀድሞ ጥሩንባ ያሰማው" } }
+  explanation: { am: "ቁልቁለቱን የሚወርደው አሽከርካሪ ፍጥነቱን በመቀነስ ወይም በማቆም ዳገቱን ለሚወጣው ቅድሚያ የመስጠት ግዴታ አለበት። (📖 10.3.2)" }
+
+- code: q-10.3.2-032
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F23"
+  text: { am: "ዳገታማ ጠባብ መንገድ ላይ ቁልቁለት እየወረዱ ሳለ ዳገቱን የሚወጣ የጭነት ተሽከርካሪ ገጠመዎት። ምን ማድረግ ይገባዎታል?" }
+  options:
+    - { text: { am: "እንደ አስፈላጊነቱ ፍጥነትን ቀንሶ ወይም ቆሞ ማሳለፍ" }, correct: true }
+    - { text: { am: "ቁልቁለት ስለሆነ ሳይቆሙ ቀድመው ማለፍ" } }
+    - { text: { am: "የጭነት ተሽከርካሪው ወደ ኋላ እንዲመለስ ምልክት መስጠት" } }
+    - { text: { am: "ጥሩንባ አሰምተው መንገዱን እንዲለቅ መጠበቅ" } }
+  explanation: { am: "በዳገታማ ቦታ ቁልቁለት የሚወርደው አሽከርካሪ ፍጥነቱን ቀንሶ ወይም ቆሞ ዳገት ለሚወጣው ቅድሚያ መስጠት አለበት። (📖 10.3.2)" }
+
+- code: q-10.3.2-033
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.2-F23"
+  text: { am: "በዳገታማ ቦታ ሲተላለፉ ዳገቱን የሚወጣው አሽከርካሪ ቁልቁለቱን ለሚወርደው ቅድሚያ መስጠት አለበት።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቅድሚያ የመስጠት ግዴታ ያለበት ቁልቁለቱን የሚወርደው አሽከርካሪ ነው። (📖 10.3.2)" }
+
+- code: q-10.3.2-034
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F24"
+  text: { am: "አቅጣጫ ሲቀየር መደረግ ያለባቸውን ተግባራት አውቆ መፈጸም ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ሊደርስ የሚችልን አደጋ ለመከላከል ያስችላል" }, correct: true }
+    - { text: { am: "በስፖኪዮ መመልከትንና ፍሬቻ ማሳየትን አላስፈላጊ ያደርጋል" } }
+    - { text: { am: "በመታጠፊያ ላይ የፍጥነት ወሰንን ማለፍ ያስችላል" } }
+    - { text: { am: "ሌሎች ቅድሚያ እንዲሰጡ ያስገድዳል" } }
+  explanation: { am: "አቅጣጫ ሲቀየር መደረግ ያለባቸውን ተግባራት አውቆ በመፈጸም ሊደርስ የሚችልን አደጋ መከላከል ይቻላል። (📖 10.3.2)" }
+
+- code: q-10.3.2-035
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F25"
+  text: { am: "አቅጣጫ ለመቀየር የሚፈልጉትን አቅጣጫ ከመምረጥዎ በፊት ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "የትራፊኩን እንቅስቃሴ በስፖኪዮ መመልከት" }, correct: true }
+    - { text: { am: "መሪውን አዙሮ አዲሱን ረድፍ መያዝ" } }
+    - { text: { am: "ፍጥነትን በከፍተኛ ሁኔታ ጨምሮ መሄድ" } }
+    - { text: { am: "ጥሩንባ አሰምቶ ወዲያውኑ መታጠፍ" } }
+  explanation: { am: "አቅጣጫ ከመምረጥ በፊት አጠቃላይ የትራፊክ እንቅስቃሴውን በስፖኪዮ መመልከት የመጀመሪያው እርምጃ ነው። (📖 10.3.2)" }
+
+- code: q-10.3.2-036
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F26 fact:10.3.2-F27"
+  text: { am: "አቅጣጫ ሲቀይሩ በስፖኪዮ ከተመለከቱና ፍሬቻ ካሳዩ በኋላ የሚቀጥለው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ሌሎችን ለአደጋ በማያጋልጥ ሁኔታ ፍጥነትን መቀነስ" }, correct: true }
+    - { text: { am: "ሳይዘገዩ ወዲያውኑ መሪውን ሙሉ ለሙሉ አዙሮ መታጠፍ" } }
+    - { text: { am: "ያሳዩትን ፍሬቻ አጥፍቶ ቆሞ መጠበቅ" } }
+    - { text: { am: "ፍጥነትን ጨምሮ ሳይዘገዩ ቶሎ ወደ ሌላው ረድፍ መግባት" } }
+  explanation: { am: "ፍሬቻ ካሳዩ በኋላ ሌሎችን ለአደጋ በማያጋልጥ ሁኔታ ፍጥነትን መቀነስ ይከተላል። (📖 10.3.2)" }
+
+- code: q-10.3.2-037
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F28"
+  text: { am: "አቅጣጫ ሲቀይሩ ፍጥነትዎን ከቀነሱ በኋላ መሪውን ከማዞርዎ በፊት ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "እንደገና በስፖኪዮ መንገዱ ነጻ መሆኑን ማረጋገጥ" }, correct: true }
+    - { text: { am: "ያሳዩትን ፍሬቻ አጥፍቶ በዚያው መቀጠል" } }
+    - { text: { am: "የቀነሱትን ፍጥነት ወዲያውኑ መልሶ መጨመር" } }
+    - { text: { am: "ጥሩንባ አሰምቶ ሳይዘገዩ ወዲያውኑ መታጠፍ" } }
+  explanation: { am: "መሪውን ከማዞር በፊት እንደገና በስፖኪዮ ተመልክቶ መንገዱ ነጻ መሆኑን ማረጋገጥ ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-038
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F25 fact:10.3.2-F26 fact:10.3.2-F27 fact:10.3.2-F28 fact:10.3.2-F29"
+  text: { am: "አቅጣጫ ሲቀየር ትክክለኛው ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "በስፖኪዮ መመልከት፣ ፍሬቻ ማሳየት፣ ፍጥነት መቀነስ፣ እንደገና በስፖኪዮ ማረጋገጥ፣ መሪውን አዙሮ ረድፍ መያዝ" }, correct: true }
+    - { text: { am: "ፍሬቻ ማሳየት፣ መሪውን አዙሮ ረድፍ መያዝ፣ በስፖኪዮ መመልከት፣ ፍጥነት መቀነስ፣ እንደገና በስፖኪዮ ማረጋገጥ" } }
+    - { text: { am: "ፍጥነት መቀነስ፣ መሪውን አዙሮ ረድፍ መያዝ፣ ፍሬቻ ማሳየት፣ በስፖኪዮ መመልከት፣ እንደገና በስፖኪዮ ማረጋገጥ" } }
+    - { text: { am: "በስፖኪዮ መመልከት፣ መሪውን አዙሮ ረድፍ መያዝ፣ ፍሬቻ ማሳየት፣ ፍጥነት መቀነስ፣ እንደገና በስፖኪዮ ማረጋገጥ" } }
+  explanation: { am: "አቅጣጫ ሲቀየር በስፖኪዮ መመልከት፣ ፍሬቻ ማሳየት፣ ፍጥነት መቀነስ፣ እንደገና በስፖኪዮ ማረጋገጥና መሪውን አዙሮ ረድፍ መያዝ በዚህ ቅደም ተከተል ይከናወናሉ። (📖 10.3.2)" }
+
+- code: q-10.3.2-039
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F29"
+  text: { am: "አቅጣጫ ሲቀየር ከሚከተሉት ደረጃዎች ውስጥ መጨረሻ ላይ የሚመጣው የትኛው ነው?" }
+  options:
+    - { text: { am: "መሪውን አዙሮ ረድፍ መያዝ" }, correct: true }
+    - { text: { am: "ፍሬቻ ማሳየት" } }
+    - { text: { am: "የትራፊኩን እንቅስቃሴ በስፖኪዮ መመልከት" } }
+    - { text: { am: "ሌሎችን በማያጋልጥ ሁኔታ ፍጥነት መቀነስ" } }
+  explanation: { am: "ስፖኪዮ መመልከት፣ ፍሬቻ ማሳየት፣ ፍጥነት መቀነስና እንደገና ማረጋገጥ ከተከናወኑ በኋላ መሪውን አዙሮ ረድፍ መያዝ ይመጣል። (📖 10.3.2)" }
+
+- code: q-10.3.2-040
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F30"
+  text: { am: "አቅጣጫ ሲቀይሩ መሪው ይበልጥ እየተዞረ በሄደ መጠን በፍጥነቱ ላይ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "ፍጥነቱ መቀነስ አለበት" }, correct: true }
+    - { text: { am: "ፍጥነቱ መጨመር አለበት" } }
+    - { text: { am: "ፍጥነቱ እንዳለ መቆየት አለበት" } }
+    - { text: { am: "ማርሹ ነጻ ሆኖ መለቀቅ አለበት" } }
+  explanation: { am: "መሪው ይበልጥ እየተዞረ በሄደ መጠን የተሽከርካሪውን ፍጥነት መቀነስ ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-041
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F31"
+  text: { am: "ወደ መገናኛ መንገድ ሲገቡ ቅድሚያ መስጠት ያለብዎት ለየትኛው ተሽከርካሪ ነው?" }
+  options:
+    - { text: { am: "ቀድሞ ወደ መገናኛው ለገባ ወይም በቀኝ በኩል ላለ" }, correct: true }
+    - { text: { am: "በግራ በኩል ላለ ወይም ዘግይቶ ወደ መገናኛው ለደረሰ" } }
+    - { text: { am: "መጠኑ ትልቅ ለሆነ ወይም ከባድ ጭነት ለጫነ" } }
+    - { text: { am: "ከኋላ በከፍተኛ ፍጥነት እየመጣ ላለ ተሽከርካሪ" } }
+  explanation: { am: "ወደ መገናኛ ሲገቡ ፍጥነትን ቀንሶ፣ እንደ አስፈላጊነቱ ቆሞ፣ ቀድሞ ለገባ ወይም በቀኝ በኩል ላለ ተሽከርካሪ ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-042
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F34"
+  text: { am: "ከግል ቤት መውጫ ወደ ዋና መንገድ ሲገቡ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ቆሞ ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ጥሩንባ አሰምቶ ቅድሚያ መውሰድ" } }
+    - { text: { am: "ፍጥነት ጨምሮ በፍጥነት መግባት" } }
+    - { text: { am: "ፍሬቻ አሳይቶ ሳይቆሙ መግባት" } }
+  explanation: { am: "ከግል ቤት መውጫ ወይም ከመጋቢ መንገድ ወደ ዋና መንገድ ሲገቡ ቆሞ ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-043
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F35"
+  text: { am: "በእግረኛ መሻገሪያ ላይ እየተሻገሩ ያሉ እግረኞች ሲያጋጥሙ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ጥሩንባ አሰምቶ እንዲያሳልፉ ማድረግ" } }
+    - { text: { am: "በዝግታ በመካከላቸው ማለፍ" } }
+    - { text: { am: "ከኋላቸው ፍጥነት ጨምሮ ማለፍ" } }
+  explanation: { am: "በእግረኛ መሻገሪያ ላይ እየተሻገሩ ላሉ እግረኞች ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-044
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F36"
+  text: { am: "ከመንገድ ጠርዝ ቆመው የነበሩ ሲሆን ተነስተው ወደ መንገዱ ሲገቡ ቅድሚያ ያለው ማን ነው?" }
+  options:
+    - { text: { am: "በመንገዱ ላይ እየተጓዙ ያሉት ተሽከርካሪዎች" }, correct: true }
+    - { text: { am: "ከመንገድ ጠርዝ ተነስቶ ወደ መንገዱ የሚገባው ተሽከርካሪ" } }
+    - { text: { am: "ቀድሞ ፍሬቻ ያሳየው ተሽከርካሪ" } }
+    - { text: { am: "ትልቅ የሆነው ተሽከርካሪ" } }
+  explanation: { am: "ከማቆሚያ ቦታ ወይም ከመንገድ ጠርዝ ተነስተው ወደ መንገዱ ሲገቡ በመንገዱ ላይ ለሚጓዙት ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-045
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F37"
+  text: { am: "ከሚከተሉት ውስጥ ቅድሚያ መስጠት የሚያስፈልግበት ሁኔታ የትኛው ነው?" }
+  options:
+    - { text: { am: "ሲታጠፉና ዞረው ሲመለሱ" }, correct: true }
+    - { text: { am: "ዋና መንገድ ላይ ቀጥ ብለው ሲጓዙ" } }
+    - { text: { am: "አደባባዩ ውስጥ ገብተው ሲጓዙ" } }
+    - { text: { am: "ቀድመው ወደ መገናኛው ገብተው ሳሉ" } }
+  explanation: { am: "ሲታጠፉና ዞረው ሲመለሱ ለሌሎች ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-046
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.2-F37"
+  text: { am: "ዞረው ሲመለሱ ለሌሎች ቅድሚያ መስጠት አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሲታጠፉም ሆነ ዞረው ሲመለሱ ለሌሎች ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-047
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F38"
+  text: { am: "ዋና መንገዶች ወደሚገናኙበት ቦታ ሲደርሱ ቆመው ቅድሚያ መስጠት ያለብዎት ከየትኛው በኩል ለሚመጡ ተሽከርካሪዎች ነው?" }
+  options:
+    - { text: { am: "ከቀኝ በኩል" }, correct: true }
+    - { text: { am: "ከግራ በኩል" } }
+    - { text: { am: "ከኋላ በኩል" } }
+    - { text: { am: "ከፊት ለፊት" } }
+  explanation: { am: "ዋና መንገዶች ወደሚገናኙበት ቦታ ከመድረስ በፊት ፍጥነትን ቀንሶ ከቀኝ በኩል ለሚመጡ ተሽከርካሪዎች ቆሞ ቅድሚያ መስጠት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-048
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F39 fact:10.3.2-F34"
+  text: { am: "ከመጋቢ መንገድ ወደ ዋና መንገድ የሚገባ አሽከርካሪ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ቆሞ በዋናው መንገድ ያሉት እንዲያልፉ ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ፍሬቻ ብቻ አሳይቶ ሳይቆም በቀጥታ ወደ ዋናው መንገድ መግባት" } }
+    - { text: { am: "ጥሩንባ አሰምቶ ቅድሚያውን መውሰድ" } }
+    - { text: { am: "ፍጥነት ጨምሮ ከዋናው መንገድ ተሽከርካሪዎች ፊት ገብቶ መቀላቀል" } }
+  explanation: { am: "ከመጋቢ መንገድ ወደ ዋና መንገድ የሚገቡ አሽከርካሪዎች በዋናው መንገድ ላይ የሚጓዙት እንዲያልፉ ቆመው ቅድሚያ መስጠት አለባቸው። (📖 10.3.2)" }
+
+- code: q-10.3.2-049
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.3.2-F39"
+  text: { am: "ከመጋቢ መንገድ ወደ ዋና መንገድ የሚገባ አሽከርካሪ በዋናው መንገድ ላይ ከሚጓዙት ተሽከርካሪዎች ቅድሚያ አለው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ከመጋቢ መንገድ የሚገባው ቆሞ በዋናው መንገድ ላይ ለሚጓዙት ቅድሚያ መስጠት አለበት። (📖 10.3.2)" }
+
+- code: q-10.3.2-050
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F40"
+  text: { am: "አረንጓዴ የትራፊክ መብራት ከሩቅ ሲታይ ትክክለኛው አካሄድ የትኛው ነው?" }
+  options:
+    - { text: { am: "በከፍተኛ ፍጥነት መገናኛውን ለማቋረጥ አለመሞከር" }, correct: true }
+    - { text: { am: "መብራቱ ሳይቀየር ለማለፍ ፍጥነትን መጨመር" } }
+    - { text: { am: "ጥሩንባ እያሰሙ በፍጥነት ወደ መገናኛው መግባት" } }
+    - { text: { am: "ቀድሞ ለመድረስ ረድፍ እየቀያየሩ መሄድ" } }
+  explanation: { am: "አረንጓዴ መብራት ከሩቅ ሲታይ በከፍተኛ ፍጥነት እያሽከረከሩ መገናኛውን ለማቋረጥ መሞከር አይገባም። (📖 10.3.2)" }
+
+- code: q-10.3.2-051
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F41"
+  text: { am: "መገናኛው ውስጥ ከገቡ በኋላ የትራፊክ መብራቱ ወደ ቢጫ ቢለወጥ ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "መገናኛውን በፍጥነት ለቆ ለመውጣት መሞከር" }, correct: true }
+    - { text: { am: "መገናኛው መሀል ላይ ቆሞ አረንጓዴ እስኪበራ መጠበቅ" } }
+    - { text: { am: "ወደ ኋላ ተመልሶ ከማቆሚያ መስመሩ ጀርባ መቆም" } }
+    - { text: { am: "ሞተሩን አጥፍቶ መብራቱ እስኪቀየር መጠበቅ" } }
+  explanation: { am: "መገናኛው ውስጥ ከገቡ በኋላ መብራቱ ቢጫ ከሆነ አረንጓዴ ለበራላቸው ሌሎች ችግር እንዳይፈጠር መገናኛውን በፍጥነት ለቆ መውጣት ያስፈልጋል። (📖 10.3.2)" }
+
+- code: q-10.3.2-052
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.3.2-F41"
+  text: { am: "መገናኛው ውስጥ እያሉ መብራቱ ቢጫ ሲሆን መገናኛውን በፍጥነት ለቆ መውጣት የሚያስፈልገው ለምንድን ነው?" }
+  options:
+    - { text: { am: "አረንጓዴ ለበራላቸው ሌሎች ተላላፊዎች ችግር እንዳይፈጠር" }, correct: true }
+    - { text: { am: "ቢጫ መብራት ሲበራ ፍጥነት መጨመር ስለሚፈቀድ" } }
+    - { text: { am: "በመገናኛው የቆመ የትራፊክ ፖሊስ ቅጣት እንዳይጥል ብቻ" } }
+    - { text: { am: "ከኋላ ያሉት ተሽከርካሪዎች ሳይቆሙ ተከትለው እንዲያልፉ ለማድረግ" } }
+  explanation: { am: "መገናኛው ውስጥ የቀረ ተሽከርካሪ አረንጓዴ የበራላቸውን ሌሎች ተላላፊዎች ስለሚያደናቅፍ መገናኛውን በፍጥነት ለቆ መውጣት ያስፈልጋል። (📖 10.3.2)" }

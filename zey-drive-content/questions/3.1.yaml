@@ -1,0 +1,144 @@
+# Questions whose primary book section is 3.1 (main parts of a vehicle).
+# Written in our own words against the checklist facts/3.1.md. Upserted by code.
+
+- code: q-3.1-001
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1-F01"
+  text: { am: "ማንኛውም ተሽከርካሪ የተገጣጠመው ከስንት ዋና ዋና ክፍሎች ነው?" }
+  options:
+    - { text: { am: "ከአምስት" }, correct: true }
+    - { text: { am: "ከሶስት" } }
+    - { text: { am: "ከአራት" } }
+    - { text: { am: "ከስድስት" } }
+  explanation: { am: "ተሽከርካሪ ከአምስት ዋና ዋና ክፍሎች ተገጣጥሞ ይሰራል፤ እነርሱም ሞተር፣ የኃይል አስተላላፊ ክፍሎች፣ አውቶ-ኤሌክትሪክ፣ ቦዲ እና ቻንሲ ናቸው። (📖 3.1)" }
+
+- code: q-3.1-002
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1-F01"
+  text: { am: "ከሚከተሉት ውስጥ ከተሽከርካሪ አምስቱ ዋና ዋና ክፍሎች አንዱ ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ራዲያተር" }, correct: true }
+    - { text: { am: "ቦዲ" } }
+    - { text: { am: "ቻንሲ" } }
+    - { text: { am: "አውቶ-ኤሌክትሪክ" } }
+  explanation: { am: "አምስቱ ዋና ዋና ክፍሎች ሞተር፣ የኃይል አስተላላፊ ክፍሎች፣ አውቶ-ኤሌክትሪክ፣ ቦዲ እና ቻንሲ ናቸው። ራዲያተር ራሱን የቻለ ዋና ክፍል ሳይሆን የሞተሩ የማቀዝቀዣ ክፍል ነው። (📖 3.1)" }
+
+- code: q-3.1-003
+  type: TRUE_FALSE
+  topic: technology.engine
+  sections: ["3.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.1-F01"
+  text: { am: "ሞተር፣ የኃይል አስተላላፊ ክፍሎች፣ አውቶ-ኤሌክትሪክ፣ ቦዲ እና ቻንሲ የተሽከርካሪ ዋና ዋና ክፍሎች ናቸው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ማንኛውም ተሽከርካሪ በእነዚህ አምስት ዋና ዋና ክፍሎች ተገጣጥሞ የተሰራ ነው። (📖 3.1)" }
+
+- code: q-3.1-004
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1-F02"
+  text: { am: "ከተሽከርካሪ ዋና ዋና ክፍሎች ውስጥ ኃይል የሚመነጭበት ክፍል የቱ ነው?" }
+  options:
+    - { text: { am: "ሞተር (ኢንጂን)" }, correct: true }
+    - { text: { am: "ቻንሲ" } }
+    - { text: { am: "ቦዲ" } }
+    - { text: { am: "የኃይል አስተላላፊ ክፍሎች" } }
+  explanation: { am: "ተሽከርካሪውን የሚያንቀሳቅሰው ኃይል የሚመነጨው በሞተሩ ውስጥ ነው፤ ሌሎቹ ክፍሎች ይህንን ኃይል ያስተላልፋሉ ወይም ክፍሎቹን ይሸከማሉ። (📖 3.1)" }
+
+- code: q-3.1-005
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1-F03"
+  text: { am: "ከተሽከርካሪ ዋና ዋና ክፍሎች ውስጥ የሞተሩን ኃይል ወደ ጎማዎች የሚያደርሱት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የኃይል አስተላላፊ ክፍሎች (ትራንስሚሽን)" }, correct: true }
+    - { text: { am: "የአውቶ-ኤሌክትሪክ ክፍሎች (ባትሪና ጀነሬተር)" } }
+    - { text: { am: "የቦዲ ክፍሎች (የተሽከርካሪው አካል)" } }
+    - { text: { am: "የቻንሲ ክፍሎች (የሁሉም ክፍሎች መሰረት)" } }
+  explanation: { am: "የኃይል አስተላላፊ ክፍሎች (ትራንስሚሽን) ሞተሩ ያመነጨውን ኃይል ወደ ጎማዎች ያደርሳሉ። (📖 3.1)" }
+
+- code: q-3.1-006
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1-F04"
+  text: { am: "የተሽከርካሪው የኤሌክትሪክ ክፍሎች ከአምስቱ ዋና ዋና ክፍሎች በየትኛው ስር ይመደባሉ?" }
+  options:
+    - { text: { am: "አውቶ-ኤሌክትሪክ" }, correct: true }
+    - { text: { am: "ቻንሲ (መሰረት)" } }
+    - { text: { am: "ቦዲ (የተሽከርካሪው አካል)" } }
+    - { text: { am: "የኃይል አስተላላፊ (ትራንስሚሽን)" } }
+  explanation: { am: "አውቶ-ኤሌክትሪክ የተሽከርካሪውን የኤሌክትሪክ ክፍሎች የሚያጠቃልል ዋና ክፍል ነው። (📖 3.1)" }
+
+- code: q-3.1-007
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1-F05"
+  text: { am: "ከተሽከርካሪ ዋና ዋና ክፍሎች ውስጥ \"ቦዲ\" የሚባለው ምንድነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪው አካል" }, correct: true }
+    - { text: { am: "ኃይል የሚመነጭበት ክፍል" } }
+    - { text: { am: "ሁሉንም ክፍሎች የሚሸከመው መሰረት" } }
+    - { text: { am: "የተሽከርካሪው የኤሌክትሪክ ክፍሎች" } }
+  explanation: { am: "ቦዲ የተሽከርካሪው አካል ነው። ኃይል የሚመነጨው በሞተር፣ ክፍሎቹን የሚሸከመው ቻንሲ፣ የኤሌክትሪክ ክፍሎቹ ደግሞ አውቶ-ኤሌክትሪክ ይባላሉ። (📖 3.1)" }
+
+- code: q-3.1-008
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1-F06"
+  text: { am: "በተሽከርካሪው ላይ ያሉትን ክፍሎች በሙሉ የሚሸከመው መሰረት የቱ ነው?" }
+  options:
+    - { text: { am: "ቻንሲ" }, correct: true }
+    - { text: { am: "ቦዲ" } }
+    - { text: { am: "ሞተር" } }
+    - { text: { am: "አውቶ-ኤሌክትሪክ" } }
+  explanation: { am: "ቻንሲ የተሽከርካሪውን ክፍሎች በሙሉ የሚሸከም መሰረት ነው። (📖 3.1)" }
+
+- code: q-3.1-009
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.1-F07"
+  text: { am: "የተሽከርካሪን ዋና ዋና ክፍሎችና ተግባራቸውን ማወቅ ለአሽከርካሪው የሚጠቅመው ለምንድነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን አሰራር ለመረዳትና በአግባቡ ለመንከባከብ" }, correct: true }
+    - { text: { am: "የሰርቪስ ጊዜን ከአምራቹ ማንዋል ከተቀመጠው በላይ ለማራዘም" } }
+    - { text: { am: "ከተፈቀደው የፍጥነት ወሰን በላይ በደህና ለማሽከርከር" } }
+    - { text: { am: "ያለ መንጃ ፈቃድ ለማሽከርከር" } }
+  explanation: { am: "እያንዳንዱ ዋና ክፍል የራሱ ተግባር አለው፤ እነዚህን ክፍሎች ማወቅ የተሽከርካሪውን አሰራር ለመረዳትና በአግባቡ ለመንከባከብ መሰረታዊ ነው። (📖 3.1)" }

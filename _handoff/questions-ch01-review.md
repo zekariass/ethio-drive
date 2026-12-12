@@ -8,6 +8,8 @@
 - **Check it yourself:** `python tools/question-coverage.py --prefix 1. --list` (run from `zey-drive-content/`).
 - **34 facts are marked [CONFIRM]** and have **no questions** yet. They are the points on the chapter 1 "please confirm" list (`_handoff/content-ch01-review.md`), plus a few new ones found while writing. Once you confirm a point, questions for it can be added quickly.
 
+Answer-option lengths were balanced afterwards (2026-12-12), so the correct answer is not given away by being the longest option. Check with `node tools/option-length-report.js`.
+
 ## Please look at first
 
 1. **Held back, no questions written ([CONFIRM]):**

@@ -1,0 +1,810 @@
+# Questions whose primary book section is 10.2.3 (moving off from rest).
+# Written in our own words against facts/10.2.3.md. Upserted by code.
+# [CONFIRM], no questions: F12 (idle 15–20 minutes), F15 (right indicator when moving off),
+# F41 (reverse-balance clutch correction).
+
+- code: q-10.2.3-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F01"
+  text: { am: "ተሽከርካሪን ከቆመበት ከማንቀሳቀስ በፊት የሚደረጉት ሞተር ማስነሳት፣ አካባቢን መቃኘት፣ ማርሽ መምረጥና ምልክት መስጠት እንዴት መከናወን አለባቸው?" }
+  options:
+    - { text: { am: "በቅደም ተከተል" }, correct: true }
+    - { text: { am: "በአሽከርካሪው ፍላጎት በማንኛውም ቅደም ተከተል" } }
+    - { text: { am: "ተሽከርካሪው መንቀሳቀስ ከጀመረ በኋላ" } }
+    - { text: { am: "ከሁለቱ አንዱን ብቻ በመምረጥ" } }
+  explanation: { am: "ከቆመበት ከማንቀሳቀስ በፊት እነዚህ ተግባራት በቅደም ተከተል መከናወን አለባቸው። (📖 10.2.3)" }
+
+- code: q-10.2.3-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F02"
+  text: { am: "ሞተሩን ለማስነሳት ሲዘጋጁ መጀመሪያ መረጋገጥ ያለበት የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬኑ በደንብ መያዙ" }, correct: true }
+    - { text: { am: "አንደኛ ማርሽ መግባቱ" } }
+    - { text: { am: "የቾክ ቫልቩ መዘጋቱ" } }
+    - { text: { am: "የነዳጅ ፔዳሉ እስከ መጨረሻ መረገጡ" } }
+  explanation: { am: "ሞተር ከማስነሳት በፊት የመጀመሪያው እርምጃ የእጅ ፍሬኑ በደንብ መያዙን ማረጋገጥ ነው። (📖 10.2.3)" }
+
+- code: q-10.2.3-003
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F03"
+  text: { am: "አውቶማቲክ ተሽከርካሪን ከማስነሳት በፊት ማርሹ በየትኛው ቦታ ላይ መሆኑ መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "P ወይም N" }, correct: true }
+    - { text: { am: "D ወይም R" } }
+    - { text: { am: "R ወይም N" } }
+    - { text: { am: "D ወይም P" } }
+  explanation: { am: "ተሽከርካሪው አውቶማቲክ ከሆነ ከማስነሳቱ በፊት ማርሹ P ወይም N ላይ መሆኑ ይረጋገጣል። (📖 10.2.3)" }
+
+- code: q-10.2.3-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F04 fact:10.2.3-F03"
+  text: { am: "ማኑዋል ማርሽ ያለውን ሞተር ሲያስነሱ ፍሪሲዮኑን ከመርገጥ በተጨማሪ የማርሽ ዘንጉ የት መሆን አለበት?" }
+  options:
+    - { text: { am: "N (ኒውትራል) ላይ" }, correct: true }
+    - { text: { am: "1ኛ ማርሽ ላይ" } }
+    - { text: { am: "2ኛ ማርሽ ላይ" } }
+    - { text: { am: "የኋላ ማርሽ ላይ" } }
+  explanation: { am: "ሞተሩ ሲነሳ ፍሪሲዮኑ ተረግጦ የማርሽ ዘንጉ N (ኒውትራል) ላይ መሆን አለበት። (📖 10.2.3)" }
+
+- code: q-10.2.3-005
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F05"
+  text: { am: "የማስነሻ ቁልፉን ከሰኩ በኋላ መሪው ተቆልፎ ቢገኝ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "መሪውን መክፈት" }, correct: true }
+    - { text: { am: "ተቆልፎ እንዳለ ማሽከርከር" } }
+    - { text: { am: "የእጅ ፍሬኑን መልቀቅ" } }
+    - { text: { am: "የኋላ ማርሽ ማስገባት" } }
+  explanation: { am: "ሞተርን የማስነሳት ቅደም ተከተል መሪው ተቆልፎ ከሆነ መክፈትን ያካትታል። (📖 10.2.3)" }
+
+- code: q-10.2.3-006
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F06"
+  text: { am: "የናፍጣ ሞተርን ከማስነሳት በፊት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ቁልፉን ከፍቶ የሞተር ማሞቂያውን በመጠቀም ሞተሩን ማሞቅ" }, correct: true }
+    - { text: { am: "የቾክ ቫልቩን ሙሉ ለሙሉ መክፈት" } }
+    - { text: { am: "ተሽከርካሪውን ጥቂት ርቀት ወደ ፊት በመግፋት ሞተሩን ማሞቅ" } }
+    - { text: { am: "ቁልፉን ከ30 ሰከንድ በላይ \"Start\" ላይ ይዞ ማቆየት" } }
+  explanation: { am: "የናፍጣ ሞተር ከሆነ ቁልፉ ተከፍቶ በሞተር ማሞቂያው ሞተሩ ይሞቃል፤ ቾክ ቫልቭ የሚከፈተው ለቤንዚን ሞተር ነው። (📖 10.2.3)" }
+
+- code: q-10.2.3-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F07"
+  text: { am: "የቤንዚን ሞተርን ለማስነሳት ሲዘጋጁ የሚከፈተው የትኛው ነው?" }
+  options:
+    - { text: { am: "የቾክ ቫልቭ" }, correct: true }
+    - { text: { am: "የራዲያተሩ ክዳን" } }
+    - { text: { am: "የሞተር ዘይት መጨመሪያ ክዳን" } }
+    - { text: { am: "የባትሪ ውሃ መጨመሪያ ክዳን" } }
+  explanation: { am: "የቤንዚን ሞተር ከሆነ ከማስነሳቱ በፊት የቾክ ቫልቩ ይከፈታል። (📖 10.2.3)" }
+
+- code: q-10.2.3-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F06 fact:10.2.3-F07"
+  text: { am: "ሞተርን ከማስነሳት በፊት የሚደረገውን ዝግጅት በሞተር ዓይነት በትክክል ያጣመረው የትኛው ነው?" }
+  options:
+    - { text: { am: "ናፍጣ፦ በማሞቂያ ማሞቅ፤ ቤንዚን፦ ቾክ ቫልቭ መክፈት" }, correct: true }
+    - { text: { am: "ናፍጣ፦ ቾክ ቫልቭ መክፈት፤ ቤንዚን፦ በማሞቂያ ማሞቅ" } }
+    - { text: { am: "ናፍጣ፦ በመግፋት ማስነሳት፤ ቤንዚን፦ ቾክ ቫልቭ መዝጋት" } }
+    - { text: { am: "ናፍጣ፦ ቾክ ቫልቭ መዝጋት፤ ቤንዚን፦ በመግፋት ማስነሳት" } }
+  explanation: { am: "የናፍጣ ሞተር በሞተር ማሞቂያው ይሞቃል፤ የቤንዚን ሞተር ደግሞ የቾክ ቫልቩ ተከፍቶ ይነሳል። (📖 10.2.3)" }
+
+- code: q-10.2.3-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F08"
+  text: { am: "ቁልፉን ወደ \"Start\" አዙረው ሞተሩ ካልተነሳ ቁልፉን ከስንት ሰከንድ በላይ ይዞ መቆየት አይገባም?" }
+  options:
+    - { text: { am: "ከ30 ሰከንድ" }, correct: true }
+    - { text: { am: "ከ10 ሰከንድ" } }
+    - { text: { am: "ከ60 ሰከንድ" } }
+    - { text: { am: "ከ2 ሰከንድ" } }
+  explanation: { am: "ሞተሩ ካልተነሳ የማስነሻ ቁልፉን ከ30 ሰከንድ በላይ ይዞ መቆየት የለበትም። (📖 10.2.3)" }
+
+- code: q-10.2.3-010
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.3-F08"
+  text: { am: "ሞተሩ እስኪነሳ ድረስ የማስነሻ ቁልፉን ለአንድ ደቂቃ ያህል \"Start\" ላይ ይዞ መቆየት ይመከራል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ሞተሩ ካልተነሳ ቁልፉን ከ30 ሰከንድ በላይ ይዞ መቆየት አይገባም። (📖 10.2.3)" }
+
+- code: q-10.2.3-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F08 fact:10.2.3-F09"
+  text: { am: "አንድ አሽከርካሪ ቁልፉን ወደ \"Start\" አዙሮ ሞተሩ አልተነሳም። ትክክለኛው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ቁልፉን ከ30 ሰከንድ በላይ አለመያዝ፤ በመግፋት ለማስነሳት አለመሞከር" }, correct: true }
+    - { text: { am: "ሞተሩ እስኪነሳ ድረስ ቁልፉን ሳይለቁ መያዝ፤ ካልሆነ በመግፋት ማስነሳት" } }
+    - { text: { am: "ቁልፉን ወዲያውኑ ለቆ በአካባቢው ያሉ ሰዎች ተሽከርካሪውን እንዲገፉ ማድረግ" } }
+    - { text: { am: "ቁልፉን ለ2 ደቂቃ ሳይለቁ ይዞ የነዳጅ ፔዳሉን ደጋግሞ መርገጥ" } }
+  explanation: { am: "ሞተሩ ካልተነሳ ቁልፉን ከ30 ሰከንድ በላይ መያዝ አይገባም፤ ሞተሩን በመግፋት ማስነሳትም አደጋ ስላለው አይሞከርም። (📖 10.2.3)" }
+
+- code: q-10.2.3-012
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F09"
+  text: { am: "ሞተርን ተሽከርካሪውን በመግፋት ለማስነሳት መሞከር የሌለበት ለምንድን ነው?" }
+  options:
+    - { text: { am: "አደጋ ስለሚያስከትል" }, correct: true }
+    - { text: { am: "ሞተሩን ስለሚያቀዘቅዝ" } }
+    - { text: { am: "ባትሪውን ቶሎ ስለሚሞላ" } }
+    - { text: { am: "የነዳጅ ፍጆታን ስለሚቀንስ" } }
+  explanation: { am: "ሞተሩን በመግፋት ለማስነሳት መሞከር አደጋ ስለሚያስከትል መሞከር የለበትም። (📖 10.2.3)" }
+
+- code: q-10.2.3-013
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.3-F10"
+  text: { am: "ሞተሩ ከተነሳ በኋላ ቁልፉን ዳግመኛ ወደ \"Start\" ማዞር አይገባም።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ሞተሩ አንዴ ከተነሳ ቁልፉ ዳግመኛ ወደ \"Start\" አይዞርም። (📖 10.2.3)" }
+
+- code: q-10.2.3-014
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F11"
+  text: { am: "አየሩ በጣም ቀዝቃዛ በሆነበት ጊዜ ሞተሩን ሲያስነሱ የነዳጅ ፔዳሉን በተመለከተ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ረግጦ ማስነሳትና ሞተሩ ከተነሳ በኋላ ለቀቅ ማድረግ" }, correct: true }
+    - { text: { am: "ፈጽሞ ሳይነኩ ማስነሳትና ከተነሳ በኋላ እስከ መጨረሻ መርገጥ" } }
+    - { text: { am: "ደጋግሞ እስከ መጨረሻ እየረገጡ ቁልፉን ከ30 ሰከንድ በላይ መያዝ" } }
+    - { text: { am: "ረግጦ ማስነሳትና ሞተሩ ከተነሳ በኋላም ሳይለቁ መያዝ" } }
+  explanation: { am: "በጣም ቀዝቃዛ አየር ውስጥ የነዳጅ ፔዳሉን ረግጦ ማስነሳትና ሞተሩ ከተነሳ በኋላ ፔዳሉን ለቀቅ ማድረግ ያስፈልጋል። (📖 10.2.3)" }
+
+- code: q-10.2.3-015
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F13 fact:10.2.3-F14"
+  text: { am: "ሞተሩ ተነስቶ ለመንቀሳቀስ ሲዘጋጁ አንደኛ ማርሽ ከማስገባት በፊት ምን ይደረጋል?" }
+  options:
+    - { text: { am: "አካባቢውን በመስታወት መቃኘት" }, correct: true }
+    - { text: { am: "የእጅ ፍሬኑን ሙሉ ለሙሉ መልቀቅ" } }
+    - { text: { am: "የፍሪሲዮን ፔዳሉን ቀስ በቀስ ሙሉ ለሙሉ መልቀቅ" } }
+    - { text: { am: "የነዳጅ ፔዳሉን ቀስ በቀስ መርገጥ" } }
+  explanation: { am: "ከማንቀሳቀስ በፊት በኋላ ማሳያ መስታወት አካባቢውን ቃኝቶ፣ ከዚያ ፍሪሲዮኑን ረግጦ አንደኛ ማርሽ ማስገባት ያስፈልጋል። (📖 10.2.3)" }
+
+- code: q-10.2.3-016
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F14"
+  text: { am: "ሞተሩን አስነስተው አካባቢውን በመስታወት ከቃኙ በኋላ ለመንቀሳቀስ ፍሪሲዮኑን ረግጠው የሚያስገቡት የትኛውን ማርሽ ነው?" }
+  options:
+    - { text: { am: "አንደኛ ማርሽ" }, correct: true }
+    - { text: { am: "ሶስተኛ ማርሽ" } }
+    - { text: { am: "አራተኛ ማርሽ" } }
+    - { text: { am: "የኋላ ማርሽ" } }
+  explanation: { am: "አካባቢው በመስታወት ከተቃኘ በኋላ ፍሪሲዮኑ ተረግጦ አንደኛ ማርሽ ይገባል። (📖 10.2.3)" }
+
+- code: q-10.2.3-017
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F16"
+  text: { am: "የእጅ ፍሬኑን ከመልቀቅ በፊት ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "መንገዱ ከትራፊክ እንቅስቃሴ ነጻ መሆኑ" }, correct: true }
+    - { text: { am: "ሞተሩ ሙሉ ለሙሉ መጥፋቱና መቀዝቀዙ" } }
+    - { text: { am: "ማርሹ N (ኒውትራል) ላይ መሆኑ" } }
+    - { text: { am: "የነዳጅ ፔዳሉ እስከ መጨረሻ ተረግጦ መያዙ" } }
+  explanation: { am: "የእጅ ፍሬኑ የሚለቀቀው መንገዱ ከትራፊክ እንቅስቃሴ ነጻ መሆኑ ከተረጋገጠ በኋላ ነው። (📖 10.2.3)" }
+
+- code: q-10.2.3-018
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F17"
+  text: { am: "የእጅ ፍሬኑን ከለቀቁ በኋላ የፍሪሲዮንና የነዳጅ ፔዳሎችን እንዴት መጠቀም ያስፈልጋል?" }
+  options:
+    - { text: { am: "ፍሪሲዮኑን ቀስ በቀስ መልቀቅ፤ ኃይል መተላለፍ ሲጀምር ነዳጅ ቀስ በቀስ መርገጥ" }, correct: true }
+    - { text: { am: "ፍሪሲዮኑን በአንድ ጊዜ ሙሉ ለሙሉ መልቀቅ፤ ነዳጁን ወዲያው እስከ መጨረሻ መርገጥ" } }
+    - { text: { am: "ነዳጁን አስቀድሞ እስከ መጨረሻ መርገጥ፤ ሞተሩ ሲጮህ ፍሪሲዮኑን ከዚያ በኋላ መልቀቅ" } }
+    - { text: { am: "ፍሪሲዮኑን ረግጦ መቆየት፤ ነዳጁን ደጋግሞ መርገጥ" } }
+  explanation: { am: "ፍሪሲዮኑ ቀስ በቀስ ይለቀቃል፤ ኃይሉ ወደ ፍሪሲዮኑ መተላለፍ ሲጀምር የነዳጅ ፔዳሉ ቀስ በቀስ ይረገጣል። (📖 10.2.3)" }
+
+- code: q-10.2.3-019
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F17"
+  text: { am: "ከቆሙበት ሲንቀሳቀሱ የነዳጅ ፔዳሉን ቀስ በቀስ መርገጥ የሚጀመረው መቼ ነው?" }
+  options:
+    - { text: { am: "ኃይሉ ወደ ፍሪሲዮኑ መተላለፍ ሲጀምር" }, correct: true }
+    - { text: { am: "የእጅ ፍሬኑን ከመልቀቅ በፊት" } }
+    - { text: { am: "ማርሹን N ላይ ሲያደርጉ" } }
+    - { text: { am: "ተሽከርካሪው ረድፉን ከያዘ በኋላ ብቻ" } }
+  explanation: { am: "ፍሪሲዮኑ ቀስ በቀስ እየተለቀቀ ኃይሉ መተላለፍ ሲጀምር የነዳጅ ፔዳሉ ቀስ በቀስ ይረገጣል። (📖 10.2.3)" }
+
+- code: q-10.2.3-020
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F18"
+  text: { am: "ተሽከርካሪው ከቆመበት ከተንቀሳቀሰ በኋላ አሽከርካሪው ስፖኪዮውን (መስታወቱን) እስከ መቼ መከታተል አለበት?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ረድፉን እስኪይዝ ድረስ" }, correct: true }
+    - { text: { am: "የእጅ ፍሬኑ እስኪለቀቅ ድረስ ብቻ" } }
+    - { text: { am: "ሞተሩ እስኪነሳ ድረስ ብቻ" } }
+    - { text: { am: "ሁለተኛ ማርሽ እስኪገባ ድረስ ብቻ" } }
+  explanation: { am: "ተሽከርካሪው ረድፉን እስኪይዝ ድረስ ስፖኪዮውን መከታተል ያስፈልጋል። (📖 10.2.3)" }
+
+- code: q-10.2.3-021
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F19"
+  text: { am: "ጉዞ ከመጀመሩ በፊት ከተሽከርካሪው ኋላ ያለውን ሁኔታ ለማየት በዋናነት የሚጠቀሙት በየትኛው መስታወት ነው?" }
+  options:
+    - { text: { am: "በመሀል የኋላ መመልከቻ መስታወት (ስፖኪዮ)" }, correct: true }
+    - { text: { am: "በግራ በኩል ባለው የጎን መስታወት ብቻ" } }
+    - { text: { am: "በቀኝ በኩል ባለው የጎን መስታወት ብቻ" } }
+    - { text: { am: "በፊት ለፊት ባለው የንፋስ መከላከያ መስታወት" } }
+  explanation: { am: "ከኋላ ያለው በመሀል የኋላ መመልከቻ መስታወት ይታያል፤ የግራና የቀኝ የጎን መስታወቶች ደግሞ አጠቃላይ የአካባቢውንና የትራፊኩን ሁኔታ ያሳያሉ። (📖 10.2.3)" }
+
+- code: q-10.2.3-022
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F19"
+  text: { am: "ጉዞ ከመጀመሩ በፊት የግራና የቀኝ የጎን መስታወቶች ለምን ይጠቅማሉ?" }
+  options:
+    - { text: { am: "አጠቃላይ የአካባቢውንና የትራፊኩን ሁኔታ ለመመልከት" }, correct: true }
+    - { text: { am: "የዳሽ ቦርዱን ጌጆችና አመልካች መብራቶች ለማንበብ" } }
+    - { text: { am: "የተሽከርካሪውን ፊት ለፊት ያለውን መንገድ ብቻ ለማየት" } }
+    - { text: { am: "የሞተሩን ሙቀትና የዘይት ግፊት ለመከታተል" } }
+  explanation: { am: "የጎን መስታወቶቹ አጠቃላይ የአካባቢውንና የትራፊኩን ሁኔታ ለመመልከትና ለመቆጣጠር ያገለግላሉ። (📖 10.2.3)" }
+
+- code: q-10.2.3-023
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F20"
+  text: { am: "ከፍተኛ የሞተር ጉልበት ያለው ተሽከርካሪ ዳገት ላይ ሆኖ ሲንቀሳቀስ የትኛውን ማርሽ ይጠቀማል?" }
+  options:
+    - { text: { am: "1ኛ ማርሽ" }, correct: true }
+    - { text: { am: "2ኛ ማርሽ" } }
+    - { text: { am: "3ኛ ማርሽ" } }
+    - { text: { am: "4ኛ ማርሽ" } }
+  explanation: { am: "ከፍተኛ ጉልበት ያለው ተሽከርካሪ ዳገት ላይ ሲንቀሳቀስ 1ኛ ማርሽ ይጠቀማል። (📖 10.2.3)" }
+
+- code: q-10.2.3-024
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F23"
+  text: { am: "ከፍተኛ የሞተር ጉልበት ያለው ተሽከርካሪ ቁልቁለት ላይ ሆኖ ሲንቀሳቀስ የትኛውን ማርሽ ይጠቀማል?" }
+  options:
+    - { text: { am: "የጫነም ሆነ ያልጫነ 2ኛ ማርሽ" }, correct: true }
+    - { text: { am: "የጫነም ሆነ ያልጫነ 1ኛ ማርሽ" } }
+    - { text: { am: "የጫነ 1ኛ፣ ያልጫነ 3ኛ ማርሽ" } }
+    - { text: { am: "የጫነም ሆነ ያልጫነ 3ኛ ማርሽ" } }
+  explanation: { am: "ቁልቁለት ላይ ተሽከርካሪው የጫነም ሆነ ያልጫነ በ2ኛ ማርሽ ይንቀሳቀሳል። (📖 10.2.3)" }
+
+- code: q-10.2.3-025
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F22"
+  text: { am: "ከፍተኛ የሞተር ጉልበት ያለው ተሽከርካሪ ጭነት ጭኖ ሜዳ ላይ ሲንቀሳቀስ የትኛውን ማርሽ ይጠቀማል?" }
+  options:
+    - { text: { am: "2ኛ ማርሽ" }, correct: true }
+    - { text: { am: "4ኛ ማርሽ" } }
+    - { text: { am: "3ኛ ማርሽ" } }
+    - { text: { am: "የኋላ ማርሽ" } }
+  explanation: { am: "ሜዳ ላይ ሆኖ ጭነት የጫነ ከፍተኛ ጉልበት ያለው ተሽከርካሪ በ2ኛ ማርሽ ይንቀሳቀሳል። (📖 10.2.3)" }
+
+- code: q-10.2.3-026
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F20 fact:10.2.3-F21"
+  text: { am: "ከፍተኛ የሞተር ጉልበት ያለው የጭነት ተሽከርካሪ ጭነት ጭኖ ዳገት ላይ ቆሟል። ለመንቀሳቀስ የትኛውን ማርሽ መጠቀም አለበት?" }
+  options:
+    - { text: { am: "1ኛ ማርሽ" }, correct: true }
+    - { text: { am: "2ኛ ማርሽ" } }
+    - { text: { am: "3ኛ ማርሽ" } }
+    - { text: { am: "ማርሹን ዜሮ አድርጎ" } }
+  explanation: { am: "ዳገት ላይም ሆነ ጭነት ሲኖር ከፍተኛ ጉልበት ያላቸው ተሽከርካሪዎች በ1ኛ ማርሽ ይንቀሳቀሳሉ። (📖 10.2.3)" }
+
+- code: q-10.2.3-027
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F20 fact:10.2.3-F23"
+  text: { am: "ከፍተኛ የሞተር ጉልበት ያላቸው ተሽከርካሪዎች ከቆሙበት ሲንቀሳቀሱ የሚጠቀሙትን ማርሽ በትክክል ያጣመረው የትኛው ነው?" }
+  options:
+    - { text: { am: "ዳገት፦ 1ኛ ማርሽ፤ ቁልቁለት፦ 2ኛ ማርሽ" }, correct: true }
+    - { text: { am: "ዳገት፦ 2ኛ ማርሽ፤ ቁልቁለት፦ 1ኛ ማርሽ" } }
+    - { text: { am: "ዳገት፦ 3ኛ ማርሽ፤ ቁልቁለት፦ 2ኛ ማርሽ" } }
+    - { text: { am: "ዳገት፦ 2ኛ ማርሽ፤ ቁልቁለት፦ 3ኛ ማርሽ" } }
+  explanation: { am: "ዳገት ላይ 1ኛ ማርሽ፣ ቁልቁለት ላይ ደግሞ የጫኑም ሆኑ ያልጫኑ 2ኛ ማርሽ ይጠቀማሉ። (📖 10.2.3)" }
+
+- code: q-10.2.3-028
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.3-F23"
+  text: { am: "ከፍተኛ የሞተር ጉልበት ያለው ተሽከርካሪ ቁልቁለት ላይ ሲንቀሳቀስ ጭነት ካልጫነ ብቻ 2ኛ ማርሽ ይጠቀማል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቁልቁለት ላይ የጫነም ሆነ ያልጫነ ተሽከርካሪ 2ኛ ማርሽ ይጠቀማል። (📖 10.2.3)" }
+
+- code: q-10.2.3-029
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F24"
+  text: { am: "አቅጣጫ ሲቀየር የፍሬቻ ምልክት መቼ መሰጠት አለበት?" }
+  options:
+    - { text: { am: "በበቂ ርቀት አስቀድሞ" }, correct: true }
+    - { text: { am: "መታጠፊያው መሀል ከደረሱ በኋላ" } }
+    - { text: { am: "አቅጣጫውን ከቀየሩ በኋላ" } }
+    - { text: { am: "ከኋላ ተሽከርካሪ ሲኖር ብቻ" } }
+  explanation: { am: "ተገቢው የፍሬቻ ምልክት በበቂ ርቀት አስቀድሞ መታየት አለበት። (📖 10.2.3)" }
+
+- code: q-10.2.3-030
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F25"
+  text: { am: "ፍሬቻው ለጊዜው የማይሰራ ከሆነ አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "የእጅ ምልክት በመጠቀም ትክክለኛውን ምልክት ማሳየት" }, correct: true }
+    - { text: { am: "ምንም ምልክት ሳያሳይ በጥንቃቄ አቅጣጫ መቀየር" } }
+    - { text: { am: "ጥሩምባ ብቻ እያሰማ ወደሚፈልገው መታጠፍ" } }
+    - { text: { am: "የማስጠንቀቂያ መብራቱን ብቻ አብርቶ መታጠፍ" } }
+  explanation: { am: "ፍሬቻው የማይሰራ ከሆነ ትክክለኛውን ምልክት በእጅ ማሳየት ይገባል። (📖 10.2.3)" }
+
+- code: q-10.2.3-031
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F26"
+  text: { am: "ጉዞ ሊጀመር ሲል አሽከርካሪው በጎንና በመሀል መስታወቶች አካባቢውን ዳግመኛ ከተመለከተ በኋላ ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ቅድሚያ ለሚገባው ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ሌሎች እንዲያሳልፉት ጥሩምባ ማሰማት" } }
+    - { text: { am: "ፍጥነት ጨምሮ ከሌሎች ቀድሞ መግባት" } }
+    - { text: { am: "መስታወቶቹን ሳይጠቀም መውጣት" } }
+  explanation: { am: "ጉዞ ሲጀመር መስታወቶቹ ዳግመኛ ታይተው ቅድሚያ ለሚገባው ቅድሚያ ይሰጣል። (📖 10.2.3)" }
+
+- code: q-10.2.3-032
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F27"
+  text: { am: "ጉዞ ሲጀመር የእጅ ፍሬኑን በሚለቁበት ጊዜ እግሮች ምን እየሰሩ መሆን አለባቸው?" }
+  options:
+    - { text: { am: "የግራው ፍሪሲዮኑን በግማሽ እየለቀቀ፣ የቀኙ ነዳጅ በትንሹ እየሰጠ" }, correct: true }
+    - { text: { am: "የግራው ፍሬኑን እየረገጠ፣ የቀኙ ፍሪሲዮኑን እየለቀቀ" } }
+    - { text: { am: "የግራው ነዳጁን እየረገጠ፣ የቀኙ ፍሪሲዮኑን እየለቀቀ" } }
+    - { text: { am: "የግራው ፍሪሲዮኑን ሙሉ ለሙሉ ረግጦ፣ የቀኙ ነዳጁን እስከ መጨረሻ እየረገጠ" } }
+  explanation: { am: "በግራ እግር ፍሪሲዮኑን በግማሽ እየለቀቁና በቀኝ እግር ነዳጅ በትንሹ እየሰጡ የእጅ ፍሬኑ ይለቀቃል። (📖 10.2.3)" }
+
+- code: q-10.2.3-033
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F28"
+  text: { am: "የእጅ ፍሬኑን ለቀው ተሽከርካሪው መንቀሳቀስ ሲጀምር የሚከተለው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "እንደ መንገዱ መሪውን ማዞር፣ ፍሪሲዮኑን ቀስ ብሎ መልቀቅ፣ መሪውን ማስተካከል" }, correct: true }
+    - { text: { am: "ፍሪሲዮኑን በአንድ ጊዜ መልቀቅና መሪውን ሳይነኩ ነዳጅ ወዲያውኑ እስከ መጨረሻ መጨመር" } }
+    - { text: { am: "ማርሹን ዜሮ አድርጎ ተሽከርካሪው ወደ ፊት በራሱ ኃይልና ፍጥነት እንዲንሸራተት መተው" } }
+    - { text: { am: "የእጅ ፍሬኑን ዳግመኛ ይዞ ሞተሩን አጥፍቶ መጠበቅ" } }
+  explanation: { am: "ከእጅ ፍሬኑ በኋላ እንደ መንገዱ መሪው ይዞራል፣ ፍሪሲዮኑ ቀስ ብሎ ሙሉ ለሙሉ ይለቀቃል፣ መሪውም ይስተካከላል። (📖 10.2.3)" }
+
+- code: q-10.2.3-034
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F29"
+  text: { am: "ዳገት ላይ ወደ ፊት ለመሄድ ሲፈለግ ተሽከርካሪው ወደ ኋላ እንዳይንሸራተት ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ፍሬንና ነዳጅን አመጣጥኖ ለተወሰነ ጊዜ በቦታው ማቆየትና ከዚያ ማንቀሳቀስ" }, correct: true }
+    - { text: { am: "ማርሹን ዜሮ አድርጎ የእግር ፍሬኑንና የእጅ ፍሬኑን በአንድ ጊዜ ሙሉ ለሙሉ መልቀቅ" } }
+    - { text: { am: "ፍሪሲዮኑን ሙሉ ለሙሉ ረግጦ ነዳጅ እስከ መጨረሻ በአንድ ጊዜ በመስጠት መንቀሳቀስ" } }
+    - { text: { am: "ሞተሩን አጥፍቶ በእጅ ፍሬን ብቻ ተሽከርካሪውን ቀስ ብሎ መልቀቅ" } }
+  explanation: { am: "ዳገት ላይ ፍሬንና ነዳጅን አመጣጥኖ ተሽከርካሪውን ለአፍታ በቦታው አቆይቶ በትክክል ማንቀሳቀስ ወደ ኋላ መንሸራተትን ይከላከላል። (📖 10.2.3)" }
+
+- code: q-10.2.3-035
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F30"
+  text: { am: "ወደ ፊት ባላንስ ለመስራት የመጀመሪያው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪውን በፍሬን ሙሉ ለሙሉ አቁሞ ማርሹን ዜሮ ማድረግ" }, correct: true }
+    - { text: { am: "የፍሪሲዮን ፔዳሉን እስከ ግማሽ ድረስ ቀስ ብሎ መልቀቅ" } }
+    - { text: { am: "ሞተሩ እንዳይጠፋ የነዳጅ ፔዳሉን በትንሹ በመርገጥ ነዳጅ መስጠት" } }
+    - { text: { am: "የእጅ ፍሬኑ ካልተያዘ የእግር ፍሬኑን ቀስ በቀስ እየለቀቁ መከታተል" } }
+  explanation: { am: "ባላንስ የሚጀመረው ተሽከርካሪውን በፍሬን ሙሉ ለሙሉ በማቆምና ፍሪሲዮኑን ረግጦ ማርሹን ዜሮ በማድረግ ነው። (📖 10.2.3)" }
+
+- code: q-10.2.3-036
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F31 fact:10.2.3-F32"
+  text: { am: "ወደ ፊት ባላንስ ሲሰራ ፍሪሲዮኑን ረግጦ 1ኛ ማርሽ ካስገቡ በኋላ የሚቀጥለው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "የፍሪሲዮን ፔዳሉን እስከ ግማሽ ድረስ ቀስ ብሎ መልቀቅ" }, correct: true }
+    - { text: { am: "የፍሪሲዮን ፔዳሉን በአንድ ጊዜ ሙሉ ለሙሉ በድንገት መልቀቅ" } }
+    - { text: { am: "ማርሹን ወደ ዜሮ መመለስ" } }
+    - { text: { am: "የእጅ ፍሬኑን አጥብቆ ይዞ ሞተሩን አጥፍቶ እንደገና ማስነሳት" } }
+  explanation: { am: "1ኛ ማርሽ ከገባ በኋላ የፍሪሲዮን ፔዳሉ እስከ ግማሽ ድረስ ቀስ ብሎ ይለቀቃል። (📖 10.2.3)" }
+
+- code: q-10.2.3-037
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F31"
+  text: { am: "ወደ ፊት ባላንስ ለመስራት የሚገባው የትኛው ማርሽ ነው?" }
+  options:
+    - { text: { am: "1ኛ ማርሽ" }, correct: true }
+    - { text: { am: "የኋላ ማርሽ" } }
+    - { text: { am: "3ኛ ማርሽ" } }
+    - { text: { am: "5ኛ ማርሽ" } }
+  explanation: { am: "ወደ ፊት ባላንስ ሲሰራ ፍሪሲዮኑ ተረግጦ 1ኛ ማርሽ ይገባል፤ የኋላ ማርሽ ለኋላ ባላንስ ነው። (📖 10.2.3)" }
+
+- code: q-10.2.3-038
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F33"
+  text: { am: "ወደ ፊት ባላንስ ሲሰራ የእጅ ፍሬኑ ተይዞ ከሆነ ፍሪሲዮኑን በግማሽ ከለቀቁ በኋላ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ሞተሩ እንዳይጠፋ የነዳጅ ፔዳሉን በትንሹ መርገጥ" }, correct: true }
+    - { text: { am: "የነዳጅ ፔዳሉን እስከ መጨረሻ በድንገት መርገጥ" } }
+    - { text: { am: "የእግር ፍሬኑን በሙሉ ኃይል መርገጥ" } }
+    - { text: { am: "ማርሹን ዜሮ ማድረግ" } }
+  explanation: { am: "የእጅ ፍሬኑ ተይዞ ከሆነ ሞተሩ እንዳይጠፋ የነዳጅ ፔዳሉ በትንሹ ይረገጣል። (📖 10.2.3)" }
+
+- code: q-10.2.3-039
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F33"
+  text: { am: "ወደ ፊት ባላንስ ሲሰራ የእጅ ፍሬኑ ካልተያዘ ተሽከርካሪውን የሚቆጣጠሩት እንዴት ነው?" }
+  options:
+    - { text: { am: "የእግር ፍሬኑን ቀስ በቀስ እየለቀቁ ነዳጅ በትንሹ በመስጠት" }, correct: true }
+    - { text: { am: "የእግር ፍሬኑን በአንድ ጊዜ ለቀው ነዳጁን እስከ መጨረሻ በመርገጥ" } }
+    - { text: { am: "ፍሪሲዮኑን በአንድ ጊዜ ሙሉ ለሙሉ ለቀው ሞተሩን በማጥፋት" } }
+    - { text: { am: "ማርሹን ዜሮ አድርገው ተሽከርካሪው ወደ ኋላ እንዲሄድ በመተው" } }
+  explanation: { am: "የእጅ ፍሬኑ ካልተያዘ የእግር ፍሬኑ ቀስ በቀስ እየተለቀቀ እንቅስቃሴው እየተከታተለ ነዳጅ በትንሹ ይሰጣል። (📖 10.2.3)" }
+
+- code: q-10.2.3-040
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F34"
+  text: { am: "ባላንስ ብዙ ጊዜ የሚሳካው የፍሪሲዮን ፔዳሉን እንዴት በማድረግ ነው?" }
+  options:
+    - { text: { am: "በግማሽ በመልቀቅ" }, correct: true }
+    - { text: { am: "ሙሉ ለሙሉ ረግጦ በመያዝ" } }
+    - { text: { am: "በአንድ ጊዜ ሙሉ ለሙሉ በመልቀቅ" } }
+    - { text: { am: "ደጋግሞ በመመንጨቅ" } }
+  explanation: { am: "ባላንስ ብዙ ጊዜ የሚሳካው የፍሪሲዮን ፔዳሉን በግማሽ በመልቀቅ ነው። (📖 10.2.3)" }
+
+- code: q-10.2.3-041
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F35"
+  text: { am: "ዳገት ላይ በ1ኛ ማርሽ ባላንስ እየሰሩ ተሽከርካሪው ወደ ፊት መሄድ ጀመረ። ምን ማድረግ አለብዎት?" }
+  options:
+    - { text: { am: "ፍሪሲዮኑን በትንሹ መርገጥ" }, correct: true }
+    - { text: { am: "ፍሪሲዮኑን ሙሉ ለሙሉ መልቀቅ" } }
+    - { text: { am: "ነዳጅ መጨመር" } }
+    - { text: { am: "ማርሹን የኋላ ማርሽ ማድረግ" } }
+  explanation: { am: "በወደ ፊት ባላንስ ተሽከርካሪው ወደ ፊት መሄድ ከጀመረ ፍሪሲዮኑ በትንሹ ይረገጣል፤ ወደ ኋላ ከተንሸራተተ ደግሞ ፍሪሲዮኑ ይለቀቃል። (📖 10.2.3)" }
+
+- code: q-10.2.3-042
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F35"
+  text: { am: "ዳገት ላይ በ1ኛ ማርሽ ባላንስ እየሰሩ ተሽከርካሪው ወደ ኋላ መንሸራተት ጀመረ። ምን ማድረግ ያስፈልጋል?" }
+  options:
+    - { text: { am: "ፍሪሲዮኑን መልቀቅ" }, correct: true }
+    - { text: { am: "ፍሪሲዮኑን ሙሉ ለሙሉ መርገጥ" } }
+    - { text: { am: "ማርሹን ዜሮ ማድረግ" } }
+    - { text: { am: "ሞተሩን ማጥፋት" } }
+  explanation: { am: "በወደ ፊት ባላንስ ተሽከርካሪው ወደ ኋላ ከተንሸራተተ ፍሪሲዮኑ ይለቀቃል፤ በዚህም ተሽከርካሪው በቦታው ይቆያል። (📖 10.2.3)" }
+
+- code: q-10.2.3-043
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.3-F35"
+  text: { am: "በወደ ፊት ባላንስ ተሽከርካሪው ወደ ፊት መሄድ ከጀመረ ፍሪሲዮኑን በትንሹ መርገጥ ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ወደ ፊት ከሄደ ፍሪሲዮኑ በትንሹ ይረገጣል፤ ወደ ኋላ ከተንሸራተተ ይለቀቃል። (📖 10.2.3)" }
+
+- code: q-10.2.3-044
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F36"
+  text: { am: "የኋላ ማርሽን በመጠቀም ባላንስ መስራት የሚያስፈልገው መቼ ነው?" }
+  options:
+    - { text: { am: "ተሽከርካሪን በዳገት ላይ ወደ ኋላ ማሽከርከር ሲፈለግ" }, correct: true }
+    - { text: { am: "ተሽከርካሪን በሜዳ ላይ ወደ ፊት ማንቀሳቀስ ሲፈለግ" } }
+    - { text: { am: "ቁልቁለት ላይ ወደ ፊት በፍጥነት መውረድ ሲፈለግ ብቻ" } }
+    - { text: { am: "ሞተሩ ቀዝቃዛ ሆኖ ቶሎ ማሞቅ ሲፈለግ ብቻ" } }
+  explanation: { am: "የኋላ ባላንስ የሚያስፈልገው ተሽከርካሪን በዳገት ላይ ወደ ኋላ ማሽከርከር ሲፈለግ ነው፤ ተሽከርካሪው ወደ ቁልቁለቱ እንዳይንሸራተት ያደርጋል። (📖 10.2.3)" }
+
+- code: q-10.2.3-045
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F36"
+  text: { am: "ዳገት ላይ ወደ ኋላ ሲያሽከረክሩ የኋላ ባላንስ መስራት ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ወደ ቁልቁለቱ እንዳይንሸራተት ያደርጋል" }, correct: true }
+    - { text: { am: "ተሽከርካሪው በፍጥነት ወደ ኋላ እንዲሄድ ያደርጋል" } }
+    - { text: { am: "የእጅ ፍሬን መያዝ እንዳያስፈልግ ያደርጋል" } }
+    - { text: { am: "መስታወቶችን መመልከት እንዳያስፈልግ ያደርጋል" } }
+  explanation: { am: "የኋላ ባላንስ ተሽከርካሪውን በቦታው በማቆየት ወደ ቁልቁለቱ እንዳይንሸራተት ያደርጋል። (📖 10.2.3)" }
+
+- code: q-10.2.3-046
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F37"
+  text: { am: "የኋላ ባላንስ ለመስራት በመጀመሪያ ተሽከርካሪው በምን ሙሉ ለሙሉ ይቆማል?" }
+  options:
+    - { text: { am: "በእጅ ፍሬን" }, correct: true }
+    - { text: { am: "በኋላ ማርሽ ብቻ" } }
+    - { text: { am: "ሞተሩን በማጥፋት" } }
+    - { text: { am: "ፍሪሲዮኑን በግማሽ በመልቀቅ" } }
+  explanation: { am: "የኋላ ባላንስ የሚጀመረው ተሽከርካሪውን በእጅ ፍሬን ሙሉ ለሙሉ በማቆም ነው። (📖 10.2.3)" }
+
+- code: q-10.2.3-047
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F38"
+  text: { am: "የኋላ ባላንስ ሲሰራ ተሽከርካሪውን በእጅ ፍሬን ካቆሙ በኋላ ፍሪሲዮኑን ረግጠው የሚያስገቡት የትኛውን ማርሽ ነው?" }
+  options:
+    - { text: { am: "የኋላ ማርሽ" }, correct: true }
+    - { text: { am: "1ኛ ማርሽ" } }
+    - { text: { am: "2ኛ ማርሽ" } }
+    - { text: { am: "ኒውትራል (N)" } }
+  explanation: { am: "በኋላ ባላንስ ፍሪሲዮኑ ተረግጦ የኋላ ማርሽ ይገባል። (📖 10.2.3)" }
+
+- code: q-10.2.3-048
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F39"
+  text: { am: "የኋላ ባላንስ ሲሰራ የኋላ ማርሽ ከገባ በኋላ የሚቀጥለው እርምጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "ፍሪሲዮኑን በግማሽ መልቀቅና ሞተሩ እንዳይጠፋ ነዳጅ በትንሹ መስጠት" }, correct: true }
+    - { text: { am: "ፍሪሲዮኑን በአንድ ጊዜ መልቀቅና ነዳጅ እስከ መጨረሻ በድንገት መስጠት" } }
+    - { text: { am: "ማርሹን ዜሮ አድርጎ የእጅ ፍሬኑን በአንድ ጊዜ በድንገት ሙሉ ለሙሉ መልቀቅ" } }
+    - { text: { am: "የእጅ ፍሬኑን ሳይለቁ ሞተሩን ማጥፋት" } }
+  explanation: { am: "የኋላ ማርሽ ከገባ በኋላ ፍሪሲዮኑ በግማሽ ይለቀቃል፤ ሞተሩ እንዳይጠፋም ነዳጅ በትንሹ ይሰጣል። (📖 10.2.3)" }
+
+- code: q-10.2.3-049
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F40"
+  text: { am: "በኋላ ባላንስ የእጅ ፍሬኑ እንዴት ይለቀቃል?" }
+  options:
+    - { text: { am: "የተሽከርካሪውን እንቅስቃሴ እየተከታተሉ ቀስ በቀስ ሙሉ ለሙሉ" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን እንቅስቃሴ ሳይመለከቱ በአንድ ጊዜ በድንገት ሙሉ ለሙሉ" } }
+    - { text: { am: "በግማሽ ብቻ ለቀው ቀሪውን እስከ ጉዞው መጨረሻ እንደተያዘ በማቆየት" } }
+    - { text: { am: "ሞተሩን አጥፍተው ማርሹን ዜሮ ካደረጉ በኋላ" } }
+  explanation: { am: "የእጅ ፍሬኑ የተሽከርካሪው እንቅስቃሴ እየታየ ቀስ በቀስ ሙሉ ለሙሉ ይለቀቃል። (📖 10.2.3)" }
+
+- code: q-10.2.3-050
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.2.3-F02 fact:10.2.3-F04 fact:10.2.3-F05 fact:10.2.3-F08"
+  text: { am: "ማኑዋል ማርሽ ያለውን የቤንዚን ሞተር ለማስነሳት ትክክለኛው ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬን ማረጋገጥ፣ ፍሪሲዮን ረግጦ N ማድረግ፣ ቁልፍ መሰካት፣ ቾክ መክፈት፣ ወደ \"Start\" ማዞር" }, correct: true }
+    - { text: { am: "ወደ \"Start\" ማዞር፣ ቁልፍ መሰካት፣ ፍሪሲዮን ረግጦ N ማድረግ፣ የእጅ ፍሬን ማረጋገጥ፣ በመጨረሻ ቾክ መክፈት" } }
+    - { text: { am: "1ኛ ማርሽ ማስገባት፣ ቁልፍ መሰካት፣ ቾክ መክፈት፣ ወደ \"Start\" ማዞር፣ የእጅ ፍሬን ማረጋገጥ" } }
+    - { text: { am: "ቾክ መክፈት፣ ወደ \"Start\" ማዞር፣ የእጅ ፍሬን መልቀቅ፣ ፍሪሲዮን ረግጦ 1ኛ ማርሽ ማስገባት" } }
+  explanation: { am: "መጀመሪያ የእጅ ፍሬኑ ይረጋገጣል፣ ፍሪሲዮኑ ተረግጦ ማርሹ N ላይ ይሆናል፣ ቁልፉ ይሰካል፣ ለቤንዚን ሞተር ቾክ ይከፈታል፣ ከዚያ ቁልፉ ወደ \"Start\" ይዞራል። (📖 10.2.3)" }
+
+- code: q-10.2.3-051
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.2.3-F16"
+  text: { am: "መንገዱ ከትራፊክ እንቅስቃሴ ነጻ መሆኑ ሳይረጋገጥ የእጅ ፍሬኑን መልቀቅ ይቻላል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የእጅ ፍሬኑ የሚለቀቀው መንገዱ ከትራፊክ እንቅስቃሴ ነጻ መሆኑ ከተረጋገጠ በኋላ ነው። (📖 10.2.3)" }

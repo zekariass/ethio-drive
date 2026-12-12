@@ -1,0 +1,32 @@
+# Questions whose primary book section is 7.2 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.2.md. Upserted by code.
+
+- code: q-7.2-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.2-F01"
+  text: { am: "አሽከርካሪዎች የፈሳሽ ወይም የጋዝ ጭነት ለመጫን ሲዘጋጁ በመጀመሪያ ማወቅ ያለባቸው ምንድን ነው?" }
+  options:
+    - { text: { am: "የማጠራቀሚያ ጋኑን ዓይነት፣ ባህሪ፣ ይዘትና መጠን" }, correct: true }
+    - { text: { am: "የነዳጁን ደንበኛ ስም፣ ስልክና አድራሻ ብቻ" } }
+    - { text: { am: "የነዳጁን የገበያ ዋጋ" } }
+    - { text: { am: "በማራገፊያ ቦታው የሚጠብቁትን ሰራተኞች ብዛትና ስም" } }
+  explanation: { am: "ጭነት ለመጫን ሲዘጋጁ አሽከርካሪዎች በመጀመሪያ በተሽከርካሪው ላይ ያለውን የማጠራቀሚያ ጋን ዓይነትና ባህሪ፣ እንዲሁም ይዘቱንና መጠኑን ማወቅ አለባቸው። (📖 7.2)" }
+
+- code: q-7.2-002
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.2"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.2-F01"
+  text: { am: "የፈሳሽ ጭነት ከመጫኑ በፊት አሽከርካሪው የተሽከርካሪውን የማጠራቀሚያ ጋን ዓይነትና ይዘት ማወቅ አለበት።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የፈሳሽ ወይም የጋዝ ጭነት ከመጫኑ በፊት የጋኑን ዓይነት፣ ባህሪ፣ ይዘትና መጠን ማወቅ የመጀመሪያው ተግባር ነው። (📖 7.2)" }

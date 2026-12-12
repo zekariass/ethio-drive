@@ -84,3 +84,41 @@ Each agent writes `_handoff/<ID>.md` when it finishes: what was done, what was l
 - 23:30 Committed and pushed to origin/main: 6a528fa (chapters 7-10, ALL licence default, TEMP all-free, pack v12; 95 files). Working tree clean.
 - 00:05 **Chapter 1 questions.** New method: fact checklists first (`zey-drive-content/facts/<section>.md`, 379 testable facts, 34 [CONFIRM], 12 [SKIP]), then questions that cite their fact in `sourceRef` (`fact:<section>-Fnn`), checked by the new `tools/question-coverage.py` (all 379 covered). 6 forks wrote **538 questions** (455 single choice, 83 true/false; difficulty 231/251/56) in 34 files `questions/1.*.yaml`; the 12 old 1.1.1 questions were rewritten to the neutral voice. README: questions use the gender-neutral voice and the fact-checklist rule is documented. Fixes: (1) mobile `OptionCard` takes `imageSource` (bundled or uri); practice, mock run and mock answers pass `resolveMedia()`, so picture options now show (they didn't for bundled images or in mock screens). tsc 0. (2) Importer: SnakeYAML failed when an emoji (📖) straddled its 1024-char buffer; `ContentFolderParser.loadYaml` now swaps supplementary characters for private-use tokens and restores them; new test `ContentFolderParserYamlTest` passes; jar rebuilt (-DskipTests), backend restarted. (3) Book 1.1.3.2: removed the added "stop" at zebra crossings (the print says only give priority), plus the fact and 2 questions. Dry run 0 errors (538 questions), imported (526 new), release v13, pack bundled (v13, 538 questions), Metro restarted. Not loaded on the phone: the user was using YouTube, so I did not relaunch the app. Review list: `_handoff/questions-ch01-review.md`. Open: ደ3/DRY3 licence missing; sign images 1.1.2/25, 1.1.2.3/8, 1.1.2.4/4 and 7.
 - 00:17 Loaded v13 on the phone after the user asked: 538 questions; Practice → Random showed a sign question with an image, Amharic options, red/green feedback, the explanation with 📖 and the "Read in book §1.1.2.3" link. (One test answer is recorded in the user's mistakes.) **TEMP: all practice topics free** (user: "make all question categories free for now for test"): `isFree: true` with a `# TEMP (testing)` comment on the 13 level-1 topics in `topics.yaml` that were false. Imported, release v14, pack bundled (v14), Metro restarted, the phone has v14 (14/14 main topics free). Practice shows every topic unlocked; chapter 1 topics show their question counts (signs 181, markings 116, rules 140, road use 27, licences 74); chapters 2–10 topics show 0 questions until they are written. Revert before release (ISSUES.md).
+- 00:35 Committed and pushed `f48ad06` (chapter 1 questions, picture options, importer emoji fix, TEMP all topics free) at the user's request before they went to sleep. **Overnight plan (user):** write questions for chapters 2–10 "correctly and carefully". If the usage limit stops the work, resume at 03:01 (session cron one-shot, 12 Dec 03:01; it resumes only if question generation is not finished). Don't commit again. Prep:
+  - New `tools/validate-questions.js` checks question files against the importer rules with js-yaml from node_modules (safe to run in parallel).
+  - Old letter forms normalised (212 in 64 book/facts/yaml files, 214 in chapter 1 questions). The earlier checks missed sixth-order forms such as ሥ and ፅ.
+  - `topics.yaml`: behaviour.accidents now also links 2.8.5.1 and 2.8.5.2.
+  - Shared brief for fresh agents: scratchpad `q-brief-all.md`.
+  - Wave 1 launched with 7 agents: ch2 (2.0–2.7; 2.8–2.9) and ch3 (3.1–3.1.1.1; 3.1.2–3.1.5; 3.2–3.4; 3.5–3.5.12 and 3.6; 3.5.13).
+  - Waves 2 and 3 to follow: ch4–ch8, then ch9 and ch10.
+- 03:05 The 5-hour usage limit stopped all running agents (QM 3.5.13, QN ch4, QO ch5, QP ch6, QQ ch7, QR ch8, QS ch9 part 1) at about 02:00. At 03:01 the scheduled check found question generation unfinished:
+  - ch1–ch3 complete (ch3: 1,085 question links, every section OK)
+  - ch4, ch6, ch7, ch8: fact lists only
+  - ch5: partial
+  - ch9, ch10: not started
+
+  All 7 agents were resumed from where they stopped. Still to launch: QT (9.2.4–9.4), QU (10.1–10.2.4), QV (10.2.5–10.7).
+
+  Book-text fixes made while ch2/ch3 questions were written (all reported by the writers, checked against the transcription):
+  - 2.8.4 medicine: prescribed **and** told it is harmless, as printed (ours said "or")
+  - 2.8.5.1: khat added to the intro list
+  - 3.1.1.1: the air filter has its own heading, as printed (it was in the diesel-only list)
+  - 3.1.3: trip meter purpose aligned with the print; the added "(ግሎው ፕለግ)" removed
+  - 3.5.12: our own "starts with cleaning" claim removed from the intro
+
+  2.5-F06 made testable, plus a new question q-2.5-015, to match 2.8.4-F18. Review list for chapter 2 written: `_handoff/questions-ch02-review.md`.
+- 04:05 **Questions for all chapters done.** 3,539 questions in 211 files; every section has a fact checklist (213), covering **2,697 testable facts, all covered**. 193 are [CONFIRM] (no questions until the user confirms them), 52 are [SKIP].
+  - **Per chapter:** ch1 538, ch2 243, ch3 1,085, ch4 189, ch5 167, ch6 228, ch7 230, ch8 148, ch9 255, ch10 456.
+  - **Writers:** QG–QV, plus the resumed ones after the 02:00 usage limit.
+  - **Answer-length balancing** (new `tools/option-length-report.js`): before it, the correct option was the longest in 40–58% of questions. Agents BA–BH then lengthened wrong options and trimmed correct ones without changing which is correct. After: correct is longest in 5–17% per chapter, clearly longest (≥25%) ~0%, and the correct option's length rank is roughly even (no rank above 38%).
+  - **Book-text fixes from writer reports** (all checked against the transcriptions):
+    - 3.5.13: the dynamo belt is replaced when "badly stretched" (print: በጣም የሰፋ)
+    - 4.2.6: መተፋፈን, as printed
+    - 4.2.4: comfort only
+    - 5.5: removed "before and during the trip"
+    - 9.2.5: "the vehicle in front"
+    - earlier: 2.8.4 medicine "and", 2.8.5.1 khat, 3.1.1.1 air filter heading, 3.1.3 trip meter and glow plug, 3.5.12 intro
+  - **Checks:** validator 0 errors / 0 warnings; coverage all OK; `figures.py` regenerated; dry run OK; imported (3,001 new questions); release **v15**; pack bundled (v15, 3,539 questions, `pack-am.zdpack` 4.4 MB); Metro restarted, serving v15.
+  - **Phone:** not updated. adb could not find the device (wireless debugging dropped overnight); reconnecting needs the user.
+  - **Review lists:** `_handoff/questions-ch01-review.md` … `ch10`.
+  - **Not committed** (the user asked for only one commit before sleeping).

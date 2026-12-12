@@ -1,0 +1,128 @@
+# Questions whose primary book section is 6.5.2 (load distribution and arrangement).
+# Written in our own words against facts/6.5.2.md. Upserted by code.
+
+- code: q-6.5.2-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.2-F01"
+  text: { am: "ጭነት በሁሉም አክስሎች ላይ እኩል ካልተሰራጨ በጉዞ ወቅት ጉዳት የሚደርስባቸው የተሽከርካሪ ክፍሎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "መሪው፣ ተሸካሚዎቹና የፍሬን ክፍሎቹ" }, correct: true }
+    - { text: { am: "የፊት መብራቶቹና ጡሩምባው" } }
+    - { text: { am: "የመስታወት መጥረጊያዎቹና መቀመጫዎቹ" } }
+    - { text: { am: "ሬድዮውና የውስጥ መብራቱ" } }
+  explanation: { am: "ያልተመጣጠነ ጭነት በመሪው፣ በተሸካሚዎቹና በፍሬን ክፍሎቹ ላይ ጉዳት ያደርሳል። (📖 6.5.2)" }
+
+- code: q-6.5.2-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.2-F02"
+  text: { am: "ያልተመጣጠነ ጭነት በመሪና በፍሬን ክፍሎች ላይ በሚፈጥረው ጫና ምክንያት ምን ይከሰታል?" }
+  options:
+    - { text: { am: "ተሽከርካሪው ለአደጋ የመጋለጥ እድሉ ይሰፋል" }, correct: true }
+    - { text: { am: "ተሽከርካሪው ነዳጅ መቆጠብ ይጀምራል" } }
+    - { text: { am: "የተሽከርካሪው የመጫን አቅምና ጥንካሬ ይጨምራል" } }
+    - { text: { am: "የፍሬኑ ጥንካሬ እየጨመረ ይሄዳል" } }
+  explanation: { am: "በእነዚህ ክፍሎች ላይ የሚፈጠረው ጫና ተሽከርካሪው ለአደጋ የመጋለጥ እድሉን ያሰፋል። (📖 6.5.2)" }
+
+- code: q-6.5.2-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.2-F03"
+  text: { am: "ጭነት በተሽከርካሪው አክስሎች ላይ እንዴት መሰራጨት አለበት?" }
+  options:
+    - { text: { am: "በሁሉም አክስሎች ላይ እኩል እንዲያርፍ" }, correct: true }
+    - { text: { am: "በሙሉ በኋለኛው አክስል ላይ ብቻ እንዲያርፍ" } }
+    - { text: { am: "በሙሉ በፊተኛው አክስል ላይ ብቻ እንዲያርፍ" } }
+    - { text: { am: "በአንድ ጎን ባሉ ጎማዎች ላይ እንዲያርፍ" } }
+  explanation: { am: "የሚጫነው ዕቃ በሁሉም አክስሎች ላይ እኩል እንዲያርፍ መሰራጨት አለበት። (📖 6.5.2)" }
+
+- code: q-6.5.2-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.2-F03"
+  text: { am: "ጭነትን በተሽከርካሪው ወለል ላይ ሲደረድሩ ትክክለኛው አደራደር የቱ ነው?" }
+  options:
+    - { text: { am: "ከመጫኛ ወለሉ ጀምሮ ወደ ላይ፣ ወደ መሀል አስተካክሎ" }, correct: true }
+    - { text: { am: "ወደ ግራ ወይም ቀኝ ጎን ብቻ አስጠግቶ ወደ ላይ ከምሮ" } }
+    - { text: { am: "ከጭነቱ ክፍል ጀርባ ብቻ ከፍ አድርጎ ከምሮ" } }
+    - { text: { am: "ከፊት ለፊቱ ብቻ ከፍ አድርጎ ደራርቦ" } }
+  explanation: { am: "ጭነቱ ከመጫኛ ወለሉ ጀምሮ ወደ ላይ ወደ መሀል ተስተካክሎ መጫን አለበት። (📖 6.5.2)" }
+
+- code: q-6.5.2-005
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.5.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.5.2-F03 fact:6.5.2-F04"
+  text: { am: "ጭነቱን በሙሉ በተሽከርካሪው ኋለኛ አክስል ላይ ብቻ መጫን ጉዞውን አስተማማኝ ያደርገዋል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጉዞው አስተማማኝ የሚሆነው ጭነቱ በሁሉም አክስሎች ላይ እኩል ሲሰራጭ ነው። (📖 6.5.2)" }
+
+- code: q-6.5.2-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.2-F04"
+  text: { am: "ጭነትን በሁሉም አክስሎች ላይ እኩል አሰራጭቶ መጫን ምን ጥቅም አለው?" }
+  options:
+    - { text: { am: "አደጋን ይከላከላል፤ ጉዞውንም አስተማማኝ ያደርጋል" }, correct: true }
+    - { text: { am: "ተጨማሪ ጭነት ለመጫን የሚያስችል ልዩ ፈቃድ ያስገኛል" } }
+    - { text: { am: "የሚዛን ፍተሻን ሙሉ በሙሉ ያስቀራል" } }
+    - { text: { am: "የጉዞውን ርቀት በግማሽ ያህል ያሳጥራል" } }
+  explanation: { am: "እኩል የተሰራጨ ጭነት ሊደርስ የሚችልን አደጋ ይከላከላል፤ ጉዞውንም አስተማማኝ ያደርጋል። (📖 6.5.2)" }
+
+- code: q-6.5.2-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.2"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.2-F07"
+  text: { am: "አሽከርካሪዎች ጭነቱን ከመጫናቸው በፊት ስለ ጭነቱ ምን ለይተው ማወቅ አለባቸው?" }
+  options:
+    - { text: { am: "የጭነቱን ባህሪ፣ ክብደትና መጠን" }, correct: true }
+    - { text: { am: "የጭነቱን የገበያ ዋጋ ብቻ" } }
+    - { text: { am: "የጭነቱን አምራች ስም ብቻ" } }
+    - { text: { am: "የጭነቱን ቀለምና ማሸጊያ ብቻ" } }
+  explanation: { am: "አሽከርካሪዎች የጭነቱን ባህሪ፣ ክብደትና መጠን አስቀድመው አውቀው እንደየባህሪው በትክክለኛው ቦታ መጫን አለባቸው። (📖 6.5.2)" }
+
+- code: q-6.5.2-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.5.2"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.5.2-F01 fact:6.5.2-F03"
+  text: { am: "አንድ አሽከርካሪ ከባዱን ጭነት በሙሉ በተሽከርካሪው የግራ ጎን ደርድሮ ተነሳ። ይህ ምን ችግር ሊያስከትል ይችላል?" }
+  options:
+    - { text: { am: "በመሪ፣ በተሸካሚና በፍሬን ላይ ጫና ፈጥሮ ለአደጋ ያጋልጣል" }, correct: true }
+    - { text: { am: "ተሽከርካሪውን በመንገድ ላይ ይበልጥ የተረጋጋና ሚዛናዊ ያደርገዋል" } }
+    - { text: { am: "የቀኝ ጎን ጎማዎችን በመቆጠብ ይጠቅማል" } }
+    - { text: { am: "ምንም ችግር አያመጣም፤ አክስሎቹ ጭነቱን ይካፈሉታል" } }
+  explanation: { am: "ጭነቱ በመሀል ተስተካክሎ በሁሉም አክስሎች ላይ እኩል ካልተሰራጨ በመሪ፣ በተሸካሚና በፍሬን ክፍሎች ላይ ጫና ፈጥሮ ለአደጋ ያጋልጣል። (📖 6.5.2)" }

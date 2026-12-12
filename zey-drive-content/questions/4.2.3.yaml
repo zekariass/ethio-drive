@@ -1,0 +1,174 @@
+# Questions whose primary book section is 4.2.3 (giving aid).
+# Written in our own words against facts/4.2.3.md. Upserted by code.
+
+- code: q-4.2.3-001
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.3-F01"
+  text: { am: "አንድ አሽከርካሪ የመጀመሪያ እርዳታ ከመስጠቱ በፊት በሚገባ ማወቅ ያለበት ምንድን ነው?" }
+  options:
+    - { text: { am: "የአደጋ ዓይነቶችን፣ የሚያስፈልገውን እርዳታና ቅደም ተከተሉን" }, correct: true }
+    - { text: { am: "የተጎጂዎችን ሙሉ ስም፣ እድሜ፣ ስራና የመኖሪያ አድራሻ" } }
+    - { text: { am: "የተሽከርካሪውን ዋጋ፣ ሞዴል፣ ቀለምና የተሰራበትን ዓመት" } }
+    - { text: { am: "የአደጋውን ትክክለኛ ሰዓት፣ ቀንና የአየር ሁኔታ" } }
+  explanation: { am: "እርዳታ ሰጪ አሽከርካሪ የአደጋ ዓይነቶችን፣ ለእያንዳንዱ የሚያስፈልገውን እርዳታና የእርዳታ አሰጣጥ ቅደም ተከተልን ማወቅ አለበት። (📖 4.2.3)" }
+
+- code: q-4.2.3-002
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.3-F02"
+  text: { am: "በድንገተኛ አደጋ የተጎዱ ሰዎች ብዙ ሲሆኑ ትክክለኛው የእርዳታ አሰጣጥ መርህ የትኛው ነው?" }
+  options:
+    - { text: { am: "እንደ ጉዳታቸው መጠን ቅድሚያ ለሚያስፈልጋቸው ቅድሚያ መስጠት" }, correct: true }
+    - { text: { am: "ጉዳቱን ሳይለዩ መጀመሪያ ላገኙት ሰው መጀመሪያ እርዳታ መስጠት" } }
+    - { text: { am: "ድምጻቸውን ከፍ አድርገው እርዳታ ለሚጣሩ ቅድሚያ መስጠት" } }
+    - { text: { am: "ለሚያውቋቸውና ለዘመዶቻቸው ቅድሚያ መስጠት" } }
+  explanation: { am: "የተጎዱ ሰዎች ብዙ ሲሆኑ እንደ ጉዳታቸው መጠን ቅድሚያ ለሚያስፈልጋቸው ቅድሚያ መስጠት ትክክለኛው የመጀመሪያ እርዳታ መርህ ነው። (📖 4.2.3)" }
+
+- code: q-4.2.3-003
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.3-F02"
+  text: { am: "ብዙ ሰዎች ሲጎዱ የመጀመሪያ እርዳታ የሚሰጠው ጉዳታቸው ሳይለይ በተገኙበት ቅደም ተከተል ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። እርዳታ የሚሰጠው እንደ ጉዳቱ መጠን ቅድሚያ ለሚያስፈልጋቸው ቅድሚያ በመስጠት ነው። (📖 4.2.3)" }
+
+- code: q-4.2.3-004
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.3-F03"
+  text: { am: "ከሚከተሉት ውስጥ በአደጋ ወቅት በተለይ ቅድሚያ ሊሰጣቸው ከሚገቡት ውስጥ የሚመደቡት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "ነፍሰ ጡር ሴቶችና ህጻናት" }, correct: true }
+    - { text: { am: "የተሽከርካሪው ባለቤትና ረዳቱ" } }
+    - { text: { am: "ጉዳት ያልደረሰባቸው ወጣቶች" } }
+    - { text: { am: "አደጋውን የሚመለከቱ መንገደኞች" } }
+  explanation: { am: "በተለይ ለአካል ጉዳተኞች፣ ለነፍሰ ጡር ሴቶች፣ ለህጻናትና ለአረጋውያን ቅድሚያ በመስጠት የአደጋውን ጉዳት መቀነስ ተገቢ ነው። (📖 4.2.3)" }
+
+- code: q-4.2.3-005
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.3-F03 fact:4.2.3-F02"
+  text: { am: "በአንድ የሚኒባስ አደጋ ተመሳሳይ ጉዳት የደረሰባቸው አንድ አረጋዊና አንድ ጎልማሳ ቢኖሩ ቅድሚያ ሊሰጠው የሚገባው ማን ነው?" }
+  options:
+    - { text: { am: "አረጋዊው" }, correct: true }
+    - { text: { am: "ጎልማሳው" } }
+    - { text: { am: "ቀድሞ እርዳታ የጠየቀው" } }
+    - { text: { am: "ለተሽከርካሪው በር የቀረበው" } }
+  explanation: { am: "ጉዳታቸው ተመሳሳይ ሲሆን በተለይ ለአረጋውያን፣ ለህጻናት፣ ለነፍሰ ጡሮችና ለአካል ጉዳተኞች ቅድሚያ ይሰጣል። (📖 4.2.3)" }
+
+- code: q-4.2.3-006
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.3-F04"
+  text: { am: "ቁስለኛን በመያዝ ወቅት ዋናው ጥንቃቄ ምንድን ነው?" }
+  options:
+    - { text: { am: "ጉዳቱን ተረድቶ ለተጨማሪ ስቃይ ሳይዳረግ በጥንቃቄ መያዝ" }, correct: true }
+    - { text: { am: "ጉዳቱን ሳይመረምሩ በፍጥነት ጎትቶ ከቦታው ማውጣት" } }
+    - { text: { am: "ቁስለኛውን ብቻውን ትቶ ለሌሎች ሰዎች መንገር" } }
+    - { text: { am: "ቁስለኛው ራሱን ችሎ እንዲራመድ ማስገደድ" } }
+  explanation: { am: "ቁስለኛን ሲይዙ ጉዳቱን ተረድቶ ለተጨማሪ ስቃይ ሳይዳረግ በጥንቃቄ መያዝና የመጀመሪያ እርዳታ የሚያገኝበትን ሁኔታ ማመቻቸት ያስፈልጋል። (📖 4.2.3)" }
+
+- code: q-4.2.3-007
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.3-F05"
+  text: { am: "በአግባቡ የተያዘ ቁስለኛ ተጨማሪ እርዳታ እንዲያገኝ ወዴት መጓጓዝ አለበት?" }
+  options:
+    - { text: { am: "በአቅራቢያ ወዳለ የህክምና ተቋም" }, correct: true }
+    - { text: { am: "ወደ ቁስለኛው ቤተሰብ መኖሪያ ቤት" } }
+    - { text: { am: "በአቅራቢያ ወደሚገኝ ፖሊስ ጣቢያ" } }
+    - { text: { am: "ወደ አሽከርካሪው ድርጅት ዋና ቢሮ" } }
+  explanation: { am: "ቁስለኛው ተጨማሪ እርዳታ እንዲያገኝ በአቅራቢያ ወደሚገኝ የህክምና ተቋም መወሰድ አለበት። (📖 4.2.3)" }
+
+- code: q-4.2.3-008
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.3-F05"
+  text: { am: "ቁስለኛን ሲያጓጉዙ ምን መከተል ያስፈልጋል?" }
+  options:
+    - { text: { am: "ተጨማሪ ጉዳት እንዳይደርስበት በአመቺ ትራንስፖርት ማጓጓዝ" }, correct: true }
+    - { text: { am: "ጉዳቱን ሳያዩ መጀመሪያ በተገኘው ማንኛውም ተሽከርካሪ በፍጥነት ማጓጓዝ" } }
+    - { text: { am: "ቁስለኛው ተቀምጦ እንዲሄድ አስገድዶ ማጓጓዝ" } }
+    - { text: { am: "ከሌሎች ዕቃዎችና ከከባድ ጭነት ጋር በጭነት ተሽከርካሪ ማጓጓዝ" } }
+  explanation: { am: "ቁስለኛ ተጨማሪ ጉዳት እንዳይደርስበት በጥንቃቄና በአመቺ ትራንስፖርት ወደ ህክምና ተቋም መድረስ አለበት። (📖 4.2.3)" }
+
+- code: q-4.2.3-009
+  type: TRUE_FALSE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:4.2.3-F06"
+  text: { am: "ቁስለኛ መጓጓዝ ያለበት በአግባቡ ከተያዘ በኋላ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በመጀመሪያ ቁስለኛው በጥንቃቄ ይያዛል፤ ከዚያ በኋላ በአመቺ ትራንስፖርት ወደ ህክምና ተቋም ይጓጓዛል። (📖 4.2.3)" }
+
+- code: q-4.2.3-010
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.3-F04 fact:4.2.3-F05 fact:4.2.3-F06"
+  text: { am: "አንድ አሽከርካሪ በአደጋ ቦታ እግሩ የተሰበረ ተጎጂ አገኘ። ትክክለኛው የእርዳታ አሰጣጥ ቅደም ተከተል የትኛው ነው?" }
+  options:
+    - { text: { am: "ጉዳቱን ተረድቶ በጥንቃቄ መያዝ፤ ከዚያም ወደ ህክምና ተቋም ማድረስ" }, correct: true }
+    - { text: { am: "ጉዳቱን ሳያዩ ወዲያውኑ በተገኘው ተሽከርካሪ ጭኖ ወደ ህክምና ተቋም መሮጥ" } }
+    - { text: { am: "ተጎጂው በራሱ እየተራመደ ወደ ቅርብ የህክምና ተቋም እንዲሄድ መምከር" } }
+    - { text: { am: "ፖሊስ እስኪደርስ ድረስ ተጎጂውን ሳይነኩና እርዳታ ሳይሰጡ በቦታው መጠበቅ" } }
+  explanation: { am: "ቁስለኛ መጀመሪያ ጉዳቱ ታውቆ በጥንቃቄ ይያዛል፤ ከዚያ ተጨማሪ ጉዳት እንዳይደርስበት በአመቺ ትራንስፖርት ወደ ህክምና ተቋም ይወሰዳል። (📖 4.2.3)" }
+
+- code: q-4.2.3-011
+  type: SINGLE_CHOICE
+  topic: safety
+  sections: ["4.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:4.2.3-F02 fact:4.2.3-F03"
+  text: { am: "በአንድ አደጋ ቀላል ጭረት የደረሰበት ጎልማሳና ከባድ ጉዳት የደረሰባት ነፍሰ ጡር ሴት ቢኖሩ ቅድሚያ ሊሰጠው የሚገባው ማን ነው?" }
+  options:
+    - { text: { am: "ነፍሰ ጡሯ ሴት" }, correct: true }
+    - { text: { am: "ጎልማሳው" } }
+    - { text: { am: "ቀድሞ የተገኘው" } }
+    - { text: { am: "ድምጹን ከፍ አድርጎ የሚጣራው" } }
+  explanation: { am: "እርዳታ የሚሰጠው እንደ ጉዳቱ መጠን ነው፤ በተለይ ለነፍሰ ጡር ሴቶች፣ ለህጻናት፣ ለአረጋውያንና ለአካል ጉዳተኞች ቅድሚያ ይሰጣል። (📖 4.2.3)" }

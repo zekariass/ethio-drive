@@ -1,0 +1,94 @@
+# Questions whose primary book section is 7.5.3 (chapter 7, liquid cargo).
+# Written in our own words against facts/7.5.3.md. Upserted by code.
+
+- code: q-7.5.3-001
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.3-F01"
+  text: { am: "ስታቲክ ኤሌክትሪክ የሚፈጠረው እንዴት ነው?" }
+  options:
+    - { text: { am: "በሁለት አካላት መካከል ባሉ ተቃራኒ የኤሌክትሪክ ኃይሎች" }, correct: true }
+    - { text: { am: "ከተሽከርካሪው ባትሪ በሚወጣ የሚንቀሳቀስ ጅረት ብቻ" } }
+    - { text: { am: "ከሞተሩና ከጭስ ማውጫው ሙቀት ብቻ" } }
+    - { text: { am: "ጋኑ ከዝናብ ውሃ ጋር በመነካካቱ ብቻ" } }
+  explanation: { am: "ስታቲክ ኤሌክትሪክ የማይንቀሳቀስ የኤሌክትሪክ ኃይል ሲሆን በሁለት አካላት መካከል ባሉ ተቃራኒ የኤሌክትሪክ ኃይሎች ይፈጠራል። (📖 7.5.3)" }
+
+- code: q-7.5.3-002
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.3"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.3-F01"
+  text: { am: "ስታቲክ ኤሌክትሪክ የማይንቀሳቀስ የኤሌክትሪክ ኃይል ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ስታቲክ ኤሌክትሪክ በሁለት አካላት ተቃራኒ ኃይሎች የሚፈጠር የማይንቀሳቀስ የኤሌክትሪክ ኃይል ነው። (📖 7.5.3)" }
+
+- code: q-7.5.3-003
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.3-F02"
+  text: { am: "ነዳጅ ከአንድ ማጠራቀሚያ ወደ ሌላ ማጠራቀሚያ ጋን ሲተላለፍ ምን ሊፈጠር ይችላል?" }
+  options:
+    - { text: { am: "ስታቲክ ኤሌክትሪክ" }, correct: true }
+    - { text: { am: "የጋኑ ዝገት" } }
+    - { text: { am: "የሞተር ሙቀት መጨመር" } }
+    - { text: { am: "የጎማ ነፋስ መቀነስ" } }
+  explanation: { am: "ነዳጅ ከአንድ ማጠራቀሚያ ወደ ሌላ ሲተላለፍ ስታቲክ ኤሌክትሪክ ሊፈጠር ይችላል። (📖 7.5.3)" }
+
+- code: q-7.5.3-004
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.3-F03 fact:7.5.3-F04"
+  text: { am: "ከሚከተሉት ውስጥ ስታቲክ ኤሌክትሪክ ሊፈጠር የሚችልበት ጊዜ የትኛው ነው?" }
+  options:
+    - { text: { am: "ነዳጅ ሲጫን ወይም ሲራገፍ" }, correct: true }
+    - { text: { am: "የርክክብ ሰነድ ሲፈረም" } }
+    - { text: { am: "የሞተሩ ዘይት መጠን ሲለካ" } }
+    - { text: { am: "የጉዞ መስመር መረጃ ሲሰበሰብ" } }
+  explanation: { am: "ስታቲክ ኤሌክትሪክ ነዳጅ ሲጫን፣ ሲራገፍና ከአንድ ጋን ወደ ሌላ ሲተላለፍ ሊፈጠር ይችላል። (📖 7.5.3)" }
+
+- code: q-7.5.3-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.3-F06"
+  text: { am: "በጉዞ ወቅት በጋኑ ውስጥ ባለው የነዳጅ እንቅስቃሴ የሚፈጠረውን ስታቲክ ኤሌክትሪክ ለመቀነስ ምን ይደረጋል?" }
+  options:
+    - { text: { am: "ጋኑን በነዳጅ መሙላትና የነዳጁን እንቅስቃሴ መቀነስ" }, correct: true }
+    - { text: { am: "ጋኑን በግማሽ ብቻ ሞልቶ ነዳጁ እንዲንቀሳቀስ መተው" } }
+    - { text: { am: "ፍጥነትን ጨምሮ መድረሻው ላይ ቶሎ መድረስ" } }
+    - { text: { am: "ትነቱ እንዲወጣ የጋኑን ክዳኖች ከፍቶ መጓዝ" } }
+  explanation: { am: "ጋኑ በነዳጅ የተሞላ ሲሆንና የነዳጁ እንቅስቃሴ ሲቀንስ በጉዞ ላይ የሚፈጠረው ስታቲክ ኤሌክትሪክ አነስተኛ ይሆናል። (📖 7.5.3)" }
+
+- code: q-7.5.3-006
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.3"]
+  difficulty: 3
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.3-F06"
+  text: { am: "በጉዞ ወቅት ጋኑ በግማሽ ብቻ ሲሞላ የሚፈጠረው ስታቲክ ኤሌክትሪክ አነስተኛ ይሆናል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ስታቲክ ኤሌክትሪክን ለመቀነስ ጋኑ በነዳጅ የተሞላ እንዲሆንና የነዳጁ እንቅስቃሴ እንዲቀንስ ማድረግ ያስፈልጋል። (📖 7.5.3)" }

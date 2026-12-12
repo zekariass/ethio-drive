@@ -1,0 +1,224 @@
+# Questions whose primary book section is 5.4.3 (employer's work rules and the sample trip report form).
+# Written in our own words against facts/5.4.3.md. Upserted by code.
+
+- code: q-5.4.3-001
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F01"
+  text: { am: "አሰሪ ድርጅቶች እንደየስራቸው ባህሪ ተግባራቸውን የሚያከናውኑባቸው ምን አሏቸው?" }
+  options:
+    - { text: { am: "የተለያዩ ህጎች፣ ደንቦችና አሰራሮች" }, correct: true }
+    - { text: { am: "ለሁሉም ድርጅቶች አንድ ዓይነት የሆነ የፍጥነት ወሰን" } }
+    - { text: { am: "የትራፊክ ፖሊስ የሚያወጣው የጉዞ ካርታ ብቻ" } }
+    - { text: { am: "ምንም ዓይነት የተጻፈ አሰራር የላቸውም" } }
+  explanation: { am: "አሰሪ ድርጅቶች እንደየስራቸው ባህሪ ተግባራቸውን የሚያከናውኑባቸው የተለያዩ ህጎች፣ ደንቦችና አሰራሮች አሏቸው። (📖 5.4.3)" }
+
+- code: q-5.4.3-002
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F02"
+  text: { am: "አሽከርካሪዎች በስራ ወቅት የሚጠበቅባቸውን ተግባራት እንዴት መፈጸም አለባቸው?" }
+  options:
+    - { text: { am: "የድርጅቱን ደንብ አውቀው በቅደም ተከተል" }, correct: true }
+    - { text: { am: "የድርጅቱን ደንብ ሳያውቁ በራሳቸው ምርጫና ልምድ ብቻ" } }
+    - { text: { am: "የድርጅቱ ተቆጣጣሪ ሲያያቸው ብቻ" } }
+    - { text: { am: "ሲዘገዩ ወይም ሲቸኩሉ የድርጅቱን ደንብ በመተው" } }
+  explanation: { am: "አሽከርካሪዎች የሚሰሩበት ድርጅት ያወጣውን ህግና ደንብ በሚገባ አውቀው የሚጠበቅባቸውን ተግባራት በቅደም ተከተል ይፈጽማሉ። (📖 5.4.3)" }
+
+- code: q-5.4.3-003
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F03"
+  text: { am: "የድርጅቱን ህጎች፣ ደንቦችና አሰራሮች በተፈለገው ጊዜና በአግባቡ መፈጸም ለአሽከርካሪው ምን ይጠቅማል?" }
+  options:
+    - { text: { am: "ከአሰሪ ድርጅቱ ጋር መልካም የስራ ግንኙነት ለመፍጠር" }, correct: true }
+    - { text: { am: "የትራፊክ ህጎችን ላለማክበር ከአሰሪው ድርጅት ፈቃድ ለማግኘት" } }
+    - { text: { am: "የጉዞ ሪፖርት ቅጽ ከመሙላት ነጻ ለመሆን" } }
+    - { text: { am: "የተሽከርካሪውን ጥገና ለማስቀረት" } }
+  explanation: { am: "ደንቦቹን በወቅቱና በአግባቡ መፈጸም ከአሰሪ ድርጅቱ ጋር መልካም የስራ ግንኙነት ለመፍጠር ይረዳል። (📖 5.4.3)" }
+
+- code: q-5.4.3-004
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F04"
+  text: { am: "የድርጅቱ ህጎች፣ ደንቦችና አሰራሮች እንዴት ሊተገበሩ ይገባል?" }
+  options:
+    - { text: { am: "ሁልጊዜ በትክክልና በታማኝነት" }, correct: true }
+    - { text: { am: "ተቆጣጣሪ ሲኖር ብቻ" } }
+    - { text: { am: "ለረጅም ጉዞ ብቻ" } }
+    - { text: { am: "ለአሽከርካሪው ሲመቸው ብቻ" } }
+  explanation: { am: "የድርጅቱ ህጎችና ደንቦች ከአሰሪው ጋር መልካም ግንኙነት ስለሚፈጥሩ ሁልጊዜ በትክክልና በታማኝነት ሊተገበሩ ይገባል። (📖 5.4.3)" }
+
+- code: q-5.4.3-005
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F05"
+  text: { am: "አብዛኞቹ የትራንስፖርት ድርጅቶች የሚጠቀሙበትን የጉዞ ሪፖርት ቅጽ አሽከርካሪዎች የሚሞሉት መቼ ነው?" }
+  options:
+    - { text: { am: "ከጉዞ በኋላ" }, correct: true }
+    - { text: { am: "መንጃ ፈቃድ ሲያሳድሱ" } }
+    - { text: { am: "ተሽከርካሪውን ሲገዙ" } }
+    - { text: { am: "በስራ ላይ ሲቀጠሩ ብቻ" } }
+  explanation: { am: "የጉዞ ሪፖርት ቅጹን አሽከርካሪዎች ከጉዞ በኋላ የተሽከርካሪውንና የጉዞውን ሁኔታ ለማሳወቅ ይሞሉታል። (📖 5.4.3)" }
+
+- code: q-5.4.3-006
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F05"
+  text: { am: "አሽከርካሪዎች የጉዞ ሪፖርት ቅጽ የሚሞሉበት ዋና ዓላማ ምንድን ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪውንና የጉዞውን ሁኔታ ለማሳወቅ" }, correct: true }
+    - { text: { am: "አዲስ መንጃ ፈቃድ ለማውጣት ወይም ለማሳደስ" } }
+    - { text: { am: "ለቀጣዩ ጉዞ ለተሳፋሪዎች ትኬት ለመሸጥ" } }
+    - { text: { am: "የተሽከርካሪውን ዓመታዊ ኢንሹራንስ ለማደስ" } }
+  explanation: { am: "የጉዞ ሪፖርት ቅጹ ከጉዞ በኋላ የተሽከርካሪውንና የጉዞውን ሁኔታ ለድርጅቱ ለማሳወቅ ይሞላል። (📖 5.4.3)" }
+
+- code: q-5.4.3-007
+  type: TRUE_FALSE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:5.4.3-F06"
+  text: { am: "የጉዞ ሪፖርት ቅጽን መሙላት በአሽከርካሪው ፍላጎት ላይ የተተወ ነው እንጂ ግዴታ አይደለም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አሽከርካሪዎች የድርጅታቸውን ህግና ደንብ አክብረው የጉዞ ሪፖርት ቅጹን የመሙላት ግዴታ አለባቸው። (📖 5.4.3)" }
+
+- code: q-5.4.3-008
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F07 fact:5.4.3-F10 fact:5.4.3-F11"
+  text: { am: "ከጉዞ በኋላ በሚሞላው የጉዞ ሪፖርት ቅጽ ላይ ከሚጠየቁት መረጃዎች መካከል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የትምህርት ደረጃ" }, correct: true }
+    - { text: { am: "ጉዞው የተደረገበት ቀን" } }
+    - { text: { am: "የጉዞው መነሻ ቦታ" } }
+    - { text: { am: "የጉዞው መድረሻ ቦታ" } }
+  explanation: { am: "የጉዞ ሪፖርት ቅጹ ቀን፣ መነሻና መድረሻ ቦታ፣ ርቀት፣ የነዳጅ መጠንና ሌሎች የጉዞ መረጃዎችን ይጠይቃል፤ የአሽከርካሪውን የትምህርት ደረጃ አይጠይቅም። (📖 5.4.3)" }
+
+- code: q-5.4.3-009
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F08 fact:5.4.3-F20 fact:5.4.3-F21"
+  text: { am: "የጉዞ ሪፖርት ቅጽ ድርጅቱን፣ ተሽከርካሪውንና አሽከርካሪውን ለመለየት ከሚጠይቃቸው መረጃዎች መካከል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪው ቀለም" }, correct: true }
+    - { text: { am: "የትራንስፖርት ድርጅቱ ስም" } }
+    - { text: { am: "የተሽከርካሪው ሰሌዳ ቁጥር" } }
+    - { text: { am: "የአሽከርካሪው ሙሉ ስም" } }
+  explanation: { am: "ቅጹ የትራንስፖርት ድርጅቱን ስም፣ የተሽከርካሪውን ሰሌዳ ቁጥርና የአሽከርካሪውን ሙሉ ስም ይጠይቃል፤ የተሽከርካሪው ቀለም በቅጹ ላይ የለም። (📖 5.4.3)" }
+
+- code: q-5.4.3-010
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F09 fact:5.4.3-F12 fact:5.4.3-F13"
+  text: { am: "ከሚከተሉት ውስጥ በጉዞ ሪፖርት ቅጽ ላይ የማይጠየቀው መረጃ የቱ ነው?" }
+  options:
+    - { text: { am: "የአሽከርካሪው ደሞዝ" }, correct: true }
+    - { text: { am: "የተጫነው እቃ ዓይነት" } }
+    - { text: { am: "የተጓዘው ርቀት" } }
+    - { text: { am: "የተጠቀመው የነዳጅ መጠን" } }
+  explanation: { am: "የተጫነው እቃ ዓይነት፣ ርቀትና የነዳጅ መጠን በጉዞ ሪፖርት ቅጹ ላይ ይሞላሉ፤ የአሽከርካሪው ደሞዝ ግን በቅጹ ላይ አይጠየቅም። (📖 5.4.3)" }
+
+- code: q-5.4.3-011
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F14 fact:5.4.3-F15 fact:5.4.3-F16"
+  text: { am: "የጉዞ ሪፖርት ቅጽ ስለ ጉዞው አካሄድና ስለ ተሽከርካሪው ከሚጠይቃቸው መረጃዎች መካከል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የተጎበኙ የቱሪስት መስህቦች" }, correct: true }
+    - { text: { am: "ጉድለት ያለበት የተሽከርካሪ ክፍል" } }
+    - { text: { am: "ጉዞው የፈጀው ጊዜ" } }
+    - { text: { am: "የዘገየበት ምክንያት" } }
+  explanation: { am: "ቅጹ ጉድለት ያለበትን የተሽከርካሪ ክፍል፣ ጉዞው የፈጀውን ጊዜና የዘገየበትን ምክንያት ይጠይቃል፤ የቱሪስት መስህቦች በቅጹ ላይ የሉም። (📖 5.4.3)" }
+
+- code: q-5.4.3-012
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F17 fact:5.4.3-F18 fact:5.4.3-F19"
+  text: { am: "በጉዞ ላይ አደጋ ቢያጋጥም አሽከርካሪው በጉዞ ሪፖርት ቅጹ ላይ ስለ አደጋው የሚሞላቸው መረጃዎች የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የአደጋውን ዓይነት፣ ምክንያቱንና የተወሰደውን እርምጃ" }, correct: true }
+    - { text: { am: "የተጎጂዎችን ሙሉ ስም፣ እድሜ፣ ጾታና የትውልድ ቦታ" } }
+    - { text: { am: "የአደጋውን ምስክሮች ስም፣ ስልክና የቤት ቁጥር" } }
+    - { text: { am: "የተሽከርካሪው የጥገና ወጪ፣ የካሳ መጠንና የጠበቃ ስም" } }
+  explanation: { am: "የጉዞ ሪፖርት ቅጹ ያጋጠመውን የአደጋ ዓይነት፣ አደጋው የደረሰበትን ምክንያትና የተወሰደውን የመፍትሄ እርምጃ ይጠይቃል። (📖 5.4.3)" }
+
+- code: q-5.4.3-013
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F14"
+  text: { am: "በጉዞ ላይ የተሽከርካሪው የኋላ መብራት ተበላሽቶ ቀረ። አሽከርካሪው ይህን በጉዞ ሪፖርት ቅጹ ላይ የሚመዘግበው በየትኛው መረጃ ስር ነው?" }
+  options:
+    - { text: { am: "ጉድለት ያለበት የተሽከርካሪ ክፍል" }, correct: true }
+    - { text: { am: "የተጫነው እቃ ዓይነት" } }
+    - { text: { am: "የተሽከርካሪው የሰሌዳ ቁጥር" } }
+    - { text: { am: "የትራንስፖርት ድርጅቱ ሙሉ ስም" } }
+  explanation: { am: "በጉዞ ላይ የተበላሸ ወይም ጉድለት የተገኘበት የተሽከርካሪ ክፍል በቅጹ ላይ ጉድለት ያለበት የተሽከርካሪ ክፍል በሚለው ቦታ ይመዘገባል። (📖 5.4.3)" }
+
+- code: q-5.4.3-014
+  type: SINGLE_CHOICE
+  topic: planning
+  sections: ["5.4.3"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:5.4.3-F16"
+  text: { am: "አንድ አሽከርካሪ በመንገድ ስራ ምክንያት ጉዞው ከታቀደው ሰዓት ዘግይቶ ተጠናቀቀ። ይህን በጉዞ ሪፖርት ቅጹ ላይ በየትኛው መረጃ ስር ይገልጸዋል?" }
+  options:
+    - { text: { am: "የዘገየበት ምክንያት" }, correct: true }
+    - { text: { am: "የነዳጅ መጠን" } }
+    - { text: { am: "የተጫነው እቃ ዓይነት" } }
+    - { text: { am: "የተሽከርካሪው ሰሌዳ ቁጥር" } }
+  explanation: { am: "ጉዞው የዘገየበት ምክንያት በቅጹ ላይ የራሱ ቦታ አለው፤ አሽከርካሪው የመዘግየቱን ምክንያት እዚያ ይጽፋል። (📖 5.4.3)" }

@@ -1,0 +1,48 @@
+# Questions whose primary book section is 10.1 (locating the vehicle's parts).
+# Written in our own words against facts/10.1.md. Upserted by code.
+
+- code: q-10.1-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1-F01"
+  text: { am: "አሽከርካሪዎች የተሽከርካሪውን ክፍሎች አወቃቀርና አቀማመጥ ማወቅ ያለባቸው መቼ ነው?" }
+  options:
+    - { text: { am: "ማሽከርከር ከመጀመራቸው በፊት" }, correct: true }
+    - { text: { am: "ተሽከርካሪው በመንገድ ላይ ሲበላሽ" } }
+    - { text: { am: "የመጀመሪያውን ዓመታዊ ምርመራ ሲያስደርጉ" } }
+    - { text: { am: "ረጅም ጉዞ ካጠናቀቁ በኋላ" } }
+  explanation: { am: "የተሽከርካሪው ክፍሎች የት እንዳሉና እንዴት እንደተቀመጡ ማሽከርከር ከመጀመሩ በፊት ቀድሞ መታወቅ አለበት። (📖 10.1)" }
+
+- code: q-10.1-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.1-F02"
+  text: { am: "የተሽከርካሪ ክፍሎችን መገኛ ቦታ መለየት በአሽከርካሪው ስልጠና ውስጥ ምን ዓይነት ደረጃ ነው?" }
+  options:
+    - { text: { am: "ከተሽከርካሪው ጋር ለመጀመሪያ ጊዜ የሚተዋወቁበት ደረጃ" }, correct: true }
+    - { text: { am: "የመንገድ ላይ የተግባር ፈተና የሚወሰድበት የመጨረሻ ደረጃ" } }
+    - { text: { am: "ተሳቢ መጎተትና ማላቀቅ የሚለማመዱበት ደረጃ" } }
+    - { text: { am: "የምሽት ማሽከርከር የሚጀመርበት ደረጃ" } }
+  explanation: { am: "የክፍሎቹን መገኛና አቀማመጥ መለየት አሽከርካሪዎች ከተሽከርካሪው ጋር የሚተዋወቁበት የመጀመሪያው ደረጃ ነው። (📖 10.1)" }
+
+- code: q-10.1-003
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.1-F01 fact:10.1-F02"
+  text: { am: "የተሽከርካሪ ክፍሎች የት እንደሚገኙ ማወቅ የሚያስፈልገው ማሽከርከር ከተጀመረ በኋላ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የክፍሎቹን አወቃቀርና አቀማመጥ ማወቅ ከማሽከርከር በፊት የሚደረግ፣ ከተሽከርካሪው ጋር የመጀመሪያው መተዋወቂያ ነው። (📖 10.1)" }

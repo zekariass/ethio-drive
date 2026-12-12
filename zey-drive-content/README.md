@@ -209,6 +209,11 @@ section: "1.2.1"
 - Each question cites the fact(s) it tests: `sourceRef: "fact:1.2.1-F01"` (several: `"fact:1.2.1-F01 fact:1.2.1-F04"`).
 - **Done means covered:** every testable fact has at least one question. Key facts (limits, right of way, licence ages, penalties, signs that are easily confused) get two or three questions asked in different ways.
 - Check with `python tools/question-coverage.py --prefix 1. --list` (from this folder). It lists uncovered facts, questions that cite a missing or `[CONFIRM]` fact, and questions with no `fact:` reference.
+- Validate quickly with `node tools/validate-questions.js [sections…]`. It applies the importer's rules without Java, plus the voice and spelling checks.
+- **Don't give the answer away by length:** `node tools/option-length-report.js` (add `--list <sections>` to see the offenders).
+  - The correct option should be the single longest in at most about 30 % of a file's questions, and never 25 % or more longer than the next option.
+  - Its length rank (1st/2nd/3rd/4th) should be roughly even per chapter.
+  - To balance a question, lengthen wrong options with wrong detail of the same kind, or trim redundant words from the correct one. Never change which option is correct.
 
 ## Coverage
 

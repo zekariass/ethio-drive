@@ -1,0 +1,206 @@
+# Questions whose primary book section is 6.6.5 (precautions during the trip).
+# Written in our own words against facts/6.6.5.md. Upserted by code.
+
+- code: q-6.6.5-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F01"
+  text: { am: "ጭነት ጭኖ የሚጓዝ አሽከርካሪ በምን ፍጥነት ማሽከርከር አለበት?" }
+  options:
+    - { text: { am: "በተፈቀደው የፍጥነት ገደብ ውስጥ በጥንቃቄ" }, correct: true }
+    - { text: { am: "ጭነቱ ቶሎ እንዲደርስ ከገደቡ በላይ" } }
+    - { text: { am: "መንገዱ ባዶ ሲሆን ከገደቡ በላይ" } }
+    - { text: { am: "ተሽከርካሪው ሊደርስበት በሚችለው ከፍተኛ ፍጥነት" } }
+  explanation: { am: "አሽከርካሪው ጭነት መጫኑን ተገንዝቦ በተፈቀደው የፍጥነት ገደብ ውስጥ በጥንቃቄ ማሽከርከር አለበት። (📖 6.6.5)" }
+
+- code: q-6.6.5-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F02"
+  text: { am: "ጭነት የጫነ ተሽከርካሪ ከመኖሪያ ቤቶች፣ ከድልድዮችና ሰው ከተሰበሰበበት አካባቢ ርቆ መቆም አለበት። ከዚህ ደንብ የሚያስቀረው ምክንያት የቱ ነው?" }
+  options:
+    - { text: { am: "ነዳጅ መሙላት" }, correct: true }
+    - { text: { am: "ምግብ መመገብ" } }
+    - { text: { am: "ማረፍና መተኛት" } }
+    - { text: { am: "ዘመድ መጠየቅ" } }
+  explanation: { am: "ነዳጅ ለመሙላት ካልሆነ በስተቀር ጭነት የጫነ ተሽከርካሪ ከመኖሪያ ቤቶች፣ ከድልድዮች፣ እሳት ካለበትና ሰው ከተሰበሰበበት ቦታ ርቆ መቆም አለበት። (📖 6.6.5)" }
+
+- code: q-6.6.5-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F02"
+  text: { am: "ጭነት የጫነ ተሽከርካሪ ነዳጅ ለመሙላት ካልሆነ በስተቀር ከየትኛው አካባቢ ርቆ መቆም አለበት?" }
+  options:
+    - { text: { am: "ሰው ከተሰበሰበበት አካባቢ" }, correct: true }
+    - { text: { am: "ከሰው ርቆ ከሚገኝ ክፍት ሜዳ" } }
+    - { text: { am: "ከተፈቀደ የጭነት ተሽከርካሪ ማቆሚያ" } }
+    - { text: { am: "ከከተማ ውጭ ካለ ሰፊ የመንገድ ዳር" } }
+  explanation: { am: "ጭነት የጫነ ተሽከርካሪ ከመኖሪያ ቤቶች፣ ከድልድዮች፣ እሳት ካለበትና ሰው ከተሰበሰበበት አካባቢ ርቆ መቆም አለበት። (📖 6.6.5)" }
+
+- code: q-6.6.5-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F03"
+  text: { am: "ተቀጣጣይ ጭነት የጫነ ተሽከርካሪ መንገድ ላይ ሲቆም ባለሶስት ማዕዘን አንጸባራቂ ምልክት የት ይቀመጣል?" }
+  options:
+    - { text: { am: "ከተሽከርካሪው ፊትና ኋላ" }, correct: true }
+    - { text: { am: "ከተሽከርካሪው ፊት ብቻ" } }
+    - { text: { am: "ከተሽከርካሪው ኋላ ብቻ" } }
+    - { text: { am: "በተሽከርካሪው ጣሪያ ላይ" } }
+  explanation: { am: "ተቀጣጣይ ጭነት የጫነ ተሽከርካሪ መንገድ ላይ ሲቆም ከፊቱና ከኋላው ባለሶስት ማዕዘን አንጸባራቂ ምልክት ይቀመጣል። (📖 6.6.5)" }
+
+- code: q-6.6.5-005
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.6.5-F03"
+  text: { am: "ተቀጣጣይ ጭነት የጫነ ተሽከርካሪ መንገድ ላይ ሲቆም ባለሶስት ማዕዘን አንጸባራቂ ምልክት ከኋላው ብቻ ማስቀመጥ በቂ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አንጸባራቂ ምልክቱ ከተሽከርካሪው ፊትም ከኋላም መቀመጥ አለበት። (📖 6.6.5)" }
+
+- code: q-6.6.5-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F04"
+  text: { am: "ጭነት ይዞ ከመጓዙ በፊት ስለ መንገዱ ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "መንገዱ ጭነቱን ለማጓጓዝ የተፈቀደ መሆኑ" }, correct: true }
+    - { text: { am: "መንገዱ ከሁሉም አጭሩ መሆኑ" } }
+    - { text: { am: "መንገዱ የትራፊክ ፖሊስ የሌለበት መሆኑ" } }
+    - { text: { am: "መንገዱ ሚዛን ጣቢያ የሌለበት መሆኑ" } }
+  explanation: { am: "አሽከርካሪው የሚጓዝበት መንገድ የተጫነውን ጭነት ለማጓጓዝ የተፈቀደ መሆኑን ማረጋገጥ አለበት። (📖 6.6.5)" }
+
+- code: q-6.6.5-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F05"
+  text: { am: "በጉዞ ላይ የተሽከርካሪው ጎማዎችና የጭነቱ ሁኔታ በየስንት ሰዓቱ መፈተሽ አለባቸው?" }
+  options:
+    - { text: { am: "በየሁለት ሰዓቱ" }, correct: true }
+    - { text: { am: "በየአራት ሰዓቱ" } }
+    - { text: { am: "በየስድስት ሰዓቱ" } }
+    - { text: { am: "በየአስራ ሁለት ሰዓቱ" } }
+  explanation: { am: "በጉዞ ላይ በየሁለት ሰዓቱ የተሽከርካሪው ጎማዎችና የጭነቱ ሁኔታ መፈተሽ አለባቸው። (📖 6.6.5)" }
+
+- code: q-6.6.5-008
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.6.5-F05"
+  text: { am: "በጉዞ ላይ የጎማዎችና የጭነቱ ሁኔታ መፈተሽ ያለበት መድረሻ ላይ ሲደረስ ብቻ ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ጎማዎቹና የጭነቱ ሁኔታ በጉዞ ላይ በየሁለት ሰዓቱ መፈተሽ አለባቸው። (📖 6.6.5)" }
+
+- code: q-6.6.5-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F06"
+  text: { am: "ጭነት ይዞ ሲጓዙ በጭነቱ ላይ ምን መታየት አለበት?" }
+  options:
+    - { text: { am: "ተገቢው የማስጠንቀቂያ ምልክት" }, correct: true }
+    - { text: { am: "የደንበኛው ድርጅት ማስታወቂያ" } }
+    - { text: { am: "የአሽከርካሪው ፎቶግራፍና ስም" } }
+    - { text: { am: "የጭነቱ የሽያጭ ዋጋና ክብደት" } }
+  explanation: { am: "በጉዞ ወቅት በጭነቱ ላይ ተገቢው የማስጠንቀቂያ ምልክት መታየት አለበት። (📖 6.6.5)" }
+
+- code: q-6.6.5-010
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F07"
+  text: { am: "አደገኛ ጭነት በጫነ ተሽከርካሪ አቅራቢያ የተከለከለው ተግባር የቱ ነው?" }
+  options:
+    - { text: { am: "ሲጋራ ማጨስ" }, correct: true }
+    - { text: { am: "የማስጠንቀቂያ ምልክት ማስቀመጥ" } }
+    - { text: { am: "ጎማዎቹን መፈተሽ" } }
+    - { text: { am: "የእሳት ማጥፊያ ማዘጋጀት" } }
+  explanation: { am: "አደገኛ ጭነት በጫነ ተሽከርካሪ አቅራቢያ ሲጋራ ማጨስ ክልክል ነው። (📖 6.6.5)" }
+
+- code: q-6.6.5-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F07"
+  text: { am: "አደገኛ ጭነት የጫነ አሽከርካሪ ለእረፍት ቆሞ ሳለ ረዳቱ ከተሽከርካሪው አጠገብ ሲጋራ ሊያጨስ ፈለገ። ትክክለኛው እርምጃ የቱ ነው?" }
+  options:
+    - { text: { am: "ከተሽከርካሪው አቅራቢያ እንዳያጨስ መከልከል" }, correct: true }
+    - { text: { am: "ከተሽከርካሪው ጥላ ስር ተቀምጦ እንዲያጨስ መፍቀድ" } }
+    - { text: { am: "በተሽከርካሪው ካቢን ውስጥ እንዲያጨስ መፍቀድ" } }
+    - { text: { am: "ሞተሩ ከጠፋ እንዲያጨስ መፍቀድ" } }
+  explanation: { am: "አደገኛ ጭነት በጫነ ተሽከርካሪ አቅራቢያ ሲጋራ ማጨስ አይፈቀድም፤ ሞተሩ ቢጠፋም ሆነ በካቢኑ ውስጥ ቢሆንም ክልክል ነው። (📖 6.6.5)" }
+
+- code: q-6.6.5-012
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F01 fact:6.6.5-F04 fact:6.6.5-F05 fact:6.6.5-F06"
+  text: { am: "ጭነት ይዞ በጉዞ ወቅት ከሚወሰዱ ጥንቃቄዎች ውስጥ ትክክል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ጊዜ ለመቆጠብ የጎማና የጭነት ፍተሻን መዝለል" }, correct: true }
+    - { text: { am: "መንገዱ የተጫነውን ጭነት ለማጓጓዝ የተፈቀደ መሆኑን ማረጋገጥ" } }
+    - { text: { am: "በጭነቱ ላይ ተገቢውን የማስጠንቀቂያ ምልክት ማሳየት" } }
+    - { text: { am: "በተፈቀደው የፍጥነት ገደብ ውስጥ በጥንቃቄ ማሽከርከር" } }
+  explanation: { am: "ጎማዎቹና ጭነቱ በጉዞ ላይ በየሁለት ሰዓቱ መፈተሽ አለባቸው፤ ሌሎቹ ሶስቱ ትክክለኛ ጥንቃቄዎች ናቸው። (📖 6.6.5)" }
+
+- code: q-6.6.5-013
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.6.5"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.6.5-F02"
+  text: { am: "ጭነት የጫነ አሽከርካሪ ለእረፍት ማቆም ፈለገ። ከሚከተሉት ቦታዎች ውስጥ ተገቢው የቱ ነው?" }
+  options:
+    - { text: { am: "ከመኖሪያ ቤቶችና ከሰዎች ራቅ ያለ ሰፊ የመንገድ ዳር" }, correct: true }
+    - { text: { am: "ሰዎች በተሰበሰቡበት የገበያ ቦታ አጠገብ" } }
+    - { text: { am: "በድልድይ ላይ ወይም ከድልድዩ አጠገብ" } }
+    - { text: { am: "እሳት ከሚነድበት የመንገድ ዳር ምግብ ቤት አጠገብ" } }
+  explanation: { am: "ነዳጅ ለመሙላት ካልሆነ በስተቀር ጭነት የጫነ ተሽከርካሪ ከመኖሪያ ቤቶች፣ ከድልድዮች፣ እሳት ካለበትና ሰው ከተሰበሰበበት ቦታ ርቆ መቆም አለበት። (📖 6.6.5)" }

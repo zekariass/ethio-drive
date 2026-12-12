@@ -1,0 +1,572 @@
+# Questions whose primary book section is 6.1.1 (dangerous loads).
+# Written in our own words against facts/6.1.1.md. Upserted by code.
+
+- code: q-6.1.1-001
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F01"
+  text: { am: "አደገኛ ጭነት ማለት ምንድን ነው?" }
+  options:
+    - { text: { am: "ለጤና፣ ለደህንነትና ለንብረት አደጋ የሚያስከትል የሚጓጓዝ ነገር" }, correct: true }
+    - { text: { am: "ክብደቱ ከተፈቀደው ልክ በላይ የሆነና ተሽከርካሪውን የሚጫን ማንኛውም ጭነት" } }
+    - { text: { am: "ሳይታሸግ በብዛት (በጅምላ) የሚጓጓዝ ማንኛውም ጭነት" } }
+    - { text: { am: "በኮንቴነር ታሽጎ ከወደብ የሚመጣ ማንኛውም ጭነት" } }
+  explanation: { am: "አደገኛ ጭነት በተሽከርካሪ ወይም በሰው የሚጓጓዝና ለጤና፣ ለደህንነትና ለንብረት አደጋ የሚያስከትል ነገር ነው። ከልክ በላይ ጭነት፣ ጥቅል ጭነትና የኮንቴነር ጭነት ሌሎች የጭነት ዓይነቶች ናቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-002
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F02"
+  text: { am: "ከሚከተሉት ውስጥ በአደገኛ ጭነት ውስጥ የሚካተተው የቱ ነው?" }
+  options:
+    - { text: { am: "የታመቀ ጋዝ" }, correct: true }
+    - { text: { am: "የታሸገ ጥራጥሬ" } }
+    - { text: { am: "የገበታ ጨው" } }
+    - { text: { am: "የደረቀ የከብት ሳር" } }
+  explanation: { am: "አደገኛ ጭነት የታመቀ ጋዝን፣ አሲድን፣ ቅባት ነክ ንጥረ ነገሮችንና ተቀጣጣይ ንጥረ ነገሮችን ያካትታል። (📖 6.1.1)" }
+
+- code: q-6.1.1-003
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F02"
+  text: { am: "ከሚከተሉት ውስጥ በአደገኛ ጭነት ምድብ የማይካተተው የቱ ነው?" }
+  options:
+    - { text: { am: "ጥራጥሬ" }, correct: true }
+    - { text: { am: "አሲድ" } }
+    - { text: { am: "ተቀጣጣይ ንጥረ ነገር" } }
+    - { text: { am: "የታመቀ ጋዝ" } }
+  explanation: { am: "አሲድ፣ ተቀጣጣይ ንጥረ ነገርና የታመቀ ጋዝ በአደገኛ ጭነት ውስጥ ይካተታሉ፤ ጥራጥሬ ግን የጥቅል (ጅምላ) ደረቅ ጭነት ምሳሌ ነው። (📖 6.1.1)" }
+
+- code: q-6.1.1-004
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F04"
+  text: { am: "ተቀጣጣይ ንጥረ ነገሮች ወይም ጋዞች ከስንት ዲግሪ ባነሰ ሙቀት እንኳ ሊቀጣጠሉ ይችላሉ?" }
+  options:
+    - { text: { am: "ከ23°C (73°F)" }, correct: true }
+    - { text: { am: "ከ7°C (45°F)" } }
+    - { text: { am: "ከ37°C (99°F)" } }
+    - { text: { am: "ከ100°C (212°F)" } }
+  explanation: { am: "ተቀጣጣይ ንጥረ ነገሮች ከ23°C (73°F) ባነሰ ሙቀት እንኳ ሊቀጣጠሉ የሚችሉ የኬሚካሎች ውህድ ወይም ድብልቅ ናቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-005
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F04"
+  text: { am: "ከ23°C (73°F) ባነሰ ሙቀት እንኳ ሊቀጣጠሉ የሚችሉ የኬሚካሎች ውህድ ወይም ድብልቅ በየትኛው የአደገኛ ጭነት ዓይነት ይመደባሉ?" }
+  options:
+    - { text: { am: "ተቀጣጣይ ንጥረ ነገሮች" }, correct: true }
+    - { text: { am: "መርዛማ ንጥረ ነገሮች" } }
+    - { text: { am: "አሲድ ወይም ዝገት አምጪ ንጥረ ነገሮች" } }
+    - { text: { am: "ያልታሸጉ ጥቅል (ጅምላ) ጭነቶች" } }
+  explanation: { am: "በዝቅተኛ ሙቀት (ከ23°C በታች) እንኳ መቀጣጠል መቻል የተቀጣጣይ ንጥረ ነገሮች መለያ ነው። (📖 6.1.1)" }
+
+- code: q-6.1.1-006
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F05"
+  text: { am: "ከሚከተሉት ውስጥ የተቀጣጣይ ንጥረ ነገር ምሳሌ የሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ክብሪት" }, correct: true }
+    - { text: { am: "ሃይድሮክሎሪክ አሲድ" } }
+    - { text: { am: "ናይትሮጅን" } }
+    - { text: { am: "ጨው" } }
+  explanation: { am: "ክብሪት፣ ፊውዝና የላይተር ጋዝ የተቀጣጣይ ንጥረ ነገሮች ምሳሌዎች ናቸው። ሃይድሮክሎሪክ አሲድ የአሲድ ምሳሌ ሲሆን ናይትሮጅን የጥቅል ጋዝ ጭነት ምሳሌ ነው። (📖 6.1.1)" }
+
+- code: q-6.1.1-007
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F05"
+  text: { am: "የላይተር ጋዝ በየትኛው የአደገኛ ጭነት ዓይነት ውስጥ ይመደባል?" }
+  options:
+    - { text: { am: "ተቀጣጣይ ንጥረ ነገሮች" }, correct: true }
+    - { text: { am: "መርዛማ ንጥረ ነገሮች" } }
+    - { text: { am: "አሲድ ወይም ዝገት አምጪ ንጥረ ነገሮች" } }
+    - { text: { am: "አደገኛ ያልሆኑ ተራ ጭነቶች" } }
+  explanation: { am: "የላይተር ጋዝ እንደ ክብሪትና ፊውዝ ሁሉ በቀላሉ ሊቀጣጠል የሚችል ስለሆነ በተቀጣጣይ ንጥረ ነገሮች ይመደባል። (📖 6.1.1)" }
+
+- code: q-6.1.1-008
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F07"
+  text: { am: "በጣም ትንሽ መጠናቸው እንኳ በሰው ወይም በሌላ ህያው አካል ላይ ጉዳት የሚያደርሱ ንጥረ ነገሮች ምን ይባላሉ?" }
+  options:
+    - { text: { am: "መርዛማ ንጥረ ነገሮች" }, correct: true }
+    - { text: { am: "ተቀጣጣይ ንጥረ ነገሮች" } }
+    - { text: { am: "አሲድ ወይም ዝገት አምጪ ንጥረ ነገሮች" } }
+    - { text: { am: "ጥቅል (ጅምላ) ጭነቶች" } }
+  explanation: { am: "መርዛማ ንጥረ ነገሮች በጣም ትንሽ መጠናቸው እንኳ በሰው ወይም በሌላ ህያው አካል ላይ ጉዳት ያደርሳሉ። (📖 6.1.1)" }
+
+- code: q-6.1.1-009
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F07"
+  text: { am: "መርዛማ ንጥረ ነገሮችን የሚገልጻቸው ባህሪ የቱ ነው?" }
+  options:
+    - { text: { am: "ትንሽ መጠናቸው እንኳ ህያው አካልን መጉዳታቸው" }, correct: true }
+    - { text: { am: "የአሲድነት መጠናቸው (pH) ከሰባት በታች መሆኑ" } }
+    - { text: { am: "ሳይታሸጉ በብዛት የሚጓጓዙ መሆናቸው" } }
+    - { text: { am: "በዝናብ በቀላሉ የሚበላሹ መሆናቸው" } }
+  explanation: { am: "የመርዛማ ንጥረ ነገሮች መለያ በጣም ትንሽ መጠናቸው እንኳ ጉዳት ማድረሳቸው ነው። pH ከሰባት በታች መሆን የአሲድ፣ ሳይታሸጉ በብዛት መጓጓዝ ደግሞ የጥቅል ጭነት መለያ ነው። (📖 6.1.1)" }
+
+- code: q-6.1.1-010
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F08"
+  text: { am: "ከሚከተሉት ውስጥ የመርዛማ ንጥረ ነገር ምሳሌ የሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "የአረም መድሃኒት" }, correct: true }
+    - { text: { am: "የላይተር ጋዝ" } }
+    - { text: { am: "የናይትሮጅን ጋዝ" } }
+    - { text: { am: "የታሸገ ጥራጥሬ" } }
+  explanation: { am: "ጸረ-ተባይና የአረም መድሃኒት የመርዛማ ንጥረ ነገሮች ምሳሌዎች ናቸው። ክብሪት ተቀጣጣይ ሲሆን ኦክስጅንና ጥራጥሬ የጥቅል ጭነት ምሳሌዎች ናቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-011
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F08"
+  text: { am: "ጸረ-ተባይ ኬሚካል በአደገኛ ጭነት ዓይነቶች ውስጥ በየትኛው ይመደባል?" }
+  options:
+    - { text: { am: "መርዛማ ንጥረ ነገሮች" }, correct: true }
+    - { text: { am: "አሲድ ወይም ዝገት አምጪ ንጥረ ነገሮች" } }
+    - { text: { am: "ጥቅል (ጅምላ) ጭነቶች" } }
+    - { text: { am: "በቀላሉ የሚሰበሩ ጭነቶች" } }
+  explanation: { am: "ጸረ-ተባይ ኬሚካል በጣም ትንሽ መጠኑ እንኳ ህያው አካልን ስለሚጎዳ በመርዛማ ንጥረ ነገሮች ይመደባል። (📖 6.1.1)" }
+
+- code: q-6.1.1-012
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F10"
+  text: { am: "የአሲድ ወይም ዝገት አምጪ ንጥረ ነገሮች የአሲድነት መጠን (pH) ምን ያህል ነው?" }
+  options:
+    - { text: { am: "ከሰባት በታች" }, correct: true }
+    - { text: { am: "ከሰባት በላይ" } }
+    - { text: { am: "በትክክል ሰባት" } }
+    - { text: { am: "ከአስር በላይ" } }
+  explanation: { am: "አሲዶች የሃይድሮጅን ውህድ ያላቸውና የአሲድነት መጠናቸው (pH) ከሰባት በታች የሆኑ ፈሳሽ ኬሚካሎች ናቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-013
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F10"
+  text: { am: "የሃይድሮጅን ውህድ ያላቸውና pH ከሰባት በታች የሆኑ ፈሳሽ ኬሚካሎች በየትኛው የአደገኛ ጭነት ዓይነት ይመደባሉ?" }
+  options:
+    - { text: { am: "አሲድ ወይም ዝገት አምጪ ንጥረ ነገሮች" }, correct: true }
+    - { text: { am: "ተቀጣጣይ ንጥረ ነገሮች ወይም ጋዞች" } }
+    - { text: { am: "በዝናብ የሚበላሹ የታሸጉ ጭነቶች" } }
+    - { text: { am: "ያልታሸጉ ጥቅል (ጅምላ) ጭነቶች" } }
+  explanation: { am: "የሃይድሮጅን ውህድ መኖርና pH ከሰባት በታች መሆን የአሲድ ወይም ዝገት አምጪ ንጥረ ነገሮች መለያ ነው። (📖 6.1.1)" }
+
+- code: q-6.1.1-014
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F11"
+  text: { am: "ሃይድሮክሎሪክ አሲድ በየትኛው የአደገኛ ጭነት ዓይነት ይመደባል?" }
+  options:
+    - { text: { am: "አሲድ ወይም ዝገት አምጪ ንጥረ ነገሮች" }, correct: true }
+    - { text: { am: "ተቀጣጣይ ንጥረ ነገሮች ወይም ጋዞች" } }
+    - { text: { am: "አደገኛ ያልሆኑ ተራ የደረቅ ጭነቶች" } }
+    - { text: { am: "የምግብና የምግብ ነክ ጭነቶች" } }
+  explanation: { am: "ሃይድሮክሎሪክ አሲድ pH ከሰባት በታች የሆነ ፈሳሽ ኬሚካል ስለሆነ የአሲድ ወይም ዝገት አምጪ ንጥረ ነገሮች ምሳሌ ነው። (📖 6.1.1)" }
+
+- code: q-6.1.1-015
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F12"
+  text: { am: "አደገኛ ዕቃ በሚጫንበት ጊዜ ተሽከርካሪው እንዳይንሸራተት ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "የእጅ ፍሬን ይዞ ከፊትና ከኋላ ታኮ ማድረግ" }, correct: true }
+    - { text: { am: "ሞተሩ እየሰራ ማርሹን በአንደኛ ይዞ መጠበቅ" } }
+    - { text: { am: "የፊት ጎማዎቹን ብቻ ወደ ቀኝ አዙሮ መተው" } }
+    - { text: { am: "የአደጋ ጊዜ መብራቱን ብቻ አብርቶ መጠበቅ" } }
+  explanation: { am: "አደገኛ ዕቃ ሲጫን ተሽከርካሪው እንዳይንቀሳቀስ የእጅ ፍሬኑ ይያዛል፤ ከፊትና ከኋላ ጎማዎቹ ስርም ታኮ ይደረጋል። (📖 6.1.1)" }
+
+- code: q-6.1.1-016
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.1.1-F12"
+  text: { am: "አደገኛ ዕቃ በሚጫንበት ጊዜ የእጅ ፍሬን ከተያዘ ጎማዎቹ ስር ታኮ ማድረግ አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የእጅ ፍሬኑን ከመያዝ በተጨማሪ ተሽከርካሪው እንዳይንሸራተት ከፊትና ከኋላ ጎማዎቹ ስር ታኮ ማድረግ ያስፈልጋል። (📖 6.1.1)" }
+
+- code: q-6.1.1-017
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F13"
+  text: { am: "አደገኛ ዕቃ ከመጫኑ ወይም ከመውረዱ በፊት የተሽከርካሪው ሞተር ምን መሆን አለበት?" }
+  options:
+    - { text: { am: "ሙሉ በሙሉ መጥፋት አለበት" }, correct: true }
+    - { text: { am: "በዝቅተኛ ዙር መስራት አለበት" } }
+    - { text: { am: "እንዲሞቅ መስራት አለበት" } }
+    - { text: { am: "ለፍሬኑ ሲባል መስራት አለበት" } }
+  explanation: { am: "አደገኛ ዕቃ ከመጫኑ ወይም ከመውረዱ በፊት የተሽከርካሪው ሞተር መጥፋት አለበት። (📖 6.1.1)" }
+
+- code: q-6.1.1-018
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F14"
+  text: { am: "አደገኛ ዕቃ ከመጫኑ በፊት መኖሩ አስቀድሞ መረጋገጥ ያለበት መሳሪያ የቱ ነው?" }
+  options:
+    - { text: { am: "የእሳት ማጥፊያ መሳሪያ" }, correct: true }
+    - { text: { am: "ተጨማሪ የጎማ ፓምፕ" } }
+    - { text: { am: "የሬድዮ መገናኛ መሳሪያ" } }
+    - { text: { am: "ተጨማሪ የፊት መብራት" } }
+  explanation: { am: "አደገኛ ዕቃ ከመጫኑ በፊት የእሳት ማጥፊያ መሳሪያ መኖሩ አስቀድሞ መረጋገጥ አለበት። (📖 6.1.1)" }
+
+- code: q-6.1.1-019
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F15"
+  text: { am: "አደገኛ ዕቃዎች ከሙቀት ምንጭ ራቅ ብለው መጫን ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ሙቀት ሲያገኛቸው አደገኛነታቸው ስለሚጨምር" }, correct: true }
+    - { text: { am: "ሙቀት ሲያገኛቸው ክብደታቸው ስለሚጨምር" } }
+    - { text: { am: "ሙቀት የእሽጋቸውን ቀለም ስለሚቀይር" } }
+    - { text: { am: "በሙቀት ቦታ መጫን ብዙ ጊዜ ስለሚፈጅ" } }
+  explanation: { am: "ብዙ አደገኛ ነገሮች ሙቀት ሲያገኛቸው አደገኛነታቸው ስለሚጨምር ከሙቀት ምንጭ ራቅ ባለ ቦታ መጫን አለባቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-020
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F15 fact:6.1.1-F19"
+  text: { am: "አንድ አሽከርካሪ አደገኛ ዕቃ የሚጭንበትን ቦታ እየመረጠ ነው። ከሚከተሉት ውስጥ ትክክለኛው ምርጫ የቱ ነው?" }
+  options:
+    - { text: { am: "ከሙቀት ምንጭ ራቅ ያለና እሳት የሌለበት ቦታ" }, correct: true }
+    - { text: { am: "ከማብሰያ ምድጃ አጠገብ ያለ ሞቃት ቦታ" } }
+    - { text: { am: "ሰራተኞች የሚያጨሱበት ሞቃት ክፍል" } }
+    - { text: { am: "የቆሻሻ ማቃጠያ ያለበት የግቢ ጥግ" } }
+  explanation: { am: "አደገኛ ዕቃ ከሙቀት ምንጭ ራቅ ባለ ቦታ መጫን አለበት፤ በአካባቢው እሳትም ሆነ እሳት ሊያስነሳ የሚችል ነገር መኖር የለበትም። (📖 6.1.1)" }
+
+- code: q-6.1.1-021
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F16"
+  text: { am: "አደገኛ ዕቃ በሚጫንበት ወቅት በዓይን መታየት ያለበት ምንድን ነው?" }
+  options:
+    - { text: { am: "የመፍሰስ ምልክት መኖር አለመኖሩ" }, correct: true }
+    - { text: { am: "የእሽጉ ቀለም ማማር አለማማሩ" } }
+    - { text: { am: "ዕቃው የተመረተበት ሀገር" } }
+    - { text: { am: "የዕቃው የገበያ ዋጋ" } }
+  explanation: { am: "አደገኛ ዕቃ በሚጫንበት ወቅት የመፍሰስ ምልክት መኖር አለመኖሩን በዓይን መመልከት ያስፈልጋል። (📖 6.1.1)" }
+
+- code: q-6.1.1-022
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F17"
+  text: { am: "አደገኛ ዕቃዎች በጉዞ ወቅት እንዳይንቀሳቀሱ ምን መደረግ አለበት?" }
+  options:
+    - { text: { am: "በሚገባ መደገፍና ማጠንከር" }, correct: true }
+    - { text: { am: "በዕቃዎቹ መካከል ሰፊ ክፍተት መተው" } }
+    - { text: { am: "የጭነቱን ሸራ ክፍት መተው" } }
+    - { text: { am: "ዕቃዎቹን ያለ ስርዓት መከመር" } }
+  explanation: { am: "አደገኛ ዕቃዎች በጉዞ ወቅት እንዳይንቀሳቀሱ በሚገባ ተደግፈው መጠናከር አለባቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-023
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F18"
+  text: { am: "አደገኛ ዕቃ በሚጫንበት አካባቢ የትኛው ምልክት መኖሩ መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "ማጨስ ክልክል መሆኑን የሚያሳይ ምልክት" }, correct: true }
+    - { text: { am: "ማቆም የተፈቀደ መሆኑን የሚያሳይ ምልክት" } }
+    - { text: { am: "የፍጥነት ወሰን መጨመሩን የሚያሳይ ምልክት" } }
+    - { text: { am: "የመኪና ማጠቢያ መኖሩን የሚያሳይ ምልክት" } }
+  explanation: { am: "አደገኛ ዕቃ በሚጫንበትና በሚወርድበት አካባቢ ማጨስ ክልክል መሆኑን የሚያሳይ ምልክት መኖሩ መረጋገጥ አለበት። (📖 6.1.1)" }
+
+- code: q-6.1.1-024
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F19"
+  text: { am: "አደገኛ ዕቃ ከመጫኑ በፊት በአካባቢው ስለ እሳት ምን መረጋገጥ አለበት?" }
+  options:
+    - { text: { am: "እሳትም ሆነ እሳት ሊያስነሳ የሚችል ቁሳቁስ አለመኖሩ" }, correct: true }
+    - { text: { am: "ትንሽና በጥንቃቄ የሚያዝ የማብሰያ እሳት ብቻ በአቅራቢያው መኖሩ" } }
+    - { text: { am: "እሳቱ ከተሽከርካሪው ጀርባ በኩል ብቻ መሆኑ" } }
+    - { text: { am: "እሳቱ ከነፋሱ አቅጣጫ ተቃራኒ ሆኖ መንደዱ" } }
+  explanation: { am: "በአደገኛ ዕቃ መጫኛ አካባቢ ምንም ዓይነት እሳትም ሆነ እሳት ሊያስነሳ የሚችል ቁሳቁስ መኖር የለበትም። (📖 6.1.1)" }
+
+- code: q-6.1.1-025
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F20"
+  text: { am: "ቫልቭ ያላቸው አደገኛ ዕቃዎች በጥንቃቄ መንቀሳቀስ ያለባቸው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ቫልቮቻቸው በቀላሉ ሊከፈቱ ስለሚችሉ" }, correct: true }
+    - { text: { am: "ቫልቮቻቸው በጣም ውድ ስለሆኑ" } }
+    - { text: { am: "ቫልቮቻቸው ቀለም ስለሚለቁ" } }
+    - { text: { am: "ቫልቮቻቸው ዕቃውን ከልክ በላይ ስለሚያከብዱት" } }
+  explanation: { am: "ቫልቭ ያላቸው ዕቃዎች ቫልቮቻቸው በቀላሉ ሊከፈቱ ስለሚችሉ በጥንቃቄ መንቀሳቀስ አለባቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-026
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F22"
+  text: { am: "አደገኛ ጭነት አጠገብ መቀመጥ የሌለበት ምንድን ነው?" }
+  options:
+    - { text: { am: "ጭነቱን ሊጎዳ የሚችል ሹል ወይም ስለታም ነገር" }, correct: true }
+    - { text: { am: "እሳትንና ውሃን የሚቋቋም የጭነት መሸፈኛ" } }
+    - { text: { am: "ጭነቱን የሚደግፍና የሚያጠነክር ማጠንከሪያ" } }
+    - { text: { am: "የጭነቱን ዓይነትና ሁኔታ የሚገልጽ ምልክት" } }
+  explanation: { am: "ሹል ወይም ስለታም ነገር ጭነቱን ሊጎዳ ስለሚችል በጭነቱ አጠገብ መኖር የለበትም፤ ሌሎቹ ግን ለጥንቃቄ የሚያስፈልጉ ናቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-027
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F23"
+  text: { am: "አደገኛ ዕቃዎችን በተሽከርካሪው ላይ ሲያስቀምጡ አቅጣጫቸውን የሚወስነው ምንድን ነው?" }
+  options:
+    - { text: { am: "በእሽጋቸው ላይ የተመለከተው ምልክት" }, correct: true }
+    - { text: { am: "የአሽከርካሪው የግል ምርጫና የስራ ልምድ" } }
+    - { text: { am: "የተሽከርካሪው የጉዞ አቅጣጫና የመንገዱ ሁኔታ" } }
+    - { text: { am: "የዕቃዎቹ ክብደት ብቻ" } }
+  explanation: { am: "አደገኛ ዕቃዎች በእሽጋቸው ላይ በተመለከተው ምልክት አቅጣጫ መሰረት መቀመጥ አለባቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-028
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F24"
+  text: { am: "የአደገኛ ጭነቱን ዓይነትና ሁኔታ የሚገልጽ ምልክት የት መለጠፍ አለበት?" }
+  options:
+    - { text: { am: "በተሽከርካሪውና በዕቃው ላይ" }, correct: true }
+    - { text: { am: "በአሽከርካሪው መንጃ ፈቃድ ላይ" } }
+    - { text: { am: "በመጋዘኑ መግቢያ በር ላይ ብቻ" } }
+    - { text: { am: "በጭነቱ መረከቢያ ደረሰኝ ላይ ብቻ" } }
+  explanation: { am: "የጭነቱን ዓይነትና ሁኔታ የሚገልጽ ምልክት ሌሎች እንዲያውቁት በተሽከርካሪውና በዕቃው ላይ መለጠፍ አለበት። (📖 6.1.1)" }
+
+- code: q-6.1.1-029
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.1.1-F25"
+  text: { am: "አደገኛ ጭነትን ሲጭኑም ሲያወርዱም በቀስታና በጥንቃቄ ማሳረፍ ያስፈልጋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። አደገኛ ጭነትን በመጫንም ሆነ በማውረድ ወቅት በቀስታና በጥንቃቄ ማሳረፍ ያስፈልጋል፤ መውደቅና መጋጨት ጉዳት ሊያስከትል ይችላል። (📖 6.1.1)" }
+
+- code: q-6.1.1-030
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F27"
+  text: { am: "አንድ አሽከርካሪ ጸረ-ተባይ ኬሚካል ጭኖ ሳለ ዱቄትና ስኳር ጨምሮ እንዲጭን ተጠየቀ። ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ከምግብ ጋር ስለማይጫን ዱቄቱንና ስኳሩን አለመጫን" }, correct: true }
+    - { text: { am: "ዱቄቱንና ስኳሩን ከኬሚካሉ በላይ ደርቦ በሸራ ሸፍኖ መጫን" } }
+    - { text: { am: "ዱቄቱንና ስኳሩን ከኬሚካሉ ስር አድርጎ መጫን" } }
+    - { text: { am: "ዱቄቱንና ስኳሩን በኬሚካሉ መካከል አድርጎ በጥንቃቄ መጫን" } }
+  explanation: { am: "ጸረ-ተባይ መርዛማ አደገኛ ዕቃ ነው፤ አደገኛ ዕቃዎች ከምግብና ከምግብ ነክ ጭነቶች ጋር መጫን የለባቸውም። (📖 6.1.1)" }
+
+- code: q-6.1.1-031
+  type: TRUE_FALSE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:6.1.1-F27"
+  text: { am: "አደገኛ ዕቃዎችን ከምግብ ነክ ጭነቶች ጋር በአንድ ተሽከርካሪ ላይ መጫን ይፈቀዳል።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። አደገኛ ዕቃዎች ከምግብና ከምግብ ነክ ጭነቶች ጋር መጫን የለባቸውም። (📖 6.1.1)" }
+
+- code: q-6.1.1-032
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F28"
+  text: { am: "በአደገኛ ዕቃዎች መካከል ሌላ ዓይነት ጭነት ማስቀመጥ የሚቻለው መቼ ነው?" }
+  options:
+    - { text: { am: "እሳትንና ውሃን በሚቋቋም መሸፈኛ ሲለያይ" }, correct: true }
+    - { text: { am: "ጭነቱ ቀላል ክብደት ያለው ሲሆን" } }
+    - { text: { am: "ጉዞው በከተማ ውስጥ አጭር ርቀት የሚሸፍን ሲሆን" } }
+    - { text: { am: "ጭነቱ በጠንካራ ካርቶን ሲታሸግ" } }
+  explanation: { am: "እሳትንና ውሃን መቋቋም በሚችል መሸፈኛ ካልተለየ በስተቀር በአደገኛ ዕቃዎች መካከል ሌላ ዓይነት ጭነት መቀመጥ የለበትም። (📖 6.1.1)" }
+
+- code: q-6.1.1-033
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F29"
+  text: { am: "ልዩ የማጓጓዣ ፈቃድ የሚጠይቅ አደገኛ ጭነት የሚያጓጉዝ አሽከርካሪ ፈቃዱን መቼ ማግኘት አለበት?" }
+  options:
+    - { text: { am: "ጉዞ ከመጀመሩ በፊት አስቀድሞ" }, correct: true }
+    - { text: { am: "መድረሻው ላይ ከደረሰ በኋላ" } }
+    - { text: { am: "በመንገድ ላይ ፖሊስ ሲጠይቀው" } }
+    - { text: { am: "ጭነቱን አራግፎ ሲጨርስ" } }
+  explanation: { am: "ለማጓጓዝ ልዩ ፈቃድ የሚጠይቁ አደገኛ ጭነቶችን የሚያጓጉዙ አሽከርካሪዎች ፈቃዱን አስቀድመው ማግኘት አለባቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-034
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F13 fact:6.1.1-F14 fact:6.1.1-F15 fact:6.1.1-F16"
+  text: { am: "አደገኛ ዕቃዎችን ሲጭኑ ከሚደረጉ ጥንቃቄዎች ውስጥ ትክክል ያልሆነው የቱ ነው?" }
+  options:
+    - { text: { am: "ጊዜ ለመቆጠብ ሞተሩን እንዳበሩ መጫን" }, correct: true }
+    - { text: { am: "የእሳት ማጥፊያ መኖሩን ማረጋገጥ" } }
+    - { text: { am: "የመፍሰስ ምልክት መኖሩን መመልከት" } }
+    - { text: { am: "ዕቃዎቹን ከሙቀት ምንጭ አርቆ መጫን" } }
+  explanation: { am: "አደገኛ ዕቃ ከመጫኑ ወይም ከመውረዱ በፊት ሞተሩ መጥፋት አለበት፤ ሌሎቹ ሶስቱ ትክክለኛ ጥንቃቄዎች ናቸው። (📖 6.1.1)" }
+
+- code: q-6.1.1-035
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F18 fact:6.1.1-F19"
+  text: { am: "አደገኛ ዕቃ በሚጫንበት ቦታ አንድ ሰራተኛ ሲጋራ ሊያጨስ ነው። አሽከርካሪው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "ማጨስ ክልክል ስለሆነ እንዳያጨስ መከልከል" }, correct: true }
+    - { text: { am: "ከተሽከርካሪው ጀርባ ሆኖ እንዲያጨስ መፍቀድ" } }
+    - { text: { am: "የእሳት ማጥፊያ ይዞ ከቆመ እንዲያጨስ መፍቀድ" } }
+    - { text: { am: "ጭነቱ ግማሽ ከደረሰ በኋላ እንዲያጨስ መፍቀድ" } }
+  explanation: { am: "አደገኛ ዕቃ በሚጫንበት አካባቢ ማጨስ ክልክል ነው፤ እሳትም ሆነ እሳት ሊያስነሳ የሚችል ነገር መኖር የለበትም። (📖 6.1.1)" }
+
+- code: q-6.1.1-036
+  type: SINGLE_CHOICE
+  topic: dry-cargo
+  sections: ["6.1.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:6.1.1-F20 fact:6.1.1-F17"
+  text: { am: "ቫልቭ ያላቸው አደገኛ ዕቃዎችን የሚጭን አሽከርካሪ ትክክለኛው አያያዝ የቱ ነው?" }
+  options:
+    - { text: { am: "በጥንቃቄ አንቀሳቅሶ በሚገባ ደግፎ ማጠንከር" }, correct: true }
+    - { text: { am: "በቫልቮቻቸው ይዞ እየጎተተ ማንቀሳቀስ" } }
+    - { text: { am: "በፍጥነት ጭኖ ሳይደገፉ ዝም ብሎ መተው" } }
+    - { text: { am: "ቫልቮቻቸውን ከፍቶ ይዘታቸውን መፈተሽ" } }
+  explanation: { am: "ቫልቮቹ በቀላሉ ሊከፈቱ ስለሚችሉ ዕቃዎቹ በጥንቃቄ መንቀሳቀስ አለባቸው፤ በጉዞ ወቅት እንዳይንቀሳቀሱም በሚገባ ተደግፈው መጠናከር አለባቸው። (📖 6.1.1)" }

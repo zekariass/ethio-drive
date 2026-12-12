@@ -1,0 +1,170 @@
+# Questions whose primary book section is 10.4 (obeying traffic rules).
+# Written in our own words against facts/10.4.md. Upserted by code.
+
+- code: q-10.4-001
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.4-F01"
+  text: { am: "አሽከርካሪዎች የትራፊክ ማስተላለፊያ ምልክቶችን ማስተዋል ያለባቸው የት ያሉትን ነው?" }
+  options:
+    - { text: { am: "በመንገድ ዳርና በመንገድ መሃል ያሉትን" }, correct: true }
+    - { text: { am: "በመንገድ ዳር በምሰሶ ላይ ያሉትን ብቻ" } }
+    - { text: { am: "በመገናኛና በአደባባይ መንገዶች ላይ ያሉትን ብቻ" } }
+    - { text: { am: "በከተማ ውስጥ ባሉ ዋና መንገዶች ያሉትን ብቻ" } }
+  explanation: { am: "አሽከርካሪዎች በመንገድ ዳርና በመንገድ መሃል ያሉትን የትራፊክ ማስተላለፊያ ምልክቶች ማስተዋልና ለህጎቹ መገዛት አለባቸው። (📖 10.4)" }
+
+- code: q-10.4-002
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.4-F02 fact:10.4-F03 fact:10.4-F04"
+  text: { am: "ከሚከተሉት ውስጥ አሽከርካሪዎች ሊያከብሯቸው ከሚገቡ የትራፊክ ህጎችና ምልክቶች ውስጥ የማይካተተው የትኛው ነው?" }
+  options:
+    - { text: { am: "በመንገድ ዳር የተለጠፉ የንግድ ማስታወቂያዎች" }, correct: true }
+    - { text: { am: "በመንገድ ዳር የተተከሉ የትራፊክ ማስተላለፊያ ምልክቶች" } }
+    - { text: { am: "በመንገዱ መሃል ላይ የተሰመሩ መስመሮች" } }
+    - { text: { am: "የትራፊክ ፖሊስ የሚሰጣቸው የእጅ ምልክቶች" } }
+  explanation: { am: "የመንገድ ዳር ምልክቶች፣ የመንገድ መሃል መስመሮችና የትራፊክ ፖሊስ የእጅ ምልክቶች ሊከበሩ ከሚገባቸው ውስጥ ናቸው፤ የንግድ ማስታወቂያ ግን የትራፊክ ምልክት አይደለም። (📖 10.4)" }
+
+- code: q-10.4-003
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.4-F04"
+  text: { am: "አሽከርካሪዎች የትራፊክ ፖሊስ የእጅ ምልክቶችን ማክበር ይጠበቅባቸዋል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የትራፊክ ፖሊስ የእጅ ምልክቶች አሽከርካሪዎች ሊያከብሯቸው ከሚገቡት ውስጥ ናቸው። (📖 10.4)" }
+
+- code: q-10.4-004
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.4-F06"
+  text: { am: "ከሚከተሉት ውስጥ አሽከርካሪዎች ሊያከብሯቸው ከሚገቡ የትራፊክ ህጎች ውስጥ የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የጭነት አጫጫን ህግ" }, correct: true }
+    - { text: { am: "የነዳጅ ማደያዎች የስራ ሰዓት" } }
+    - { text: { am: "የተሽከርካሪ አምራቾች የቀለም ምርጫ" } }
+    - { text: { am: "የተሳፋሪዎች የመቀመጫ ምርጫ" } }
+  explanation: { am: "የጭነት አጫጫን ህግ አሽከርካሪዎች ሊያከብሯቸው ከሚገቡ የትራፊክ ህጎች አንዱ ነው። (📖 10.4)" }
+
+- code: q-10.4-005
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.4-F05"
+  text: { am: "የፍጥነት ወሰን አሽከርካሪዎች ሊያከብሯቸው ከሚገቡ የትራፊክ ህጎች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የፍጥነት ወሰን አሽከርካሪዎች ሊያከብሯቸው ከሚገቡ የትራፊክ ህጎችና ምልክቶች ውስጥ ይገኛል። (📖 10.4)" }
+
+- code: q-10.4-006
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.4-F07"
+  text: { am: "የተሽከርካሪ ማቆሚያ ቦታዎችን የሚመለከቱ ህጎች አሽከርካሪዎች ሊያከብሯቸው ከሚገቡት ውስጥ አይካተቱም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። የተሽከርካሪ ማቆሚያ ቦታዎች አሽከርካሪዎች ሊያከብሯቸው ከሚገቡ የትራፊክ ህጎችና ምልክቶች ውስጥ ናቸው። (📖 10.4)" }
+
+- code: q-10.4-007
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.4-F08"
+  text: { am: "አሽከርካሪዎች እርስ በርሳቸው ለመተላለፍ የሚሰጧቸው የእጅ ምልክቶች እንዴት ይታያሉ?" }
+  options:
+    - { text: { am: "ሊከበሩ ከሚገባቸው የትራፊክ ምልክቶች አንዱ ናቸው" }, correct: true }
+    - { text: { am: "ህጋዊ ዋጋ የሌላቸው የአሽከርካሪዎች ልማዶች ናቸው" } }
+    - { text: { am: "በትራፊክ ፖሊስ ብቻ የሚሰጡ ምልክቶች ናቸው" } }
+    - { text: { am: "በምሽት ጊዜ ብቻ የሚያገለግሉ ምልክቶች ናቸው" } }
+  explanation: { am: "አሽከርካሪዎች ለመተላለፍ የሚሰጧቸው የእጅ ምልክቶች ሊከበሩ ከሚገባቸው የትራፊክ ህጎችና ምልክቶች ውስጥ ናቸው። (📖 10.4)" }
+
+- code: q-10.4-008
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.4-F09"
+  text: { am: "አሽከርካሪዎች ሰላማዊ የትራፊክ እንቅስቃሴ እንዲኖር የበኩላቸውን ድርሻ የሚወጡት እንዴት ነው?" }
+  options:
+    - { text: { am: "ምልክቶችን በማየት፣ በመረዳትና ትዕዛዛቸውን በማክበር" }, correct: true }
+    - { text: { am: "ከሌሎች ቀድመው ለመድረስ በከፍተኛ ፍጥነት እየቀደሙ በማሽከርከር" } }
+    - { text: { am: "የትራፊክ ፖሊስ በአካባቢው ቆሞ ሲያያቸው ብቻ ምልክቶችን በማክበር" } }
+    - { text: { am: "ምልክቶችን በራሳቸው ልምድና ፍላጎት እየተረጎሙ በማሽከርከር" } }
+  explanation: { am: "ምልክቶችን እየተከታተሉ በማየት፣ በመረዳትና ትዕዛዛቸውን በማክበር አሽከርካሪዎች ለሰላማዊ የትራፊክ እንቅስቃሴ ድርሻቸውን ይወጣሉ። (📖 10.4)" }
+
+- code: q-10.4-009
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.4-F10 fact:10.4-F11"
+  text: { am: "የትራፊክ ማስተላለፊያ ምልክቶችን በቸልተኝነት አለማክበር ምን ያስከትላል?" }
+  options:
+    - { text: { am: "አደጋ ያስከትላል፤ መንገዶች ለታሰቡበት አገልግሎት እንዳይውሉም ያደርጋል" }, correct: true }
+    - { text: { am: "ጉዞን ያፋጥናል፤ ለአሽከርካሪውም ነዳጅና ጊዜ ይቆጥባል" } }
+    - { text: { am: "ትራፊክ በሌለባቸው የገጠር መንገዶች ላይ ምንም ችግር አያስከትልም" } }
+    - { text: { am: "የሚያስከትለው የገንዘብ ቅጣት ብቻ ነው፤ ምንም ዓይነት አደጋ ግን አያመጣም" } }
+  explanation: { am: "ምልክቶችን በቸልተኝነት አለማክበር ለትራፊክ አደጋ ምክንያት ከመሆኑም በላይ መንገዶች ለታሰቡበት አገልግሎት እንዳይውሉ እንቅፋት ይሆናል። (📖 10.4)" }
+
+- code: q-10.4-010
+  type: TRUE_FALSE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:10.4-F11"
+  text: { am: "ምልክቶችን አለማክበር መንገዶች ለታሰቡበት አገልግሎት እንዳይውሉ እንቅፋት ይሆናል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። ምልክቶች የማይከበሩ ከሆነ መንገዶች ለታሰቡበት አገልግሎት በአግባቡ ሊውሉ አይችሉም። (📖 10.4)" }
+
+- code: q-10.4-011
+  type: SINGLE_CHOICE
+  topic: trailers
+  sections: ["10.4"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:10.4-F03 fact:10.4-F02"
+  text: { am: "የመንገድ መሃል መስመሮችን በተመለከተ ትክክለኛው የትኛው ነው?" }
+  options:
+    - { text: { am: "እንደ መንገድ ዳር ምልክቶች ሊከበሩ ይገባል" }, correct: true }
+    - { text: { am: "የመንገድ ዳር ምልክት በሌለበት ቦታ ላይ ብቻ ነው የሚከበሩት" } }
+    - { text: { am: "እግረኞች እንዲሻገሩበት ብቻ የተሰመሩ ናቸው" } }
+    - { text: { am: "በምሽት ጊዜና ትራፊክ በሌለበት አይከበሩም" } }
+  explanation: { am: "የመንገድ መሃል መስመሮች ከመንገድ ዳር ምልክቶች ጋር አሽከርካሪዎች ሊያከብሯቸው ከሚገቡ የትራፊክ ህጎችና ምልክቶች ውስጥ ናቸው። (📖 10.4)" }

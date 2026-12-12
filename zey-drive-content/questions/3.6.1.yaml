@@ -1,0 +1,520 @@
+# Questions whose primary book section is 3.6.1 (identifying the right manual).
+# Written in our own words against the checklist facts/3.6.1.md. Upserted by code.
+
+- code: q-3.6.1-001
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F03 fact:3.6.1-F05 fact:3.6.1-F07"
+  text: { am: "አንድ ባለንብረት የተሽከርካሪውን የሞተር ቁጥር እና የሻንሲ ቁጥር ማረጋገጥ ፈለገ። የትኛውን ማንዋል መመልከት አለበት?" }
+  options:
+    - { text: { am: "የአምራች ድርጅት ልኬት ማንዋል" }, correct: true }
+    - { text: { am: "የመለዋወጫ ዕቃ ማንዋል" } }
+    - { text: { am: "የተሽከርካሪ አጠቃቀም ማንዋል" } }
+    - { text: { am: "የጥገና ማንዋል" } }
+  explanation: { am: "የአምራች ድርጅት ልኬት ማንዋል የተሽከርካሪውን ክፍሎች እና እንደ ሞተር ቁጥር፣ የሻንሲ ቁጥር ያሉ መለያ መረጃዎቹን ይገልጻል። (📖 3.6.1)" }
+
+- code: q-3.6.1-002
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F04"
+  text: { am: "ከሚከተሉት ውስጥ በአምራች ድርጅት ልኬት ማንዋል ውስጥ የሚገኘው መረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪው ሞዴል እና የምርት ቁጥር" }, correct: true }
+    - { text: { am: "የወንበር አስተካከል" } }
+    - { text: { am: "የክፍሎቹ የአፈታትና የአገጣጠም ቅደም ተከተል" } }
+    - { text: { am: "የመለዋወጫ ዕቃው የግራ ወይም የቀኝ አቅጣጫ መሆኑ" } }
+  explanation: { am: "የምርት ቁጥር እና ሞዴል በአምራች ድርጅት ልኬት ማንዋል ውስጥ ይገለጻሉ፤ ሌሎቹ የአጠቃቀም፣ የጥገና እና የመለዋወጫ ማንዋሎች መረጃዎች ናቸው። (📖 3.6.1)" }
+
+- code: q-3.6.1-003
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F06"
+  text: { am: "የተሽከርካሪው የተመረተበት ዓመተ ምህረት የሚገለጸው በየትኛው ማንዋል ውስጥ ነው?" }
+  options:
+    - { text: { am: "በአምራች ድርጅት ልኬት ማንዋል" }, correct: true }
+    - { text: { am: "በጥገና ማንዋል" } }
+    - { text: { am: "በመለዋወጫ ዕቃ ማንዋል" } }
+    - { text: { am: "በተሽከርካሪ አጠቃቀም ማንዋል" } }
+  explanation: { am: "የተመረተበት ዓመተ ምህረት በአምራች ድርጅት ልኬት ማንዋል ውስጥ ከሚገለጹ መረጃዎች አንዱ ነው። (📖 3.6.1)" }
+
+- code: q-3.6.1-004
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F08 fact:3.6.1-F10"
+  text: { am: "ከሚከተሉት ውስጥ በአምራች ድርጅት ልኬት ማንዋል ውስጥ የሚገለጹት የትኞቹ ናቸው?" }
+  options:
+    - { text: { am: "የአክስል ክብደት መጠን እና የአካል (ቦዲ) ቀለም ዓይነት" }, correct: true }
+    - { text: { am: "የፍሪሲዮን አጠቃቀም፣ የፍሬን አጠቃቀም እና የማርሽ አቀያየር" } }
+    - { text: { am: "የመለዋወጫው ዓይነት እና ብዛት" } }
+    - { text: { am: "በክፍሎች መካከል ያለ ክፍተት እና የመጥበቅና የመላላት ሁኔታ" } }
+  explanation: { am: "የአክስል ክብደት መጠን እና የአካል ቀለም ዓይነት በአምራች ድርጅት ልኬት ማንዋል ውስጥ ይገኛሉ። (📖 3.6.1)" }
+
+- code: q-3.6.1-005
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.6.1-F05"
+  text: { am: "የአምራች ድርጅት ልኬት ማንዋል የተሽከርካሪውን የሞተር ቁጥር ይገልጻል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የሞተር ቁጥር በአምራች ድርጅት ልኬት ማንዋል ውስጥ ከሚገለጹት መረጃዎች አንዱ ነው። (📖 3.6.1)" }
+
+- code: q-3.6.1-006
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F11"
+  text: { am: "ተሽከርካሪው ብልሽት ሲያጋጥመው እንዴት መጠገን እንዳለበት የሚገልጸው ማንዋል የትኛው ነው?" }
+  options:
+    - { text: { am: "የጥገና ማንዋል" }, correct: true }
+    - { text: { am: "የተሽከርካሪ አጠቃቀም ማንዋል" } }
+    - { text: { am: "የአምራች ድርጅት ልኬት ማንዋል" } }
+    - { text: { am: "የመለዋወጫ ዕቃ ማንዋል" } }
+  explanation: { am: "የጥገና ማንዋል ተሽከርካሪው ብልሽት ሲያጋጥመው እንዴት መጠገን እንዳለበት ይገልጻል። (📖 3.6.1)" }
+
+- code: q-3.6.1-007
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F13"
+  text: { am: "ከሚከተሉት ውስጥ በጥገና ማንዋል ውስጥ የሚገኘው መረጃ የትኛው ነው?" }
+  options:
+    - { text: { am: "በተሽከርካሪ ክፍሎች መካከል ያለ ክፍተት" }, correct: true }
+    - { text: { am: "የተሽከርካሪው የተመረተበት ዓመተ ምህረት" } }
+    - { text: { am: "የደህንነት ቀበቶ አጠቃቀም" } }
+    - { text: { am: "የመለዋወጫው ዓይነት፣ ብዛትና መለያ ቁጥር" } }
+  explanation: { am: "በክፍሎች መካከል ያለ ክፍተት የጥገና ማንዋል መረጃ ነው፤ ሌሎቹ የልኬት፣ የአጠቃቀም እና የመለዋወጫ ማንዋሎች መረጃዎች ናቸው። (📖 3.6.1)" }
+
+- code: q-3.6.1-008
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F12"
+  text: { am: "የጥገና ማንዋል ከሚይዛቸው መረጃዎች ውስጥ የሚመደበው የትኛው ነው?" }
+  options:
+    - { text: { am: "የክፍሎቹ ርዝመት፣ ስፋት እና ውፍረት" }, correct: true }
+    - { text: { am: "የበር አዘጋግና አከፋፈት ቅደም ተከተል" } }
+    - { text: { am: "የሞተር አነሳስ፣ አጠፋፍ እና የማርሽ አቀያየር" } }
+    - { text: { am: "የወንበር አስተካከል" } }
+  explanation: { am: "የጥገና ማንዋል ክፍሎችን ለመጠገን የሚያስፈልጉ ርዝመት፣ ስፋት እና ውፍረትን ይይዛል፤ ሌሎቹ የአጠቃቀም ማንዋል መረጃዎች ናቸው። (📖 3.6.1)" }
+
+- code: q-3.6.1-009
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F14 fact:3.6.1-F15"
+  text: { am: "የመጥበቅና የመላላት ሁኔታ እና የልዩ የጥገና መሳሪያዎች አጠቃቀም የሚገለጹት በየትኛው ማንዋል ነው?" }
+  options:
+    - { text: { am: "በጥገና ማንዋል" }, correct: true }
+    - { text: { am: "በመለዋወጫ ዕቃ ማንዋል" } }
+    - { text: { am: "በአምራች ድርጅት ልኬት ማንዋል" } }
+    - { text: { am: "በተሽከርካሪ አጠቃቀም ማንዋል" } }
+  explanation: { am: "የመጥበቅና የመላላት ሁኔታ እና የልዩ የጥገና መሳሪያዎች አጠቃቀም በጥገና ማንዋል ውስጥ ይገኛሉ። (📖 3.6.1)" }
+
+- code: q-3.6.1-010
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F16"
+  text: { am: "አንድ ባለሙያ የተበላሸን ክፍል ለመፍታትና መልሶ ለመግጠም ትክክለኛውን ቅደም ተከተል ማወቅ ፈለገ። የትኛውን ማንዋል ይጠቀማል?" }
+  options:
+    - { text: { am: "የጥገና ማንዋል" }, correct: true }
+    - { text: { am: "የተሽከርካሪ አጠቃቀም ማንዋል" } }
+    - { text: { am: "የመለዋወጫ ዕቃ ማንዋል" } }
+    - { text: { am: "የአምራች ድርጅት ልኬት ማንዋል" } }
+  explanation: { am: "የአፈታትና የአገጣጠም ቅደም ተከተል የሚገኘው በጥገና ማንዋል ውስጥ ነው። (📖 3.6.1)" }
+
+- code: q-3.6.1-011
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.6.1-F17"
+  text: { am: "የጥገና ማንዋል በአጠቃቀም ወቅት መደረግ ያለበትን ጥንቃቄ ይገልጻል።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። በአጠቃቀም ወቅት መደረግ ያለበት ጥንቃቄ በጥገና ማንዋል ውስጥ ከሚገኙ መረጃዎች አንዱ ነው። (📖 3.6.1)" }
+
+- code: q-3.6.1-012
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F18"
+  text: { am: "የተበላሸ ክፍል በምን ዓይነት ተመሳሳይ መለዋወጫ መቀየር እንዳለበት የሚያሳየው ማንዋል የትኛው ነው?" }
+  options:
+    - { text: { am: "የመለዋወጫ ዕቃ ማንዋል" }, correct: true }
+    - { text: { am: "የጥገና ማንዋል" } }
+    - { text: { am: "የተሽከርካሪ አጠቃቀም ማንዋል" } }
+    - { text: { am: "የአምራች ድርጅት ልኬት ማንዋል" } }
+  explanation: { am: "የመለዋወጫ ዕቃ ማንዋል የተበላሸ ክፍል በምን ዓይነት ተመሳሳይ መለዋወጫ መቀየር እንዳለበት ያሳያል። (📖 3.6.1)" }
+
+- code: q-3.6.1-013
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F20"
+  text: { am: "ከሚከተሉት ውስጥ በመለዋወጫ ዕቃ ማንዋል ውስጥ የሚገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "የመለዋወጫው ዓይነት እና ብዛት" }, correct: true }
+    - { text: { am: "የማርሽ አቀያየር ቅደም ተከተል" } }
+    - { text: { am: "የተሽከርካሪው የአክስል ክብደት መጠን" } }
+    - { text: { am: "የልዩ የጥገና መሳሪያዎች አጠቃቀም" } }
+  explanation: { am: "የመለዋወጫው ዓይነት እና ብዛት በመለዋወጫ ዕቃ ማንዋል ውስጥ ይገለጻሉ። (📖 3.6.1)" }
+
+- code: q-3.6.1-014
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F21"
+  text: { am: "የሚቀየረው ዕቃ የግራ ወይም የቀኝ አቅጣጫ መሆኑን ለማወቅ የትኛውን ማንዋል መጠቀም ያስፈልጋል?" }
+  options:
+    - { text: { am: "የመለዋወጫ ዕቃ ማንዋል" }, correct: true }
+    - { text: { am: "የተሽከርካሪ አጠቃቀም ማንዋል" } }
+    - { text: { am: "የአምራች ድርጅት ልኬት ማንዋል" } }
+    - { text: { am: "የጥገና ማንዋል" } }
+  explanation: { am: "ዕቃው የግራ ወይም የቀኝ አቅጣጫ መሆኑ በመለዋወጫ ዕቃ ማንዋል ውስጥ ይገለጻል። (📖 3.6.1)" }
+
+- code: q-3.6.1-015
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F19 fact:3.6.1-F22"
+  text: { am: "አንድ አሽከርካሪ የተሰበረውን መብራት ለመቀየር ትክክለኛውን መለዋወጫ በመለያ ቁጥሩ መግዛት ይፈልጋል። የዕቃውን መለያ ቁጥር እና የሚገኝበትን የተሽከርካሪ ክፍል ከየትኛው ማንዋል ያገኛል?" }
+  options:
+    - { text: { am: "ከመለዋወጫ ዕቃ ማንዋል" }, correct: true }
+    - { text: { am: "ከተሽከርካሪ አጠቃቀም ማንዋል" } }
+    - { text: { am: "ከአምራች ድርጅት ልኬት ማንዋል" } }
+    - { text: { am: "ከጥገና ማንዋል" } }
+  explanation: { am: "የመለዋወጫ ዕቃ ማንዋል ትክክለኛውን የዕቃ ዓይነት፣ የሚገኝበትን የተሽከርካሪ ክፍል እና የዕቃውን መለያ ቁጥር ይገልጻል። (📖 3.6.1)" }
+
+- code: q-3.6.1-016
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F23"
+  text: { am: "አሽከርካሪዎች በተሽከርካሪው ላይ ያሉትን ክፍሎች እንዴት መጠቀም እንዳለባቸው የሚገልጸው ማንዋል የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪ አጠቃቀም ማንዋል" }, correct: true }
+    - { text: { am: "የጥገና ማንዋል" } }
+    - { text: { am: "የመለዋወጫ ዕቃ ማንዋል" } }
+    - { text: { am: "የአምራች ድርጅት ልኬት ማንዋል" } }
+  explanation: { am: "የተሽከርካሪ አጠቃቀም ማንዋል አሽከርካሪዎች የተሽከርካሪውን ክፍሎች እንዴት መጠቀም እንዳለባቸው ይገልጻል። (📖 3.6.1)" }
+
+- code: q-3.6.1-017
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F24"
+  text: { am: "ከሚከተሉት ውስጥ በተሽከርካሪ አጠቃቀም ማንዋል ውስጥ የሚገኘው የትኛው ነው?" }
+  options:
+    - { text: { am: "የሞተር አነሳስ እና አጠፋፍ" }, correct: true }
+    - { text: { am: "የዕቃው መለያ ቁጥር" } }
+    - { text: { am: "የሻንሲ ቁጥር" } }
+    - { text: { am: "በክፍሎች መካከል ያለ ክፍተት" } }
+  explanation: { am: "የሞተር አነሳስ እና አጠፋፍ በተሽከርካሪ አጠቃቀም ማንዋል ውስጥ ይገለጻል። (📖 3.6.1)" }
+
+- code: q-3.6.1-018
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F25 fact:3.6.1-F26"
+  text: { am: "አዲስ ተሽከርካሪ የተረከበ አሽከርካሪ የማርሽ አቀያየር ቅደም ተከተሉን እና የፍሪሲዮን አጠቃቀሙን ማወቅ ፈለገ። የትኛውን ማንዋል ማንበብ አለበት?" }
+  options:
+    - { text: { am: "የተሽከርካሪ አጠቃቀም ማንዋል" }, correct: true }
+    - { text: { am: "የመለዋወጫ ዕቃ ማንዋል" } }
+    - { text: { am: "የአምራች ድርጅት ልኬት ማንዋል" } }
+    - { text: { am: "የጥገና ማንዋል" } }
+  explanation: { am: "የማርሽ አቀያየር ቅደም ተከተል፣ የፍሪሲዮን እና የፍሬን አጠቃቀም በተሽከርካሪ አጠቃቀም ማንዋል ውስጥ ይገለጻሉ። (📖 3.6.1)" }
+
+- code: q-3.6.1-019
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F27 fact:3.6.1-F28"
+  text: { am: "የበር አዘጋግ እና አከፋፈት፣ የወንበር አስተካከል እና የደህንነት ቀበቶ አጠቃቀም የሚገለጹበት ማንዋል የትኛው ነው?" }
+  options:
+    - { text: { am: "የተሽከርካሪ አጠቃቀም ማንዋል" }, correct: true }
+    - { text: { am: "የጥገና ማንዋል" } }
+    - { text: { am: "የመለዋወጫ ዕቃ ማንዋል" } }
+    - { text: { am: "የአምራች ድርጅት ልኬት ማንዋል" } }
+  explanation: { am: "እነዚህ አሽከርካሪው ክፍሎቹን እንዴት እንደሚጠቀም የሚያሳዩ ስለሆኑ በተሽከርካሪ አጠቃቀም ማንዋል ውስጥ ይገኛሉ። (📖 3.6.1)" }
+
+- code: q-3.6.1-020
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.6.1-F28"
+  text: { am: "የወንበር አስተካከል በተሽከርካሪ አጠቃቀም ማንዋል ውስጥ ከሚገለጹት አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የአጠቃቀም ማንዋሉ የወንበር አስተካከልን እና የደህንነት ቀበቶ አጠቃቀምን ይገልጻል። (📖 3.6.1)" }
+
+- code: q-3.6.1-021
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F29"
+  text: { am: "አሽከርካሪዎች በማንዋል ውስጥ የሚገኙ ምልክቶችን በተመለከተ ምን ይጠበቅባቸዋል?" }
+  options:
+    - { text: { am: "የምልክቶቹን ምንነትና የሚያስተላልፉትን መረጃ ጠንቅቆ ማወቅ" }, correct: true }
+    - { text: { am: "ምልክቶቹን ችላ ብሎ በማንዋሉ ውስጥ ያለውን ጽሑፍ ብቻ ማንበብ" } }
+    - { text: { am: "ምልክቶቹን መረዳት ለጥገና ባለሙያ ብቻ መተው" } }
+    - { text: { am: "ምልክቶቹን ማንዋሉን ሳያነቡ በራሳቸው ግምት መተርጎም" } }
+  explanation: { am: "ምልክቶቹ መረጃ ለማስተላለፍ የተዘጋጁ ስለሆኑ አሽከርካሪዎች ምንነታቸውን እና የሚያስተላልፉትን መረጃ ጠንቅቀው ማወቅ አለባቸው። (📖 3.6.1)" }
+
+- code: q-3.6.1-022
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F30"
+  text: { am: "ከሚከተሉት ውስጥ በማንዋል ውስጥ የሚገኝ ምልክት ምሳሌ የሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "የእጅ ፍሬን መያዙን የሚያሳይ ምልክት" }, correct: true }
+    - { text: { am: "የተሽከርካሪው የሰሌዳ ቁጥርና የባለቤቱ ስም" } }
+    - { text: { am: "የአምራቹ የንግድ አድራሻና ስልክ ቁጥር" } }
+    - { text: { am: "የነዳጅ ዋጋ ዝርዝር በየከተማው" } }
+  explanation: { am: "የእጅ ፍሬን መያዙን የሚያሳይ ምልክት፣ የሙቀት ጌጅ ምልክት እና የሞተር ዘይት ግፊት ምልክት በማንዋል ውስጥ የሚገኙ ምልክቶች ምሳሌዎች ናቸው። (📖 3.6.1)" }
+
+- code: q-3.6.1-023
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.6.1-F30"
+  text: { am: "የተሽከርካሪውን የሙቀት መጠን ማሳያ ጌጅ የሚያመለክት ምልክት በማንዋል ውስጥ ከሚገኙ ምልክቶች ምሳሌዎች አንዱ ነው።" }
+  options:
+    - { text: { am: "እውነት" }, correct: true }
+    - { text: { am: "ሀሰት" } }
+  explanation: { am: "እውነት ነው። የሙቀት ጌጅ ምልክት፣ የእጅ ፍሬን ምልክት እና የሞተር ዘይት ግፊት ምልክት በማንዋል ውስጥ የሚገኙ ምልክቶች ምሳሌዎች ናቸው። (📖 3.6.1)" }
+
+- code: q-3.6.1-024
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F31"
+  text: { am: "የመለኪያ መስፈርቶችን በተመለከተ ትክክለኛው አባባል የቱ ነው?" }
+  options:
+    - { text: { am: "በዓለም አቀፍ ደረጃ ይወጣሉ፤ እንደ አምራቹ ቢለያዩም ተመሳሳይ መልዕክት ያስተላልፋሉ" }, correct: true }
+    - { text: { am: "እያንዳንዱ አምራች ለራሱ ያወጣቸዋል፤ እርስ በርስ ምንም ዓይነት ግንኙነትና ተዛማጅነት የላቸውም" } }
+    - { text: { am: "በሁሉም አምራቾችና አገሮች ዘንድ ፍጹም አንድ ናቸው፤ በምንም መልኩ ሊለያዩ አይችሉም" } }
+    - { text: { am: "በየአገሩ የትራፊክ ፖሊስ ያወጣቸዋል፤ ለጥገና አያገለግሉም" } }
+  explanation: { am: "የመለኪያ መስፈርቶች በዓለም አቀፍ ደረጃ ይወጣሉ፤ እንደ አምራቹ ሊለያዩ ቢችሉም ተመሳሳይ መልዕክት ያስተላልፋሉ። (📖 3.6.1)" }
+
+- code: q-3.6.1-025
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F32"
+  text: { am: "በማንዋል ውስጥ የሚገኙ መለኪያዎችን በተመለከተ አሽከርካሪዎችና የጥገና ባለሙያዎች ምን ማወቅ አለባቸው?" }
+  options:
+    - { text: { am: "እንደ ሚሊሜትር፣ ኢንች፣ ሲሲና ግራም ያሉ መለኪያዎችን ተዛማጅነት" }, correct: true }
+    - { text: { am: "የተሽከርካሪውን የገበያ ዋጋ በተለያዩ አገሮች ገንዘብና በዓለም አቀፍ ገበያ" } }
+    - { text: { am: "የነዳጅ ዋጋን በየከተማውና በየነዳጅ ማደያው" } }
+    - { text: { am: "የትራፊክ ቅጣት መጠንን በየጥፋቱ ዓይነትና በየአገሩ" } }
+  explanation: { am: "አሽከርካሪዎችና ባለሙያዎች በማንዋሉ ያሉት መለኪያዎች እርስ በርስ ያላቸውን ተዛማጅነት አውቀው በመስፈርቱ መሰረት እርምጃ መውሰድ አለባቸው። (📖 3.6.1)" }
+
+- code: q-3.6.1-026
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F32"
+  text: { am: "ከሚከተሉት ውስጥ በማንዋል ውስጥ ከሚጠቀሱ መለኪያዎች ምሳሌ ያልሆነው የትኛው ነው?" }
+  options:
+    - { text: { am: "ብር" }, correct: true }
+    - { text: { am: "ሚሊሜትር" } }
+    - { text: { am: "ኢንች" } }
+    - { text: { am: "ሲሲ" } }
+  explanation: { am: "ሚሊሜትር፣ ኢንች፣ ሲሲ እና ግራም በማንዋል ውስጥ የሚጠቀሱ መለኪያዎች ምሳሌዎች ናቸው፤ ብር ገንዘብ እንጂ መለኪያ አይደለም። (📖 3.6.1)" }
+
+- code: q-3.6.1-027
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F33"
+  text: { am: "በማንዋል ውስጥ የሚገኙ አጠቃላይ መረጃዎች ለተሽከርካሪው ምን ጥቅም ያስገኛሉ?" }
+  options:
+    - { text: { am: "ደህንነቱ ተጠብቆ ጥገና እንዲያገኝና ረዥም ጊዜ እንዲያገለግል" }, correct: true }
+    - { text: { am: "ከተፈቀደው የክብደት መጠን በላይ ጭነትና ተሳፋሪ መጫን እንዲችል" } }
+    - { text: { am: "ሰርቪስና የዘይት ቅያሪ ሳያስፈልገው ለዓመታት እንዲሰራ" } }
+    - { text: { am: "ከዓመታዊ የቴክኒክ ምርመራ ነጻ እንዲሆን" } }
+  explanation: { am: "የማንዋል መረጃዎች አሽከርካሪዎችና ባለሙያዎች በቂ ግንዛቤ እንዲኖራቸው ያደርጋሉ፤ ይህም ተሽከርካሪው ደህንነቱ ተጠብቆ ጥገና እንዲያገኝና ለረዥም ጊዜ እንዲያገለግል ያስችላል። (📖 3.6.1)" }
+
+- code: q-3.6.1-028
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F34"
+  text: { am: "አንድ አሽከርካሪ በማንዋሉ ውስጥ ያለ ልኬት ትርጉሙ ካልገባው ምን ማድረግ አለበት?" }
+  options:
+    - { text: { am: "በባለሙያ ማስተርጎም" }, correct: true }
+    - { text: { am: "ልኬቱን በግምት መጠቀም" } }
+    - { text: { am: "ልኬቱን ችላ ብሎ መጠገን" } }
+    - { text: { am: "ማንዋሉን ጥሎ ሌላ ተሽከርካሪ ማየት" } }
+  explanation: { am: "በማንዋሉ ያሉ መረጃዎችና ልኬቶች በትክክል መተርጎም አለባቸው፤ ካልገቡ በባለሙያ ማስተርጎም ያስፈልጋል። (📖 3.6.1)" }
+
+- code: q-3.6.1-029
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F35"
+  text: { am: "ማንዋልን በየጊዜው ማንበብ ለአሽከርካሪዎችና ለባለሙያዎች ምን ያስገኛል?" }
+  options:
+    - { text: { am: "ብልሽቶችን በቀላሉ ለመፍታት የሚያስችል እውቀት" }, correct: true }
+    - { text: { am: "ከዓመታዊ የቴክኒክ ምርመራ ነጻ የመሆን ህጋዊ መብት" } }
+    - { text: { am: "ተሽከርካሪውን ያለ ሰርቪስ ለረዥም ጊዜ የማሽከርከር ፈቃድ" } }
+    - { text: { am: "የመንጃ ፈቃድ ደረጃ እድገትና የደመወዝ ጭማሪ" } }
+  explanation: { am: "ማንዋልን በየጊዜው ማንበብ እውቀትን ያዳብራል፤ ይህም ለብልሽቶች በቀላሉ መፍትሄ ለመስጠት ያስችላል። (📖 3.6.1)" }
+
+- code: q-3.6.1-030
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F36"
+  text: { am: "ማንዋሎች እንዴት መቀመጥ አለባቸው?" }
+  options:
+    - { text: { am: "በንጹህና በሚታይ ቦታ፣ በዓይነታቸው ተለይተው" }, correct: true }
+    - { text: { am: "በማንኛውም ቦታ ከሌሎች ወረቀቶችና ደረሰኞች ጋር ተደባልቀው" } }
+    - { text: { am: "ማንም እንዳያገኛቸው በተቆለፈ ሳጥን ውስጥ ተደብቀውና ታሽገው" } }
+    - { text: { am: "በጋቢናው ወለል ላይ ከመሳሪያዎችና ከቅባት ዕቃዎች ጋር ተበታትነው" } }
+  explanation: { am: "ማንዋሎች በንጹህ ቦታ ብቻ ሳይሆን እንደ ዓይነታቸው ተለይተው በቀላሉ በሚገኙበትና በሚታይ ቦታ መቀመጥ አለባቸው። (📖 3.6.1)" }
+
+- code: q-3.6.1-031
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F37"
+  text: { am: "ማንዋሎችን በዓይነታቸው ለይቶ በሚታይ ቦታ ማስቀመጥ ዋና ጥቅሙ ምንድን ነው?" }
+  options:
+    - { text: { am: "ለስራ ሲፈለጉ በአጭር ጊዜ ውስጥ ለማግኘት ያስችላል" }, correct: true }
+    - { text: { am: "ማንዋሎቹ በሌሎች ሰዎች እንዳይነበቡና እንዳይወሰዱ ይከላከላል" } }
+    - { text: { am: "የማንዋሎቹን ቁጥርና የገጾቻቸውን ብዛት ይጨምራል" } }
+    - { text: { am: "ማንዋሎቹን ከአቧራ ነጻ ያደርጋል" } }
+  explanation: { am: "ማንዋሎች ተለይተው በሚታይ ቦታ ሲቀመጡ ለስራ በሚፈለጉበት ጊዜ በአጭር ጊዜ ውስጥ ይገኛሉ። (📖 3.6.1)" }
+
+- code: q-3.6.1-032
+  type: TRUE_FALSE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 1
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:3.6.1-F36"
+  text: { am: "ማንዋሎችን ንጹህ ቦታ ላይ ማስቀመጥ ብቻ በቂ ነው፤ በዓይነታቸው መለየት አያስፈልግም።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ማንዋሎች ንጹህ ቦታ ላይ ብቻ ሳይሆን እንደ ዓይነታቸው ተለይተው በቀላሉ በሚገኙበት ቦታ መቀመጥ አለባቸው። (📖 3.6.1)" }
+
+- code: q-3.6.1-033
+  type: SINGLE_CHOICE
+  topic: technology.maintenance
+  sections: ["3.6.1"]
+  difficulty: 3
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:3.6.1-F18 fact:3.6.1-F16"
+  text: { am: "አንድ ሜካኒክ በመጀመሪያ የተበላሸውን ክፍል የሚተካውን ትክክለኛ መለዋወጫ፣ ቀጥሎም ክፍሉን የመፍታትና የመግጠም ቅደም ተከተል ማወቅ ይፈልጋል። በቅደም ተከተል የትኞቹን ማንዋሎች ይጠቀማል?" }
+  options:
+    - { text: { am: "የመለዋወጫ ዕቃ ማንዋልን፣ ከዚያም የጥገና ማንዋልን" }, correct: true }
+    - { text: { am: "የጥገና ማንዋልን፣ ከዚያም የመለዋወጫ ዕቃ ማንዋልን" } }
+    - { text: { am: "የተሽከርካሪ አጠቃቀም ማንዋልን፣ ከዚያም የአምራች ድርጅት ልኬት ማንዋልን" } }
+    - { text: { am: "የአምራች ድርጅት ልኬት ማንዋልን፣ ከዚያም የተሽከርካሪ አጠቃቀም ማንዋልን" } }
+  explanation: { am: "ትክክለኛውን መለዋወጫ የሚያሳየው የመለዋወጫ ዕቃ ማንዋል ነው፤ የአፈታትና የአገጣጠም ቅደም ተከተል ደግሞ በጥገና ማንዋል ውስጥ ይገኛል። (📖 3.6.1)" }
