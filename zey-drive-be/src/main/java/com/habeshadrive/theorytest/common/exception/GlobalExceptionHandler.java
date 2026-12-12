@@ -75,6 +75,33 @@ public class GlobalExceptionHandler {
                 .body(ApiResponse.error(error));
     }
     
+    @ExceptionHandler(com.habeshadrive.theorytest.module.auth.sms.SmsDeliveryException.class)
+    public ResponseEntity<ApiResponse<Void>> handleSmsDelivery(com.habeshadrive.theorytest.module.auth.sms.SmsDeliveryException ex) {
+        log.error("SMS delivery failed (code {}): {}", ex.getCode(), ex.getMessage());
+        String message = "10007".equals(ex.getCode())
+                ? "This number cannot receive codes from our SMS test account yet. Please try another number."
+                : "We could not send the SMS code right now. Please try again in a moment.";
+        ErrorResponse error = ErrorResponse.builder()
+                .code("SMS_DELIVERY_FAILED")
+                .message(message)
+                .details(ex.getCode())
+                .build();
+        return ResponseEntity.status(HttpStatus.SERVICE_UNAVAILABLE)
+                .body(ApiResponse.error(error));
+    }
+
+    @ExceptionHandler(AuthMethodDisabledException.class)
+    public ResponseEntity<ApiResponse<Void>> handleAuthMethodDisabled(AuthMethodDisabledException ex) {
+        log.warn("Disabled auth method used: {}", ex.getMethod());
+        ErrorResponse error = ErrorResponse.builder()
+                .code("AUTH_METHOD_DISABLED")
+                .message(ex.getMessage())
+                .details(ex.getMethod())
+                .build();
+        return ResponseEntity.status(HttpStatus.FORBIDDEN)
+                .body(ApiResponse.error(error));
+    }
+
     @ExceptionHandler(ForbiddenException.class)
     public ResponseEntity<ApiResponse<Void>> handleForbidden(ForbiddenException ex) {
         log.error("Forbidden: {}", ex.getMessage());

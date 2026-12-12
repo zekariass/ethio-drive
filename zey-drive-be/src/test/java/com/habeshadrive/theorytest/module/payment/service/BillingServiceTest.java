@@ -189,11 +189,58 @@ class BillingServiceTest {
                     PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
 
             assertThat(fr.getOutcome()).isEqualTo(FinalizationResult.Outcome.FAILED);
-            assertThat(fr.getReason()).isEqualTo("wrong_amount");
+            assertThat(fr.getReason()).isEqualTo("wrong_receiver_account");
             ArgumentCaptor<Payment> cap = ArgumentCaptor.forClass(Payment.class);
             verify(paymentRepo, atLeastOnce()).save(cap.capture());
             assertThat(cap.getAllValues()).anyMatch(p -> "failed".equals(p.getStatus()));
             assertThat(cap.getAllValues()).noneMatch(p -> p.getProviderTransactionId() != null);
+        }
+
+        @Test
+        @DisplayName("receiver matched by name only → review_required, no entitlement")
+        void nameOnlySettlementGoesToReview() {
+            when(verificationRepo.lockById(10L)).thenReturn(Optional.of(baseVerification));
+            when(paymentRepo.lockById(100L)).thenReturn(Optional.of(basePayment));
+            lenient().when(paymentRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            lenient().when(verificationRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+
+            NormalizedVerifyEtResult r = successResult(true, new BigDecimal("100.00"), true);
+            r.setSettlementAccountMatch(SettlementAccountMatch.builder().matched(true).ambiguous(false)
+                    .matchConfidence("medium").matchType("name").candidateCount(1)
+                    .reason("receiver_name_only").requiresReview(true).build());
+
+            FinalizationResult fr = svc.applyTerminalVerification(10L, r,
+                    PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
+
+            assertThat(fr.getOutcome()).isEqualTo(FinalizationResult.Outcome.REVIEW_REQUIRED);
+            assertThat(fr.getReason()).isEqualTo("receiver_name_only");
+            verify(entitlementRepo, never()).save(any());
+        }
+
+        @Test
+        @DisplayName("Veritas payment success → entitlement provider VERITAS")
+        void veritasSuccessRecordsVeritasProvider() {
+            basePayment.setVerificationMode("veritas");
+            when(verificationRepo.lockById(10L)).thenReturn(Optional.of(baseVerification));
+            when(paymentRepo.lockById(100L)).thenReturn(Optional.of(basePayment));
+            lenient().when(entitlementRepo.findActiveEntitlementIgnoringExpiration(any(), any())).thenReturn(Optional.empty());
+            when(entitlementRepo.save(any())).thenAnswer(inv -> {
+                var e = inv.getArgument(0, com.habeshadrive.theorytest.module.payment.domain.Entitlement.class);
+                e.setId(1L);
+                return e;
+            });
+            lenient().when(paymentRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            lenient().when(verificationRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+
+            FinalizationResult fr = svc.applyTerminalVerification(10L, successResult(true, new BigDecimal("100.00"), true),
+                    PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
+
+            assertThat(fr.getOutcome()).isEqualTo(FinalizationResult.Outcome.SUCCEEDED);
+            ArgumentCaptor<com.habeshadrive.theorytest.module.payment.domain.Entitlement> cap =
+                    ArgumentCaptor.forClass(com.habeshadrive.theorytest.module.payment.domain.Entitlement.class);
+            verify(entitlementRepo).save(cap.capture());
+            assertThat(cap.getValue().getProvider())
+                    .isEqualTo(com.habeshadrive.theorytest.module.payment.domain.PaymentProvider.VERITAS);
         }
 
         @Test

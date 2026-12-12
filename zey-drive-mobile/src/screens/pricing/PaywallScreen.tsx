@@ -3,7 +3,7 @@ import { ScrollView, View } from "react-native";
 import { KeyboardAwareScrollView } from "react-native-keyboard-aware-scroll-view";
 import { useTranslation } from "react-i18next";
 import { useRoute, type RouteProp } from "@react-navigation/native";
-import { ArrowRight, Send } from "lucide-react-native";
+import { ArrowRight, CheckCircle2 } from "lucide-react-native";
 import {
   Button,
   Header,
@@ -33,7 +33,6 @@ type PaywallRoute = RouteProp<RootStackParamList, "PaywallScreen">;
 
 const STATUS_BY_FLOW: Partial<Record<FlowState, PaymentStatusKind>> = {
   processing: "processing",
-  approve: "approve",
   polling: "polling",
   delayed: "delayed",
   success: "success",
@@ -60,8 +59,8 @@ function PaywallSkeleton() {
 }
 
 /**
- * Full-screen modal paywall: plans from `GET /v1/subscription-packages`, Telebirr push,
- * ArifPay checkout or bank transfer + verification, and every payment state
+ * Full-screen modal paywall: plans from `GET /v1/subscription-packages`, then
+ * "Pay online" (ArifPay checkout) or "Pay and verify" (direct transfer + receipt check), and every payment state
  * (CONTRACT §8). Logic lives in `usePaywallFlow`.
  */
 export function PaywallScreen() {
@@ -84,7 +83,7 @@ export function PaywallScreen() {
     flowState === "manualVerification" && selectedMethod
       ? selectedMethod.displayName
       : flowState === "manualMethods"
-        ? t("paywall.manual.headerTitle")
+        ? t("paywall.option.verify.title")
         : flowState === "packages" && verifyOnly
           ? t("subscriptions.verifyPaymentTitle")
           : undefined;
@@ -107,12 +106,11 @@ export function PaywallScreen() {
           t,
         )
       : "";
-    const ctaTitle = verifyOnly
-      ? t("common.continue")
-      : (selectedChannel === "telebirr" || selectedChannel === "checkout") &&
-          selectedPackage
+    // Online: "Pay N ETB" opens the ArifPay checkout. Pay and verify: "Continue" shows where to pay.
+    const ctaTitle =
+      !verifyOnly && selectedChannel === "online" && selectedPackage
         ? t("paywall.cta.pay", { amount: price })
-        : t("paywall.cta.continueToPayment");
+        : t("common.continue");
     footer = (
       <ScreenFooter>
         <Button
@@ -128,9 +126,9 @@ export function PaywallScreen() {
     footer = (
       <ScreenFooter>
         <Button
-          title={t("subscriptions.submitVerification")}
+          title={t("paywall.verify.submit")}
           size="lg"
-          icon={Send}
+          icon={CheckCircle2}
           onPress={flow.submitManual}
         />
       </ScreenFooter>
@@ -161,12 +159,10 @@ export function PaywallScreen() {
             : flow.backToPlans
         }
         onCheckAgain={flow.canCheckAgain ? flow.checkAgain : undefined}
-        onCancel={flowState === "approve" ? flow.cancelApproval : undefined}
       />
     );
   } else if (flowState === "packages") {
     body = (
-      // Keyboard-aware: the Telebirr phone field sits near the bottom of the list.
       <KeyboardAwareScrollView
         style={{ flex: 1 }}
         showsVerticalScrollIndicator={false}
@@ -187,9 +183,6 @@ export function PaywallScreen() {
               options={flow.payOptions}
               selected={selectedChannel}
               onSelect={flow.selectChannel}
-              phone={flow.phone}
-              onPhoneChange={flow.changePhone}
-              phoneError={flow.phoneError}
             />
           ) : null}
           <PaywallLegalLinks

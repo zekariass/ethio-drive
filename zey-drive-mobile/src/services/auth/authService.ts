@@ -262,6 +262,20 @@ export async function requestPhoneOtp(
   return unwrap(response.data.data, "Request OTP");
 }
 
+/** Which sign-in methods the server allows: GET /v1/auth/methods (public). */
+export async function fetchAuthMethods(): Promise<{
+  phone?: boolean;
+  google?: boolean;
+  apple?: boolean;
+  email?: boolean;
+  guest?: boolean;
+}> {
+  const response = await apiClient.get<ApiResponse<Record<string, boolean>>>(`${AUTH_BASE}/methods`, {
+    timeout: 8000,
+  });
+  return unwrap(response.data.data, "Auth methods");
+}
+
 /**
  * Verify a 6-digit OTP and authenticate the user.
  * Creates a new account automatically if none exists for this phone number.

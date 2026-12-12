@@ -1,5 +1,5 @@
 import type { TFunction } from "i18next";
-import { CreditCard, Landmark, Smartphone, type LucideIcon } from "lucide-react-native";
+import { CreditCard, ReceiptText, type LucideIcon } from "lucide-react-native";
 import type {
   OnlinePaymentMethod,
   PaymentChannel,
@@ -125,41 +125,32 @@ export function formatShortDate(iso: string, language: string): string {
 // ── Payment options ───────────────────────────────────────────────────
 
 /**
- * What the user picks under "Pay with". The API's ONLINE_PAYMENT channel is split
- * into the two CONTRACT §8 methods: Telebirr (USSD push, first) and the ArifPay
- * hosted checkout; bank transfer + verification stays as the fallback.
+ * What the user picks under "Pay with" (each shown only when the server offers that mode):
+ * - online: ArifPay hosted checkout (Telebirr, CBE Birr, cards… are chosen on the ArifPay page)
+ * - verify: pay our account directly, then verify the receipt in the app (Veritas)
  */
-export type PayOption = "telebirr" | "checkout" | "manual";
+export type PayOption = "online" | "verify";
 
-export const ONLINE_METHOD: Record<Exclude<PayOption, "manual">, OnlinePaymentMethod> = {
-  telebirr: "ARIFPAY_TELEBIRR",
-  checkout: "ARIFPAY_CHECKOUT",
-};
+/** Online payments always go through the ArifPay hosted checkout. */
+export const ONLINE_CHECKOUT_METHOD: OnlinePaymentMethod = "ARIFPAY_CHECKOUT";
 
 export function buildPayOptions(channels: PaymentChannel[]): PayOption[] {
   const options: PayOption[] = [];
-  if (channels.some((c) => c.channel === "ONLINE_PAYMENT" && c.available !== false)) {
-    options.push("telebirr", "checkout");
-  }
-  if (channels.some((c) => c.channel === "MANUAL_TRANSFER" && c.available !== false)) options.push("manual");
+  if (channels.some((c) => c.channel === "ONLINE_PAYMENT" && c.available !== false)) options.push("online");
+  if (channels.some((c) => c.channel === "MANUAL_TRANSFER" && c.available !== false)) options.push("verify");
   return options;
 }
 
 export function payOptionIcon(option: PayOption): LucideIcon {
-  if (option === "manual") return Landmark;
-  return option === "telebirr" ? Smartphone : CreditCard;
+  return option === "online" ? CreditCard : ReceiptText;
 }
 
 export function payOptionTitle(option: PayOption, t: TFunction): string {
-  if (option === "telebirr") return t("paywallOffline.method.telebirrTitle");
-  if (option === "checkout") return t("paywallOffline.method.checkoutTitle");
-  return t("paywall.manual.headerTitle");
+  return t(`paywall.option.${option}.title`);
 }
 
 export function payOptionDescription(option: PayOption, t: TFunction): string {
-  if (option === "telebirr") return t("paywallOffline.method.telebirrDesc");
-  if (option === "checkout") return t("paywallOffline.method.checkoutDesc");
-  return t("paywall.method.bankDesc");
+  return t(`paywall.option.${option}.desc`);
 }
 
 /**

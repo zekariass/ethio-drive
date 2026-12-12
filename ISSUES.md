@@ -53,13 +53,27 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [ ] **Roles.** The role PATCH can't set `data_entry` (W-2).
 - [ ] **Admin lists.** Add filters to the payments and users lists (W-2).
 - [ ] **Seeded admin account.** `admin@zeydrive.com` / `Admin@123` must be changed before any shared deployment.
-- [ ] **Leaked secrets.** Rotate the secrets that were in the old yml defaults. The user's `.env` 5432 credentials were rejected, and the `.env` needs `CHAPA_SECRET_KEY=`, `CHAPA_WEBHOOK_SECRET=` and `VERIFY_LEUL_ET_API_KEY=` lines.
+- [ ] **Leaked secrets.** Rotate the secrets that were in the old yml defaults. The user's `.env` 5432 credentials were rejected, and the `.env` needs `CHAPA_SECRET_KEY=`, `CHAPA_WEBHOOK_SECRET=` and `VERIFY_LEUL_ET_API_KEY=` lines (the last one is no longer needed since 2026-12-12).
+- [ ] **Sign-in (2026-12-12).** Set `SMS_ETHIOPIA_API_KEY` (and `SMS_PROVIDER=SMS_ETHIOPIA`) for real SMS codes; the local backend uses the dev sender that only logs the code. On a free SMS Ethiopia test campaign only whitelisted numbers receive SMS (error 10007); production needs an approved sender ID. SMS Ethiopia requires numbers starting 2519, so Safaricom (07…) numbers may be refused. For live set `AUTH_GUEST_ENABLED=false`. Apple sign-in exists only in the iOS app (not on the website). Apple/Google client IDs (`GOOGLE_CLIENT_ID`, `APPLE_CLIENT_ID`) must be set for those buttons to work. The "guest off" app flow was type-checked but not tried on the phone (it needs a fresh install or cleared app data).
 - [ ] **Flaky build.** `./mvnw -o -q package` once failed at test-compile ("cannot find symbol"); a rerun without `-q` passed. Watch for this in CI.
+- [ ] **Payments: direct transfer + Veritas (built 2026-12-12).** Before switching it on for learners:
+  - Get a Veritas API key (veritas.et) and set `VERITAS_API_KEY` in the backend environment. Without it, every submitted receipt waits in Backoffice → Payments → Needs review.
+  - In Backoffice → Billing → Payment methods, replace the placeholder receiving accounts ("RECEIVER NAME PLACEHOLDER", 1000000000000, 0900000000) with the real CBE account and Telebirr / CBE Birr / M-Pesa numbers, choose which fields learners see, then activate each method. Activation is refused while only placeholders exist.
+  - Test one real small payment per method with the live key. The Veritas response fields were taken from its open-source code (github.com/Vixen878/verifier-api) and tested against a local mock, not the live service.
+  - CBE: Veritas asks for an 8-digit account suffix for older "FT…" references. The form asks for "the last 8 digits of the account you paid from" (optional). Confirm with Veritas whether this is the payer's or our account; if it is ours, fill it in automatically.
+  - Receipt dates without a time zone are read as Addis Ababa time. An unreadable date sends the payment to admin review (`missing_provider_transaction_timestamp`).
+  - `BILLING_MAX_TRANSFER_AGE_HOURS` is 24000 in `application.yml` (dev). Set a real limit (e.g. 48–72) in production.
+  - The website still offers only ArifPay; only the mobile app has the direct-transfer flow.
+  - Oromo and Tigrinya use English text for the new payment-reason messages (`subscriptions.verifyReasons`).
+  - Dev database: TEST receiving accounts ("TEST - do not pay", TEST ACCOUNT, 0911000001 / 1000123456789) are active on Telebirr and CBE so the app shows "Pay and verify". Deactivate or replace them before any real use.
+  - The backend still accepts `ARIFPAY_TELEBIRR` (direct Telebirr push) on `POST /billing/payments`; no client uses it any more. Remove it from the backend if it should never be possible.
+  - Dev database: test payments 1, 5 and 10 were rejected; payment 3 is a deliberate duplicate in `review_required`; the admin account got entitlements from test payments 2 and 9.
 
 ## Mobile
 
 - [ ] **Metro misses newly added asset folders.** When `scripts/sync-content-pack.js` adds new media folders, a running Metro fails with `UnableToResolveError`. The dev client then quietly keeps the last good bundle, so the app looks unchanged. After syncing a pack, restart Metro with `--clear`. Fix: have the script print that reminder, or make the bundled media index not depend on new folders.
 - [ ] **Metro serves a stale bundle after edits.** On this Windows machine Metro's file watcher stopped noticing changes (a bundle built after an edit had the same byte size as before). Symptom: the phone keeps showing the old UI. Check by fetching `/index.ts.bundle?platform=android&dev=true` and grepping for the new code; fix by restarting Metro with `--clear`.
+- [ ] **Metro with `CI=1` does not watch files.** Start the dev server without `CI=1` (use `< /dev/null` for a non-interactive shell); otherwise code edits never reach the phone until Metro is restarted.
 - [ ] **Stopping Metro.** Stopping the `npx expo start` shell leaves the `node … expo start` child listening on the port. Kill it by PID.
 - [ ] **Old app identity left over:**
   - `app.json` has slug `ethio-drive`, package `com.ethiodrive.app` and scheme `ethio-drive`

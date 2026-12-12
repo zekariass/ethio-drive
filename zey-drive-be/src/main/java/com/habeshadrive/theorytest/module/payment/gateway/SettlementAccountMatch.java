@@ -17,6 +17,8 @@ public class SettlementAccountMatch {
     private String matchType;
     private Integer candidateCount;
     private String reason;
+    /** Matched only weakly (e.g. by receiver name, no account on the receipt): send to admin review. */
+    private Boolean requiresReview;
 
     public boolean isStrictlyMatched() {
         return Boolean.TRUE.equals(matched)

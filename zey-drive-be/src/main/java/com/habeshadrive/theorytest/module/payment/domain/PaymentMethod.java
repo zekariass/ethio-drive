@@ -58,9 +58,14 @@ public class PaymentMethod {
     @Column(name = "payment_instructions", columnDefinition = "TEXT")
     private String paymentInstructions;
 
+    /** Fields the learner fills in to verify a transfer: [{name, label, type, required, example, min_length, max_length}]. */
     @Type(JsonBinaryType.class)
     @Column(name = "verification_params", columnDefinition = "jsonb")
-    private java.util.Map<String, Object> verificationParams;
+    private java.util.List<java.util.Map<String, Object>> verificationParams;
+
+    /** Veritas check for a manual method: TELEBIRR | CBE | CBE_BIRR | MPESA | DASHEN | ABYSSINIA. */
+    @Column(name = "verification_rail", length = 30)
+    private String verificationRail;
 
     @Type(JsonBinaryType.class)
     @Column(name = "expected_settlement_context", columnDefinition = "jsonb")

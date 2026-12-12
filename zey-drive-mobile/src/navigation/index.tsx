@@ -40,6 +40,10 @@ export function RootNavigator() {
   if (flowState === "ready" || flowState === "signedOut") {
     enteredMainAppRef.current = true;
   }
+  if (flowState === "signInRequired") {
+    // After signing in, the main app mounts fresh (no stale sign-in stack underneath).
+    enteredMainAppRef.current = false;
+  }
 
   const handleSplashReady = useCallback(() => setSplashDone(true), []);
 
@@ -108,7 +112,11 @@ export function RootNavigator() {
       );
     }
 
-    return <RootStack />;
+    if (flowState === "signInRequired") {
+      return <RootStack key="sign-in" signInRequired />;
+    }
+
+    return <RootStack key="app" />;
   };
 
   return (

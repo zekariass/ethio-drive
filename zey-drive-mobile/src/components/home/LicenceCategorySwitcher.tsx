@@ -1,16 +1,43 @@
 import { useState } from "react";
 import { Pressable, View } from "react-native";
 import { useTranslation } from "react-i18next";
-import { Car, Check, ChevronDown } from "lucide-react-native";
+import {
+  Bike,
+  Bus,
+  BusFront,
+  Car,
+  CarTaxiFront,
+  Check,
+  ChevronDown,
+  Droplet,
+  Droplets,
+  Layers,
+  Truck,
+  type LucideIcon,
+} from "lucide-react-native";
 import { Sheet, Skeleton, Text, cn } from "@/components/ui";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { useActiveLicenceCategory, type LicenceCategoryRow } from "@/offline";
 import { haptics } from "@/utils/haptics";
 
-/** The Amharic category letter, e.g. "አውቶሞቢል (አ)" → "አ"; falls back to the code. */
-function letterOf(cat: LicenceCategoryRow): string {
-  const m = /\(([^)]+)\)\s*$/.exec(cat.name);
-  return m ? m[1] : cat.code;
+/** Icon per licence category code (see zey-drive-content/licence-categories.yaml). */
+const CATEGORY_ICONS: Record<string, LucideIcon> = {
+  ALL: Layers,
+  MOTO: Bike,
+  AUTO: Car,
+  TAXI1: CarTaxiFront,
+  TAXI2: CarTaxiFront,
+  PUBLIC1: Bus,
+  PUBLIC2: BusFront,
+  DRY1: Truck,
+  DRY2: Truck,
+  LIQUID1: Droplet,
+  LIQUID2: Droplets,
+};
+
+/** Icon for a category; unknown codes fall back to the car icon. */
+function iconOf(cat: LicenceCategoryRow): LucideIcon {
+  return CATEGORY_ICONS[cat.code] ?? Car;
 }
 
 /**
@@ -52,6 +79,7 @@ export function LicenceCategorySwitcher() {
         <View className="gap-2">
           {categories.map((cat) => {
             const selected = cat.id === current?.id;
+            const Icon = iconOf(cat);
             return (
               <Pressable
                 key={cat.id}
@@ -70,7 +98,7 @@ export function LicenceCategorySwitcher() {
                 )}
               >
                 <View className="h-10 w-10 items-center justify-center rounded-control bg-surface-muted dark:bg-surface-muted-dark">
-                  <Text variant="label">{letterOf(cat)}</Text>
+                  <Icon size={22} color={colors.primary} strokeWidth={2.2} />
                 </View>
                 <View className="flex-1">
                   <Text variant="bodyStrong">{cat.name}</Text>

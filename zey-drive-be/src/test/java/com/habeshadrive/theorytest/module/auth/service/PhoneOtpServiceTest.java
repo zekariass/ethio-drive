@@ -41,9 +41,9 @@ import static org.mockito.Mockito.*;
 class PhoneOtpServiceTest {
 
     @Mock private PhoneOtpRepository phoneOtpRepository;
-    @Mock private UserRepository userRepository;
-    @Mock private JwtTokenProvider jwtTokenProvider;
     @Mock private SmsOtpProvider smsOtpProvider;
+    @Mock private AuthMethodsService authMethodsService;
+    @Mock private AuthService authService;
 
     @InjectMocks
     private PhoneOtpService phoneOtpService;
@@ -58,6 +58,12 @@ class PhoneOtpServiceTest {
         ReflectionTestUtils.setField(phoneOtpService, "maxAttempts", 5);
         ReflectionTestUtils.setField(phoneOtpService, "rateLimitPerPhonePerHour", 5);
         ReflectionTestUtils.setField(phoneOtpService, "rateLimitPerIpPerHour", 20);
+        lenient().when(authService.completePhoneSignIn(any(), any(), any(), any()))
+                .thenAnswer(inv -> AuthResponse.builder()
+                        .userId(UUID.nameUUIDFromBytes(((String) inv.getArgument(0)).getBytes()))
+                        .authProvider(AuthProvider.PHONE.getValue())
+                        .accessToken("access-token").refreshToken("refresh-token")
+                        .guest(false).build());
     }
 
     // ========== Request OTP ==========
@@ -198,37 +204,20 @@ class PhoneOtpServiceTest {
             when(phoneOtpRepository.findActiveByPhoneNumberForUpdate(eq(CANONICAL_PHONE), any()))
                     .thenReturn(List.of(phoneOtp));
 
-            User existingUser = User.builder()
-                    .id(UUID.randomUUID())
-                    .phoneNumber(CANONICAL_PHONE)
-                    .authProvider(AuthProvider.PHONE.getValue())
-                    .role("student")
-                    .isGuest(false)
-                    .emailVerified(false)
-                    .build();
-
-            when(userRepository.findActiveByPhoneNumberForUpdate(CANONICAL_PHONE))
-                    .thenReturn(Optional.of(existingUser));
-            when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean()))
-                    .thenReturn("access-token");
-            when(jwtTokenProvider.generateRefreshToken(any()))
-                    .thenReturn("refresh-token");
-
             VerifyOtpRequest request = VerifyOtpRequest.builder()
                     .phoneNumber("0912345678")
                     .otp(otp)
                     .build();
 
-            AuthResponse response = phoneOtpService.verifyOtp(request);
+            AuthResponse response = phoneOtpService.verifyOtp(request, null);
 
-            assertThat(response.getUserId()).isEqualTo(existingUser.getId());
             assertThat(response.getAuthProvider()).isEqualTo(AuthProvider.PHONE.getValue());
             assertThat(response.getAccessToken()).isEqualTo("access-token");
-            assertThat(response.getRefreshToken()).isEqualTo("refresh-token");
             assertThat(response.isGuest()).isFalse();
 
             verify(phoneOtpRepository).save(argThat(o -> o.getConsumedAt() != null));
-            verify(userRepository, never()).save(any());
+            // Sign-in (find, upgrade guest or create) is delegated with the canonical number
+            verify(authService).completePhoneSignIn(eq(CANONICAL_PHONE), isNull(), isNull(), isNull());
         }
 
         @Test
@@ -249,42 +238,15 @@ class PhoneOtpServiceTest {
             when(phoneOtpRepository.findActiveByPhoneNumberForUpdate(eq(CANONICAL_PHONE), any()))
                     .thenReturn(List.of(phoneOtp));
 
-            when(userRepository.findActiveByPhoneNumberForUpdate(CANONICAL_PHONE))
-                    .thenReturn(Optional.empty());
-
-            User newUser = User.builder()
-                    .id(UUID.randomUUID())
-                    .phoneNumber(CANONICAL_PHONE)
-                    .authProvider(AuthProvider.PHONE.getValue())
-                    .role("student")
-                    .isGuest(false)
-                    .emailVerified(false)
-                    .build();
-
-            when(userRepository.save(any(User.class))).thenReturn(newUser);
-            when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean()))
-                    .thenReturn("access-token");
-            when(jwtTokenProvider.generateRefreshToken(any()))
-                    .thenReturn("refresh-token");
-
             VerifyOtpRequest request = VerifyOtpRequest.builder()
                     .phoneNumber("0912345678")
                     .otp(otp)
                     .build();
 
-            AuthResponse response = phoneOtpService.verifyOtp(request);
+            AuthResponse response = phoneOtpService.verifyOtp(request, null);
 
-            assertThat(response.getUserId()).isEqualTo(newUser.getId());
             assertThat(response.getAuthProvider()).isEqualTo(AuthProvider.PHONE.getValue());
-
-            ArgumentCaptor<User> userCaptor = ArgumentCaptor.forClass(User.class);
-            verify(userRepository).save(userCaptor.capture());
-            User savedUser = userCaptor.getValue();
-
-            assertThat(savedUser.getPhoneNumber()).isEqualTo(CANONICAL_PHONE);
-            assertThat(savedUser.getAuthProvider()).isEqualTo(AuthProvider.PHONE.getValue());
-            assertThat(savedUser.getRole()).isEqualTo("student");
-            assertThat(savedUser.getIsGuest()).isFalse();
+            verify(authService).completePhoneSignIn(eq(CANONICAL_PHONE), any(), any(), any());
         }
 
         @Test
@@ -310,11 +272,11 @@ class PhoneOtpServiceTest {
                     .otp("999999")
                     .build();
 
-            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request))
+            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request, null))
                     .isInstanceOf(UnauthorizedException.class);
 
             verify(phoneOtpRepository).save(argThat(o -> o.getAttemptCount() == 1 && o.getConsumedAt() == null));
-            verify(userRepository, never()).save(any());
+            verify(authService, never()).completePhoneSignIn(any(), any(), any(), any());
         }
 
         @Test
@@ -329,7 +291,7 @@ class PhoneOtpServiceTest {
                     .otp("123456")
                     .build();
 
-            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request))
+            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request, null))
                     .isInstanceOf(UnauthorizedException.class);
         }
 
@@ -345,7 +307,7 @@ class PhoneOtpServiceTest {
                     .otp("123456")
                     .build();
 
-            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request))
+            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request, null))
                     .isInstanceOf(UnauthorizedException.class);
         }
 
@@ -372,12 +334,12 @@ class PhoneOtpServiceTest {
                     .otp(otp)
                     .build();
 
-            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request))
+            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request, null))
                     .isInstanceOf(TooManyRequestsException.class);
 
             // OTP should be consumed to prevent further attempts
             verify(phoneOtpRepository).save(argThat(o -> o.getConsumedAt() != null));
-            verify(userRepository, never()).save(any());
+            verify(authService, never()).completePhoneSignIn(any(), any(), any(), any());
         }
 
         @Test
@@ -398,26 +360,12 @@ class PhoneOtpServiceTest {
             when(phoneOtpRepository.findActiveByPhoneNumberForUpdate(eq(CANONICAL_PHONE), any()))
                     .thenReturn(List.of(phoneOtp));
 
-            User existingUser = User.builder()
-                    .id(UUID.randomUUID())
-                    .phoneNumber(CANONICAL_PHONE)
-                    .authProvider(AuthProvider.PHONE.getValue())
-                    .role("student")
-                    .build();
-
-            when(userRepository.findActiveByPhoneNumberForUpdate(CANONICAL_PHONE))
-                    .thenReturn(Optional.of(existingUser));
-            when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean()))
-                    .thenReturn("access-token");
-            when(jwtTokenProvider.generateRefreshToken(any()))
-                    .thenReturn("refresh-token");
-
             VerifyOtpRequest request = VerifyOtpRequest.builder()
                     .phoneNumber("0912345678")
                     .otp(otp)
                     .build();
 
-            phoneOtpService.verifyOtp(request);
+            phoneOtpService.verifyOtp(request, null);
 
             verify(phoneOtpRepository).save(argThat(o -> o.getConsumedAt() != null));
         }
@@ -445,7 +393,7 @@ class PhoneOtpServiceTest {
                     .otp("000000")
                     .build();
 
-            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request))
+            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request, null))
                     .isInstanceOf(UnauthorizedException.class);
 
             verify(phoneOtpRepository).save(argThat(o -> o.getAttemptCount() == 3));
@@ -459,7 +407,7 @@ class PhoneOtpServiceTest {
                     .otp("123456")
                     .build();
 
-            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request))
+            assertThatThrownBy(() -> phoneOtpService.verifyOtp(request, null))
                     .isInstanceOf(BadRequestException.class);
         }
     }
@@ -489,26 +437,12 @@ class PhoneOtpServiceTest {
             when(phoneOtpRepository.findActiveByPhoneNumberForUpdate(eq(CANONICAL_PHONE), any()))
                     .thenReturn(List.of(phoneOtp));
 
-            User existingUser = User.builder()
-                    .id(UUID.randomUUID())
-                    .phoneNumber(CANONICAL_PHONE)
-                    .authProvider(AuthProvider.PHONE.getValue())
-                    .role("student")
-                    .build();
-
-            when(userRepository.findActiveByPhoneNumberForUpdate(CANONICAL_PHONE))
-                    .thenReturn(Optional.of(existingUser));
-            when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean()))
-                    .thenReturn("access-token");
-            when(jwtTokenProvider.generateRefreshToken(any()))
-                    .thenReturn("refresh-token");
-
             VerifyOtpRequest request = VerifyOtpRequest.builder()
                     .phoneNumber("0912345678")
                     .otp(otp)
                     .build();
 
-            phoneOtpService.verifyOtp(request);
+            phoneOtpService.verifyOtp(request, null);
 
             // Verify the locked query was used
             verify(phoneOtpRepository).findActiveByPhoneNumberForUpdate(eq(CANONICAL_PHONE), any());
@@ -557,5 +491,14 @@ class PhoneOtpServiceTest {
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
+    }
+
+    @Test
+    @DisplayName("wrong-code errors do not roll back the attempt counter (brute-force guard)")
+    void wrongCodeDoesNotRollBackAttemptCount() throws Exception {
+        var m = PhoneOtpService.class.getMethod("verifyOtp", VerifyOtpRequest.class, UUID.class);
+        var tx = m.getAnnotation(org.springframework.transaction.annotation.Transactional.class);
+        assertThat(tx).isNotNull();
+        assertThat(tx.noRollbackFor()).contains(UnauthorizedException.class, TooManyRequestsException.class);
     }
 }

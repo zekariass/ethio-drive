@@ -39,13 +39,19 @@ import { useReduceMotion } from "@/hooks/useReduceMotion";
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
 
+export interface RootStackProps {
+  /** Guest access is off and nobody is signed in: open on the sign-in screen. */
+  signInRequired?: boolean;
+}
+
 /** Root stack: the tab shell plus every pushed (full-screen) route. */
-export function RootStack() {
+export function RootStack({ signInRequired = false }: RootStackProps = {}) {
   const { colors } = useResolvedTheme();
   const reduceMotion = useReduceMotion();
 
   return (
     <Stack.Navigator
+      initialRouteName={signInRequired ? "SignInScreen" : "Tabs"}
       screenOptions={{
         headerShown: false,
         contentStyle: { backgroundColor: colors.background },
@@ -100,7 +106,12 @@ export function RootStack() {
 
       {/* Auth */}
       <Stack.Group screenOptions={{ animation: reduceMotion ? "none" : "slide_from_bottom" }}>
-        <Stack.Screen name="SignInScreen" component={SignInScreen} />
+        <Stack.Screen
+          name="SignInScreen"
+          component={SignInScreen}
+          initialParams={signInRequired ? { required: true } : undefined}
+          options={signInRequired ? { gestureEnabled: false } : undefined}
+        />
         <Stack.Screen name="SignUpScreen" component={SignUpScreen} />
         <Stack.Screen name="EmailSignUpScreen" component={EmailSignUpScreen} />
         <Stack.Screen name="AccountUpgradeScreen" component={AccountUpgradeScreen} />

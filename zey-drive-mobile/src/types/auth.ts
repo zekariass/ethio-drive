@@ -126,6 +126,9 @@ export interface PhoneOtpResponse {
 export interface VerifyOtpRequest {
   phoneNumber: string;
   otp: string;
+  /** For a new account (defaults to Ethiopia on the server). */
+  jurisdictionId?: number | null;
+  languageIds?: number[];
 }
 
 // ── Session metadata (persisted in AsyncStorage) ─────────────────────

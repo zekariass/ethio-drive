@@ -18,6 +18,7 @@ import { resetToHomeAction } from "@/navigation/helpers";
 import type { RootStackParamList } from "@/navigation/types";
 import { useSocialSignIn } from "@/hooks/useSocialSignIn";
 import { useAuthStore } from "@/store/auth";
+import { useAuthMethodsStore } from "@/store/authMethods";
 import { captureGuestForMigration } from "@/services/auth/guestMigrationService";
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
@@ -34,6 +35,9 @@ export function SignUpScreen() {
   } = useSocialSignIn();
 
   const displayError = authErrorText(t, socialError);
+  const methods = useAuthMethodsStore((s) => s.methods);
+  const showApple = methods.apple && Platform.OS === "ios";
+  const hasSocial = methods.google || showApple;
 
   const handleEmailSignUp = useCallback(() => {
     clearSocialError();
@@ -74,26 +78,31 @@ export function SignUpScreen() {
 
       {displayError ? <AuthNotice message={displayError} /> : null}
 
-      {/* Primary: phone OTP */}
-      <Button
-        title={t("auth.phoneOtp.continueWithPhone")}
-        icon={Smartphone}
-        size="lg"
-        onPress={handlePhoneSignUp}
-        disabled={socialLoading}
-      />
-
-      <AuthDivider label={t("auth.common.or")} />
+      {/* Primary: phone number + SMS code */}
+      {methods.phone ? (
+        <>
+          <Button
+            title={t("auth.phoneOtp.continueWithPhone")}
+            icon={Smartphone}
+            size="lg"
+            onPress={handlePhoneSignUp}
+            disabled={socialLoading}
+          />
+          {hasSocial ? <AuthDivider label={t("auth.common.or")} /> : null}
+        </>
+      ) : null}
 
       {/* Social */}
       <View className="gap-3">
-        <SocialAuthButton
-          provider="google"
-          label={t("auth.social.google")}
-          onPress={handleGoogleSignUp}
-          isLoading={socialLoading}
-        />
-        {Platform.OS === "ios" ? (
+        {methods.google ? (
+          <SocialAuthButton
+            provider="google"
+            label={t("auth.social.google")}
+            onPress={handleGoogleSignUp}
+            isLoading={socialLoading}
+          />
+        ) : null}
+        {showApple ? (
           <SocialAuthButton
             provider="apple"
             label={t("auth.social.apple")}
@@ -103,15 +112,17 @@ export function SignUpScreen() {
         ) : null}
       </View>
 
-      {/* Email */}
-      <Button
-        title={t("auth.phoneOtp.useEmailInstead")}
-        variant="ghost"
-        icon={Mail}
-        className="mt-3"
-        onPress={handleEmailSignUp}
-        disabled={socialLoading}
-      />
+      {/* Email (only when the server allows learner email sign-up) */}
+      {methods.email ? (
+        <Button
+          title={t("auth.phoneOtp.useEmailInstead")}
+          variant="ghost"
+          icon={Mail}
+          className="mt-3"
+          onPress={handleEmailSignUp}
+          disabled={socialLoading}
+        />
+      ) : null}
 
       {/* Sign-in link */}
       <View className="mt-8 flex-row flex-wrap items-center justify-center gap-x-1">
@@ -130,14 +141,16 @@ export function SignUpScreen() {
         </Pressable>
       </View>
 
-      {/* Continue as guest */}
-      <Button
-        title={t("auth.signIn.continueAsGuest")}
-        variant="secondary"
-        className="mt-2"
-        onPress={handleContinueAsGuest}
-        disabled={socialLoading}
-      />
+      {/* Continue as guest (only while guest access is on) */}
+      {methods.guest ? (
+        <Button
+          title={t("auth.signIn.continueAsGuest")}
+          variant="secondary"
+          className="mt-2"
+          onPress={handleContinueAsGuest}
+          disabled={socialLoading}
+        />
+      ) : null}
 
       <LegalAgreementText />
     </Screen>

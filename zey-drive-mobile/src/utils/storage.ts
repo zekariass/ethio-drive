@@ -5,6 +5,7 @@ const STORAGE_KEYS = {
   REFRESH_TOKEN: "refresh_token",
   LANGUAGE: "language",
   JURISDICTION: "jurisdiction",
+  AUTH_METHODS: "auth_methods",
 } as const;
 
 type StorageKey = (typeof STORAGE_KEYS)[keyof typeof STORAGE_KEYS];

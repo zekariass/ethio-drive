@@ -139,6 +139,14 @@ public class PaymentFinalizationService {
             return FinalizationResult.reviewRequired(permanentFailure);
         }
 
+        // Receiver matched only weakly (e.g. by name): money probably reached us, but an admin confirms
+        SettlementAccountMatch weak = result.getSettlementAccountMatch();
+        if (weak != null && Boolean.TRUE.equals(weak.getRequiresReview())) {
+            String reason = weak.getReason() != null ? weak.getReason() : "settlement_needs_review";
+            finalizeReview(payment, verification, reason, Map.of());
+            return FinalizationResult.reviewRequired(reason);
+        }
+
         // Step 6: Validate normalized receipt identifier
         String canonicalTxId = result.canonicalTransactionId();
         if (canonicalTxId == null || canonicalTxId.isBlank()) {
@@ -376,7 +384,10 @@ public class PaymentFinalizationService {
             return "missing_settlement_match";
         }
         if (!Boolean.TRUE.equals(sam.getMatched())) {
-            return "wrong_amount";
+            return "wrong_receiver_account";
+        }
+        if (Boolean.TRUE.equals(sam.getRequiresReview())) {
+            return null; // weak match (name only): handled as admin review after the other checks
         }
         if (Boolean.TRUE.equals(sam.getAmbiguous())) {
             return "settlement_ambiguous";
@@ -460,14 +471,19 @@ public class PaymentFinalizationService {
         return ExpiryDecision.valid();
     }
 
+    /** Which verifier a manual transfer went through (for the entitlement's provider column). */
+    private static PaymentProvider transferProvider(Payment payment) {
+        return "veritas".equalsIgnoreCase(payment.getVerificationMode()) ? PaymentProvider.VERITAS : PaymentProvider.VERIFY_ET;
+    }
+
     private Entitlement activateOrExtendEntitlement(Payment payment, Instant paidAt) {
         Long jurisdictionId = payment.getJurisdiction() != null ? payment.getJurisdiction().getId() : null;
-        return activateOrExtendEntitlementForJurisdiction(payment, jurisdictionId, paidAt, PaymentProvider.VERIFY_ET);
+        return activateOrExtendEntitlementForJurisdiction(payment, jurisdictionId, paidAt, transferProvider(payment));
     }
 
     private Entitlement activateOrExtendEntitlementForJurisdiction(
             Payment payment, Long jurisdictionId, Instant paidAt) {
-        return activateOrExtendEntitlementForJurisdiction(payment, jurisdictionId, paidAt, PaymentProvider.VERIFY_ET);
+        return activateOrExtendEntitlementForJurisdiction(payment, jurisdictionId, paidAt, transferProvider(payment));
     }
 
     private Entitlement activateOrExtendEntitlementForJurisdiction(

@@ -761,7 +761,25 @@
     "verificationFailedTitle": "Mirkaneessi Hin Milkoofne",
     "verificationFailed": "Mirkaneessi kaffaltii hin milkoofne. Maaloo odeeffannoo kee mirkaneessiitii irra deebi'ii yaali.",
     "backToHome": "Duubatti",
-    "noVerificationParams": "Odeeffannoon mirkaneessaa barbaachisu hin jiru"
+    "noVerificationParams": "Odeeffannoon mirkaneessaa barbaachisu hin jiru",
+    "receivingAccount": {
+      "bank": "Baankii",
+      "name": "Maqaa abbaa herregaa",
+      "account": "Lakkoofsa herregaa",
+      "phone": "Lakkoofsa bilbilaa",
+      "sendTo": "Maallaqa itti ergitu"
+    },
+    "verifyReasons": {
+      "amount_mismatch": "The amount on the receipt is not the package price. Send the exact amount.",
+      "wrong_receiver_account": "This receipt was not paid to our account. Check the account details above.",
+      "receipt_not_found": "We could not find this receipt. Check the number and try again.",
+      "invalid_reference": "The receipt number looks wrong. Check it and try again.",
+      "receipt_not_verified": "This receipt could not be verified. Check the details and try again.",
+      "transaction_not_completed": "This transaction is not completed yet.",
+      "transfer_too_old": "This receipt is too old to use.",
+      "duplicate_receipt_consumed": "This receipt was already used for another payment.",
+      "verifier_unavailable": "We could not check your receipt right now. Our team will review it."
+    }
   },
   "sync": {
     "online": "Toora irra",
@@ -1029,7 +1047,27 @@
       "range": "Qubee {{min}}–{{max}}",
       "min": "Yoo xiqqaate qubee {{min}}",
       "max": "Hanga qubee {{max}}"
-    }
+    },
+    "option": {
+      "online": {
+        "title": "Pay online",
+        "desc": "Telebirr, CBE Birr, bank cards and more on the secure ArifPay page"
+      },
+      "verify": {
+        "title": "Pay and verify",
+        "desc": "Pay our account directly, then verify with your receipt"
+      }
+    },
+    "verify": {
+      "intro": "Send exactly {{amount}} to one of these accounts. Then tap Verify and enter the details from your receipt.",
+      "introNoAmount": "Send the package price to one of these accounts. Then tap Verify and enter the details from your receipt.",
+      "button": "Verify",
+      "submit": "Verify payment",
+      "paidTo": "You paid to",
+      "formHint": "Enter the details exactly as they appear on your receipt or confirmation SMS.",
+      "none": "No account is available for direct payment right now. Please pay online."
+    },
+    "onlineSecureNote": "Online payments are processed securely by ArifPay."
   },
   "offline": {
     "gate": {

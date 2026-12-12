@@ -20,11 +20,10 @@ import type { RootStackParamList } from "@/navigation/types";
 import { haptics } from "@/utils/haptics";
 import type { ManualTransferOptions, PaymentMethod } from "@/types/billing";
 import {
-  ONLINE_METHOD,
+  ONLINE_CHECKOUT_METHOD,
   buildPayOptions,
   classifyPaymentStatus,
   defaultPackage,
-  normalizeEthiopianPhone,
   sortPackages,
   validateVerification,
   type PayOption,
@@ -39,8 +38,6 @@ export type FlowState =
   | "manualMethods"
   | "manualVerification"
   | "processing"
-  /** Telebirr USSD push sent; polling while the user approves on their phone. */
-  | "approve"
   | "polling"
   /** Polling hit the hook's 3-minute limit: "we'll confirm when the payment arrives". */
   | "delayed"
@@ -76,10 +73,10 @@ const errMessage = (err: unknown, fallback: string) => (err instanceof Error ? e
 
 /**
  * The paywall state machine:
- * loading → packages → (telebirr) processing → approve ⟲ poll → success | delayed | error
- *                    → (checkout) processing (ArifPay auth session) → polling → success | delayed | error
- *                    → (manual) manualMethods → manualVerification → processing → success | reviewRequired | polling | error
- * plus verifyOnly (straight to manual), the guest "save your subscription" prompt and ArifPay deep-link returns.
+ * loading → packages → (online) processing (ArifPay hosted checkout) → polling → success | delayed | error
+ *                    → (verify) manualMethods (where to pay, Verify per method) → manualVerification (receipt form)
+ *                               → processing → success | reviewRequired | error
+ * plus verifyOnly (straight to "pay and verify"), the guest "save your subscription" prompt and ArifPay deep-link returns.
  * Every poll goes to `GET /v1/billing/payments/{reference}`; success refreshes the offline lease (CONTRACT §8).
  */
 export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePaywallFlowOptions) {
@@ -102,8 +99,6 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
 
   const [payOptions, setPayOptions] = useState<PayOption[]>([]);
   const [selectedChannel, setSelectedChannel] = useState<PayOption | null>(null);
-  const [phone, setPhone] = useState("");
-  const [phoneError, setPhoneError] = useState<string | null>(null);
   const [packages, setPackages] = useState<PaywallPackage[]>([]);
   const [selectedPackage, setSelectedPackage] = useState<PaywallPackage | null>(null);
 
@@ -221,10 +216,10 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [jurisdictionId, isPremium, verifyOnly]);
 
-  // ── Online purchase (ArifPay Telebirr push / hosted checkout) ─────────
+  // ── Online purchase (ArifPay hosted checkout) ────────────────────────
   const executeOnlinePurchase = useCallback(
-    async (option: "telebirr" | "checkout", pkg: PaywallPackage, payerPhone: string | null) => {
-      setSelectedChannel(option);
+    async (pkg: PaywallPackage) => {
+      setSelectedChannel("online");
       setFlowState("processing");
       setErrorCode(null);
       const userId = getCurrentUserId();
@@ -235,8 +230,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
       try {
         const payment = await createOnlinePayment({
           subscriptionPackageId: pkg.id,
-          method: ONLINE_METHOD[option],
-          ...(option === "telebirr" && payerPhone ? { phone: payerPhone } : {}),
+          method: ONLINE_CHECKOUT_METHOD,
           idempotencyKey: `${userId}-${pkg.id}-${Date.now()}`,
         });
         const reference = payment.paymentReference || String(payment.paymentId);
@@ -247,10 +241,6 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
 
         if (classifyPaymentStatus(payment.status) === "failed") {
           fail(BILLING_ERROR.PAYMENT_FAILED, payment.message ?? null);
-          return;
-        }
-        if (option === "telebirr") {
-          setFlowState("approve");
           return;
         }
         if (!payment.checkoutUrl) {
@@ -274,10 +264,10 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
   );
 
   const proceedWithOption = useCallback(
-    async (option: PayOption, pkg: PaywallPackage, payerPhone: string | null) => {
+    async (option: PayOption, pkg: PaywallPackage) => {
       setSelectedChannel(option);
-      if (option !== "manual") {
-        await executeOnlinePurchase(option, pkg, payerPhone);
+      if (option === "online") {
+        await executeOnlinePurchase(pkg);
         return;
       }
       if (!jurisdictionId) return;
@@ -307,27 +297,12 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
     setSelectedChannel(option);
   }, []);
 
-  const changePhone = useCallback((value: string) => {
-    setPhone(value);
-    setPhoneError(null);
-  }, []);
-
-  /** "Pay N ETB" / "Continue to payment". verifyOnly always goes to the manual transfer flow. */
+  /** "Pay N ETB" (online) / "Continue" (pay and verify). verifyOnly always goes to "pay and verify". */
   const continueToPayment = useCallback(async () => {
     if (!selectedPackage) return;
-    const option: PayOption | null = verifyOnly ? "manual" : selectedChannel;
+    const option: PayOption | null = verifyOnly ? "verify" : selectedChannel;
     if (!option) return;
     setSelectedChannel(option);
-
-    let payerPhone: string | null = null;
-    if (option === "telebirr") {
-      payerPhone = normalizeEthiopianPhone(phone);
-      if (!payerPhone) {
-        setPhoneError(t("paywallOffline.phoneInvalid"));
-        haptics.error();
-        return;
-      }
-    }
 
     if (isGuest && !guestAcknowledgedRef.current) {
       pendingActionRef.current = option;
@@ -335,8 +310,8 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
       setShowGuestDialog(true);
       return;
     }
-    await proceedWithOption(option, selectedPackage, payerPhone);
-  }, [selectedPackage, selectedChannel, verifyOnly, phone, isGuest, t, proceedWithOption]);
+    await proceedWithOption(option, selectedPackage);
+  }, [selectedPackage, selectedChannel, verifyOnly, isGuest, proceedWithOption]);
 
   // ── Manual transfer ─────────────────────────────────────────────────
   const selectMethod = useCallback((method: PaymentMethod) => {
@@ -387,6 +362,10 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
         setFlowState("reviewRequired");
       } else if (result.status === "failed") {
         fail(BILLING_ERROR.VERIFICATION_FAILED, result.failureReason ?? result.message ?? null);
+      } else if (result.status === "verification_pending" && result.failureReason?.startsWith("verifier_")) {
+        // The verifier is down or out of credit: the payment waits for an admin, like review_required.
+        setReviewMessage(result.message);
+        setFlowState("reviewRequired");
       } else if (result.status === "expired") {
         fail(BILLING_ERROR.PAYMENT_EXPIRED, result.message ?? null);
       } else {
@@ -414,7 +393,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
       return;
     }
     if (isGuest && !guestAcknowledgedRef.current) {
-      pendingActionRef.current = "manual";
+      pendingActionRef.current = "verify";
       pendingPackageRef.current = selectedPackage;
       setShowGuestDialog(true);
       return;
@@ -423,7 +402,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
   }, [selectedMethod, selectedPackage, verificationData, isGuest, t, executeManualSubmit]);
 
   // ── Poll a payment (GET /v1/billing/payments/{reference}, every 3 s for up to 3 min) ──
-  const pollActive = flowState === "polling" || flowState === "approve";
+  const pollActive = flowState === "polling";
   useEffect(() => {
     if (!pollActive || !pollRef) return;
     let cancelled = false;
@@ -496,16 +475,16 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
     if (!pkg) return;
 
     setSelectedPackage(pkg);
-    if (action === "telebirr" || action === "checkout") {
-      await executeOnlinePurchase(action, pkg, action === "telebirr" ? normalizeEthiopianPhone(phone) : null);
-    } else if (action === "manual") {
+    if (action === "online") {
+      await executeOnlinePurchase(pkg);
+    } else if (action === "verify") {
       if (flowStateRef.current === "manualVerification" && selectedMethod) {
         await executeManualSubmit();
       } else {
-        await proceedWithOption("manual", pkg, null);
+        await proceedWithOption("verify", pkg);
       }
     }
-  }, [executeOnlinePurchase, executeManualSubmit, proceedWithOption, selectedMethod, phone]);
+  }, [executeOnlinePurchase, executeManualSubmit, proceedWithOption, selectedMethod]);
 
   const guestCreateAccount = useCallback(() => {
     setShowGuestDialog(false);
@@ -551,11 +530,6 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
     setFlowState("polling");
   }, [pollRef]);
 
-  /** Telebirr: stop waiting for the phone approval and go back to the plans. */
-  const cancelApproval = useCallback(() => {
-    setFlowState(packages.length > 0 ? "packages" : "loading");
-    if (packages.length === 0) loadInitialData();
-  }, [packages.length, loadInitialData]);
 
   const openTerms = useCallback(() => navigation.navigate("TermsAndConditions"), [navigation]);
   const openPrivacy = useCallback(() => navigation.navigate("PrivacyPolicy"), [navigation]);
@@ -584,7 +558,11 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
         return {
           title: t("subscriptions.verificationFailedTitle"),
           message: t("subscriptions.verificationFailed"),
-          detail: errorMessage,
+          // Server reason codes (amount_mismatch, receipt_not_found...) have friendly copy.
+          detail:
+            errorMessage && /^[a-z_]+$/.test(errorMessage)
+              ? t(`subscriptions.verifyReasons.${errorMessage}`, { defaultValue: errorMessage })
+              : errorMessage,
         };
       default:
         return { title: t("common.genericErrorTitle"), message: t("subscriptions.error"), detail: errorMessage };
@@ -598,8 +576,6 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
     // data
     payOptions,
     selectedChannel,
-    phone,
-    phoneError,
     packages,
     selectedPackage,
     manualOptions,
@@ -614,9 +590,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
     loadInitialData,
     selectPackage,
     selectChannel,
-    changePhone,
     continueToPayment,
-    cancelApproval,
     selectMethod,
     setVerificationValue,
     submitManual,

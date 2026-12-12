@@ -56,9 +56,11 @@ public class AuthService {
     private final FreeUsageService freeUsageService;
     private final SocialTokenVerifierService socialTokenVerifierService;
     private final GuestSessionService guestSessionService;
+    private final AuthMethodsService authMethodsService;
 
     @Transactional
     public AuthResponse register(RegisterRequest request) {
+        authMethodsService.requireEmail();
         try {
             log.info("Starting registration for email: {}", request.getEmail());
             String normalizedEmail = request.getEmail().trim();
@@ -268,6 +270,8 @@ public class AuthService {
         authenticationManager.authenticate(
                 new UsernamePasswordAuthenticationToken(normalizedEmail, request.getPassword())
         );
+        // Learner email sign-in can be switched off; staff keep email + password for the backoffice.
+        authMethodsService.requireEmailFor(user.getRole());
 
         // Get active jurisdiction
         UserJurisdiction activeJurisdiction = userJurisdictionRepository
@@ -495,6 +499,7 @@ public class AuthService {
         // Find user by email (case-insensitive) and validate existence
         User user = userRepository.findActiveByEmailIgnoreCase(email.trim())
                 .orElseThrow(() -> new ResourceNotFoundException("No account found with this email address"));
+        authMethodsService.requireEmailFor(user.getRole());
 
         // Create reset token and send email
         String resetToken = emailVerificationService.createPasswordResetToken(user.getId());
@@ -575,6 +580,7 @@ public class AuthService {
 
     @Transactional
     public AuthResponse guestLogin(GuestAuthRequest request) {
+        authMethodsService.requireGuest();
         log.info("Creating guest user with jurisdictionId: {}", request.getJurisdictionId());
 
         var jurisdiction = jurisdictionRepository.findByIdAndDeletedAtIsNull(request.getJurisdictionId())
@@ -626,6 +632,7 @@ public class AuthService {
 
     @Transactional
     public AuthResponse googleLogin(SocialAuthRequest request, UUID currentUserId) {
+        authMethodsService.requireGoogle();
         SocialTokenVerifierService.SocialUserInfo googleInfo = socialTokenVerifierService.verifyGoogleToken(request.getIdToken());
         return handleSocialLogin(AuthProvider.GOOGLE, googleInfo, request.getJurisdictionId(), request.getLanguageIds(), currentUserId);
     }
@@ -634,8 +641,87 @@ public class AuthService {
 
     @Transactional
     public AuthResponse appleLogin(SocialAuthRequest request, UUID currentUserId) {
+        authMethodsService.requireApple();
         SocialTokenVerifierService.SocialUserInfo appleInfo = socialTokenVerifierService.verifyAppleToken(request.getIdToken());
         return handleSocialLogin(AuthProvider.APPLE, appleInfo, request.getJurisdictionId(), request.getLanguageIds(), currentUserId);
+    }
+
+    // ========== Phone sign-in (after the SMS code was verified) ==========
+
+    /**
+     * Signs in with a verified phone number:
+     * <ul>
+     *   <li>an account with this number exists: sign in to it (a guest caller is retired, as for Google/Apple);</li>
+     *   <li>the caller is a guest: upgrade that guest, keeping its progress;</li>
+     *   <li>otherwise: create the account (jurisdiction, languages, settings, free usage).</li>
+     * </ul>
+     */
+    @Transactional
+    public AuthResponse completePhoneSignIn(String canonicalPhone, Long jurisdictionId, List<Long> languageIds,
+                                            UUID currentUserId) {
+        Optional<User> existing = userRepository.findActiveByPhoneNumberForUpdate(canonicalPhone);
+        User guest = null;
+        if (currentUserId != null) {
+            guest = userRepository.findByIdAndDeletedAtIsNull(currentUserId)
+                    .filter(u -> Boolean.TRUE.equals(u.getIsGuest()))
+                    .orElse(null);
+        }
+
+        User user;
+        String message;
+        if (existing.isPresent()) {
+            user = existing.get();
+            if (guest != null && !guest.getId().equals(user.getId())) {
+                guestSessionService.revokeAllSessions(guest.getId());
+                guest.setDeletedAt(Instant.now());
+                userRepository.save(guest);
+                log.info("Guest {} signed in with phone of existing user {}; guest retired", guest.getId(), user.getId());
+            }
+            message = "Phone authentication successful.";
+        } else if (guest != null) {
+            user = guest;
+            user.setPhoneNumber(canonicalPhone);
+            user.setAuthProvider(AuthProvider.PHONE.getValue());
+            user.setIsGuest(false);
+            userRepository.save(user);
+            guestSessionService.revokeAllSessions(user.getId());
+            log.info("Guest {} upgraded to a phone account", user.getId());
+            message = "Account upgraded successfully.";
+        } else {
+            user = userRepository.save(User.builder()
+                    .phoneNumber(canonicalPhone)
+                    .authProvider(AuthProvider.PHONE.getValue())
+                    .isGuest(false)
+                    .role("student")
+                    .emailVerified(false)
+                    .build());
+            log.info("New user {} created via phone sign-in", user.getId());
+            message = "Account created successfully via phone.";
+        }
+
+        // Accounts created by the old phone flow had no jurisdiction; give every phone account one.
+        if (userJurisdictionRepository.findByUserIdAndIsActiveTrue(user.getId()).isEmpty()) {
+            var jurisdiction = resolveJurisdiction(jurisdictionId);
+            setupUserJurisdictionAndSettings(user, jurisdiction, jurisdiction.getId(),
+                    languageIds != null ? languageIds : List.of());
+            freeUsageService.createUserFreeUsage(user.getId(), jurisdiction.getId());
+        }
+        userRepository.flush();
+
+        AuthResponse response = buildSocialLoginResponse(user);
+        response.setMessage(message);
+        return response;
+    }
+
+    /** The requested jurisdiction, else Ethiopia (the default), else the first active one. */
+    private com.habeshadrive.theorytest.module.compliance.domain.Jurisdiction resolveJurisdiction(Long jurisdictionId) {
+        if (jurisdictionId != null) {
+            return jurisdictionRepository.findByIdAndDeletedAtIsNull(jurisdictionId)
+                    .orElseThrow(() -> new BadRequestException("Invalid jurisdiction ID"));
+        }
+        return jurisdictionRepository.findByCodeAndDeletedAtIsNull("ET")
+                .or(() -> jurisdictionRepository.findByActiveTrueAndDeletedAtIsNull().stream().findFirst())
+                .orElseThrow(() -> new BadRequestException("No jurisdiction configured"));
     }
 
     // ========== Guest Upgrade ==========
@@ -650,6 +736,13 @@ public class AuthService {
         }
 
         AuthProvider targetProvider = AuthProvider.fromValue(request.getProvider());
+
+        switch (targetProvider) {
+            case EMAIL -> authMethodsService.requireEmail();
+            case GOOGLE -> authMethodsService.requireGoogle();
+            case APPLE -> authMethodsService.requireApple();
+            default -> { }
+        }
 
         switch (targetProvider) {
             case EMAIL -> {

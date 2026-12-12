@@ -6,6 +6,7 @@ import { sessionStorage } from "@/services/auth/sessionStorage";
 import { useAuthStore } from "@/store/auth";
 import { attemptPendingMigration } from "@/services/auth/guestMigrationService";
 import { isNetworkError, startLocalGuestSession } from "@/services/auth/localGuest";
+import { useAuthMethodsStore } from "@/store/authMethods";
 
 export type GuestAuthStatus = "idle" | "loading" | "success" | "error";
 
@@ -98,6 +99,13 @@ export function useGuestAuth(): UseGuestAuthReturn {
         setStatus("success");
         return true;
       } catch (err) {
+        // Guest access switched off on the server: no local guest either; sign-in is required.
+        const status = (err as { response?: { status?: number } } | null)?.response?.status;
+        if (status === 403) {
+          await useAuthMethodsStore.getState().markGuestDisabled();
+          setStatus("idle");
+          return false;
+        }
         // M-2 offline-first: never block the first launch on the network.
         // Run as a local guest; useJurisdictionFlow upgrades it when online.
         if (__DEV__)

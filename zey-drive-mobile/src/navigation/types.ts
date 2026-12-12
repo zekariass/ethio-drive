@@ -132,7 +132,8 @@ export type RootStackParamList = {
   ChangePassword: undefined;
 
   // Auth
-  SignInScreen: undefined;
+  /** required: guest access is off, so there is no close / guest option. */
+  SignInScreen: { required?: boolean } | undefined;
   SignUpScreen: undefined;
   EmailSignUpScreen: undefined;
   AccountUpgradeScreen: undefined;

@@ -19,4 +19,10 @@ public class VerifyOtpRequest {
     @NotBlank(message = "OTP is required")
     @Size(min = 6, max = 6, message = "OTP must be 6 digits")
     private String otp;
+
+    /** For a new account; defaults to Ethiopia. */
+    private Long jurisdictionId;
+
+    /** For a new account; empty = every public language of the jurisdiction. */
+    private java.util.List<Long> languageIds;
 }

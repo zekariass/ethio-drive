@@ -66,8 +66,10 @@ app:
     bcrypt-strength: 12
   
   rate-limit:
-    auth-requests-per-minute: 5
-    api-requests-per-minute: 100
+    # Per IP. Phone sign-in = 2-3 auth calls; many users can share a carrier IP. OTP endpoints also
+    # have their own per-phone / per-IP limits (app.sms.otp-rate-limit-*).
+    auth-requests-per-minute: ${APP_RATELIMIT_AUTHREQUESTSPERMINUTE:20}
+    api-requests-per-minute: ${APP_RATELIMIT_APIREQUESTSPERMINUTE:100}
   
   cloudflare:
     r2:
@@ -85,9 +87,13 @@ app:
       secret-key: ${CHAPA_SECRET_KEY}
       webhook-secret: ${CHAPA_WEBHOOK_SECRET}
       title: ${CHAPA_TITLE:Zey Drive}
-    verify-leul-et:
-      base-url: ${VERIFY_LEUL_ET_BASE_URL:}
-      api-key: ${VERIFY_LEUL_ET_API_KEY}
+    # Payment modes can be switched off here (backend level) as well as in the database
+    # (payment_channel_settings / backoffice Billing -> Payment methods). Both must be on.
+    channels:
+      online-enabled: ${BILLING_ONLINE_ENABLED:true}
+      manual-enabled: ${BILLING_MANUAL_ENABLED:true}
+    verifier:
+      provider: ${BILLING_VERIFIER:VERITAS}          # VERITAS | VERIFY_ET | NONE (admin review only)
     allowedRedirectHosts: ${PAYMENT_ALLOWED_REDIRECT_HOSTS:localhost,zeydrive.com,www.zeydrive.com}
     # ArifPay (BE-3; see _handoff/BE-3.md for the assumptions still to confirm with ArifPay)
     arifpay:
@@ -137,28 +143,36 @@ app:
   
   auth:
     password-reset-token-expiry-minutes: ${PASSWORD_RESET_TOKEN_EXPIRY_MINUTES:30}
+    # Sign-in methods for learners. Staff (admin, data_entry) can always use email + password.
+    methods:
+      phone: ${AUTH_PHONE_ENABLED:true}       # phone number + SMS code (SMS Ethiopia)
+      google: ${AUTH_GOOGLE_ENABLED:true}
+      apple: ${AUTH_APPLE_ENABLED:true}
+      email: ${AUTH_EMAIL_ENABLED:false}      # email + password sign-up / sign-in for learners
+      guest: ${AUTH_GUEST_ENABLED:true}       # use the app without an account (turn off for live)
     google:
       client-id: ${GOOGLE_CLIENT_ID:}
     apple:
       client-id: ${APPLE_CLIENT_ID:}
   
   sms:
-    provider: ${SMS_PROVIDER:dummy} # dummy, AFROMESSAGE, or SMS_ETHIOPIA (dummy logs the OTP instead of sending it)
+    provider: ${SMS_PROVIDER:SMS_ETHIOPIA} # SMS_ETHIOPIA (live), AFROMESSAGE, or dummy (local dev: logs the code instead of sending it)
     expose-otp-in-dev: ${SMS_EXPOSE_OTP_IN_DEV:false}
     otp-expiry-minutes: ${SMS_OTP_EXPIRY_MINUTES:10}
     otp-resend-cooldown-seconds: ${SMS_OTP_RESEND_COOLDOWN_SECONDS:60}
     otp-max-attempts: ${SMS_OTP_MAX_ATTEMPTS:5}
     otp-rate-limit-per-phone-per-hour: ${SMS_OTP_RATE_LIMIT_PER_PHONE:5}
     otp-rate-limit-per-ip-per-hour: ${SMS_OTP_RATE_LIMIT_PER_IP:20}
-    otp-message-template: "${SMS_OTP_MESSAGE_TEMPLATE:Your Zey Drive verification code is: {otp}}"
+    otp-message-template: "${SMS_OTP_MESSAGE_TEMPLATE:Your Zey Drive code is {otp}. It expires in 10 minutes. Do not share it.}"
     afromessage:
       base-url: ${AFROMESSAGE_BASE_URL:https://api.afromessage.com/api/send}
       token: ${AFROMESSAGE_TOKEN}
       sender-id: ${AFROMESSAGE_SENDER_ID:ZeyDrive}
       identifier-id: ${AFROMESSAGE_IDENTIFIER_ID:}
     sms-ethiopia:
-      base-url: ${SMS_ETHIOPIA_BASE_URL:https://smsethiopia.et/api/sms/send}
-      api-key: ${SMS_ETHIOPIA_API_KEY}
+      # POST {base-url}, header KEY: <api key>, body {"msisdn":"2519XXXXXXXX","text":"..."} (smsethiopia.com API reference)
+      base-url: ${SMS_ETHIOPIA_BASE_URL:https://smsethiopia.com/api/sms/send}
+      api-key: ${SMS_ETHIOPIA_API_KEY:}
   
   cors:
     allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173,https://www.zeydrive.com}
@@ -176,6 +190,14 @@ storage:
 
 content:
   min-app-version: ${CONTENT_MIN_APP_VERSION:2.0.0}
+
+# Veritas (veritas.et): verifies Telebirr / CBE / CBE Birr / M-Pesa receipts for manual transfers.
+veritas:
+  base-url: ${VERITAS_BASE_URL:https://verifyapi.leulzenebe.pro}
+  api-key: ${VERITAS_API_KEY:}
+  connect-timeout-ms: ${VERITAS_CONNECT_TIMEOUT_MS:10000}
+  read-timeout-ms: ${VERITAS_READ_TIMEOUT_MS:45000}
+  time-zone: ${VERITAS_TIME_ZONE:Africa/Addis_Ababa}
 
 verify-et:
   base-url: ${VERIFY_ET_BASE_URL:https://verify.et}

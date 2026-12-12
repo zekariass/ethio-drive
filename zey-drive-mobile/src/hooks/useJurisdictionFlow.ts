@@ -9,6 +9,7 @@ import { useGuestAuth, type GuestAuthStatus } from "./useGuestAuth";
 import { captureGuestForMigration } from "@/services/auth/guestMigrationService";
 import { isLocalUserId, isNetworkError, upgradeLocalGuest } from "@/services/auth/localGuest";
 import { useNetworkStatus } from "./useNetworkStatus";
+import { useAuthMethodsStore } from "@/store/authMethods";
 import { ENV } from "@/config";
 import type { JurisdictionResponse, AuthStatus, StoredJurisdiction } from "@/types";
 
@@ -30,6 +31,8 @@ export type JurisdictionFlowState =
   | "authenticating"
   | "authError"
   | "signedOut"
+  /** Guest access is off and nobody is signed in: the sign-in screen is the only way in. */
+  | "signInRequired"
   | "ready";
 
 export function useJurisdictionFlow() {
@@ -62,6 +65,13 @@ export function useJurisdictionFlow() {
   const [refreshError, setRefreshError] = useState<string | null>(null);
 
   const { isOnline } = useNetworkStatus();
+
+  // Which sign-in methods the server allows (cached; refreshed on every launch).
+  const guestEnabled = useAuthMethodsStore((s) => s.methods.guest);
+  const methodsLoaded = useAuthMethodsStore((s) => s.isLoaded);
+  useEffect(() => {
+    useAuthMethodsStore.getState().load();
+  }, []);
 
   // M-2: no blocking fetch. With nothing stored, use the built-in default at once.
   useEffect(() => {
@@ -138,8 +148,9 @@ export function useJurisdictionFlow() {
       return;
     }
 
-    // CASE D: no session metadata at all → first-time guest creation
+    // CASE D: no session metadata at all → first-time guest creation (only when guest access is on)
     if (userType === null && !guestAuthTriggered.current) {
+      if (!methodsLoaded || !guestEnabled) return;
       if (guestStatus === "loading") return;
       guestAuthTriggered.current = true;
       createGuestSession(jurisdiction.id);
@@ -153,6 +164,8 @@ export function useJurisdictionFlow() {
     authStatus,
     guestStatus,
     createGuestSession,
+    methodsLoaded,
+    guestEnabled,
   ]);
 
   // Attempt session refresh for Case B
@@ -268,6 +281,8 @@ export function useJurisdictionFlow() {
     authStatus,
     refreshing,
     refreshError,
+    guestEnabled,
+    methodsLoaded,
   );
 
   return {
@@ -294,12 +309,24 @@ function deriveFlowState(
   authStatus: AuthStatus,
   refreshing: boolean,
   refreshError: string | null,
+  guestEnabled: boolean,
+  methodsLoaded: boolean,
 ): JurisdictionFlowState {
   // Storage not loaded yet or auth state still loading
   if (!isLoaded || authLoading) return "loading";
 
   // CASE A: Have jurisdiction + already authenticated → ready
   if (hasJurisdiction && isAuthenticated) return "ready";
+
+  // Session refresh in progress (an existing guest or user session)
+  if (hasJurisdiction && refreshing) return "authenticating";
+
+  // No session yet: wait for the server's sign-in methods before choosing guest vs sign-in.
+  if (hasJurisdiction && userType === null && !methodsLoaded) return "loading";
+
+  // Guest access off: anyone not signed in (no session, signed out, refresh rejected) must sign in.
+  // An existing guest session keeps working (it refreshes above) so its progress can be upgraded.
+  if (hasJurisdiction && !guestEnabled && userType !== "guest") return "signInRequired";
 
   // Explicit sign-out → prompt sign-in (no recovery attempt)
   if (hasJurisdiction && authStatus === "signedOut") return "signedOut";

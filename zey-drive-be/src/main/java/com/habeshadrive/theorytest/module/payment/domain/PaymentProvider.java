@@ -8,7 +8,8 @@ public enum PaymentProvider {
     ARIFPAY("arifpay"),
     CHAPA("chapa"),
     MANUAL_TRANSFER("manual_transfer"),
-    VERIFY_ET("verify_et");
+    VERIFY_ET("verify_et"),
+    VERITAS("veritas");
 
     private final String value;
 

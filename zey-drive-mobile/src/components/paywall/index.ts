@@ -11,6 +11,7 @@ export type { ManualMethodListProps } from "./ManualMethodList";
 export { ManualTransferForm } from "./ManualTransferForm";
 export type { ManualTransferFormProps } from "./ManualTransferForm";
 export { PaymentInstructions } from "./PaymentInstructions";
+export { ReceivingAccountDetails } from "./ReceivingAccountDetails";
 export type { PaymentInstructionsProps } from "./PaymentInstructions";
 export { PaymentStatusView } from "./PaymentStatusView";
 export type { PaymentStatusKind, PaymentStatusViewProps } from "./PaymentStatusView";

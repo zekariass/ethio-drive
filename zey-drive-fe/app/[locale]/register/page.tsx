@@ -20,6 +20,7 @@ import { GoogleAuthProvider, GoogleSignIn } from '@/components/auth/google-sign-
 import { getSafeNext } from '@/components/auth/safe-next'
 import { apiErrorMessage } from '@/components/auth/api-error'
 import { cn } from '@/lib/utils'
+import { useAuthMethods } from '@/lib/auth/use-auth-methods'
 
 type Step = 'country' | 'jurisdiction' | 'form'
 
@@ -346,11 +347,26 @@ function RegisterForm() {
   )
 }
 
+/** Email sign-up exists only while learner email sign-in is on; phone and Google create accounts at sign-in. */
+function RegisterGate() {
+  const router = useRouter()
+  const searchParams = useSearchParams()
+  const { methods, loaded } = useAuthMethods()
+  useEffect(() => {
+    if (loaded && !methods.email) {
+      const next = getSafeNext(searchParams.get('next'))
+      router.replace(next ? { pathname: '/login', query: { next } } : '/login')
+    }
+  }, [loaded, methods.email, router, searchParams])
+  if (!loaded || !methods.email) return <AuthCardSkeleton />
+  return <RegisterForm />
+}
+
 export default function RegisterPage() {
   return (
     <GoogleAuthProvider>
       <Suspense fallback={<AuthCardSkeleton />}>
-        <RegisterForm />
+        <RegisterGate />
       </Suspense>
     </GoogleAuthProvider>
   )

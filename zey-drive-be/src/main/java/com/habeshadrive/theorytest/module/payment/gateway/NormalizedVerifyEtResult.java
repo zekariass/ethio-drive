@@ -32,6 +32,10 @@ public class NormalizedVerifyEtResult {
     private String transactionTimestamp;
     private Instant providerTransactionAt;
 
+    /** Credited party as the receipt shows it (Veritas); may be masked, e.g. "1***1234". */
+    private String receiverName;
+    private String receiverAccount;
+
     private ConfirmationHistory confirmationHistory;
     private SettlementAccountMatch settlementAccountMatch;
 

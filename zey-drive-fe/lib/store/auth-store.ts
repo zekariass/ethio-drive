@@ -12,6 +12,10 @@ interface AuthState {
   login: (email: string, password: string) => Promise<void>;
   register: (email: string, password: string, fullName?: string, jurisdictionId?: number, languageIds?: number[]) => Promise<void>;
   googleLogin: (idToken: string, jurisdictionId?: number, languageIds?: number[]) => Promise<void>;
+  /** Sends the 6-digit SMS code; resolves with the resend cooldown in seconds. */
+  requestPhoneOtp: (phoneNumber: string) => Promise<number>;
+  /** Verifies the SMS code and signs in (the account is created on first sign-in). */
+  phoneLogin: (phoneNumber: string, otp: string) => Promise<void>;
   logout: () => Promise<void>;
   setUser: (user: User | null) => void;
   setSelectedLicenceCategoryId: (licenceCategoryId: number | null) => void;
@@ -94,6 +98,47 @@ export const useAuthStore = create<AuthState>()(
             createdAt: new Date().toISOString(),
           };
           
+          set({ user, isAuthenticated: true, isLoading: false, selectedLicenceCategoryId: null });
+        } catch (error) {
+          set({ isLoading: false });
+          throw error;
+        }
+      },
+
+      requestPhoneOtp: async (phoneNumber: string) => {
+        const response = await api.post<ApiResponse<{ resendCooldownSeconds?: number }>>(
+          '/api/v1/auth/phone/request-otp',
+          { phoneNumber },
+        );
+        return response.data.data?.resendCooldownSeconds ?? 60;
+      },
+
+      phoneLogin: async (phoneNumber: string, otp: string) => {
+        set({ isLoading: true });
+        try {
+          const response = await api.post<ApiResponse<AuthResponse>>('/api/v1/auth/phone/verify-otp', {
+            phoneNumber,
+            otp,
+          });
+          const authData = response.data.data;
+          apiClient.setTokens(authData.accessToken, authData.refreshToken);
+          const user: User = {
+            id: authData.userId,
+            email: authData.email,
+            fullName: authData.fullName,
+            role: authData.role,
+            emailVerified: authData.emailVerified,
+            activeJurisdictionId: authData.activeJurisdiction?.id ?? authData.activeJurisdictionId,
+            activeJurisdiction: authData.activeJurisdiction ? {
+              id: authData.activeJurisdiction.id,
+              code: authData.activeJurisdiction.code,
+              name: authData.activeJurisdiction.name,
+              countryCode: authData.activeJurisdiction.country?.code ?? '',
+              country: authData.activeJurisdiction.country,
+            } : undefined,
+            userLanguages: authData.userLanguages,
+            createdAt: new Date().toISOString(),
+          };
           set({ user, isAuthenticated: true, isLoading: false, selectedLicenceCategoryId: null });
         } catch (error) {
           set({ isLoading: false });

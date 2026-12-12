@@ -1,7 +1,7 @@
-import { useState, useCallback } from "react";
+import { useState, useCallback, useContext, useEffect } from "react";
 import { Platform, Pressable, View } from "react-native";
 import { useTranslation } from "react-i18next";
-import { useNavigation } from "@react-navigation/native";
+import { NavigationRouteContext, useNavigation } from "@react-navigation/native";
 import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { Lock, LogIn, Mail, Smartphone } from "lucide-react-native";
 import { Button, Header, Screen, Text } from "@/components/ui";
@@ -19,6 +19,7 @@ import type { RootStackParamList } from "@/navigation/types";
 import { useSignIn } from "@/hooks/useSignIn";
 import { useSocialSignIn } from "@/hooks/useSocialSignIn";
 import { useAuthStore } from "@/store/auth";
+import { useAuthMethodsStore } from "@/store/authMethods";
 import { captureGuestForMigration } from "@/services/auth/guestMigrationService";
 import { isValidEmail } from "@/utils/validation";
 
@@ -56,6 +57,15 @@ export function SignInScreen({
 
   const nav = useNavigation<Nav>();
   const navigation = standalone ? null : nav;
+  // Guest access off and not signed in: this screen is the way in (no close, no guest option).
+  const route = useContext(NavigationRouteContext);
+  const required = !!(route?.params as { required?: boolean } | undefined)?.required;
+  const methods = useAuthMethodsStore((s) => s.methods);
+  useEffect(() => {
+    useAuthMethodsStore.getState().refresh();
+  }, []);
+  const showApple = methods.apple && Platform.OS === "ios";
+  const hasSocial = methods.google || showApple;
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -128,15 +138,15 @@ export function SignInScreen({
       scroll
       keyboard
       edges={["top", "bottom"]}
-      header={standalone ? undefined : <Header onClose={() => navigation?.goBack()} />}
+      header={standalone || required ? undefined : <Header onClose={() => navigation?.goBack()} />}
       scrollProps={{ keyboardDismissMode: "interactive" }}
     >
       <AuthBrandHeader title={screenTitle} subtitle={screenSubtitle} />
 
       {displayError ? <AuthNotice message={displayError} /> : null}
 
-      {/* Primary: phone OTP */}
-      {navigation ? (
+      {/* Primary: phone number + SMS code */}
+      {navigation && methods.phone ? (
         <>
           <Button
             title={t("auth.phoneOtp.continueWithPhone")}
@@ -145,20 +155,22 @@ export function SignInScreen({
             onPress={() => navigation.navigate("PhoneInputScreen")}
             disabled={anyLoading}
           />
-          <AuthDivider label={t("auth.common.or")} />
+          {hasSocial ? <AuthDivider label={t("auth.common.or")} /> : null}
         </>
       ) : null}
 
       {/* Social */}
       <View className="gap-3">
-        <SocialAuthButton
-          provider="google"
-          label={t("auth.social.google")}
-          onPress={handleGoogle}
-          isLoading={socialLoading}
-          disabled={isLoading}
-        />
-        {Platform.OS === "ios" ? (
+        {methods.google ? (
+          <SocialAuthButton
+            provider="google"
+            label={t("auth.social.google")}
+            onPress={handleGoogle}
+            isLoading={socialLoading}
+            disabled={isLoading}
+          />
+        ) : null}
+        {showApple ? (
           <SocialAuthButton
             provider="apple"
             label={t("auth.social.apple")}
@@ -169,8 +181,8 @@ export function SignInScreen({
         ) : null}
       </View>
 
-      {/* Email (collapsible) */}
-      {!showEmailForm ? (
+      {/* Email (collapsible; only when the server allows learner email sign-in) */}
+      {!methods.email ? null : !showEmailForm ? (
         <Button
           title={t("auth.phoneOtp.useEmailInstead")}
           variant="ghost"
@@ -246,7 +258,8 @@ export function SignInScreen({
 
       {navigation ? (
         <>
-          {/* Sign-up link */}
+          {/* Sign-up link: only email needs a separate sign-up (phone and Google/Apple create the account). */}
+          {methods.email ? (
           <View className="mt-8 flex-row flex-wrap items-center justify-center gap-x-1">
             <Text variant="callout" tone="muted">
               {t("auth.signIn.noAccount")}
@@ -262,15 +275,18 @@ export function SignInScreen({
               </Text>
             </Pressable>
           </View>
+          ) : null}
 
-          {/* Continue as guest */}
-          <Button
-            title={t("auth.signIn.continueAsGuest")}
-            variant="secondary"
-            className="mt-2"
-            onPress={handleContinueAsGuest}
-            disabled={anyLoading}
-          />
+          {/* Continue as guest (only while guest access is on) */}
+          {methods.guest && !required ? (
+            <Button
+              title={t("auth.signIn.continueAsGuest")}
+              variant="secondary"
+              className="mt-6"
+              onPress={handleContinueAsGuest}
+              disabled={anyLoading}
+            />
+          ) : null}
         </>
       ) : null}
 

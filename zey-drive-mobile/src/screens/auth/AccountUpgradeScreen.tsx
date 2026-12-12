@@ -3,7 +3,7 @@ import { Platform, View } from "react-native";
 import { useTranslation } from "react-i18next";
 import { useNavigation } from "@react-navigation/native";
 import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
-import { CircleCheck, CircleUserRound, Mail } from "lucide-react-native";
+import { CircleCheck, CircleUserRound, Mail, Smartphone } from "lucide-react-native";
 import { Button, Card, Header, Icon, Screen, Text } from "@/components/ui";
 import {
   AuthBrandHeader,
@@ -16,6 +16,7 @@ import {
 import { resetToHomeAction } from "@/navigation/helpers";
 import type { RootStackParamList } from "@/navigation/types";
 import { useGuestUpgrade } from "@/hooks/useGuestUpgrade";
+import { useAuthMethodsStore } from "@/store/authMethods";
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
 
@@ -52,6 +53,15 @@ export function AccountUpgradeScreen() {
   }, [navigation, clearError]);
 
   const errorText = authErrorText(t, error);
+  const methods = useAuthMethodsStore((s) => s.methods);
+  const showApple = methods.apple && Platform.OS === "ios";
+  const hasSocial = methods.google || showApple;
+
+  // Phone sign-in upgrades this guest on the server (progress kept).
+  const handlePhone = useCallback(() => {
+    clearError();
+    navigation.navigate("PhoneInputScreen");
+  }, [navigation, clearError]);
 
   return (
     <Screen scroll edges={["top", "bottom"]} header={<Header onClose={() => navigation.goBack()} />}>
@@ -77,18 +87,39 @@ export function AccountUpgradeScreen() {
 
       {errorText ? <AuthNotice message={errorText} /> : null}
 
-      <Button title={t("auth.upgrade.withEmail")} icon={Mail} size="lg" onPress={handleEmailUpgrade} disabled={isLoading} />
+      {methods.phone ? (
+        <Button
+          title={t("auth.phoneOtp.continueWithPhone")}
+          icon={Smartphone}
+          size="lg"
+          onPress={handlePhone}
+          disabled={isLoading}
+        />
+      ) : null}
+      {methods.email ? (
+        <Button
+          title={t("auth.upgrade.withEmail")}
+          icon={Mail}
+          size={methods.phone ? "md" : "lg"}
+          variant={methods.phone ? "ghost" : "primary"}
+          className={methods.phone ? "mt-2" : undefined}
+          onPress={handleEmailUpgrade}
+          disabled={isLoading}
+        />
+      ) : null}
 
-      <AuthDivider label={t("auth.common.or")} />
+      {hasSocial && (methods.phone || methods.email) ? <AuthDivider label={t("auth.common.or")} /> : null}
 
       <View className="gap-3">
-        <SocialAuthButton
-          provider="google"
-          label={t("auth.social.google")}
-          onPress={handleGoogle}
-          isLoading={isLoading}
-        />
-        {Platform.OS === "ios" ? (
+        {methods.google ? (
+          <SocialAuthButton
+            provider="google"
+            label={t("auth.social.google")}
+            onPress={handleGoogle}
+            isLoading={isLoading}
+          />
+        ) : null}
+        {showApple ? (
           <SocialAuthButton
             provider="apple"
             label={t("auth.social.apple")}

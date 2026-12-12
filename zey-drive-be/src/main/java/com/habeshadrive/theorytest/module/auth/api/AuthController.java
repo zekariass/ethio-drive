@@ -30,6 +30,7 @@ public class AuthController {
 
     private final AuthService authService;
     private final PhoneOtpService phoneOtpService;
+    private final com.habeshadrive.theorytest.module.auth.service.AuthMethodsService authMethodsService;
     private final JwtTokenProvider jwtTokenProvider;
     private final SecurityUtils securityUtils;
 
@@ -100,6 +101,16 @@ public class AuthController {
         return ResponseEntity.ok(ApiResponse.success(null, "Password changed successfully"));
     }
 
+    // ========== Sign-in methods ==========
+
+    @GetMapping("/methods")
+    @Operation(summary = "Enabled sign-in methods",
+            description = "Which sign-in methods learners can use (phone, google, apple, email, guest). Clients show only these.")
+    public ResponseEntity<ApiResponse<java.util.Map<String, Object>>> authMethods() {
+        return ResponseEntity.ok(ApiResponse.success(
+                authMethodsService.publicView((int) phoneOtpService.getResendCooldownSeconds())));
+    }
+
     // ========== Guest Authentication ==========
 
     @PostMapping("/guest")
@@ -149,8 +160,11 @@ public class AuthController {
     @PostMapping("/phone/verify-otp")
     @Operation(summary = "Verify phone OTP", description = "Verify the OTP and authenticate or create a user via Ethiopian phone number.")
     public ResponseEntity<ApiResponse<AuthResponse>> verifyPhoneOtp(
-            @Valid @RequestBody VerifyOtpRequest request) {
-        AuthResponse response = phoneOtpService.verifyOtp(request);
+            @Valid @RequestBody VerifyOtpRequest request,
+            @RequestHeader(value = "Authorization", required = false) String authHeader) {
+        // A signed-in guest (valid bearer token) is upgraded to the phone account, keeping its progress.
+        // The JWT filter skips /auth/**, and a stale token must not block sign-in, so it is read here.
+        AuthResponse response = phoneOtpService.verifyOtp(request, optionalUserId(authHeader));
         return ResponseEntity.ok(ApiResponse.success(response));
     }
 
@@ -164,6 +178,16 @@ public class AuthController {
         UUID userId = securityUtils.getUserIdFromUserDetails(userDetails);
         AuthResponse response = authService.upgradeGuestAccount(userId, request);
         return ResponseEntity.ok(ApiResponse.success(response));
+    }
+
+    private UUID optionalUserId(String authHeader) {
+        if (authHeader == null || !authHeader.startsWith("Bearer ")) return null;
+        String token = authHeader.substring(7);
+        try {
+            return jwtTokenProvider.validateToken(token) ? jwtTokenProvider.getUserIdFromToken(token) : null;
+        } catch (Exception e) {
+            return null;
+        }
     }
 
     private UUID extractCurrentUserId(UserDetails userDetails) {

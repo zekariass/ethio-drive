@@ -57,6 +57,17 @@ export interface VerificationParam {
 
 // ── Payment Method (manual transfer) ──────────────────────────────────
 
+/** An account to pay into. Fields the admin hid are absent. */
+export interface ReceivingAccount {
+  id: number;
+  label?: string;
+  bankName?: string;
+  accountHolderName?: string;
+  accountNumber?: string;
+  phoneNumber?: string;
+  note?: string;
+}
+
 export interface PaymentMethod {
   id: number;
   code: string;
@@ -65,6 +76,8 @@ export interface PaymentMethod {
   displayOrder: number;
   paymentInstructions: string;
   verificationParams: VerificationParam[] | null;
+  /** Where to send the money (absent on older servers). */
+  receivingAccounts?: ReceivingAccount[];
   supportsOnlineVerification: boolean;
   supportsManualReview: boolean;
 }

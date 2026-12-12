@@ -38,7 +38,10 @@ public class RateLimitFilter extends OncePerRequestFilter {
         String path = request.getRequestURI();
         
         Bucket bucket;
-        if (path.startsWith("/api/v1/auth")) {
+        // Strict bucket for credential endpoints. The method list and token refresh run on every app
+        // launch, so they use the general bucket (users behind a carrier NAT share one IP).
+        if (path.startsWith("/api/v1/auth") && !path.startsWith("/api/v1/auth/methods")
+                && !path.startsWith("/api/v1/auth/refresh")) {
             bucket = authBuckets.computeIfAbsent(clientIp, k -> createBucket(authRequestsPerMinute));
         } else {
             bucket = apiBuckets.computeIfAbsent(clientIp, k -> createBucket(apiRequestsPerMinute));

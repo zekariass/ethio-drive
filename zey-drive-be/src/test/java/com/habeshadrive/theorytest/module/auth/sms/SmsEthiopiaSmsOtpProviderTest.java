@@ -27,7 +27,7 @@ class SmsEthiopiaSmsOtpProviderTest {
         restTemplate = new RestTemplate();
         mockServer = MockRestServiceServer.createServer(restTemplate);
         provider = new SmsEthiopiaSmsOtpProvider(restTemplate);
-        ReflectionTestUtils.setField(provider, "baseUrl", "https://smsethiopia.et/api/sms/send");
+        ReflectionTestUtils.setField(provider, "baseUrl", "https://smsethiopia.com/api/sms/send");
         ReflectionTestUtils.setField(provider, "apiKey", "test-api-key");
         ReflectionTestUtils.setField(provider, "messageTemplate", "Your ZeyDrive verification code is: {otp}");
     }
@@ -42,7 +42,7 @@ class SmsEthiopiaSmsOtpProviderTest {
                 }
                 """;
 
-        mockServer.expect(requestTo("https://smsethiopia.et/api/sms/send"))
+        mockServer.expect(requestTo("https://smsethiopia.com/api/sms/send"))
                 .andExpect(method(HttpMethod.POST))
                 .andExpect(header("KEY", "test-api-key"))
                 .andExpect(content().contentType(MediaType.APPLICATION_JSON))
@@ -60,7 +60,7 @@ class SmsEthiopiaSmsOtpProviderTest {
                 {"status":"success","message":"SMS sent successfully"}
                 """;
 
-        mockServer.expect(requestTo("https://smsethiopia.et/api/sms/send"))
+        mockServer.expect(requestTo("https://smsethiopia.com/api/sms/send"))
                 .andExpect(method(HttpMethod.POST))
                 .andExpect(jsonPath("$.msisdn").value("251912345678"))
                 .andExpect(jsonPath("$.text").value("Your ZeyDrive verification code is: 654321"))
@@ -81,13 +81,13 @@ class SmsEthiopiaSmsOtpProviderTest {
                 }
                 """;
 
-        mockServer.expect(requestTo("https://smsethiopia.et/api/sms/send"))
+        mockServer.expect(requestTo("https://smsethiopia.com/api/sms/send"))
                 .andExpect(method(HttpMethod.POST))
                 .andRespond(withSuccess(errorResponse, MediaType.APPLICATION_JSON));
 
         assertThatThrownBy(() -> provider.sendOtp("251912345678", "123456"))
                 .isInstanceOf(RuntimeException.class)
-                .hasMessageContaining("SMSEthiopia SMS delivery failed");
+                .hasMessageContaining("Invalid API key");
 
         mockServer.verify();
     }
@@ -109,7 +109,7 @@ class SmsEthiopiaSmsOtpProviderTest {
                 {"status":"success","message":"SMS sent successfully"}
                 """;
 
-        mockServer.expect(requestTo("https://smsethiopia.et/api/sms/send"))
+        mockServer.expect(requestTo("https://smsethiopia.com/api/sms/send"))
                 .andExpect(method(HttpMethod.POST))
                 .andExpect(jsonPath("$.msisdn").value("251912345678"))
                 .andRespond(withSuccess(successResponse, MediaType.APPLICATION_JSON));
@@ -117,5 +117,27 @@ class SmsEthiopiaSmsOtpProviderTest {
         provider.sendOtp("251912345678", "123456");
 
         mockServer.verify();
+    }
+
+    @Test
+    @DisplayName("accepts the documented v1 success answer {sent:true}")
+    void shouldAcceptSentTrue() {
+        mockServer.expect(requestTo("https://smsethiopia.com/api/sms/send"))
+                .andExpect(header("KEY", "test-api-key"))
+                .andRespond(withSuccess("{\"sent\":true,\"id\":0,\"description\":\"Accepted for delivery\"}",
+                        MediaType.APPLICATION_JSON));
+        provider.sendOtp("251912345678", "123456");
+        mockServer.verify();
+    }
+
+    @Test
+    @DisplayName("reports the gateway error code (e.g. 10007 not whitelisted)")
+    void shouldReportGatewayErrorCode() {
+        mockServer.expect(requestTo("https://smsethiopia.com/api/sms/send"))
+                .andRespond(withSuccess("{\"error_message\":\"recipient is not whitelisted for this starter campaign. Error Code :: 10007\"}",
+                        MediaType.APPLICATION_JSON));
+        org.assertj.core.api.Assertions.assertThatThrownBy(() -> provider.sendOtp("251912345678", "123456"))
+                .isInstanceOf(SmsDeliveryException.class)
+                .satisfies(e -> org.assertj.core.api.Assertions.assertThat(((SmsDeliveryException) e).getCode()).isEqualTo("10007"));
     }
 }

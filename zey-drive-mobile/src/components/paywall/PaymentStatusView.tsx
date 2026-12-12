@@ -1,15 +1,13 @@
 import type { ReactNode } from "react";
 import { ActivityIndicator, View } from "react-native";
 import { useTranslation } from "react-i18next";
-import { Check, Clock, Hourglass, RefreshCw, Smartphone, TriangleAlert, type LucideIcon } from "lucide-react-native";
+import { Check, Clock, Hourglass, RefreshCw, TriangleAlert, type LucideIcon } from "lucide-react-native";
 import { Button, ProgressRing, Text, cn } from "@/components/ui";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import type { PayOption } from "./paywallUtils";
 
 export type PaymentStatusKind =
   | "processing"
-  /** Telebirr USSD push sent: the user approves on their phone while we poll. */
-  | "approve"
   | "polling"
   | "delayed"
   | "success"
@@ -36,8 +34,6 @@ export interface PaymentStatusViewProps {
   onBack?: () => void;
   /** delayed: poll again (only when a payment id is known). */
   onCheckAgain?: () => void;
-  /** approve: give up waiting and pick another method. */
-  onCancel?: () => void;
 }
 
 function Shell({
@@ -106,36 +102,16 @@ export function PaymentStatusView({
   onRetry,
   onBack,
   onCheckAgain,
-  onCancel,
 }: PaymentStatusViewProps) {
   const { t } = useTranslation();
   const { colors } = useResolvedTheme();
 
   switch (status) {
     case "processing":
-      return channel === "telebirr" ? (
-        <Shell illustration={<Spinner />} title={t("paywallOffline.status.sendingTitle")} />
-      ) : channel === "checkout" ? (
+      return channel === "online" ? (
         <Shell illustration={<Spinner />} title={t("paywall.status.checkoutTitle")} message={t("paywall.status.checkoutMessage")} />
       ) : (
         <Shell illustration={<Spinner />} title={t("subscriptions.submittingVerification")} />
-      );
-
-    case "approve":
-      return (
-        <Shell
-          illustration={<StatusIcon icon={Smartphone} tone="primary" />}
-          title={t("paywallOffline.status.approveTitle")}
-          message={t("paywallOffline.status.approveMessage")}
-        >
-          <View className="flex-row items-center justify-center gap-2">
-            <ActivityIndicator size="small" color={colors.primary} />
-            <Text variant="caption" tone="muted">
-              {t("paywallOffline.status.waiting")}
-            </Text>
-          </View>
-          {onCancel ? <Button title={t("paywallOffline.status.otherMethod")} variant="ghost" onPress={onCancel} /> : null}
-        </Shell>
       );
 
     case "polling":

@@ -3,7 +3,6 @@ package com.habeshadrive.theorytest.module.auth.service;
 import com.habeshadrive.theorytest.common.exception.BadRequestException;
 import com.habeshadrive.theorytest.common.exception.TooManyRequestsException;
 import com.habeshadrive.theorytest.common.exception.UnauthorizedException;
-import com.habeshadrive.theorytest.module.auth.domain.AuthProvider;
 import com.habeshadrive.theorytest.module.auth.domain.PhoneOtp;
 import com.habeshadrive.theorytest.module.auth.dto.request.RequestOtpRequest;
 import com.habeshadrive.theorytest.module.auth.dto.request.VerifyOtpRequest;
@@ -12,9 +11,6 @@ import com.habeshadrive.theorytest.module.auth.dto.response.PhoneOtpResponse;
 import com.habeshadrive.theorytest.module.auth.repository.PhoneOtpRepository;
 import com.habeshadrive.theorytest.module.auth.sms.SmsOtpProvider;
 import com.habeshadrive.theorytest.module.auth.util.EthiopianPhoneUtils;
-import com.habeshadrive.theorytest.module.user.domain.User;
-import com.habeshadrive.theorytest.module.user.repository.UserRepository;
-import com.habeshadrive.theorytest.security.jwt.JwtTokenProvider;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
@@ -29,7 +25,6 @@ import java.time.Duration;
 import java.time.Instant;
 import java.util.List;
 import java.util.Map;
-import java.util.Optional;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
@@ -39,9 +34,9 @@ import java.util.concurrent.ConcurrentHashMap;
 public class PhoneOtpService {
 
     private final PhoneOtpRepository phoneOtpRepository;
-    private final UserRepository userRepository;
-    private final JwtTokenProvider jwtTokenProvider;
     private final SmsOtpProvider smsOtpProvider;
+    private final AuthMethodsService authMethodsService;
+    private final AuthService authService;
 
     @Value("${app.sms.otp-expiry-minutes:10}")
     private long otpExpiryMinutes;
@@ -66,6 +61,7 @@ public class PhoneOtpService {
 
     @Transactional
     public PhoneOtpResponse requestOtp(RequestOtpRequest request, String clientIp) {
+        authMethodsService.requirePhone();
         String canonicalPhone = EthiopianPhoneUtils.normalize(request.getPhoneNumber());
 
         enforceResendCooldown(canonicalPhone);
@@ -103,8 +99,18 @@ public class PhoneOtpService {
                 .build();
     }
 
-    @Transactional
-    public AuthResponse verifyOtp(VerifyOtpRequest request) {
+    public long getResendCooldownSeconds() {
+        return resendCooldownSeconds;
+    }
+
+    /**
+     * Checks the code, then signs in (or upgrades the calling guest, or creates the account).
+     * Failed attempts must be committed, so wrong-code errors do not roll the transaction back:
+     * otherwise the attempt counter never grows and the 6-digit code could be brute-forced.
+     */
+    @Transactional(noRollbackFor = {UnauthorizedException.class, TooManyRequestsException.class})
+    public AuthResponse verifyOtp(VerifyOtpRequest request, java.util.UUID currentUserId) {
+        authMethodsService.requirePhone();
         String canonicalPhone = EthiopianPhoneUtils.normalize(request.getPhoneNumber());
         String otp = request.getOtp().trim();
 
@@ -145,54 +151,9 @@ public class PhoneOtpService {
         latestOtp.setConsumedAt(Instant.now());
         phoneOtpRepository.save(latestOtp);
 
-        // Find or create user
-        User user = findOrCreateUser(canonicalPhone);
-
-        // Generate tokens
-        String accessToken = jwtTokenProvider.generateAccessToken(
-                user.getId(), user.getEmail(), user.getRole(),
-                null, user.getEmailVerified(),
-                user.getAuthProvider(), false
-        );
-        String refreshToken = jwtTokenProvider.generateRefreshToken(user.getId());
-
-        log.info("User authenticated via phone OTP: {}", canonicalPhone);
-
-        return AuthResponse.builder()
-                .userId(user.getId())
-                .email(user.getEmail())
-                .fullName(user.getFullName())
-                .role(user.getRole())
-                .authProvider(user.getAuthProvider())
-                .guest(false)
-                .emailVerified(user.getEmailVerified())
-                .accessToken(accessToken)
-                .refreshToken(refreshToken)
-                .message("Phone authentication successful.")
-                .build();
-    }
-
-    private User findOrCreateUser(String canonicalPhone) {
-        Optional<User> existingUser = userRepository.findActiveByPhoneNumberForUpdate(canonicalPhone);
-
-        if (existingUser.isPresent()) {
-            log.info("Existing user found for phone: {}", canonicalPhone);
-            return existingUser.get();
-        }
-
-        // Create new user automatically
-        User newUser = User.builder()
-                .phoneNumber(canonicalPhone)
-                .authProvider(AuthProvider.PHONE.getValue())
-                .isGuest(false)
-                .role("student")
-                .emailVerified(false)
-                .build();
-
-        newUser = userRepository.save(newUser);
-        log.info("New user created via phone OTP: phone={}, userId={}", canonicalPhone, newUser.getId());
-
-        return newUser;
+        log.info("Phone OTP verified for {}", canonicalPhone);
+        return authService.completePhoneSignIn(canonicalPhone, request.getJurisdictionId(),
+                request.getLanguageIds(), currentUserId);
     }
 
     private String generateOtp() {

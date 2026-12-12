@@ -1,6 +1,7 @@
 import { useState, useCallback, useRef, useEffect } from "react";
 import { requestPhoneOtp, verifyPhoneOtp } from "@/services/auth/authService";
 import { useAuthStore } from "@/store/auth";
+import { useJurisdictionStore } from "@/store/jurisdiction";
 import { clearUserDataOnSignIn } from "@/utils/dataClear";
 import { extractAuthError, extractAuthErrorCode } from "@/utils/validation";
 
@@ -50,6 +51,8 @@ export function usePhoneOtp(): UsePhoneOtpReturn {
 
   const setAuthFromResponse = useAuthStore((s) => s.setAuthFromResponse);
   const isGuest = useAuthStore((s) => s.isGuest);
+  const currentUserId = useAuthStore((s) => s.userId);
+  const jurisdictionId = useJurisdictionStore((s) => s.jurisdiction?.id ?? null);
 
   // ── Countdown ticker ──────────────────────────────────────────────
 
@@ -112,9 +115,11 @@ export function usePhoneOtp(): UsePhoneOtpReturn {
       setVerifyError(null);
 
       try {
-        const response = await verifyPhoneOtp({ phoneNumber, otp });
+        // A signed-in guest is upgraded on the server (same user id, progress kept).
+        const response = await verifyPhoneOtp({ phoneNumber, otp, jurisdictionId });
 
-        if (isGuest) {
+        if (isGuest && response.userId !== currentUserId) {
+          // Signed in to a different (existing) account: drop the guest's local data.
           clearUserDataOnSignIn();
         }
 
@@ -142,7 +147,7 @@ export function usePhoneOtp(): UsePhoneOtpReturn {
         setIsLoading(false);
       }
     },
-    [isGuest, setAuthFromResponse],
+    [isGuest, currentUserId, jurisdictionId, setAuthFromResponse],
   );
 
   // ── Resend OTP ────────────────────────────────────────────────────

@@ -4,7 +4,7 @@ import { Info } from "lucide-react-native";
 import { Card, Icon, Text, TextInput, cn } from "@/components/ui";
 import type { PaymentMethod, VerificationParam } from "@/types/billing";
 import { PackageSummary } from "./PackageCard";
-import { PaymentInstructions } from "./PaymentInstructions";
+import { ReceivingAccountDetails } from "./ReceivingAccountDetails";
 import { lengthHint, type PaywallPackage } from "./paywallUtils";
 
 export interface ManualTransferFormProps {
@@ -23,8 +23,8 @@ function keyboardTypeFor(param: VerificationParam) {
 }
 
 /**
- * Step 2 of the bank-transfer fallback: the admin's instructions (HTML) and the
- * verification fields the method defines. Submit lives in the screen footer.
+ * "Pay and verify", step 2 (after Verify on a method): a reminder of where the money went and
+ * the receipt fields Veritas needs for that method. The Verify button lives in the screen footer.
  */
 export function ManualTransferForm({ method, selectedPackage, values, errors, onChange }: ManualTransferFormProps) {
   const { t } = useTranslation();
@@ -34,11 +34,18 @@ export function ManualTransferForm({ method, selectedPackage, values, errors, on
     <View className="pt-2">
       {selectedPackage ? <PackageSummary pkg={selectedPackage} className="mb-4" /> : null}
 
-      <Card variant="outlined" padding="lg" className="mb-4">
-        <Text variant="h3" className="mb-3">
-          {t("subscriptions.paymentInstructions")}
+      <Card variant="outlined" padding="md" className="mb-4">
+        <Text variant="caption" tone="muted">
+          {t("paywall.verify.paidTo")}
         </Text>
-        {method.paymentInstructions ? <PaymentInstructions html={method.paymentInstructions} /> : null}
+        <Text variant="h3" className="mb-2">
+          {method.displayName}
+        </Text>
+        <View className="gap-2">
+          {(method.receivingAccounts ?? []).map((a) => (
+            <ReceivingAccountDetails key={a.id} account={a} />
+          ))}
+        </View>
       </Card>
 
       <View className="mb-5 flex-row gap-2.5 rounded-card bg-info-tint p-4 dark:bg-info-tint-dark">
@@ -46,7 +53,7 @@ export function ManualTransferForm({ method, selectedPackage, values, errors, on
           <Icon icon={Info} size={18} tone="primary" />
         </View>
         <Text variant="callout" className="flex-1 text-info dark:text-info-dark">
-          {t("subscriptions.verificationHint")}
+          {t("paywall.verify.formHint")}
         </Text>
       </View>
 

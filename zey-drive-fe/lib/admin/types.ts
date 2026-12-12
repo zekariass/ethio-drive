@@ -591,3 +591,70 @@ export interface Paged<T> {
   totalElements: number;
   totalPages: number;
 }
+
+// ---------------------------------------------------------------- payment settings
+
+export type PaymentChannel = 'ONLINE_PAYMENT' | 'MANUAL_TRANSFER';
+
+export interface PaymentChannelAdmin {
+  channel: PaymentChannel;
+  /** Database switch (editable). */
+  enabled: boolean;
+  /** Backend config switch (env BILLING_ONLINE_ENABLED / BILLING_MANUAL_ENABLED). */
+  configEnabled: boolean;
+  activeMethods: number;
+  /** Offered to learners right now. */
+  effective: boolean;
+}
+
+export interface ReceivingAccountAdmin {
+  id: number;
+  paymentMethodId: number;
+  label: string | null;
+  bankName: string | null;
+  accountHolderName: string | null;
+  accountNumber: string | null;
+  phoneNumber: string | null;
+  note: string | null;
+  showBankName: boolean;
+  showAccountHolderName: boolean;
+  showAccountNumber: boolean;
+  showPhoneNumber: boolean;
+  showNote: boolean;
+  isActive: boolean;
+  displayOrder: number;
+  updatedAt?: string | null;
+}
+
+export type ReceivingAccountWrite = Partial<Omit<ReceivingAccountAdmin, 'id' | 'paymentMethodId' | 'updatedAt'>>;
+
+export interface PaymentMethodAdmin {
+  id: number;
+  code: string;
+  displayName: string;
+  paymentChannel: PaymentChannel;
+  providerCode: string | null;
+  displayOrder: number;
+  isActive: boolean;
+  paymentInstructions: string | null;
+  verificationRail: string | null;
+  verificationParams: Array<Record<string, unknown>> | null;
+  receivingAccounts: ReceivingAccountAdmin[];
+  hasPlaceholders: boolean;
+}
+
+export interface PaymentMethodWrite {
+  displayName?: string;
+  displayOrder?: number;
+  isActive?: boolean;
+  paymentInstructions?: string;
+  verificationRail?: string;
+}
+
+export interface PaymentSettingsAdmin {
+  jurisdictionId: number;
+  verifier: { provider: string; configured: boolean };
+  channels: PaymentChannelAdmin[];
+  methods: PaymentMethodAdmin[];
+  verificationRails: string[];
+}

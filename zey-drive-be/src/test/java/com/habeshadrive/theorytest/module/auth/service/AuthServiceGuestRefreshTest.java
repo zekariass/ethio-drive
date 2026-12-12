@@ -55,6 +55,7 @@ class AuthServiceGuestRefreshTest {
     @Mock private FreeUsageService freeUsageService;
     @Mock private SocialTokenVerifierService socialTokenVerifierService;
     @Mock private GuestSessionService guestSessionService;
+    @Mock private AuthMethodsService authMethodsService;
 
     @InjectMocks
     private AuthService authService;

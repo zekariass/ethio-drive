@@ -2,7 +2,8 @@ import api from '@/lib/api/client';
 import type {
   BillingSummary, BookAdmin, BookDraft, ContentSettings, CoverageReport, DeviceAdmin, EntitlementAdmin, ImportReport,
   LanguageAdmin, LicenceCategory, MarkdownCheck, MediaAdmin, MockTestAdmin, MockTestConfigAdmin, PackageAdmin,
-  PackageWrite, Paged, PaymentAdmin, QuestionAdmin, QuestionDraft, QuestionListItem, QuestionStatus, ReleaseAdmin,
+  PackageWrite, Paged, PaymentAdmin, PaymentChannel, PaymentMethodAdmin, PaymentMethodWrite, PaymentSettingsAdmin,
+  QuestionAdmin, ReceivingAccountAdmin, ReceivingAccountWrite, QuestionDraft, QuestionListItem, QuestionStatus, ReleaseAdmin,
   SectionAdmin, SectionDraft, SignAdmin, SignCategoryAdmin, SignCategoryDraft, SignDraft, SystemConfigItem,
   TopicAdmin, TopicDraft, TranslationCoverage, TranslationEntity, TranslationView, UserActivity, UserDetail,
   UserListItem,
@@ -134,6 +135,15 @@ export const adminApi = {
   approvePayment: (id: number, reviewNote?: string) => post<PaymentAdmin>(`/api/v1/admin/billing/payments/${id}/approve`, { paymentId: id, reviewNote }),
   rejectPayment: (id: number, reviewNote?: string) => post<PaymentAdmin>(`/api/v1/admin/billing/payments/${id}/reject`, { paymentId: id, reviewNote }),
   billingSummary: (from?: string, to?: string) => get<BillingSummary>('/api/v1/admin/billing/summary', clean({ from, to })),
+
+  paymentSettings: () => get<PaymentSettingsAdmin>('/api/v1/admin/billing/payment-settings'),
+  setPaymentChannel: (channel: PaymentChannel, enabled: boolean) =>
+    put<PaymentSettingsAdmin>(`/api/v1/admin/billing/payment-channels/${channel}`, { enabled }),
+  updatePaymentMethod: (id: number, b: PaymentMethodWrite) => put<PaymentMethodAdmin>(`/api/v1/admin/billing/payment-methods/${id}`, b),
+  addReceivingAccount: (methodId: number, b: ReceivingAccountWrite) =>
+    post<ReceivingAccountAdmin>(`/api/v1/admin/billing/payment-methods/${methodId}/receiving-accounts`, b),
+  updateReceivingAccount: (id: number, b: ReceivingAccountWrite) => put<ReceivingAccountAdmin>(`/api/v1/admin/billing/receiving-accounts/${id}`, b),
+  deleteReceivingAccount: (id: number) => del(`/api/v1/admin/billing/receiving-accounts/${id}`),
 
   // ---------------------------------------------------------------- users
   users: async (f: { role?: string; status?: string; search?: string; page?: number; size?: number }) =>

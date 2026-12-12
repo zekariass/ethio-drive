@@ -65,6 +65,8 @@ public class BillingService {
     private final BillingProperties billingProperties;
     private final VerifyEtProperties verifyEtProperties;
     private final SubscriptionPackagePublicService subscriptionPackagePublicService;
+    private final PaymentSettingsService paymentSettingsService;
+    private final com.habeshadrive.theorytest.module.payment.gateway.VeritasAdapter veritasAdapter;
     @Value("${app.backend-base-url:}")
     private String backendBaseUrl;
 
@@ -79,7 +81,9 @@ public class BillingService {
         channelAvailability.put("MANUAL_TRANSFER", false);
 
         for (PaymentMethod method : methods) {
-            channelAvailability.put(method.getPaymentChannel(), true);
+            if (paymentSettingsService.isChannelEnabled(jurisdictionId, method.getPaymentChannel())) {
+                channelAvailability.put(method.getPaymentChannel(), true);
+            }
         }
 
         return List.of(
@@ -100,9 +104,10 @@ public class BillingService {
 
     @Transactional(readOnly = true)
     public ManualTransferOptionsResponse getManualTransferOptions(Long jurisdictionId) {
-        List<PaymentMethod> methods = paymentMethodRepository
-                .findByJurisdictionIdAndPaymentChannelAndIsActiveTrueOrderByDisplayOrderAsc(
-                        jurisdictionId, "MANUAL_TRANSFER");
+        List<PaymentMethod> methods = paymentSettingsService.isChannelEnabled(jurisdictionId, "MANUAL_TRANSFER")
+                ? paymentMethodRepository.findByJurisdictionIdAndPaymentChannelAndIsActiveTrueOrderByDisplayOrderAsc(
+                        jurisdictionId, "MANUAL_TRANSFER")
+                : List.of();
 
         List<SubscriptionPackage> packages = subscriptionPackageRepository
                 .findActiveByJurisdictionId(jurisdictionId);
@@ -120,6 +125,9 @@ public class BillingService {
     // ========== Payment Methods (MANUAL_TRANSFER only) ==========
 
     public List<PaymentMethodResponse> getPaymentMethods(Long jurisdictionId) {
+        if (!paymentSettingsService.isChannelEnabled(jurisdictionId, "MANUAL_TRANSFER")) {
+            return List.of();
+        }
         List<PaymentMethod> methods = paymentMethodRepository
                 .findByJurisdictionIdAndPaymentChannelAndIsActiveTrueOrderByDisplayOrderAsc(
                         jurisdictionId, "MANUAL_TRANSFER");
@@ -130,11 +138,6 @@ public class BillingService {
     }
 
     private PaymentMethodResponse toPaymentMethodResponse(PaymentMethod method) {
-        List<Map<String, Object>> verificationParams = null;
-        if (method.getVerificationParams() != null) {
-            // Convert the JSONB map to a list format for frontend
-            verificationParams = List.of(method.getVerificationParams());
-        }
 
         return PaymentMethodResponse.builder()
                 .id(method.getId())
@@ -143,7 +146,8 @@ public class BillingService {
                 .paymentChannel(method.getPaymentChannel())
                 .displayOrder(method.getDisplayOrder())
                 .paymentInstructions(method.getPaymentInstructions())
-                .verificationParams(verificationParams)
+                .verificationParams(method.getVerificationParams())
+                .receivingAccounts(paymentSettingsService.publicViewsFor(method.getId()))
                 .supportsOnlineVerification(method.getSupportsOnlineVerification())
                 .supportsManualReview(method.getSupportsManualReview())
                 .build();
@@ -191,6 +195,9 @@ public class BillingService {
         Jurisdiction jurisdiction = jurisdictionRepository.findById(pkg.getJurisdictionId())
                 .orElseThrow(() -> new ResourceNotFoundException("Jurisdiction", "id",
                         pkg.getJurisdictionId().toString()));
+        if (!paymentSettingsService.isChannelEnabled(jurisdiction.getId(), "ONLINE_PAYMENT")) {
+            throw new BadRequestException("Online payment is not available at the moment");
+        }
         // The active online payment method (one at most, enforced by a DB index)
         PaymentMethod paymentMethod = paymentMethodRepository.findActiveOnlinePaymentMethod()
                 .orElseThrow(() -> new BadRequestException("No active online payment method configured"));
@@ -279,6 +286,9 @@ public class BillingService {
         PaymentMethod paymentMethod = validateManualPaymentMethod(request.getPaymentMethodId());
         SubscriptionPackage pkg = validateActivePackage(request.getSubscriptionPackageId());
         Jurisdiction jurisdiction = resolveJurisdiction(pkg, paymentMethod);
+        if (!paymentSettingsService.isChannelEnabled(jurisdiction.getId(), "MANUAL_TRANSFER")) {
+            throw new BadRequestException("Direct transfer payment is not available at the moment");
+        }
 
         if (request.getIdempotencyKey() != null) {
             Optional<Payment> existing = paymentRepository.findByUserIdAndIdempotencyKey(userId, request.getIdempotencyKey());
@@ -300,7 +310,7 @@ public class BillingService {
                 .amountMinor((long) pkg.effectivePriceMinor(Instant.now()))
                 .currency(pkg.getCurrency())
                 .status("verification_pending")
-                .verificationMode("verify_et")
+                .verificationMode(verificationMode())
                 .subscriptionPeriodSnapshot(pkg.getPeriod())
                 .durationMonthsSnapshot(pkg.getDurationMonths())
                 .paymentInstructionSnapshot(instructionSnapshot)
@@ -356,6 +366,35 @@ public class BillingService {
             throw new BadRequestException("Payment has no associated method");
         }
 
+        Map<String, Object> submissionSnapshot = new HashMap<>();
+        submissionSnapshot.put("reference", request.getReference());
+        submissionSnapshot.put("submitted_at", Instant.now().toString());
+        if (request.getAdditionalFields() != null) {
+            submissionSnapshot.put("additional_fields", request.getAdditionalFields());
+        }
+        payment.setVerificationSubmissionSnapshot(submissionSnapshot);
+        payment = paymentRepository.save(payment);
+
+        String verifier = verifierProvider();
+        if ("VERITAS".equals(verifier)) {
+            return submitToVeritas(payment, method, request);
+        }
+        if (!"VERIFY_ET".equals(verifier)) {
+            PaymentVerification manual = PaymentVerification.builder()
+                    .payment(payment)
+                    .providerCode("manual_review")
+                    .bankCode(method.getVerificationRail() != null ? method.getVerificationRail() : method.getCode())
+                    .providerIdempotencyKey("billing-payment-" + payment.getId() + "-" + UUID.randomUUID())
+                    .clientSubmissionKey(request.getSubmissionKey())
+                    .requestPayload(Map.of("reference", request.getReference()))
+                    .providerProcessingStatus("submitted")
+                    .build();
+            paymentVerificationRepository.save(manual);
+            log.info("Verifier disabled (provider={}) — payment {} left for admin review", verifier, payment.getId());
+            return toVerificationSubmissionResponse(payment,
+                    "Your payment is pending review. You will be notified once processed.");
+        }
+
         String bankCode = method.getProviderCode() != null ? method.getProviderCode() : method.getCode();
         Map<String, Object> bankPayload = verifyEtAdapter.buildBankPayload(
                 bankCode,
@@ -365,15 +404,6 @@ public class BillingService {
         if (request.getAdditionalFields() != null) {
             bankPayload.putAll(request.getAdditionalFields());
         }
-
-        Map<String, Object> submissionSnapshot = new HashMap<>();
-        submissionSnapshot.put("reference", request.getReference());
-        submissionSnapshot.put("submitted_at", Instant.now().toString());
-        if (request.getAdditionalFields() != null) {
-            submissionSnapshot.put("additional_fields", request.getAdditionalFields());
-        }
-        payment.setVerificationSubmissionSnapshot(submissionSnapshot);
-        payment = paymentRepository.save(payment);
 
         PaymentVerification verification = PaymentVerification.builder()
                 .payment(payment)
@@ -427,6 +457,115 @@ public class BillingService {
                 resolveVerificationMessage(payment.getStatus(), result), failureReason);
     }
 
+    /**
+     * Veritas: one synchronous receipt check, then the usual finalization (amount, our receiving
+     * account, receipt date, receipt not used before). Without an API key, or for a method with no
+     * Veritas rail, the payment waits for admin review.
+     */
+    private VerificationSubmissionResponse submitToVeritas(Payment payment, PaymentMethod method,
+                                                           SubmitManualVerificationRequest request) {
+        String rail = method.getVerificationRail() != null ? method.getVerificationRail().trim().toUpperCase() : null;
+        String accountSuffix = firstNonBlank(request.getAccountSuffix(),
+                field(request.getAdditionalFields(), "account_suffix", "accountSuffix", "suffix"));
+        String phone = firstNonBlank(request.getPhoneNumber(),
+                field(request.getAdditionalFields(), "phone_number", "phoneNumber", "phone"));
+
+        boolean railOk = rail != null && com.habeshadrive.theorytest.module.payment.gateway.VeritasAdapter.RAILS.contains(rail);
+        com.habeshadrive.theorytest.module.payment.gateway.VeritasAdapter.Submission submission =
+                new com.habeshadrive.theorytest.module.payment.gateway.VeritasAdapter.Submission(
+                        rail, request.getReference(), accountSuffix, phone);
+
+        Map<String, Object> requestPayload = new HashMap<>();
+        requestPayload.put("rail", rail);
+        if (railOk) {
+            com.habeshadrive.theorytest.module.payment.gateway.VeritasAdapter.Call call = veritasAdapter.buildCall(submission);
+            requestPayload.put("path", call.path());
+            requestPayload.putAll(call.body());
+        } else {
+            requestPayload.put("reference", request.getReference());
+        }
+
+        PaymentVerification verification = PaymentVerification.builder()
+                .payment(payment)
+                .providerCode(com.habeshadrive.theorytest.module.payment.gateway.VeritasAdapter.PROVIDER_CODE)
+                .bankCode(rail != null ? rail : method.getCode())
+                .providerIdempotencyKey("billing-payment-" + payment.getId() + "-" + UUID.randomUUID())
+                .clientSubmissionKey(request.getSubmissionKey())
+                .requestPayload(requestPayload)
+                .providerProcessingStatus("submitted")
+                .build();
+        verification = paymentVerificationRepository.save(verification);
+
+        if (!railOk || !veritasAdapter.isConfigured()) {
+            log.info("Veritas {} — payment {} left in verification_pending for admin review",
+                    railOk ? "not configured" : "has no rail for method " + method.getCode(), payment.getId());
+            return toVerificationSubmissionResponse(payment,
+                    "Your payment is pending review. You will be notified once processed.");
+        }
+
+        NormalizedVerifyEtResult result = veritasAdapter.verify(submission);
+        if (result.isSuccessful()) {
+            result.setSettlementAccountMatch(com.habeshadrive.theorytest.module.payment.gateway.ReceivingAccountMatcher.match(
+                    result.getReceiverAccount(), result.getReceiverName(),
+                    paymentSettingsService.activeAccounts(method.getId())));
+        }
+        if (result.getRawPayload() != null) {
+            verification.setInitialResponsePayload(result.getRawPayload());
+        }
+        verification.setProviderProcessingStatus(result.getProcessingStatus());
+        paymentVerificationRepository.save(verification);
+
+        FinalizationResult finalization = paymentFinalizationService.applyTerminalVerification(
+                verification.getId(), result, PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
+        payment = paymentRepository.findById(payment.getId()).orElse(payment);
+        String failureReason = finalization.getReason() != null ? finalization.getReason() : result.getErrorCode();
+        boolean verifierProblem = com.habeshadrive.theorytest.module.payment.gateway.VeritasAdapter.isVerifierProblem(result.getErrorCode());
+
+        // The receipt itself was rejected (not found, wrong format, not completed): close this attempt so it
+        // does not wait in the admin queue; the learner corrects the details and submits again.
+        // When Veritas itself failed, the payment stays verification_pending for an admin to check.
+        if ("verification_pending".equals(payment.getStatus()) && failureReason != null && !verifierProblem) {
+            payment.setStatus("failed");
+            payment.setFailedAt(Instant.now());
+            payment.setVerificationFailureCode(failureReason);
+            payment = paymentRepository.save(payment);
+        }
+
+        String message;
+        if (verifierProblem) {
+            message = "We could not check your receipt right now. Our team will review it, or try again in a few minutes.";
+        } else {
+            message = resolveVerificationMessage(payment.getStatus(), result);
+        }
+        return toVerificationSubmissionResponse(payment, message, failureReason);
+    }
+
+    private String verifierProvider() {
+        String p = billingProperties.getVerifier() != null ? billingProperties.getVerifier().getProvider() : null;
+        return p == null || p.isBlank() ? "VERITAS" : p.trim().toUpperCase();
+    }
+
+    private String verificationMode() {
+        return switch (verifierProvider()) {
+            case "VERITAS" -> "veritas";
+            case "VERIFY_ET" -> "verify_et";
+            default -> "manual_review";
+        };
+    }
+
+    private static String field(Map<String, Object> fields, String... names) {
+        if (fields == null) return null;
+        for (String n : names) {
+            Object v = fields.get(n);
+            if (v != null && !v.toString().isBlank()) return v.toString().trim();
+        }
+        return null;
+    }
+
+    private static String firstNonBlank(String a, String b) {
+        return a != null && !a.isBlank() ? a.trim() : b;
+    }
+
     @Transactional
     public VerificationSubmissionResponse submitVerification(UUID userId, SubmitVerificationRequest request) {
         CreateManualPaymentRequest createRequest = CreateManualPaymentRequest.builder()
@@ -452,6 +591,7 @@ public class BillingService {
             case "expired" -> "Payment has expired";
             case "review_required" -> "Payment is under review";
             case "verification_pending" -> "Verification is being processed";
+            case "failed" -> "Payment could not be verified";
             default -> "Verification submitted";
         };
     }
@@ -600,8 +740,7 @@ public class BillingService {
                 .method(payment.getCheckoutMethod())
                 .gatewayReference(payment.getGatewayReference())
                 .paymentExpiresAt(payment.getPaymentExpiresAt())
-                .verificationParams(method != null && method.getVerificationParams() != null
-                        ? List.of(method.getVerificationParams()) : null)
+                .verificationParams(method != null ? method.getVerificationParams() : null)
                 .build();
     }
 
@@ -632,8 +771,7 @@ public class BillingService {
             builder.paymentMethodCode(payment.getPaymentMethodRef().getCode())
                     .paymentMethodDisplayName(payment.getPaymentMethodRef().getDisplayName())
                     .paymentInstructions(payment.getPaymentMethodRef().getPaymentInstructions())
-                    .verificationParams(payment.getPaymentMethodRef().getVerificationParams() != null
-                            ? List.of(payment.getPaymentMethodRef().getVerificationParams()) : null);
+                    .verificationParams(payment.getPaymentMethodRef().getVerificationParams());
         }
 
         if (payment.getEntitlement() != null) {
