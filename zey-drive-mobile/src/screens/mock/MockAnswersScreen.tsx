@@ -18,7 +18,7 @@ import {
   Text,
   type OptionState,
 } from "@/components/ui";
-import { MediaImage } from "@/components/media/MediaImage";
+import { QuestionImage } from "@/components/media/QuestionImage";
 import { MarkdownView } from "@/components/markdown/MarkdownView";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { contentRepo, resolveMedia, useLocalQuery, userRepo, type QuestionRow } from "@/offline";
@@ -178,11 +178,7 @@ export function MockAnswersScreen() {
           {q.text}
         </Text>
         {q.mediaKey ? (
-          <View className="items-center">
-            <View style={{ width: "70%", maxWidth: 280 }}>
-              <MediaImage mediaKey={q.mediaKey} alt={t("mockOffline.common.questionImage")} zoomable />
-            </View>
-          </View>
+          <QuestionImage mediaKey={q.mediaKey} alt={t("mockOffline.common.questionImage")} />
         ) : null}
         <View className="gap-3">
           {order.map((oid, i) => {

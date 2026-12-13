@@ -17,7 +17,7 @@ import {
   Text,
   type OptionState,
 } from "@/components/ui";
-import { MediaImage } from "@/components/media/MediaImage";
+import { QuestionImage } from "@/components/media/QuestionImage";
 import { AnswerFeedback } from "@/components/practice/AnswerFeedback";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import {
@@ -258,11 +258,7 @@ export function PracticeSessionScreen() {
         </Text>
 
         {imageSource ? (
-          <View className="items-center">
-            <View className="w-full max-w-[260px] rounded-card bg-surface p-3 dark:bg-surface-dark">
-              <MediaImage mediaKey={imageSource} alt={t("practiceOffline.session.imageAlt")} />
-            </View>
-          </View>
+          <QuestionImage mediaKey={imageSource} alt={t("practiceOffline.session.imageAlt")} maxWidth={260} />
         ) : null}
 
         <View className="gap-3" accessibilityRole="radiogroup">

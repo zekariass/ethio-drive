@@ -15,6 +15,8 @@ export interface MediaImageProps {
   aspectRatio?: number;
   /** fixed size (square) instead of full width */
   size?: number;
+  /** fixed pixel width; the height follows the image's aspect ratio (never wider than this) */
+  width?: number;
   /** tap opens a full-screen pinch-zoom viewer (default true) */
   zoomable?: boolean;
   className?: string;
@@ -32,6 +34,7 @@ export function MediaImage({
   alt,
   aspectRatio,
   size,
+  width,
   zoomable = true,
   className,
   style,
@@ -55,7 +58,11 @@ export function MediaImage({
     if (uri) Image.getSize(uri, (w, h) => h > 0 && setRatio(w / h), () => {});
   }, [source, aspectRatio]);
 
-  const dims = size ? { width: size, height: size } : { width: "100%" as const, aspectRatio: ratio ?? 1 };
+  const dims = size
+    ? { width: size, height: size }
+    : width
+      ? { width, height: width / (ratio ?? 1) }
+      : { width: "100%" as const, aspectRatio: ratio ?? 1 };
 
   if (!source || failed) {
     return (
@@ -79,7 +86,7 @@ export function MediaImage({
     />
   );
 
-  if (!zoomable) return <View className={className}>{img}</View>;
+  if (!zoomable) return <View className={className} style={width ? { width } : undefined}>{img}</View>;
 
   return (
     <>
@@ -88,6 +95,7 @@ export function MediaImage({
         accessibilityRole="imagebutton"
         accessibilityLabel={alt ? `${alt}. ${t("media.tapToZoom")}` : t("media.tapToZoom")}
         className={cn("active:opacity-80", className)}
+        style={width ? { width } : undefined}
       >
         {img}
       </Pressable>

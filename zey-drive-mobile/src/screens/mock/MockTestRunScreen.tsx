@@ -17,7 +17,7 @@ import {
   Text,
   cn,
 } from "@/components/ui";
-import { MediaImage } from "@/components/media/MediaImage";
+import { QuestionImage } from "@/components/media/QuestionImage";
 import { MockTimer, TIMER_DANGER_SEC, TIMER_WARN_SEC } from "@/components/mock/MockTimer";
 import { QuestionGrid, QuestionGridLegend } from "@/components/mock/QuestionGrid";
 import { finishedMockSessions, resetToResults, secondsLeft } from "@/components/mock/mockUtils";
@@ -290,11 +290,7 @@ export function MockTestRunScreen() {
           {q.text}
         </Text>
         {q.mediaKey ? (
-          <View className="items-center">
-            <View style={{ width: "70%", maxWidth: 280 }}>
-              <MediaImage mediaKey={q.mediaKey} alt={t("mockOffline.common.questionImage")} />
-            </View>
-          </View>
+          <QuestionImage mediaKey={q.mediaKey} alt={t("mockOffline.common.questionImage")} />
         ) : null}
         <View className="gap-3">
           {optionIds.map((oid, i) => {
