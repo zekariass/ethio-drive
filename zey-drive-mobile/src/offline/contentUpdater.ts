@@ -5,6 +5,9 @@
  *     sha256 check, gunzip, import into a staging DB.
  *  3. Atomic swap into content.db, then download missing/changed media.
  * Respects the "Wi-Fi only" setting (NetInfo) for automatic downloads.
+ *
+ * A pack holds one language. Changing the content language calls
+ * `syncContentLanguage`, which is never held back by the 12 h check interval.
  */
 import NetInfo from "@react-native-community/netinfo";
 import Constants from "expo-constants";
@@ -63,24 +66,38 @@ async function networkAllows(allowCellular: boolean): Promise<void> {
   }
 }
 
+/** True when the manifest describes a newer pack, or one in another language, than the installed pack. */
+function needsInstall(manifest: ContentManifest, installed: { version: number; lang: string } | null): boolean {
+  return !installed || manifest.lang !== installed.lang || manifest.version > installed.version;
+}
+
 /** Restore manifest-derived state (remote media base, available version) at boot. */
-export async function hydrateUpdaterState(): Promise<void> {
+export async function hydrateUpdaterState(lang: string): Promise<void> {
   const manifest = await getMetaJson<ContentManifest | null>(META.manifestJson, null);
   if (manifest?.mediaBaseUrl) setRemoteMediaBase(manifest.mediaBaseUrl);
+  if (!manifest || (await getLastCheckLang()) !== lang) return; // the manifest answers for another language
   const installed = await getInstalledPackInfo();
-  if (manifest && installed && manifest.version > installed.version) {
+  if (installed && needsInstall(manifest, installed)) {
     useOfflineStore.getState().setUpdate({ availableVersion: manifest.version, availableSize: manifest.size });
   }
 }
 
+/** Language of the last check; installs from before this key existed only ever held the installed language. */
+async function getLastCheckLang(): Promise<string | null> {
+  return (await getMeta(META.lastCheckLang)) ?? (await getInstalledPackInfo())?.lang ?? null;
+}
+
 /**
  * Fetch the manifest. Returns it when an install is warranted (newer version or
- * a different language), otherwise null. 304 → null.
+ * a different language), otherwise null. 304 → null. The check interval applies
+ * per language: the first check after a language change always goes out.
  */
 export async function checkForUpdate(lang: string, opts: { force?: boolean } = {}): Promise<ContentManifest | null> {
   const store = useOfflineStore.getState();
   const last = (await getMetaNumber(META.lastUpdateCheck)) ?? 0;
-  if (!opts.force && Date.now() - last < AUTO_CHECK_INTERVAL_MS) {
+  const checkedThisLang = (await getLastCheckLang()) === lang;
+  if (!checkedThisLang) store.setUpdate({ availableVersion: null, availableSize: null }); // belongs to the old language
+  if (!opts.force && checkedThisLang && Date.now() - last < AUTO_CHECK_INTERVAL_MS) {
     return store.update.availableVersion != null ? await getMetaJson<ContentManifest | null>(META.manifestJson, null) : null;
   }
   store.setUpdate({ checking: true, error: null });
@@ -95,6 +112,7 @@ export async function checkForUpdate(lang: string, opts: { force?: boolean } = {
       timeout: 15000,
     });
     await setMeta(META.lastUpdateCheck, Date.now());
+    await setMeta(META.lastCheckLang, lang);
     if (res.status === 304) {
       store.setUpdate({ checking: false });
       return null;
@@ -106,7 +124,7 @@ export async function checkForUpdate(lang: string, opts: { force?: boolean } = {
     await setMetaJson(META.manifestJson, manifest);
     setRemoteMediaBase(manifest.mediaBaseUrl ?? null);
 
-    const needs = !installed || manifest.lang !== installed.lang || manifest.version > installed.version;
+    const needs = needsInstall(manifest, installed);
     store.setUpdate({
       checking: false,
       availableVersion: needs ? manifest.version : null,
@@ -214,11 +232,20 @@ export async function syncMedia(manifest: ContentManifest): Promise<{ downloaded
   return { downloaded, failed };
 }
 
+let installing: Promise<unknown> = Promise.resolve();
+
 /**
  * Download, verify and install a pack, then its media. `allowCellular` is set
  * by an explicit user action on the Downloads screen.
  */
-export async function installUpdate(manifest: ContentManifest, opts: { allowCellular?: boolean } = {}): Promise<number> {
+export function installUpdate(manifest: ContentManifest, opts: { allowCellular?: boolean } = {}): Promise<number> {
+  // One install at a time: every install uses the same temporary file and staging database.
+  const run = installing.then(() => doInstall(manifest, opts));
+  installing = run.catch(() => {});
+  return run;
+}
+
+async function doInstall(manifest: ContentManifest, opts: { allowCellular?: boolean }): Promise<number> {
   const store = useOfflineStore.getState();
   const appVersion = Constants.expoConfig?.version ?? "0.0.0";
   if (manifest.minAppVersion && compareVersions(appVersion, manifest.minAppVersion) < 0) {
@@ -244,16 +271,49 @@ export async function installUpdate(manifest: ContentManifest, opts: { allowCell
   }
 }
 
-/** Background: check (throttled) and auto-install when the network setting allows. Never throws. */
-export async function autoUpdate(lang: string): Promise<void> {
-  try {
-    const manifest = await checkForUpdate(lang);
-    if (manifest) await installUpdate(manifest, { allowCellular: false });
-    else {
-      const cached = await getMetaJson<ContentManifest | null>(META.manifestJson, null);
-      if (cached) await syncMedia(cached);
+export type ContentSyncResult =
+  | { status: "installed" | "current" | "superseded" | "failed" }
+  /** A pack is waiting, but the network setting does not allow an automatic download. */
+  | { status: "wifiOnly"; manifest: ContentManifest };
+
+let wantedLang: string | null = null;
+let syncing: Promise<unknown> = Promise.resolve();
+
+/**
+ * Bring the installed pack in line with the content language: check, then
+ * install when the network setting allows. Calls run one after another; when the
+ * language changes again meanwhile, the older call gives up. Never throws: a
+ * failed attempt is retried on the next call (app start or network change).
+ */
+export function syncContentLanguage(lang: string): Promise<ContentSyncResult> {
+  wantedLang = lang;
+  const run = syncing.then(async (): Promise<ContentSyncResult> => {
+    if (wantedLang !== lang) return { status: "superseded" };
+    let manifest: ContentManifest | null = null;
+    try {
+      manifest = await checkForUpdate(lang);
+      if (!manifest) return { status: "current" };
+      if (wantedLang !== lang) return { status: "superseded" };
+      await installUpdate(manifest, { allowCellular: false });
+      return { status: "installed" };
+    } catch (e) {
+      if (manifest && e instanceof UpdateBlockedError && e.code === "wifiOnly") return { status: "wifiOnly", manifest };
+      if (__DEV__ && !(e instanceof UpdateBlockedError)) console.log("[content] update skipped:", e);
+      return { status: "failed" };
     }
+  });
+  syncing = run;
+  return run;
+}
+
+/** Background, at app start: update the pack, or fetch media that is still missing. Never throws. */
+export async function autoUpdate(lang: string): Promise<void> {
+  const { status } = await syncContentLanguage(lang);
+  if (status !== "current") return;
+  try {
+    const cached = await getMetaJson<ContentManifest | null>(META.manifestJson, null);
+    if (cached) await syncMedia(cached);
   } catch (e) {
-    if (__DEV__ && !(e instanceof UpdateBlockedError)) console.log("[content] auto update skipped:", e);
+    if (__DEV__) console.log("[content] media sync skipped:", e);
   }
 }

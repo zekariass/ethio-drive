@@ -136,6 +136,8 @@ export interface QuestionAdmin {
   active?: boolean;
   text: LangMap;
   options: OptionAdmin[];
+  /** Id for the translation API (`explanations`); absent when the question has no explanation. */
+  explanationId?: number;
   explanation?: LangMap;
   createdAt?: string;
   updatedAt?: string;

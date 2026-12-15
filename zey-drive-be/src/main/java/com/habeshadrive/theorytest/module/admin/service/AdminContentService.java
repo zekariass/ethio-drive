@@ -60,7 +60,7 @@ public class AdminContentService {
 
     @Transactional
     public TopicAdmin createTopic(TopicDraft d) {
-        return topic(writer.upsertTopic(d, null, null), countsByTopic(), null);
+        return topic(writer.upsertTopic(d, null, null, false), countsByTopic(), null);
     }
 
     @Transactional
@@ -70,7 +70,7 @@ public class AdminContentService {
             c.setParentCategory(null); // parentCode "" = make level 1
             d.setParentCode(null);
         }
-        return topic(writer.upsertTopic(d, c, null), countsByTopic(), null);
+        return topic(writer.upsertTopic(d, c, null, false), countsByTopic(), null);
     }
 
     @Transactional
@@ -130,12 +130,12 @@ public class AdminContentService {
 
     @Transactional
     public BookAdmin createBook(BookDraft d) {
-        return book(writer.upsertBook(d, null), 0, null);
+        return book(writer.upsertBook(d, null, false), 0, null);
     }
 
     @Transactional
     public BookAdmin updateBook(Long id, BookDraft d) {
-        return book(writer.upsertBook(d, findBook(id)), 0, null);
+        return book(writer.upsertBook(d, findBook(id), false), 0, null);
     }
 
     @Transactional
@@ -162,12 +162,12 @@ public class AdminContentService {
 
     @Transactional
     public SectionAdmin createSection(SectionDraft d) {
-        return section(writer.upsertSection(d, null), true, 0L, null);
+        return section(writer.upsertSection(d, null, false), true, 0L, null);
     }
 
     @Transactional
     public SectionAdmin updateSection(Long id, SectionDraft d) {
-        BookSection s = writer.upsertSection(d, findSection(id));
+        BookSection s = writer.upsertSection(d, findSection(id), false);
         return section(s, true, countsBySection().getOrDefault(s.getId(), 0L), null);
     }
 
@@ -205,14 +205,14 @@ public class AdminContentService {
 
     @Transactional
     public SignCategoryAdmin createSignCategory(SignCategoryDraft d) {
-        return signCategory(writer.upsertSignCategory(d, null), 0);
+        return signCategory(writer.upsertSignCategory(d, null, false), 0);
     }
 
     @Transactional
     public SignCategoryAdmin updateSignCategory(Long id, SignCategoryDraft d) {
         TrafficSignCategory c = signCategoryRepository.findByIdAndDeletedAtIsNull(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Sign category " + id + " not found"));
-        return signCategory(writer.upsertSignCategory(d, c), signRepository.findByCategoryIdAndDeletedAtIsNull(id).size());
+        return signCategory(writer.upsertSignCategory(d, c, false), signRepository.findByCategoryIdAndDeletedAtIsNull(id).size());
     }
 
     @Transactional
@@ -245,12 +245,12 @@ public class AdminContentService {
 
     @Transactional
     public SignAdmin createSign(SignDraft d) {
-        return sign(writer.upsertSign(d, null));
+        return sign(writer.upsertSign(d, null, false));
     }
 
     @Transactional
     public SignAdmin updateSign(Long id, SignDraft d) {
-        return sign(writer.upsertSign(d, findSign(id)));
+        return sign(writer.upsertSign(d, findSign(id), false));
     }
 
     @Transactional

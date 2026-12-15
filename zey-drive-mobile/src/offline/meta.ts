@@ -13,6 +13,7 @@ export const META = {
   manifestEtag: "content.manifestEtag",
   manifestJson: "content.manifest",
   lastUpdateCheck: "content.lastCheck", // epoch ms
+  lastCheckLang: "content.lastCheckLang", // content language of the last check (and of the cached manifest)
   wifiOnly: "content.wifiOnly", // "1" | "0"
   downloadResume: "content.downloadResume", // JSON { url, fileUri, resumeData, version }
   downloadedMedia: "content.media", // JSON { key: sha256 }

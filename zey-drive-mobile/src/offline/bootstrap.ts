@@ -62,12 +62,14 @@ async function boot(): Promise<void> {
 
   await loadLease();
   await hydrateSyncState();
-  await hydrateUpdaterState();
+  await useLanguageStore.getState().loadSelectedLanguage(); // the update check must use the learner's language
+  const language = useLanguageStore.getState().language;
+  await hydrateUpdaterState(language);
 
   if (!stopTriggers) stopTriggers = startSyncTriggers();
   // Network work is fire-and-forget: the app is fully usable offline from here.
   runSync("start").catch(() => {});
-  autoUpdate(useLanguageStore.getState().language ?? "am").catch(() => {});
+  autoUpdate(language).catch(() => {});
 }
 
 /** Idempotent; call once at app start (OfflineGate does). Retry after an error by calling again. */

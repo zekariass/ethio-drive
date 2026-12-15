@@ -21,16 +21,10 @@ import type { ContentManifest } from "@/offline/pack/types";
 import { useLanguageStore } from "@/store/language";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { SUPPORTED_LANGUAGES } from "@/i18n";
+import { formatBytes } from "@/utils/formatBytes";
 import type { AppNavigation } from "@/navigation/types";
 
 type DownloadError = "wifiOnly" | "appTooOld" | "offline" | "checkFailed" | "installFailed";
-
-/** "12.3 MB" / "850 KB". */
-function formatBytes(bytes: number | null | undefined): string | null {
-  if (bytes == null || !Number.isFinite(bytes) || bytes <= 0) return null;
-  if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
-  return `${Math.max(1, Math.round(bytes / 1024))} KB`;
-}
 
 function formatDateTime(ms: number | null, language: string): string | null {
   if (!ms) return null;

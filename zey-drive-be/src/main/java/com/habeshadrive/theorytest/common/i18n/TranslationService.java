@@ -55,6 +55,16 @@ public class TranslationService {
      */
     public <E extends Translatable<T>, T extends BaseTranslation> void applyMap(
             E entity, TranslationDescriptor<E, T> d, Map<String, ? extends Map<String, ?>> map) {
+        applyMap(entity, d, map, false);
+    }
+
+    /**
+     * @param imported true for content files: a new or changed translation without an explicit status becomes
+     *                 {@code draft}, so learners never see file text that nobody approved. Unchanged text keeps
+     *                 its status.
+     */
+    public <E extends Translatable<T>, T extends BaseTranslation> void applyMap(
+            E entity, TranslationDescriptor<E, T> d, Map<String, ? extends Map<String, ?>> map, boolean imported) {
         if (map == null) {
             return;
         }
@@ -81,7 +91,7 @@ public class TranslationService {
                 remove(entity, lang);
                 continue;
             }
-            upsert(entity, d, lang, fields, status);
+            upsert(entity, d, lang, fields, status, imported);
         }
     }
 
@@ -152,9 +162,20 @@ public class TranslationService {
         }
     }
 
-    /** Creates or updates one language row. Unknown field keys → 400. */
+    /**
+     * Creates or updates one language row. Unknown field keys → 400.
+     * The source hash of a translation moves to the current Amharic text only when the translation itself changes or
+     * the caller sends a status (an explicit confirmation). Re-sending the same text keeps the old hash, so a
+     * translation whose Amharic source changed stays stale.
+     */
     public <E extends Translatable<T>, T extends BaseTranslation> T upsert(
             E entity, TranslationDescriptor<E, T> d, String lang, Map<String, String> fields, String status) {
+        return upsert(entity, d, lang, fields, status, false);
+    }
+
+    private <E extends Translatable<T>, T extends BaseTranslation> T upsert(
+            E entity, TranslationDescriptor<E, T> d, String lang, Map<String, String> fields, String status,
+            boolean imported) {
         Language language = language(lang);
         if (status != null && !TranslationStatus.isValid(status)) {
             throw new BadRequestException("Invalid translation status: " + status);
@@ -166,6 +187,7 @@ public class TranslationService {
             row.setLanguage(language);
             row.setStatus(TranslationStatus.PUBLISHED);
         }
+        String before = created ? null : hash(d, row);
         if (fields != null) {
             for (Map.Entry<String, String> e : fields.entrySet()) {
                 FieldSpec<T> spec = d.fields().stream().filter(f -> f.matches(e.getKey())).findFirst()
@@ -180,13 +202,20 @@ public class TranslationService {
                 throw new BadRequestException("Field '" + spec.name() + "' is required for " + d.slug() + " [" + lang + "]");
             }
         }
+        String after = hash(d, row);
+        boolean changed = !after.equals(before);
+        boolean isSource = Boolean.TRUE.equals(language.getIsSource());
         if (status != null) {
             row.setStatus(status);
+        } else if (imported && changed && !isSource) {
+            row.setStatus(TranslationStatus.DRAFT);
         }
-        row.setTranslatedBy(currentUserId());
-        if (Boolean.TRUE.equals(language.getIsSource())) {
-            row.setSourceHash(hash(d, row));
-        } else {
+        if (changed || status != null) {
+            row.setTranslatedBy(currentUserId());
+        }
+        if (isSource) {
+            row.setSourceHash(after);
+        } else if (changed || status != null) {
             T src = entity.findTranslation(TextResolver.SOURCE_LANGUAGE).orElse(null);
             row.setSourceHash(src == null ? null : hash(d, src));
         }

@@ -482,7 +482,7 @@ function EntityEditor({ entity, id, lang, onSaved, onNext }: { entity: WorkEntit
     setStatus((c?.exists && c.status) || 'reviewed');
   }, [data.data, values, lang, fields]);
 
-  const dirty = !!values && (fields.some((f) => (values[f.key] ?? '') !== ((cur?.exists ? cur.fields?.[f.key] : '') ?? '')) || (cur?.exists && cur.status !== status));
+  const dirty = !!values && (fields.some((f) => (values[f.key] ?? '') !== ((cur?.exists ? cur.fields?.[f.key] : '') ?? '')) || (cur?.exists && (cur.status !== status || cur.isStale)));
   const missingRequired = !!values && fields.some((f) => !f.optional && !(values[f.key] ?? '').trim() && !!src?.fields?.[f.key]);
 
   const save = async (next = false) => {
@@ -578,18 +578,20 @@ interface QState {
   question: QuestionAdmin;
   qViews: TranslationView[];
   optViews: Record<number, TranslationView[]>;
+  explViews: TranslationView[];
 }
 
 function QuestionEditor({ id, lang, onSaved, onNext }: { id: number; lang: string; onSaved: (v: TranslationView[]) => void; onNext: () => void }) {
   const data = useLoad<QState>(async () => {
     const [question, qViews] = await Promise.all([adminApi.question(id), adminApi.translations('questions', id)]);
     const optViews: Record<number, TranslationView[]> = {};
-    await Promise.all(
-      question.options.filter((o) => o.id != null).map(async (o) => {
+    const [explViews] = await Promise.all([
+      question.explanationId != null ? adminApi.translations('explanations', question.explanationId) : Promise.resolve([]),
+      ...question.options.filter((o) => o.id != null).map(async (o) => {
         optViews[o.id!] = await adminApi.translations('options', o.id!);
       }),
-    );
-    return { question, qViews, optViews };
+    ]);
+    return { question, qViews, optViews, explViews };
   }, [id]);
 
   const [text, setText] = React.useState<string | null>(null);
@@ -608,7 +610,8 @@ function QuestionEditor({ id, lang, onSaved, onNext }: { id: number; lang: strin
         o[Number(oid)] = (v?.exists ? v.fields?.text : '') ?? '';
       }
       setOpts(o);
-      setExpl(d.question.explanation?.[lang] ?? '');
+      const ev = d.explViews.find((v) => v.lang === lang);
+      setExpl((ev?.exists ? ev.fields?.text : '') ?? '');
       setStatus((qv?.exists && qv.status) || 'reviewed');
     },
     [lang],
@@ -623,6 +626,10 @@ function QuestionEditor({ id, lang, onSaved, onNext }: { id: number; lang: strin
 
   const d = data.data;
   const qv = d?.qViews.find((v) => v.lang === lang);
+  const ev = d?.explViews.find((v) => v.lang === lang);
+  /** Send when the text or status changed, or to confirm that a stale translation is still right. */
+  const needsSave = (v: TranslationView | undefined, value: string, original: string) =>
+    !v?.exists || value !== original || v.status !== status || !!v.isStale;
   const origOpt = (oid: number) => {
     const v = d?.optViews[oid]?.find((x) => x.lang === lang);
     return (v?.exists ? v.fields?.text : '') ?? '';
@@ -634,7 +641,7 @@ function QuestionEditor({ id, lang, onSaved, onNext }: { id: number; lang: strin
     const tasks: Promise<unknown>[] = [];
     try {
       const qOrig = (qv?.exists ? qv.fields?.question : '') ?? '';
-      if (text.trim() && (text !== qOrig || (qv?.exists && qv.status !== status) || !qv?.exists)) {
+      if (text.trim() && needsSave(qv, text, qOrig)) {
         tasks.push(adminApi.putTranslation('questions', id, lang, { status, fields: { question: text } }));
       } else if (!text.trim() && qv?.exists) {
         tasks.push(adminApi.deleteTranslation('questions', id, lang));
@@ -643,17 +650,20 @@ function QuestionEditor({ id, lang, onSaved, onNext }: { id: number; lang: strin
         if (o.id == null) continue;
         const v = opts[o.id] ?? '';
         const ov = d.optViews[o.id]?.find((x) => x.lang === lang);
-        if (v.trim() && (v !== origOpt(o.id) || (ov?.exists && ov.status !== status) || !ov?.exists)) {
+        if (v.trim() && needsSave(ov, v, origOpt(o.id))) {
           tasks.push(adminApi.putTranslation('options', o.id, lang, { status, fields: { text: v } }));
         } else if (!v.trim() && ov?.exists) {
           tasks.push(adminApi.deleteTranslation('options', o.id, lang));
         }
       }
-      const explOrig = d.question.explanation?.[lang] ?? '';
-      if (expl !== explOrig && d.question.explanation?.am) {
-        // Explanations have no id in the admin API; they are saved through the question (status = published).
-        const map = { ...(d.question.explanation ?? {}), [lang]: expl };
-        tasks.push(adminApi.updateQuestion(id, { explanation: map } as unknown as Parameters<typeof adminApi.updateQuestion>[1]));
+      const explId = d.question.explanationId;
+      if (explId != null) {
+        const explOrig = (ev?.exists ? ev.fields?.text : '') ?? '';
+        if (expl.trim() && needsSave(ev, expl, explOrig)) {
+          tasks.push(adminApi.putTranslation('explanations', explId, lang, { status, fields: { text: expl } }));
+        } else if (!expl.trim() && ev?.exists) {
+          tasks.push(adminApi.deleteTranslation('explanations', explId, lang));
+        }
       }
       if (!tasks.length) {
         toast.info('No changes');
@@ -679,7 +689,7 @@ function QuestionEditor({ id, lang, onSaved, onNext }: { id: number; lang: strin
   if (!d || text === null) return <LoadingBlock rows={8} />;
 
   const q = d.question;
-  const anyStale = qv?.isStale || q.options.some((o) => o.id != null && d.optViews[o.id]?.find((x) => x.lang === lang)?.isStale);
+  const anyStale = qv?.isStale || ev?.isStale || q.options.some((o) => o.id != null && d.optViews[o.id]?.find((x) => x.lang === lang)?.isStale);
 
   return (
     <Panel
@@ -703,7 +713,7 @@ function QuestionEditor({ id, lang, onSaved, onNext }: { id: number; lang: strin
     >
       {anyStale && (
         <div className="mb-2 flex items-start gap-2 rounded-lg bg-destructive-soft px-3 py-2 text-sm text-destructive-soft-foreground">
-          <AlertTriangle className="mt-0.5 size-4 shrink-0" /> Some Amharic text changed after it was translated (marked below).
+          <AlertTriangle className="mt-0.5 size-4 shrink-0" /> Some Amharic text changed after it was translated (marked below). Compare and correct it, then save to clear the warning.
         </div>
       )}
       <Row label="Question" stale={qv?.isStale} source={<SourceValue field={{ key: 'question', label: 'Question', multiline: true }} value={q.text?.am} />}>
@@ -724,9 +734,8 @@ function QuestionEditor({ id, lang, onSaved, onNext }: { id: number; lang: strin
         );
       })}
       {q.explanation?.am ? (
-        <Row label="Explanation" source={<SourceValue field={{ key: 'text', label: 'Explanation', markdown: true }} value={q.explanation.am} />}>
+        <Row label="Explanation" stale={ev?.isStale} source={<SourceValue field={{ key: 'text', label: 'Explanation', markdown: true }} value={q.explanation.am} />}>
           <MarkdownEditor value={expl} onChange={setExpl} minHeight={200} defaultMode="write" previewSize="sm" />
-          <p className="text-[11px] text-subtle-foreground">Explanations are saved through the question and are published immediately (the status above does not apply).</p>
         </Row>
       ) : (
         <p className="pt-3 text-sm text-muted-foreground">This question has no Amharic explanation yet.</p>

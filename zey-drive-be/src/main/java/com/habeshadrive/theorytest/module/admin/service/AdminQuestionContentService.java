@@ -139,15 +139,16 @@ public class AdminQuestionContentService {
                     return new OptionAdmin(o.getId(), o.getPosition(), AdminContentService.texts(o, OptionTranslation::getText),
                             o.getIsCorrect(), key, mediaService.url(key));
                 }).toList();
-        Map<String, String> explanation = explanationRepository.findByQuestionIdInAndDeletedAtIsNull(List.of(q.getId())).stream()
-                .findFirst().map(e -> AdminContentService.texts(e, ExplanationTranslation::getBody)).orElse(Map.of());
+        Explanation e = explanationRepository.findByQuestionIdInAndDeletedAtIsNull(List.of(q.getId())).stream()
+                .findFirst().orElse(null);
+        Map<String, String> explanation = e == null ? Map.of() : AdminContentService.texts(e, ExplanationTranslation::getBody);
         String key = q.getMediaAsset() == null ? null : q.getMediaAsset().getKey();
         return new QuestionAdmin(q.getId(), q.getCode(), q.getQuestionType(), q.getCategory().getId(), q.getCategory().getCode(),
                 q.getSections().stream().sorted(Comparator.comparing(s -> PublicContentService.numberKey(s.getNumber())))
                         .map(BookSection::getId).toList(),
                 sectionNumbers(q), q.getDifficulty(), q.getShuffleOptions(), key, mediaService.url(key), q.getStatus(),
                 q.getSourceRef(), q.getActive(), AdminContentService.texts(q, QuestionTranslation::getQuestionText), options,
-                explanation, q.getCreatedAt(), q.getUpdatedAt());
+                e == null ? null : e.getId(), explanation, q.getCreatedAt(), q.getUpdatedAt());
     }
 
     private static List<String> sectionNumbers(Question q) {

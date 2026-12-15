@@ -22,7 +22,15 @@ export { runSync, hasServerSession } from "./sync";
 export type { SyncReason, SyncResult } from "./sync";
 export { fetchLease, loadLease, getDeviceId, DeviceRevokedError } from "./lease";
 export type { LeaseClaims, LeaseStatus } from "./lease";
-export { checkForUpdate, installUpdate, getWifiOnly, setWifiOnly, UpdateBlockedError } from "./contentUpdater";
+export {
+  checkForUpdate,
+  installUpdate,
+  syncContentLanguage,
+  getWifiOnly,
+  setWifiOnly,
+  UpdateBlockedError,
+} from "./contentUpdater";
+export type { ContentSyncResult } from "./contentUpdater";
 export { enqueue } from "./outbox";
 export type { OutboxType, OutboxPayloads } from "./outbox";
 export { META, getMeta, setMeta, getMetaNumber } from "./meta";

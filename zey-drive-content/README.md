@@ -103,6 +103,10 @@ The body, in the Markdown dialect below.
 
 - The parent of a section comes from its number: the parent of `1.1.1` is `1.1`, and `1.1` has no parent inside chapter 1.
 - **Translations of a section** go in a sibling file `1.1.1.om.md` (or `.ti.md`, `.en.md`). It has the same front matter `number` and its own `title: { om: "…" }`.
+- **Imported translations are drafts.** Learners don't see a new or changed translation from these files until a reviewer sets it to **published** on the backoffice Translations page. Importing unchanged text again keeps its status.
+- **Correct translations in these files, not only in the backoffice.** The files win: the next import puts the file's text back and makes it a draft again.
+- **When the Amharic changes,** its translations are marked stale until someone corrects them, or saves them again to confirm they are still right.
+- Use the agreed terms in `GLOSSARY.md`.
 
 ### Free and paid content
 

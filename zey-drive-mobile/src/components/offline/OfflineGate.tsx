@@ -5,6 +5,7 @@ import { BookOpenCheck, TriangleAlert } from "lucide-react-native";
 import { useTranslation } from "react-i18next";
 import { Button, Text } from "@/components/ui";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
+import { useContentLanguageSync } from "@/hooks/useContentLanguageSync";
 import { bootstrapOffline, useOfflineStore } from "@/offline";
 
 const TRACK_WIDTH = 200;
@@ -25,6 +26,7 @@ export function OfflineGate({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     bootstrapOffline();
   }, []);
+  useContentLanguageSync();
 
   if (contentReady) return <>{children}</>;
 

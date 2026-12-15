@@ -51,8 +51,8 @@ public final class AdminContentDtos {
     public record QuestionAdmin(Long id, String code, String type, Long topicId, String topicCode, List<Long> sectionIds,
                                 List<String> sectionNumbers, Integer difficulty, Boolean shuffleOptions, String media,
                                 String mediaUrl, String status, String sourceRef, Boolean active, Map<String, String> text,
-                                List<OptionAdmin> options, Map<String, String> explanation, Instant createdAt,
-                                Instant updatedAt) {
+                                List<OptionAdmin> options, Long explanationId, Map<String, String> explanation,
+                                Instant createdAt, Instant updatedAt) {
     }
 
     @Builder

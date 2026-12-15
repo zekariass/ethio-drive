@@ -430,7 +430,7 @@ public class ContentImportService {
         for (Located<BookDraft> l : p.books) {
             r.currentFile = l.file();
             r.created("books", bookRepository.findByCode(l.draft().getCode()).isEmpty());
-            writer.upsertBook(l.draft(), bookRepository.findByCode(l.draft().getCode()).orElse(null));
+            writer.upsertBook(l.draft(), bookRepository.findByCode(l.draft().getCode()).orElse(null), true);
         }
         writer.flush();
         List<Located<SectionDraft>> sections = new ArrayList<>(p.sections);
@@ -441,7 +441,7 @@ public class ContentImportService {
             SectionDraft d = l.draft();
             var existing = sectionRepository.findByNumber(d.getNumber()).orElse(null);
             r.created("sections", existing == null);
-            writer.upsertSection(d, existing);
+            writer.upsertSection(d, existing, true);
             writer.flush();
         }
         // level-1 topics first so children can reference them
@@ -459,7 +459,7 @@ public class ContentImportService {
             if (d.getLicenceCategories() == null) {
                 d.setLicenceCategories(List.of());
             }
-            writer.upsertTopic(d, existing, warnings);
+            writer.upsertTopic(d, existing, warnings, true);
             writer.flush();
         }
         for (Located<SignCategoryDraft> l : p.signCategories) {
@@ -469,7 +469,7 @@ public class ContentImportService {
             if (d.getMedia() == null && existing != null) {
                 d.setMedia("");
             }
-            writer.upsertSignCategory(d, existing);
+            writer.upsertSignCategory(d, existing, true);
         }
         writer.flush();
         for (Located<SignDraft> l : p.signs) {
@@ -477,7 +477,7 @@ public class ContentImportService {
             SignDraft d = l.draft();
             var existing = signRepository.findByCode(d.getCode()).orElse(null);
             r.created("signs", existing == null);
-            writer.upsertSign(d, existing);
+            writer.upsertSign(d, existing, true);
         }
         writer.flush();
         for (Located<QuestionDraft> l : p.questions) {

@@ -161,6 +161,9 @@ Nothing else is allowed: no raw HTML except `<br>` inside table cells. *(BE-2)* 
   - Public endpoints serve only `questions.status = 'published'`.
   - Admin-created questions default to `published`; the importer may create `draft`.
   - Non-`am` translations are served only when `status = 'published'`.
+  - The importer stores a new or changed non-`am` translation as `draft`; unchanged text keeps its status. Text saved in the backoffice is `published` unless a status is sent.
+  - `source_hash` moves to the current `am` text only when the translation's text changes or a status is sent, so an import cannot hide a stale translation.
+  - `QuestionAdmin` has `explanationId`, for `/admin/explanations/{id}/translations`.
 - **Licence category codes:** `MOTO, AUTO (default), TAXI1, TAXI2, PUBLIC1, PUBLIC2, DRY1, DRY2, LIQUID1, LIQUID2`.
 - **Offline tables:**
   - `devices(id BIGSERIAL, user_id, device_uuid UUID, platform, model, app_version, first_seen, last_seen, revoked_at, UNIQUE(user_id, device_uuid))`.

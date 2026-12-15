@@ -23,6 +23,8 @@ import static com.habeshadrive.theorytest.module.content.service.ContentDrafts.b
  * Creates and updates content from {@link ContentDrafts}. Used by the admin API and the importer, so both apply
  * the same rules. Every method validates its input and throws {@link ContentValidationException} on violations.
  * Null draft fields leave the stored value unchanged (except where noted).
+ * <p>{@code importMode} is true for the importer: new or changed translations (non-Amharic text) are stored as
+ * drafts that a reviewer publishes in the backoffice.
  */
 @Service
 @RequiredArgsConstructor
@@ -70,7 +72,7 @@ public class ContentWriter {
             lc.setIsDefault(d.getIsDefault());
         }
         translations.applyMap(lc, TranslationDescriptors.LICENCE_CATEGORIES,
-                ContentDrafts.byLanguage(fields("name", d.getName(), "description", d.getDescription())));
+                ContentDrafts.byLanguage(fields("name", d.getName(), "description", d.getDescription())), true);
         translations.requireSource(lc, "licence category " + d.getCode());
         return licenceCategoryRepository.save(lc);
     }
@@ -82,7 +84,7 @@ public class ContentWriter {
      * @param warnings     receives "section X not found" warnings for section numbers (import); null = strict
      */
     @Transactional
-    public Category upsertTopic(TopicDraft d, Category existing, List<String> warnings) {
+    public Category upsertTopic(TopicDraft d, Category existing, List<String> warnings, boolean importMode) {
         List<String> errors = new ArrayList<>();
         Category c = existing;
         if (c == null) {
@@ -145,7 +147,7 @@ public class ContentWriter {
             c.getSections().addAll(sections);
         }
         translations.applyMap(c, TranslationDescriptors.CATEGORIES,
-                ContentDrafts.byLanguage(fields("name", d.getName(), "description", d.getDescription())));
+                ContentDrafts.byLanguage(fields("name", d.getName(), "description", d.getDescription())), importMode);
         translations.requireSource(c, "topic " + c.getCode());
         return categoryRepository.save(c);
     }
@@ -153,7 +155,7 @@ public class ContentWriter {
     // ------------------------------------------------------------------ books
 
     @Transactional
-    public Book upsertBook(BookDraft d, Book existing) {
+    public Book upsertBook(BookDraft d, Book existing, boolean importMode) {
         List<String> errors = new ArrayList<>();
         Book b = existing;
         if (b == null) {
@@ -208,7 +210,7 @@ public class ContentWriter {
             b.getLicenceCategories().addAll(scope);
         }
         translations.applyMap(b, TranslationDescriptors.BOOKS,
-                ContentDrafts.byLanguage(fields("title", d.getTitle(), "description", d.getDescription())));
+                ContentDrafts.byLanguage(fields("title", d.getTitle(), "description", d.getDescription())), importMode);
         translations.requireSource(b, "book " + b.getCode());
         return bookRepository.save(b);
     }
@@ -222,7 +224,7 @@ public class ContentWriter {
     }
 
     @Transactional
-    public BookSection upsertSection(SectionDraft d, BookSection existing) {
+    public BookSection upsertSection(SectionDraft d, BookSection existing, boolean importMode) {
         List<String> errors = new ArrayList<>();
         String number = !blank(d.getNumber()) ? d.getNumber().trim() : existing != null ? existing.getNumber() : null;
         if (number == null) {
@@ -301,7 +303,7 @@ public class ContentWriter {
             s.getLicenceCategories().addAll(scope);
         }
         translations.applyMap(s, TranslationDescriptors.BOOK_SECTIONS,
-                ContentDrafts.byLanguage(fields("title", d.getTitle(), "bodyMd", d.getBodyMd())));
+                ContentDrafts.byLanguage(fields("title", d.getTitle(), "bodyMd", d.getBodyMd())), importMode);
         translations.requireSource(s, "section " + number);
         return sectionRepository.save(s);
     }
@@ -425,16 +427,16 @@ public class ContentWriter {
         }
         q.getSections().clear();
         q.getSections().addAll(sections);
-        translations.applyMap(q, TranslationDescriptors.QUESTIONS, ContentDrafts.byLanguage(fields("question", d.getText())));
+        translations.applyMap(q, TranslationDescriptors.QUESTIONS, ContentDrafts.byLanguage(fields("question", d.getText())), importMode);
         translations.requireSource(q, "question " + q.getCode());
         q = questionRepository.save(q);
 
-        syncOptions(q, d.getOptions());
-        syncExplanation(q, d.getExplanation());
+        syncOptions(q, d.getOptions(), importMode);
+        syncExplanation(q, d.getExplanation(), importMode);
         return q;
     }
 
-    private void syncOptions(Question q, List<OptionDraft> drafts) {
+    private void syncOptions(Question q, List<OptionDraft> drafts, boolean importMode) {
         List<Option> current = q.getId() == null ? new ArrayList<>()
                 : new ArrayList<>(optionRepository.findByQuestionIdAndDeletedAtIsNullOrderByPosition(q.getId()));
         Map<Long, Option> byId = current.stream().collect(Collectors.toMap(Option::getId, o -> o));
@@ -473,7 +475,7 @@ public class ContentWriter {
             o.setPosition(i + 1);
             o.setIsCorrect(Boolean.TRUE.equals(od.getCorrect()));
             o.setMediaAsset(blank(od.getMedia()) ? null : mediaService.require(od.getMedia()));
-            translations.applyMap(o, TranslationDescriptors.OPTIONS, ContentDrafts.byLanguage(fields("text", od.getText())));
+            translations.applyMap(o, TranslationDescriptors.OPTIONS, ContentDrafts.byLanguage(fields("text", od.getText())), importMode);
             if (o.findTranslation("am").isEmpty() && o.getMediaAsset() != null) {
                 translations.setSource(o, TranslationDescriptors.OPTIONS, "text", "—");
             }
@@ -482,7 +484,7 @@ public class ContentWriter {
         optionRepository.flush();
     }
 
-    private void syncExplanation(Question q, Map<String, String> text) {
+    private void syncExplanation(Question q, Map<String, String> text, boolean importMode) {
         if (text == null) {
             return;
         }
@@ -497,7 +499,7 @@ public class ContentWriter {
         if (e == null) {
             e = Explanation.builder().question(q).translations(new LinkedHashSet<>()).build();
         }
-        translations.applyMap(e, TranslationDescriptors.EXPLANATIONS, ContentDrafts.byLanguage(fields("text", text)));
+        translations.applyMap(e, TranslationDescriptors.EXPLANATIONS, ContentDrafts.byLanguage(fields("text", text)), importMode);
         translations.requireSource(e, "explanation of " + q.getCode());
         explanationRepository.save(e);
     }
@@ -520,7 +522,7 @@ public class ContentWriter {
     // ------------------------------------------------------------------ traffic signs
 
     @Transactional
-    public TrafficSignCategory upsertSignCategory(SignCategoryDraft d, TrafficSignCategory existing) {
+    public TrafficSignCategory upsertSignCategory(SignCategoryDraft d, TrafficSignCategory existing, boolean importMode) {
         List<String> errors = new ArrayList<>();
         if (existing == null) {
             if (blank(d.getCode())) {
@@ -553,13 +555,13 @@ public class ContentWriter {
             c.setIsActive(d.getActive());
         }
         translations.applyMap(c, TranslationDescriptors.TRAFFIC_SIGN_CATEGORIES,
-                ContentDrafts.byLanguage(fields("name", d.getName(), "description", d.getDescription())));
+                ContentDrafts.byLanguage(fields("name", d.getName(), "description", d.getDescription())), importMode);
         translations.requireSource(c, "sign category " + c.getCode());
         return signCategoryRepository.save(c);
     }
 
     @Transactional
-    public TrafficSign upsertSign(SignDraft d, TrafficSign existing) {
+    public TrafficSign upsertSign(SignDraft d, TrafficSign existing, boolean importMode) {
         List<String> errors = new ArrayList<>();
         if (existing == null) {
             if (blank(d.getCode())) {
@@ -618,7 +620,7 @@ public class ContentWriter {
             s.setIsActive(d.getActive());
         }
         translations.applyMap(s, TranslationDescriptors.TRAFFIC_SIGNS,
-                ContentDrafts.byLanguage(fields("name", d.getName(), "description", d.getDescription())));
+                ContentDrafts.byLanguage(fields("name", d.getName(), "description", d.getDescription())), importMode);
         translations.requireSource(s, "sign " + s.getCode());
         return signRepository.save(s);
     }
