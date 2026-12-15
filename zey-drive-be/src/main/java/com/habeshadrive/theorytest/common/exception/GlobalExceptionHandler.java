@@ -90,6 +90,16 @@ public class GlobalExceptionHandler {
                 .body(ApiResponse.error(error));
     }
 
+    @ExceptionHandler(AccountDeactivatedException.class)
+    public ResponseEntity<ApiResponse<Void>> handleAccountDeactivated(AccountDeactivatedException ex) {
+        ErrorResponse error = ErrorResponse.builder()
+                .code("ACCOUNT_DEACTIVATED")
+                .message(ex.getMessage())
+                .build();
+        return ResponseEntity.status(HttpStatus.FORBIDDEN)
+                .body(ApiResponse.error(error));
+    }
+
     @ExceptionHandler(AuthMethodDisabledException.class)
     public ResponseEntity<ApiResponse<Void>> handleAuthMethodDisabled(AuthMethodDisabledException ex) {
         log.warn("Disabled auth method used: {}", ex.getMethod());

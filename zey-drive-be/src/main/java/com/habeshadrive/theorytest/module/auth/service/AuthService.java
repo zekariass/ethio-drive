@@ -190,6 +190,7 @@ public class AuthService {
     }
 
     private AuthResponse linkEmailPasswordToSocialAccount(User existingUser, RegisterRequest request, AuthProvider linkedProvider) {
+        requireActiveAccount(existingUser);
         log.info("Linking email/password to existing {} account for user: {}", existingUser.getAuthProvider(), existingUser.getId());
 
         existingUser.setPassword(passwordEncoder.encode(request.getPassword()));
@@ -272,6 +273,7 @@ public class AuthService {
         );
         // Learner email sign-in can be switched off; staff keep email + password for the backoffice.
         authMethodsService.requireEmailFor(user.getRole());
+        requireActiveAccount(user);
 
         // Get active jurisdiction
         UserJurisdiction activeJurisdiction = userJurisdictionRepository
@@ -322,6 +324,7 @@ public class AuthService {
 
         User user = userRepository.findByIdAndDeletedAtIsNull(userId)
                 .orElseThrow(() -> new UnauthorizedException("Invalid refresh token"));
+        requireActiveAccount(user);
 
         // For guest users — use guest session recovery
         if (Boolean.TRUE.equals(user.getIsGuest())) {
@@ -671,6 +674,7 @@ public class AuthService {
         String message;
         if (existing.isPresent()) {
             user = existing.get();
+            requireActiveAccount(user);
             if (guest != null && !guest.getId().equals(user.getId())) {
                 guestSessionService.revokeAllSessions(guest.getId());
                 guest.setDeletedAt(Instant.now());
@@ -680,6 +684,7 @@ public class AuthService {
             message = "Phone authentication successful.";
         } else if (guest != null) {
             user = guest;
+            requireActiveAccount(user);
             user.setPhoneNumber(canonicalPhone);
             user.setAuthProvider(AuthProvider.PHONE.getValue());
             user.setIsGuest(false);
@@ -1055,6 +1060,7 @@ public class AuthService {
 
     private AuthResponse linkSocialToEmailAccount(User existingUser, AuthProvider linkedProvider,
                                                    SocialTokenVerifierService.SocialUserInfo socialInfo) {
+        requireActiveAccount(existingUser);
         log.info("Linking {} to existing email account for user: {}", linkedProvider, existingUser.getId());
 
         existingUser.setAuthProvider(linkedProvider.getValue());
@@ -1104,7 +1110,15 @@ public class AuthService {
                 .build();
     }
 
+    /** Every sign-in path must call this (directly or through {@link #buildSocialLoginResponse}). */
+    private static void requireActiveAccount(User user) {
+        if (user.isDeactivated()) {
+            throw new com.habeshadrive.theorytest.common.exception.AccountDeactivatedException();
+        }
+    }
+
     private AuthResponse buildSocialLoginResponse(User user) {
+        requireActiveAccount(user);
         UserJurisdiction activeJurisdiction = userJurisdictionRepository
                 .findByUserIdAndIsActiveTrue(user.getId())
                 .orElseThrow(() -> new BadRequestException("No active jurisdiction found"));

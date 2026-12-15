@@ -127,6 +127,7 @@ public class AdminMockTestService {
                 .id(mockTest.getId())
                 .userId(mockTest.getUserId())
                 .userEmail(user != null ? user.getEmail() : null)
+                .userPhone(user != null ? user.getPhoneNumber() : null)
                 .userName(user != null ? user.getFullName() : null)
                 .jurisdiction(MockTestAdminResponse.JurisdictionInfo.builder()
                         .id(mockTest.getJurisdiction().getId())

@@ -29,7 +29,7 @@ import java.util.UUID;
 @RequiredArgsConstructor
 @SecurityRequirement(name = "Bearer Authentication")
 @Tag(name = "Admin - Contact", description = "Administrative contact message management endpoints")
-@PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminContactThreadController {
 
     private final AdminContactThreadService adminContactThreadService;

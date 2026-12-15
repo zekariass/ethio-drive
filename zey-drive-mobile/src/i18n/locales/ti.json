@@ -219,7 +219,8 @@
       "googleFailed": "ብGoogle ምእታው ኣይተዓወተን። በጃኹም ዳግማይ ፈትኑ።",
       "appleNotAvailable": "ኣብዚ መሳርሒ ብApple ምእታው ኣይከኣልን።",
       "appleFailed": "ብApple ምእታው ኣይተኻእለን። በጃኹም ዳግማይ ፈትኑ።",
-      "providerConflict": "በዚ ኢሜይል ብኻልእ ኣገባብ ምእታው ዝተመዝገበ ኣካውንት ኣሎ። በጃኹም ብነበረ ኣገባብ እተዉ።"
+      "providerConflict": "በዚ ኢሜይል ብኻልእ ኣገባብ ምእታው ዝተመዝገበ ኣካውንት ኣሎ። በጃኹም ብነበረ ኣገባብ እተዉ።",
+      "accountDeactivated": "እዚ ኣካውንት ተዓጽዩ ኣሎ። በጃኹም ብ support@zeydrive.com ርኸቡና።"
     },
     "social": {
       "google": "ብGoogle ቀጽሉ",
@@ -712,7 +713,25 @@
     },
     "heroTitle": "ብኸመይ ክንሕግዘኩም ንኽእል?",
     "emailUs": "ብኢመይል ርኸቡና",
-    "formTitle": "መልእኽቲ ስደዱልና"
+    "formTitle": "መልእኽቲ ስደዱልና",
+    "messageSentBodyUser": "የቐንየልና። መልእኽትኹም በጺሑና። መልስና ኣብዚ «መልእኽትታተይ» ትረኽብዎ።",
+    "messages": {
+      "title": "መልእኽትታተይ",
+      "empty": "ክሳብ ሕጂ መልእኽቲ ኣይለኣኽኩምን።",
+      "loadFailed": "መልእኽትታትኩም ክጽዓን ኣይከኣለን።",
+      "you": "ንስኹም",
+      "support": "ደገፍ ዜይ ድራይቭ",
+      "replyPlaceholder": "መልስኹም ጽሓፉ…",
+      "sendReply": "መልሲ ስደዱ",
+      "replyFailed": "መልስኹም ኣይተላእከን። በጃኹም እንደገና ፈትኑ።",
+      "closed": "እዚ መልእኽቲ ተዓጽዩ ስለ ዘሎ፣ ተወሳኺ መልሲ ክውሰኽ ኣይከኣልን።",
+      "status": {
+        "NEW": "ሓድሽ",
+        "READ": "ተራእዩ",
+        "REPLIED": "ተመሊሱ",
+        "CLOSED": "ተዓጽዩ"
+      }
+    }
   },
   "subscriptions": {
     "title": "ምሉእ ረብሓ",

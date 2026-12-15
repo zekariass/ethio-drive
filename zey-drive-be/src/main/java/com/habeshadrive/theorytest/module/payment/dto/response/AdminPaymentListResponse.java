@@ -23,6 +23,7 @@ public class AdminPaymentListResponse {
     private String currency;
     private UUID userId;
     private String userEmail;
+    private String userPhone;
     private Long jurisdictionId;
     private String jurisdictionCode;
     private Long subscriptionPackageId;

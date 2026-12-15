@@ -171,4 +171,19 @@ class AuthServicePhoneSignInTest {
         assertThat(r.getActiveJurisdictionId()).isEqualTo(1L);
         verify(freeUsageService).createUserFreeUsage(id, 1L);
     }
+
+    @Test
+    @DisplayName("a deactivated account is refused and a guest caller is left alone")
+    void deactivatedAccountIsRefused() {
+        User user = User.builder().id(UUID.randomUUID()).phoneNumber(PHONE).authProvider("phone").role("student")
+                .deactivatedAt(java.time.Instant.now()).build();
+        User guest = User.builder().id(UUID.randomUUID()).authProvider("guest").isGuest(true).role("student").build();
+        saved.put(guest.getId(), guest);
+        when(userRepository.findActiveByPhoneNumberForUpdate(PHONE)).thenReturn(Optional.of(user));
+
+        org.assertj.core.api.Assertions.assertThatThrownBy(
+                        () -> authService.completePhoneSignIn(PHONE, null, null, guest.getId()))
+                .isInstanceOf(com.habeshadrive.theorytest.common.exception.AccountDeactivatedException.class);
+        assertThat(guest.getDeletedAt()).isNull();
+    }
 }

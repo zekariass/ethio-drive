@@ -40,7 +40,9 @@ public final class PaymentSettingsAdminDtos {
         /** Backend config switch (env BILLING_ONLINE_ENABLED / BILLING_MANUAL_ENABLED). */
         private boolean configEnabled;
         private int activeMethods;
-        /** Offered to learners right now: both switches on and at least one active method. */
+        /** False when the active online gateway has no API key (e.g. ARIFPAY_API_KEY). */
+        private boolean gatewayReady;
+        /** Offered to learners right now: both switches on and at least one active, configured method. */
         private boolean effective;
     }
 

@@ -81,7 +81,7 @@ public class BillingService {
         channelAvailability.put("MANUAL_TRANSFER", false);
 
         for (PaymentMethod method : methods) {
-            if (paymentSettingsService.isChannelEnabled(jurisdictionId, method.getPaymentChannel())) {
+            if (paymentSettingsService.isOffered(method)) {
                 channelAvailability.put(method.getPaymentChannel(), true);
             }
         }
@@ -201,6 +201,10 @@ public class BillingService {
         // The active online payment method (one at most, enforced by a DB index)
         PaymentMethod paymentMethod = paymentMethodRepository.findActiveOnlinePaymentMethod()
                 .orElseThrow(() -> new BadRequestException("No active online payment method configured"));
+        if (!paymentSettingsService.isGatewayReady(paymentMethod)) {
+            log.warn("Online payment refused: {} has no API key", paymentMethod.getCode());
+            throw new BadRequestException("Online payment is not available at the moment");
+        }
         User user = userRepository.findByIdAndDeletedAtIsNull(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User", "id", userId.toString()));
         Payment existing = null;

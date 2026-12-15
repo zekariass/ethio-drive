@@ -16,6 +16,7 @@ public class MockTestAdminResponse {
     private Long id;
     private UUID userId;
     private String userEmail;
+    private String userPhone;
     private String userName;
     private JurisdictionInfo jurisdiction;
     private LicenceCategoryInfo licenceCategory;

@@ -236,7 +236,8 @@
     "resendCode": "ኮዱን እንደገና ላክ",
     "resendIn": "በ{seconds} ሰከንድ እንደገና ላክ",
     "staffSignIn": "የሰራተኞች መግቢያ በኢሜይል",
-    "staffSignInTitle": "የሰራተኞች መግቢያ"
+    "staffSignInTitle": "የሰራተኞች መግቢያ",
+    "accountDeactivated": "ይህ መለያ ታግዷል። እባክዎ support@zeydrive.com ላይ ያግኙን።"
   },
   "registerPage": {
     "createAccount": "አካውንትዎን ይፍጠሩ",

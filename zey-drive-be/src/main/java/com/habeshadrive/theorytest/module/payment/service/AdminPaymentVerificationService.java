@@ -122,7 +122,7 @@ public class AdminPaymentVerificationService {
         // Fetch user email
         if (payment.getUserId() != null) {
             userRepository.findByIdAndDeletedAtIsNull(payment.getUserId())
-                    .ifPresent(user -> builder.userEmail(user.getEmail()));
+                    .ifPresent(user -> builder.userEmail(user.getEmail()).userPhone(user.getPhoneNumber()));
         }
 
         return builder.build();

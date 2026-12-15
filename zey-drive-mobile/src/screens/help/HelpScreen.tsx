@@ -2,7 +2,7 @@ import { forwardRef, useRef, type ReactNode } from "react";
 import { Linking, View, type TextInput as RNTextInput } from "react-native";
 import { useTranslation } from "react-i18next";
 import { useNavigation } from "@react-navigation/native";
-import { CircleCheck, CircleX, Headset, Info, Mail, Send, UserCheck } from "lucide-react-native";
+import { CircleCheck, CircleX, Headset, Info, Mail, MessagesSquare, Send, UserCheck } from "lucide-react-native";
 import {
   Button,
   Card,
@@ -67,7 +67,7 @@ export function HelpScreen() {
             {success ? t("help.messageSentTitle") : t("help.errorTitle")}
           </Text>
           <Text tone="muted" align="center" className="mt-2">
-            {success ? t("help.messageSentBody") : t("help.errorSubtitle")}
+            {!success ? t("help.errorSubtitle") : isRegisteredUser ? t("help.messageSentBodyUser") : t("help.messageSentBody")}
           </Text>
           {!success && errorMessage ? (
             <Text variant="callout" tone="danger" align="center" className="mt-2">
@@ -77,7 +77,10 @@ export function HelpScreen() {
           <View className="mt-8 w-full max-w-[400px] gap-3">
             {success ? (
               <>
-                <Button title={t("help.backToHome")} onPress={() => goToTab(navigation, "Home")} />
+                {isRegisteredUser ? (
+                  <Button title={t("help.messages.title")} onPress={() => navigation.navigate("SupportMessages")} />
+                ) : null}
+                <Button title={t("help.backToHome")} variant={isRegisteredUser ? "secondary" : undefined} onPress={() => goToTab(navigation, "Home")} />
                 <Button title={t("help.sendAnother")} variant="secondary" onPress={resetForm} />
               </>
             ) : (
@@ -112,6 +115,14 @@ export function HelpScreen() {
         </View>
 
         <Card padding="none" className="mt-6 overflow-hidden">
+          {isRegisteredUser ? (
+            <ListItem
+              icon={MessagesSquare}
+              title={t("help.messages.title")}
+              onPress={() => navigation.navigate("SupportMessages")}
+              divider
+            />
+          ) : null}
           <ListItem
             icon={Mail}
             title={t("help.emailUs")}

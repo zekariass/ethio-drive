@@ -59,6 +59,9 @@ export function validatePassword(password: string): PasswordValidation {
  * Falls back to a generic message when the response shape is unexpected.
  */
 export function extractAuthError(error: unknown, fallback: string): string {
+  // The server's text is English only; this one is translated.
+  if (extractAuthErrorCode(error) === "ACCOUNT_DEACTIVATED") return "auth.errors.accountDeactivated";
+
   if (error && typeof error === "object") {
     const axiosError = error as {
       response?: { data?: { error?: { message?: string }; message?: string } };

@@ -15,6 +15,8 @@ import java.util.UUID;
 public class AdminUserListResponse {
     private UUID id;
     private String email;
+    private String phoneNumber;
+    private Boolean isGuest;
     private String fullName;
     private String role;
     private ActiveJurisdictionInfo activeJurisdiction;

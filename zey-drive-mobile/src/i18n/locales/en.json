@@ -219,7 +219,8 @@
       "googleFailed": "Google Sign-In failed. Please try again.",
       "appleNotAvailable": "Apple Sign-In is not available on this device.",
       "appleFailed": "Apple Sign-In failed. Please try again.",
-      "providerConflict": "An account already exists with this email using another sign-in method. Please sign in with your existing method."
+      "providerConflict": "An account already exists with this email using another sign-in method. Please sign in with your existing method.",
+      "accountDeactivated": "This account has been deactivated. Please contact support@zeydrive.com."
     },
     "social": {
       "google": "Continue with Google",
@@ -712,7 +713,25 @@
     },
     "heroTitle": "How can we help?",
     "emailUs": "Email us",
-    "formTitle": "Send us a message"
+    "formTitle": "Send us a message",
+    "messageSentBodyUser": "Thank you. We have received your message. You will find our reply here, under My messages.",
+    "messages": {
+      "title": "My messages",
+      "empty": "You have not sent any messages yet.",
+      "loadFailed": "Could not load your messages.",
+      "you": "You",
+      "support": "Zey Drive support",
+      "replyPlaceholder": "Type your reply…",
+      "sendReply": "Send reply",
+      "replyFailed": "Your reply wasn't sent. Please try again.",
+      "closed": "This ticket is closed, so no more replies can be added.",
+      "status": {
+        "NEW": "New",
+        "READ": "Seen",
+        "REPLIED": "Replied",
+        "CLOSED": "Closed"
+      }
+    }
   },
   "subscriptions": {
     "title": "Full Access",

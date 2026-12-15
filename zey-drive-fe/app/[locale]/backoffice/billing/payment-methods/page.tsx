@@ -145,6 +145,12 @@ export default function PaymentMethodsPage() {
             Switched off in the backend config ({manual ? 'BILLING_MANUAL_ENABLED' : 'BILLING_ONLINE_ENABLED'}=false). It stays off whatever this switch says.
           </p>
         )}
+        {!ch.gatewayReady && (
+          <p className="mb-3 flex items-center gap-2 rounded-lg bg-highlight-soft p-2 text-xs text-highlight-soft-foreground">
+            <AlertTriangle className="size-4 shrink-0" />
+            The active gateway has no API key on the server (ARIFPAY_API_KEY), so learners don’t see “Pay online”.
+          </p>
+        )}
         {ch.enabled && ch.configEnabled && ch.activeMethods === 0 && (
           <p className="mb-3 flex items-center gap-2 rounded-lg bg-highlight-soft p-2 text-xs text-highlight-soft-foreground">
             <AlertTriangle className="size-4 shrink-0" />

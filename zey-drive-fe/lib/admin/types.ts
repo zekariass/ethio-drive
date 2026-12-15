@@ -404,6 +404,7 @@ export interface MockTestAdmin {
   id: number;
   userId: string;
   userEmail?: string;
+  userPhone?: string | null;
   userName?: string;
   licenceCategory?: { id: number; code: string; name: string } | null;
   status: string;
@@ -487,6 +488,7 @@ export interface PaymentAdmin {
   currency: string;
   userId: string;
   userEmail?: string;
+  userPhone?: string | null;
   subscriptionPackageId?: number;
   subscriptionPackageCode?: string;
   subscriptionPeriodSnapshot?: string;
@@ -521,7 +523,10 @@ export interface BillingSummary {
 
 export interface UserListItem {
   id: string;
-  email: string;
+  /** Null for phone accounts and guests. */
+  email: string | null;
+  phoneNumber?: string | null;
+  isGuest?: boolean;
   fullName?: string | null;
   role: string;
   hasActiveSubscription?: boolean;
@@ -533,7 +538,10 @@ export interface UserListItem {
 
 export interface UserDetail {
   id: string;
-  email: string;
+  /** Null for phone accounts and guests. */
+  email: string | null;
+  isGuest?: boolean;
+  authProvider?: string | null;
   fullName?: string | null;
   role: string;
   active?: boolean;
@@ -582,6 +590,33 @@ export interface EntitlementAdmin {
   createdAt?: string;
 }
 
+// ------------------------------------------------------------------ support inbox
+
+export type SupportStatus = 'NEW' | 'READ' | 'REPLIED' | 'CLOSED';
+
+export interface SupportMessage {
+  id: number;
+  senderType: 'USER' | 'GUEST' | 'ADMIN';
+  message: string;
+  createdAt: string;
+}
+
+export interface SupportThread {
+  id: number;
+  reference: string;
+  subject: string;
+  status: SupportStatus;
+  userId: string | null;
+  userName: string | null;
+  userEmail: string | null;
+  userPhone: string | null;
+  guestName: string | null;
+  guestEmail: string | null;
+  messages: SupportMessage[];
+  createdAt: string;
+  updatedAt: string;
+}
+
 // ------------------------------------------------------------------ paging
 
 export interface Paged<T> {
@@ -603,6 +638,8 @@ export interface PaymentChannelAdmin {
   /** Backend config switch (env BILLING_ONLINE_ENABLED / BILLING_MANUAL_ENABLED). */
   configEnabled: boolean;
   activeMethods: number;
+  /** False when the active online gateway has no API key on the server. */
+  gatewayReady: boolean;
   /** Offered to learners right now. */
   effective: boolean;
 }

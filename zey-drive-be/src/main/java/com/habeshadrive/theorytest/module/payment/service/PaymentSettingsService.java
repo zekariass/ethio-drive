@@ -2,8 +2,10 @@ package com.habeshadrive.theorytest.module.payment.service;
 
 import com.habeshadrive.theorytest.module.payment.config.BillingProperties;
 import com.habeshadrive.theorytest.module.payment.domain.PaymentChannelSetting;
+import com.habeshadrive.theorytest.module.payment.domain.PaymentMethod;
 import com.habeshadrive.theorytest.module.payment.domain.PaymentReceivingAccount;
 import com.habeshadrive.theorytest.module.payment.dto.response.ReceivingAccountView;
+import com.habeshadrive.theorytest.module.payment.gateway.PaymentGatewayRegistry;
 import com.habeshadrive.theorytest.module.payment.repository.PaymentChannelSettingRepository;
 import com.habeshadrive.theorytest.module.payment.repository.PaymentReceivingAccountRepository;
 import lombok.RequiredArgsConstructor;
@@ -23,6 +25,7 @@ public class PaymentSettingsService {
     private final BillingProperties billingProperties;
     private final PaymentChannelSettingRepository channelSettingRepository;
     private final PaymentReceivingAccountRepository receivingAccountRepository;
+    private final PaymentGatewayRegistry gatewayRegistry;
 
     /** Backend-level switch (app.billing.channels.*). */
     public boolean isChannelEnabledInConfig(String channel) {
@@ -43,6 +46,19 @@ public class PaymentSettingsService {
 
     public boolean isChannelEnabled(Long jurisdictionId, String channel) {
         return isChannelEnabledInConfig(channel) && isChannelEnabledInDb(jurisdictionId, channel);
+    }
+
+    /**
+     * Whether learners can pay with this method: its channel is on and, for an online method, the gateway has its keys.
+     * Without the key check the app offers "Pay online" and the payment then fails.
+     */
+    public boolean isOffered(PaymentMethod method) {
+        return isChannelEnabled(method.getJurisdictionId(), method.getPaymentChannel()) && isGatewayReady(method);
+    }
+
+    public boolean isGatewayReady(PaymentMethod method) {
+        if (!PaymentChannelSetting.ONLINE.equals(method.getPaymentChannel())) return true;
+        return gatewayRegistry.isConfigured(method.getProviderCode() != null ? method.getProviderCode() : method.getCode());
     }
 
     /** Active accounts with real details (seeded placeholders are never shown nor accepted). */

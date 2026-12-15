@@ -17,6 +17,10 @@ import java.util.UUID;
 public class ContactThreadResponse {
     private Long id;
     private UUID userId;
+    /** Who wrote it; filled in the admin views only. Email is null for phone-only learners: they read replies in the app. */
+    private String userName;
+    private String userEmail;
+    private String userPhone;
     private String guestEmail;
     private String guestName;
     private String reference;

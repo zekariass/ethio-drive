@@ -2,6 +2,7 @@ package com.habeshadrive.theorytest.module.admin.api;
 
 import com.habeshadrive.theorytest.common.dto.ApiResponse;
 import com.habeshadrive.theorytest.common.dto.PageResponse;
+import com.habeshadrive.theorytest.common.util.SecurityUtils;
 import com.habeshadrive.theorytest.module.admin.dto.request.UpdateUserRoleRequest;
 import com.habeshadrive.theorytest.module.admin.dto.request.UpdateUserStatusRequest;
 import com.habeshadrive.theorytest.module.admin.dto.response.AdminUserDetailResponse;
@@ -16,6 +17,8 @@ import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
+import org.springframework.security.core.annotation.AuthenticationPrincipal;
+import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.UUID;
@@ -26,16 +29,17 @@ import java.util.UUID;
 @RequiredArgsConstructor
 @SecurityRequirement(name = "Bearer Authentication")
 @Tag(name = "Admin - User Management", description = "Administrative user management endpoints")
-@PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminUserController {
     
     private final AdminUserService adminUserService;
+    private final SecurityUtils securityUtils;
     
     @GetMapping
     @Operation(summary = "List all users with filtering",
                description = "Get paginated list of users with optional filters")
     public ResponseEntity<ApiResponse<PageResponse<AdminUserListResponse>>> listUsers(
-            @Parameter(description = "Filter by role (USER, ADMIN, MODERATOR)")
+            @Parameter(description = "Filter by role (not applied yet)")
             @RequestParam(required = false) String role,
             @Parameter(description = "Filter by status (active, inactive)")
             @RequestParam(required = false) String status,
@@ -64,13 +68,15 @@ public class AdminUserController {
     
     @PatchMapping("/{id}/role")
     @Operation(summary = "Update user role",
-               description = "Change a user's role (USER, ADMIN, MODERATOR)")
+               description = "Change a user's role (student, admin, data_entry)")
     public ResponseEntity<ApiResponse<AdminUserDetailResponse>> updateUserRole(
+            @AuthenticationPrincipal UserDetails admin,
             @Parameter(description = "User ID")
             @PathVariable UUID id,
             @Valid @RequestBody UpdateUserRoleRequest request) {
         
-        AdminUserDetailResponse response = adminUserService.updateUserRole(id, request);
+        AdminUserDetailResponse response = adminUserService.updateUserRole(
+                securityUtils.getUserIdFromUserDetails(admin), id, request);
         return ResponseEntity.ok(ApiResponse.success(response));
     }
     
@@ -78,11 +84,13 @@ public class AdminUserController {
     @Operation(summary = "Activate/deactivate user",
                description = "Enable or disable a user account")
     public ResponseEntity<ApiResponse<AdminUserDetailResponse>> updateUserStatus(
+            @AuthenticationPrincipal UserDetails admin,
             @Parameter(description = "User ID")
             @PathVariable UUID id,
             @Valid @RequestBody UpdateUserStatusRequest request) {
         
-        AdminUserDetailResponse response = adminUserService.updateUserStatus(id, request);
+        AdminUserDetailResponse response = adminUserService.updateUserStatus(
+                securityUtils.getUserIdFromUserDetails(admin), id, request);
         return ResponseEntity.ok(ApiResponse.success(response));
     }
 }

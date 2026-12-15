@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { Link, usePathname, useRouter } from '@/i18n/routing'
 import {
   LayoutDashboard, FolderTree, BookOpen, FileQuestion, OctagonAlert, Images, Gauge, PackageOpen, Rocket, Languages,
-  Timer, CreditCard, Receipt, TrendingUp, Users, Settings, ArrowLeft, Menu, X, type LucideIcon, Landmark } from 'lucide-react'
+  Timer, CreditCard, Receipt, TrendingUp, Users, Settings, ArrowLeft, Menu, X, type LucideIcon, Landmark, MessageSquare } from 'lucide-react'
 
 import { useAuthStore } from '@/lib/store'
 import { useMounted } from '@/lib/hooks/use-mounted'
@@ -49,6 +49,7 @@ const NAV: NavGroup[] = [
     adminOnly: true,
     items: [
       { label: 'Users', href: '/backoffice/users', icon: Users },
+      { label: 'Support', href: '/backoffice/support', icon: MessageSquare },
       { label: 'Settings', href: '/backoffice/settings', icon: Settings },
     ],
   },

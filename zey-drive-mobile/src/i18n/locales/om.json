@@ -222,7 +222,8 @@
       "googleFailed": "Google'n seenuun hin milkoofne. Maaloo irra deebi'ii yaali.",
       "appleNotAvailable": "Meeshaa kana irratti Apple'n seenuun hin danda'amu.",
       "appleFailed": "Apple'n seenuun hin milkoofne. Maaloo irra deebi'ii yaali.",
-      "providerConflict": "Herregni imeelii kanaan mala seensa biraatiin duraan jira. Maaloo mala kee isa duraatiin seeni."
+      "providerConflict": "Herregni imeelii kanaan mala seensa biraatiin duraan jira. Maaloo mala kee isa duraatiin seeni.",
+      "accountDeactivated": "Herregni kun cufameera. Maaloo support@zeydrive.com irratti nu qunnami."
     },
     "social": {
       "google": "Google'n Itti Fufi",
@@ -715,7 +716,25 @@
     },
     "heroTitle": "Akkamitti si gargaaruu dandeenya?",
     "emailUs": "Imeeliin nu quunnamaa",
-    "formTitle": "Ergaa nuuf ergaa"
+    "formTitle": "Ergaa nuuf ergaa",
+    "messageSentBodyUser": "Galatoomi. Ergaa kee argineerra. Deebii keenya asuma, «Ergaawwan koo» jalatti argatta.",
+    "messages": {
+      "title": "Ergaawwan koo",
+      "empty": "Hanga ammaatti ergaa hin ergine.",
+      "loadFailed": "Ergaawwan kee fe'uun hin danda'amne.",
+      "you": "Ati",
+      "support": "Deeggarsa Zey Drive",
+      "replyPlaceholder": "Deebii kee barreessi…",
+      "sendReply": "Deebii ergi",
+      "replyFailed": "Deebiin kee hin ergamne. Maaloo irra deebi'ii yaali.",
+      "closed": "Ergaan kun cufameera; deebii dabalataa dabaluun hin danda'amu.",
+      "status": {
+        "NEW": "Haaraa",
+        "READ": "Ilaalameera",
+        "REPLIED": "Deebiin kennameera",
+        "CLOSED": "Cufameera"
+      }
+    }
   },
   "subscriptions": {
     "title": "Tajaajila Guutuu",

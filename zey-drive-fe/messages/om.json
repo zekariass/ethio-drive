@@ -535,7 +535,8 @@
     "resendCode": "Resend code",
     "resendIn": "Resend in {seconds}s",
     "staffSignIn": "Staff sign-in with email",
-    "staffSignInTitle": "Staff sign-in"
+    "staffSignInTitle": "Staff sign-in",
+    "accountDeactivated": "Herregni kun cufameera. Maaloo support@zeydrive.com irratti nu qunnami."
   },
   "registerPage": {
     "createAccount": "Herrega kee uumi",

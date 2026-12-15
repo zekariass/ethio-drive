@@ -45,6 +45,13 @@ export function billingErrorCode(error: unknown): string {
 
 const DEFAULT_JURISDICTION_ID = Number(process.env.NEXT_PUBLIC_DEFAULT_JURISDICTION_ID || 1);
 
+/** Whether "Pay online" works right now (switched on and the gateway has its keys). Needs a signed-in user. */
+export async function isOnlinePaymentAvailable(): Promise<boolean> {
+  const response = await api.get('/api/v1/billing/channels', { params: { jurisdictionId: DEFAULT_JURISDICTION_ID } });
+  const channels = unwrap<{ channel: string; available: boolean }[]>(response.data);
+  return channels.some((c) => c.channel === 'ONLINE_PAYMENT' && c.available);
+}
+
 // ── Packages ──────────────────────────────────────────────────────────
 
 type RawPackage = Partial<BillingPackage> & {

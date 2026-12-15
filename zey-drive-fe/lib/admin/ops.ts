@@ -41,7 +41,7 @@ export async function searchUsers(f: { search?: string; role?: string; status?: 
   const q = f.search?.trim().toLowerCase() ?? '';
   const items = all.items.filter(
     (u) =>
-      (!q || u.email?.toLowerCase().includes(q) || (u.fullName ?? '').toLowerCase().includes(q) || u.id.includes(q)) &&
+      (!q || phoneMatches(u.phoneNumber, q) || u.email?.toLowerCase().includes(q) || (u.fullName ?? '').toLowerCase().includes(q) || u.id.includes(q)) &&
       (!f.role || (u.role ?? '').toLowerCase() === f.role) &&
       (!f.status || (f.status === 'active' ? u.isActive !== false : u.isActive === false)),
   );
@@ -161,4 +161,17 @@ export function fmtDuration(sec: number | null | undefined): string {
   const m = Math.floor(sec / 60);
   const s = sec % 60;
   return `${m}:${String(s).padStart(2, '0')}`;
+}
+
+/** Phones are stored as 2519…; staff may type 09…, +251 9… or at least 3 digits of the number. */
+export function phoneMatches(phone: string | null | undefined, query: string): boolean {
+  const digits = query.replace(/[\s+()-]/g, '').replace(/^0/, '');
+  return !!phone && /^\d{3,}$/.test(digits) && phone.includes(digits);
+}
+
+/** Stored as 251912345678, shown as +251 912 345 678. Null when there is no number. */
+export function formatPhone(p: string | null | undefined): string | null {
+  if (!p) return null;
+  const m = /^\+?251(\d{3})(\d{3})(\d{3})$/.exec(p);
+  return m ? `+251 ${m[1]} ${m[2]} ${m[3]}` : p;
 }

@@ -3,7 +3,7 @@
 import * as React from 'react'
 import { Receipt, Search } from 'lucide-react'
 import { adminApi } from '@/lib/admin/api'
-import { paymentsAllStatuses } from '@/lib/admin/ops'
+import { formatPhone, paymentsAllStatuses, phoneMatches } from '@/lib/admin/ops'
 import { formatBirr } from '@/lib/billing/money'
 import type { PaymentAdmin } from '@/lib/admin/types'
 import { AInput, Empty, ErrorBox, LoadingBlock, PageHeader, Pager, StatusPill, fmtDate, useDebounced, useLoad } from '@/components/backoffice/kit'
@@ -55,7 +55,7 @@ export default function PaymentsPage() {
   }
 
   const items = (list.data?.items ?? []).filter(
-    (p) => !query || p.paymentReference.toLowerCase().includes(query) || (p.userEmail ?? '').toLowerCase().includes(query) || (p.providerTransactionId ?? '').toLowerCase().includes(query),
+    (p) => !query || p.paymentReference.toLowerCase().includes(query) || (p.userEmail ?? '').toLowerCase().includes(query) || phoneMatches(p.userPhone, query) || (p.providerTransactionId ?? '').toLowerCase().includes(query),
   )
   const clientPaged = list.data?.client
   const shown = clientPaged ? items.slice(page * PAGE, page * PAGE + PAGE) : items
@@ -68,7 +68,7 @@ export default function PaymentsPage() {
         <FilterChips value={filter} onChange={changeFilter} options={FILTERS.map((f) => ({ value: f.value, label: f.label }))} />
         <div className="relative w-full sm:w-72">
           <Search className="pointer-events-none absolute start-2.5 top-1/2 size-4 -translate-y-1/2 text-subtle-foreground" />
-          <AInput value={q} onChange={(e) => setQ(e.target.value)} placeholder="Reference, email or transaction id" className="ps-8" aria-label="Search payments" />
+          <AInput value={q} onChange={(e) => setQ(e.target.value)} placeholder="Reference, phone, email or transaction id" className="ps-8" aria-label="Search payments" />
         </div>
       </div>
 
@@ -98,7 +98,7 @@ export default function PaymentsPage() {
               {shown.map((p) => (
                 <Tr key={p.id} onClick={() => setSelected(p)}>
                   <Td className="font-mono text-xs">{p.paymentReference}</Td>
-                  <Td className="max-w-[14rem] truncate">{p.userEmail || p.userId.slice(0, 8)}</Td>
+                  <Td className="max-w-[14rem] truncate">{formatPhone(p.userPhone) || p.userEmail || p.userId.slice(0, 8)}</Td>
                   <Td>{p.subscriptionPackageCode ?? '—'}</Td>
                   <Td align="right" className="font-semibold">{formatBirr(p.amountMinor, 'en')}</Td>
                   <Td className="text-xs text-muted-foreground">{p.paymentMethodDisplayName || p.paymentMethodCode || p.paymentChannel}</Td>

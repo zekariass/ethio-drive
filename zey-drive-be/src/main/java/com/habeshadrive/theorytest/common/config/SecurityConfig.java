@@ -85,8 +85,12 @@ public class SecurityConfig {
                         // Guest contact endpoints (no authentication required)
                         .requestMatchers("/api/v1/guest/contact/**").permitAll()
                         
-                        // Admin endpoints
-                        .requestMatchers("/api/v1/admin/**").hasAnyRole("ADMIN", "DATA_ENTRY")
+                        // Admin endpoints. Content staff (DATA_ENTRY) reach the content API and the lists its
+                        // pages read; everything else (users, billing, support, settings…) is ADMIN only.
+                        .requestMatchers("/api/v1/admin/content/**").hasAnyRole("ADMIN", "DATA_ENTRY")
+                        .requestMatchers(HttpMethod.GET, "/api/v1/admin/languages/**",
+                                "/api/v1/admin/licence-categories/**").hasAnyRole("ADMIN", "DATA_ENTRY")
+                        .requestMatchers("/api/v1/admin/**").hasRole("ADMIN")
                         
                         // All other endpoints require authentication
                         .anyRequest().authenticated()

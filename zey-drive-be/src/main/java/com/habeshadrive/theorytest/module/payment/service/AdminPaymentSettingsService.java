@@ -49,11 +49,14 @@ public class AdminPaymentSettingsService {
                 .toList();
 
         List<Channel> channels = CHANNELS.stream().map(ch -> {
-            int active = (int) methods.stream().filter(m -> ch.equals(m.getPaymentChannel()) && Boolean.TRUE.equals(m.getIsActive())).count();
+            List<PaymentMethod> activeMethods = methods.stream()
+                    .filter(m -> ch.equals(m.getPaymentChannel()) && Boolean.TRUE.equals(m.getIsActive())).toList();
+            int active = activeMethods.size();
+            boolean ready = activeMethods.stream().anyMatch(paymentSettingsService::isGatewayReady);
             boolean db = paymentSettingsService.isChannelEnabledInDb(jid, ch);
             boolean cfg = paymentSettingsService.isChannelEnabledInConfig(ch);
             return Channel.builder().channel(ch).enabled(db).configEnabled(cfg).activeMethods(active)
-                    .effective(db && cfg && active > 0).build();
+                    .gatewayReady(active == 0 || ready).effective(db && cfg && ready).build();
         }).toList();
 
         return Settings.builder()

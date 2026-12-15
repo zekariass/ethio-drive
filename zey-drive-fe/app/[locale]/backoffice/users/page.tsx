@@ -3,7 +3,7 @@
 import * as React from 'react'
 import { Search, Users } from 'lucide-react'
 import { useRouter } from '@/i18n/routing'
-import { searchUsers } from '@/lib/admin/ops'
+import { formatPhone, searchUsers } from '@/lib/admin/ops'
 import { AInput, ASelect, Empty, ErrorBox, LoadingBlock, PageHeader, Pager, StatusPill, fmtDate, useDebounced, useLoad } from '@/components/backoffice/kit'
 import { DHead, DTable, Td, Th, Tr } from '@/components/backoffice/ops/table'
 
@@ -30,7 +30,7 @@ export default function UsersPage() {
       <div className="mb-3 flex flex-wrap gap-2">
         <div className="relative w-full sm:w-80">
           <Search className="pointer-events-none absolute start-2.5 top-1/2 size-4 -translate-y-1/2 text-subtle-foreground" />
-          <AInput autoFocus value={q} onChange={(e) => reset(setQ)(e.target.value)} placeholder="Search email, name or id" className="ps-8" aria-label="Search users" />
+          <AInput autoFocus value={q} onChange={(e) => reset(setQ)(e.target.value)} placeholder="Search phone, email, name or id" className="ps-8" aria-label="Search users" />
         </div>
         <ASelect value={role} onChange={(e) => reset(setRole)(e.target.value)} className="w-40" aria-label="Role">
           <option value="">All roles</option>
@@ -58,24 +58,21 @@ export default function UsersPage() {
               <Th>User</Th>
               <Th>Role</Th>
               <Th>Premium</Th>
-              <Th>Email</Th>
               <Th>Status</Th>
               <Th>Joined</Th>
-              <Th>Last login</Th>
             </DHead>
             <tbody>
               {list.data.items.map((u) => (
                 <Tr key={u.id} onClick={() => router.push(`/backoffice/users/${u.id}`)}>
                   <Td>
-                    <span className="font-medium">{u.email}</span>
+                    <span className="font-medium">{formatPhone(u.phoneNumber) ?? u.email ?? (u.isGuest ? 'Guest' : '—')}</span>
+                    {u.phoneNumber && u.email && <span className="block text-xs text-muted-foreground">{u.email}</span>}
                     {u.fullName && <span className="block text-xs text-muted-foreground">{u.fullName}</span>}
                   </Td>
-                  <Td>{ROLE_LABEL[u.role?.toLowerCase()] ?? u.role}</Td>
+                  <Td>{u.isGuest ? 'Guest' : ROLE_LABEL[u.role?.toLowerCase()] ?? u.role}</Td>
                   <Td>{u.hasActiveSubscription ? <StatusPill status="active" label="premium" /> : <span className="text-xs text-muted-foreground">free</span>}</Td>
-                  <Td>{u.emailVerified ? <span className="text-xs text-success">verified</span> : <span className="text-xs text-muted-foreground">unverified</span>}</Td>
                   <Td><StatusPill status={u.isActive === false ? 'inactive' : 'active'} /></Td>
                   <Td className="whitespace-nowrap text-muted-foreground">{fmtDate(u.createdAt, false)}</Td>
-                  <Td className="whitespace-nowrap text-muted-foreground">{fmtDate(u.lastLoginAt)}</Td>
                 </Tr>
               ))}
             </tbody>

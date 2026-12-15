@@ -39,6 +39,9 @@ public interface OnlinePaymentGatewayAdapter {
      */
     String getProviderCode();
 
+    /** True when the keys this gateway needs are set. An unconfigured gateway is never offered to learners. */
+    boolean isConfigured();
+
     @Data
     @Builder
     @NoArgsConstructor

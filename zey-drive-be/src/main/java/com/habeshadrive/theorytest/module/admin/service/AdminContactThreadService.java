@@ -11,6 +11,8 @@ import com.habeshadrive.theorytest.module.support.dto.response.ContactThreadResp
 import com.habeshadrive.theorytest.module.support.repository.ContactMessageRepository;
 import com.habeshadrive.theorytest.module.support.repository.ContactThreadRepository;
 import com.habeshadrive.theorytest.module.support.service.ContactThreadService;
+import com.habeshadrive.theorytest.module.user.domain.User;
+import com.habeshadrive.theorytest.module.user.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.data.domain.Page;
@@ -32,6 +34,7 @@ public class AdminContactThreadService {
     private final ContactThreadRepository contactThreadRepository;
     private final ContactMessageRepository contactMessageRepository;
     private final ContactThreadService contactThreadService;
+    private final UserRepository userRepository;
 
     public ContactThreadResponse getThreadById(Long id) {
         ContactThread thread = contactThreadRepository.findById(id)
@@ -118,9 +121,15 @@ public class AdminContactThreadService {
     private ContactThreadResponse toResponse(ContactThread thread) {
         List<ContactMessage> messages = contactMessageRepository.findByThreadIdOrderByCreatedAtAsc(thread.getId());
         
+        // findById, not the "not deleted" variant: the message stays readable after an account is deleted.
+        User user = thread.getUserId() == null ? null : userRepository.findById(thread.getUserId()).orElse(null);
+        
         return ContactThreadResponse.builder()
                 .id(thread.getId())
                 .userId(thread.getUserId())
+                .userName(user == null ? null : user.getFullName())
+                .userEmail(user == null ? null : user.getEmail())
+                .userPhone(user == null ? null : user.getPhoneNumber())
                 .guestEmail(thread.getGuestEmail())
                 .guestName(thread.getGuestName())
                 .reference(thread.getReference())

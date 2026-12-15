@@ -20,6 +20,7 @@ import org.springframework.transaction.annotation.Transactional;
 
 import java.time.Instant;
 import java.util.List;
+import java.util.Locale;
 import java.util.UUID;
 import java.util.stream.Collectors;
 
@@ -28,6 +29,8 @@ import java.util.stream.Collectors;
 @RequiredArgsConstructor
 @Transactional(readOnly = true)
 public class AdminUserService {
+
+    private static final String ROLE_STUDENT = "student";
     
     private final UserRepository userRepository;
     private final com.habeshadrive.theorytest.module.payment.repository.EntitlementRepository entitlementRepository;
@@ -72,41 +75,66 @@ public class AdminUserService {
     }
     
     /**
-     * Update user role
+     * Change a user's role. Stored values are student, admin and data_entry; USER / LEARNER are accepted for student.
      */
     @Transactional
-    public AdminUserDetailResponse updateUserRole(UUID userId, UpdateUserRoleRequest request) {
+    public AdminUserDetailResponse updateUserRole(UUID actingAdminId, UUID userId, UpdateUserRoleRequest request) {
         User user = userRepository.findByIdAndDeletedAtIsNull(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User", "id", userId));
-        
-        // Validate role
-        if (!List.of("USER", "ADMIN", "MODERATOR").contains(request.getRole())) {
-            throw new BadRequestException("Invalid role. Must be USER, ADMIN, or MODERATOR");
+        String role = normalizeRole(request.getRole());
+
+        if (role.equals(user.getRole())) {
+            return toAdminUserDetailResponse(user);
         }
-        
-        user.setRole(request.getRole());
+        // An admin can never remove their own access, so at least one admin always remains.
+        if (userId.equals(actingAdminId)) {
+            throw new BadRequestException("You cannot change your own role");
+        }
+        if (!ROLE_STUDENT.equals(role)) {
+            if (Boolean.TRUE.equals(user.getIsGuest())) {
+                throw new BadRequestException("A guest account cannot be staff. The person must sign in first.");
+            }
+            if (user.isDeactivated()) {
+                throw new BadRequestException("Reactivate the account before giving it a staff role");
+            }
+        }
+
+        user.setRole(role);
         user = userRepository.save(user);
-        
-        log.info("Updated user {} role to {}", userId, request.getRole());
-        
+        log.info("Admin {} changed the role of user {} to {}", actingAdminId, userId, role);
         return toAdminUserDetailResponse(user);
     }
-    
+
+    static String normalizeRole(String requested) {
+        String r = requested == null ? "" : requested.trim().toLowerCase(Locale.ROOT);
+        return switch (r) {
+            case "student", "user", "learner" -> ROLE_STUDENT;
+            case "admin" -> "admin";
+            case "data_entry" -> "data_entry";
+            default -> throw new BadRequestException("Invalid role. Must be student, admin or data_entry");
+        };
+    }
+
     /**
-     * Update user status (activate/deactivate)
+     * Deactivate or reactivate an account. A deactivated account keeps its data and purchases, but every sign-in,
+     * token refresh and API call is refused. Content already unlocked offline stays open until the device's lease ends.
      */
     @Transactional
-    public AdminUserDetailResponse updateUserStatus(UUID userId, UpdateUserStatusRequest request) {
+    public AdminUserDetailResponse updateUserStatus(UUID actingAdminId, UUID userId, UpdateUserStatusRequest request) {
         User user = userRepository.findByIdAndDeletedAtIsNull(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User", "id", userId));
-        
-        // Note: User entity may not have active/deactivatedAt fields
-        // This is a placeholder - adjust based on actual User entity fields
-        
+        boolean active = Boolean.TRUE.equals(request.getActive());
+
+        if (!active && userId.equals(actingAdminId)) {
+            throw new BadRequestException("You cannot deactivate your own account");
+        }
+        if (active != user.isDeactivated()) {
+            return toAdminUserDetailResponse(user); // already in that state
+        }
+
+        user.setDeactivatedAt(active ? null : Instant.now());
         user = userRepository.save(user);
-        
-        log.info("Updated user {} status to {}", userId, request.getActive() ? "active" : "inactive");
-        
+        log.info("Admin {} {} user {}", actingAdminId, active ? "reactivated" : "deactivated", userId);
         return toAdminUserDetailResponse(user);
     }
     
@@ -143,14 +171,15 @@ public class AdminUserService {
         return AdminUserListResponse.builder()
                 .id(user.getId())
                 .email(user.getEmail())
+                .phoneNumber(user.getPhoneNumber())
+                .isGuest(Boolean.TRUE.equals(user.getIsGuest()))
                 .fullName(user.getFullName())
                 .role(user.getRole())
                 .activeJurisdiction(activeJurisdiction)
                 .hasActiveSubscription(hasActiveSubscription)
                 .emailVerified(user.getEmailVerified())
-                .isActive(true) // User is active if not deleted
+                .isActive(!user.isDeactivated())
                 .createdAt(user.getCreatedAt())
-                .lastLoginAt(null) // Placeholder - add if field exists
                 .build();
     }
     
@@ -160,15 +189,14 @@ public class AdminUserService {
                 .email(user.getEmail())
                 .fullName(user.getFullName())
                 .role(user.getRole())
-                .active(true) // Placeholder
+                .active(!user.isDeactivated())
                 .emailVerified(user.getEmailVerified())
-                .phoneNumber(null) // Placeholder
-                .dateOfBirth(null) // Placeholder
-                .preferredLanguage(null) // Placeholder
+                .phoneNumber(user.getPhoneNumber())
+                .isGuest(Boolean.TRUE.equals(user.getIsGuest()))
+                .authProvider(user.getAuthProvider())
                 .createdAt(user.getCreatedAt())
                 .updatedAt(user.getUpdatedAt())
-                .lastLoginAt(null) // Placeholder
-                .deactivatedAt(null) // Placeholder
+                .deactivatedAt(user.getDeactivatedAt())
                 .build();
     }
 }

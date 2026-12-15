@@ -14,7 +14,7 @@ import { FormField, fieldA11y } from '@/components/auth/form-field'
 import { PasswordInput } from '@/components/auth/password-input'
 import { GoogleAuthProvider, GoogleSignIn } from '@/components/auth/google-sign-in'
 import { getSafeNext } from '@/components/auth/safe-next'
-import { apiErrorMessage } from '@/components/auth/api-error'
+import { apiErrorCode, apiErrorMessage } from '@/components/auth/api-error'
 import { normalizeEthiopianMobile, useAuthMethods } from '@/lib/auth/use-auth-methods'
 
 const DEFAULT_DESTINATION = '/practice'
@@ -70,7 +70,8 @@ function PhoneSignIn({ onDone }: { onDone: () => void }) {
       onDone()
     } catch (err) {
       const status = (err as { response?: { status?: number } })?.response?.status
-      setError(status === 401 ? t('codeInvalid') : apiErrorMessage(err, t('codeInvalid')))
+      if (apiErrorCode(err) === 'ACCOUNT_DEACTIVATED') setError(t('accountDeactivated'))
+      else setError(status === 401 ? t('codeInvalid') : apiErrorMessage(err, t('codeInvalid')))
     }
   }
 
@@ -168,7 +169,7 @@ function LoginForm() {
       await googleLogin(credential)
       goToDestination()
     } catch (error) {
-      setErrors({ submit: apiErrorMessage(error, t('invalidCredentials')) })
+      setErrors({ submit: apiErrorCode(error) === 'ACCOUNT_DEACTIVATED' ? t('accountDeactivated') : apiErrorMessage(error, t('invalidCredentials')) })
     }
   }
 
@@ -193,7 +194,7 @@ function LoginForm() {
       await login(formData.email, formData.password)
       goToDestination()
     } catch (error) {
-      setErrors({ submit: apiErrorMessage(error, t('invalidCredentials')) })
+      setErrors({ submit: apiErrorCode(error) === 'ACCOUNT_DEACTIVATED' ? t('accountDeactivated') : apiErrorMessage(error, t('invalidCredentials')) })
     }
   }
 

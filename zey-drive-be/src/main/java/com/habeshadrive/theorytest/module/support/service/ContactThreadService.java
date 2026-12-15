@@ -194,6 +194,10 @@ public class ContactThreadService {
 
         contactMessageRepository.save(message);
 
+        // Back to the top of the admin inbox: the learner is waiting for an answer again.
+        thread.setStatus(ContactMessageStatus.NEW);
+        contactThreadRepository.save(thread);
+
         log.info("User {} replied to contact thread {}", userId, id);
 
         return toResponse(thread);
@@ -216,6 +220,9 @@ public class ContactThreadService {
                 .build();
 
         contactMessageRepository.save(message);
+
+        thread.setStatus(ContactMessageStatus.NEW);
+        contactThreadRepository.save(thread);
 
         log.info("Guest {} replied to contact thread {}", request.getGuestEmail(), reference);
 
@@ -279,7 +286,7 @@ public class ContactThreadService {
         try {
             var user = userRepository.findByIdAndDeletedAtIsNull(userId).orElse(null);
             if (user == null || user.getEmail() == null) {
-                log.warn("Cannot send admin reply email - user {} not found or has no email", userId);
+                log.info("Admin reply not emailed - user {} has no email; they read it in the app", userId);
                 return;
             }
 

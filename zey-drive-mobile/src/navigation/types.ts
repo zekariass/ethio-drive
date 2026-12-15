@@ -124,6 +124,7 @@ export type RootStackParamList = {
   // Profile area
   Settings: undefined;
   HelpScreen: undefined;
+  SupportMessages: undefined;
   InfoScreen: undefined;
   PrivacyPolicy: undefined;
   TermsAndConditions: undefined;

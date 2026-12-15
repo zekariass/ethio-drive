@@ -219,7 +219,8 @@
       "googleFailed": "በGoogle መግባት አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
       "appleNotAvailable": "በዚህ መጠቀሚያ ላይ Apple መግባት አልተቻለም።",
       "appleFailed": "በApple መግባት አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
-      "providerConflict": "በዚህ ኢሜይል ሌላ አስቀድሞ የተፈጠረ አካውንት አለ። እባክዎ በነበረው አካውንት ይግቡ።"
+      "providerConflict": "በዚህ ኢሜይል ሌላ አስቀድሞ የተፈጠረ አካውንት አለ። እባክዎ በነበረው አካውንት ይግቡ።",
+      "accountDeactivated": "ይህ መለያ ታግዷል። እባክዎ support@zeydrive.com ላይ ያግኙን።"
     },
     "social": {
       "google": "በGoogle ይቀጥሉ",
@@ -712,7 +713,25 @@
     },
     "heroTitle": "እንዴት ልንረዳዎ እንችላለን?",
     "emailUs": "በኢሜይል ያግኙን",
-    "formTitle": "መልእክት ይላኩልን"
+    "formTitle": "መልእክት ይላኩልን",
+    "messageSentBodyUser": "እናመሰግናለን። መልዕክትዎ ደርሶናል። ምላሻችንን እዚሁ «መልዕክቶቼ» ውስጥ ያገኛሉ።",
+    "messages": {
+      "title": "መልዕክቶቼ",
+      "empty": "እስካሁን ምንም መልዕክት አልላኩም።",
+      "loadFailed": "መልዕክቶችዎን መጫን አልተቻለም።",
+      "you": "እርስዎ",
+      "support": "የዜይ ድራይቭ ድጋፍ",
+      "replyPlaceholder": "ምላሽዎን ይጻፉ…",
+      "sendReply": "ምላሹን ይላኩ",
+      "replyFailed": "ምላሽዎ አልተላከም። እባክዎ እንደገና ይሞክሩ።",
+      "closed": "ይህ መልዕክት ተዘግቷል፤ ተጨማሪ ምላሽ መጨመር አይቻልም።",
+      "status": {
+        "NEW": "አዲስ",
+        "READ": "ታይቷል",
+        "REPLIED": "ምላሽ ተሰጥቷል",
+        "CLOSED": "ተዘግቷል"
+      }
+    }
   },
   "subscriptions": {
     "title": "ሙሉ ጥቅም",

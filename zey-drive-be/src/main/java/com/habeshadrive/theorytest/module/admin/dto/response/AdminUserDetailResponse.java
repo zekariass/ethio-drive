@@ -21,6 +21,8 @@ public class AdminUserDetailResponse {
     private Boolean active;
     private Boolean emailVerified;
     private String phoneNumber;
+    private Boolean isGuest;
+    private String authProvider;
     private LocalDate dateOfBirth;
     private String preferredLanguage;
     private Instant createdAt;

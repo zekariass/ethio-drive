@@ -39,6 +39,11 @@ public class ChapaGatewayAdapter implements OnlinePaymentGatewayAdapter {
     }
 
     @Override
+    public boolean isConfigured() {
+        return secretKey != null && !secretKey.isBlank() && !secretKey.contains("${");
+    }
+
+    @Override
     public GatewayInitResponse initializeCheckout(GatewayInitRequest request) {
         log.info("Initializing Chapa checkout for payment reference: {}", request.getPaymentReference());
 

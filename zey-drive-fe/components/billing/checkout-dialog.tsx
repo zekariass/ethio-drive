@@ -1,13 +1,13 @@
 "use client"
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import { CreditCard, Loader2, ShieldCheck } from 'lucide-react'
 import { Link, useRouter } from '@/i18n/routing'
 import { useAuthStore } from '@/lib/store'
 import type { BillingPackage } from '@/lib/billing/types'
 import { formatBirr } from '@/lib/billing/money'
-import { billingErrorCode, createPayment } from '@/lib/api/billing'
+import { billingErrorCode, createPayment, isOnlinePaymentAvailable } from '@/lib/api/billing'
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { Button } from '@/components/ui/button'
 import { Alert, AlertDescription } from '@/components/ui/alert'
@@ -31,6 +31,7 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated)
   const [submitting, setSubmitting] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const [unavailable, setUnavailable] = useState(false)
 
   // Reset when a different package is opened (adjust-state-during-render pattern).
   const [prevPkg, setPrevPkg] = useState<typeof pkg>(null)
@@ -41,6 +42,17 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
       setSubmitting(false)
     }
   }
+
+  // Say so up front instead of failing after the click. If the check itself fails, let the payment try.
+  const open = !!pkg
+  useEffect(() => {
+    if (!open || !isAuthenticated) return
+    let cancelled = false
+    isOnlinePaymentAvailable()
+      .then((ok) => !cancelled && setUnavailable(!ok))
+      .catch(() => !cancelled && setUnavailable(false))
+    return () => { cancelled = true }
+  }, [open, isAuthenticated])
 
   const price = pkg ? pkg.payableMinor ?? pkg.salePriceMinor ?? pkg.amountMinor : 0
 
@@ -112,11 +124,11 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
               </span>
             </div>
 
-            {error && (
-              <Alert variant="destructive"><AlertDescription>{error}</AlertDescription></Alert>
+            {(error || unavailable) && (
+              <Alert variant="destructive"><AlertDescription>{error ?? t('errorUnavailable')}</AlertDescription></Alert>
             )}
 
-            <Button size="lg" className="w-full" onClick={submit} disabled={submitting}>
+            <Button size="lg" className="w-full" onClick={submit} disabled={submitting || unavailable}>
               {submitting ? <Loader2 className="animate-spin" /> : null}
               {t('payCheckout', { price: formatBirr(price, locale) })}
             </Button>

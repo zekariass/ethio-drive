@@ -4,7 +4,7 @@ import type {
   LanguageAdmin, LicenceCategory, MarkdownCheck, MediaAdmin, MockTestAdmin, MockTestConfigAdmin, PackageAdmin,
   PackageWrite, Paged, PaymentAdmin, PaymentChannel, PaymentMethodAdmin, PaymentMethodWrite, PaymentSettingsAdmin,
   QuestionAdmin, ReceivingAccountAdmin, ReceivingAccountWrite, QuestionDraft, QuestionListItem, QuestionStatus, ReleaseAdmin,
-  SectionAdmin, SectionDraft, SignAdmin, SignCategoryAdmin, SignCategoryDraft, SignDraft, SystemConfigItem,
+  SectionAdmin, SectionDraft, SupportStatus, SupportThread, SignAdmin, SignCategoryAdmin, SignCategoryDraft, SignDraft, SystemConfigItem,
   TopicAdmin, TopicDraft, TranslationCoverage, TranslationEntity, TranslationView, UserActivity, UserDetail,
   UserListItem,
 } from './types';
@@ -151,6 +151,13 @@ export const adminApi = {
   user: (id: string) => get<UserDetail>(`/api/v1/admin/users/${id}`),
   setUserRole: (id: string, role: string) => patch<UserDetail>(`/api/v1/admin/users/${id}/role`, { role }),
   setUserActive: (id: string, active: boolean) => patch<UserDetail>(`/api/v1/admin/users/${id}/status`, { active }),
+
+  // ---------------------------------------------------------------- support inbox
+  supportThreads: async (f: { status?: SupportStatus; page?: number; size?: number }) =>
+    paged<SupportThread>(await get('/api/v1/admin/contact', clean(f))),
+  replySupport: (id: number, message: string) => post<SupportThread>(`/api/v1/admin/contact/${id}/reply`, { message }),
+  setSupportStatus: (id: number, status: SupportStatus) => patch<SupportThread>(`/api/v1/admin/contact/${id}/status`, { status }),
+
   devices: (userId: string) => get<DeviceAdmin[]>(`/api/v1/admin/users/${userId}/devices`),
   revokeDevice: (id: number) => post<DeviceAdmin>(`/api/v1/admin/devices/${id}/revoke`),
   restoreDevice: (id: number) => post<DeviceAdmin>(`/api/v1/admin/devices/${id}/restore`),

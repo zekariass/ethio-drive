@@ -44,6 +44,8 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [ ] **Licence-specific chapters:** ch6–ch10 carry `licenceCategories` in `_chapter.yaml` (ch6 DRY1/DRY2, ch7 LIQUID, ch8 TAXI/PUBLIC, ch9 MOTO, ch10 DRY+LIQUID), so the app hides them unless the learner's selected licence matches. Confirm this is wanted (for example, should car learners see them as optional?).
 - [ ] **Chapter 2 points to confirm:** see `_handoff/content-ch02-review.md` (alcohol wording, the p.57 table row, the older WHO statistics).
 - [ ] **Question bank.** There are only 12 sample questions. Write questions for each section, using the backoffice Coverage report.
+- [ ] **The book and questions are in Amharic only.** The app menus offer Amharic, Oromo, Tigrinya and English, but the last three have no book or questions, and learners see Amharic. Decide: translate (a glossary and a chapter 1 trial were offered), or say so in the language menu.
+- [ ] **Confirm the real exam rules.** All 10 licences use the same mock test: 50 questions, 60 minutes, pass mark 37 (74%). These are seeded values; change them in Back office → Mock tests.
 
 ## Backend
 
@@ -51,8 +53,8 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [ ] **Production database.** To be created by the user. Then: run the backend against it, import `zey-drive-content/`, publish a release there, and bundle the app's pack from that backend before the store build (`node scripts/sync-content-pack.js --api https://<prod-api>/api --lang am`).
 - [ ] **`BACKEND_BASE_URL` defaults to `http://localhost:8085`.** The content manifest builds `packUrl` and `mediaBaseUrl` from it, so phones can't download packs unless it is set. Set it in every environment; for local phone testing use the PC's Wi-Fi IP. Consider failing at start-up, or warning, when it is localhost and the profile isn't local.
 - [ ] **Rate limit.** 100 requests per minute per IP is too low for staff using the backoffice (raised from W-2).
-- [ ] **Roles.** The role PATCH can't set `data_entry` (W-2).
-- [ ] **Admin lists.** Add filters to the payments and users lists (W-2).
+- [x] **Roles.** The role PATCH can't set `data_entry` (W-2). Fixed 2026-12-15: every role change failed (it sent `ADMIN`, the database accepts only lowercase, and `data_entry` was not allowed at all). V6 migration; roles are `student`, `admin`, `data_entry`. Content staff now reach only `/admin/content/**` (before, the API would also have let them into users, billing and entitlements).
+- [ ] **Admin lists.** Add filters to the payments and users lists (W-2). `GET /admin/users` still ignores `role`, `status` and `search`: the back office loads the newest 1,000 users and filters in the browser, so older users can't be found once there are more.
 - [ ] **Seeded admin account.** `admin@zeydrive.com` / `Admin@123` must be changed before any shared deployment.
 - [ ] **Leaked secrets.** Rotate the secrets that were in the old yml defaults. The user's `.env` 5432 credentials were rejected, and the `.env` needs `CHAPA_SECRET_KEY=`, `CHAPA_WEBHOOK_SECRET=` and `VERIFY_LEUL_ET_API_KEY=` lines (the last one is no longer needed since 2026-12-12).
 - [ ] **Sign-in (2026-12-12).** Set `SMS_ETHIOPIA_API_KEY` (and `SMS_PROVIDER=SMS_ETHIOPIA`) for real SMS codes; the local backend uses the dev sender that only logs the code. On a free SMS Ethiopia test campaign only whitelisted numbers receive SMS (error 10007); production needs an approved sender ID. SMS Ethiopia requires numbers starting 2519, so Safaricom (07…) numbers may be refused. For live set `AUTH_GUEST_ENABLED=false`. Apple sign-in exists only in the iOS app (not on the website). Apple/Google client IDs (`GOOGLE_CLIENT_ID`, `APPLE_CLIENT_ID`) must be set for those buttons to work. The "guest off" app flow was type-checked but not tried on the phone (it needs a fresh install or cleared app data).
@@ -69,6 +71,20 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
   - Dev database: TEST receiving accounts ("TEST - do not pay", TEST ACCOUNT, 0911000001 / 1000123456789) are active on Telebirr and CBE so the app shows "Pay and verify". Deactivate or replace them before any real use.
   - The backend still accepts `ARIFPAY_TELEBIRR` (direct Telebirr push) on `POST /billing/payments`; no client uses it any more. Remove it from the backend if it should never be possible.
   - Dev database: test payments 1, 5 and 10 were rejected; payment 3 is a deliberate duplicate in `review_required`; the admin account got entitlements from test payments 2 and 9.
+- [x] **Deactivating a user did nothing** (found and fixed 2026-12-15). The endpoint answered "success" without saving. Now `users.deactivated_at` (V6) blocks sign-in (phone, Google, Apple, email), token refresh and every API call, with the code `ACCOUNT_DEACTIVATED`; the back office has Deactivate / Reactivate. Content already unlocked offline stays open until that phone's lease ends (up to 14 or 60 days).
+- [x] **Back office did not show phone numbers** (fixed 2026-12-15). Shown and searchable in Users, Payments, Mock tests and Support.
+- [x] **No support inbox** (fixed 2026-12-15). New page Back office → Support. Learners read replies in the app (Help → My messages) or on the website (Profile → Messages); the reply is also emailed when the account has an address.
+- [x] **"Pay online" was offered without an ArifPay key** (fixed 2026-12-15). An online method counts only when its gateway has its keys; the back office says so, and the website checkout shows "not available". Set `ARIFPAY_API_KEY` to switch it on.
+- [ ] **No automatic retry when Veritas is down.** A receipt sent during an outage stays `verification_pending` until an admin handles it. `VerifyEtReconciliationScheduler` covers verify.et only. Add a job that re-sends payments left with a `verifier_*` reason (e.g. every 10 minutes for 24 hours).
+- [ ] **Logout does not cancel the session on the server.** `AuthService.logout` only writes a log line. Refresh tokens are not stored, so a stolen one works until it expires. Store (hashed) refresh tokens, rotate them on refresh and revoke them on logout. (A deactivated account is refused at once.)
+- [ ] **Practice answers are not restored on a new phone.** `/sync/pull` returns flags, bookmarks, reading progress and mock results, but not `revision_attempts`. After a reinstall, "my mistakes", practice history and exam readiness start again from zero.
+- [ ] **Renewal reminders are not built.** The plan has a push/SMS 7 days and 1 day before a package ends. There is no scheduler and no push library in the app.
+- [ ] **Question reports have no screens.** The backend has `/report-issues` and `/admin/report-issues`, but neither the app nor the website has a "Report this question" button, and the back office has no list. Build both together (the list could be a tab in Support).
+- [ ] **No push or SMS when support replies.** The learner sees the answer only when they open My messages, unless they have an email address.
+- [ ] **Deployment is not set up.** No backend Dockerfile and no test pipeline (CI). `docker-compose.yml` is for local use.
+- [ ] **Production licence-signing key.** Without `LICENSE_SIGNING_PRIVATE_KEY` the backend signs leases with the dev key. Create a production key and put its public key in the app before the store build.
+- [ ] **Other keys still missing from `.env`:** `ARIFPAY_API_KEY`, `VERITAS_API_KEY`, `SMS_ETHIOPIA_API_KEY`, `GOOGLE_CLIENT_ID`, `APPLE_CLIENT_ID`. Old Stripe and RevenueCat entries can go.
+- [ ] **Dev data (2026-12-15):** test learner 0911224401 and the closed conversation "TEST support message".
 
 ## Mobile
 
@@ -86,7 +102,15 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [ ] **Locked text is inside the offline pack.** This is an offline trade-off; the app hides it, but it can be extracted. Decide whether paid section bodies should be encrypted or left out of the free pack.
 - [ ] **Translations to review.** The `chaptersHint` and `continueReadingMeta` texts were changed on 2026-12-11 so they no longer name "chapter 2". The new Oromo and Tigrinya wording needs a native speaker's check.
 - [ ] **`ReadingMaterialScreen.tsx` is legacy.** It still has the comment "contract: chapter 2 is free" and the old `books.ts` reading material. Remove it, or make sure it isn't reachable.
+- [ ] **Installed dev build does not know `zeydrive://` links (found 2026-12-15).** `app.json` has the scheme, but the local `android/` folder was generated before it was added and only registers `ethiodrive://`. ArifPay returns to the app with `zeydrive://payment/return`, so the return fails on this build (the in-app browser may still close by itself). Run `npx expo prebuild -p android` and build again before testing ArifPay.
+- [ ] **Try "My messages" on the phone with a signed-in account.** The screen is type-checked and its API was tested live, but it was not opened on a device (the phone uses a guest session; signing in would have replaced it). Also check the Oromo and Tigrinya texts for `help.messages.title/empty/loadFailed`, `help.messageSentBodyUser` and `auth.errors.accountDeactivated` with a native speaker.
+- [ ] **Leaderboard is on the website only.** The plan has it in the app too, with the last synced copy when offline.
+- [ ] **Ethiopian calendar dates are not built.** The plan has them for expiry and history dates in Amharic, Tigrinya and Oromo.
+- [ ] **Unused code.** 62 files (about 6,500 lines) in `src/` are not reachable from `index.ts`: `screens/mock-test`, `screens/reading-material`, `screens/traffic-signs`, `components/mock-test`, `config/reading-material/books.ts` and others. `screens/question-bank` (except `MissingLicenceCategoryScreen`), `api/revision.ts`, `api/categories.ts` and `api/traffic-signs.ts` are only imported by unused screens, and they call endpoints the backend no longer has.
+- [ ] **iPhone and ArifPay.** Apple normally requires its own in-app purchase for digital content, so an app that sells access through ArifPay may be rejected. Check the rules for Ethiopia before submitting.
 
 ## Web and backoffice
 
 - [ ] **Lint.** 21 lint errors are left, all in legacy code (W-2).
+- [ ] **Direct transfer on the website.** "Pay and verify" exists only in the app. While ArifPay has no key, nobody can pay on the website.
+- [ ] **Offline use on the website is not built** (plan phase 7, optional).

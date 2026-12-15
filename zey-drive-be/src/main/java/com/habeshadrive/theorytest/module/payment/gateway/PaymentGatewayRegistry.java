@@ -21,4 +21,8 @@ public class PaymentGatewayRegistry {
         String code = providerCode.trim().toUpperCase(Locale.ROOT);
         return adapters.stream().filter(a -> a.getProviderCode().equalsIgnoreCase(code)).findFirst();
     }
+
+    public boolean isConfigured(String providerCode) {
+        return find(providerCode).map(OnlinePaymentGatewayAdapter::isConfigured).orElse(false);
+    }
 }

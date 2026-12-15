@@ -3,9 +3,10 @@
 import * as React from 'react'
 import { useParams } from 'next/navigation'
 import { Link } from '@/i18n/routing'
-import { ArrowLeft, Ban, Gift, MonitorSmartphone, RotateCcw, ShieldCheck } from 'lucide-react'
+import { ArrowLeft, Ban, Gift, MonitorSmartphone, RotateCcw, ShieldCheck, UserCheck, UserX } from 'lucide-react'
 import { adminApi, errorText } from '@/lib/admin/api'
-import { fmtDuration, paymentsAllStatuses } from '@/lib/admin/ops'
+import { fmtDuration, formatPhone, paymentsAllStatuses } from '@/lib/admin/ops'
+import { useAuthStore } from '@/lib/store'
 import { formatBirr } from '@/lib/billing/money'
 import type { DeviceAdmin, EntitlementAdmin, UserDetail } from '@/lib/admin/types'
 import { Button } from '@/components/ui/button'
@@ -23,10 +24,10 @@ interface ActivityExtra {
   lastOccurredAt?: string | null
 }
 
-/** The role endpoint accepts USER | ADMIN | MODERATOR only (see W-2 handoff). */
 const ROLE_OPTIONS = [
-  { value: 'USER', label: 'Learner' },
-  { value: 'ADMIN', label: 'Admin' },
+  { value: 'student', label: 'Learner', effect: 'The user loses back office access.' },
+  { value: 'data_entry', label: 'Data entry', effect: 'Can edit topics, the book, questions, signs and media, and publish releases. No access to users, billing or settings.' },
+  { value: 'admin', label: 'Admin', effect: 'Admins can change content, packages, payments and users.' },
 ]
 
 export default function UserDetailPage() {
@@ -39,6 +40,8 @@ export default function UserDetailPage() {
   const mocks = useLoad(() => adminApi.mockTests({ userId: id, size: 10 }), [id])
 
   const [grantOpen, setGrantOpen] = React.useState(false)
+  const me = useAuthStore((s) => s.user)
+  const [statusOpen, setStatusOpen] = React.useState(false)
   const [roleTarget, setRoleTarget] = React.useState<string | null>(null)
   const [deviceAction, setDeviceAction] = React.useState<{ device: DeviceAdmin; action: 'revoke' | 'restore' } | null>(null)
   const [payment, setPayment] = React.useState<PaymentAdmin | null>(null)
@@ -56,7 +59,9 @@ export default function UserDetailPage() {
   }
   if (!u) return <LoadingBlock rows={10} />
 
-  const roleNow = (u.role ?? '').toUpperCase()
+  const roleNow = (u.role ?? '').toLowerCase()
+  const isSelf = me?.id === u.id
+  const displayName = u.fullName || formatPhone(u.phoneNumber) || u.email || (u.isGuest ? 'Guest' : 'User')
   const activeEnt = entitlements.data?.find((e) => e.status === 'active' && (!e.expiresAt || new Date(e.expiresAt) > new Date()))
 
   const setEntStatus = async (e: EntitlementAdmin, status: string) => {
@@ -74,10 +79,10 @@ export default function UserDetailPage() {
     <div className="space-y-6">
       <PageHeader
         back={<BackLink />}
-        title={u.fullName || u.email}
+        title={displayName}
         description={
           <span className="flex flex-wrap items-center gap-2">
-            <span>{u.email}</span>
+            {[formatPhone(u.phoneNumber), u.email].filter((x) => x && x !== displayName).map((x) => <span key={x}>{x}</span>)}
             <StatusPill status={u.active === false ? 'inactive' : 'active'} />
             {(activeEnt || a?.premium) && <StatusPill status="active" label="premium" />}
           </span>
@@ -92,7 +97,7 @@ export default function UserDetailPage() {
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">{Array.from({ length: 5 }).map((_, i) => <div key={i} className="h-[92px] animate-pulse rounded-2xl bg-muted" />)}</div>
       ) : (
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
-          <Stat label="Last seen" value={<span className="text-base">{fmtDate(a.lastSeen ?? a.lastEventAt ?? u.lastLoginAt)}</span>} />
+          <Stat label="Last seen" value={<span className="text-base">{fmtDate(a.lastSeen ?? a.lastEventAt)}</span>} />
           <Stat label="Practice answers" value={(a.practiceAttempts ?? 0).toLocaleString()} />
           <Stat label="Mock tests passed" value={`${a.mockTests?.passed ?? 0} / ${a.mockTests?.completed ?? 0}`} hint={a.mockTests?.lastCompletedAt ? `last ${fmtDate(a.mockTests.lastCompletedAt, false)}` : undefined} tone="success" />
           <Stat label="Sections read" value={`${a.readingSections?.completed ?? 0} / ${a.readingSections?.touched ?? 0}`} hint="completed / opened" />
@@ -105,25 +110,36 @@ export default function UserDetailPage() {
           <KV
             items={[
               ['User id', <span key="i" className="font-mono text-xs">{u.id}</span>],
-              ['Email', <span key="e">{u.email} {u.emailVerified ? <span className="text-xs text-success">verified</span> : <span className="text-xs text-muted-foreground">unverified</span>}</span>],
-              ['Phone', u.phoneNumber],
-              ['Language', u.preferredLanguage],
+              ['Phone', formatPhone(u.phoneNumber)],
+              ['Email', !u.email ? null : <span key="e">{u.email} {u.emailVerified ? <span className="text-xs text-success">verified</span> : <span className="text-xs text-muted-foreground">unverified</span>}</span>],
+              ['Signs in with', u.authProvider],
               ['Joined', fmtDate(u.createdAt)],
-              ['Last login', fmtDate(u.lastLoginAt)],
-              ['Deactivated', fmtDate(u.deactivatedAt)],
+              ...(u.deactivatedAt ? [['Deactivated', fmtDate(u.deactivatedAt)] as [string, string]] : []),
             ]}
           />
           <div className="mt-4 space-y-3 border-t border-border pt-4">
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-24 text-sm text-muted-foreground">Role</span>
-              <ASelect value={ROLE_OPTIONS.some((r) => r.value === roleNow) ? roleNow : ''} onChange={(e) => e.target.value && e.target.value !== roleNow && setRoleTarget(e.target.value)} className="w-44" aria-label="Role">
-                {!ROLE_OPTIONS.some((r) => r.value === roleNow) && <option value="">{u.role === 'student' ? 'Learner' : u.role === 'data_entry' ? 'Data entry' : u.role}</option>}
+              <ASelect value={ROLE_OPTIONS.some((r) => r.value === roleNow) ? roleNow : ''} onChange={(e) => e.target.value && e.target.value !== roleNow && setRoleTarget(e.target.value)} className="w-44" aria-label="Role" disabled={isSelf || u.isGuest}>
+                {!ROLE_OPTIONS.some((r) => r.value === roleNow) && <option value="">{u.role}</option>}
                 {ROLE_OPTIONS.map((r) => <option key={r.value} value={r.value}>{r.label}</option>)}
               </ASelect>
             </div>
             <p className="text-xs text-subtle-foreground">
-              The server only accepts Learner (USER) and Admin here; the Data entry role cannot be assigned from the back office yet. Activating or deactivating accounts is not supported by the server yet.
+              {isSelf
+                ? 'This is your own account, so you cannot change its role or deactivate it.'
+                : u.isGuest
+                  ? 'Guests cannot be staff. The person has to sign in first.'
+                  : 'Data entry staff see only the Content pages.'}
             </p>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="w-24 text-sm text-muted-foreground">Account</span>
+              {u.active === false ? (
+                <Button size="sm" variant="outline" onClick={() => setStatusOpen(true)}><UserCheck /> Reactivate</Button>
+              ) : (
+                <Button size="sm" variant="outline" className="text-destructive" disabled={isSelf} onClick={() => setStatusOpen(true)}><UserX /> Deactivate</Button>
+              )}
+            </div>
           </div>
         </Panel>
 
@@ -284,9 +300,9 @@ export default function UserDetailPage() {
         open={!!roleTarget}
         onOpenChange={(v) => !v && setRoleTarget(null)}
         title={`Change role to ${ROLE_OPTIONS.find((r) => r.value === roleTarget)?.label}?`}
-        description={roleTarget === 'ADMIN' ? 'Admins can change content, packages, payments and users.' : 'The user loses back office access.'}
+        description={ROLE_OPTIONS.find((r) => r.value === roleTarget)?.effect}
         confirmLabel="Change role"
-        destructive={roleTarget === 'ADMIN'}
+        destructive={roleTarget === 'admin'}
         onConfirm={async () => {
           if (!roleTarget) return
           try {
@@ -295,6 +311,28 @@ export default function UserDetailPage() {
             toast.success('Role changed', saved.role)
           } catch (e) {
             toast.error('Could not change role', errorText(e))
+          }
+        }}
+      />
+
+      <ConfirmDialog
+        open={statusOpen}
+        onOpenChange={setStatusOpen}
+        title={u.active === false ? 'Reactivate this account?' : 'Deactivate this account?'}
+        description={
+          u.active === false
+            ? 'The person can sign in again. Their progress and purchases were kept.'
+            : 'The person is signed out and cannot sign in again until you reactivate the account. Progress and purchases are kept. Content already unlocked for offline use stays open until that phone’s offline period ends.'
+        }
+        confirmLabel={u.active === false ? 'Reactivate' : 'Deactivate'}
+        destructive={u.active !== false}
+        onConfirm={async () => {
+          try {
+            const saved = await adminApi.setUserActive(u.id, u.active === false)
+            user.setData(() => saved)
+            toast.success(saved.active === false ? 'Account deactivated' : 'Account reactivated')
+          } catch (e) {
+            toast.error('Could not change the account', errorText(e))
           }
         }}
       />

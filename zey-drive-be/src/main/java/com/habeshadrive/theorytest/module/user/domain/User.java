@@ -59,6 +59,10 @@ public class User {
     @Column(name = "deleted_at")
     private Instant deletedAt;
     
+    /** Set when an admin deactivated the account: it keeps its data but cannot sign in. */
+    @Column(name = "deactivated_at")
+    private Instant deactivatedAt;
+    
     @CreationTimestamp
     @Column(name = "created_at", nullable = false, updatable = false)
     private Instant createdAt;
@@ -66,4 +70,8 @@ public class User {
     @UpdateTimestamp
     @Column(name = "updated_at", nullable = false)
     private Instant updatedAt;
+
+    public boolean isDeactivated() {
+        return deactivatedAt != null;
+    }
 }

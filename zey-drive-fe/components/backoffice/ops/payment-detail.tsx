@@ -2,6 +2,7 @@
 
 import * as React from 'react';
 import { Check, X } from 'lucide-react';
+import { formatPhone } from '@/lib/admin/ops'
 import { Link } from '@/i18n/routing';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
@@ -59,7 +60,7 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
 
             <KV
               items={[
-                ['User', <Link key="u" href={`/backoffice/users/${p.userId}`} className="text-primary hover:underline">{p.userEmail || p.userId}</Link>],
+                ['User', <Link key="u" href={`/backoffice/users/${p.userId}`} className="text-primary hover:underline">{formatPhone(p.userPhone) || p.userEmail || p.userId}</Link>],
                 ['Amount', `${formatBirr(p.amountMinor, 'en')} (${p.currency})`],
                 ['Package', `${p.subscriptionPackageCode ?? '—'}${p.durationMonthsSnapshot ? ` · ${p.durationMonthsSnapshot} months` : p.subscriptionPeriodSnapshot === 'LIFETIME' ? ' · lifetime' : ''}`],
                 ['Channel', p.paymentChannel],

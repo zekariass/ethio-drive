@@ -134,7 +134,7 @@ export function useContactForm() {
       setSubmitStatus("success");
     } catch (err) {
       const msg = extractAuthError(err, t("help.errorTitle"));
-      setErrorMessage(msg === "NETWORK_ERROR" ? t("common.noInternet") : msg);
+      setErrorMessage(msg === "NETWORK_ERROR" ? t("common.noInternet") : t(msg));
       setSubmitStatus("error");
     } finally {
       setIsSubmitting(false);

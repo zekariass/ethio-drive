@@ -236,7 +236,8 @@
     "resendCode": "Resend code",
     "resendIn": "Resend in {seconds}s",
     "staffSignIn": "Staff sign-in with email",
-    "staffSignInTitle": "Staff sign-in"
+    "staffSignInTitle": "Staff sign-in",
+    "accountDeactivated": "እዚ ኣካውንት ተዓጽዩ ኣሎ። በጃኹም ብ support@zeydrive.com ርኸቡና።"
   },
   "registerPage": {
     "createAccount": "ኣካውንትኩም ፍጠሩ",

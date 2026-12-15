@@ -108,6 +108,7 @@ public class ArifPayGatewayAdapter implements OnlinePaymentGatewayAdapter {
         return PROVIDER_CODE;
     }
 
+    @Override
     public boolean isConfigured() {
         return props.isConfigured();
     }

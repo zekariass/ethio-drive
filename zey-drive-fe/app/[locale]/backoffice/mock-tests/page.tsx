@@ -4,7 +4,7 @@ import * as React from 'react'
 import { Link } from '@/i18n/routing'
 import { Pencil, Plus, Timer } from 'lucide-react'
 import { adminApi } from '@/lib/admin/api'
-import { fmtDuration } from '@/lib/admin/ops'
+import { fmtDuration, formatPhone } from '@/lib/admin/ops'
 import { useLicences, useTopics } from '@/lib/admin/ref-data'
 import type { LicenceCategory, MockTestConfigAdmin } from '@/lib/admin/types'
 import { Button } from '@/components/ui/button'
@@ -176,7 +176,7 @@ function AttemptsTab() {
               {list.data.items.map((m) => (
                 <Tr key={m.id}>
                   <Td>
-                    <Link href={`/backoffice/users/${m.userId}`} className="font-medium hover:text-primary hover:underline">{m.userEmail || m.userId.slice(0, 8)}</Link>
+                    <Link href={`/backoffice/users/${m.userId}`} className="font-medium hover:text-primary hover:underline">{formatPhone(m.userPhone) || m.userEmail || m.userId.slice(0, 8)}</Link>
                     {m.userName && <span className="block text-xs text-muted-foreground">{m.userName}</span>}
                   </Td>
                   <Td>{m.licenceCategory?.code ?? '—'}</Td>
