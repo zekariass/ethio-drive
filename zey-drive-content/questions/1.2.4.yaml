@@ -10,11 +10,11 @@
   shuffleOptions: false
   status: published
   sourceRef: "fact:1.2.4-F01"
-  text: { am: "አሽከርካሪ ተሽከርካሪው በራሱ እንዳይንቀሳቀስ ጥንቃቄ ሳያደርግ በመንገድ ላይ አቁሞ መሄድ ይችላል።", om: "Konkolaachisaan, konkolaataan ofiin akka hin sochoone of-eeggannoo osoo hin godhin, daandii irra dhaabee deemuu ni danda'a.", ti: "መራሒ፣ እቲ ተሽከርካሪ ባዕሉ ከይንቀሳቐስ ጥንቃቐ ከይገበረ ኣብ ጽርግያ ደው ኣቢሉዎ ክኸይድ ይኽእል።", en: "A driver may leave a vehicle parked on the road without taking precautions to stop it from moving by itself." }
+  text: { am: "አሽከርካሪ ተሽከርካሪው በራሱ እንዳይንቀሳቀስ ጥንቃቄ ሳያደርግ በመንገድ ላይ አቁሞ መሄድ ይችላል።", ti: "መራሒ፣ እቲ ተሽከርካሪ ባዕሉ ከይንቀሳቐስ ጥንቃቐ ከይገበረ ኣብ ጽርግያ ደው ኣቢሉዎ ክኸይድ ይኽእል።", en: "A driver may leave a vehicle parked on the road without taking precautions to stop it from moving by itself." }
   options:
-    - { text: { am: "እውነት", om: "Dhugaa", ti: "ሓቂ", en: "True" } }
-    - { text: { am: "ሀሰት", om: "Soba", ti: "ሓሶት", en: "False" }, correct: true }
-  explanation: { am: "ሀሰት ነው። ተሽከርካሪው ከቆመበት እንዳይነሳ ወይም እንዳይንቀሳቀስ አስፈላጊውን ጥንቃቄ ሳያደርጉ በመንገድ ላይ አቁሞ መሄድ አይፈቀድም። (📖 1.2.4)", om: "Soba. Konkolaataan bakka itti dhaabbaterraa akka hin kaane yookiin akka hin sochoone of-eeggannoo barbaachisu osoo hin godhin, daandii irra dhaabanii deemuun hin eeyyamamu. (📖 1.2.4)", ti: "ሓሶት እዩ። እቲ ተሽከርካሪ ካብ ደው ዝበለሉ ከይብገስ ወይ ከይንቀሳቐስ ዘድሊ ጥንቃቐ ከይገበርኩም ኣብ ጽርግያ ደው ኣቢልኩም ምኻድ ኣይፍቀድን። (📖 1.2.4)", en: "False. It is not permitted to leave a vehicle on the road without taking the precautions needed to prevent it from starting or moving. (📖 1.2.4)" }
+    - { text: { am: "እውነት", ti: "ሓቂ", en: "True" } }
+    - { text: { am: "ሀሰት", ti: "ሓሶት", en: "False" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ተሽከርካሪው ከቆመበት እንዳይነሳ ወይም እንዳይንቀሳቀስ አስፈላጊውን ጥንቃቄ ሳያደርጉ በመንገድ ላይ አቁሞ መሄድ አይፈቀድም። (📖 1.2.4)", ti: "ሓሶት እዩ። እቲ ተሽከርካሪ ካብ ደው ዝበለሉ ከይብገስ ወይ ከይንቀሳቐስ ዘድሊ ጥንቃቐ ከይገበርኩም ኣብ ጽርግያ ደው ኣቢልኩም ምኻድ ኣይፍቀድን። (📖 1.2.4)", en: "False. It is not permitted to leave a vehicle on the road without taking the precautions needed to prevent it from starting or moving. (📖 1.2.4)" }
 
 - code: q-1.2.4-002
   type: SINGLE_CHOICE
@@ -24,13 +24,13 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F02"
-  text: { am: "ተሽከርካሪውን በመንገድ ላይ አቁሞ ትቶ ከመሄዱ በፊት አሽከርካሪው ምን ማድረግ አለበት?", om: "Konkolaachisaan konkolaataa isaa daandii irra dhaabee dhiisee deemuu isaa dura maal gochuu qaba?", ti: "መራሒ ነቲ ተሽከርካሪ ኣብ ጽርግያ ደው ኣቢሉ ገዲፉዎ ቅድሚ ምኻዱ እንታይ ክገብር ኣለዎ?", en: "What must the driver do before leaving a vehicle parked on the road?" }
+  text: { am: "ተሽከርካሪውን በመንገድ ላይ አቁሞ ትቶ ከመሄዱ በፊት አሽከርካሪው ምን ማድረግ አለበት?", ti: "መራሒ ነቲ ተሽከርካሪ ኣብ ጽርግያ ደው ኣቢሉ ገዲፉዎ ቅድሚ ምኻዱ እንታይ ክገብር ኣለዎ?", en: "What must the driver do before leaving a vehicle parked on the road?" }
   options:
-    - { text: { am: "ሞተሩን አጥፍቶ፣ ማስነሻውን ቆልፎ ቁልፉን አንስቶ የእጅ ፍሬኑን ማጥበቅ", om: "Motora dhaamsee, bakka furtuu motoraa cufee, furtuu baasee fireenii harkaa qabsiisuu", ti: "ሞተር ኣጥፊኡ፣ መበገሲ ሞተር ቆሊፉ፣ መፍትሕ ኣውጺኡ ናይ ኢድ ፍሬን ምጥባቕ", en: "Switch off the engine, lock the ignition, remove the key and apply the handbrake" }, correct: true }
-    - { text: { am: "ሞተሩን እንደበራ ትቶ የእጅ ፍሬኑን አጥብቆ በሮቹን ብቻ መቆለፍ", om: "Motora akkuma banametti dhiisee, fireenii harkaa qabsiisee balbala qofa cufuu", ti: "ሞተር ከም ዝተወልዐ ገዲፉ፣ ናይ ኢድ ፍሬን ኣጥቢቑ ማዕጾታት ጥራይ ምቑላፍ", en: "Leave the engine running, apply the handbrake and only lock the doors" } }
-    - { text: { am: "ሞተሩን አጥፍቶ የአደጋ ምልክት መብራቱን ብቻ ማብራት", om: "Motora dhaamsee ibsaa akeekkachiisa balaa qofa ibsuu", ti: "ሞተር ኣጥፊኡ መብራህቲ ምልክት ሓደጋ ጥራይ ምውላዕ", en: "Switch off the engine and only turn on the hazard warning lights" } }
-    - { text: { am: "ሞተሩን አጥፍቶና የእጅ ፍሬኑን አጥብቆ ቁልፉን በማስነሻው ላይ ትቶ መሄድ", om: "Motora dhaamsee, fireenii harkaa qabsiisee furtuu bakka isaatti dhiisee deemuu", ti: "ሞተር ኣጥፊኡን ናይ ኢድ ፍሬን ኣጥቢቑን መፍትሕ ኣብ መበገሲ ገዲፉ ምኻድ", en: "Switch off the engine, apply the handbrake and leave the key in the ignition" } }
-  explanation: { am: "ተሽከርካሪውን ትቶ ከመሄድ በፊት ሞተሩን ማጥፋት፣ ማስነሻውን ቆልፎ ቁልፉን ማንሳት እና የእጅ ፍሬኑን (ወይም ተሽከርካሪው እንዳይንቀሳቀስ የሚያደርገውን ሌላ መሳሪያ) ማጥበቅ ያስፈልጋል። (📖 1.2.4)", om: "Konkolaataa dhiisanii deemuun dura motora dhaamsuu, bakka furtuu motoraa cufanii furtuu baasuu fi fireenii harkaa (yookiin meeshaa biraa konkolaataan akka hin sochoone godhu) qabsiisuun barbaachisaadha. (📖 1.2.4)", ti: "ነቲ ተሽከርካሪ ገዲፍኩም ቅድሚ ምኻድኩም ሞተር ምጥፋእ፣ መበገሲ ሞተር ቆሊፍኩም መፍትሕ ምውጻእን ናይ ኢድ ፍሬን (ወይ እቲ ተሽከርካሪ ከይንቀሳቐስ ዝገብር ካልእ መሳርሒ) ምጥባቕን የድሊ። (📖 1.2.4)", en: "Before leaving the vehicle, you must switch off the engine, lock the ignition and remove the key, and apply the handbrake (or another device that keeps the vehicle from moving). (📖 1.2.4)" }
+    - { text: { am: "ሞተሩን አጥፍቶ፣ ማስነሻውን ቆልፎ ቁልፉን አንስቶ የእጅ ፍሬኑን ማጥበቅ", ti: "ሞተር ኣጥፊኡ፣ መበገሲ ሞተር ቆሊፉ፣ መፍትሕ ኣውጺኡ ናይ ኢድ ፍሬን ምጥባቕ", en: "Switch off the engine, lock the ignition, remove the key and apply the handbrake" }, correct: true }
+    - { text: { am: "ሞተሩን እንደበራ ትቶ የእጅ ፍሬኑን አጥብቆ በሮቹን ብቻ መቆለፍ", ti: "ሞተር ከም ዝተወልዐ ገዲፉ፣ ናይ ኢድ ፍሬን ኣጥቢቑ ማዕጾታት ጥራይ ምቑላፍ", en: "Leave the engine running, apply the handbrake and only lock the doors" } }
+    - { text: { am: "ሞተሩን አጥፍቶ የአደጋ ምልክት መብራቱን ብቻ ማብራት", ti: "ሞተር ኣጥፊኡ መብራህቲ ምልክት ሓደጋ ጥራይ ምውላዕ", en: "Switch off the engine and only turn on the hazard warning lights" } }
+    - { text: { am: "ሞተሩን አጥፍቶና የእጅ ፍሬኑን አጥብቆ ቁልፉን በማስነሻው ላይ ትቶ መሄድ", ti: "ሞተር ኣጥፊኡን ናይ ኢድ ፍሬን ኣጥቢቑን መፍትሕ ኣብ መበገሲ ገዲፉ ምኻድ", en: "Switch off the engine, apply the handbrake and leave the key in the ignition" } }
+  explanation: { am: "ተሽከርካሪውን ትቶ ከመሄድ በፊት ሞተሩን ማጥፋት፣ ማስነሻውን ቆልፎ ቁልፉን ማንሳት እና የእጅ ፍሬኑን (ወይም ተሽከርካሪው እንዳይንቀሳቀስ የሚያደርገውን ሌላ መሳሪያ) ማጥበቅ ያስፈልጋል። (📖 1.2.4)", ti: "ነቲ ተሽከርካሪ ገዲፍኩም ቅድሚ ምኻድኩም ሞተር ምጥፋእ፣ መበገሲ ሞተር ቆሊፍኩም መፍትሕ ምውጻእን ናይ ኢድ ፍሬን (ወይ እቲ ተሽከርካሪ ከይንቀሳቐስ ዝገብር ካልእ መሳርሒ) ምጥባቕን የድሊ። (📖 1.2.4)", en: "Before leaving the vehicle, you must switch off the engine, lock the ignition and remove the key, and apply the handbrake (or another device that keeps the vehicle from moving). (📖 1.2.4)" }
 
 - code: q-1.2.4-003
   type: SINGLE_CHOICE
@@ -40,13 +40,13 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F02"
-  text: { am: "ተሽከርካሪን አቁሞ ትቶ ከመሄድ በፊት ከሚደረጉት ጥንቃቄዎች ውስጥ የማይካተተው የቱ ነው?", om: "Konkolaataa dhaabanii dhiisanii deemuun dura of-eeggannoowwan taasifaman keessaa kan HIN hammatamne isa kami?", ti: "ተሽከርካሪ ደው ኣቢልኩም ገዲፍኩም ቅድሚ ምኻድኩም ካብ ዝግበሩ ጥንቃቐታት እቲ ዘይጠቓለል ኣየናይ እዩ?", en: "Which of these is NOT one of the precautions to take before leaving a parked vehicle?" }
+  text: { am: "ተሽከርካሪን አቁሞ ትቶ ከመሄድ በፊት ከሚደረጉት ጥንቃቄዎች ውስጥ የማይካተተው የቱ ነው?", ti: "ተሽከርካሪ ደው ኣቢልኩም ገዲፍኩም ቅድሚ ምኻድኩም ካብ ዝግበሩ ጥንቃቐታት እቲ ዘይጠቓለል ኣየናይ እዩ?", en: "Which of these is NOT one of the precautions to take before leaving a parked vehicle?" }
   options:
-    - { text: { am: "የሞተሩን ኮፈን መክፈት", om: "Haguuggii motoraa banuu", ti: "ሽፋን ሞተር ምኽፋት", en: "Opening the bonnet" }, correct: true }
-    - { text: { am: "ሞተሩን ሙሉ በሙሉ ማጥፋት", om: "Motora guutummaatti dhaamsuu", ti: "ሞተር ምሉእ ብምሉእ ምጥፋእ", en: "Switching off the engine completely" } }
-    - { text: { am: "የማስነሻውን ቁልፍ ማንሳት", om: "Furtuu motoraa baasuu", ti: "መፍትሕ መበገሲ ምውጻእ", en: "Removing the ignition key" } }
-    - { text: { am: "የእጅ ፍሬኑን በደንብ ማጥበቅ", om: "Fireenii harkaa jabeessanii qabsiisuu", ti: "ናይ ኢድ ፍሬን ብደንቢ ምጥባቕ", en: "Applying the handbrake firmly" } }
-  explanation: { am: "የሚጠየቁት ጥንቃቄዎች ሞተሩን ማጥፋት፣ ማስነሻውን ቆልፎ ቁልፉን ማንሳት እና የእጅ ፍሬኑን ማጥበቅ ናቸው፤ ኮፈን መክፈት ከእነዚህ ውስጥ አይደለም። (📖 1.2.4)", om: "Of-eeggannoowwan barbaachisan motora dhaamsuu, bakka furtuu motoraa cufanii furtuu baasuu fi fireenii harkaa qabsiisuudha; haguuggii motoraa banuun isaan keessaa miti. (📖 1.2.4)", ti: "እቶም ዝድለዩ ጥንቃቐታት ሞተር ምጥፋእ፣ መበገሲ ሞተር ቆሊፍኩም መፍትሕ ምውጻእን ናይ ኢድ ፍሬን ምጥባቕን እዮም፤ ሽፋን ሞተር ምኽፋት ካብኣቶም ኣይኮነን። (📖 1.2.4)", en: "The required precautions are switching off the engine, locking the ignition and removing the key, and applying the handbrake. Opening the bonnet is not one of them. (📖 1.2.4)" }
+    - { text: { am: "የሞተሩን ኮፈን መክፈት", ti: "ሽፋን ሞተር ምኽፋት", en: "Opening the bonnet" }, correct: true }
+    - { text: { am: "ሞተሩን ሙሉ በሙሉ ማጥፋት", ti: "ሞተር ምሉእ ብምሉእ ምጥፋእ", en: "Switching off the engine completely" } }
+    - { text: { am: "የማስነሻውን ቁልፍ ማንሳት", ti: "መፍትሕ መበገሲ ምውጻእ", en: "Removing the ignition key" } }
+    - { text: { am: "የእጅ ፍሬኑን በደንብ ማጥበቅ", ti: "ናይ ኢድ ፍሬን ብደንቢ ምጥባቕ", en: "Applying the handbrake firmly" } }
+  explanation: { am: "የሚጠየቁት ጥንቃቄዎች ሞተሩን ማጥፋት፣ ማስነሻውን ቆልፎ ቁልፉን ማንሳት እና የእጅ ፍሬኑን ማጥበቅ ናቸው፤ ኮፈን መክፈት ከእነዚህ ውስጥ አይደለም። (📖 1.2.4)", ti: "እቶም ዝድለዩ ጥንቃቐታት ሞተር ምጥፋእ፣ መበገሲ ሞተር ቆሊፍኩም መፍትሕ ምውጻእን ናይ ኢድ ፍሬን ምጥባቕን እዮም፤ ሽፋን ሞተር ምኽፋት ካብኣቶም ኣይኮነን። (📖 1.2.4)", en: "The required precautions are switching off the engine, locking the ignition and removing the key, and applying the handbrake. Opening the bonnet is not one of them. (📖 1.2.4)" }
 
 - code: q-1.2.4-004
   type: SINGLE_CHOICE
@@ -56,13 +56,13 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F03"
-  text: { am: "ተሽከርካሪን በቁልቁለት መንገድ ላይ ሲያቆሙ የፊት ጎማዎችን ወዴት ማዞር ያስፈልጋል?", om: "Daandii gadi bu'aa irra konkolaataa yeroo dhaabdan, gommaawwan fuulduraa gara kamitti naannessuu qabdu?", ti: "ተሽከርካሪ ኣብ ቁልቁለት ጽርግያ ደው ከተብሉ ከለኹም፣ ናይ ቅድሚት ጎማታት ናበይ ከተዙሩ ኣለኩም?", en: "When you park a vehicle on a downhill road, which way must you turn the front wheels?" }
+  text: { am: "ተሽከርካሪን በቁልቁለት መንገድ ላይ ሲያቆሙ የፊት ጎማዎችን ወዴት ማዞር ያስፈልጋል?", ti: "ተሽከርካሪ ኣብ ቁልቁለት ጽርግያ ደው ከተብሉ ከለኹም፣ ናይ ቅድሚት ጎማታት ናበይ ከተዙሩ ኣለኩም?", en: "When you park a vehicle on a downhill road, which way must you turn the front wheels?" }
   options:
-    - { text: { am: "ወደ መንገዱ ቅርብ ጠርዝ", om: "Gara qarqara daandii dhihoo jiruutti", ti: "ናብቲ ዝቐረበ ወሰን ጽርግያ", en: "Towards the nearest edge of the road" }, correct: true }
-    - { text: { am: "ወደ መንገዱ መሀል", om: "Gara gidduu daandiitti", ti: "ናብ ማእከል ጽርግያ", en: "Towards the middle of the road" } }
-    - { text: { am: "ቀጥ አድርጎ መተው", om: "Qajeelchanii dhiisuu", ti: "ትኽ ኣቢልኩም ምግዳፍ", en: "Leave them straight" } }
-    - { text: { am: "ወደ መንገዱ ተቃራኒ ጠርዝ", om: "Gara qarqara daandii faallaa jiruutti", ti: "ናብቲ ብኣንጻር ዘሎ ወሰን ጽርግያ", en: "Towards the opposite edge of the road" } }
-  explanation: { am: "በቁልቁለት መንገድ ላይ ሲያቆሙ ተሽከርካሪው ቢንቀሳቀስ ወደ ትራፊኩ እንዳይገባ የፊት ጎማዎችን ወደ መንገዱ ቅርብ ጠርዝ ማዞር አለብዎት። (📖 1.2.4)", om: "Daandii gadi bu'aa irra yeroo dhaabdan, konkolaataan yoo socho'e gara tiraafikaatti akka hin seenneef, gommaawwan fuulduraa gara qarqara daandii dhihoo jiruutti naannessuu qabdu. (📖 1.2.4)", ti: "ኣብ ቁልቁለት ጽርግያ ደው ከተብሉ ከለኹም፣ እቲ ተሽከርካሪ እንተተንቀሳቒሱ ናብ ትራፊክ ከይኣቱ፣ ናይ ቅድሚት ጎማታት ናብቲ ዝቐረበ ወሰን ጽርግያ ከተዙሩ ኣለኩም። (📖 1.2.4)", en: "When parking on a downhill road, you must turn the front wheels towards the nearest edge of the road, so that the vehicle does not roll into traffic if it moves. (📖 1.2.4)" }
+    - { text: { am: "ወደ መንገዱ ቅርብ ጠርዝ", ti: "ናብቲ ዝቐረበ ወሰን ጽርግያ", en: "Towards the nearest edge of the road" }, correct: true }
+    - { text: { am: "ወደ መንገዱ መሀል", ti: "ናብ ማእከል ጽርግያ", en: "Towards the middle of the road" } }
+    - { text: { am: "ቀጥ አድርጎ መተው", ti: "ትኽ ኣቢልኩም ምግዳፍ", en: "Leave them straight" } }
+    - { text: { am: "ወደ መንገዱ ተቃራኒ ጠርዝ", ti: "ናብቲ ብኣንጻር ዘሎ ወሰን ጽርግያ", en: "Towards the opposite edge of the road" } }
+  explanation: { am: "በቁልቁለት መንገድ ላይ ሲያቆሙ ተሽከርካሪው ቢንቀሳቀስ ወደ ትራፊኩ እንዳይገባ የፊት ጎማዎችን ወደ መንገዱ ቅርብ ጠርዝ ማዞር አለብዎት። (📖 1.2.4)", ti: "ኣብ ቁልቁለት ጽርግያ ደው ከተብሉ ከለኹም፣ እቲ ተሽከርካሪ እንተተንቀሳቒሱ ናብ ትራፊክ ከይኣቱ፣ ናይ ቅድሚት ጎማታት ናብቲ ዝቐረበ ወሰን ጽርግያ ከተዙሩ ኣለኩም። (📖 1.2.4)", en: "When parking on a downhill road, you must turn the front wheels towards the nearest edge of the road, so that the vehicle does not roll into traffic if it moves. (📖 1.2.4)" }
 
 - code: q-1.2.4-005
   type: TRUE_FALSE
@@ -72,11 +72,11 @@
   shuffleOptions: false
   status: published
   sourceRef: "fact:1.2.4-F03"
-  text: { am: "በቁልቁለት መንገድ ላይ ሲያቆሙ የፊት ጎማዎችን ቀጥ አድርጎ መተው ትክክለኛ የአቆም ዘዴ ነው።", om: "Daandii gadi bu'aa irra yeroo dhaaban, gommaawwan fuulduraa qajeelchanii dhiisuun mala dhaabbii sirriidha.", ti: "ኣብ ቁልቁለት ጽርግያ ደው ከተብሉ ከለኹም፣ ናይ ቅድሚት ጎማታት ትኽ ኣቢልኩም ምግዳፍ ቅኑዕ ኣገባብ ደው ምባል እዩ።", en: "When parking on a downhill road, leaving the front wheels straight is the correct way to park." }
+  text: { am: "በቁልቁለት መንገድ ላይ ሲያቆሙ የፊት ጎማዎችን ቀጥ አድርጎ መተው ትክክለኛ የአቆም ዘዴ ነው።", ti: "ኣብ ቁልቁለት ጽርግያ ደው ከተብሉ ከለኹም፣ ናይ ቅድሚት ጎማታት ትኽ ኣቢልኩም ምግዳፍ ቅኑዕ ኣገባብ ደው ምባል እዩ።", en: "When parking on a downhill road, leaving the front wheels straight is the correct way to park." }
   options:
-    - { text: { am: "እውነት", om: "Dhugaa", ti: "ሓቂ", en: "True" } }
-    - { text: { am: "ሀሰት", om: "Soba", ti: "ሓሶት", en: "False" }, correct: true }
-  explanation: { am: "ሀሰት ነው። በቁልቁለት ላይ ሲያቆሙ የፊት ጎማዎችን ወደ መንገዱ ቅርብ ጠርዝ ማዞር ያስፈልጋል። (📖 1.2.4)", om: "Soba. Gadi bu'aa irra yeroo dhaaban gommaawwan fuulduraa gara qarqara daandii dhihoo jiruutti naannessuun barbaachisaadha. (📖 1.2.4)", ti: "ሓሶት እዩ። ኣብ ቁልቁለት ደው ከተብሉ ከለኹም ናይ ቅድሚት ጎማታት ናብቲ ዝቐረበ ወሰን ጽርግያ ምዛር የድሊ። (📖 1.2.4)", en: "False. When parking on a slope, the front wheels must be turned towards the nearest edge of the road. (📖 1.2.4)" }
+    - { text: { am: "እውነት", ti: "ሓቂ", en: "True" } }
+    - { text: { am: "ሀሰት", ti: "ሓሶት", en: "False" }, correct: true }
+  explanation: { am: "ሀሰት ነው። በቁልቁለት ላይ ሲያቆሙ የፊት ጎማዎችን ወደ መንገዱ ቅርብ ጠርዝ ማዞር ያስፈልጋል። (📖 1.2.4)", ti: "ሓሶት እዩ። ኣብ ቁልቁለት ደው ከተብሉ ከለኹም ናይ ቅድሚት ጎማታት ናብቲ ዝቐረበ ወሰን ጽርግያ ምዛር የድሊ። (📖 1.2.4)", en: "False. When parking on a slope, the front wheels must be turned towards the nearest edge of the road. (📖 1.2.4)" }
 
 - code: q-1.2.4-006
   type: SINGLE_CHOICE
@@ -86,13 +86,13 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F04"
-  text: { am: "በማዕዘን ማቆም ባልተፈቀደበትና የድንጋይ ጠርዝ ባለበት መንገድ ላይ ተሽከርካሪን እንዴት ማቆም ይገባል?", om: "Daandii qarqara dhagaa qabuu fi kofaan dhaabuun itti hin eeyyamamne irratti konkolaataan akkamitti dhaabamuu qaba?", ti: "ብኩርናዕ ደው ምባል ኣብ ዘይተፈቐደሉን ናይ እምኒ ወሰን ኣብ ዘለዎን ጽርግያ ተሽከርካሪ ብኸመይ ደው ከተብሉ ኣለኩም?", en: "On a road with a kerb where angle parking is not permitted, how should a vehicle be parked?" }
+  text: { am: "በማዕዘን ማቆም ባልተፈቀደበትና የድንጋይ ጠርዝ ባለበት መንገድ ላይ ተሽከርካሪን እንዴት ማቆም ይገባል?", ti: "ብኩርናዕ ደው ምባል ኣብ ዘይተፈቐደሉን ናይ እምኒ ወሰን ኣብ ዘለዎን ጽርግያ ተሽከርካሪ ብኸመይ ደው ከተብሉ ኣለኩም?", en: "On a road with a kerb where angle parking is not permitted, how should a vehicle be parked?" }
   options:
-    - { text: { am: "ከጠርዙ ጋር ትይዩ አድርጎ", om: "Qarqara dhagaatiin walmaddii godhanii", ti: "ምስቲ ናይ እምኒ ወሰን ጎኒ ንጎኒ ጌርኩም", en: "Parallel to the kerb" }, correct: true }
-    - { text: { am: "ከጠርዙ ጋር ቀጥ ብሎ ገጥሞ", om: "Kallattiin qarqara dhagaatti fuulleessanii", ti: "ናብቲ ናይ እምኒ ወሰን ትኽ ኢልኩም ኣግጢምኩም", en: "At right angles, facing the kerb" } }
-    - { text: { am: "ከጠርዙ ርቆ በመንገዱ መሀል", om: "Qarqara dhagaa irraa fageessanii gidduu daandiitti", ti: "ካብቲ ናይ እምኒ ወሰን ርሒቕኩም ኣብ ማእከል ጽርግያ", en: "Away from the kerb, in the middle of the road" } }
-    - { text: { am: "የፊት ጎማዎቹን በጠርዙ ላይ አስወጥቶ", om: "Gommaawwan fuulduraa qarqara dhagaa irra baasanii", ti: "ናይ ቅድሚት ጎማታት ኣብ ልዕሊ እቲ ናይ እምኒ ወሰን ኣደይብኩም", en: "With the front wheels up on the kerb" } }
-  explanation: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ተሽከርካሪውን ከጠርዙ ጋር ትይዩ አድርጎ፣ ለጠርዙ ቅርብ የሆነው ጎማ ከ40 ሳንቲ ሜትር በላይ እንዳይርቅ ማቆም አለብዎት። (📖 1.2.4)", om: "Daandii qarqara dhagaa qabu irratti, konkolaataa qarqara sanaan walmaddii gootanii, gommaan qarqara sanatti dhihoo jiru seentimeetira 40 ol akka irraa hin fagaanne dhaabuu qabdu. (📖 1.2.4)", ti: "ናይ እምኒ ወሰን ኣብ ዘለዎ ጽርግያ፣ ነቲ ተሽከርካሪ ምስቲ ወሰን ጎኒ ንጎኒ ጌርኩም፣ እቲ ናብቲ ወሰን ዝቐረበ ጎማ ልዕሊ 40 ሴንቲ ሜትር ከይርሕቕ ደው ከተብሉ ኣለኩም። (📖 1.2.4)", en: "On a road with a kerb, you must park parallel to the kerb, with the wheel nearest the kerb no more than 40 centimetres from it. (📖 1.2.4)" }
+    - { text: { am: "ከጠርዙ ጋር ትይዩ አድርጎ", ti: "ምስቲ ናይ እምኒ ወሰን ጎኒ ንጎኒ ጌርኩም", en: "Parallel to the kerb" }, correct: true }
+    - { text: { am: "ከጠርዙ ጋር ቀጥ ብሎ ገጥሞ", ti: "ናብቲ ናይ እምኒ ወሰን ትኽ ኢልኩም ኣግጢምኩም", en: "At right angles, facing the kerb" } }
+    - { text: { am: "ከጠርዙ ርቆ በመንገዱ መሀል", ti: "ካብቲ ናይ እምኒ ወሰን ርሒቕኩም ኣብ ማእከል ጽርግያ", en: "Away from the kerb, in the middle of the road" } }
+    - { text: { am: "የፊት ጎማዎቹን በጠርዙ ላይ አስወጥቶ", ti: "ናይ ቅድሚት ጎማታት ኣብ ልዕሊ እቲ ናይ እምኒ ወሰን ኣደይብኩም", en: "With the front wheels up on the kerb" } }
+  explanation: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ተሽከርካሪውን ከጠርዙ ጋር ትይዩ አድርጎ፣ ለጠርዙ ቅርብ የሆነው ጎማ ከ40 ሳንቲ ሜትር በላይ እንዳይርቅ ማቆም አለብዎት። (📖 1.2.4)", ti: "ናይ እምኒ ወሰን ኣብ ዘለዎ ጽርግያ፣ ነቲ ተሽከርካሪ ምስቲ ወሰን ጎኒ ንጎኒ ጌርኩም፣ እቲ ናብቲ ወሰን ዝቐረበ ጎማ ልዕሊ 40 ሴንቲ ሜትር ከይርሕቕ ደው ከተብሉ ኣለኩም። (📖 1.2.4)", en: "On a road with a kerb, you must park parallel to the kerb, with the wheel nearest the kerb no more than 40 centimetres from it. (📖 1.2.4)" }
 
 - code: q-1.2.4-007
   type: SINGLE_CHOICE
@@ -102,13 +102,13 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F05"
-  text: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ሲያቆሙ ለጠርዙ ቅርብ የሆነው ጎማ ከጠርዙ ቢበዛ ምን ያህል ሊርቅ ይችላል?", om: "Daandii qarqara dhagaa qabu irra yeroo dhaabdan, gommaan qarqara sanatti dhihoo jiru yoo baay'ate hammam irraa fagaachuu danda'a?", ti: "ናይ እምኒ ወሰን ኣብ ዘለዎ ጽርግያ ደው ከተብሉ ከለኹም፣ እቲ ናብቲ ወሰን ዝቐረበ ጎማ እንተበዝሐ ክንደይ ክርሕቕ ይኽእል?", en: "When you park on a road with a kerb, what is the greatest distance allowed between the kerb and the wheel nearest to it?" }
+  text: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ሲያቆሙ ለጠርዙ ቅርብ የሆነው ጎማ ከጠርዙ ቢበዛ ምን ያህል ሊርቅ ይችላል?", ti: "ናይ እምኒ ወሰን ኣብ ዘለዎ ጽርግያ ደው ከተብሉ ከለኹም፣ እቲ ናብቲ ወሰን ዝቐረበ ጎማ እንተበዝሐ ክንደይ ክርሕቕ ይኽእል?", en: "When you park on a road with a kerb, what is the greatest distance allowed between the kerb and the wheel nearest to it?" }
   options:
-    - { text: { am: "40 ሳንቲ ሜትር", om: "Seentimeetira 40", ti: "40 ሴንቲ ሜትር", en: "40 centimetres" }, correct: true }
-    - { text: { am: "60 ሳንቲ ሜትር", om: "Seentimeetira 60", ti: "60 ሴንቲ ሜትር", en: "60 centimetres" } }
-    - { text: { am: "1 ሜትር", om: "Meetira 1", ti: "1 ሜትር", en: "1 metre" } }
-    - { text: { am: "80 ሳንቲ ሜትር", om: "Seentimeetira 80", ti: "80 ሴንቲ ሜትር", en: "80 centimetres" } }
-  explanation: { am: "ለጠርዙ ቅርብ የሆነው ጎማ ከድንጋይ ጠርዙ ከ40 ሳንቲ ሜትር በላይ መራቅ የለበትም። (📖 1.2.4)", om: "Gommaan qarqara dhagaatti dhihoo jiru seentimeetira 40 ol irraa fagaachuu hin qabu. (📖 1.2.4)", ti: "እቲ ናብቲ ናይ እምኒ ወሰን ዝቐረበ ጎማ ካብቲ ወሰን ልዕሊ 40 ሴንቲ ሜትር ክርሕቕ የብሉን። (📖 1.2.4)", en: "The wheel nearest the kerb must be no more than 40 centimetres from it. (📖 1.2.4)" }
+    - { text: { am: "40 ሳንቲ ሜትር", ti: "40 ሴንቲ ሜትር", en: "40 centimetres" }, correct: true }
+    - { text: { am: "60 ሳንቲ ሜትር", ti: "60 ሴንቲ ሜትር", en: "60 centimetres" } }
+    - { text: { am: "1 ሜትር", ti: "1 ሜትር", en: "1 metre" } }
+    - { text: { am: "80 ሳንቲ ሜትር", ti: "80 ሴንቲ ሜትር", en: "80 centimetres" } }
+  explanation: { am: "ለጠርዙ ቅርብ የሆነው ጎማ ከድንጋይ ጠርዙ ከ40 ሳንቲ ሜትር በላይ መራቅ የለበትም። (📖 1.2.4)", ti: "እቲ ናብቲ ናይ እምኒ ወሰን ዝቐረበ ጎማ ካብቲ ወሰን ልዕሊ 40 ሴንቲ ሜትር ክርሕቕ የብሉን። (📖 1.2.4)", en: "The wheel nearest the kerb must be no more than 40 centimetres from it. (📖 1.2.4)" }
 
 - code: q-1.2.4-008
   type: SINGLE_CHOICE
@@ -118,13 +118,13 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F05"
-  text: { am: "ተሽከርካሪዎን የድንጋይ ጠርዝ ባለበት መንገድ ላይ ከጠርዙ ጋር ትይዩ አድርገው አቁመዋል፤ ለጠርዙ ቅርብ የሆነው ጎማ ከጠርዙ 55 ሳንቲ ሜትር ርቋል። ይህ አቆም ትክክል ነው?", om: "Daandii qarqara dhagaa qabu irratti konkolaataa keessan qarqara sanaan walmaddii gootanii dhaabdaniittu; gommaan qarqara sanatti dhihoo jiru seentimeetira 55 irraa fagaateera. Dhaabbiin kun sirriidhaa?", ti: "ተሽከርካሪኹም ናይ እምኒ ወሰን ኣብ ዘለዎ ጽርግያ ምስቲ ወሰን ጎኒ ንጎኒ ጌርኩም ደው ኣቢልኩም ኣለኹም፤ እቲ ናብቲ ወሰን ዝቐረበ ጎማ 55 ሴንቲ ሜትር ርሒቑ ኣሎ። እዚ ኣገባብ ደው ምባል ቅኑዕ ድዩ?", en: "You have parked parallel to the kerb on a road with a kerb. The wheel nearest the kerb is 55 centimetres from it. Is this correct?" }
+  text: { am: "ተሽከርካሪዎን የድንጋይ ጠርዝ ባለበት መንገድ ላይ ከጠርዙ ጋር ትይዩ አድርገው አቁመዋል፤ ለጠርዙ ቅርብ የሆነው ጎማ ከጠርዙ 55 ሳንቲ ሜትር ርቋል። ይህ አቆም ትክክል ነው?", ti: "ተሽከርካሪኹም ናይ እምኒ ወሰን ኣብ ዘለዎ ጽርግያ ምስቲ ወሰን ጎኒ ንጎኒ ጌርኩም ደው ኣቢልኩም ኣለኹም፤ እቲ ናብቲ ወሰን ዝቐረበ ጎማ 55 ሴንቲ ሜትር ርሒቑ ኣሎ። እዚ ኣገባብ ደው ምባል ቅኑዕ ድዩ?", en: "You have parked parallel to the kerb on a road with a kerb. The wheel nearest the kerb is 55 centimetres from it. Is this correct?" }
   options:
-    - { text: { am: "ትክክል አይደለም፤ ከ40 ሳንቲ ሜትር መብለጥ የለበትም", om: "Sirrii miti; seentimeetira 40 caaluu hin qabu", ti: "ቅኑዕ ኣይኮነን፤ ካብ 40 ሴንቲ ሜትር ክበዝሕ የብሉን", en: "No; it must not be more than 40 centimetres" }, correct: true }
-    - { text: { am: "ትክክል ነው፤ ከጠርዙ እስከ 60 ሳንቲ ሜትር መራቅ ይፈቀዳል", om: "Sirriidha; hanga seentimeetira 60 fagaachuun ni eeyyamama", ti: "ቅኑዕ እዩ፤ ካብቲ ወሰን ክሳብ 60 ሴንቲ ሜትር ምርሓቕ ይፍቀድ", en: "Yes; up to 60 centimetres from the kerb is allowed" } }
-    - { text: { am: "ትክክል ነው፤ ለአጭር ጊዜ ከሆነ ምንም የርቀት ገደብ የለውም", om: "Sirriidha; yeroo gabaabaaf yoo ta'e daangaan fageenyaa hin jiru", ti: "ቅኑዕ እዩ፤ ንሓጺር ግዜ እንተኾይኑ ናይ ርሕቀት ገደብ የብሉን", en: "Yes; for a short stop there is no distance limit" } }
-    - { text: { am: "ትክክል ነው፤ የ40 ሳንቲ ሜትሩ ገደብ የሚሰራው በምሽት ብቻ ነው", om: "Sirriidha; daangaan seentimeetira 40 halkan qofa hojiirra oola", ti: "ቅኑዕ እዩ፤ ገደብ 40 ሴንቲ ሜትር ንለይቲ ጥራይ እዩ ዝምልከት", en: "Yes; the 40-centimetre limit applies only at night" } }
-  explanation: { am: "ለአጭርም ሆነ ለረጅም ጊዜ ቢያቆሙ፣ ለጠርዙ ቅርብ የሆነው ጎማ ከጠርዙ ከ40 ሳንቲ ሜትር በላይ መራቅ የለበትም፤ 55 ሳንቲ ሜትር ይበዛል። (📖 1.2.4)", om: "Yeroo gabaabaafis ta'e yeroo dheeraaf yoo dhaabdan, gommaan qarqara dhagaatti dhihoo jiru seentimeetira 40 ol irraa fagaachuu hin qabu; seentimeetirri 55 ni baay'ata. (📖 1.2.4)", ti: "ንሓጺር ይኹን ንነዊሕ ግዜ ደው እንተኣበልኩም፣ እቲ ናብቲ ወሰን ዝቐረበ ጎማ ልዕሊ 40 ሴንቲ ሜትር ክርሕቕ የብሉን፤ 55 ሴንቲ ሜትር ይበዝሕ። (📖 1.2.4)", en: "Whether you stop for a short or a long time, the wheel nearest the kerb must be no more than 40 centimetres from it. 55 centimetres is too far. (📖 1.2.4)" }
+    - { text: { am: "ትክክል አይደለም፤ ከ40 ሳንቲ ሜትር መብለጥ የለበትም", ti: "ቅኑዕ ኣይኮነን፤ ካብ 40 ሴንቲ ሜትር ክበዝሕ የብሉን", en: "No; it must not be more than 40 centimetres" }, correct: true }
+    - { text: { am: "ትክክል ነው፤ ከጠርዙ እስከ 60 ሳንቲ ሜትር መራቅ ይፈቀዳል", ti: "ቅኑዕ እዩ፤ ካብቲ ወሰን ክሳብ 60 ሴንቲ ሜትር ምርሓቕ ይፍቀድ", en: "Yes; up to 60 centimetres from the kerb is allowed" } }
+    - { text: { am: "ትክክል ነው፤ ለአጭር ጊዜ ከሆነ ምንም የርቀት ገደብ የለውም", ti: "ቅኑዕ እዩ፤ ንሓጺር ግዜ እንተኾይኑ ናይ ርሕቀት ገደብ የብሉን", en: "Yes; for a short stop there is no distance limit" } }
+    - { text: { am: "ትክክል ነው፤ የ40 ሳንቲ ሜትሩ ገደብ የሚሰራው በምሽት ብቻ ነው", ti: "ቅኑዕ እዩ፤ ገደብ 40 ሴንቲ ሜትር ንለይቲ ጥራይ እዩ ዝምልከት", en: "Yes; the 40-centimetre limit applies only at night" } }
+  explanation: { am: "ለአጭርም ሆነ ለረጅም ጊዜ ቢያቆሙ፣ ለጠርዙ ቅርብ የሆነው ጎማ ከጠርዙ ከ40 ሳንቲ ሜትር በላይ መራቅ የለበትም፤ 55 ሳንቲ ሜትር ይበዛል። (📖 1.2.4)", ti: "ንሓጺር ይኹን ንነዊሕ ግዜ ደው እንተኣበልኩም፣ እቲ ናብቲ ወሰን ዝቐረበ ጎማ ልዕሊ 40 ሴንቲ ሜትር ክርሕቕ የብሉን፤ 55 ሴንቲ ሜትር ይበዝሕ። (📖 1.2.4)", en: "Whether you stop for a short or a long time, the wheel nearest the kerb must be no more than 40 centimetres from it. 55 centimetres is too far. (📖 1.2.4)" }
 
 - code: q-1.2.4-009
   type: TRUE_FALSE
@@ -134,11 +134,11 @@
   shuffleOptions: false
   status: published
   sourceRef: "fact:1.2.4-F05 fact:1.2.4-F04"
-  text: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ለአጭር ጊዜ ብቻ ሲያቆሙ የ40 ሳንቲ ሜትሩ ገደብ አይመለከትዎትም።", om: "Daandii qarqara dhagaa qabu irra yeroo gabaabaaf qofa yeroo dhaabdan, daangaan seentimeetira 40 isin hin ilaallatu.", ti: "ናይ እምኒ ወሰን ኣብ ዘለዎ ጽርግያ ንሓጺር ግዜ ጥራይ ደው ከተብሉ ከለኹም፣ ገደብ 40 ሴንቲ ሜትር ኣይምልከተኩምን።", en: "When you stop only for a short time on a road with a kerb, the 40-centimetre limit does not apply to you." }
+  text: { am: "የድንጋይ ጠርዝ ባለበት መንገድ ላይ ለአጭር ጊዜ ብቻ ሲያቆሙ የ40 ሳንቲ ሜትሩ ገደብ አይመለከትዎትም።", ti: "ናይ እምኒ ወሰን ኣብ ዘለዎ ጽርግያ ንሓጺር ግዜ ጥራይ ደው ከተብሉ ከለኹም፣ ገደብ 40 ሴንቲ ሜትር ኣይምልከተኩምን።", en: "When you stop only for a short time on a road with a kerb, the 40-centimetre limit does not apply to you." }
   options:
-    - { text: { am: "እውነት", om: "Dhugaa", ti: "ሓቂ", en: "True" } }
-    - { text: { am: "ሀሰት", om: "Soba", ti: "ሓሶት", en: "False" }, correct: true }
-  explanation: { am: "ሀሰት ነው። ደንቡ ለአጭርም ሆነ ለረጅም ጊዜ የሚደረግን ማቆም ይመለከታል። (📖 1.2.4)", om: "Soba. Dambiin kun dhaabbii yeroo gabaabaas ta'e yeroo dheeraa ni ilaallata. (📖 1.2.4)", ti: "ሓሶት እዩ። እቲ ደንቢ ንሓጺር ይኹን ንነዊሕ ግዜ ዝግበር ደው ምባል ይምልከት። (📖 1.2.4)", en: "False. The rule applies to stopping for both a short and a long time. (📖 1.2.4)" }
+    - { text: { am: "እውነት", ti: "ሓቂ", en: "True" } }
+    - { text: { am: "ሀሰት", ti: "ሓሶት", en: "False" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ደንቡ ለአጭርም ሆነ ለረጅም ጊዜ የሚደረግን ማቆም ይመለከታል። (📖 1.2.4)", ti: "ሓሶት እዩ። እቲ ደንቢ ንሓጺር ይኹን ንነዊሕ ግዜ ዝግበር ደው ምባል ይምልከት። (📖 1.2.4)", en: "False. The rule applies to stopping for both a short and a long time. (📖 1.2.4)" }
 
 - code: q-1.2.4-010
   type: SINGLE_CHOICE
@@ -148,13 +148,13 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F06"
-  text: { am: "ተሽከርካሪን ከድንጋይ ጠርዝ ጋር ትይዩና ከ40 ሳንቲ ሜትር ባልበለጠ ርቀት የማቆሙ ደንብ የማይሰራው መቼ ነው?", om: "Dambiin konkolaataa qarqara dhagaatiin walmaddii fi fageenya seentimeetira 40 hin caalleen dhaabuu yoom hojiirra HIN oolu?", ti: "ተሽከርካሪ ምስ ናይ እምኒ ወሰን ጎኒ ንጎኒን ካብ 40 ሴንቲ ሜትር ብዘይበዝሕ ርሕቀትን ናይ ደው ምባል ደንቢ መዓስ እዩ ዘይምልከት?", en: "When does the rule to park parallel to the kerb and no more than 40 centimetres from it NOT apply?" }
+  text: { am: "ተሽከርካሪን ከድንጋይ ጠርዝ ጋር ትይዩና ከ40 ሳንቲ ሜትር ባልበለጠ ርቀት የማቆሙ ደንብ የማይሰራው መቼ ነው?", ti: "ተሽከርካሪ ምስ ናይ እምኒ ወሰን ጎኒ ንጎኒን ካብ 40 ሴንቲ ሜትር ብዘይበዝሕ ርሕቀትን ናይ ደው ምባል ደንቢ መዓስ እዩ ዘይምልከት?", en: "When does the rule to park parallel to the kerb and no more than 40 centimetres from it NOT apply?" }
   options:
-    - { text: { am: "በማዕዘን ማቆም ተፈቅዶ ምልክት በተደረገበት መንገድ", om: "Daandii kofaan dhaabuun itti eeyyamamee mallattoon itti godhame irratti", ti: "ብኩርናዕ ደው ምባል ተፈቒዱ ምልክት ኣብ ዝተገብረሉ ጽርግያ", en: "On a road where angle parking is permitted and marked" }, correct: true }
-    - { text: { am: "በምሽት ጊዜ የማቆሚያ መብራቶቹን አብርተው በመንገድ ዳር ሲያቆሙ", om: "Halkan ibsaa paarkingii ibsanii qarqara daandii yeroo dhaaban", ti: "ብለይቲ መብራህቲ ፓርኪንግ ወሊዕኩም ኣብ ጎኒ ጽርግያ ደው ከተብሉ ከለኹም", en: "When parking at the roadside at night with the parking lights on" } }
-    - { text: { am: "ተሳፋሪ ለማውረድ ለአጭር ጊዜ ብቻ ሲያቆሙ", om: "Imaltuu buusuuf yeroo gabaabaaf qofa yeroo dhaaban", ti: "ተሳፋሪ ንምውራድ ንሓጺር ግዜ ጥራይ ደው ከተብሉ ከለኹም", en: "When stopping only briefly to let a passenger out" } }
-    - { text: { am: "አሽከርካሪው ሞተሩን ሳያጠፋ ከተሽከርካሪው ውስጥ ካልወረደ", om: "Konkolaachisaan motora osoo hin dhaamsin konkolaataa keessaa yoo hin bu'in", ti: "መራሒ ሞተር ከየጥፍአ ካብቲ ተሽከርካሪ እንተዘይወሪዱ", en: "If the driver stays in the vehicle with the engine running" } }
-  explanation: { am: "የሚመለከተው ባለስልጣን ተሽከርካሪዎች በማዕዘን አቀማመጥ እንዲቆሙ ፈቅዶ ምልክት ባደረገበት መንገድ ላይ የትይዩ እና የ40 ሳንቲ ሜትሩ ደንብ አይሰራም። (📖 1.2.4)", om: "Daandii aangawaan dhimmi ilaallatu konkolaattonni kofaan akka dhaabbatan eeyyamee mallattoo itti godhe irratti, dambiin walmaddii fi seentimeetira 40 hojiirra hin oolu. (📖 1.2.4)", ti: "ዝምልከቶ በዓል ስልጣን ተሽከርከርቲ ብኩርናዕ ደው ክብሉ ፈቒዱ ምልክት ኣብ ዝገበረሉ ጽርግያ፣ ናይ ጎኒ ንጎኒን ናይ 40 ሴንቲ ሜትርን ደንቢ ኣይምልከትን። (📖 1.2.4)", en: "The parallel and 40-centimetre rule does not apply on a road where the competent authority has permitted angle parking and marked the road for it. (📖 1.2.4)" }
+    - { text: { am: "በማዕዘን ማቆም ተፈቅዶ ምልክት በተደረገበት መንገድ", ti: "ብኩርናዕ ደው ምባል ተፈቒዱ ምልክት ኣብ ዝተገብረሉ ጽርግያ", en: "On a road where angle parking is permitted and marked" }, correct: true }
+    - { text: { am: "በምሽት ጊዜ የማቆሚያ መብራቶቹን አብርተው በመንገድ ዳር ሲያቆሙ", ti: "ብለይቲ መብራህቲ ፓርኪንግ ወሊዕኩም ኣብ ጎኒ ጽርግያ ደው ከተብሉ ከለኹም", en: "When parking at the roadside at night with the parking lights on" } }
+    - { text: { am: "ተሳፋሪ ለማውረድ ለአጭር ጊዜ ብቻ ሲያቆሙ", ti: "ተሳፋሪ ንምውራድ ንሓጺር ግዜ ጥራይ ደው ከተብሉ ከለኹም", en: "When stopping only briefly to let a passenger out" } }
+    - { text: { am: "አሽከርካሪው ሞተሩን ሳያጠፋ ከተሽከርካሪው ውስጥ ካልወረደ", ti: "መራሒ ሞተር ከየጥፍአ ካብቲ ተሽከርካሪ እንተዘይወሪዱ", en: "If the driver stays in the vehicle with the engine running" } }
+  explanation: { am: "የሚመለከተው ባለስልጣን ተሽከርካሪዎች በማዕዘን አቀማመጥ እንዲቆሙ ፈቅዶ ምልክት ባደረገበት መንገድ ላይ የትይዩ እና የ40 ሳንቲ ሜትሩ ደንብ አይሰራም። (📖 1.2.4)", ti: "ዝምልከቶ በዓል ስልጣን ተሽከርከርቲ ብኩርናዕ ደው ክብሉ ፈቒዱ ምልክት ኣብ ዝገበረሉ ጽርግያ፣ ናይ ጎኒ ንጎኒን ናይ 40 ሴንቲ ሜትርን ደንቢ ኣይምልከትን። (📖 1.2.4)", en: "The parallel and 40-centimetre rule does not apply on a road where the competent authority has permitted angle parking and marked the road for it. (📖 1.2.4)" }
 
 - code: q-1.2.4-011
   type: SINGLE_CHOICE
@@ -164,13 +164,13 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F07"
-  text: { am: "በምሽት ተሽከርካሪን በመንገድ ላይ ሲያቆሙ የትኛውን መብራት ማብራት አለብዎት?", om: "Halkan konkolaataa daandii irra yeroo dhaabdan ibsaa kam ibsuu qabdu?", ti: "ብለይቲ ተሽከርካሪ ኣብ ጽርግያ ደው ከተብሉ ከለኹም ኣየናይ መብራህቲ ከተወልዑ ኣለኩም?", en: "Which light must you switch on when you park a vehicle on the road at night?" }
+  text: { am: "በምሽት ተሽከርካሪን በመንገድ ላይ ሲያቆሙ የትኛውን መብራት ማብራት አለብዎት?", ti: "ብለይቲ ተሽከርካሪ ኣብ ጽርግያ ደው ከተብሉ ከለኹም ኣየናይ መብራህቲ ከተወልዑ ኣለኩም?", en: "Which light must you switch on when you park a vehicle on the road at night?" }
   options:
-    - { text: { am: "የማቆሚያ መብራቱን", om: "Ibsaa paarkingii", ti: "መብራህቲ ፓርኪንግ", en: "The parking lights" }, correct: true }
-    - { text: { am: "ረጅሙን የፊት መብራት", om: "Ibsaa fuulduraa dheeraa", ti: "ነዊሕ ናይ ቅድሚት መብራህቲ", en: "The high-beam headlights" } }
-    - { text: { am: "የውስጥ መብራቱን ብቻ", om: "Ibsaa keessaa qofa", ti: "ናይ ውሽጢ መብራህቲ ጥራይ", en: "The interior light only" } }
-    - { text: { am: "ምንም መብራት ማብራት አያስፈልግም", om: "Ibsaan tokkollee hin barbaachisu", ti: "ዝኾነ መብራህቲ ምውላዕ ኣየድልን", en: "No light is needed" } }
-  explanation: { am: "በምሽት ተሽከርካሪን ሲያቆሙ ሌሎች እንዲያዩት የማቆሚያ መብራቱን ማብራት ግዴታ ነው። (📖 1.2.4)", om: "Halkan konkolaataa yeroo dhaabdan, namoonni biroo akka arganiif ibsaa paarkingii ibsuun dirqama. (📖 1.2.4)", ti: "ብለይቲ ተሽከርካሪ ደው ከተብሉ ከለኹም፣ ካልኦት ምእንቲ ክርእዩዎ መብራህቲ ፓርኪንግ ምውላዕ ግዴታ እዩ። (📖 1.2.4)", en: "When you park at night, you must switch on the parking lights so that others can see the vehicle. (📖 1.2.4)" }
+    - { text: { am: "የማቆሚያ መብራቱን", ti: "መብራህቲ ፓርኪንግ", en: "The parking lights" }, correct: true }
+    - { text: { am: "ረጅሙን የፊት መብራት", ti: "ነዊሕ ናይ ቅድሚት መብራህቲ", en: "The high-beam headlights" } }
+    - { text: { am: "የውስጥ መብራቱን ብቻ", ti: "ናይ ውሽጢ መብራህቲ ጥራይ", en: "The interior light only" } }
+    - { text: { am: "ምንም መብራት ማብራት አያስፈልግም", ti: "ዝኾነ መብራህቲ ምውላዕ ኣየድልን", en: "No light is needed" } }
+  explanation: { am: "በምሽት ተሽከርካሪን ሲያቆሙ ሌሎች እንዲያዩት የማቆሚያ መብራቱን ማብራት ግዴታ ነው። (📖 1.2.4)", ti: "ብለይቲ ተሽከርካሪ ደው ከተብሉ ከለኹም፣ ካልኦት ምእንቲ ክርእዩዎ መብራህቲ ፓርኪንግ ምውላዕ ግዴታ እዩ። (📖 1.2.4)", en: "When you park at night, you must switch on the parking lights so that others can see the vehicle. (📖 1.2.4)" }
 
 - code: q-1.2.4-012
   type: SINGLE_CHOICE
@@ -180,13 +180,13 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F08 fact:1.2.4-F09"
-  text: { am: "ከከተማ ክልል ውጭ ትራፊክ በብዛት በሚተላለፍበት መንገድ ላይ ተሽከርካሪን ማቆም የሚፈቀደው መቼ ነው?", om: "Daandii naannoo magaalaatiin ala jiru, bakka tiraafikni baay'inaan irra darbutti, konkolaataa dhaabuun yoom eeyyamama?", ti: "ካብ ክሊ ከተማ ወጻኢ፣ ትራፊክ ብብዝሒ ኣብ ዝሓልፈሉ ጽርግያ ተሽከርካሪ ደው ምባል ዝፍቀድ መዓስ እዩ?", en: "On a road outside an urban area where traffic is heavy, when is it permitted to stop a vehicle?" }
+  text: { am: "ከከተማ ክልል ውጭ ትራፊክ በብዛት በሚተላለፍበት መንገድ ላይ ተሽከርካሪን ማቆም የሚፈቀደው መቼ ነው?", ti: "ካብ ክሊ ከተማ ወጻኢ፣ ትራፊክ ብብዝሒ ኣብ ዝሓልፈሉ ጽርግያ ተሽከርካሪ ደው ምባል ዝፍቀድ መዓስ እዩ?", en: "On a road outside an urban area where traffic is heavy, when is it permitted to stop a vehicle?" }
   options:
-    - { text: { am: "ለተሽከርካሪ ማቆሚያ የሚሆን ቦታ ከሌለ ብቻ", om: "Bakki biraa konkolaataa dhaabuuf ta'u yoo dhabame qofa", ti: "ተሽከርካሪ ደው ንምባል ዝኸውን ካልእ ቦታ እንተዘየለ ጥራይ", en: "Only when there is no other place to park" }, correct: true }
-    - { text: { am: "አሽከርካሪው ሞተሩን ሳያጠፋ ከተሽከርካሪው ካልወረደ", om: "Konkolaachisaan motora osoo hin dhaamsin konkolaataa keessaa yoo hin bu'in", ti: "መራሒ ሞተር ከየጥፍአ ካብቲ ተሽከርካሪ እንተዘይወሪዱ", en: "If the driver stays in the vehicle with the engine running" } }
-    - { text: { am: "ለአጭር ጊዜ ብቻ ከሆነ", om: "Yeroo gabaabaaf qofa yoo ta'e", ti: "ንሓጺር ግዜ ጥራይ እንተኾይኑ", en: "If it is only for a short time" } }
-    - { text: { am: "ታይነት ጥሩ በሆነበት በቀን ብርሃን ጊዜ ብቻ", om: "Guyyaa ifa aduutiin, yeroo arguun gaarii ta'e qofa", ti: "ብመዓልቲ፣ ምርኣይ ጽቡቕ ኣብ ዝኾነሉ እዋን ጥራይ", en: "Only in daylight, when visibility is good" } }
-  explanation: { am: "ከከተማ ክልል ውጭ ትራፊክ በብዛት በሚተላለፍበት መንገድ ላይ ማቆም የሚፈቀደው ለተሽከርካሪ ማቆሚያ የሚሆን ቦታ ከሌለ ብቻ ነው፤ ቦታ ካለ ግን ለአጭርም ሆነ ለረጅም ጊዜ፣ አሽከርካሪው ቢወርድም ባይወርድም፣ ማቆም አይፈቀድም። (📖 1.2.4)", om: "Daandii naannoo magaalaatiin ala jiru, bakka tiraafikni baay'inaan irra darbutti, dhaabuun kan eeyyamamu bakki biraa konkolaataa dhaabuuf ta'u yoo dhabame qofa. Bakki yoo jiraate garuu, yeroo gabaabaafis ta'e yeroo dheeraaf, konkolaachisaan konkolaataa keessaa bu'es bu'uu baatus, dhaabuun hin eeyyamamu. (📖 1.2.4)", ti: "ካብ ክሊ ከተማ ወጻኢ፣ ትራፊክ ብብዝሒ ኣብ ዝሓልፈሉ ጽርግያ ደው ምባል ዝፍቀድ፣ ተሽከርካሪ ደው ንምባል ዝኸውን ካልእ ቦታ እንተዘየለ ጥራይ እዩ። ቦታ እንተሃልዩ ግን ንሓጺር ይኹን ንነዊሕ ግዜ፣ መራሒ ካብቲ ተሽከርካሪ ይውረድ ኣይውረድ፣ ደው ምባል ኣይፍቀድን። (📖 1.2.4)", en: "On a road outside an urban area where traffic is heavy, stopping is permitted only when there is no other place to park. If there is one, stopping is not permitted for a short or a long time, whether or not the driver gets out of the vehicle. (📖 1.2.4)" }
+    - { text: { am: "ለተሽከርካሪ ማቆሚያ የሚሆን ቦታ ከሌለ ብቻ", ti: "ተሽከርካሪ ደው ንምባል ዝኸውን ካልእ ቦታ እንተዘየለ ጥራይ", en: "Only when there is no other place to park" }, correct: true }
+    - { text: { am: "አሽከርካሪው ሞተሩን ሳያጠፋ ከተሽከርካሪው ካልወረደ", ti: "መራሒ ሞተር ከየጥፍአ ካብቲ ተሽከርካሪ እንተዘይወሪዱ", en: "If the driver stays in the vehicle with the engine running" } }
+    - { text: { am: "ለአጭር ጊዜ ብቻ ከሆነ", ti: "ንሓጺር ግዜ ጥራይ እንተኾይኑ", en: "If it is only for a short time" } }
+    - { text: { am: "ታይነት ጥሩ በሆነበት በቀን ብርሃን ጊዜ ብቻ", ti: "ብመዓልቲ፣ ምርኣይ ጽቡቕ ኣብ ዝኾነሉ እዋን ጥራይ", en: "Only in daylight, when visibility is good" } }
+  explanation: { am: "ከከተማ ክልል ውጭ ትራፊክ በብዛት በሚተላለፍበት መንገድ ላይ ማቆም የሚፈቀደው ለተሽከርካሪ ማቆሚያ የሚሆን ቦታ ከሌለ ብቻ ነው፤ ቦታ ካለ ግን ለአጭርም ሆነ ለረጅም ጊዜ፣ አሽከርካሪው ቢወርድም ባይወርድም፣ ማቆም አይፈቀድም። (📖 1.2.4)", ti: "ካብ ክሊ ከተማ ወጻኢ፣ ትራፊክ ብብዝሒ ኣብ ዝሓልፈሉ ጽርግያ ደው ምባል ዝፍቀድ፣ ተሽከርካሪ ደው ንምባል ዝኸውን ካልእ ቦታ እንተዘየለ ጥራይ እዩ። ቦታ እንተሃልዩ ግን ንሓጺር ይኹን ንነዊሕ ግዜ፣ መራሒ ካብቲ ተሽከርካሪ ይውረድ ኣይውረድ፣ ደው ምባል ኣይፍቀድን። (📖 1.2.4)", en: "On a road outside an urban area where traffic is heavy, stopping is permitted only when there is no other place to park. If there is one, stopping is not permitted for a short or a long time, whether or not the driver gets out of the vehicle. (📖 1.2.4)" }
 
 - code: q-1.2.4-013
   type: TRUE_FALSE
@@ -196,11 +196,11 @@
   shuffleOptions: false
   status: published
   sourceRef: "fact:1.2.4-F09"
-  text: { am: "ከከተማ ክልል ውጭ ትራፊክ በብዛት በሚተላለፍበት መንገድ ላይ፣ ለተሽከርካሪ ማቆሚያ የሚሆን ቦታ እያለም አሽከርካሪው ከተሽከርካሪው ካልወረደ ማቆም ይችላል።", om: "Daandii naannoo magaalaatiin ala jiru, bakka tiraafikni baay'inaan irra darbutti, bakki biraa konkolaataa dhaabuuf ta'u osoo jiruu, konkolaachisaan konkolaataa keessaa yoo hin bu'in dhaabuu ni danda'a.", ti: "ካብ ክሊ ከተማ ወጻኢ፣ ትራፊክ ብብዝሒ ኣብ ዝሓልፈሉ ጽርግያ፣ ተሽከርካሪ ደው ንምባል ዝኸውን ካልእ ቦታ እናሃለወ እውን፣ መራሒ ካብቲ ተሽከርካሪ እንተዘይወሪዱ ደው ከብል ይኽእል።", en: "On a road outside an urban area where traffic is heavy, a driver who does not get out of the vehicle may stop even when there is another place to park." }
+  text: { am: "ከከተማ ክልል ውጭ ትራፊክ በብዛት በሚተላለፍበት መንገድ ላይ፣ ለተሽከርካሪ ማቆሚያ የሚሆን ቦታ እያለም አሽከርካሪው ከተሽከርካሪው ካልወረደ ማቆም ይችላል።", ti: "ካብ ክሊ ከተማ ወጻኢ፣ ትራፊክ ብብዝሒ ኣብ ዝሓልፈሉ ጽርግያ፣ ተሽከርካሪ ደው ንምባል ዝኸውን ካልእ ቦታ እናሃለወ እውን፣ መራሒ ካብቲ ተሽከርካሪ እንተዘይወሪዱ ደው ከብል ይኽእል።", en: "On a road outside an urban area where traffic is heavy, a driver who does not get out of the vehicle may stop even when there is another place to park." }
   options:
-    - { text: { am: "እውነት", om: "Dhugaa", ti: "ሓቂ", en: "True" } }
-    - { text: { am: "ሀሰት", om: "Soba", ti: "ሓሶት", en: "False" }, correct: true }
-  explanation: { am: "ሀሰት ነው። ለተሽከርካሪ ማቆሚያ የሚሆን ቦታ እያለ፣ አሽከርካሪው ከተሽከርካሪው ቢወርድም ባይወርድም በዚህ መንገድ ላይ ማቆም አይፈቀድም። (📖 1.2.4)", om: "Soba. Bakki biraa konkolaataa dhaabuuf ta'u osoo jiruu, konkolaachisaan konkolaataa keessaa bu'es bu'uu baatus, daandii kana irra dhaabuun hin eeyyamamu. (📖 1.2.4)", ti: "ሓሶት እዩ። ተሽከርካሪ ደው ንምባል ዝኸውን ካልእ ቦታ እናሃለወ፣ መራሒ ካብቲ ተሽከርካሪ ይውረድ ኣይውረድ፣ ኣብዚ ጽርግያ ደው ምባል ኣይፍቀድን። (📖 1.2.4)", en: "False. When there is another place to park, stopping on this road is not permitted, whether or not the driver gets out of the vehicle. (📖 1.2.4)" }
+    - { text: { am: "እውነት", ti: "ሓቂ", en: "True" } }
+    - { text: { am: "ሀሰት", ti: "ሓሶት", en: "False" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ለተሽከርካሪ ማቆሚያ የሚሆን ቦታ እያለ፣ አሽከርካሪው ከተሽከርካሪው ቢወርድም ባይወርድም በዚህ መንገድ ላይ ማቆም አይፈቀድም። (📖 1.2.4)", ti: "ሓሶት እዩ። ተሽከርካሪ ደው ንምባል ዝኸውን ካልእ ቦታ እናሃለወ፣ መራሒ ካብቲ ተሽከርካሪ ይውረድ ኣይውረድ፣ ኣብዚ ጽርግያ ደው ምባል ኣይፍቀድን። (📖 1.2.4)", en: "False. When there is another place to park, stopping on this road is not permitted, whether or not the driver gets out of the vehicle. (📖 1.2.4)" }
 
 - code: q-1.2.4-014
   type: SINGLE_CHOICE
@@ -210,13 +210,13 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F11"
-  text: { am: "ሌሎች አሽከርካሪዎች ከሁለቱም አቅጣጫ ከስንት ሜትር ርቀት ላይ ሆነው ማየት በማይችሉበት ቦታ ተሽከርካሪን በመንገድ ላይ ማቆም አይፈቀድም?", om: "Bakka konkolaachiftoonni biroo kallattii lamaan irraa fageenya meetira meeqaa irraa isa arguu hin dandeenyetti konkolaataa daandii irra dhaabuun hin eeyyamamu?", ti: "ካልኦት መራሕቲ ካብ ክልቲኡ ኣንፈት ካብ ክንደይ ሜትር ርሕቀት ክርእዩዎ ኣብ ዘይኽእሉሉ ቦታ ተሽከርካሪ ኣብ ጽርግያ ደው ምባል ኣይፍቀድን?", en: "It is not permitted to stop a vehicle on the road where other drivers cannot see it from what distance from either direction?" }
+  text: { am: "ሌሎች አሽከርካሪዎች ከሁለቱም አቅጣጫ ከስንት ሜትር ርቀት ላይ ሆነው ማየት በማይችሉበት ቦታ ተሽከርካሪን በመንገድ ላይ ማቆም አይፈቀድም?", ti: "ካልኦት መራሕቲ ካብ ክልቲኡ ኣንፈት ካብ ክንደይ ሜትር ርሕቀት ክርእዩዎ ኣብ ዘይኽእሉሉ ቦታ ተሽከርካሪ ኣብ ጽርግያ ደው ምባል ኣይፍቀድን?", en: "It is not permitted to stop a vehicle on the road where other drivers cannot see it from what distance from either direction?" }
   options:
-    - { text: { am: "50 ሜትር", om: "Meetira 50", ti: "50 ሜትር", en: "50 metres" }, correct: true }
-    - { text: { am: "100 ሜትር", om: "Meetira 100", ti: "100 ሜትር", en: "100 metres" } }
-    - { text: { am: "30 ሜትር", om: "Meetira 30", ti: "30 ሜትር", en: "30 metres" } }
-    - { text: { am: "20 ሜትር", om: "Meetira 20", ti: "20 ሜትር", en: "20 metres" } }
-  explanation: { am: "በዚያው መንገድ የሚጓዙ አሽከርካሪዎች ከሁለቱም አቅጣጫ ከ50 ሜትር ርቀት ላይ ሆነው ማየት በማይችሉበት ቦታ ተሽከርካሪን ማቆም አይፈቀድም። (📖 1.2.4)", om: "Bakka konkolaachiftoonni daandii sana irra deeman kallattii lamaan irraa fageenya meetira 50 irraa isa arguu hin dandeenyetti konkolaataa dhaabuun hin eeyyamamu. (📖 1.2.4)", ti: "ኣብቲ ጽርግያ ዝጓዓዙ መራሕቲ ካብ ክልቲኡ ኣንፈት ካብ 50 ሜትር ርሕቀት ክርእዩዎ ኣብ ዘይኽእሉሉ ቦታ ተሽከርካሪ ደው ምባል ኣይፍቀድን። (📖 1.2.4)", en: "It is not permitted to stop a vehicle where drivers travelling on the same road cannot see it from 50 metres away from either direction. (📖 1.2.4)" }
+    - { text: { am: "50 ሜትር", ti: "50 ሜትር", en: "50 metres" }, correct: true }
+    - { text: { am: "100 ሜትር", ti: "100 ሜትር", en: "100 metres" } }
+    - { text: { am: "30 ሜትር", ti: "30 ሜትር", en: "30 metres" } }
+    - { text: { am: "20 ሜትር", ti: "20 ሜትር", en: "20 metres" } }
+  explanation: { am: "በዚያው መንገድ የሚጓዙ አሽከርካሪዎች ከሁለቱም አቅጣጫ ከ50 ሜትር ርቀት ላይ ሆነው ማየት በማይችሉበት ቦታ ተሽከርካሪን ማቆም አይፈቀድም። (📖 1.2.4)", ti: "ኣብቲ ጽርግያ ዝጓዓዙ መራሕቲ ካብ ክልቲኡ ኣንፈት ካብ 50 ሜትር ርሕቀት ክርእዩዎ ኣብ ዘይኽእሉሉ ቦታ ተሽከርካሪ ደው ምባል ኣይፍቀድን። (📖 1.2.4)", en: "It is not permitted to stop a vehicle where drivers travelling on the same road cannot see it from 50 metres away from either direction. (📖 1.2.4)" }
 
 - code: q-1.2.4-015
   type: SINGLE_CHOICE
@@ -226,10 +226,10 @@
   shuffleOptions: true
   status: published
   sourceRef: "fact:1.2.4-F11"
-  text: { am: "ከጠመዝማዛ መንገድ መታጠፊያ በኋላ፣ ሌሎች አሽከርካሪዎች ከሁለቱም አቅጣጫ ከ50 ሜትር ርቀት ማየት በማይችሉት ቦታ ተሽከርካሪን ማቆም ይቻላል?", om: "Maarfata daandii booda, bakka konkolaachiftoonni biroo kallattii lamaan irraa fageenya meetira 50 irraa isa arguu hin dandeenyetti konkolaataa dhaabuun ni danda'amaa?", ti: "ድሕሪ ጥውዮ ጽርግያ፣ ካልኦት መራሕቲ ካብ ክልቲኡ ኣንፈት ካብ 50 ሜትር ርሕቀት ክርእዩዎ ኣብ ዘይኽእሉሉ ቦታ ተሽከርካሪ ደው ምባል ይከኣል ድዩ?", en: "May you stop a vehicle just after a bend, where other drivers cannot see it from 50 metres away from either direction?" }
+  text: { am: "ከጠመዝማዛ መንገድ መታጠፊያ በኋላ፣ ሌሎች አሽከርካሪዎች ከሁለቱም አቅጣጫ ከ50 ሜትር ርቀት ማየት በማይችሉት ቦታ ተሽከርካሪን ማቆም ይቻላል?", ti: "ድሕሪ ጥውዮ ጽርግያ፣ ካልኦት መራሕቲ ካብ ክልቲኡ ኣንፈት ካብ 50 ሜትር ርሕቀት ክርእዩዎ ኣብ ዘይኽእሉሉ ቦታ ተሽከርካሪ ደው ምባል ይከኣል ድዩ?", en: "May you stop a vehicle just after a bend, where other drivers cannot see it from 50 metres away from either direction?" }
   options:
-    - { text: { am: "አይቻልም፤ ከ50 ሜትር የማይታይ ቦታ ማቆም ክልክል ነው", om: "Hin danda'amu; bakka meetira 50 irraa hin mul'annetti dhaabuun dhorkaadha", ti: "ኣይከኣልን፤ ካብ 50 ሜትር ኣብ ዘይረአ ቦታ ደው ምባል ክልኩል እዩ", en: "No; stopping where you cannot be seen from 50 metres is prohibited" }, correct: true }
-    - { text: { am: "ይቻላል፤ የማቆሚያ መብራትና የአደጋ ምልክት መብራት ካበሩ", om: "Ni danda'ama; ibsaa paarkingii fi ibsaa akeekkachiisa balaa yoo ibsitan", ti: "ይከኣል፤ መብራህቲ ፓርኪንግን መብራህቲ ምልክት ሓደጋን እንተወሊዕኩም", en: "Yes; if the parking lights and hazard warning lights are on" } }
-    - { text: { am: "ይቻላል፤ ተሳፋሪ ለማውረድ ለአጭር ጊዜ ብቻ ከሆነ", om: "Ni danda'ama; imaltuu buusuuf yeroo gabaabaaf qofa yoo ta'e", ti: "ይከኣል፤ ተሳፋሪ ንምውራድ ንሓጺር ግዜ ጥራይ እንተኾይኑ", en: "Yes; if it is only briefly, to let a passenger out" } }
-    - { text: { am: "ይቻላል፤ አሽከርካሪው ከተሽከርካሪው ካልወረደ", om: "Ni danda'ama; konkolaachisaan konkolaataa keessaa yoo hin bu'in", ti: "ይከኣል፤ መራሒ ካብቲ ተሽከርካሪ እንተዘይወሪዱ", en: "Yes; if the driver does not get out of the vehicle" } }
-  explanation: { am: "ሌሎች አሽከርካሪዎች ከሁለቱም አቅጣጫ ከ50 ሜትር ርቀት ማየት በማይችሉበት ቦታ ማቆም በማንኛውም ሁኔታ አይፈቀድም፤ በድንገት ሲደርሱበት መቆም ስለማይችሉ አደጋ ያስከትላል። (📖 1.2.4)", om: "Bakka konkolaachiftoonni biroo kallattii lamaan irraa fageenya meetira 50 irraa isa arguu hin dandeenyetti dhaabuun haala kamiinuu hin eeyyamamu; tasa yeroo bira ga'an dhaabbachuu waan hin dandeenyeef balaa fida. (📖 1.2.4)", ti: "ካልኦት መራሕቲ ካብ ክልቲኡ ኣንፈት ካብ 50 ሜትር ርሕቀት ክርእዩዎ ኣብ ዘይኽእሉሉ ቦታ ደው ምባል ብዝኾነ ኩነታት ኣይፍቀድን፤ ብሃንደበት ምስ በጽሑዎ ደው ክብሉ ስለ ዘይኽእሉ ሓደጋ የስዕብ። (📖 1.2.4)", en: "Stopping where other drivers cannot see the vehicle from 50 metres away from either direction is never permitted. A driver who comes upon it suddenly cannot stop in time, which causes accidents. (📖 1.2.4)" }
+    - { text: { am: "አይቻልም፤ ከ50 ሜትር የማይታይ ቦታ ማቆም ክልክል ነው", ti: "ኣይከኣልን፤ ካብ 50 ሜትር ኣብ ዘይረአ ቦታ ደው ምባል ክልኩል እዩ", en: "No; stopping where you cannot be seen from 50 metres is prohibited" }, correct: true }
+    - { text: { am: "ይቻላል፤ የማቆሚያ መብራትና የአደጋ ምልክት መብራት ካበሩ", ti: "ይከኣል፤ መብራህቲ ፓርኪንግን መብራህቲ ምልክት ሓደጋን እንተወሊዕኩም", en: "Yes; if the parking lights and hazard warning lights are on" } }
+    - { text: { am: "ይቻላል፤ ተሳፋሪ ለማውረድ ለአጭር ጊዜ ብቻ ከሆነ", ti: "ይከኣል፤ ተሳፋሪ ንምውራድ ንሓጺር ግዜ ጥራይ እንተኾይኑ", en: "Yes; if it is only briefly, to let a passenger out" } }
+    - { text: { am: "ይቻላል፤ አሽከርካሪው ከተሽከርካሪው ካልወረደ", ti: "ይከኣል፤ መራሒ ካብቲ ተሽከርካሪ እንተዘይወሪዱ", en: "Yes; if the driver does not get out of the vehicle" } }
+  explanation: { am: "ሌሎች አሽከርካሪዎች ከሁለቱም አቅጣጫ ከ50 ሜትር ርቀት ማየት በማይችሉበት ቦታ ማቆም በማንኛውም ሁኔታ አይፈቀድም፤ በድንገት ሲደርሱበት መቆም ስለማይችሉ አደጋ ያስከትላል። (📖 1.2.4)", ti: "ካልኦት መራሕቲ ካብ ክልቲኡ ኣንፈት ካብ 50 ሜትር ርሕቀት ክርእዩዎ ኣብ ዘይኽእሉሉ ቦታ ደው ምባል ብዝኾነ ኩነታት ኣይፍቀድን፤ ብሃንደበት ምስ በጽሑዎ ደው ክብሉ ስለ ዘይኽእሉ ሓደጋ የስዕብ። (📖 1.2.4)", en: "Stopping where other drivers cannot see the vehicle from 50 metres away from either direction is never permitted. A driver who comes upon it suddenly cannot stop in time, which causes accidents. (📖 1.2.4)" }

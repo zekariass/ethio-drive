@@ -49,7 +49,7 @@ public class ContentReleaseService {
     @Value("${app.backend-base-url:http://localhost:8085}")
     private String backendBaseUrl;
 
-    @Value("${content.min-app-version:2.0.0}")
+    @Value("${content.min-app-version:1.0.0}")
     private String minAppVersion;
 
     public static String storageKey(String lang, int version) {

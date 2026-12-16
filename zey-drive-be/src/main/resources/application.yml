@@ -189,7 +189,7 @@ storage:
     dir: ${STORAGE_LOCAL_DIR:./storage}
 
 content:
-  min-app-version: ${CONTENT_MIN_APP_VERSION:2.0.0}
+  min-app-version: ${CONTENT_MIN_APP_VERSION:1.0.0}
 
 # Veritas (veritas.et): verifies Telebirr / CBE / CBE Birr / M-Pesa receipts for manual transfers.
 veritas:

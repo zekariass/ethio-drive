@@ -192,7 +192,7 @@ Nothing else is allowed: no raw HTML except `<br>` inside table cells. *(BE-2)* 
   ```json
   { "version": 42, "lang": "am", "packUrl": "https://…/packs/am/42.json.gz", "sha256": "…", "size": 123456,
     "mediaBaseUrl": "https://…/media/", "media": [ { "key": "signs/1.1.1/1.png", "sha256": "…", "size": 4567 } ],
-    "minAppVersion": "2.0.0" }
+    "minAppVersion": "1.0.0" }
   ```
   *(BE-2)* Also returns `publishedAt`. ETag = `"<lang>-<version>"`. The manifest returns 404 before the first release. A language without its own release falls back to the latest `am` release. `packUrl` is `{STORAGE_PUBLIC_BASE_URL}/packs/{lang}/{version}.json.gz` with R2+CDN, otherwise the backend URL `/api/v1/content/packs/{lang}/{version}`.
 - `GET /api/v1/content/packs/{lang}/{version}` serves the gzip itself when no CDN is configured.
