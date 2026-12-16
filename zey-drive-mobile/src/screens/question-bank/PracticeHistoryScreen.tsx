@@ -200,8 +200,8 @@ export function PracticeHistoryScreen() {
             <ScrollView
               horizontal
               showsHorizontalScrollIndicator={false}
-              className="-mx-5 mb-3"
-              contentContainerClassName="gap-2 px-5 py-1"
+              className="-mx-screen mb-3"
+              contentContainerClassName="gap-2 px-screen py-1"
             >
               {completedSessionIds.map((sessionId, idx) => (
                 <Chip

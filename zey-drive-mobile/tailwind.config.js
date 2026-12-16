@@ -100,7 +100,7 @@ module.exports = {
         "3xl": "24px",
       },
       spacing: {
-        screen: "20px", // screen padding
+        screen: "10px", // screen padding
         gutter: "16px",
       },
       minHeight: {
