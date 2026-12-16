@@ -3,7 +3,7 @@ import type {
   BillingSummary, BookAdmin, BookDraft, ContentSettings, CoverageReport, DeviceAdmin, EntitlementAdmin, ImportReport,
   LanguageAdmin, LicenceCategory, MarkdownCheck, MediaAdmin, MockTestAdmin, MockTestConfigAdmin, PackageAdmin,
   PackageWrite, Paged, PaymentAdmin, PaymentChannel, PaymentMethodAdmin, PaymentMethodWrite, PaymentSettingsAdmin,
-  QuestionAdmin, ReceivingAccountAdmin, ReceivingAccountWrite, QuestionDraft, QuestionListItem, QuestionStatus, ReleaseAdmin,
+  QuestionAdmin, ReceivingAccountAdmin, RevenueGroup, ReceivingAccountWrite, QuestionDraft, QuestionListItem, QuestionStatus, ReleaseAdmin,
   SectionAdmin, SectionDraft, SupportStatus, SupportThread, SignAdmin, SignCategoryAdmin, SignCategoryDraft, SignDraft, SystemConfigItem,
   TopicAdmin, TopicDraft, TranslationCoverage, TranslationEntity, TranslationView, UserActivity, UserDetail,
   UserListItem,
@@ -132,9 +132,14 @@ export const adminApi = {
 
   payments: async (f: { status?: string; userId?: string; page?: number; size?: number }) =>
     paged<PaymentAdmin>(await get('/api/v1/admin/billing/payments', clean(f))),
-  approvePayment: (id: number, reviewNote?: string) => post<PaymentAdmin>(`/api/v1/admin/billing/payments/${id}/approve`, { paymentId: id, reviewNote }),
+  approvePayment: (id: number, reviewNote?: string, receivedAmountMinor?: number) =>
+    post<PaymentAdmin>(`/api/v1/admin/billing/payments/${id}/approve`, { paymentId: id, reviewNote, receivedAmountMinor }),
   rejectPayment: (id: number, reviewNote?: string) => post<PaymentAdmin>(`/api/v1/admin/billing/payments/${id}/reject`, { paymentId: id, reviewNote }),
-  billingSummary: (from?: string, to?: string) => get<BillingSummary>('/api/v1/admin/billing/summary', clean({ from, to })),
+  billingSummary: (from?: string, to?: string, groupBy?: RevenueGroup) =>
+    get<BillingSummary>('/api/v1/admin/billing/summary', clean({ from, to, groupBy })),
+  /** Paid payments in the range as a CSV file (opens in Excel). */
+  revenueCsv: async (from: string, to: string) =>
+    (await api.get('/api/v1/admin/billing/revenue/export', { params: { from, to }, responseType: 'blob' })).data as Blob,
 
   paymentSettings: () => get<PaymentSettingsAdmin>('/api/v1/admin/billing/payment-settings'),
   setPaymentChannel: (channel: PaymentChannel, enabled: boolean) =>

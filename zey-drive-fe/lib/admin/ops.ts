@@ -18,7 +18,7 @@ export const PAYMENT_STATUSES = [
 ] as const;
 
 /**
- * `GET /admin/billing/payments` filters on one exact status (null → verification_pending, '' → nothing),
+ * `GET /admin/billing/payments` filters on the given statuses (comma-separated; none → the two review statuses),
  * so "all" is a merge of one request per status, newest first.
  */
 export async function paymentsAllStatuses(opts: { userId?: string; size?: number } = {}): Promise<PaymentAdmin[]> {

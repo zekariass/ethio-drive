@@ -12,8 +12,7 @@ import { PaymentDetailDialog } from '@/components/backoffice/ops/payment-detail'
 
 const FILTERS = [
   { value: 'all', label: 'All (recent)' },
-  { value: 'verification_pending', label: 'Needs review' },
-  { value: 'review_required', label: 'Flagged' },
+  { value: 'verification_pending,review_required', label: 'Needs review' },
   { value: 'pending', label: 'Pending' },
   { value: 'succeeded', label: 'Succeeded' },
   { value: 'failed', label: 'Failed' },
@@ -24,9 +23,11 @@ type Filter = (typeof FILTERS)[number]['value']
 const PAGE = 25
 
 function initialFilter(): Filter {
-  if (typeof window === 'undefined') return 'verification_pending'
+  const review: Filter = 'verification_pending,review_required'
+  if (typeof window === 'undefined') return review
   const s = new URLSearchParams(window.location.search).get('status')
-  return (FILTERS.find((f) => f.value === s)?.value ?? 'verification_pending') as Filter
+  if (s === 'verification_pending' || s === 'review_required') return review // links from before the two were merged
+  return (FILTERS.find((f) => f.value === s)?.value ?? review) as Filter
 }
 
 export default function PaymentsPage() {
@@ -79,8 +80,8 @@ export default function PaymentsPage() {
       ) : shown.length === 0 ? (
         <Empty
           icon={Receipt}
-          title={query ? 'No matching payments' : filter === 'verification_pending' ? 'Nothing to review' : 'No payments'}
-          description={query ? 'Search covers the loaded page only.' : filter === 'verification_pending' ? 'Manual transfers waiting for verification appear here.' : undefined}
+          title={query ? 'No matching payments' : filter === 'verification_pending,review_required' ? 'Nothing to review' : 'No payments'}
+          description={query ? 'Search covers the loaded page only.' : filter === 'verification_pending,review_required' ? 'Payments waiting for a check, and payments flagged by an automatic check, appear here.' : undefined}
         />
       ) : (
         <>

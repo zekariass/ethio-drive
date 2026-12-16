@@ -15,6 +15,8 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.Instant;
+import java.util.Arrays;
+import java.util.List;
 import java.util.UUID;
 
 @Service
@@ -30,23 +32,47 @@ public class AdminPaymentVerificationService {
     public Page<AdminPaymentListResponse> listPaymentsForReview(
             String status, UUID userId, Long paymentMethodId, Pageable pageable) {
 
-        String queryStatus = status != null ? status : "verification_pending";
+        // Comma-separated statuses; default = everything an admin can approve or reject.
+        List<String> statuses = status == null || status.isBlank()
+                ? REVIEWABLE
+                : Arrays.stream(status.split(",")).map(String::trim).filter(s -> !s.isEmpty()).toList();
 
-        Page<Payment> payments = paymentRepository.findForAdminReview(queryStatus, userId, paymentMethodId, pageable);
+        Page<Payment> payments = paymentRepository.findForAdminReview(statuses, userId, paymentMethodId, pageable);
 
         return payments.map(this::toAdminPaymentListResponse);
     }
 
-    @Transactional
+    /** verification_pending (manual review) and review_required (flagged by an automatic check). */
+    static final List<String> REVIEWABLE = List.of("verification_pending", "review_required");
+
     public AdminPaymentListResponse approvePayment(UUID adminUserId, Long paymentId, String reviewNote) {
-        Payment payment = paymentRepository.findById(paymentId)
+        return approvePayment(adminUserId, paymentId, reviewNote, null);
+    }
+
+    /**
+     * Approves a payment waiting for review or flagged by an automatic check, and grants the package.
+     * {@code receivedAmountMinor}: what was actually received when it differs from the price; it is what
+     * revenue reports count. A different amount needs a review note.
+     */
+    @Transactional
+    public AdminPaymentListResponse approvePayment(UUID adminUserId, Long paymentId, String reviewNote,
+                                                   Long receivedAmountMinor) {
+        Payment payment = paymentRepository.lockById(paymentId)
                 .orElseThrow(() -> new ResourceNotFoundException("Payment", "id", paymentId.toString()));
 
-        if (!"verification_pending".equals(payment.getStatus())) {
-            throw new BadRequestException("Payment must be in verification_pending status to approve (current: " +
+        if (!REVIEWABLE.contains(payment.getStatus())) {
+            throw new BadRequestException("Only a payment that needs review or is flagged can be approved (current: " +
                     payment.getStatus() + ")");
         }
+        if (receivedAmountMinor != null && receivedAmountMinor <= 0) {
+            throw new BadRequestException("receivedAmountMinor must be positive");
+        }
+        boolean differentAmount = receivedAmountMinor != null && !receivedAmountMinor.equals(payment.getAmountMinor());
+        if (differentAmount && (reviewNote == null || reviewNote.isBlank())) {
+            throw new BadRequestException("Add a review note explaining the different amount");
+        }
 
+        payment.setReceivedAmountMinor(differentAmount ? receivedAmountMinor : null);
         payment.setStatus("succeeded");
         payment.setVerificationMode("admin_review");
         payment.setReviewedBy(adminUserId);
@@ -65,11 +91,11 @@ public class AdminPaymentVerificationService {
 
     @Transactional
     public AdminPaymentListResponse rejectPayment(UUID adminUserId, Long paymentId, String reviewNote) {
-        Payment payment = paymentRepository.findById(paymentId)
+        Payment payment = paymentRepository.lockById(paymentId)
                 .orElseThrow(() -> new ResourceNotFoundException("Payment", "id", paymentId.toString()));
 
-        if (!"verification_pending".equals(payment.getStatus())) {
-            throw new BadRequestException("Payment must be in verification_pending status to reject (current: " +
+        if (!REVIEWABLE.contains(payment.getStatus())) {
+            throw new BadRequestException("Only a payment that needs review or is flagged can be rejected (current: " +
                     payment.getStatus() + ")");
         }
 
@@ -93,6 +119,9 @@ public class AdminPaymentVerificationService {
                 .status(payment.getStatus())
                 .paymentChannel(payment.getPaymentChannel())
                 .amountMinor(payment.getAmountMinor())
+                .receivedAmountMinor(payment.getReceivedAmountMinor())
+                .verificationFailureCode(payment.getVerificationFailureCode())
+                .verificationFailureDetails(payment.getVerificationFailureDetails())
                 .currency(payment.getCurrency())
                 .userId(payment.getUserId())
                 .jurisdictionId(payment.getJurisdiction() != null ? payment.getJurisdiction().getId() : null)

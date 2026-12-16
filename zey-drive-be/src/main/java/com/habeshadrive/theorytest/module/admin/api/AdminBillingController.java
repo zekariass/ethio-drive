@@ -38,9 +38,10 @@ public class AdminBillingController {
 
     @GetMapping("/payments")
     @Operation(summary = "List payments for review",
-               description = "List payments filtered by status, user, and payment method. Defaults to verification_pending.")
+               description = "List payments filtered by status (comma-separated allowed), user and payment method. "
+                       + "Defaults to the reviewable statuses: verification_pending and review_required.")
     public ResponseEntity<ApiResponse<Page<AdminPaymentListResponse>>> listPaymentsForReview(
-            @Parameter(description = "Filter by status (default: verification_pending)")
+            @Parameter(description = "Status, or several separated by commas (default: verification_pending,review_required)")
             @RequestParam(required = false) String status,
             @Parameter(description = "Filter by user ID")
             @RequestParam(required = false) UUID userId,
@@ -56,8 +57,9 @@ public class AdminBillingController {
     }
 
     @PostMapping("/payments/{id}/approve")
-    @Operation(summary = "Approve a manual transfer payment",
-               description = "Admin approves a payment in verification_pending status. Creates entitlement.")
+    @Operation(summary = "Approve a payment that needs review or was flagged",
+               description = "For verification_pending or review_required. Grants the package. Optional receivedAmountMinor "
+                       + "records what was actually received when it differs from the price (needs a review note).")
     public ResponseEntity<ApiResponse<AdminPaymentListResponse>> approvePayment(
             @AuthenticationPrincipal UserDetails userDetails,
             @PathVariable Long id,
@@ -65,14 +67,15 @@ public class AdminBillingController {
 
         UUID adminUserId = securityUtils.getUserIdFromUserDetails(userDetails);
         String reviewNote = request != null ? request.getReviewNote() : null;
+        Long received = request != null ? request.getReceivedAmountMinor() : null;
         AdminPaymentListResponse response = adminPaymentVerificationService
-                .approvePayment(adminUserId, id, reviewNote);
+                .approvePayment(adminUserId, id, reviewNote, received);
         return ResponseEntity.ok(ApiResponse.success(response));
     }
 
     @PostMapping("/payments/{id}/reject")
-    @Operation(summary = "Reject a manual transfer payment",
-               description = "Admin rejects a payment in verification_pending status.")
+    @Operation(summary = "Reject a payment that needs review or was flagged",
+               description = "For verification_pending or review_required. Marks it failed; no access is granted.")
     public ResponseEntity<ApiResponse<AdminPaymentListResponse>> rejectPayment(
             @AuthenticationPrincipal UserDetails userDetails,
             @PathVariable Long id,

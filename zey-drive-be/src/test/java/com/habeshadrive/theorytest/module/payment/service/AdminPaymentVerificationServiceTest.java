@@ -1,0 +1,143 @@
+package com.habeshadrive.theorytest.module.payment.service;
+
+import com.habeshadrive.theorytest.common.exception.BadRequestException;
+import com.habeshadrive.theorytest.module.payment.domain.Payment;
+import com.habeshadrive.theorytest.module.payment.repository.PaymentRepository;
+import com.habeshadrive.theorytest.module.user.repository.UserRepository;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
+import org.mockito.InjectMocks;
+import org.mockito.Mock;
+import org.mockito.junit.jupiter.MockitoExtension;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageImpl;
+import org.springframework.data.domain.PageRequest;
+
+import java.util.Collection;
+import java.util.List;
+import java.util.Optional;
+import java.util.UUID;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.*;
+
+@ExtendWith(MockitoExtension.class)
+class AdminPaymentVerificationServiceTest {
+
+    @Mock PaymentRepository paymentRepository;
+    @Mock UserRepository userRepository;
+    @Mock PaymentFinalizationService finalization;
+    @InjectMocks AdminPaymentVerificationService service;
+
+    private final UUID admin = UUID.randomUUID();
+
+    private Payment payment(String status) {
+        Payment p = Payment.builder().id(7L).paymentReference("ZD-7").paymentChannel("MANUAL_TRANSFER")
+                .amountMinor(15000L).currency("ETB").subscriptionPeriodSnapshot("1_MONTH").build();
+        p.setStatus(status);
+        p.setUserId(null);
+        when(paymentRepository.lockById(7L)).thenReturn(Optional.of(p));
+        lenient().when(paymentRepository.save(any(Payment.class))).thenAnswer(i -> i.getArgument(0));
+        return p;
+    }
+
+    @Test
+    void approvesFlaggedPaymentAndGrantsAccess() {
+        Payment p = payment("review_required");
+        p.setVerificationFailureCode("duplicate_receipt_consumed");
+
+        var res = service.approvePayment(admin, 7L, "Checked the bank statement", null);
+
+        assertThat(p.getStatus()).isEqualTo("succeeded");
+        assertThat(p.getReceivedAmountMinor()).isNull();
+        assertThat(p.getVerificationMode()).isEqualTo("admin_review");
+        assertThat(res.getVerificationFailureCode()).isEqualTo("duplicate_receipt_consumed");
+        verify(finalization).finalizePayment(eq(p), any(), any());
+    }
+
+    @Test
+    void recordsDifferentReceivedAmount() {
+        Payment p = payment("review_required");
+
+        var res = service.approvePayment(admin, 7L, "Paid 120 birr; accepted", 12000L);
+
+        assertThat(p.getReceivedAmountMinor()).isEqualTo(12000L);
+        assertThat(p.getAmountMinor()).isEqualTo(15000L);
+        assertThat(res.getReceivedAmountMinor()).isEqualTo(12000L);
+    }
+
+    @Test
+    void sameAmountAsPriceIsNotStoredSeparately() {
+        Payment p = payment("verification_pending");
+
+        service.approvePayment(admin, 7L, null, 15000L);
+
+        assertThat(p.getReceivedAmountMinor()).isNull();
+        assertThat(p.getStatus()).isEqualTo("succeeded");
+    }
+
+    @Test
+    void differentAmountNeedsANote() {
+        Payment p = payment("review_required");
+
+        assertThatThrownBy(() -> service.approvePayment(admin, 7L, " ", 12000L))
+                .isInstanceOf(BadRequestException.class);
+        assertThat(p.getStatus()).isEqualTo("review_required");
+        verifyNoInteractions(finalization);
+    }
+
+    @Test
+    void cannotApproveASucceededOrFailedPayment() {
+        payment("failed");
+        assertThatThrownBy(() -> service.approvePayment(admin, 7L, "x", null)).isInstanceOf(BadRequestException.class);
+        verifyNoInteractions(finalization);
+    }
+
+    @Test
+    void rejectsFlaggedPayment() {
+        Payment p = payment("review_required");
+
+        service.rejectPayment(admin, 7L, "Receipt was used for another payment");
+
+        assertThat(p.getStatus()).isEqualTo("failed");
+        assertThat(p.getFailedAt()).isNotNull();
+        verifyNoInteractions(finalization);
+    }
+
+    @Test
+    @SuppressWarnings("unchecked")
+    void listDefaultsToBothReviewStatusesAndSplitsCommas() {
+        Page<Payment> empty = new PageImpl<>(List.of());
+        when(paymentRepository.findForAdminReview(any(Collection.class), any(), any(), any())).thenReturn(empty);
+
+        service.listPaymentsForReview(null, null, null, PageRequest.of(0, 20));
+        service.listPaymentsForReview("succeeded, failed", null, null, PageRequest.of(0, 20));
+
+        verify(paymentRepository).findForAdminReview(eq(List.of("verification_pending", "review_required")), any(), any(), any());
+        verify(paymentRepository).findForAdminReview(eq(List.of("succeeded", "failed")), any(), any(), any());
+    }
+
+    @Test
+    void csvCellsAreQuotedAndFormulaSafe() {
+        assertThat(BillingReportService.cell("a,b")).isEqualTo("\"a,b\"");
+        assertThat(BillingReportService.cell("say \"hi\"")).isEqualTo("\"say \"\"hi\"\"\"");
+        assertThat(BillingReportService.cell("=SUM(A1)")).isEqualTo("'=SUM(A1)");
+        assertThat(BillingReportService.cell("+251911")).isEqualTo("'+251911");
+        assertThat(BillingReportService.cell(null)).isEmpty();
+        assertThat(BillingReportService.birr(15000)).isEqualTo("150.00");
+        assertThat(BillingReportService.birr(5)).isEqualTo("0.05");
+    }
+
+    @Test
+    void reportRejectsUnknownGroupingAndTooLongRanges() {
+        assertThat(BillingReportService.groupBy(null)).isEqualTo("day");
+        assertThat(BillingReportService.groupBy("Month")).isEqualTo("month");
+        assertThatThrownBy(() -> BillingReportService.groupBy("quarter")).isInstanceOf(BadRequestException.class);
+        assertThatThrownBy(() -> BillingReportService.range("2010-01-01", "2026-12-16")).isInstanceOf(BadRequestException.class);
+        var r = BillingReportService.range("2026-01-01", "2026-12-31");
+        assertThat(r.start().toInstant().toString()).isEqualTo("2025-12-31T21:00:00Z");
+    }
+}

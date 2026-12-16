@@ -47,12 +47,12 @@ public interface PaymentRepository extends JpaRepository<Payment, Long> {
     @Query("SELECT p FROM Payment p WHERE p.status = :status ORDER BY p.createdAt DESC")
     Page<Payment> findByStatus(@Param("status") String status, Pageable pageable);
 
-    @Query("SELECT p FROM Payment p WHERE p.status = :status AND " +
+    @Query("SELECT p FROM Payment p WHERE p.status IN :statuses AND " +
            "(:userId IS NULL OR p.userId = :userId) AND " +
            "(:paymentMethodId IS NULL OR p.paymentMethodRef.id = :paymentMethodId) " +
            "ORDER BY p.createdAt DESC")
     Page<Payment> findForAdminReview(
-            @Param("status") String status,
+            @Param("statuses") java.util.Collection<String> statuses,
             @Param("userId") UUID userId,
             @Param("paymentMethodId") Long paymentMethodId,
             Pageable pageable);

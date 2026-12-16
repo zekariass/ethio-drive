@@ -15,6 +15,7 @@ export default function BackofficeDashboard() {
   const coverage = useLoad(() => adminApi.coverage(), [])
 
   const s = summary.data
+  const toReview = s ? (s.paymentsCreatedByStatus['verification_pending'] ?? 0) + (s.paymentsCreatedByStatus['review_required'] ?? 0) : 0
   const c = coverage.data
   const pct = (n: number) => (c && c.totals.sections > 0 ? (n / c.totals.sections) * 100 : 0)
 
@@ -91,10 +92,10 @@ export default function BackofficeDashboard() {
                 ))}
             </ul>
           )}
-          {s && (s.paymentsCreatedByStatus['verification_pending'] ?? 0) > 0 && (
+          {s && toReview > 0 && (
             <Button asChild size="sm" variant="highlight" className="mt-3 w-full">
-              <Link href="/backoffice/billing/payments?status=verification_pending">
-                {s.paymentsCreatedByStatus['verification_pending']} manual transfers need review
+              <Link href="/backoffice/billing/payments?status=verification_pending,review_required">
+                {toReview} {toReview === 1 ? 'payment needs' : 'payments need'} review
               </Link>
             </Button>
           )}

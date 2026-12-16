@@ -487,6 +487,11 @@ export interface PaymentAdmin {
   paymentMethodCode?: string;
   paymentMethodDisplayName?: string;
   amountMinor: number;
+  /** What was received when an admin approved a different amount; null = amountMinor. */
+  receivedAmountMinor?: number | null;
+  /** Why the payment was flagged (review_required), e.g. amount_mismatch. */
+  verificationFailureCode?: string | null;
+  verificationFailureDetails?: Record<string, unknown> | null;
   currency: string;
   userId: string;
   userEmail?: string;
@@ -507,6 +512,8 @@ export interface PaymentAdmin {
   updatedAt?: string;
 }
 
+export type RevenueGroup = 'day' | 'week' | 'month' | 'year';
+
 export interface BillingSummary {
   from: string;
   to: string;
@@ -516,6 +523,9 @@ export interface BillingSummary {
   byPackage: { packageId: number; code: string; payments: number; revenueMinor: number }[];
   byMethod: { method: string; channel: string; payments: number; revenueMinor: number }[];
   byDay: { date: string; payments: number; revenueMinor: number }[];
+  /** Grouping of byPeriod; date is the period label: YYYY-MM-DD (day, or the Monday of a week), YYYY-MM, YYYY. */
+  groupBy?: RevenueGroup;
+  byPeriod?: { date: string; payments: number; revenueMinor: number }[];
   paymentsCreatedByStatus: Record<string, number>;
   activeEntitledUsers: number;
   devicesSeen: { last7Days: number; last30Days: number; users7Days: number; users30Days: number };

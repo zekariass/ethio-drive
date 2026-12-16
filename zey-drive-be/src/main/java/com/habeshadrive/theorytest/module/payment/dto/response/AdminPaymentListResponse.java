@@ -20,6 +20,11 @@ public class AdminPaymentListResponse {
     private String paymentMethodCode;
     private String paymentMethodDisplayName;
     private Long amountMinor;
+    /** What was received when an admin approved a different amount; null = amountMinor. */
+    private Long receivedAmountMinor;
+    /** Why the payment was flagged (review_required), e.g. amount_mismatch, duplicate_receipt_consumed. */
+    private String verificationFailureCode;
+    private java.util.Map<String, Object> verificationFailureDetails;
     private String currency;
     private UUID userId;
     private String userEmail;

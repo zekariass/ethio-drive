@@ -68,6 +68,10 @@ public class Payment {
     @Column(name = "amount_minor", nullable = false)
     private Long amountMinor;
 
+    /** Set when an admin approves a payment whose received amount differs from the price; null = amountMinor. */
+    @Column(name = "received_amount_minor")
+    private Long receivedAmountMinor;
+
     @Column(nullable = false, length = 3)
     private String currency;
 
