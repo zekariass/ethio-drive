@@ -348,3 +348,207 @@
     - { text: { am: "ቅድሚያው የእርሱ መሆኑን" } }
     - { text: { am: "በዚያ ቦታ ማቆም እንደሚችል" } }
   explanation: { am: "«ቅድሚያ ስጥ» ቅብ አሽከርካሪው ቅድሚያ ሰጥቶ በጥንቃቄ ማሽከርከር እንዳለበት ያሳስባል። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-023
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/08.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F04"
+  text: { am: "በምስሉ ላይ ጥቁር አረንጓዴው መኪና ማቆም ያልተፈቀደለት ለምንድን ነው?" }
+  options:
+    - { text: { am: "ከመገናኛው ማዕዘን ከ12 ሜትር ባነሰ ርቀት ውስጥ ስለቆመ" }, correct: true }
+    - { text: { am: "ከመንገዱ ግራ ጠርዝ ጋር ተጠግቶ በተሳሳተ አቅጣጫ ስለቆመ" } }
+    - { text: { am: "ለረጅም ጊዜ የሚቆሙ መኪኖች በመገናኛ አጠገብ ብቻ ስለሚከለከሉ ነው" } }
+    - { text: { am: "ከፊት ለፊቱ ሌላ መኪና ቆሞ መንገዱን ስለዘጋ ነው" } }
+  explanation: { am: "መንገዶች ከሚገናኙበት ማዕዘን ወይም ኩርባ ከ12 ሜትር ባነሰ ርቀት ውስጥ ተሽከርካሪ አቁሞ መሄድ ክልክል ነው። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-024
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/10.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F07"
+  text: { am: "በምስሉ ላይ ያለው መኪና ማቆም የማይችለው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ወደ ማደያው መግባትን በሚያስቸግር ሁኔታ ከ12 ሜትር ባነሰ ርቀት ስለቆመ" }, correct: true }
+    - { text: { am: "ነዳጅ ማደያዎች ባሉበት አካባቢ ሁሉ ተሽከርካሪ ለአጭር ጊዜም ቢሆን ማቆም ስለሚከለከል ነው" } }
+    - { text: { am: "የነዳጅ ማደያው ሰራተኞች ብቻ በማደያው መግቢያ አካባቢ ማቆም ስለሚፈቀድላቸው ነው" } }
+    - { text: { am: "ማደያው አጠገብ ተሽከርካሪ ማቆም የሚፈቀደው በመንገዱ ግራ ጠርዝ ብቻ ስለሆነ ነው" } }
+  explanation: { am: "ተሽከርካሪዎች ወደ ማደያው ገብተው ነዳጅ እንዳይቀዱ በሚያስቸግር ሁኔታ ከማደያው ከ12 ሜትር ባነሰ ርቀት ውስጥ ማቆም ክልክል ነው። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-025
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.3/11.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F08"
+  text: { am: "በምስሉ ላይ ቀዩ መኪና የፈጸመው ድርጊት ምን ይባላል?" }
+  options:
+    - { text: { am: "ደርቦ (በተደራቢነት) ማቆም" }, correct: true }
+    - { text: { am: "በማቆሚያ ክልል ውስጥ በስርዓት ማቆም" } }
+    - { text: { am: "ለአጭር ጊዜ የማቆሚያ ቦታ መያዝ" } }
+    - { text: { am: "በመንገዱ ጠርዝ ላይ መስመሩን ጠብቆ ማቆም" } }
+  explanation: { am: "የመንገዱን ቀኝ ጠርዝ ይዘው በስርዓት በቆሙ ተሽከርካሪዎች ጎን ደርቦ (በተደራቢነት) ማቆም ክልክል ነው። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-026
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/12.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F09"
+  text: { am: "በምስሉ ላይ ሰማያዊው መኪና በቀስት በተቀባ ረድፍ ላይ ቆሟል። ይህ ለምን ክልክል ነው?" }
+  options:
+    - { text: { am: "ሌሎች አሽከርካሪዎች ድፍኑን መስመር አቋርጠው እንዲያልፉ ያስገድዳል" }, correct: true }
+    - { text: { am: "ቀስት ያለበት ረድፍ ለአውቶቡሶችና ለከባድ ተሽከርካሪዎች ብቻ የተለየ ስለሆነ ነው" } }
+    - { text: { am: "የቀስቱ ቀለም ስለሚደበዝዝና አሽከርካሪዎች ምልክቱን ማየት ስለሚያቅታቸው ነው" } }
+    - { text: { am: "ባለ አንድ አቅጣጫ መንገድ ላይ በማንኛውም ረድፍ ማቆም ስለማይፈቀድ ነው" } }
+  explanation: { am: "በመገናኛ አካባቢ በቀስት በተቀባ ረድፍ ላይ ማቆም ክልክል ነው፤ ረድፋቸውን አስቀድመው የለዩ አሽከርካሪዎች ድፍኑን መስመር አቋርጠው እንዲያልፉ ያስገድዳል። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-027
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/13.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F10"
+  text: { am: "በምስሉ ላይ ቀዩ መኪና በሰፊው ቅብ አጠገብ ማቆም የማይችለው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ሌሎች አሽከርካሪዎች ቅቡን እንዲረግጡ ስለሚያስገድድ" }, correct: true }
+    - { text: { am: "ቅቡ የተቀባው ለማቆሚያነት ስለሆነ ሌላ መኪና ብቻ እንዲቆምበት ስለሚፈቀድ ነው" } }
+    - { text: { am: "ሰፊ ቅብ አጠገብ ማቆም የሚከለከለው በምሽት ብቻ ስለሆነ ነው" } }
+    - { text: { am: "ቅቡ የእግረኛ ማቋረጫ ስለሆነ በእግረኛ መብራት ጊዜ ብቻ ማቆም ይፈቀዳል" } }
+  explanation: { am: "ከመገናኛ በፊት ባለ ጠባብ መንገድ ላይ የትራፊክ ደሴት ሆነው በሚያገለግሉ ሰፋፊ ቅቦች አጠገብ ማቆም ክልክል ነው፤ ሌሎች አሽከርካሪዎች ቅቡን እንዲረግጡ ያስገድዳል። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-028
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.3/14.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F03"
+  text: { am: "በምስሉ ላይ ከመንገዱ ጠርዝ ወጣ ብሎ የተሰራው ቦታ ለምን ያገለግላል?" }
+  options:
+    - { text: { am: "ተሽከርካሪዎች ለማቆም" }, correct: true }
+    - { text: { am: "ተሽከርካሪዎች ወደ ተቃራኒው አቅጣጫ ዞረው የሚመለሱበት ክፍተት ለመሆን" } }
+    - { text: { am: "እግረኞች መንገዱን የሚያቋርጡበት የተከለለ ቦታ ለመሆን" } }
+    - { text: { am: "ፍጥነታቸውን ለማይቀንሱ ተሽከርካሪዎች ማለፊያ ለመሆን" } }
+  explanation: { am: "ተሽከርካሪውን ማቆም የሚፈልግ አሽከርካሪ ከመንገዱ ወጣ ብሎ በስተቀኝ በኩል ለማቆሚያ በተዘጋጀው ቦታ ላይ ማቆም አለበት። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-029
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.3/16.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F11"
+  text: { am: "በምስሉ ላይ ቀዩ መኪና ማቆም የማይችለው ለምንድን ነው?" }
+  options:
+    - { text: { am: "በእግረኛ ማቋረጫ ክልል ውስጥ ስለቆመ" }, correct: true }
+    - { text: { am: "የእግረኛ መንገዱ አጠገብ ማቆም በሁሉም ቦታ ክልክል ስለሆነ ነው" } }
+    - { text: { am: "የዜብራ መስመር ላይ ማቆም የተከለከለው ለአውቶቡሶች ብቻ ስለሆነ ነው" } }
+    - { text: { am: "መኪናው ከአጥሩ ጋር ተጠግቶ በተሳሳተ ቦታ ስለቆመ ነው" } }
+  explanation: { am: "ለእግረኞች ማቋረጫ የቀለም ምልክት በተሰመረበት ክልል ውስጥ ተሽከርካሪ ማቆም ክልክል ነው። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-030
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.3/17.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F12"
+  text: { am: "በምስሉ ላይ ቀዩ መኪና ማቆም የማይችለው ለምንድን ነው?" }
+  options:
+    - { text: { am: "ከግቢ የሚወጣውን መተላለፊያ ስለዘጋ" }, correct: true }
+    - { text: { am: "ከግቢው አጥር ጋር ተጠግቶ በግራ በኩል ስለቆመ ነው" } }
+    - { text: { am: "ግቢው አጠገብ ማቆም የሚፈቀደው ለግቢው ባለቤት ብቻ ስለሆነ ነው" } }
+    - { text: { am: "በመንገዱ ላይ ምልክት የተደረገበት ቦታ ጥቁር ቀለም ስላለው ነው" } }
+  explanation: { am: "ከአጥር ክልል ወይም ከግቢ ተሽከርካሪዎች እንዲወጡበት በተሰራ መንገድ ላይ መተላለፊያውን ዘግቶ ማቆም ክልክል ነው። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-031
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/19.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F17"
+  text: { am: "በምስሉ ላይ ያለው የቀስት ሰሌዳና የትክል ድንጋዮች ረድፍ አሽከርካሪውን ምን ያስጠነቅቃል?" }
+  options:
+    - { text: { am: "መንገዱ ፊት ለፊት እንደማይቀጥል" }, correct: true }
+    - { text: { am: "ከፊት ለፊት የእግረኛ ማቋረጫ እንዳለ" } }
+    - { text: { am: "ወደ አደባባይ እየቀረበ እንደሆነና ቅድሚያ መስጠት እንዳለበት" } }
+    - { text: { am: "በመንገዱ ላይ የፍጥነት ገደብ እንዳለ" } }
+  explanation: { am: "ወደ ግራና ወደ ቀኝ የሚያመለክቱ ቀስቶች ያሉት አንጸባራቂ አግድም ሰሌዳና ከመንገዱ ማዶ የተደረደሩ ትክል ድንጋዮች መንገዱ ፊት ለፊት እንደማይቀጥል ያስጠነቅቃሉ። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-032
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/18.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F16"
+  text: { am: "በምስሉ ላይ በኩርባው ውጫዊ ጠርዝ የተተከለው ጥቁርና ነጭ የቀስት ሰሌዳ ምን ያሳያል?" }
+  options:
+    - { text: { am: "የመንገዱን አቅጣጫ" }, correct: true }
+    - { text: { am: "በቀጣዩ መገናኛ ላይ ቅድሚያ የሚሰጠውን ተሽከርካሪ" } }
+    - { text: { am: "ተሽከርካሪዎች ማቆም የሚችሉበትን ቦታ" } }
+    - { text: { am: "እግረኞች መንገዱን የሚያቋርጡበትን ክልል" } }
+  explanation: { am: "አግድም ሰሌዳዎች አንጸባራቂ ነጭና ጥቁር ቀስት የመንገዱን አቅጣጫ ያሳያሉ፤ አደገኛ መታጠፊያ ባለበት ቦታ ይተከላሉ። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-033
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.3/20.jpg
+  status: published
+  sourceRef: "fact:1.1.3.3-F15"
+  text: { am: "በምስሉ ላይ በመታጠፊያው ጠርዝ የተደረደሩት ጥቁርና ነጭ ዓምዶች ምን ይባላሉ?" }
+  options:
+    - { text: { am: "ትክል ድንጋዮች" }, correct: true }
+    - { text: { am: "የእግረኛ መቆሚያ ምሰሶዎች" } }
+    - { text: { am: "የነዳጅ ማደያ ምልክቶች" } }
+    - { text: { am: "የትራፊክ ደሴት ጠቋሚዎች" } }
+  explanation: { am: "ጥቁርና ነጭ ቀለም የተቀቡ ትክል ድንጋዮች ከመታጠፊያው፣ ከገደላማው ቦታ ወይም ከድልድዩ መነሻ ጀምሮ እስከሚያልቅበት ድረስ ተደርድረው ይተከላሉ። (📖 1.1.3.3)" }
+
+- code: q-1.1.3.3-034
+  type: SINGLE_CHOICE
+  topic: markings.paint
+  sections: ["1.1.3.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/09.jpg
+  status: draft
+  sourceRef: "fact:1.1.3.3-F06"
+  text: { am: "በምስሉ ላይ በማቆሚያ ክልሉ ውስጥ በትክክል የቆመው የትኛው መኪና ነው?" }
+  options:
+    - { text: { am: "ከመስመሮቹ መካከል የቆመው ብርቱካናማ መኪና" }, correct: true }
+    - { text: { am: "መስመሩን አልፎ የቆመው አረንጓዴ መኪና፣ ምክንያቱም ክልሉ ሰፊ ስለሆነ" } }
+    - { text: { am: "ሁለቱም መኪኖች፣ ምክንያቱም ሁለቱም በማቆሚያ ክልሉ ውስጥ ስለሆኑ" } }
+    - { text: { am: "ሁለቱም አይደሉም፣ ምክንያቱም ክልሉ ለአንድ መኪና ብቻ የተዘጋጀ ስለሆነ" } }
+  explanation: { am: "በተቀባ የማቆሚያ ክልል ውስጥ ከመስመሩ ወጥቶ ወይም ስርዓቱን ሳይጠብቅ ማቆም ክልክል ነው፤ በምስሉ ላይ ትክክል የሆነው በመስመሮቹ መካከል የቆመው ነው። (📖 1.1.3.3)" }

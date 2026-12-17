@@ -420,3 +420,173 @@
     - { text: { am: "እውነት" } }
     - { text: { am: "ሀሰት" }, correct: true }
   explanation: { am: "ሀሰት ነው። መንገዱ አንድ አቅጣጫ ብቻ ስለሆነ ዞሮ መመለስ በማንኛውም ጊዜ ክልክል ነው። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-028
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.3/01.jpg
+  status: published
+  sourceRef: "fact:1.1.3.2-F02"
+  text: { am: "በምስሉ ላይ በሁለቱ መኪኖች መካከል በነጭ ጭረቶች የተሰመረው ክፍል ምንድን ነው?" }
+  options:
+    - { text: { am: "የዜብራ (የእግረኛ ማቋረጫ) መስመር" }, correct: true }
+    - { text: { am: "ተሽከርካሪዎች የሚቆሙበት የማቆሚያ ስፍራ ቅብ" } }
+    - { text: { am: "የአውቶቡስ ማቆሚያ የተከለለ ቦታ ምልክት" } }
+    - { text: { am: "ሁለት አቅጣጫ መንገድን የሚከፍል መስመር" } }
+  explanation: { am: "በምስሉ ላይ የሚታየው የዜብራ መስመር ነው፤ እግረኞች መንገዱን በአጭር ርቀት እንዲሻገሩ የሚሰመር መስመር ነው። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-029
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/01.jpg
+  status: published
+  sourceRef: "fact:1.1.3.2-F03"
+  text: { am: "በምስሉ ላይ ባለው መስመር ላይ እግረኛ እየተሻገረ ቢሆን መኪኖቹ ምን ማድረግ አለባቸው?" }
+  options:
+    - { text: { am: "ቅድሚያውን ለእግረኛው መስጠት" }, correct: true }
+    - { text: { am: "እግረኛው እስኪሻገር ሳይጠብቁ በዝግታ ማለፍ ይችላሉ" } }
+    - { text: { am: "ጥሩንባ አሰምተው እግረኛው እንዲፈጥን ማድረግ አለባቸው" } }
+    - { text: { am: "ትራፊክ ከሌለ ብቻ ቅድሚያ ለእግረኛው መስጠት አለባቸው" } }
+  explanation: { am: "በዜብራ መስመር ላይ እየተሻገረ ያለ እግረኛ ካለ አሽከርካሪው ሁልጊዜም ቅድሚያውን ለእግረኛው መስጠት አለበት። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-030
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/02.jpg
+  status: published
+  sourceRef: "fact:1.1.3.2-F05"
+  text: { am: "በምስሉ ላይ መንገዱ በተቆራረጠ መስመር ተከፍሏል። አረንጓዴው መኪና ከፊቱ ያለውን መኪና ለመቅደም መስመሩን ማለፍ ይችላል?" }
+  options:
+    - { text: { am: "አዎ፣ መንገዱንና ትራፊኩን አይቶ በጥንቃቄ ማለፍ ይችላል" }, correct: true }
+    - { text: { am: "አይችልም፣ የተቆራረጠውን መስመር መርገጥ ለማንኛውም አሽከርካሪ ክልክል ነው" } }
+    - { text: { am: "አዎ፣ መንገዱና ትራፊኩ ምንም ይሁን ምን ያለ ጥንቃቄ ማለፍ ይችላል" } }
+    - { text: { am: "አይችልም፣ መቅደም ከፈለገ መጀመሪያ ተሽከርካሪውን አቁሞ መጠበቅ አለበት" } }
+  explanation: { am: "በተቆራረጠ መስመር በተከፈለ መንገድ ላይ አሽከርካሪው የመንገዱንና የትራፊኩን ሁኔታ አይቶ በጥንቃቄ የተቆራረጠውን መስመር አልፎ መቅደም፣ መታጠፍ ወይም ዞሮ መመለስ ይችላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-031
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.3/03.jpg
+  status: published
+  sourceRef: "fact:1.1.3.2-F07"
+  text: { am: "በምስሉ ላይ መንገዱ ባልተቆራረጠ ድፍን መስመር ተከፍሏል። ብርቱካናማው መኪና መስመሩን አቋርጦ ዞሮ መመለስ ይችላል?" }
+  options:
+    - { text: { am: "አይችልም፣ ድፍኑን መስመር ማቋረጥ ክልክል ነው" }, correct: true }
+    - { text: { am: "አዎ፣ ጥንቃቄ ካደረገ ድፍኑን መስመር አቋርጦ መዞር ይፈቀድለታል" } }
+    - { text: { am: "አዎ፣ ከፊትና ከኋላ ተሽከርካሪ ከሌለ መስመሩን አልፎ ዞሮ መመለስ ይችላል" } }
+    - { text: { am: "አዎ፣ መቅደም ብቻ ክልክል ስለሆነ ዞሮ መመለስ ግን ይፈቀዳል" } }
+  explanation: { am: "ድፍኑን መስመር አቋርጦ መቅደም፣ ዞሮ መመለስ ወይም መታጠፍ ለማንኛውም አሽከርካሪ ክልክል ነው። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-032
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/04.jpg
+  status: published
+  sourceRef: "fact:1.1.3.2-F09"
+  text: { am: "በምስሉ ላይ መንገዱ በተቆራረጠና በድፍን መስመር ተከፍሏል። በተቆራረጠው መስመር በኩል ያለው አረንጓዴ መኪና ምን ማድረግ ይችላል?" }
+  options:
+    - { text: { am: "ሁለቱንም መስመሮች አልፎ መቅደም፣ ዞሮ መመለስና መታጠፍ" }, correct: true }
+    - { text: { am: "መስመሮቹን አልፎ ዞሮ መመለስ ብቻ፤ መቅደምና መታጠፍ ክልክል ነው" } }
+    - { text: { am: "መስመሮቹን ማለፍ ክልክል ስለሆነ በራሱ ረድፍ ብቻ መጓዝ" } }
+    - { text: { am: "መስመሮቹን አልፎ መቅደም ብቻ፤ ዞሮ መመለስና መታጠፍ ክልክል ነው" } }
+  explanation: { am: "በተቆራረጠውና በድፍኑ ጥንድ መስመር በተከፈለ መንገድ ላይ በተቆራረጠው መስመር በኩል ያለ አሽከርካሪ ሁለቱንም መስመሮች አልፎ መቅደም፣ ዞሮ መመለስና መታጠፍ ይችላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-033
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/04.jpg
+  status: published
+  sourceRef: "fact:1.1.3.2-F10"
+  text: { am: "በዚሁ ምስል ላይ በድፍኑ መስመር በኩል ያለው ብርቱካናማ መኪና መስመሮቹን አቋርጦ ዞሮ መመለስ ይችላል?" }
+  options:
+    - { text: { am: "አይችልም፣ ድፍኑ መስመር በኩል ላለ አሽከርካሪ ክልክል ነው" }, correct: true }
+    - { text: { am: "አዎ፣ ጥንድ መስመር ስለሆነ ሁለቱም በኩል ያሉ አሽከርካሪዎች ማለፍ ይችላሉ" } }
+    - { text: { am: "አዎ፣ መንገዱና ትራፊኩ ከፈቀዱ መስመሮቹን አልፎ መዞር ይችላል" } }
+    - { text: { am: "አዎ፣ ዞሮ መመለስ ይችላል፤ መቅደምና መታጠፍ ግን ክልክል ነው" } }
+  explanation: { am: "ድፍኑ መስመር በኩል ያለ አሽከርካሪ መስመሮቹን አቋርጦ መቅደም፣ ዞሮ መመለስም ሆነ መታጠፍ አይፈቀድለትም። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-034
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.3/05.jpg
+  status: published
+  sourceRef: "fact:1.1.3.2-F11"
+  text: { am: "በምስሉ ላይ መንገዱ በመስመር በተሰራ የትራፊክ ደሴት ተከፍሏል። ጥቁር አረንጓዴው መኪና ደሴቱን አቋርጦ ወደ ተቃራኒው ረድፍ መዞር ይችላል?" }
+  options:
+    - { text: { am: "አይችልም፣ የትራፊክ ደሴቱን ረግጦ መዞር ክልክል ነው" }, correct: true }
+    - { text: { am: "አዎ፣ ጥንቃቄ ካደረገ በደሴቱ ላይ ዞሮ መመለስ ይፈቀድለታል" } }
+    - { text: { am: "አዎ፣ ከፊትና ከኋላ ተሽከርካሪ ከሌለ ደሴቱን ረግጦ መዞር ይችላል" } }
+    - { text: { am: "አዎ፣ ደሴቱን አቋርጦ መዞር የተከለከለው ለመቅደም ብቻ ነው" } }
+  explanation: { am: "በመስመር የተሰራውን የትራፊክ ደሴት ረግጦ መቅደም፣ ዞሮ መመለስ ወይም መታጠፍ ለማንኛውም አሽከርካሪ አይፈቀድም። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-035
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/05.jpg
+  status: published
+  sourceRef: "fact:1.1.3.2-F12"
+  text: { am: "በምስሉ ላይ ብርቱካናማው መኪና ዞሮ ለመመለስ የትኛውን ቦታ መጠቀም አለበት?" }
+  options:
+    - { text: { am: "ደሴቱ ለመዞሪያ ተብሎ በተቋረጠበት ክፍተት" }, correct: true }
+    - { text: { am: "በደሴቱ ሰፊ ክፍል ላይ በዝግታ በመንዳት ወደ ተቃራኒው ረድፍ መግባት" } }
+    - { text: { am: "በደሴቱ ጠርዝ በኩል መስመሩን ሳይረግጥ በፍጥነት በመዞር" } }
+    - { text: { am: "ከደሴቱ ፊት ቆሞ ሌሎች መኪኖች መንገድ እስኪለቁ መጠበቅ" } }
+  explanation: { am: "ዞሮ መመለስ ወይም መታጠፍ የፈለገ አሽከርካሪ ደሴቱ ተቋርጦ ለመዞሪያ በተተወው ክፍተት ላይ፣ ወደ ቀኝ አስፍቶ በመውሰድ በጥንቃቄ መዞር ይችላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-036
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.3/07.jpg
+  status: published
+  sourceRef: "fact:1.1.3.2-F20"
+  text: { am: "በምስሉ ላይ ባለ አንድ አቅጣጫ መንገድ ላይ ሰማያዊው መኪና ፍጥነት ለመጨመር ወደ ሌላ ረድፍ መቀየር ይችላል?" }
+  options:
+    - { text: { am: "አዎ፣ የተቆራረጠውን የረድፍ መስመር አልፎ ረድፍ መቀየር ይችላል" }, correct: true }
+    - { text: { am: "አይችልም፣ በባለ አንድ አቅጣጫ መንገድ ላይ ረድፍ መቀየር ሁልጊዜ ክልክል ነው" } }
+    - { text: { am: "አይችልም፣ ረድፍ መቀየር የሚፈቀደው ለመታጠፍ ብቻ ነው፤ ፍጥነት ለመጨመር አይፈቀድም" } }
+    - { text: { am: "አይችልም፣ ረድፍ መቀየር የሚቻለው ሌላ ተሽከርካሪ በሌለበት ጊዜ ብቻ ነው" } }
+  explanation: { am: "በባለ አንድ አቅጣጫ መንገድ ላይ አሽከርካሪው ፍጥነት ለመጨመር፣ ለመቀነስ ወይም ለመታጠፍ ሲፈልግ የተቆራረጠውን የረድፍ መስመር አልፎ ረድፍ መቀየር ይችላል። (📖 1.1.3.2)" }
+
+- code: q-1.1.3.2-037
+  type: SINGLE_CHOICE
+  topic: markings.lines
+  sections: ["1.1.3.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.3/07.jpg
+  status: published
+  sourceRef: "fact:1.1.3.2-F21"
+  text: { am: "በምስሉ ላይ ባለው መንገድ ላይ ዞሮ መመለስ ይፈቀዳል?" }
+  options:
+    - { text: { am: "አይፈቀድም፣ መንገዱ አንድ አቅጣጫ ብቻ ነው" }, correct: true }
+    - { text: { am: "አዎ፣ ሌላ ተሽከርካሪ ከሌለ ዞሮ መመለስ ይፈቀዳል" } }
+    - { text: { am: "አዎ፣ ከመጨረሻው ረድፍ ላይ ሆኖ ዞሮ መመለስ ይፈቀዳል" } }
+    - { text: { am: "አዎ፣ የተቆራረጠውን መስመር አልፎ ዞሮ መመለስ ይፈቀዳል" } }
+  explanation: { am: "ባለ አንድ አቅጣጫ መንገድ ላይ ሁሉም ረድፎች ወደ አንድ አቅጣጫ ስለሚያመሩ ዞሮ መመለስ ክልክል ነው። (📖 1.1.3.2)" }
