@@ -219,7 +219,7 @@
   sections: ["3.1.1.1"]
   difficulty: 3
   shuffleOptions: true
-  media: figures/3.1/02.png
+  media: figures/3.1/02.jpg
   status: published
   sourceRef: "fact:3.1.1.1-F10"
   text: { am: "ስዕሉ የናፍጣ ሞተርን የነዳጅ ስርዓት ያሳያል። ከኢንጀክተር ኖዝሎቹ ተነስቶ ወደ ነዳጅ ጋኑ የሚመለሰው መስመር ተግባር ምንድነው?" }
@@ -664,7 +664,7 @@
   sections: ["3.1.1.1"]
   difficulty: 1
   shuffleOptions: true
-  media: figures/3.1/03.png
+  media: figures/3.1/03.jpg
   status: published
   sourceRef: "fact:3.1.1.1-F31 fact:3.1.1.1-F32"
   text: { am: "ስዕሉ ራዲያተር፣ ቬንትሌተርና በሞተሩ ዙሪያ የሚዘዋወር ውሃ ያሳያል። ይህ የትኛው የሞተር አጋዥ ስርዓት ነው?" }
@@ -933,7 +933,7 @@
   sections: ["3.1.1.1"]
   difficulty: 2
   shuffleOptions: true
-  media: figures/3.1/04.png
+  media: figures/3.1/04.jpg
   status: published
   sourceRef: "fact:3.1.1.1-F44"
   text: { am: "ስዕሉ የዘይት ፓምፕ፣ የዘይት ማጣሪያ፣ የዘይት መስመሮችና የክራንክ ሻፍት ቤሪንጎችን ያሳያል። የዚህ ስርዓት ዋና ተግባር ምንድነው?" }
@@ -1094,7 +1094,7 @@
   sections: ["3.1.1.1"]
   difficulty: 2
   shuffleOptions: true
-  media: figures/3.1/05.png
+  media: figures/3.1/05.jpg
   status: published
   sourceRef: "fact:3.1.1.1-F50"
   text: { am: "ስዕሉ ባትሪ፣ የማስነሻ ቁልፍ፣ ኢግኒሽን ኮይል፣ ዲስትሪቢውተርና አራት ስፓርክ ፕለጎችን ያሳያል። ይህ ስርዓት የሚገኘው በየትኛው ሞተር ላይ ነው?" }

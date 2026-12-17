@@ -722,3 +722,54 @@
     - { text: { am: "ፍሪሲዮን፣ ዲፈረንሻል፣ ካምቢዮ፣ አክስል፣ ፕሮፔለር ሻፍት" } }
     - { text: { am: "ፕሮፔለር ሻፍት፣ ፍሪሲዮን፣ ካምቢዮ፣ አክስል፣ ዲፈረንሻል" } }
   explanation: { am: "ፍሪሲዮን በሞተሩና በካምቢዮው መካከል ነው፤ ፕሮፔለር ሻፍት ከካምቢዮ የመጣውን ዙር ያስተላልፋል፤ ዲፈረንሻል ዙሩን ተቀብሎ በአክስሎቹ በኩል ለጎማዎቹ ያደርሳል። (📖 3.1.2)" }
+
+- code: q-3.1.2-047
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.1/06.jpg
+  status: published
+  sourceRef: "fact:3.1.2-F06"
+  text: { am: "በምስሉ ላይ በሞተሩና በካምቢዮ መካከል የሚገኘውና የሞተሩን ዙር የሚያስተላልፍ ወይም የሚቆርጥ ክፍል ምን ይባላል?" }
+  options:
+    - { text: { am: "ፍሪሲዮን (ክላች)" }, correct: true }
+    - { text: { am: "ዲፈረንሻል (የዙሩን አቅጣጫ የሚቀይር ክፍል)" } }
+    - { text: { am: "ፕሮፔለር ሻፍት (ዙሩን የሚያስተላልፍ ዘንግ)" } }
+    - { text: { am: "ሬዱታ (ፍጥነትን የሚቀንስ ክፍል)" } }
+  explanation: { am: "ፍሪሲዮን (ክላች) በሞተሩና በካምቢዮ መካከል ይገኛል፤ የሞተሩን ዙር ወደ ካምቢዮ ያስተላልፋል ወይም ይቆርጣል። (📖 3.1.2)" }
+
+- code: q-3.1.2-048
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.1/06.jpg
+  status: published
+  sourceRef: "fact:3.1.2-F19"
+  text: { am: "በምስሉ ላይ ከካምቢዮ ወደ ዲፈረንሻሉ የሚዘረጋው ዘንግ በተራራቁ የኃይል አስተላላፊ ክፍሎች መካከል ዙሩን ያስተላልፋል። ይህ ዘንግ ምን ይባላል?" }
+  options:
+    - { text: { am: "ፕሮፔለር ሻፍት" }, correct: true }
+    - { text: { am: "ክራንክ ሻፍት (በሞተሩ ውስጥ የሚገኝ ዘንግ)" } }
+    - { text: { am: "ካም ሻፍት (ቫልቮችን የሚከፍት ዘንግ)" } }
+    - { text: { am: "ሽምያ (ዲፈረንሻልን ከጎማ የሚያገናኝ ዘንግ)" } }
+  explanation: { am: "ፕሮፔለር ሻፍት በአቀማመጥ በተራራቁ የኃይል አስተላላፊ ክፍሎች መካከል ያለውን ክፍተት አገናኝቶ ዙሩን ከአንዱ ክፍል ወደ ሌላው ያስተላልፋል። (📖 3.1.2)" }
+
+- code: q-3.1.2-049
+  type: SINGLE_CHOICE
+  topic: technology.power-train
+  sections: ["3.1.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.1/06.jpg
+  status: published
+  sourceRef: "fact:3.1.2-F22"
+  text: { am: "በምስሉ ላይ ዲፈረንሻሉ ዙሩን ለጎማዎቹ የሚያስተላልፈው በምን አማካኝነት ነው?" }
+  options:
+    - { text: { am: "በሽምያዎች (አክስሎች) አማካኝነት" }, correct: true }
+    - { text: { am: "በፍሪሲዮን ሳህኖች አማካኝነት በቀጥታ" } }
+    - { text: { am: "በሞተሩ ክራንክ ሻፍት አማካኝነት በቀጥታ" } }
+    - { text: { am: "በጎማው ውስጥ ባለው ሬዱታ አማካኝነት ብቻ" } }
+  explanation: { am: "ዲፈረንሻል ዙሩን ከካምቢዮ ወይም ከፕሮፔለር ሻፍት ተቀብሎ በሽምያዎቹ (አክስሎቹ) አማካኝነት ለጎማዎቹ ያስተላልፋል። (📖 3.1.2)" }

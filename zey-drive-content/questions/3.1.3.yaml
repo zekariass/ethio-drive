@@ -1218,3 +1218,105 @@
     - { text: { am: "ሲታጠብ በኤሌክትሪክ ክፍሎቹ ላይ ውሃ እንዳይገባ መከላከል" } }
     - { text: { am: "የባትሪ ተርሚናሎችን በየጊዜው ማጽዳት" } }
   explanation: { am: "የላሉ የኤሌክትሪክ ክፍሎች መጥበቅ አለባቸው። የባትሪውን ውሃ መሙላት፣ ከውሃ መከላከልና ተርሚናሎችን ማጽዳት ትክክለኛ ጥንቃቄዎች ናቸው። (📖 3.1.3)" }
+
+- code: q-3.1.3-078
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.1/07.jpg
+  status: published
+  sourceRef: "fact:3.1.3-F33"
+  text: { am: "በምስሉ ላይ በግራ በኩል ያለውና «x1000 RPM» የሚል የተጻፈበት መለኪያ ምን ያሳያል?" }
+  options:
+    - { text: { am: "ሞተሩ በደቂቃ ስንት ጊዜ እንደሚዞር" }, correct: true }
+    - { text: { am: "ተሽከርካሪው በሰዓት ስንት ኪሎ ሜትር እንደሚጓዝ" } }
+    - { text: { am: "በነዳጅ ጋኑ ውስጥ ያለውን የነዳጅ መጠን" } }
+    - { text: { am: "የሞተሩን የሙቀት መጠን በዲግሪ" } }
+  explanation: { am: "ታኮ ሜትር ሞተሩ በደቂቃ ስንት ጊዜ እንደሚዞር ያሳያል። (📖 3.1.3)" }
+
+- code: q-3.1.3-079
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.1/07.jpg
+  status: published
+  sourceRef: "fact:3.1.3-F34"
+  text: { am: "በምስሉ ላይ በመሀል ያለውና በኪሎ ሜትር በሰዓት (km/h) የሚለካው መለኪያ ምን ይባላል?" }
+  options:
+    - { text: { am: "ስፒዶ ሜትር" }, correct: true }
+    - { text: { am: "ታኮ ሜትር (የሞተር ዙር መለኪያ)" } }
+    - { text: { am: "ቮልት ሜትር (የባትሪ ኃይል መለኪያ)" } }
+    - { text: { am: "የነዳጅ ጌጅ (የነዳጅ መጠን መለኪያ)" } }
+  explanation: { am: "ስፒዶ ሜትር ተሽከርካሪው በሰዓት ስንት ኪሎ ሜትር እንደሚጓዝ ያሳያል። (📖 3.1.3)" }
+
+- code: q-3.1.3-080
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.1/07.jpg
+  status: published
+  sourceRef: "fact:3.1.3-F40"
+  text: { am: "በምስሉ ላይ በታኮ ሜትሩና በስፒዶ ሜትሩ መካከል የሚታዩት ሁለቱ አረንጓዴ ቀስቶች ምን ያሳያሉ?" }
+  options:
+    - { text: { am: "የበራው ፍሬቻ ወደተፈለገው አቅጣጫ መሆኑን" }, correct: true }
+    - { text: { am: "የነዳጅ ጋኑ ሙሉ በሙሉ መሞላቱን የሚያሳይ መሆኑን" } }
+    - { text: { am: "አሽከርካሪው የደህንነት ቀበቶ እንዳላሰረ የሚያስጠነቅቅ መሆኑን" } }
+    - { text: { am: "የሞተሩ ሙቀት ከሚገባው በላይ ከፍ ማለቱን የሚያሳይ መሆኑን" } }
+  explanation: { am: "የፍሬቻ መብራት አመልካች የበራው ፍሬቻ ወደተፈለገው አቅጣጫ መሆኑን ያሳያል፤ በማያስፈልግበት ጊዜም ወዲያውኑ እንዲጠፋ ያስታውሳል። (📖 3.1.3)" }
+
+- code: q-3.1.3-081
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/3.1/07.jpg
+  status: published
+  sourceRef: "fact:3.1.3-F38"
+  text: { am: "በምስሉ ላይ በግራ በኩል «BRAKE» ተብሎ የተጻፈበት መብራት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የእጅ ፍሬኑ መያዙን ወይም መለቀቁን" }, correct: true }
+    - { text: { am: "የፍሬን ዘይት መጠን መቀነሱን የሚያሳይ መሆኑን" } }
+    - { text: { am: "የፍሬን ፓዶች ማለቃቸውን የሚያሳይ መሆኑን" } }
+    - { text: { am: "የፍሬን ፔዳሉ እየተረገጠ መሆኑን የሚያሳይ መሆኑን" } }
+  explanation: { am: "የእጅ ፍሬን አመልካች የእጅ ፍሬኑ መያዙን ወይም መለቀቁን ያሳያል። (📖 3.1.3)" }
+
+- code: q-3.1.3-082
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.1/07.jpg
+  status: published
+  sourceRef: "fact:3.1.3-F35"
+  text: { am: "በምስሉ ላይ «E» እና «F» ፊደላት ያሉት መለኪያ ምን ያሳያል?" }
+  options:
+    - { text: { am: "በጋኑ ውስጥ ያለውን የነዳጅ መጠን" }, correct: true }
+    - { text: { am: "የሞተሩን የሙቀት መጠን በሴልሺየስ ዲግሪ" } }
+    - { text: { am: "የባትሪውን የኃይል መጠን በቮልት ሜትር" } }
+    - { text: { am: "የሞተሩን የዘይት ግፊት መጠን በባር" } }
+  explanation: { am: "የነዳጅ ጌጅ በነዳጅ ጋኑ ውስጥ ያለውን የነዳጅ መጠን ያሳያል። (📖 3.1.3)" }
+
+- code: q-3.1.3-083
+  type: SINGLE_CHOICE
+  topic: technology.engine
+  sections: ["3.1.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/3.1/07.jpg
+  status: published
+  sourceRef: "fact:3.1.3-F36"
+  text: { am: "በምስሉ ላይ «C» እና «H» ፊደላት ያሉት መለኪያ ምን ያሳያል?" }
+  options:
+    - { text: { am: "የሞተሩን ሙቀት" }, correct: true }
+    - { text: { am: "በነዳጅ ጋኑ ውስጥ ያለውን የነዳጅ መጠን" } }
+    - { text: { am: "የባትሪውን የኃይል መጠን በቮልት" } }
+    - { text: { am: "ተሽከርካሪው የሚጓዝበትን ፍጥነት" } }
+  explanation: { am: "የሞተር ሙቀት መለኪያ የሞተሩን ሙቀት ያሳያል። (📖 3.1.3)" }
