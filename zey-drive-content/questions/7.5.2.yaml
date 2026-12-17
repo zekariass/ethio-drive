@@ -62,3 +62,49 @@
     - { text: { am: "ለጋኑ የሚቀባውን ቀለም ለመምረጥ" } }
     - { text: { am: "የጉዞውን ርቀትና የሚፈጀውን ሰዓት ለማስላት" } }
   explanation: { am: "እያንዳንዱ ነዳጅ ወደ እንፋሎት የሚቀየርበትን የሙቀት ደረጃ አስቀድሞ ማወቅ በሙቀት ሊፈጠር የሚችልን አደጋ ለመከላከል ይጠቅማል። (📖 7.5.2)" }
+
+- code: q-7.5.2-005
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.2-F04"
+  text: { am: "ነጭ ጋዝ በሙቀት ምክንያት ወደ እንፋሎት የሚቀየርበት ደረጃ ስንት ነው?" }
+  options:
+    - { text: { am: "40 ዲግሪ ሴንቲግሬድ" }, correct: true }
+    - { text: { am: "55 ዲግሪ ሴንቲግሬድ" } }
+    - { text: { am: "75 ዲግሪ ሴንቲግሬድ" } }
+    - { text: { am: "90 ዲግሪ ሴንቲግሬድ" } }
+  explanation: { am: "ነጭ ጋዝ በ40 ዲግሪ ሴንቲግሬድ ሙቀት ወደ እንፋሎት ይቀየራል። (📖 7.5.2)" }
+
+- code: q-7.5.2-006
+  type: SINGLE_CHOICE
+  topic: liquid-cargo
+  sections: ["7.5.2"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:7.5.2-F05"
+  text: { am: "ናፍጣ በሙቀት ምክንያት ወደ እንፋሎት የሚቀየርበት ደረጃ ስንት ነው?" }
+  options:
+    - { text: { am: "55 ዲግሪ ሴንቲግሬድ" }, correct: true }
+    - { text: { am: "25 ዲግሪ ሴንቲግሬድ" } }
+    - { text: { am: "40 ዲግሪ ሴንቲግሬድ" } }
+    - { text: { am: "90 ዲግሪ ሴንቲግሬድ" } }
+  explanation: { am: "ናፍጣ በ55 ዲግሪ ሙቀት ወደ እንፋሎት ይቀየራል። (📖 7.5.2)" }
+
+- code: q-7.5.2-007
+  type: TRUE_FALSE
+  topic: liquid-cargo
+  sections: ["7.5.2"]
+  difficulty: 2
+  shuffleOptions: false
+  status: published
+  sourceRef: "fact:7.5.2-F06"
+  text: { am: "ቤንዚን ወደ እንፋሎት የሚቀየረው ከናፍጣ በበለጠ ከፍተኛ ሙቀት ነው።" }
+  options:
+    - { text: { am: "እውነት" } }
+    - { text: { am: "ሀሰት" }, correct: true }
+  explanation: { am: "ሀሰት ነው። ቤንዚን በ40 ዲግሪ ሴንቲግሬድ ወደ እንፋሎት ይቀየራል፤ ናፍጣ ግን በ55 ዲግሪ ነው። (📖 7.5.2)" }

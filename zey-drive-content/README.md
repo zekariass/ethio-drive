@@ -284,7 +284,7 @@ This took the 53 warning signs from 43.9 MB down to 0.3 MB with no visible loss.
 
 Diagrams and photos in the book (not traffic signs) follow one fixed pattern, so the text can be finished before the pictures are drawn.
 
-1. **Key = the figure's ID.** Each picture in the printed book has an ID in the "Pictures" table of its transcription (`materials/transcribed/*.md`). `FIG-3.1-06` becomes `media/figures/3.1/06.png`, `FIG-3.5-02` becomes `media/figures/3.5/02.png`. Always PNG.
+1. **Key = the figure's ID.** Each picture in the printed book has an ID in the "Pictures" table of its transcription (`materials/transcribed/*.md`). `FIG-3.1-06` becomes `media/figures/3.1/06.png`, `FIG-3.5-02` becomes `media/figures/3.5/02.png`. Use PNG for flat diagrams. Photographs and paintings may be JPEG (`FIG-1.1.4-05` is `media/figures/1.1.4/05.jpg`): PNG makes them patchy or three times bigger. Put the extension you use in the link.
 2. **Link it where the print has it**, on its own line, with a short Amharic caption and no printed figure number:
    `![የተሽከርካሪ ቻንሲና የኃይል አስተላላፊ ክፍሎች](media:figures/3.1/06.png)`
    Text near a missing picture should still explain it in words, so the section works without it.

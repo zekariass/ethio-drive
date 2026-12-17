@@ -206,3 +206,105 @@
     - { text: { am: "ምንም ምልክት ሳይሰጥ ፍጥነቱን ቀንሶ ወደ ኋላ ተመልክቶ መታጠፍ" } }
     - { text: { am: "የቀኝ እጁን ወደ ታች አድርጎ ወደ ኋላና ወደ ፊት እያወዛወዘ መታጠፍ" } }
   explanation: { am: "ወደ ቀኝ የሚታጠፍ ብስክሌተኛ መሪውን በግራ እጁ ይዞ የቀኝ እጁን በትከሻው ትክክል ይዘረጋል፤ ምልክቱን በግልጽ ካሳየ በኋላ ይታጠፋል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-014
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.4/18.jpg
+  status: published
+  sourceRef: "fact:1.1.4.3-F05"
+  text: { am: "በምስሉ ላይ መሪው በግራ በኩል የሆነ መኪና አሽከርካሪ የግራ እጁን በመስኮት አውጥቶ ቀጥ አድርጎ ወደ ጎን ዘርግቷል። ምን ሊያደርግ ነው?" }
+  options:
+    - { text: { am: "ወደ ግራ ሊታጠፍ ወይም ከቆመበት ሊነሳ" }, correct: true }
+    - { text: { am: "ወደ ቀኝ ሊታጠፍ ወይም ከቆመበት ሊነሳ" } }
+    - { text: { am: "ሊቆም ወይም ፍጥነቱን ሊቀንስ" } }
+    - { text: { am: "ተሽከርካሪው እንደተበላሸ ለሌሎች አሽከርካሪዎች ሊያሳውቅ" } }
+  explanation: { am: "መሪው በግራ በኩል የሆነ ተሽከርካሪ አሽከርካሪ የግራ እጁን መዳፉ ወደ መሬት እንዲመለከት አድርጎ በትከሻ ትክክል ቀጥ አድርጎ ወደ ጎን ሲዘረጋ ወደ ግራ ሊታጠፍ ወይም ከቆመበት ሊነሳ መሆኑን ያሳያል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-015
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.4/19.jpg
+  status: draft
+  sourceRef: "fact:1.1.4.3-F06"
+  text: { am: "በምስሉ ላይ መሪው በቀኝ በኩል የሆነ መኪና አሽከርካሪ የቀኝ እጁን በመስኮት አውጥቶ ከትከሻው ጀምሮ እያዞረ ነው። ምን ሊያደርግ ነው?" }
+  options:
+    - { text: { am: "ወደ ግራ ሊታጠፍ" }, correct: true }
+    - { text: { am: "ወደ ቀኝ ሊታጠፍ" } }
+    - { text: { am: "ሊቆም ወይም ፍጥነቱን ሊቀንስ" } }
+    - { text: { am: "ተሽከርካሪው እንደተበላሸ ለሌሎች አሽከርካሪዎች ሊያሳውቅ" } }
+  explanation: { am: "መሪው በቀኝ በኩል የሆነ ተሽከርካሪ አሽከርካሪ የቀኝ እጁን በመስኮት አውጥቶ ከትከሻው ጀምሮ ከቀኝ ወደ ግራ ሲያዞር ወደ ግራ ሊታጠፍ መሆኑን ያሳያል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-016
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.4/20.jpg
+  status: published
+  sourceRef: "fact:1.1.4.3-F07"
+  text: { am: "በምስሉ ላይ የሞተር ብስክሌት አሽከርካሪ የግራ እጁን ቀጥ አድርጎ ወደ ጎን ዘርግቷል። ምን ሊያደርግ ነው?" }
+  options:
+    - { text: { am: "ወደ ግራ ሊታጠፍ" }, correct: true }
+    - { text: { am: "ወደ ቀኝ ሊታጠፍ" } }
+    - { text: { am: "ሊቆም ወይም ፍጥነቱን ሊቀንስ" } }
+    - { text: { am: "ብስክሌቱ እንደተበላሸ ለሌሎች አሽከርካሪዎች ሊያሳውቅ" } }
+  explanation: { am: "ብስክሌት ወይም ሞተር ብስክሌት አሽከርካሪ የግራ እጁን በትከሻው ትክክል ቀጥ አድርጎ ወደ ጎን ሲዘረጋ ወደ ግራ ሊታጠፍ መሆኑን ያሳያል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-017
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.4/21.jpg
+  status: published
+  sourceRef: "fact:1.1.4.3-F08"
+  text: { am: "በምስሉ ላይ መሪው በግራ በኩል የሆነ መኪና አሽከርካሪ የግራ እጁን በመስኮት አውጥቶ ከትከሻው ጀምሮ እያዞረ ነው። ምን ሊያደርግ ነው?" }
+  options:
+    - { text: { am: "ወደ ቀኝ ሊታጠፍ" }, correct: true }
+    - { text: { am: "ወደ ግራ ሊታጠፍ" } }
+    - { text: { am: "ሊቆም ወይም ፍጥነቱን ሊቀንስ" } }
+    - { text: { am: "ተሽከርካሪው እንደተበላሸ ለሌሎች አሽከርካሪዎች ሊያሳውቅ" } }
+  explanation: { am: "መሪው በግራ በኩል የሆነ ተሽከርካሪ አሽከርካሪ የግራ እጁን በመስኮት አውጥቶ ከትከሻው ጀምሮ ከግራ ወደ ቀኝ ሲያዞር ወደ ቀኝ ሊታጠፍ መሆኑን ያሳያል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-018
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.4/22.jpg
+  status: published
+  sourceRef: "fact:1.1.4.3-F09"
+  text: { am: "በምስሉ ላይ መሪው በቀኝ በኩል የሆነ መኪና አሽከርካሪ የቀኝ እጁን በመስኮት አውጥቶ ቀጥ አድርጎ ወደ ጎን ዘርግቷል። ምን ሊያደርግ ነው?" }
+  options:
+    - { text: { am: "ወደ ቀኝ ሊታጠፍ ወይም ከቆመበት ሊነሳ" }, correct: true }
+    - { text: { am: "ወደ ግራ ሊታጠፍ ወይም ከቆመበት ሊነሳ" } }
+    - { text: { am: "ሊቆም ወይም ፍጥነቱን ሊቀንስ" } }
+    - { text: { am: "ተሽከርካሪው እንደተበላሸ ለሌሎች አሽከርካሪዎች ሊያሳውቅ" } }
+  explanation: { am: "መሪው በቀኝ በኩል የሆነ ተሽከርካሪ አሽከርካሪ የቀኝ እጁን መዳፉ ወደ መሬት እንዲመለከት አድርጎ በትከሻ ትክክል ቀጥ አድርጎ ወደ ጎን ሲዘረጋ ወደ ቀኝ ሊታጠፍ ወይም ከቆመበት ሊነሳ መሆኑን ያሳያል። (📖 1.1.4.3)" }
+
+- code: q-1.1.4.3-019
+  type: SINGLE_CHOICE
+  topic: markings.driver-signals
+  sections: ["1.1.4.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.4/23.jpg
+  status: published
+  sourceRef: "fact:1.1.4.3-F10"
+  text: { am: "በምስሉ ላይ የሞተር ብስክሌት አሽከርካሪ የቀኝ እጁን ቀጥ አድርጎ ወደ ጎን ዘርግቷል። ምን ሊያደርግ ነው?" }
+  options:
+    - { text: { am: "ወደ ቀኝ ሊታጠፍ" }, correct: true }
+    - { text: { am: "ወደ ግራ ሊታጠፍ" } }
+    - { text: { am: "ሊቆም ወይም ፍጥነቱን ሊቀንስ" } }
+    - { text: { am: "ብስክሌቱ እንደተበላሸ ለሌሎች አሽከርካሪዎች ሊያሳውቅ" } }
+  explanation: { am: "ብስክሌት ወይም ሞተር ብስክሌት አሽከርካሪ የቀኝ እጁን በትከሻው ትክክል ቀጥ አድርጎ ወደ ጎን ሲዘረጋ ወደ ቀኝ ሊታጠፍ መሆኑን ያሳያል። (📖 1.1.4.3)" }

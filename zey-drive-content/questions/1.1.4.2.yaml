@@ -46,3 +46,122 @@
     - { text: { am: "እውነት" } }
     - { text: { am: "ሀሰት" }, correct: true }
   explanation: { am: "ሀሰት ነው። ፖሊሱ ሲያስቆም ወደ እግረኛ ማቋረጫ መስመር ሳይገቡ መቆም ግዴታ ነው። (📖 1.1.4.2)" }
+
+- code: q-1.1.4.2-004
+  type: SINGLE_CHOICE
+  topic: markings.police-signals
+  sections: ["1.1.4.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.4/11.jpg
+  status: draft
+  sourceRef: "fact:1.1.4.2-F03"
+  text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው አንድ እጁን መዳፉን ከፍቶ ቀጥ አድርጎ ወደ ላይ ሲያነሳ ምን ያዛል?" }
+  options:
+    - { text: { am: "ከፊት ለፊት የሚመጡ ተሽከርካሪዎች እንዲቆሙ" }, correct: true }
+    - { text: { am: "ከኋላ የሚመጡ ተሽከርካሪዎች እንዲቆሙ" } }
+    - { text: { am: "ከፊት ለፊት የሚመጡ ተሽከርካሪዎች እንዲያልፉ" } }
+    - { text: { am: "ከፊትም ከኋላም የሚመጡ ተሽከርካሪዎች እንዲያልፉ" } }
+  explanation: { am: "ፖሊሱ አንድ እጁን መዳፉን ከፍቶ ቀጥ አድርጎ ወደ ላይ ሲያነሳ ከፊት ለፊት የሚመጡ ተሽከርካሪዎች እንዲቆሙ ያዛል። (📖 1.1.4.2)" }
+
+- code: q-1.1.4.2-005
+  type: SINGLE_CHOICE
+  topic: markings.police-signals
+  sections: ["1.1.4.2"]
+  difficulty: 1
+  shuffleOptions: true
+  media: figures/1.1.4/12.jpg
+  status: draft
+  sourceRef: "fact:1.1.4.2-F04"
+  text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው አንድ እጁን ወደ ጎን አግድም ሲዘረጋ ምን ያዛል?" }
+  options:
+    - { text: { am: "ከኋላ የሚመጡ ተሽከርካሪዎች እንዲቆሙ" }, correct: true }
+    - { text: { am: "ከፊት ለፊት የሚመጡ ተሽከርካሪዎች እንዲቆሙ" } }
+    - { text: { am: "ከኋላ የሚመጡ ተሽከርካሪዎች እንዲያልፉ" } }
+    - { text: { am: "ከፊትም ከኋላም የሚመጡ ተሽከርካሪዎች እንዲያልፉ" } }
+  explanation: { am: "ፖሊሱ አንድ እጁን ወደ ጎን አግድም ሲዘረጋ ከኋላ የሚመጡ ተሽከርካሪዎች እንዲቆሙ ያዛል። (📖 1.1.4.2)" }
+
+- code: q-1.1.4.2-006
+  type: SINGLE_CHOICE
+  topic: markings.police-signals
+  sections: ["1.1.4.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.4/13.jpg
+  status: draft
+  sourceRef: "fact:1.1.4.2-F05"
+  text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው አንድ እጁን ወደ ላይ አንስቶ ሌላውን ወደ ጎን አግድም ሲዘረጋ ምን ያዛል?" }
+  options:
+    - { text: { am: "ከፊትም ከኋላም የሚመጡ ተሽከርካሪዎች እንዲቆሙ" }, correct: true }
+    - { text: { am: "ከፊት ለፊት የሚመጡ ተሽከርካሪዎች ብቻ እንዲቆሙ" } }
+    - { text: { am: "ከኋላ የሚመጡ ተሽከርካሪዎች ብቻ እንዲቆሙ" } }
+    - { text: { am: "ከፊትም ከኋላም የሚመጡ ተሽከርካሪዎች እንዲያልፉ" } }
+  explanation: { am: "ፖሊሱ አንድ እጁን ወደ ላይ አንስቶ ሌላውን ወደ ጎን አግድም ሲዘረጋ ከፊት ለፊትም ከኋላም ወደ መስቀለኛ መንገዱ የሚመጡ ተሽከርካሪዎች እንዲቆሙ ያዛል። (📖 1.1.4.2)" }
+
+- code: q-1.1.4.2-007
+  type: SINGLE_CHOICE
+  topic: markings.police-signals
+  sections: ["1.1.4.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.4/14.jpg
+  status: draft
+  sourceRef: "fact:1.1.4.2-F07"
+  text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው ፊቱን ወደ አሽከርካሪዎቹ አዙሮ ክንዱን በክርኑ አጥፎ ወደ ራሱ ሲጠራ ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ከፊት ቆመው የነበሩ አሽከርካሪዎች ቀጥታ እንዲሄዱና ወደ ቀኝ እንዲታጠፉ ይፈቅዳል" }, correct: true }
+    - { text: { am: "ከፊት ቆመው የነበሩ አሽከርካሪዎች ባሉበት እንዲቆዩና ወደ ማንኛውም አቅጣጫ እንዳይሄዱ ያዛል" } }
+    - { text: { am: "ከኋላ የሚመጡ አሽከርካሪዎች እንዲቆሙ ያዛል" } }
+    - { text: { am: "ከቀኝ ወደ ግራ የሚጓዙ አሽከርካሪዎች እንዲያልፉ ይፈቅዳል" } }
+  explanation: { am: "ፖሊሱ ፊቱን ወደ አሽከርካሪዎቹ አዙሮ ክንዱን በክርኑ አጥፎ ወደ ራሱ ሲጠራ ከፊት ለፊት ቆመው የነበሩ አሽከርካሪዎች ቀጥታ ወደ ፊት እንዲሄዱና ወደ ቀኝ እንዲታጠፉ ይፈቅዳል። (📖 1.1.4.2)" }
+
+- code: q-1.1.4.2-008
+  type: SINGLE_CHOICE
+  topic: markings.police-signals
+  sections: ["1.1.4.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.4/15.jpg
+  status: draft
+  sourceRef: "fact:1.1.4.2-F08"
+  text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው ክንዱን በደረቱ ፊት ለፊት በአግድም ሲይዝ ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ከቀኝ ወደ ግራ የሚጓዙ አሽከርካሪዎች እንዲያልፉ ይፈቅዳል" }, correct: true }
+    - { text: { am: "ከቀኝ ወደ ግራ የሚጓዙ አሽከርካሪዎች ባሉበት እንዲቆሙ ያዛል" } }
+    - { text: { am: "ከግራ ወደ ቀኝ የሚጓዙ አሽከርካሪዎች እንዲቆሙ ያዛል" } }
+    - { text: { am: "ከኋላ ቆመው የነበሩ አሽከርካሪዎች እንዲሄዱ ይፈቅዳል" } }
+  explanation: { am: "ፖሊሱ ክንዱን በደረቱ ፊት ለፊት በአግድም ሲይዝ ከቀኝ ወደ ግራ የሚጓዙ አሽከርካሪዎች ቀጥታ እንዲያልፉ እንዲሁም ወደ ቀኝና ወደ ግራ እንዲታጠፉ ይፈቅዳል። (📖 1.1.4.2)" }
+
+- code: q-1.1.4.2-009
+  type: SINGLE_CHOICE
+  topic: markings.police-signals
+  sections: ["1.1.4.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.4/16.jpg
+  status: draft
+  sourceRef: "fact:1.1.4.2-F09"
+  text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው ጀርባውን ሰጥቶ እጁን ወደ ታችና ወደ ፊት ሲያወዛውዝ ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ከኋላው ቆመው የነበሩ አሽከርካሪዎች ቀጥታ እንዲሄዱና ወደ ቀኝ እንዲታጠፉ ይፈቅዳል" }, correct: true }
+    - { text: { am: "ከኋላው ቆመው የነበሩ አሽከርካሪዎች ባሉበት እንዲቆዩና ወደ ማንኛውም አቅጣጫ እንዳይሄዱ ያዛል" } }
+    - { text: { am: "ከፊት የሚመጡ አሽከርካሪዎች እንዲቆሙ ያዛል" } }
+    - { text: { am: "ከግራ ወደ ቀኝ የሚጓዙ አሽከርካሪዎች እንዲያልፉ ይፈቅዳል" } }
+  explanation: { am: "ፖሊሱ ጀርባውን ሰጥቶ እጁን ወደ ታችና ወደ ፊት ሲያወዛውዝ ከኋላው ቆመው የነበሩ አሽከርካሪዎች ቀጥታ ወደ ፊት እንዲሄዱና ወደ ቀኝ እንዲታጠፉ ይፈቅዳል። (📖 1.1.4.2)" }
+
+- code: q-1.1.4.2-010
+  type: SINGLE_CHOICE
+  topic: markings.police-signals
+  sections: ["1.1.4.2"]
+  difficulty: 2
+  shuffleOptions: true
+  media: figures/1.1.4/17.jpg
+  status: draft
+  sourceRef: "fact:1.1.4.2-F10"
+  text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው እጁን ከራሱ ጎን ከፍ አድርጎ ሲያወዛውዝ ምን ማለት ነው?" }
+  options:
+    - { text: { am: "ከግራ ወደ ቀኝ የሚጓዙ አሽከርካሪዎች እንዲያልፉ ይፈቅዳል" }, correct: true }
+    - { text: { am: "ከግራ ወደ ቀኝ የሚጓዙ አሽከርካሪዎች ባሉበት እንዲቆሙ ያዛል" } }
+    - { text: { am: "ከቀኝ ወደ ግራ የሚጓዙ አሽከርካሪዎች እንዲቆሙ ያዛል" } }
+    - { text: { am: "ከፊት የሚመጡ አሽከርካሪዎች እንዲቆሙ ያዛል" } }
+  explanation: { am: "ፖሊሱ እጁን ከራሱ ጎን ከፍ አድርጎ ሲያወዛውዝ ከግራ ወደ ቀኝ የሚጓዙ አሽከርካሪዎች ቀጥታ እንዲያልፉ እንዲሁም ወደ ቀኝና ወደ ግራ እንዲታጠፉ ይፈቅዳል። (📖 1.1.4.2)" }
