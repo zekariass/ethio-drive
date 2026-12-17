@@ -54,7 +54,7 @@
   difficulty: 1
   shuffleOptions: true
   media: figures/1.1.4/11.jpg
-  status: draft
+  status: published
   sourceRef: "fact:1.1.4.2-F03"
   text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው አንድ እጁን መዳፉን ከፍቶ ቀጥ አድርጎ ወደ ላይ ሲያነሳ ምን ያዛል?" }
   options:
@@ -71,7 +71,7 @@
   difficulty: 1
   shuffleOptions: true
   media: figures/1.1.4/12.jpg
-  status: draft
+  status: published
   sourceRef: "fact:1.1.4.2-F04"
   text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው አንድ እጁን ወደ ጎን አግድም ሲዘረጋ ምን ያዛል?" }
   options:
@@ -88,7 +88,7 @@
   difficulty: 2
   shuffleOptions: true
   media: figures/1.1.4/13.jpg
-  status: draft
+  status: published
   sourceRef: "fact:1.1.4.2-F05"
   text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው አንድ እጁን ወደ ላይ አንስቶ ሌላውን ወደ ጎን አግድም ሲዘረጋ ምን ያዛል?" }
   options:
@@ -105,7 +105,7 @@
   difficulty: 2
   shuffleOptions: true
   media: figures/1.1.4/14.jpg
-  status: draft
+  status: published
   sourceRef: "fact:1.1.4.2-F07"
   text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው ፊቱን ወደ አሽከርካሪዎቹ አዙሮ ክንዱን በክርኑ አጥፎ ወደ ራሱ ሲጠራ ምን ማለት ነው?" }
   options:
@@ -122,7 +122,7 @@
   difficulty: 2
   shuffleOptions: true
   media: figures/1.1.4/15.jpg
-  status: draft
+  status: published
   sourceRef: "fact:1.1.4.2-F08"
   text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው ክንዱን በደረቱ ፊት ለፊት በአግድም ሲይዝ ምን ማለት ነው?" }
   options:
@@ -139,7 +139,7 @@
   difficulty: 2
   shuffleOptions: true
   media: figures/1.1.4/16.jpg
-  status: draft
+  status: published
   sourceRef: "fact:1.1.4.2-F09"
   text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው ጀርባውን ሰጥቶ እጁን ወደ ታችና ወደ ፊት ሲያወዛውዝ ምን ማለት ነው?" }
   options:
@@ -156,7 +156,7 @@
   difficulty: 2
   shuffleOptions: true
   media: figures/1.1.4/17.jpg
-  status: draft
+  status: published
   sourceRef: "fact:1.1.4.2-F10"
   text: { am: "ትራፊክ ፖሊሱ በምስሉ እንደሚታየው እጁን ከራሱ ጎን ከፍ አድርጎ ሲያወዛውዝ ምን ማለት ነው?" }
   options:

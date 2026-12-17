@@ -20,7 +20,7 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [ ] **Licence codes.** The print's ሀ1/ሀ2 are written as ህ1/ህ2. Confirm the official codes, the minimum ages (18/20/24) and the school grades (4/8/8).
 - [ ] **Sign 22 in Table 1.2.** The print says "no stopping"; under the convention this sign usually means "no parking". Confirm it.
 - [ ] **Junction distances in 1.1.3 (p.21).** The 50 m and 30 m figures don't agree. Check them before writing questions.
-- [ ] **Police hand signals in 1.1.4.2 (owner is checking, 2026-12-17).** The meanings were read from poor drawings; the owner supplied new pictures (`media/figures/1.1.4/11..17.jpg`, now in the section). Questions q-1.1.4.2-004..010 use them and are **drafts**, hidden from learners; set them to `published` in `questions/1.1.4.2.yaml` and import once the meanings are confirmed. q-1.1.4.3-015 (right-hand-drive car turning left, fact F06 still [CONFIRM]) is a draft for the same reason.
+- [x] **Police hand signals in 1.1.4.2.** Confirmed correct by the owner on 2026-12-17; facts F02–F10 confirmed and q-1.1.4.2-004..010 published (release v22).
 - [ ] **Pictures 20 and 23 (motorcycle riders, `media/figures/1.1.4/20.jpg`, `23.jpg`) show a motorcycle that looks like a skull.** The rider and arm are clear. Regenerate them (source: `materials/1.1.4-images/`).
 - [ ] **Sign image `zey-drive-content/media/signs/1.1.2/25.png`.** It has meaningless Ethiopic text on it. Regenerate it.
 - [ ] **Missing figures in chapter 1:**
