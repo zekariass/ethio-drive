@@ -1,9 +1,16 @@
 import { useEffect, useMemo, useState, useCallback, useRef } from "react";
 import { View } from "react-native";
 import { useTranslation } from "react-i18next";
-import { NavigationContainer, type Theme, type LinkingOptions } from "@react-navigation/native";
+import {
+  CommonActions,
+  NavigationContainer,
+  useNavigationContainerRef,
+  type Theme,
+  type LinkingOptions,
+} from "@react-navigation/native";
 import { MapPinOff, ShieldAlert } from "lucide-react-native";
 import { RootStack } from "./RootStack";
+import { resetToHomeAction } from "./helpers";
 import type { RootStackParamList } from "./types";
 import { SplashScreen } from "@/screens/splash";
 import { NetworkErrorScreen } from "@/screens/error";
@@ -36,6 +43,12 @@ export function RootNavigator() {
   // Sync subscription state from backend on startup + foreground
   useSubscriptionSync();
 
+  const navigationRef = useNavigationContainerRef<RootStackParamList>();
+  const pendingResetRef = useRef<"home" | "signIn" | null>(null);
+  const lastFlowRef = useRef(flowState);
+  // True from the sign-in screen until the app is ready (a "loading" step may sit in between).
+  const signedInFromSignInRef = useRef(flowState === "signInRequired");
+
   const enteredMainAppRef = useRef(false);
   if (flowState === "ready" || flowState === "signedOut") {
     enteredMainAppRef.current = true;
@@ -44,6 +57,30 @@ export function RootNavigator() {
     // After signing in, the main app mounts fresh (no stale sign-in stack underneath).
     enteredMainAppRef.current = false;
   }
+
+  // Signing in or out swaps the sign-in stack for the app stack (or back), but the navigation
+  // container keeps the old stack's routes. The new stack would pick them up: the code screen
+  // again after signing in, a blank Profile after signing out. Reset to the right first screen.
+  // The screens' own "go to Home" call cannot do this: it runs on the stack just removed.
+  if (flowState !== lastFlowRef.current) {
+    if (flowState === "signInRequired") pendingResetRef.current = "signIn";
+    else if (flowState === "ready" && signedInFromSignInRef.current) pendingResetRef.current = "home";
+    if (flowState === "signInRequired") signedInFromSignInRef.current = true;
+    else if (flowState === "ready") signedInFromSignInRef.current = false;
+    lastFlowRef.current = flowState;
+  }
+  useEffect(() => {
+    const pending = pendingResetRef.current;
+    if (!pending || !navigationRef.isReady()) return;
+    pendingResetRef.current = null;
+    if (pending === "home") {
+      navigationRef.dispatch(resetToHomeAction());
+    } else {
+      navigationRef.dispatch(
+        CommonActions.reset({ index: 0, routes: [{ name: "SignInScreen", params: { required: true } }] }),
+      );
+    }
+  }, [flowState, navigationRef]);
 
   const handleSplashReady = useCallback(() => setSplashDone(true), []);
 
@@ -121,7 +158,7 @@ export function RootNavigator() {
 
   return (
     <OfflineGate>
-      <NavigationContainer theme={navigationTheme} linking={linking}>
+      <NavigationContainer ref={navigationRef} theme={navigationTheme} linking={linking}>
         <View style={{ flex: 1 }} className="font-scale">
           {renderContent()}
         </View>
