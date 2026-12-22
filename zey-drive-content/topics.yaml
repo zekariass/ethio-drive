@@ -7,27 +7,32 @@
   name: { am: "የትራፊክ ምልክቶች" }
   description: { am: "የሚያስጠነቅቁ፣ የሚከለክሉ፣ የሚያስገድዱ፣ ቅድሚያ የሚያሰጡ እና መረጃ ሰጪ የመንገድ ዳር ምልክቶች" }
   sort: 10
-  isFree: true
+  isFree: false  # only signs.warning and signs.regulatory are free (set on them)
   icon: signpost
   licenceCategories: []
   children:
     - code: signs.warning
+      isFree: true
       name: { am: "የሚያስጠነቅቁ ምልክቶች" }
       sort: 10
       sections: ["1.1.1"]
     - code: signs.regulatory
+      isFree: true
       name: { am: "የሚከለክሉ ምልክቶች" }
       sort: 20
       sections: ["1.1.2"]
     - code: signs.mandatory
+      isFree: false
       name: { am: "የሚያስገድዱ ምልክቶች" }
       sort: 30
       sections: ["1.1.2.2"]
     - code: signs.priority
+      isFree: false
       name: { am: "ቅድሚያ የሚያሰጡ ምልክቶች" }
       sort: 40
       sections: ["1.1.2.3"]
     - code: signs.informational
+      isFree: false
       name: { am: "መረጃ ሰጪ ምልክቶች" }
       sort: 50
       sections: ["1.1.2.4"]

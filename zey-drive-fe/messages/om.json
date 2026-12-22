@@ -373,14 +373,14 @@
     "featureLanguagesBody": "Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaa. Yeroo kamiyyuu kaffaltii dabalataa malee jijjiiri.",
     "pricingEyebrow": "Gatii salphaa",
     "pricingTitle": "Bilisaan jalqabi. Yeroo qophoofte fooyyessi.",
-    "pricingSubtitle": "Gaaffileen mallattoolee daandii, boqonnaa guutuu tokko fi qormaata fakkeenyaa tokko bilisa. Karoorri kaffaltii takkaa haaromsa ofumaan hin qabneedha.",
+    "pricingSubtitle": "Mallattooleen akeekkachiisaa fi dhorkaa (dubbisaa fi gaaffilee) akkasumas qormaata fakkeenyaa tokko bilisa. Karoorri kaffaltii takkaa haaromsa ofumaan hin qabneedha.",
     "pricingCta": "Karoorota hunda wal bira qabi",
     "faqEyebrow": "Gaaffilee irra deddeebi'aman",
     "faqTitle": "Gaaffilee barattoonni gaafatan",
     "faq": {
       "free": {
         "q": "Bilisaan maal gochuu nan danda'a?",
-        "a": "Gaaffilee mallattoolee daandii hunda shaakaluu, boqonnaa amala konkolaachisuu guutummaatti (fi keeyyata jalqabaa kutaalee biroo hundaa) dubbisuu, akkasumas qormaata fakkeenyaa guutuu tokko fudhachuu dandeessa."
+        "a": "Kutaalee mallattoolee akeekkachiisaa fi dhorkaa dubbisuu fi gaaffilee isaanii shaakaluu, keeyyata jalqabaa kutaalee biroo hundaa dubbisuu, akkasumas qormaata fakkeenyaa guutuu tokko fudhachuu dandeessa."
       },
       "manual": {
         "q": "Qabiyyeen isaa barreeffama ofiisiyaalaa irratti hundaa'aa?",
@@ -441,7 +441,7 @@
     "endingSoon": "Dhiyootti xumurama",
     "until": "Hanga {date}tti fayyadama guutuu ({days, plural, =1 {guyyaan 1 hafe} other {guyyoonni # hafan}})",
     "lifetime": "Fayyadama umurii guutuu",
-    "freeBody": "Gaaffileen mallattoolee daandii, boqonnaa tokko fi qormaata fakkeenyaa tokko bilisa. Hunda banuuf fooyyessi.",
+    "freeBody": "Mallattooleen akeekkachiisaa fi dhorkaa akkasumas qormaata fakkeenyaa tokko bilisa. Hunda banuuf fooyyessi.",
     "upgrade": "Gara Premium fooyyessi",
     "extend": "Yeroo dheeressi",
     "noRenew": "Karoorri kee ofumaan hin haaromfamu. Ammas yoo bitte yeroon dabalama."
