@@ -1,7 +1,7 @@
 "use client"
 
 import { useTranslations } from 'next-intl'
-import { ArrowRight, OctagonAlert } from 'lucide-react'
+import { ArrowRight, Lock, OctagonAlert } from 'lucide-react'
 import { Link } from '@/i18n/routing'
 import { cn } from '@/lib/utils'
 import type { SignCategory } from '@/lib/api/learn'
@@ -16,6 +16,7 @@ export function CategoryCard({ category, index }: CategoryCardProps) {
   const tc = useTranslations('trafficSignsCategoryPage')
   const preview = category.mediaUrl ?? category.signs?.find((s) => s.mediaUrl)?.mediaUrl ?? null
   const count = category.signs?.length ?? 0
+  const allLocked = count > 0 && (category.signs ?? []).every((s) => s.locked)
 
   return (
     <Link
@@ -26,7 +27,9 @@ export function CategoryCard({ category, index }: CategoryCardProps) {
       )}
     >
       <span className="flex size-20 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-muted">
-        {preview ? (
+        {allLocked ? (
+          <Lock className="size-8 text-highlight" aria-hidden />
+        ) : preview ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img src={preview} alt="" loading="lazy" className="size-full object-contain p-2" />
         ) : (
@@ -37,7 +40,10 @@ export function CategoryCard({ category, index }: CategoryCardProps) {
         <span className="text-base font-bold leading-snug group-hover:text-primary">{category.name}</span>
         {category.description && <span className="mt-1 line-clamp-2 text-sm text-muted-foreground">{category.description}</span>}
         <span className="mt-auto flex items-center justify-between gap-2 pt-3 text-sm">
-          <span className="text-xs font-semibold text-muted-foreground">{tc('signsCount', { count })}</span>
+          <span className="flex items-center gap-2 text-xs font-semibold text-muted-foreground">
+            {tc('signsCount', { count })}
+            {allLocked && <span className="rounded-full bg-highlight-soft px-1.5 py-0.5 text-[10px] font-bold text-highlight-soft-foreground">{tc('premiumBadge')}</span>}
+          </span>
           <span className="inline-flex items-center gap-1 font-semibold text-primary">
             {t('viewSigns')}
             <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />

@@ -518,7 +518,10 @@
     "enlargeImage": "Enlarge image",
     "enlargedTitle": "Image preview",
     "exampleImageAlt": "Example photo of the sign",
-    "video": "Video"
+    "video": "Video",
+    "lockedTitle": "See this sign with Premium",
+    "lockedBody": "Premium unlocks every traffic sign and what it means.",
+    "premiumBadge": "Premium"
   },
   "pwa": {
     "installTitle": "Install Zey Drive",
@@ -788,14 +791,14 @@
     "featureLanguagesBody": "Amharic, Afaan Oromoo, Tigrinya and English. Switch at any time at no extra cost.",
     "pricingEyebrow": "Simple pricing",
     "pricingTitle": "Start free. Upgrade when you're ready.",
-    "pricingSubtitle": "Warning and prohibition signs (reading and questions) and one mock test are free. Plans are a single payment with no auto-renewal.",
+    "pricingSubtitle": "Warning signs (reading, sign library and questions) and one mock test are free. Plans are a single payment with no auto-renewal.",
     "pricingCta": "Compare all plans",
     "faqEyebrow": "FAQ",
     "faqTitle": "Questions learners ask",
     "faq": {
       "free": {
         "q": "What can I do for free?",
-        "a": "You can read the sections on warning and prohibition signs and practise their questions, read the first paragraph of every other section, and take one complete mock test."
+        "a": "You can read the section on warning signs, browse the warning signs and practise their questions, read the first paragraph of every other section, and take one complete mock test."
       },
       "manual": {
         "q": "Is the content based on the official material?",
@@ -856,7 +859,7 @@
     "endingSoon": "Ending soon",
     "until": "Full access until {date} ({days, plural, =1 {1 day left} other {# days left}})",
     "lifetime": "Lifetime access",
-    "freeBody": "Warning and prohibition signs and one mock test are free. Upgrade to unlock everything.",
+    "freeBody": "Warning signs and one mock test are free. Upgrade to unlock everything.",
     "upgrade": "Upgrade to Premium",
     "extend": "Extend access",
     "noRenew": "Your plan does not renew automatically. Buying again adds time."

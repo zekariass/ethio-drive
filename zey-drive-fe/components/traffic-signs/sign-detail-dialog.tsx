@@ -2,7 +2,7 @@
 
 import { useRef } from 'react'
 import { useTranslations } from 'next-intl'
-import { BookOpen, ChevronLeft, ChevronRight } from 'lucide-react'
+import { BookOpen, ChevronLeft, ChevronRight, Crown, Lock } from 'lucide-react'
 import { Link } from '@/i18n/routing'
 import type { Sign } from '@/lib/api/learn'
 import { Badge } from '@/components/ui/badge'
@@ -63,6 +63,16 @@ export function SignDetailDialog({ open, onOpenChange, sign, index, total, onPre
         </DialogHeader>
 
         <div key={sign.id} className="space-y-5 animate-fade-in">
+          {sign.locked ? (
+            <div className="flex flex-col items-center gap-3 rounded-2xl border border-tip-border bg-highlight-soft p-6 text-center text-highlight-soft-foreground">
+              <span className="flex size-12 items-center justify-center rounded-2xl bg-highlight text-highlight-foreground"><Crown className="size-6" /></span>
+              <p className="text-lg font-bold">{t('lockedTitle')}</p>
+              <p className="max-w-md text-sm opacity-90">{t('lockedBody')}</p>
+              <Button variant="highlight" size="lg" asChild>
+                <Link href="/pricing?reason=subscription_required"><Lock />{tc('unlock')}</Link>
+              </Button>
+            </div>
+          ) : (<>
           <div className="flex justify-center rounded-3xl bg-white p-6 ring-1 ring-border">
             {sign.mediaUrl ? (
               // eslint-disable-next-line @next/next/no-img-element
@@ -86,6 +96,7 @@ export function SignDetailDialog({ open, onOpenChange, sign, index, total, onPre
               </Link>
             )}
           </section>
+          </>)}
         </div>
 
         <div className="flex items-center justify-between gap-3 border-t border-border pt-4">

@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { useTranslations } from 'next-intl'
 import { OctagonAlert } from 'lucide-react'
 import { useContentLanguageStore } from '@/lib/store'
+import { usePremium } from '@/lib/hooks/use-premium'
 import { loadTrafficSigns } from '@/lib/api/traffic-signs'
 import { apiErrorText, type SignCategory } from '@/lib/api/learn'
 import { LanguageSwitcher as ContentLanguageChips } from '@/components/flags/language-switcher'
@@ -16,14 +17,15 @@ export default function TrafficSignsPage() {
   const t = useTranslations('trafficSignsPage')
   const tc = useTranslations('common')
   const language = useContentLanguageStore((s) => s.language)
+  const { isPremium } = usePremium()
   const [categories, setCategories] = useState<SignCategory[] | null>(null)
   const [error, setError] = useState<string | null>(null)
 
   const load = useCallback((force = false) => {
-    loadTrafficSigns(language, force)
+    loadTrafficSigns(language, force, isPremium)
       .then((list) => { setError(null); setCategories(list) })
       .catch((e) => setError(apiErrorText(e) ?? ''))
-  }, [language])
+  }, [language, isPremium])
   const retry = () => { setError(null); setCategories(null); load(true) }
 
   useEffect(() => { load() }, [load])

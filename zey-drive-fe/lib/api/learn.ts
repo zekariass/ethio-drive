@@ -143,6 +143,10 @@ export interface Sign {
   sectionNumber?: string | null;
   sort?: number;
   fallback?: boolean;
+  /** Free when its handbook section is free. */
+  isFree?: boolean;
+  /** Premium and not unlocked for this user: no picture and no meaning in the answer. */
+  locked?: boolean;
 }
 
 export interface SignCategory {
