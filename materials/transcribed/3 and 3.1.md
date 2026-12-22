@@ -6,25 +6,26 @@ Transcription rules:
   - Faithful to the print: spelling, typos and repeated text are kept as printed (no normalization).
     The book uses both ፡፡ and ። as full stops, and both ዉ and ው; each is kept as printed.
   - <!-- ገጽ NN --> marks the start of each printed book page.
-  - ⟦?⟧ follows a word whose reading is uncertain.
-  - [ማስታወሻ: ...] is a transcriber note, not part of the book.
-  - Run-in labels that the book prints in bold (e.g. "ኢንጀክተር ኖዝል፡-") are written **bold**; bold headings
-    without numbers (e.g. "ለሞተር መደረግ የሚገባ ጥንቃቄ") are written as **...** on their own line. Labels and
-    headings that the book prints in plain text (e.g. "የማለስለሻ ዋና ዋና ክፍሎች", the labels inside bullet lists)
-    are left plain.
-  - Headings: # for the chapter, ### for 3.1, #### for 3.1.1–3.1.5, ##### for 3.1.1.1 (same levels as the
-    1.x files and "3.2, 3.3, 3.4.md"; 2.md uses #/## instead).
-  - Pictures are written as ![FIG-<section>-NN — description](figure:FIG-<section>-NN), with a comment giving
-    the page and position. Where the user has already redrawn the picture (materials/OCR/3 and 3.1/), the link
-    points to that image instead. Printed captions ("ስዕል 3.x ...") are kept in italics. This part has seven
-    pictures (FIG-3.1-01 to FIG-3.1-07) and no traffic-sign images.
-  - Book page 60 is not shared with 2.pdf: 2.md ends on p.59, and p.60 begins directly with chapter 3.
-  - Book page 80 is shared with "3.2, 3.3, 3.4.pdf" (that PDF's first page is the same scan as this PDF's last
-    page): the end of 3.1 (ጎማ and the care of ተሸካሚ parts) is here; 3.2, which starts lower on the page,
-    is in "3.2, 3.3, 3.4.md".
-  - Pages 71–80 are phone scans with a "Scanned with CamScanner" mark at the foot; on p.73 the mark hides the
-    page number (see the note on that page).
--->
+
+- ⟦?⟧ follows a word whose reading is uncertain.
+- [ማስታወሻ: ...] is a transcriber note, not part of the book.
+- Run-in labels that the book prints in bold (e.g. "ኢንጀክተር ኖዝል፡-") are written **bold**; bold headings
+  without numbers (e.g. "ለሞተር መደረግ የሚገባ ጥንቃቄ") are written as **...** on their own line. Labels and
+  headings that the book prints in plain text (e.g. "የማለስለሻ ዋና ዋና ክፍሎች", the labels inside bullet lists)
+  are left plain.
+- Headings: # for the chapter, ### for 3.1, #### for 3.1.1–3.1.5, ##### for 3.1.1.1 (same levels as the
+  1.x files and "3.2, 3.3, 3.4.md"; 2.md uses #/## instead).
+- Pictures are written as ![FIG-<section>-NN — description](figure:FIG-<section>-NN), with a comment giving
+  the page and position. Where the user has already redrawn the picture (materials/OCR/3 and 3.1/), the link
+  points to that image instead. Printed captions ("ስዕል 3.x ...") are kept in italics. This part has seven
+  pictures (FIG-3.1-01 to FIG-3.1-07) and no traffic-sign images.
+- Book page 60 is not shared with 2.pdf: 2.md ends on p.59, and p.60 begins directly with chapter 3.
+- Book page 80 is shared with "3.2, 3.3, 3.4.pdf" (that PDF's first page is the same scan as this PDF's last
+  page): the end of 3.1 (ጎማ and the care of ተሸካሚ parts) is here; 3.2, which starts lower on the page,
+  is in "3.2, 3.3, 3.4.md".
+- Pages 71–80 are phone scans with a "Scanned with CamScanner" mark at the foot; on p.73 the mark hides the
+  page number (see the note on that page).
+  -->
 
 <!-- ገጽ 60 -->
 
@@ -45,9 +46,10 @@ Transcription rules:
 ሞተር በአብዛኛዎቹ ተሽከርካሪዎች ላይ ከፊት ለፊት የሚገኝ ሲሆን አየርን ብቻውን ወይም የነዳጅና የአየር ድብልቅን ወደ ማቀጣጠያ ስፍራ በማስገባት በኤሌትሪክ ወይም በሙቀት ኃይል በማቀጣጠል ኃይል የሚፈጠርበትና የተፈጠረውን የሙቀት ኃይል ወደ ሜካኒካል ኃይል የሚቀይር መሳሪያ ነው፡፡ ሞተር ተግባሩን ለማከናወን ከሲሊንደር ሄድ፣ ከሲሊንደር ቡሎክ እና ከኦይልፓን /ሶቶኮፓ/ መሰረታዊ ክፍሎች የተዋቀረ ነው፡፡
 
 <!-- p.60, lower half of the page -->
+
 ![FIG-3.1-01 — ፎቶ፡ የናፍጣ ሞተር (ብርቱካናማ ቀለም)፤ ቀስቶች ሦስት ክፍሎችን ያመለክታሉ፡ "ሲሊንደር ሄድ"፣ "ሲሊንደር ቡሎክ"፣ "ሶቶኮፓ"](<../OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_20_58 PM.png>)
 
-*ስዕል 3.1 የሞተር የተዋቀረበት መሰረታዊ ክፍሎች ስዕላዊ መግለጫ*
+_ስዕል 3.1 የሞተር የተዋቀረበት መሰረታዊ ክፍሎች ስዕላዊ መግለጫ_
 
 <!-- ገጽ 61 -->
 
@@ -65,7 +67,7 @@ Transcription rules:
 - ክራንክ ሻፍት
 - ካምሻፍት እና የመሳሰሉትን የሚይዝ ክፍል ነዉ.
 
-አይልፓን፡- የሞተሩን የታችኛውን ክፍል በመሸፈን እና ለሞተር ማለስለሻነት የሚያገለግለውን ዘይት አጠራቅሞ የሚይዝ ሆኖ  የሞተር ዘይት መለኪያ ዲፕስቲክ በውስጡ የሚይዝ ክፍል ነው ፡፡
+አይልፓን፡- የሞተሩን የታችኛውን ክፍል በመሸፈን እና ለሞተር ማለስለሻነት የሚያገለግለውን ዘይት አጠራቅሞ የሚይዝ ሆኖ የሞተር ዘይት መለኪያ ዲፕስቲክ በውስጡ የሚይዝ ክፍል ነው ፡፡
 
 ##### 3.1.1.1 የሞተር አጋዥ ክፍሎች
 
@@ -82,7 +84,7 @@ Transcription rules:
 
 <!-- ገጽ 62 -->
 
-የቤንዚን ሞተር ነዳጅ አስተላላፊ ክፍሎች  ከነዳጅ ማጠራቀሚያ ጋን እስከ ካርቡሬተር ድረስ ያሉ ክፍሎች ናቸው፡፡
+የቤንዚን ሞተር ነዳጅ አስተላላፊ ክፍሎች ከነዳጅ ማጠራቀሚያ ጋን እስከ ካርቡሬተር ድረስ ያሉ ክፍሎች ናቸው፡፡
 
 **የነዳጅ ማጠራቀሚያ ጋን /ሰልትዮ/፡-** ይህ ክፍል በቤንዚንና በናፍጣ ሞተር ላይ የሚገኝ ሲሆን ለተሽከርካሪው የሚያስፈልገው ነዳጅ የሚቀመጥበት ክፍል ነው፡፡
 
@@ -109,9 +111,10 @@ Transcription rules:
 **ኢንጀክተር ኖዝል፡-** በሲሊንደር እናት ላይ የሚገጠም ሲሆን ከፍተኛ ግፊት መቋቋም በሚችል ስፋቱ ጠባብ እና ጠንካራ በሆነ የነዳጅ መስመር አማካኝነት ከኢንጀክሽን ፓምፕ ጋር በመገናኘት በእመቃ ወቅት ነዳጅን ወደ ታመቀው አየር የሚረጭ ክፍል ነው፡፡ ኢንጀክተር ኖዝል በሲሊንደር እናት ላይ የሚረጨው ነዳጅ በእመቃ ጊዜ በተገኘው ሙቀት አማካኝነት በቀላሉ እንዲቀጣጠል በማድረግ ጥሩ የቃጠሎ ፍንዳታ እንዲኖር ያደርጋል፡፡
 
 <!-- p.63, middle of the page -->
+
 ![FIG-3.1-02 — ስዕላዊ መግለጫ፡ የናፍጣ ሞተር ነዳጅ ሥርዓት (አራት ኢንጀክተሮች፣ ቀይ የከፍተኛ ግፊት መስመሮች፣ ሰማያዊ መላሽ መስመር፣ አረንጓዴ ማስተላለፊያ መስመር፣ የነዳጅ ጋን)፤ መለያዎች፡ "ኢንጀክተር ኖዝል"፣ "የኢንጀክተር ኖዝል መስመር"፣ "መላሽ መስመር"፣ "ኢንጀክሽን ፓምፕ"፣ "የነዳጅ ማጣሪያ"፣ "ነዳጅ ማስተላፊያ መስመር"፣ "የነዳጅ"](<../OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_38_07 PM.png>)
 
-*ስዕል 3.2 የናፍታ ሞተር ነዳጅ ዋና ዋና አስተላለፊ ክፍሎች ስዕላዊ መግለጫ*
+_ስዕል 3.2 የናፍታ ሞተር ነዳጅ ዋና ዋና አስተላለፊ ክፍሎች ስዕላዊ መግለጫ_
 
 **ቱርቦ ቻርጀር፡-** ቱርቦ ቻርጀር በናፍጣ ሞተር ላይ የሚገኝ ክፍል ሲሆን ከሞተር በሚወጣው ጭስ አማካኝነት እየተነዳ ወደ ሲሊንደር የሚገባውን የአየር መጠን፣ ፍጥነት እና ግፊት እንዲጨምር በማድረግ በሲሊንደር ውስጥ ከፍተኛ መጠን ያለው የአየር ግፊት እንዲገባ የሚያደርግ ነው፡፡ ስለሆነም በሲሊንደር ውስጥ በከፍተኛ የአየር ግፊት ምክንያት ከፍተኛ እመቃ የሚፈጠር በመሆኑ የሞተር ጉልበት እንዲጨምር ያደርጋል፡፡
 
@@ -139,9 +142,10 @@ Transcription rules:
 <!-- ገጽ 65 -->
 
 <!-- p.65, top half of the page -->
+
 ![FIG-3.1-03 — ስዕላዊ መግለጫ፡ የውሃ ማቀዝቀዣ ሥርዓት (ራዲያተር፣ ቬንትሌተር፣ አራት ሲሊንደር ያለው ሞተር፣ የውሃ ፍሰት ቀስቶች)፤ መለያዎች፡ "የራዲያተር ክዳን"፣ "መላሽ ሆዝ"፣ "የማቀ⟦?⟧ቃዣ ዉሃ መቆጣጠሪያ ቴርሞስታት"፣ "የማቀ⟦?⟧ቃዣ ዉሃ መግፊያ ፓምፕ"፣ "ቬንትሌተር"፣ "በቬንትሌተር ሃይል የተሳበ የአየር እንቅስቃሴ"፣ "ዉሃ ማፍሰሻ ክዳን"፣ "ትርፍ ዉሃ ማስወገጃ ቱቦ"፣ "ወሳጅ ሆዝ"፣ "የሞተር ሲለንደር"፣ "ራዲያተር"](<../OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_46_19 PM.png>)
 
-*ስዕል3.3 የውሃ ማቀዝቀዣ ዋና ዋና ክፍሎች ሥዕላዊ መግለጫ*
+_ስዕል3.3 የውሃ ማቀዝቀዣ ዋና ዋና ክፍሎች ሥዕላዊ መግለጫ_
 
 **የአየር ማቀዝቀዣ ዘዴ እና ዋና ዋና ክፍሎች**
 
@@ -163,9 +167,10 @@ Transcription rules:
 - የዘይት መስመር፡- ዘይት ወደ ተለያዩ የሞተር ክፍሎች የሚጓጓዝበት መስመር ሲሆን በሲሊንደር ሄድ፣ በሲሊንደር ብሎክ እና በተለያዩ ክፍሎች ውስጥ ለውስጥ ይገኛል፡፡
 
 <!-- p.66, middle of the page -->
+
 ![FIG-3.1-04 — ስዕላዊ መግለጫ፡ የሞተር ማለስለሻ (የዘይት) ሥርዓት፤ ክራንክ ሻፍት፣ ካም ሻፍት፣ የዘይት መስመሮች እና የዘይት መያዣ፤ መለያዎች፡ "ታፔት"፣ "ኮኔክቲግ ሮድ ቤርንግ"፣ "የሞተር ዘይት ማጣሪያ"፣ "የሞተር ዘይት ማቀዝቀዣ"፣ "የሞተር ዘይት ፓምፕ"፣ "ክራንክ ሻፍት ቤርንግ"፣ "የዘይት ማጣሪያ ስክሪን"፣ "ካም ሻፍት ቤርንግ"፣ "የዘይት ኃይል መቆጣጠሪያ ቫልቭ"](<../OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_20_39 PM.png>)
 
-*ስዕል 3.4 የሞተር ማለስለሻ ዋና ዋና ክፍሎች ስዕላዊ መግለጫ*
+_ስዕል 3.4 የሞተር ማለስለሻ ዋና ዋና ክፍሎች ስዕላዊ መግለጫ_
 
 <!-- ገጽ 67 -->
 
@@ -186,11 +191,12 @@ Transcription rules:
 <!-- ገጽ 68 -->
 
 <!-- p.68, top two-thirds of the page -->
+
 ![FIG-3.1-05 — ስዕላዊ መግለጫ (አረንጓዴ ዳራ)፡ የቤንዚን ሞተር የእሳት አቀጣጣይ ሥርዓት፤ ባትሪ፣ ቁልፍ፣ ኮይል፣ ባለ 1–4 ቁጥር ዲስትሪቢውተር፣ አራት ስፓርክ ፕለግ፣ ኮንታክት ብሬከር እና ካፓሲተር፤ መለያዎች፡ "ስፓርክ ፕለግ"፣ "ኤሌክቲርክ⟦?⟧ አርክ"፣ "ዲስትሪቢውተ" (የተቆረጠ)፣ "የሞተር ማስነሻ ቁልፍ"፣ "ባትሪ"፣ "ኢግኒሽን ኮይል"፣ "ካፓሲተር"፣ "ኮንተክት ብሬካር"](<../OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_55_19 PM.png>)
 
-*ስዕል 3.6 ዋና ዋና የእሳት አቀጣጣይ ክፍሎች ስዕላዊ መግለጫ*
+_ስዕል 3.6 ዋና ዋና የእሳት አቀጣጣይ ክፍሎች ስዕላዊ መግለጫ_
 
-**ለሞተር መደረግ  የሚገባ ጥንቃቄ**
+**ለሞተር መደረግ የሚገባ ጥንቃቄ**
 
 - በአነስተኛ የውሃ እና የዘይት መጠን አለማሽከርከር
 - ሞተር ዘይት እያንጠባጠበ አለማሽከርከር
@@ -239,7 +245,7 @@ Transcription rules:
 - የኤሌክትሪክ ገመዶች ንክኪ ብልጭታ መላላጥ እና መላላት በሚኖርበት ጊዜ ሞተር አለማስነሳት
 - ባትሪ ሲታሰር በቅደም ተከተሉ መሠረት መጀመሪያ ፖዘቲቩን ቀጥሎ ኔጋቲቩን፣ ሲፈታ ደግሞ መጀመሪያ ኔጋቲቩን ቀጥሎ ፖዘቲቩን መሆን አለበት፣
 - ሞተር ሲነሳ በተደጋጋሚ የሞተር ቁልፍ አለመምታት
-- የሞተር ማስነሻ ቁልፍ  ክፍት "on" ሆኖ ከቆየ ባትሪውን ከመምጠጡም በላይ ቦቢና ወይም ኢግኒሽን ኮይል እንዲቃጠል ምክንያት ስለሚሆን ሞተር በማይሰራበት ወቅት ለረዥም ሰዓት ክፍት አለማድረግ
+- የሞተር ማስነሻ ቁልፍ ክፍት "on" ሆኖ ከቆየ ባትሪውን ከመምጠጡም በላይ ቦቢና ወይም ኢግኒሽን ኮይል እንዲቃጠል ምክንያት ስለሚሆን ሞተር በማይሰራበት ወቅት ለረዥም ሰዓት ክፍት አለማድረግ
 - ሞተር ከመነሳቱ በፊት የካንዴላ ገመድ በአግባቡ በቦታው መሰካቱን ማረጋገጥ
 - የባትሪ ሴሎች ክዳን በቆሻሻ አለመደፈናቸውን ዘወትር ማየት
 - ለመጠባበቂያ የሚሆን የባትሪ ውሃ መያዝ እና ከጎደለ መሙላት
@@ -257,9 +263,9 @@ Transcription rules:
 
 <!-- ገጽ 71 -->
 
-ስለሆነም ፍሪሲዮን ማርሽ  ለማስገባት እንዲቻል የሞተርን ኃይል እንዲቋረጥ የሚያደርግ ነው፡፡ ፍሪሲዮን አሰራር በመካኒካል /ባካቦ/፣ በዘይት እንዲሁም በዘይት እና በአየር ልዩ ቅንብር ዘዴ ሊሰራ ይችላል፡፡
+ስለሆነም ፍሪሲዮን ማርሽ ለማስገባት እንዲቻል የሞተርን ኃይል እንዲቋረጥ የሚያደርግ ነው፡፡ ፍሪሲዮን አሰራር በመካኒካል /ባካቦ/፣ በዘይት እንዲሁም በዘይት እና በአየር ልዩ ቅንብር ዘዴ ሊሰራ ይችላል፡፡
 
-**ጊርቦክስ፡-** ከፍሪሲዮን የመጣውን ኃይል በውስጡ ባሉት ነጅና ተነጂ ጥርሶች አማካኝነት ፍጥነት እና ጉልበት እንዲኖር በማድረግ ተሽከርካሪውን ወደፊት እና ወደኋላ ለማሽከርከር ያስችላል፡፡ ጊርቦክስ ማንዋል ጊርቦክስ እና አውቶማቲክ ጊርቦክስ (ካምቢዮ) በመባል በሁለት ዓይነት  ሊመደብ ይችላል፡፡
+**ጊርቦክስ፡-** ከፍሪሲዮን የመጣውን ኃይል በውስጡ ባሉት ነጅና ተነጂ ጥርሶች አማካኝነት ፍጥነት እና ጉልበት እንዲኖር በማድረግ ተሽከርካሪውን ወደፊት እና ወደኋላ ለማሽከርከር ያስችላል፡፡ ጊርቦክስ ማንዋል ጊርቦክስ እና አውቶማቲክ ጊርቦክስ (ካምቢዮ) በመባል በሁለት ዓይነት ሊመደብ ይችላል፡፡
 
 ማንዋል ጊርቦክስ፡- አሽከርካሪው ማርሽ ማስገባት /መለወጥ/ በሚፈልግበት ወቅት የፍሪሲዮን ፔዳል በመርገጥ የማርሽ እጀታው ላይ ባለው አቅጣጫ አመልካች አማካኝነት በእጅ ወደፊት እና ወደኋላ ለማንቀሳቀስ የሚጠቀምበት የካምቢዮ ዓይነት ነው፡፡
 
@@ -281,9 +287,10 @@ Transcription rules:
 **ሬዱታ፡-** ከካምቢዮ የመጣለትን ፍጥነት በመቀነስ ጉልበት እንዲጨምር በማድረግ ተሽከርካሪን በጭቃ፣ በከባድ ዳገት እና አስቸጋሪ መንገዶች ላይ ለማሽከርከር የሚያገለግል ክፍል ነው፡፡ ሬዱታ መጠቀም የሚኖርብን ተሽከርካሪው በካምቢዮ ማርሽ ብቻ ለማሽከርከር አስቸጋሪ በሆነበት መንገድ ላይ ሲሆን አስቸጋሪውን ቦታ ካለፍን በኋላ መጠቀም የለብንም፡፡
 
 <!-- p.72, lower half of the page -->
+
 ![FIG-3.1-06 — ፎቶ፡ ቦዲው የተነሳ የመኪና ቻንሲ (ሞተር ከፊት፣ የኃይል አስተላላፊ መስመር እስከ ኋላ ጎማ)፤ መለያዎች፡ "ዲፈረንሻል"፣ "ፕሮፔለር ሻፍት"፣ "ፍሪሲዮን"፣ "ካምቢዮን"፣ "ሞተር"፣ "ጎማ"፣ "ሬዱታ"](figure:FIG-3.1-06)
 
-*ስዕል 3.7 ዋና ዋና የኃይል አስተላላፊ ክፍሎች ስዕላዊ መግለጫ*
+_ስዕል 3.7 ዋና ዋና የኃይል አስተላላፊ ክፍሎች ስዕላዊ መግለጫ_
 
 <!-- ገጽ 73 -->
 
@@ -320,7 +327,7 @@ Transcription rules:
 
 **የፍሬቻ መብራት፡-** አሽከርካሪው ከቆመበት ለመነሳት፣ የረድፍ ለውጥ ለማድረግ፣ ወደቀኝ ወይም ወደግራ ለመታጠፍ፣ ዞሮ ለመመለስ፣ ለመቅደም፣ ለማስቀደምና ለማቆም በሚፈልግበት ጊዜ ለሌሎች አሽከርካሪዎች በማሳወቅ ተጠንቅቀው እንዲያሽከረክሩ የሚያገለግል ነው።
 
-**የማስጠንቀቂያ መብራቶች፡-** ተሽከርካሪዎች በድንገተኛ ብልሽት ምክንያት በተሽከርካሪ መንገድ ላይ ሲቆሙ፣ በጉዞ ወቅት አስቸጋሪ የአየር ፀባይ ሲያጋጥም፣ የአደጋ አገልግሎት ሰጪ ተሽከርካሪዎች ተግባራቸውን ሲያከናውኑ የግራና የቀኝ እንዲሁም የፊትና የኋላ የፍሬቻ መብራቶች በአንድነት በማብራት ለሌሎች ተላላፊ አሽከርካሪዎች  የማስጠንቀቂያ መልእክት ለማስተላለፍ የሚያገለግል የመብራት ዓይነት ነው።
+**የማስጠንቀቂያ መብራቶች፡-** ተሽከርካሪዎች በድንገተኛ ብልሽት ምክንያት በተሽከርካሪ መንገድ ላይ ሲቆሙ፣ በጉዞ ወቅት አስቸጋሪ የአየር ፀባይ ሲያጋጥም፣ የአደጋ አገልግሎት ሰጪ ተሽከርካሪዎች ተግባራቸውን ሲያከናውኑ የግራና የቀኝ እንዲሁም የፊትና የኋላ የፍሬቻ መብራቶች በአንድነት በማብራት ለሌሎች ተላላፊ አሽከርካሪዎች የማስጠንቀቂያ መልእክት ለማስተላለፍ የሚያገለግል የመብራት ዓይነት ነው።
 
 **የጋቢና መብራቶች፡-** አሽከርካሪዎች ወደ ተሽከርካሪ ውስጥ ሲገቡ እና ሲወጡ ወይም በምሽት ጊዜ በተሽከርካሪው ውስጥ ያለውን ነገር ለመቆጣጠር የሚበራ መብራት ነው፡፡
 
@@ -332,7 +339,7 @@ Transcription rules:
 
 <!-- ገጽ 75 -->
 
-**ጥሩምባ፡-** አሽከርካሪዎች ሌሎች የመንገድ ተጠቃሚዎችን በድምፅ ለማስጠንቀቅ የሚጠቀሙበት ሲሆን የጥሩምባ ድምፅ ለማሰማት ክልክል በሆነበት ቦታና ተገቢ ባልሆነ ምክንያት የጥሩምባ ድምፅ በማሰማት ማወክ የተከለከለ ነው። በተጨማሪም በአብዛኛው በመካከለኛ እና በከባድ ተሽከርካሪች ላይ አጭር እና ረዥም ድምጽ ማሰማት የሚችሉ ጡሩምባዎች የሚገጠሙ ሲሆን አጭሩ በከተማ ክልል  ውስጥ የሚገለግል ሲሆን ረዥሙን ግን ከከተማ ክልል ውጪ መንገዶች ግልፅ በማይታዩ ጊዜ የምንጠቀምበት ዓይነት ነው፡፡
+**ጥሩምባ፡-** አሽከርካሪዎች ሌሎች የመንገድ ተጠቃሚዎችን በድምፅ ለማስጠንቀቅ የሚጠቀሙበት ሲሆን የጥሩምባ ድምፅ ለማሰማት ክልክል በሆነበት ቦታና ተገቢ ባልሆነ ምክንያት የጥሩምባ ድምፅ በማሰማት ማወክ የተከለከለ ነው። በተጨማሪም በአብዛኛው በመካከለኛ እና በከባድ ተሽከርካሪች ላይ አጭር እና ረዥም ድምጽ ማሰማት የሚችሉ ጡሩምባዎች የሚገጠሙ ሲሆን አጭሩ በከተማ ክልል ውስጥ የሚገለግል ሲሆን ረዥሙን ግን ከከተማ ክልል ውጪ መንገዶች ግልፅ በማይታዩ ጊዜ የምንጠቀምበት ዓይነት ነው፡፡
 
 **የባትሪ የመሙያ (ቻርጂንግ) ዋና ዋና ክፍሎች**
 
@@ -350,7 +357,7 @@ Transcription rules:
 
 <!-- ገጽ 76 -->
 
-- ኦዶ ሜትር፡- ተሽከርካሪው ከተሠራበት ጊዜ ጀምሮ ምን ያህል ኪሎ ሜትር እንደተጓዘ የሚመዘግብ መሳሪያ ሲሆን ተግባሩንም የሚያከናውነው በካምቢዮ አማካኝነት የሚመጣለትን መልዕክት ወደ ቁጥር  በመቀየር ነው፡፡
+- ኦዶ ሜትር፡- ተሽከርካሪው ከተሠራበት ጊዜ ጀምሮ ምን ያህል ኪሎ ሜትር እንደተጓዘ የሚመዘግብ መሳሪያ ሲሆን ተግባሩንም የሚያከናውነው በካምቢዮ አማካኝነት የሚመጣለትን መልዕክት ወደ ቁጥር በመቀየር ነው፡፡
 - ትሪፕ ሜትር፡- ተሽከርካሪው በአንድ ጉዞ ብቻ ምን ያህል ኪሎ ሜትር እንደተጓዘ የሚመዘግብ መሳሪያ ሲሆን አሽከርካሪው አንድ ቦታ ደርሶ ሲመለስ የተጓዘውን ኪሎ ሜትር ማወቅ ከተፈለገ ጉዞ ከመጀመሩ በፊት ቆጣሪውን ወደ ዜሮ በመመለስ ለአንድ ጊዜ የተጓዘውን ርቀት ማወቅ ይቻላል፡፡
 - ታኮ ሜትር፡- የሞተር ፍጥነት በደቂቃ ምን ያህል ዙር እየዞረ እንደሆነ ለአሽከርካሪው የሚያመለክት መሳሪያ ነው፡፡
 - ስፒዶ ሜትር፡- ተሽከርካሪ በሰዓት ምን ያህል ኪሎ ሜትር እየተጓዘ እንደሆነ ለአሽከርካሪው የሚያመለክት መሳሪያ ነው፡፡
@@ -369,9 +376,10 @@ Transcription rules:
 - የጋቢና ሎክ ማስጠንቀቂያ፡- በከባድ ተሽከርካሪዎች ላይ በተለያየ ምክንያት አሽከርካሪው ጋቢና በትክክል ተመልሶ ካልተዘጋ የሚያስጠነቅቅ መብራት ሲሆን በአንዳንድ ተሽከርካሪዎች ላይ ከስታርተር ሞተር ጋር ግንኙነት ስለሚኖረው ጋቢናው በአግባቡ ካልተቆለፈ ሞተር እንዳይነሳ ያደርጋል፡፡
 
 <!-- p.77, middle of the page -->
+
 ![FIG-3.1-07 — የዳሽ ቦርድ ጠቋሚዎች ንድፍ (ታኮ ሜትር፣ ስፒዶ ሜትር፣ የሙቀትና የነዳጅ ጌጆች፣ በቀኝ የተለየ ቮልት/ዘይት ጌጅ)፤ መለያዎች፡ "የፍሬቻ መብራት አመልካች"፣ "የማስጠንቃቂያ መብራት አመልካች" (ሁለት ጊዜ፣ ግራና ቀኝ)፣ "ታኮ ሜትር"፣ "ስፒዶ ሜትር"፣ "እጅ ፍሬን"፣ "ቮልት ሜትር"፣ "የዘይት ጊፊት⟦?⟧ መለኪያ ጌጅ"፣ "የሞተር ሙቀት መለኪያ"፣ "ረጅም መብራት"፣ "የነዳጅ ጌጅ"፤ በጌጆቹ ላይ በእንግሊዝኛ፡ "BRAKE"፣ "x1000RPM"፣ "UNLEADED FUEL ONLY"፣ E/F፣ C/H](figure:FIG-3.1-07)
 
-*ስዕል3.7 በዳሽ ቦርድ ላይ የሚገኙ ዋና ዋና ጠቋሚ መሳሪያዎች ሥዕላ መግለጫ*
+_ስዕል3.7 በዳሽ ቦርድ ላይ የሚገኙ ዋና ዋና ጠቋሚ መሳሪያዎች ሥዕላ መግለጫ_
 
 **በዳሽ ቦርድ ላይ ለሚገኙ ጠቋሚ መሳሪያዎች መደረግ ያለበት ጥንቃቄ**
 
@@ -383,7 +391,7 @@ Transcription rules:
 
 **የሞተር ማስነሻ ክፍሎች**
 
-በሞተር ማስነሻ ክፍሎች ውስጥ  የሚገኙት ባትሪ፣ሞተር ማስነሻ ቁልፍ እና እስታርተር ሞተር /ሞተሪኖ/  ሲሆኑ ሞተሪኖ ከባትሪ በቁልፍ አማካኝነት የተቀበለውን የኤሌክትሪክ ሃልይ ወደ መካኒካ ሃይል በመለወጥ የተሽከርካሪ ሞተር የሚያስነሳ ክፍል ነው፡፡
+በሞተር ማስነሻ ክፍሎች ውስጥ የሚገኙት ባትሪ፣ሞተር ማስነሻ ቁልፍ እና እስታርተር ሞተር /ሞተሪኖ/ ሲሆኑ ሞተሪኖ ከባትሪ በቁልፍ አማካኝነት የተቀበለውን የኤሌክትሪክ ሃልይ ወደ መካኒካ ሃይል በመለወጥ የተሽከርካሪ ሞተር የሚያስነሳ ክፍል ነው፡፡
 
 **ለሞተር ማስነሻ ክፍሎች መደረግ ያለበት ጥንቃቄ**
 
@@ -396,7 +404,7 @@ Transcription rules:
 
 **ለኤሌክትሪክ ክፍሎች መደረግ ያለበት ጥንቃቄ**
 
-- ባትሪን አየር እንዳያገኝ አድርጎ ሙሉ በሙሉ  አለመሸፈን
+- ባትሪን አየር እንዳያገኝ አድርጎ ሙሉ በሙሉ አለመሸፈን
 - የባትሪ ውሃ መጠን እየተከታተሉ በየጊዜው ሲጎድል መሙላት
 - የላሉ የኤሌክትሪክ ክፍሎችን ማጥበቅ የተላጡ ገመዶች ንክኪ እንዳይፈጥር ኤሌክትሪክ በማያስተላለፉ ነገሮች መጠቅለል
 - የተቃጠለ ፊውዝ በተገቢው ፊውዝ መቀየር
@@ -466,49 +474,49 @@ Transcription rules:
 
 ### Pictures
 
-| ID | Page | Picture | Image |
-|---|---|---|---|
-| FIG-3.1-01 | 60, lower half | Photo of a diesel engine; labels ሲሊንደር ሄድ, ሲሊንደር ቡሎክ, ሶቶኮፓ; caption *ስዕል 3.1* | **Redrawn:** `materials/OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_20_58 PM.png` |
-| FIG-3.1-02 | 63, middle | Diesel fuel system (injectors, injection pump, filter, lines); caption *ስዕል 3.2* | **Redrawn:** `materials/OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_38_07 PM.png` |
-| FIG-3.1-03 | 65, top half | Water cooling system (radiator, fan, pump, thermostat); caption *ስዕል3.3* | **Redrawn:** `materials/OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_46_19 PM.png` |
-| FIG-3.1-04 | 66, middle | Engine lubrication (oil) system; caption *ስዕል 3.4* | **Redrawn:** `materials/OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_20_39 PM.png` |
-| FIG-3.1-05 | 68, top two-thirds | Petrol-engine ignition system (battery, key, coil, distributor, plugs); caption *ስዕል 3.6* | **Redrawn:** `materials/OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_55_19 PM.png` |
-| FIG-3.1-06 | 72, lower half | Photo of a bare car chassis with the drive train labelled (ሞተር, ፍሪሲዮን, ካምቢዮን, ፕሮፔለር ሻፍት, ዲፈረንሻል, ሬዱታ, ጎማ); caption *ስዕል 3.7* | **Needs a redrawn image** (`figure:FIG-3.1-06`) |
-| FIG-3.1-07 | 77, middle | Dashboard instrument cluster with 11 labelled gauges and warning lights; caption *ስዕል3.7* | **Needs a redrawn image** (`figure:FIG-3.1-07`) |
+| ID         | Page               | Picture                                                                                                                      | Image                                                                             |
+| ---------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| FIG-3.1-01 | 60, lower half     | Photo of a diesel engine; labels ሲሊንደር ሄድ, ሲሊንደር ቡሎክ, ሶቶኮፓ; caption _ስዕል 3.1_                                                | **Redrawn:** `materials/OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_20_58 PM.png` |
+| FIG-3.1-02 | 63, middle         | Diesel fuel system (injectors, injection pump, filter, lines); caption _ስዕል 3.2_                                             | **Redrawn:** `materials/OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_38_07 PM.png` |
+| FIG-3.1-03 | 65, top half       | Water cooling system (radiator, fan, pump, thermostat); caption _ስዕል3.3_                                                     | **Redrawn:** `materials/OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_46_19 PM.png` |
+| FIG-3.1-04 | 66, middle         | Engine lubrication (oil) system; caption _ስዕል 3.4_                                                                           | **Redrawn:** `materials/OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_20_39 PM.png` |
+| FIG-3.1-05 | 68, top two-thirds | Petrol-engine ignition system (battery, key, coil, distributor, plugs); caption _ስዕል 3.6_                                    | **Redrawn:** `materials/OCR/3 and 3.1/ChatGPT Image Jul 4, 2026, 01_55_19 PM.png` |
+| FIG-3.1-06 | 72, lower half     | Photo of a bare car chassis with the drive train labelled (ሞተር, ፍሪሲዮን, ካምቢዮን, ፕሮፔለር ሻፍት, ዲፈረንሻል, ሬዱታ, ጎማ); caption _ስዕል 3.7_ | **Needs a redrawn image** (`figure:FIG-3.1-06`)                                   |
+| FIG-3.1-07 | 77, middle         | Dashboard instrument cluster with 11 labelled gauges and warning lights; caption _ስዕል3.7_                                    | **Needs a redrawn image** (`figure:FIG-3.1-07`)                                   |
 
 All five redrawn images in `materials/OCR/3 and 3.1/` are used. FIG-3.1-06 and FIG-3.1-07 still need one.
 
 ### Problems in the source text (kept as printed)
 
-| Page | As printed | Problem |
-|---|---|---|
-| 64 | የማቀዝቀኛ ክፍሎች | Heading word is misspelt (ማቀዝቀዣ elsewhere); also printed plain, unlike the fuel-parts heading. |
-| 64 | የመቅለጥ እና የመቅለጥ | The same word is repeated; a different second word (e.g. የመሰንጠቅ) was probably meant. |
-| 62 | ማስተላፊያ, አስተላለፊ | Typos for ማስተላለፊያ, አስተላላፊ. |
-| 64 | ዙሪ, ሞትረ | Typos for ዙሪያ, ሞተር. |
-| 65 | አማኝነት | Typo for አማካኝነት. |
-| 67 | የሞተር ማስነሻ ቁልፍ /ኢግኒሽን ኪይ/ paragraph | **Meaning problem.** The sentence is garbled and does not say clearly what the key does. |
-| 65–68 | ስዕል 3.4 → ስዕል 3.6 | Figure numbering skips ስዕል 3.5. |
-| 68 | ወዲያውት | Probably ወዲያውኑ (spelled correctly on p.76). |
-| 69 | …ቀዝቃዛ ውሃ መጨመር ቴስታታ እና ኢንጂን ብሎክ ስለሚሰነጠቅ አለመጨመር፣ | **Meaning problem.** The first cooling-care bullet says both "add cold water" and "do not add"; the intended rule is: do not add cold water to a hot engine, because the head and block can crack. |
-| 70 | Battery bullets | **Check before writing questions.** As printed: when connecting, positive first then negative; when disconnecting, negative first then positive. |
-| 71 | እንዲያሰይ, አማካኝት, ለማቀሳቀስ | Typos (እንዲያስተላልፍ?, አማካኝነት, ለማንቀሳቀስ). |
-| 72 | ያስተላልፋ | Typo for ያስተላልፋል. |
-| 72, 77 | ስዕል 3.7 (twice) | Two different figures (chassis, dashboard) both carry the number 3.7. |
-| 74 | የጎን መብራቶች … ለሌሎች አሽከርካሪዎች በመገንዘብ | **Meaning problem.** Garbled sentence; the purpose of the side lights is not stated clearly. |
-| 75 | 65 መቶኛዉ የውሃ እና 35 መቶኛዉ የአሲድ | **Check before writing questions.** The battery-electrolyte ratio is given as 65 % water / 35 % acid. |
-| 75 | ተሽከርካሪች, ጡሩምባዎች, የሚገለግል | Typos (ተሽከርካሪዎች, ጡሩምባዎች/ጥሩምባዎች, የሚያገለግል). |
-| 77 | ሥዕላ መግለጫ | Typo for ሥዕላዊ መግለጫ. |
-| 77 | የዘይት ጊፊት መለኪያ ጌጅ (figure label) | Typo for ግፊት. |
-| 78 | ሃልይ, መካኒካ | Typos for ሃይል, መካኒካል. |
-| 78 | ሞተር እልነሳ ብሎሊያስቸግር … ለማስነት መሞከር | Typos and a missing space (አልነሳ ብሎ ሊያስቸግር, ለማስነሳት). |
-| 78 | ሞተርን ደጋግሞለማስነሳት | Missing space. |
-| 79 | ሾክ አብዞርበር፡- … በተሽከርካሪ ላይ ቀጥሎ በተዘረዘሩት ዓይነት ይገኛል፡፡ | **Meaning problem (layout).** The list that follows (leaf spring, coil spring, torsion bar) gives the kinds of *spring*, but it is attached to the shock-absorber paragraph, so it reads as kinds of shock absorber. |
-| 79 | ቶርሽን ባር /የብረት ዘንግ | Closing "/" missing. |
-| 79 | ሻንሲ | For ቻንሲ (spelled ቻንሲ in the 3.1.5 heading). |
-| 80 | ማጥዳት, ማጠባበቅ | Typos for ማጽዳት, ማጥበቅ. |
-| 80 | የተሻለ ጎማ ቀጭን ጥርስ የሆነ በመምረጥ የፊት እግር ላይ መግጠም | Odd wording: "the better tyre, the one with *thin* tread" is to go on the front axle; probably "the better tyre (deeper tread)" was meant. Check before writing questions. |
-| throughout | — | Mixed spellings: ቡሎክ/ብሎክ, ኦይልፓን/አይልፓን, ሰልትዮ/ሳላቫትዮ, ዲስትርቢውተር/ዲስትሪቢውተር, ራድያተር/ራዲያተር, ዉ/ው, ። /፡፡, ሃይል/ኃይል. Several section headings (ማቀዝቀኛ, ማለስለሻ, እሳት አቀጣጣይ, ነዳጅ ጥንቃቄ) are printed plain, not bold. |
+| Page       | As printed                                       | Problem                                                                                                                                                                                                              |
+| ---------- | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 64         | የማቀዝቀኛ ክፍሎች                                      | Heading word is misspelt (ማቀዝቀዣ elsewhere); also printed plain, unlike the fuel-parts heading.                                                                                                                       |
+| 64         | የመቅለጥ እና የመቅለጥ                                   | The same word is repeated; a different second word (e.g. የመሰንጠቅ) was probably meant.                                                                                                                                 |
+| 62         | ማስተላፊያ, አስተላለፊ                                   | Typos for ማስተላለፊያ, አስተላላፊ.                                                                                                                                                                                           |
+| 64         | ዙሪ, ሞትረ                                          | Typos for ዙሪያ, ሞተር.                                                                                                                                                                                                  |
+| 65         | አማኝነት                                            | Typo for አማካኝነት.                                                                                                                                                                                                     |
+| 67         | የሞተር ማስነሻ ቁልፍ /ኢግኒሽን ኪይ/ paragraph               | **Meaning problem.** The sentence is garbled and does not say clearly what the key does.                                                                                                                             |
+| 65–68      | ስዕል 3.4 → ስዕል 3.6                                | Figure numbering skips ስዕል 3.5.                                                                                                                                                                                      |
+| 68         | ወዲያውት                                            | Probably ወዲያውኑ (spelled correctly on p.76).                                                                                                                                                                          |
+| 69         | …ቀዝቃዛ ውሃ መጨመር ቴስታታ እና ኢንጂን ብሎክ ስለሚሰነጠቅ አለመጨመር፣   | **Meaning problem.** The first cooling-care bullet says both "add cold water" and "do not add"; the intended rule is: do not add cold water to a hot engine, because the head and block can crack.                   |
+| 70         | Battery bullets                                  | **Check before writing questions.** As printed: when connecting, positive first then negative; when disconnecting, negative first then positive.                                                                     |
+| 71         | እንዲያሰይ, አማካኝት, ለማቀሳቀስ                            | Typos (እንዲያስተላልፍ?, አማካኝነት, ለማንቀሳቀስ).                                                                                                                                                                                 |
+| 72         | ያስተላልፋ                                           | Typo for ያስተላልፋል.                                                                                                                                                                                                    |
+| 72, 77     | ስዕል 3.7 (twice)                                  | Two different figures (chassis, dashboard) both carry the number 3.7.                                                                                                                                                |
+| 74         | የጎን መብራቶች … ለሌሎች አሽከርካሪዎች በመገንዘብ                 | **Meaning problem.** Garbled sentence; the purpose of the side lights is not stated clearly.                                                                                                                         |
+| 75         | 65 መቶኛዉ የውሃ እና 35 መቶኛዉ የአሲድ                      | **Check before writing questions.** The battery-electrolyte ratio is given as 65 % water / 35 % acid.                                                                                                                |
+| 75         | ተሽከርካሪች, ጡሩምባዎች, የሚገለግል                          | Typos (ተሽከርካሪዎች, ጡሩምባዎች/ጥሩምባዎች, የሚያገለግል).                                                                                                                                                                            |
+| 77         | ሥዕላ መግለጫ                                         | Typo for ሥዕላዊ መግለጫ.                                                                                                                                                                                                  |
+| 77         | የዘይት ጊፊት መለኪያ ጌጅ (figure label)                  | Typo for ግፊት.                                                                                                                                                                                                        |
+| 78         | ሃልይ, መካኒካ                                        | Typos for ሃይል, መካኒካል.                                                                                                                                                                                                |
+| 78         | ሞተር እልነሳ ብሎሊያስቸግር … ለማስነት መሞከር                   | Typos and a missing space (አልነሳ ብሎ ሊያስቸግር, ለማስነሳት).                                                                                                                                                                  |
+| 78         | ሞተርን ደጋግሞለማስነሳት                                  | Missing space.                                                                                                                                                                                                       |
+| 79         | ሾክ አብዞርበር፡- … በተሽከርካሪ ላይ ቀጥሎ በተዘረዘሩት ዓይነት ይገኛል፡፡ | **Meaning problem (layout).** The list that follows (leaf spring, coil spring, torsion bar) gives the kinds of _spring_, but it is attached to the shock-absorber paragraph, so it reads as kinds of shock absorber. |
+| 79         | ቶርሽን ባር /የብረት ዘንግ                                | Closing "/" missing.                                                                                                                                                                                                 |
+| 79         | ሻንሲ                                              | For ቻንሲ (spelled ቻንሲ in the 3.1.5 heading).                                                                                                                                                                          |
+| 80         | ማጥዳት, ማጠባበቅ                                      | Typos for ማጽዳት, ማጥበቅ.                                                                                                                                                                                                |
+| 80         | የተሻለ ጎማ ቀጭን ጥርስ የሆነ በመምረጥ የፊት እግር ላይ መግጠም        | Odd wording: "the better tyre, the one with _thin_ tread" is to go on the front axle; probably "the better tyre (deeper tread)" was meant. Check before writing questions.                                           |
+| throughout | —                                                | Mixed spellings: ቡሎክ/ብሎክ, ኦይልፓን/አይልፓን, ሰልትዮ/ሳላቫትዮ, ዲስትርቢውተር/ዲስትሪቢውተር, ራድያተር/ራዲያተር, ዉ/ው, ። /፡፡, ሃይል/ኃይል. Several section headings (ማቀዝቀኛ, ማለስለሻ, እሳት አቀጣጣይ, ነዳጅ ጥንቃቄ) are printed plain, not bold.                    |
 
 ### Uncertain readings
 

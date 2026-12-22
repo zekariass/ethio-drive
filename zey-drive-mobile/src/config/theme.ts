@@ -35,7 +35,11 @@ export const brandColors = {
 // ── Semantic palette per mode (runtime use) ───────────────────────────
 export const palette = {
   light: {
-    background: "#F8FAFC",
+    /** Mid-point of the canvas gradient. Used as the flat fallback (navigation, scene backdrops). */
+    background: "#F3F5F0",
+    /** Canvas gradient: warm off-white at the top easing to a faint mint at the bottom. */
+    canvasFrom: "#FBFAF6",
+    canvasTo: "#E9F1EB",
     surface: "#FFFFFF",
     surfaceMuted: "#F1F5F9",
     /** @deprecated use surfaceMuted */
@@ -62,7 +66,10 @@ export const palette = {
     overlay: "rgba(15,23,42,0.45)",
   },
   dark: {
-    background: "#0B1220",
+    background: "#101A2B",
+    /** Canvas gradient: the base navy at the top easing into a lighter shade of it at the bottom. */
+    canvasFrom: "#0B1220",
+    canvasTo: "#162238",
     surface: "#111827",
     surfaceMuted: "#1E293B",
     surfaceElevated: "#1E293B",

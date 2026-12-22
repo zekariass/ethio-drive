@@ -28,3 +28,7 @@ build/
 # OS / editor
 .DS_Store
 Thumbs.db
+
+# Deployment: database backups stay on the server
+deploy/backups/
+deploy/content/

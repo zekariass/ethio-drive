@@ -1,5 +1,5 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server'
-import { CheckCircle2, Info, LifeBuoy, Mail, Smartphone, Trash2, UserRound } from 'lucide-react'
+import { CheckCircle2, Info, LifeBuoy, Mail, Trash2, UserRound } from 'lucide-react'
 import { Link } from '@/i18n/routing'
 import { APP_LINKS } from '@/lib/config/app-links'
 import { Alert, AlertDescription } from '@/components/ui/alert'
@@ -65,17 +65,6 @@ export default async function AccountDeletionPage({ params }: { params: Promise<
         </section>
 
         <section className="animate-fade-up delay-3 rounded-3xl border border-border bg-card p-6 text-card-foreground shadow-card sm:p-8">
-          <div className="flex items-center gap-3">
-            <span className="flex size-10 items-center justify-center rounded-xl bg-highlight-soft text-highlight-soft-foreground">
-              <Smartphone className="size-5" aria-hidden />
-            </span>
-            <h2 className="text-xl font-bold">{t('guestTitle')}</h2>
-          </div>
-          <p className="mt-4 text-muted-foreground">{t('guestBody1')}</p>
-          <p className="mt-3 text-muted-foreground">{t('guestBody2')}</p>
-        </section>
-
-        <section className="animate-fade-up delay-4 rounded-3xl border border-border bg-card p-6 text-card-foreground shadow-card sm:p-8">
           <div className="flex items-center gap-3">
             <span className="flex size-10 items-center justify-center rounded-xl bg-primary-soft text-primary">
               <LifeBuoy className="size-5" aria-hidden />

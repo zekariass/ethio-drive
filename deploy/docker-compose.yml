@@ -1,0 +1,113 @@
+# Zey Drive production stack for ONE 2 vCPU / 4 GB VPS: Caddy (HTTPS) + website + backend + PostgreSQL.
+# Run from this folder:  docker compose up -d --build
+# Settings come from ./.env (copy .env.example) and ./backend.env (copy backend.env.example).
+name: zeydrive
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: zeydrive
+      POSTGRES_USER: zeydrive
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in deploy/.env}
+    # Sized for ~1 GB of the 4 GB server. Not published to the internet: only the backend reaches it.
+    command:
+      - postgres
+      - -c
+      - shared_buffers=256MB
+      - -c
+      - effective_cache_size=768MB
+      - -c
+      - work_mem=4MB
+      - -c
+      - maintenance_work_mem=64MB
+      - -c
+      - max_connections=40
+      - -c
+      - log_min_duration_statement=1000
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./backups:/backups
+    mem_limit: 1g
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U zeydrive -d zeydrive"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    logging: &logging
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+  backend:
+    build:
+      context: ../zey-drive-be
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file: ./backend.env
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      DB_URL: jdbc:postgresql://db:5432/zeydrive
+      DB_USERNAME: zeydrive
+      DB_PASSWORD: ${DB_PASSWORD}
+      PORT: "8085"
+      BACKEND_BASE_URL: https://api.${DOMAIN}
+      FRONTEND_BASE_URL: https://www.${DOMAIN}
+      CORS_ALLOWED_ORIGINS: https://www.${DOMAIN},https://${DOMAIN}
+      PAYMENT_ALLOWED_REDIRECT_HOSTS: ${DOMAIN},www.${DOMAIN}
+      # API docs and the schema browser must not be public in production.
+      SPRINGDOC_SWAGGER_UI_ENABLED: "false"
+      SPRINGDOC_API_DOCS_ENABLED: "false"
+    volumes:
+      - media:/app/storage        # local media + content packs (STORAGE_PROVIDER=local)
+      - ${CONTENT_DIR:-./content}:/content:ro   # book/questions folder for the importer
+    mem_limit: 1200m
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8085/actuator/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 90s
+    logging: *logging
+
+  web:
+    build:
+      context: ../zey-drive-fe
+      args:
+        NEXT_PUBLIC_API_BASE_URL: https://api.${DOMAIN}
+        NEXT_PUBLIC_APP_URL: https://www.${DOMAIN}
+        NEXT_PUBLIC_FILES_BASE_URL: https://api.${DOMAIN}
+        NEXT_PUBLIC_GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+        NEXT_PUBLIC_DEFAULT_JURISDICTION_ID: ${DEFAULT_JURISDICTION_ID:-}
+        NEXT_PUBLIC_ANDROID_APP_URL: https://play.google.com/store/apps/details?id=com.zeydrive.app
+        NEXT_PUBLIC_IOS_APP_URL: ${IOS_APP_URL:-}
+        NEXT_PUBLIC_SUPPORT_EMAIL: support@${DOMAIN}
+    restart: unless-stopped
+    mem_limit: 600m
+    logging: *logging
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on: [web, backend]
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN}
+      ACME_EMAIL: ${ACME_EMAIL}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    mem_limit: 128m
+    logging: *logging
+
+volumes:
+  pgdata:
+  media:
+  caddy_data:
+  caddy_config:

@@ -2,5 +2,5 @@ code: ch10
 number: "10"
 title: { am: "ተሳቢ ያላቸው እና የሌላቸው ተሽከርካሪዎችን የማሽከርከር ስልት" }
 sort: 100
-isFree: true   # TEMP (testing): all chapters free. Revert to false before release; only ch01 should be free.
+isFree: false
 licenceCategories: [DRY1, DRY2, LIQUID1, LIQUID2]

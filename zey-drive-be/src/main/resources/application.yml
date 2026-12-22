@@ -149,7 +149,7 @@ app:
       google: ${AUTH_GOOGLE_ENABLED:true}
       apple: ${AUTH_APPLE_ENABLED:true}
       email: ${AUTH_EMAIL_ENABLED:false}      # email + password sign-up / sign-in for learners
-      guest: ${AUTH_GUEST_ENABLED:true}       # use the app without an account (turn off for live)
+      guest: ${AUTH_GUEST_ENABLED:false}      # use the app without an account (off: signing in is required)
     google:
       client-id: ${GOOGLE_CLIENT_ID:}
     apple:

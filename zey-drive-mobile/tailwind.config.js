@@ -55,7 +55,7 @@ module.exports = {
         muted: { DEFAULT: "#475569", dark: "#94A3B8" }, // secondary text
         subtle: { DEFAULT: "#94A3B8", dark: "#64748B" }, // tertiary text, icons
         line: { DEFAULT: "#E2E8F0", dark: "#1F2937" }, // borders, dividers
-        canvas: { DEFAULT: "#F8FAFC", dark: "#0B1220" }, // app background
+        canvas: { DEFAULT: "#F3F5F0", dark: "#101A2B" }, // app background (mid-point of the gradient in theme.ts)
         surface: {
           DEFAULT: "#FFFFFF", // cards, sheets
           dark: "#111827",

@@ -1,0 +1,28 @@
+{
+	email {$ACME_EMAIL}
+}
+
+# API (mobile app + website + backoffice). Caddy replaces X-Forwarded-For with the real client
+# address, which the backend's per-IP rate limit relies on.
+api.{$DOMAIN} {
+	# Not for the public: API docs, metrics, anything under /actuator
+	@internal path /swagger-ui* /api-docs* /actuator*
+	respond @internal 404
+
+	request_body {
+		max_size 55MB
+	}
+	encode zstd gzip
+	reverse_proxy backend:8085
+}
+
+# Website
+www.{$DOMAIN} {
+	encode zstd gzip
+	reverse_proxy web:3000
+}
+
+# zeydrive.com -> www.zeydrive.com
+{$DOMAIN} {
+	redir https://www.{$DOMAIN}{uri} permanent
+}

@@ -53,10 +53,12 @@ public class AdminPaymentSettingsService {
                     .filter(m -> ch.equals(m.getPaymentChannel()) && Boolean.TRUE.equals(m.getIsActive())).toList();
             int active = activeMethods.size();
             boolean ready = activeMethods.stream().anyMatch(paymentSettingsService::isGatewayReady);
+            boolean account = activeMethods.stream().anyMatch(paymentSettingsService::hasAccountToPayInto);
             boolean db = paymentSettingsService.isChannelEnabledInDb(jid, ch);
             boolean cfg = paymentSettingsService.isChannelEnabledInConfig(ch);
             return Channel.builder().channel(ch).enabled(db).configEnabled(cfg).activeMethods(active)
-                    .gatewayReady(active == 0 || ready).effective(db && cfg && ready).build();
+                    .gatewayReady(active == 0 || ready).accountReady(active == 0 || account)
+                    .effective(db && cfg && ready && account).build();
         }).toList();
 
         return Settings.builder()
@@ -232,6 +234,7 @@ public class AdminPaymentSettingsService {
                 .verificationRail(m.getVerificationRail())
                 .verificationParams(m.getVerificationParams())
                 .receivingAccounts(accounts.stream().map(this::toAccount).toList())
+                .hasAccount(paymentSettingsService.hasAccountToPayInto(m))
                 .hasPlaceholders(accounts.stream().anyMatch(a -> Boolean.TRUE.equals(a.getIsActive()) && isPlaceholder(a)))
                 .build();
     }

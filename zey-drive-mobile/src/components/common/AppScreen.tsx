@@ -1,5 +1,6 @@
 import { View, type ViewProps } from "react-native";
 import { SafeAreaView, type Edge } from "react-native-safe-area-context";
+import { GradientBackground } from "@/components/ui/GradientBackground";
 
 interface AppScreenProps extends ViewProps {
   children: React.ReactNode;
@@ -22,12 +23,14 @@ export function AppScreen({ children, safe = true, padded = false, edges, classN
   if (safe) {
     return (
       <SafeAreaView className={combinedClass} edges={edges} {...props}>
+        <GradientBackground />
         {children}
       </SafeAreaView>
     );
   }
   return (
     <View className={combinedClass} {...props}>
+      <GradientBackground />
       {children}
     </View>
   );

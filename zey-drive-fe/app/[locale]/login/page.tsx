@@ -221,6 +221,7 @@ function LoginForm() {
 
       {methods.google && (
         <GoogleSignIn
+          className={methods.phone ? 'mt-6' : undefined}
           onCredential={handleGoogleLogin}
           onError={() => setErrors({ submit: t('googleFailed') })}
         />

@@ -28,6 +28,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
+import java.util.regex.Pattern;
 
 /**
  * Veritas (veritas.et) receipt verification for manual transfers.
@@ -82,6 +83,14 @@ public class VeritasAdapter {
     /** What the learner submitted for one receipt. */
     public record Submission(String rail, String reference, String accountSuffix, String phoneNumber) { }
 
+    /** The older CBE transaction numbers: FT, the date as five digits, then letters and digits. */
+    private static final Pattern CBE_FT_NUMBER = Pattern.compile("(?i)FT\\d{5}[A-Z0-9]+");
+
+    /** FT numbers may be typed in any case; newer CBE receipt codes and links may be case-sensitive. */
+    private static String cbeReference(String ref) {
+        return CBE_FT_NUMBER.matcher(ref).matches() ? ref.toUpperCase(Locale.ROOT) : ref;
+    }
+
     /** The route and JSON body Veritas expects for a rail. Exposed for the audit trail and tests. */
     public record Call(String path, Map<String, Object> body) { }
 
@@ -92,7 +101,7 @@ public class VeritasAdapter {
         return switch (rail) {
             case "TELEBIRR" -> { body.put("reference", ref.toUpperCase(Locale.ROOT)); yield new Call("/verify-telebirr", body); }
             case "CBE" -> {
-                body.put("reference", ref.toUpperCase(Locale.ROOT));
+                body.put("reference", cbeReference(ref));
                 if (notBlank(s.accountSuffix())) body.put("accountSuffix", digits(s.accountSuffix()));
                 yield new Call("/verify-cbe", body);
             }

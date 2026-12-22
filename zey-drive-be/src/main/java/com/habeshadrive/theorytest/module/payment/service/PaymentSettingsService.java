@@ -49,11 +49,18 @@ public class PaymentSettingsService {
     }
 
     /**
-     * Whether learners can pay with this method: its channel is on and, for an online method, the gateway has its keys.
-     * Without the key check the app offers "Pay online" and the payment then fails.
+     * Whether learners can pay with this method: its channel is on, an online gateway has its keys, and a direct
+     * transfer has a real account to pay into. Otherwise the app offers it and the learner cannot complete it.
      */
     public boolean isOffered(PaymentMethod method) {
-        return isChannelEnabled(method.getJurisdictionId(), method.getPaymentChannel()) && isGatewayReady(method);
+        return isChannelEnabled(method.getJurisdictionId(), method.getPaymentChannel())
+                && isGatewayReady(method) && hasAccountToPayInto(method);
+    }
+
+    /** Direct transfer needs an active, non-placeholder receiving account; online methods need none. */
+    public boolean hasAccountToPayInto(PaymentMethod method) {
+        return !PaymentChannelSetting.MANUAL.equals(method.getPaymentChannel())
+                || !activeAccounts(method.getId()).isEmpty();
     }
 
     public boolean isGatewayReady(PaymentMethod method) {

@@ -612,22 +612,14 @@
     "deleteAccount": {
       "title": "ኣካውንትኩም ኣጥፍኡ",
       "button": "ኣካውንትኩም ኣጥፍኡ",
-      "buttonGuest": "ናይ ጋሻ ሓበሬታ ኣሐድሱ",
       "confirmTitle": "ኣካውንትኩም ንምጥፋእ ድሉው ዲኹም?",
-      "confirmTitleGuest": "ናይ ጋሻ ሓበሬታ ኣሐድሱ?",
       "confirmBody": "እዚ ስጉምቲ ንድሕሪት ክምለስ ኣይክእልን እዩ። ፕሮፋይልኩም፣ ዕቤትኩምን ታሪኽ ምዝገባኹምን ሓዊሱ ኩሉ ሓበሬታኹም ብቐዋምነት ክጠፍእ እዩ።",
       "confirmBody2": "ብርግጽ ኣካውንትኩም ከተጥፍኡን ዳግማይ ክትጅምሩን ትደልዩ ዲኹም?",
-      "confirmBodyGuest": "ሓድሽ ናይ ጋሻ ክፍለ-ግዜ ክፍጠር እዩ። ታሪኽኩምን ዕቤትኩምን ተሓልዮም ናብ ሓድሽ ክፍለ-ግዜ ክግዕዙ እዮም።",
-      "confirmBody2Guest": "ብርግጽ ናይ ጋሻ ሓበሬታኹም ከተሐድሱ ትደልዩ ዲኹም?",
       "cancel": "ይግደፍዎ",
       "delete": "ኣጥፍእ",
-      "deleteGuest": "ኣሐድስ",
       "deleting": "እናኣጥፍአ እዩ...",
-      "deletingGuest": "ኣብ ምሕዳስ ኣሎ...",
       "successTitle": "ኣካውንት ጠፊኡ ኣሎ።",
-      "successTitleGuest": "ናይ ጋሻ ሓበሬታ ተሓዲሱ",
       "successMessage": "ኣካውንት ብዕውት ኩነታት ጠፊኡ ኣሎ።",
-      "successMessageGuest": "ናይ ጋሻ ሓበሬታኹም ተሓዲሱ ኣሎ። ታሪኽኩም ተሓልዩ ኣሎ።",
       "error": "ኣካውንት ምጥፋእ ኣይተዓወተን። በጃኹም ዳግማይ ፈትኑ።"
     },
     "changePassword": {
@@ -786,15 +778,15 @@
       "sendTo": "ገንዘብ እትሰድዱሉ"
     },
     "verifyReasons": {
-      "amount_mismatch": "The amount on the receipt is not the package price. Send the exact amount.",
-      "wrong_receiver_account": "This receipt was not paid to our account. Check the account details above.",
-      "receipt_not_found": "We could not find this receipt. Check the number and try again.",
-      "invalid_reference": "The receipt number looks wrong. Check it and try again.",
-      "receipt_not_verified": "This receipt could not be verified. Check the details and try again.",
-      "transaction_not_completed": "This transaction is not completed yet.",
-      "transfer_too_old": "This receipt is too old to use.",
-      "duplicate_receipt_consumed": "This receipt was already used for another payment.",
-      "verifier_unavailable": "We could not check your receipt right now. Our team will review it."
+      "amount_mismatch": "ኣብ ቅብሊት ዘሎ መጠን ምስ ዋጋ ጥቕሊል ኣይሰማማዕን። ልክዕ መጠን ስደዱ።",
+      "wrong_receiver_account": "እዚ ክፍሊት ናብ ሕሳብና ኣይተሰደደን። ኣብ ላዕሊ ዘሎ ሓበሬታ ሕሳብ ኣረጋግጹ።",
+      "receipt_not_found": "ነዚ ቅብሊት ክንረኽቦ ኣይከኣልናን። ቁጽሩ ኣረጋጊጽኩም ዳግማይ ፈትኑ።",
+      "invalid_reference": "ቁጽሪ ቅብሊት ቅኑዕ ኣይመስልን። ኣረጋጊጽኩም ዳግማይ ፈትኑ።",
+      "receipt_not_verified": "እዚ ቅብሊት ክረጋገጽ ኣይከኣለን። ዝርዝራቱ ኣረጋጊጽኩም ዳግማይ ፈትኑ።",
+      "transaction_not_completed": "እዚ ምንቅስቓስ ገንዘብ ገና ኣይተዛዘመን።",
+      "transfer_too_old": "እዚ ቅብሊት ኣዝዩ ስለ ዝበለየ ክጥቀመሉ ኣይከኣልን።",
+      "duplicate_receipt_consumed": "እዚ ቅብሊት ድሮ ንኻልእ ክፍሊት ተጠቒምሉ እዩ።",
+      "verifier_unavailable": "ሕጂ ቅብሊትኩም ከነረጋግጽ ኣይከኣልናን። ጉጅለና ክርእዮ እዩ።"
     }
   },
   "sync": {
@@ -981,10 +973,6 @@
           "after": "ፕሮፋይልኩም፣ ምዕባለኹም፣ ምልክት ዝተገብረሎም ሕቶታትን መሳርሒታትን ይድምሰሱ። መዝገባት ክፍሊት ሕጊ ኢትዮጵያ ዝጠልቦ ክሳብ ዝኾነ ጥራይ ይዕቀቡ።"
         },
         {
-          "title": "ጋሻ ተጠቀምቲ",
-          "body": "ናይ ጋሻ ኣካውንት ኣብዚ መሳርሒ ጥራይ እዩ ዘሎ። “ናይ ጋሻ ሓበሬታ ኣሐድሱ” ታሪኽ ጋሻኹም ደምሲሱ ሓድሽ ባዶ ናይ ጋሻ ኣካውንት ይጅምር።"
-        },
-        {
           "title": "ሓገዝ የድልየኩም ድዩ?",
           "body": "ነቲ ኣፕሊኬሽን ክትከፍትዎ እንተዘይከኢልኩም፣ ካብቲ ኣብ ኣካውንትኩም ዘሎ ቁጽሪ ስልኪ ወይ ኣድራሻ ኢሜይል ናብ support@zeydrive.com ኢሜይል ስደዱ፣ ወይ ኣብ ፕሮፋይል → ሓገዝን ርክብን ዘሎ ፎርም ርክብ ተጠቐሙ።"
         }
@@ -1066,24 +1054,24 @@
     },
     "option": {
       "online": {
-        "title": "Pay online",
-        "desc": "Telebirr, CBE Birr, bank cards and more on the secure ArifPay page"
+        "title": "ብኦንላይን ክፈሉ",
+        "desc": "Telebirr፣ CBE Birr፣ ካርድ ባንክን ካልኦትን ኣብ ውሑስ ገጽ ArifPay"
       },
       "verify": {
-        "title": "Pay and verify",
-        "desc": "Pay our account directly, then verify with your receipt"
+        "title": "ክፈሉ እሞ ኣረጋግጹ",
+        "desc": "ብቐጥታ ናብ ሕሳብና ክፈሉ፣ ድሕሪኡ ብቅብሊትኩም ኣረጋግጹ"
       }
     },
     "verify": {
-      "intro": "Send exactly {{amount}} to one of these accounts. Then tap Verify and enter the details from your receipt.",
-      "introNoAmount": "Send the package price to one of these accounts. Then tap Verify and enter the details from your receipt.",
-      "button": "Verify",
-      "submit": "Verify payment",
-      "paidTo": "You paid to",
-      "formHint": "Enter the details exactly as they appear on your receipt or confirmation SMS.",
-      "none": "No account is available for direct payment right now. Please pay online."
+      "intro": "ልክዕ {{amount}} ናብ ሓደ ካብዞም ሕሳባት ስደዱ። ድሕሪኡ «ኣረጋግጽ» ጠውቑ እሞ ኣብ ቅብሊትኩም ዘሎ ሓበሬታ ኣእትዉ።",
+      "introNoAmount": "ዋጋ ጥቕሊል ናብ ሓደ ካብዞም ሕሳባት ስደዱ። ድሕሪኡ «ኣረጋግጽ» ጠውቑ እሞ ኣብ ቅብሊትኩም ዘሎ ሓበሬታ ኣእትዉ።",
+      "button": "ኣረጋግጽ",
+      "submit": "ክፍሊት ኣረጋግጽ",
+      "paidTo": "ዝኸፈልኩምሉ",
+      "formHint": "ሓበሬታ ከምቲ ኣብ ቅብሊትኩም ወይ ኣብ ናይ ምርግጋጽ SMS ዘሎ ብልክዕ ኣእትዉ።",
+      "none": "ሕጂ ብቐጥታ ንምኽፋል ዝኸውን ሕሳብ የለን። በጃኹም ብኦንላይን ክፈሉ።"
     },
-    "onlineSecureNote": "Online payments are processed securely by ArifPay."
+    "onlineSecureNote": "ናይ ኦንላይን ክፍሊታት ብArifPay ብውሑስ መንገዲ ይፍጸሙ።"
   },
   "offline": {
     "gate": {

@@ -106,7 +106,7 @@ public class BillingService {
     public ManualTransferOptionsResponse getManualTransferOptions(Long jurisdictionId) {
         List<PaymentMethod> methods = paymentSettingsService.isChannelEnabled(jurisdictionId, "MANUAL_TRANSFER")
                 ? paymentMethodRepository.findByJurisdictionIdAndPaymentChannelAndIsActiveTrueOrderByDisplayOrderAsc(
-                        jurisdictionId, "MANUAL_TRANSFER")
+                        jurisdictionId, "MANUAL_TRANSFER").stream().filter(paymentSettingsService::isOffered).toList()
                 : List.of();
 
         List<SubscriptionPackage> packages = subscriptionPackageRepository
@@ -133,6 +133,7 @@ public class BillingService {
                         jurisdictionId, "MANUAL_TRANSFER");
 
         return methods.stream()
+                .filter(paymentSettingsService::isOffered)
                 .map(this::toPaymentMethodResponse)
                 .collect(Collectors.toList());
     }
@@ -299,6 +300,10 @@ public class BillingService {
             if (existing.isPresent()) {
                 return toVerificationSubmissionResponse(existing.get(), "Existing payment returned");
             }
+        }
+
+        if (!paymentSettingsService.hasAccountToPayInto(paymentMethod)) {
+            throw new BadRequestException("This payment method is not available at the moment");
         }
 
         Map<String, Object> instructionSnapshot = buildInstructionSnapshot(paymentMethod);

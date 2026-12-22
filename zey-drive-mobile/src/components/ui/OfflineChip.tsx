@@ -14,6 +14,8 @@ export interface OfflineChipProps {
   syncing?: boolean;
   /** Hide the chip when online and synced (default false: always visible). */
   hideWhenOnline?: boolean;
+  /** Short form while online ("Online"); the sync time still shows when offline. */
+  compact?: boolean;
   onPress?: () => void;
   className?: string;
 }
@@ -33,7 +35,7 @@ function relative(t: (k: string, o?: Record<string, unknown>) => string, at: Dat
  *
  * @example <OfflineChip isOnline={isOnline} lastSyncedAt={null} />
  */
-export function OfflineChip({ isOnline, lastSyncedAt, syncing, hideWhenOnline, onPress, className }: OfflineChipProps) {
+export function OfflineChip({ isOnline, lastSyncedAt, syncing, hideWhenOnline, compact, onPress, className }: OfflineChipProps) {
   const { t } = useTranslation();
   const { colors } = useResolvedTheme();
   if (isOnline == null) return null;
@@ -41,7 +43,7 @@ export function OfflineChip({ isOnline, lastSyncedAt, syncing, hideWhenOnline, o
 
   const Glyph = syncing ? RefreshCw : isOnline ? Wifi : CloudOff;
   const label = syncing ? t("sync.syncing") : isOnline ? t("sync.online") : t("sync.offline");
-  const synced = lastSyncedAt ? relative(t, lastSyncedAt) : null;
+  const synced = lastSyncedAt && !(compact && isOnline && !syncing) ? relative(t, lastSyncedAt) : null;
 
   const body = (
     <View

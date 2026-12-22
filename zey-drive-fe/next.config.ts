@@ -10,6 +10,9 @@ const withNextIntl = createNextIntlPlugin('./i18n/request.ts');
 
 const nextConfig: NextConfig = {
 
+  // Self-contained server build for the Docker image (see Dockerfile).
+  output: 'standalone',
+
   images: {
 
     remotePatterns: [

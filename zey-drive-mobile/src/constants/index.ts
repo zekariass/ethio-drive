@@ -29,4 +29,4 @@ export const APP_NAME_AM = "ዜይ ድራይቭ";
 export const SUPPORT_EMAIL = "support@zeydrive.com";
 export const WEBSITE_URL = "https://www.zeydrive.com";
 export const IOS_STORE_URL = "https://apps.apple.com/app/id6770119178";
-export const ANDROID_STORE_URL = "https://play.google.com/store/apps/details?id=com.ethiodrive.app";
+export const ANDROID_STORE_URL = "https://play.google.com/store/apps/details?id=com.zeydrive.app";

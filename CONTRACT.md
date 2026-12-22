@@ -8,7 +8,7 @@ Background is in `IMPLEMENTATION_PLAN.md`; that file explains *why*, this one fi
 
 - **Never run `git commit`, `git push`, `git reset`, `git checkout -- …` or `git clean`.** Leave every change uncommitted. A full backup is at `_backup/pre-phase0-2026-12-11.tgz`.
 - **Keep the user's uncommitted work.** In the backend that is the SMS providers (`module/auth/sms/*`) and verify.et docs. In mobile it is the `reading-material` screens and components, `assets/book-assets/` and `src/config/reading-material/`.
-- **Brand:** display name **"Zey Drive"** (Amharic **"ዜይ ድራይቭ"**). **Do not change** store identifiers: the mobile `com.ethiodrive.app` bundle and package ids, EAS project id, Sentry org. Keep the Java package `com.habeshadrive.theorytest`; renaming it is churn with no user value.
+- **Brand:** display name **"Zey Drive"** (Amharic **"ዜይ ድራይቭ"**). **Do not change** store identifiers: the iOS bundle id and the Android package, both `com.zeydrive.app` (Android renamed from `com.ethiodrive.app` on 2026-12-17 before the first Play upload; iOS on 2026-12-21 before any App Store Connect app existed), EAS project id, Sentry org. Keep the Java package `com.habeshadrive.theorytest`; renaming it is churn with no user value.
 - **Languages:** `am` (source and default), `om` (Afaan Oromoo), `ti` (Tigrinya), `en`. Remove `so` and `ar` and all RTL code paths. Show language names in their own script (አማርኛ, Afaan Oromoo, ትግርኛ, English), **never flags**.
 - **Currency:** ETB, amounts in santim (`amountMinor`).
 - **Payments:** ArifPay is the only online channel. Manual transfer plus verify.et stays as a fallback. Chapa code may stay but is inactive.
@@ -308,6 +308,7 @@ Grading: score = number of correct answers; `passed = score >= passMark`; an una
   - Mock answers are stored locally as attempts but are **not** sent as `PRACTICE_ATTEMPT`; the server learns them from `MOCK_TEST_COMPLETED`.
   - The first `/sync/pull` uses `since=1970-01-01T00:00:00Z`.
   - `mockTests` from pull are kept only for history.
+- **Guest access is off by default (2026-12-15, `AUTH_GUEST_ENABLED=false`).** Signing in is required. A phone already on a guest account is sent to sign-in, and signing in upgrades that account. The offline guest path below applies only when guest access is on.
 - **Offline first launch (decided by M-2):**
   - If `POST /auth/guest` cannot be reached, the app runs as a local guest (`userId = "local:<uuid>"`) and does not call sync or lease.
   - Once online it creates the server guest, then pushes the outbox under that account. Events are therefore never lost, but their `occurredAt` can be days before the account's `created_at`.

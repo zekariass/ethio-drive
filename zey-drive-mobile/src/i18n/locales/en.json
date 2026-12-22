@@ -612,22 +612,14 @@
     "deleteAccount": {
       "title": "Delete Account",
       "button": "Delete Account",
-      "buttonGuest": "Refresh Guest Data",
       "confirmTitle": "Delete Account?",
-      "confirmTitleGuest": "Refresh Guest Data?",
       "confirmBody": "This action cannot be undone. All your data will be permanently deleted, including your profile, progress, and subscription history.",
       "confirmBody2": "Are you sure you want to delete your account?",
-      "confirmBodyGuest": "A new guest session will be created. Your history and progress will be preserved.",
-      "confirmBody2Guest": "Are you sure you want to refresh your guest data?",
       "cancel": "Cancel",
       "delete": "Delete",
-      "deleteGuest": "Refresh",
       "deleting": "Deleting...",
-      "deletingGuest": "Refreshing...",
       "successTitle": "Account Deleted",
-      "successTitleGuest": "Guest Data Refreshed",
       "successMessage": "Your account has been successfully deleted.",
-      "successMessageGuest": "Your guest data has been refreshed. Your history has been preserved.",
       "error": "Failed to delete account. Please try again."
     },
     "changePassword": {
@@ -979,10 +971,6 @@
             "Confirm."
           ],
           "after": "Your profile, progress, flagged questions and devices are deleted. Payment records are kept only as long as Ethiopian law requires."
-        },
-        {
-          "title": "Guest users",
-          "body": "A guest account exists only on this device. “Refresh guest data” clears your guest history and starts a new, empty guest account."
         },
         {
           "title": "Need help?",

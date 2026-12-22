@@ -23,5 +23,5 @@ public class AuthMethodsProperties {
     /** Email + password for learners (register, login, password reset). */
     private boolean email = false;
     /** Use the app without an account. Existing guest sessions keep working when this is turned off. */
-    private boolean guest = true;
+    private boolean guest = false;
 }

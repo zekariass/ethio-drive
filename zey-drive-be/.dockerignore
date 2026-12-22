@@ -1,0 +1,10 @@
+target/
+storage/
+.env
+.env.*
+!.env.example
+.dev-license-key
+.git
+*.log
+effective-pom/
+docs/

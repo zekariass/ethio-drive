@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { View } from "react-native";
 import { useTranslation } from "react-i18next";
 import { useNavigation } from "@react-navigation/native";
@@ -24,8 +24,9 @@ function greetingKey(hour: number): string {
 }
 
 /**
- * Home dashboard (CONTRACT §9): greeting, licence-category switcher, offline chip,
- * exam-readiness ring, continue card, quick actions, daily goal + streak, upgrade.
+ * Home dashboard (CONTRACT §9): greeting, licence-category switcher, offline chip, continue card,
+ * quick actions, exam-readiness ring, daily goal + streak, upgrade. What the learner does most
+ * (continue, the four entry points) comes first so it is visible without scrolling.
  */
 export function HomeScreen() {
   const { t } = useTranslation();
@@ -42,6 +43,15 @@ export function HomeScreen() {
   // Premium comes only from the signed offline lease (CONTRACT §6).
   const isPremium = entitlement.premium;
   const { lcId } = useActiveLicenceCategory();
+
+  // Pull down to sync now.
+  const [refreshing, setRefreshing] = useState(false);
+  const onRefresh = useCallback(() => {
+    setRefreshing(true);
+    Promise.resolve(runSync("manual"))
+      .catch(() => {})
+      .finally(() => setRefreshing(false));
+  }, []);
 
   // Keep the legacy backend language id in step with the chosen UI language.
   const loadSelectedLanguage = useLanguageStore((s) => s.loadSelectedLanguage);
@@ -94,27 +104,31 @@ export function HomeScreen() {
   }, [lcId, navigation, requireAuth, t]);
 
   return (
-    <Screen scroll contentClassName="pt-2">
+    <Screen scroll refreshing={refreshing} onRefresh={onRefresh} contentClassName="pt-2">
       {/* Greeting */}
       <View className="flex-row items-start justify-between gap-3 pt-2">
         <View className="flex-1">
           <Text variant="callout" tone="muted">
             {t(greetingKey(new Date().getHours()))}
           </Text>
-          <Text variant="h1" numberOfLines={1}>
+          <Text variant="h1" numberOfLines={1} accessibilityRole="header">
             {firstName}
           </Text>
         </View>
         <LanguageButton />
       </View>
-      <Text variant="callout" tone="muted" className="mt-1">
-        {t("home.subtitle")}
-      </Text>
+      {/* The tagline only helps a learner who has not started yet. */}
+      {stats.readiness == null ? (
+        <Text variant="callout" tone="muted" className="mt-1">
+          {t("home.subtitle")}
+        </Text>
+      ) : null}
 
       {/* Context row: licence category + connection */}
-      <View className="mt-4 flex-row flex-wrap items-center gap-2">
+      <View className="mt-3 flex-row flex-wrap items-center gap-2">
         <LicenceCategorySwitcher />
         <OfflineChip
+          compact
           isOnline={isOnline}
           lastSyncedAt={stats.lastSyncedAt}
           syncing={stats.syncing}
@@ -123,19 +137,22 @@ export function HomeScreen() {
         {isPremium ? <Badge label={t("home.premiumActive")} tone="accent" icon={Crown} /> : null}
       </View>
 
-      <View className="mt-5 gap-3">
+      <View className="mt-4 gap-3">
         {entitlement.deviceRevoked ? (
           <DeviceRevokedBanner onSignIn={() => navigation.navigate(isGuest ? "SignUpScreen" : "SignInScreen")} />
         ) : null}
         {entitlement.leaseEndingSoon && entitlement.daysLeft != null ? (
           <LeaseCountdownBanner daysLeft={entitlement.daysLeft} onRenew={() => runSync("manual").catch(() => {})} />
         ) : null}
-        <ReadinessCard readiness={stats.readiness} />
         <ContinueCard readingResume={stats.readingResume} />
       </View>
 
       <SectionHeader title={t("home.quickActions")} />
       <QuickActions onPress={onQuickAction} />
+
+      <View className="mt-6">
+        <ReadinessCard readiness={stats.readiness} />
+      </View>
 
       <SectionHeader title={t("home.dailyGoal")} />
       <DailyStats stats={stats} />

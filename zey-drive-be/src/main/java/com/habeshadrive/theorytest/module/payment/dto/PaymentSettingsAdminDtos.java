@@ -42,6 +42,8 @@ public final class PaymentSettingsAdminDtos {
         private int activeMethods;
         /** False when the active online gateway has no API key (e.g. ARIFPAY_API_KEY). */
         private boolean gatewayReady;
+        /** False when no active direct-transfer method has a real account to pay into. */
+        private boolean accountReady;
         /** Offered to learners right now: both switches on and at least one active, configured method. */
         private boolean effective;
     }
@@ -59,6 +61,8 @@ public final class PaymentSettingsAdminDtos {
         private String verificationRail;
         private List<Map<String, Object>> verificationParams;
         private List<Account> receivingAccounts;
+        /** False for a direct-transfer method without a real account: learners don't see it. */
+        private boolean hasAccount;
         /** True when an active receiving account still has placeholder data. */
         private boolean hasPlaceholders;
     }

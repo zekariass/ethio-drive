@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Zey Drive",
-    "slug": "ethio-drive",
+    "slug": "zey-drive",
     "scheme": [
       "zeydrive",
       "ethiodrive"
@@ -17,20 +17,25 @@
       "backgroundColor": "#FFFFFF"
     },
     "ios": {
-      "bundleIdentifier": "com.ethiodrive.app",
+      "bundleIdentifier": "com.zeydrive.app",
       "supportsTablet": true,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
-      "package": "com.ethiodrive.app",
+      "package": "com.zeydrive.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#FFFFFF"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
     },
     "web": {
       "bundler": "metro",
@@ -46,11 +51,30 @@
           "iosUrlScheme": "com.googleusercontent.apps.1059817063826-c4vms2k27bl3vipjbsl4k7bd22gite4e"
         }
       ],
+      "./plugins/withAndroidReleaseOptimizations",
       [
         "@sentry/react-native/expo",
         {
-          "organization": "ethio-drive",
-          "project": "react-native"
+          "organization": "habesha-drive",
+          "project": "zeydrive-mobile",
+          "experimental_android": {
+            "enableAndroidGradlePlugin": true,
+            "includeProguardMapping": true,
+            "autoUploadProguardMapping": true,
+            "uploadNativeSymbols": true,
+            "autoUploadNativeSymbols": true,
+            "includeNativeSources": false
+          }
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true,
+            "useLegacyPackaging": false
+          }
         }
       ],
       "expo-font",
@@ -73,12 +97,13 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "9c94f963-9573-46b4-85ec-3e3711888a22"
+        "projectId": "5ac4a919-3599-4583-bf32-25992d2c3fd6"
       }
     },
     "locales": {
       "am": "./locales/am.json",
       "en": "./locales/en.json"
-    }
+    },
+    "owner": "zekariasn"
   }
 }

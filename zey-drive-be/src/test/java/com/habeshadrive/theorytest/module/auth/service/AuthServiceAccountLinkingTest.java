@@ -206,6 +206,39 @@ class AuthServiceAccountLinkingTest {
         }
 
         @Test
+        @DisplayName("2b. New Google user without a jurisdiction (web sign-in page) is created in the default one")
+        void newGoogleUser_withoutJurisdiction_usesDefaultJurisdiction() {
+            SocialTokenVerifierService.SocialUserInfo googleInfo = SocialTokenVerifierService.SocialUserInfo.builder()
+                    .providerId("google-sub-456")
+                    .email("new@gmail.com")
+                    .fullName("New Google User")
+                    .emailVerified(true)
+                    .build();
+
+            when(socialTokenVerifierService.verifyGoogleToken("google-token")).thenReturn(googleInfo);
+            when(userRepository.findActiveByProviderIdAndAuthProviderInForUpdate(eq("google-sub-456"), anyList()))
+                    .thenReturn(Optional.empty());
+            when(userRepository.findActiveByEmailIgnoreCaseForUpdate("new@gmail.com")).thenReturn(Optional.empty());
+            when(jurisdictionRepository.findByCodeAndDeletedAtIsNull("ET")).thenReturn(Optional.of(jurisdiction));
+            // creating the user's languages looks the resolved jurisdiction up again by id
+            when(jurisdictionRepository.findByIdAndDeletedAtIsNull(1L)).thenReturn(Optional.of(jurisdiction));
+            when(userRepository.save(any(User.class))).thenAnswer(inv -> {
+                User u = inv.getArgument(0);
+                u.setId(UUID.randomUUID());
+                return u;
+            });
+            mockTokenGeneration();
+            mockNewUserCreationDependencies();
+
+            SocialAuthRequest request = SocialAuthRequest.builder().idToken("google-token").build();
+            AuthResponse response = authService.googleLogin(request, null);
+
+            assertThat(response.getAuthProvider()).isEqualTo("google");
+            assertThat(response.getActiveJurisdictionId()).isEqualTo(1L);
+            verify(freeUsageService).createUserFreeUsage(any(UUID.class), eq(1L));
+        }
+
+        @Test
         @DisplayName("3. Deleted Apple user does not block new Apple signup with same provider_id")
         void deletedAppleUser_doesNotBlockNewAppleSignup() {
             String providerId = "apple-sub-123";

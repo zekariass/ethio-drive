@@ -615,22 +615,14 @@
     "deleteAccount": {
       "title": "Herrega Haqi",
       "button": "Herrega Haqi",
-      "buttonGuest": "Odeeffannoo Keessummaa Haaromsi",
       "confirmTitle": "Herrega haquu?",
-      "confirmTitleGuest": "Odeeffannoo keessummaa haaromsuu?",
       "confirmBody": "Gochi kun duubatti hin deebi'u. Piroofaayilii, guddinaa fi seenaa miseensummaa kee dabalatee odeeffannoon kee hundi bara baraan ni haqama.",
       "confirmBody2": "Dhugumaan herrega kee haquu barbaaddaa?",
-      "confirmBodyGuest": "Marsaan keessummaa haaraan ni uumama. Seenaa fi guddinni kee ni eegama.",
-      "confirmBody2Guest": "Dhugumaan odeeffannoo keessummaa kee haaromsuu barbaaddaa?",
       "cancel": "Dhiisi",
       "delete": "Haqi",
-      "deleteGuest": "Haaromsi",
       "deleting": "Haqamaa jira...",
-      "deletingGuest": "Haaromfamaa jira...",
       "successTitle": "Herregni Haqameera",
-      "successTitleGuest": "Odeeffannoon Keessummaa Haaromfameera",
       "successMessage": "Herregni kee milkaa'inaan haqameera.",
-      "successMessageGuest": "Odeeffannoon keessummaa kee haaromfameera. Seenaan kee eegameera.",
       "error": "Herrega haquun hin milkoofne. Maaloo irra deebi'ii yaali."
     },
     "changePassword": {
@@ -789,15 +781,15 @@
       "sendTo": "Maallaqa itti ergitu"
     },
     "verifyReasons": {
-      "amount_mismatch": "The amount on the receipt is not the package price. Send the exact amount.",
-      "wrong_receiver_account": "This receipt was not paid to our account. Check the account details above.",
-      "receipt_not_found": "We could not find this receipt. Check the number and try again.",
-      "invalid_reference": "The receipt number looks wrong. Check it and try again.",
-      "receipt_not_verified": "This receipt could not be verified. Check the details and try again.",
-      "transaction_not_completed": "This transaction is not completed yet.",
-      "transfer_too_old": "This receipt is too old to use.",
-      "duplicate_receipt_consumed": "This receipt was already used for another payment.",
-      "verifier_unavailable": "We could not check your receipt right now. Our team will review it."
+      "amount_mismatch": "Hanga maallaqaa nagahee irra jiru gatii paakeejii waliin wal hin simu. Hanga sirrii ta'e ergi.",
+      "wrong_receiver_account": "Kaffaltiin nagahee kanaa herrega keenyaatti hin ergamne. Odeeffannoo herregaa armaan olii mirkaneeffadhu.",
+      "receipt_not_found": "Nagahee kana argachuu hin dandeenye. Lakkoofsa isaa mirkaneeffadhuutii irra deebi'ii yaali.",
+      "invalid_reference": "Lakkoofsi nagahee sirrii hin fakkaatu. Mirkaneeffadhuutii irra deebi'ii yaali.",
+      "receipt_not_verified": "Nagaheen kun mirkanaa'uu hin dandeenye. Odeeffannoo isaa mirkaneeffadhuutii irra deebi'ii yaali.",
+      "transaction_not_completed": "Daldalli kun ammallee hin xumuramne.",
+      "transfer_too_old": "Nagaheen kun baay'ee turaa waan ta'eef itti fayyadamuun hin danda'amu.",
+      "duplicate_receipt_consumed": "Nagaheen kun duraan kaffaltii biraatiif itti fayyadamameera.",
+      "verifier_unavailable": "Amma nagahee kee mirkaneessuu hin dandeenye. Gareen keenya ni ilaala."
     }
   },
   "sync": {
@@ -984,10 +976,6 @@
           "after": "Piroofaayiliin, guddinni, gaaffiiwwan mallatteeffamanii fi meeshaaleen kee ni haqamu. Galmeen kaffaltii hamma seerri Itoophiyaa barbaadutti qofa kuufama."
         },
         {
-          "title": "Fayyadamtoota keessummaa",
-          "body": "Herregni keessummaa meeshaa kana irratti qofa jira. “Odeeffannoo keessummaa haaromsi” seenaa keessummaa kee haqee herrega keessummaa haaraa, duwwaa jalqaba."
-        },
-        {
           "title": "Gargaarsa barbaaddaa?",
           "body": "Yoo appicha banuu dadhabde, lakkoofsa bilbilaa ykn teessoo imeelii herrega kee irra jiruun support@zeydrive.com irratti imeelii ergi, ykn Piroofaayilii → Gargaarsa & quunnamtii jala jiru unka quunnamtii fayyadami."
         }
@@ -1069,24 +1057,24 @@
     },
     "option": {
       "online": {
-        "title": "Pay online",
-        "desc": "Telebirr, CBE Birr, bank cards and more on the secure ArifPay page"
+        "title": "Toora interneetiin kaffali",
+        "desc": "Telebirr, CBE Birr, kaardii baankii fi kanneen biroo fuula ArifPay amansiisaa irratti"
       },
       "verify": {
-        "title": "Pay and verify",
-        "desc": "Pay our account directly, then verify with your receipt"
+        "title": "Kaffaliitii mirkaneessi",
+        "desc": "Kallattiin herrega keenyaatti kaffaliitii nagahee keetiin mirkaneessi"
       }
     },
     "verify": {
-      "intro": "Send exactly {{amount}} to one of these accounts. Then tap Verify and enter the details from your receipt.",
-      "introNoAmount": "Send the package price to one of these accounts. Then tap Verify and enter the details from your receipt.",
-      "button": "Verify",
-      "submit": "Verify payment",
-      "paidTo": "You paid to",
-      "formHint": "Enter the details exactly as they appear on your receipt or confirmation SMS.",
-      "none": "No account is available for direct payment right now. Please pay online."
+      "intro": "Herrega kana keessaa tokkotti sirriitti {{amount}} ergi. Sana booda «Mirkaneessi» tuqitii odeeffannoo nagahee kee irra jiru galchi.",
+      "introNoAmount": "Herrega kana keessaa tokkotti gatii paakeejii ergi. Sana booda «Mirkaneessi» tuqitii odeeffannoo nagahee kee irra jiru galchi.",
+      "button": "Mirkaneessi",
+      "submit": "Kaffaltii mirkaneessi",
+      "paidTo": "Kan itti kaffalte",
+      "formHint": "Odeeffannoo akkuma nagahee kee ykn SMS mirkaneessaa irratti mul'atutti sirriitti galchi.",
+      "none": "Amma herregni kallattiin itti kaffaltan hin jiru. Maaloo toora interneetiin kaffali."
     },
-    "onlineSecureNote": "Online payments are processed securely by ArifPay."
+    "onlineSecureNote": "Kaffaltiiwwan toora interneetii karaa ArifPay haala amansiisaa ta'een raawwatamu."
   },
   "offline": {
     "gate": {

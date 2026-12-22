@@ -49,3 +49,6 @@ google-eas-service-account-key.json
 
 
 notes.md
+# Google service account keys (secrets; never commit)
+*service-account*.json
+google-*-key.json

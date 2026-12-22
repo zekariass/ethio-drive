@@ -11,10 +11,10 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
 class AuthMethodsServiceTest {
 
     @Test
-    void defaultsArePhoneGoogleAppleGuestOnEmailOff() {
+    void defaultsArePhoneGoogleAppleOnGuestAndEmailOff() {
         var view = new AuthMethodsService(new AuthMethodsProperties()).publicView(60);
         assertThat(view).containsEntry("phone", true).containsEntry("google", true).containsEntry("apple", true)
-                .containsEntry("guest", true).containsEntry("email", false);
+                .containsEntry("guest", false).containsEntry("email", false);
     }
 
     @Test

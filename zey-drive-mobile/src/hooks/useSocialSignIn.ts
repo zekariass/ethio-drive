@@ -8,6 +8,7 @@ import { useAuthStore } from "@/store/auth";
 import { useJurisdictionStore } from "@/store/jurisdiction";
 import { extractAuthError, isProviderConflictError } from "@/utils/validation";
 import { clearUserDataOnSignIn } from "@/utils/dataClear";
+import { isLocalUserId } from "@/services/auth/offlineAuth";
 import type { AuthResponse } from "@/types/auth";
 
 interface UseSocialSignInReturn {
@@ -29,6 +30,8 @@ export function useSocialSignIn(): UseSocialSignInReturn {
   const setAuthFromResponse = useAuthStore((s) => s.setAuthFromResponse);
   const jurisdictionId = useJurisdictionStore((s) => s.jurisdiction?.id ?? null);
   const isGuest = useAuthStore((s) => s.isGuest);
+  // An offline ("local:") guest has no server account to upgrade, so it signs in normally.
+  const isServerGuest = useAuthStore((s) => s.isGuest && !isLocalUserId(s.userId));
 
   const signInWithGoogle = useCallback(async (): Promise<boolean> => {
     setIsLoading(true);
@@ -38,7 +41,7 @@ export function useSocialSignIn(): UseSocialSignInReturn {
       const idToken = await getGoogleIdToken();
 
       let response;
-      if (isGuest) {
+      if (isServerGuest) {
         // Guest → upgrade via POST /auth/upgrade
         response = await upgradeGuestAccount({
           provider: "google",
@@ -53,6 +56,7 @@ export function useSocialSignIn(): UseSocialSignInReturn {
           jurisdictionId,
           languageIds: [],
         });
+        if (isGuest) clearUserDataOnSignIn();
       }
       
       await setAuthFromResponse(response);
@@ -74,7 +78,7 @@ export function useSocialSignIn(): UseSocialSignInReturn {
     } finally {
       setIsLoading(false);
     }
-  }, [setAuthFromResponse, jurisdictionId, isGuest]);
+  }, [setAuthFromResponse, jurisdictionId, isGuest, isServerGuest]);
 
   const signInWithApple = useCallback(async (): Promise<boolean> => {
     setIsLoading(true);
@@ -84,7 +88,7 @@ export function useSocialSignIn(): UseSocialSignInReturn {
       const idToken = await getAppleIdToken();
 
       let response;
-      if (isGuest) {
+      if (isServerGuest) {
         // Guest → upgrade via POST /auth/upgrade
         response = await upgradeGuestAccount({
           provider: "apple",
@@ -99,6 +103,7 @@ export function useSocialSignIn(): UseSocialSignInReturn {
           jurisdictionId,
           languageIds: [],
         });
+        if (isGuest) clearUserDataOnSignIn();
       }
       
       await setAuthFromResponse(response);
@@ -120,7 +125,7 @@ export function useSocialSignIn(): UseSocialSignInReturn {
     } finally {
       setIsLoading(false);
     }
-  }, [setAuthFromResponse, jurisdictionId, isGuest]);
+  }, [setAuthFromResponse, jurisdictionId, isGuest, isServerGuest]);
 
   const clearError = useCallback(() => setError(null), []);
 

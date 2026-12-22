@@ -7,6 +7,7 @@ export { Button, IconButton } from "./Button";
 export type { ButtonProps, ButtonVariant, ButtonSize, IconButtonProps } from "./Button";
 export { Card } from "./Card";
 export type { CardProps, CardVariant } from "./Card";
+export { GradientBackground } from "./GradientBackground";
 export { Screen, ScreenFooter } from "./Screen";
 export type { ScreenProps } from "./Screen";
 export { Header } from "./Header";

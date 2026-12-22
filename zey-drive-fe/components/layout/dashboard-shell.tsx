@@ -97,7 +97,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
   }
 
   const renderSidebarBody = (onNavigate?: () => void) => (
-    <div className="flex h-full flex-col gap-6">
+    <div className="flex min-h-full flex-col gap-6">
       {isAuthenticated && <LicenceSwitcher onChanged={onNavigate} />}
 
       <nav className="space-y-1" aria-label={t('main')}>
@@ -108,16 +108,20 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
         <Link
           href="/pricing"
           onClick={onNavigate}
-          className="group relative overflow-hidden rounded-2xl border border-tip-border bg-highlight-soft p-4 transition-shadow hover:shadow-card"
+          className="group relative block shrink-0 overflow-hidden rounded-2xl border border-tip-border bg-highlight-soft px-3 py-3.5 transition-shadow hover:shadow-card"
         >
-          <div className="flex items-center gap-2 text-highlight-soft-foreground">
-            <Crown className="size-4" />
-            <span className="text-sm font-bold">{t('upgradeTitle')}</span>
+          {/* Same icon + label columns as the menu items above (px-3, 18px icon, gap-3),
+              so the title lines up with them and the text underneath lines up with the title. */}
+          <div className="flex items-center gap-3 text-highlight-soft-foreground">
+            <Crown className="size-[18px] shrink-0" />
+            <span className="text-[15px] font-bold leading-snug">{t('upgradeTitle')}</span>
           </div>
-          <p className="mt-1 text-xs text-highlight-soft-foreground/80">{t('upgradeBody')}</p>
-          <span className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-highlight-soft-foreground">
-            {t('seePlans')} <Sparkles className="size-3.5" />
-          </span>
+          <div className="mt-1.5 pl-[30px]">
+            <p className="text-xs leading-relaxed text-highlight-soft-foreground/80">{t('upgradeBody')}</p>
+            <span className="mt-2.5 inline-flex items-center gap-1.5 text-xs font-bold text-highlight-soft-foreground">
+              {t('seePlans')} <Sparkles className="size-3.5" />
+            </span>
+          </div>
         </Link>
       )}
 

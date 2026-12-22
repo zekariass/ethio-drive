@@ -70,10 +70,10 @@ The full source-issue lists are in the transcriptions' "Transcriber notes" and i
     - Set up the reverse port and relaunch the app:
       ```
       adb reverse tcp:8090 tcp:8090
-      adb shell am force-stop com.ethiodrive.app
+      adb shell am force-stop com.zeydrive.app
       adb shell am start -a android.intent.action.VIEW -d "exp+ethio-drive://expo-development-client/?url=http%3A%2F%2Flocalhost%3A8090"
       ```
-    - Wait about 45–90 s (the swap can be slow), then check the installed pack. Copy `files/SQLite/content.db` and its `-wal` off the phone with `run-as com.ethiodrive.app cat …`, then read `pack_meta` version and `count(*) from sections`.
+    - Wait about 45–90 s (the swap can be slow), then check the installed pack. Copy `files/SQLite/content.db` and its `-wal` off the phone with `run-as com.zeydrive.app cat …`, then read `pack_meta` version and `count(*) from sections`.
     - The Learn tab is at (324, 2110).
     - If the phone is locked, wait for the user. Don't bypass the lock.
     - The user sometimes has a picture-in-picture video open. Leave it alone.

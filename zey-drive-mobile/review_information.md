@@ -1,133 +1,116 @@
-# Apple App Review — Additional Information
+# App Review: Additional Information (Zey Drive)
 
-**App Name:** Ethio Drive
-**Bundle ID:** com.ethiodrive.app
-**Version:** 1.0.8
-
----
-
-## 1. App Overview
-
-Ethio Drive is a driving theory exam preparation app. It offers practice questions (800+), timed mock tests, a traffic sign library, flagged questions, and multilingual study tools. The app supports English, Amharic, Tigrinya, Somali, Arabic, and additional languages.
+> **INTERNAL: delete this box before pasting the rest into App Store Connect / Google Play Console.**
+> Things you must do or decide first:
+> 1. **Demo account.** A reviewer outside Ethiopia cannot receive an Ethiopian SMS code, so phone sign-in cannot be used for review. Create a Google account for review, sign in with it once in the app, then give it paid access in the back office (a manual access grant). Fill in the two `[FILL IN]` lines in section 2.
+> 2. **iPhone payment rule (the main risk).** Paid access is sold through ArifPay and bank/Telebirr transfer, not through Apple In-App Purchase. Apple may reject this under its payment rules (guideline 3.1.1), and may also ask for Sign in with Apple next to Google sign-in (guideline 4.8). Check the current rules for your case before submitting to Apple. Google Play is the lower-risk first release. This file does not claim an exemption; do not add one unless you have confirmed it.
+> 3. **Sign in with Apple** is switched off on the server (`AUTH_APPLE_ENABLED=false`) until `APPLE_CLIENT_ID` and the Apple Services ID exist.
+> 4. Check the version and the numbers (questions, signs) below against the build you submit.
 
 ---
 
-## 2. Account & Authentication
-
-The app provides multiple authentication options:
-
-- **Email sign-up / sign-in**
-- **Sign in with Apple**
-- **Sign in with Google**
-- **Continue as Guest**
-
-### Guest User
-
-- Users can start using the app immediately without creating an account by selecting "Continue as Guest."
-- A guest user is a real user created on the backend. Guest users can access all app features and can also subscribe to premium plans.
-- The only limitation of a guest account is that the user cannot access the same account on other devices (no cross-device sync).
-- Guest users can upgrade to a registered account at any time to enable cross-device syncing.
-
-### Demo Account (Provided for Review)
-
-The demo credentials provided in App Store Connect belong to a registered user with an active subscription purchased on another platform (web/Stripe). This subscription is provided for review convenience so the reviewer can see the full unlocked experience.
-
-> **Important:** To test the subscription purchase and paywall flow, the reviewer must first **sign out** of the demo account and then either **continue as guest** or **create a new account**. The demo account's existing subscription will bypass the paywall.
+**App name:** Zey Drive
+**Bundle ID / package name:** com.zeydrive.app
+**Version:** 1.0.0
 
 ---
 
-## 3. Subscription Information
+## 1. App overview
 
-### Subscription Product Groups
+Zey Drive helps people in Ethiopia prepare for the driving **theory** test. It contains:
 
-The app offers two subscription product groups via In-App Purchase:
+- A reading course in 10 chapters (traffic rules, signs, vehicle care, safe driving, and more).
+- About 3,600 practice questions, with explanations.
+- Timed mock tests that follow the real test format.
+- A traffic-sign library with pictures (in the Learn tab).
+- Flagged questions and a "my mistakes" list for revision.
 
-1. **With Translation Access** — Unlocks all premium features plus question and content translation into the user's selected language.
-2. **Without Translation (Basic Access)** — Unlocks all premium features without translation capability.
+The course text and questions are in **Amharic**. The app menus are available in English, Amharic, Afaan Oromoo and Tigrinya. Most content works **offline** after the first download.
 
-### Features Locked Behind Subscription
-
-The following features require an active subscription to access:
-
-- **Practice Questions** (locked question categories)
-- **Mock Tests**
-
-When a user without an active subscription attempts to access a locked feature, the app presents the paywall screen showing available subscription plans.
-
-### Subscription Management
-
-- **RevenueCat** is used as the mobile subscription orchestration layer. All purchases and entitlement checks go through RevenueCat, which communicates with the App Store.
-- The app does **not** use any external payment mechanism for digital content. All in-app purchases go through Apple's In-App Purchase system.
-
-### Restore Purchases
-
-The "Restore Purchases" option is available in three locations:
-
-1. **Profile screen**
-2. **Settings screen**
-3. **Paywall screen**
-
-This allows users to restore previously purchased active subscriptions on a new device or after reinstalling the app.
-
-### Manage Subscription
-
-The app provides a "Manage Subscription" link in both the **Profile** and **Settings** screens. Tapping this link opens Apple's native subscription management screen, where the user can manage their subscription.
+The app does not use the camera, location, contacts or microphone.
 
 ---
 
-## 4. How to Test the Subscription Flow
+## 2. Signing in
 
-1. **Sign out** of the provided demo account (or launch the app fresh).
-2. Choose **"Continue as Guest"** or **create a new account** (email, Apple, or Google).
-3. Navigate to a locked feature (e.g., Mock Test, a locked question category) or open profile screen or paywall screen by tapping pricing from home screen.
-4. The app will display the **paywall** with the two subscription offerings.
-5. Select a plan to initiate the purchase flow via the App Store sandbox.
-6. After purchase, the locked features will unlock immediately.
-7. To test restore, navigate to **Profile**, **Settings**, or the **Paywall** and tap **"Restore Purchases."**
-8. To test subscription management, navigate to **Profile** or **Settings** and tap **"Manage Subscription"** to open Apple's subscription management screen.
+There are two ways in:
 
----
+- **Phone number + SMS code** (the main way for users in Ethiopia).
+- **Sign in with Google.**
 
-## 5. Features Requiring a User Account
+Email sign-up and guest mode are not offered in this version.
 
-The following features require the user to have an account (guest or registered):
+### Demo account for review
 
-- **Practice Questions**
-- **Mock Tests**
-- **Traffic Signs**
-- **Flagged Questions**
-- **Profile**
+Phone sign-in needs an Ethiopian mobile number, so please use Google sign-in:
 
-A guest user is treated as a fully functional user on the backend and can access all of the above features. The difference between guest and registered is solely cross-device syncing capability.
+- **Google account:** `[FILL IN: review Google account email]`
+- **Password:** `[FILL IN: password]`
 
----
+This account has paid access already, so every chapter, all practice questions and all mock tests are unlocked.
 
-## 6. Additional App Features
+To see what a new, unpaid user sees, sign in with any other Google account. It starts on the free tier.
 
-- **Theme Setting:** The app supports light and dark mode. The theme can be changed from the **Settings** screen.
-- **Multilingual Support:** Users can switch the app language at any time. Current supported languages include English, Amharic, Tigrinya, Somali, and Arabic.
-- **Offline-Friendly:** The app caches content for a smooth offline study experience where possible.
+### Deleting an account
+
+A user can delete their account in the app (Profile tab, then Delete Account). It is also described at https://www.zeydrive.com/en/account-deletion
 
 ---
 
-## 7. Links
+## 3. What is free and what is paid
 
-- **Terms of Use:** https://www.ethiodrive.com/terms
-- **Privacy Policy:** https://www.ethiodrive.com/privacy
+**Free:** chapter 1 of the course, the practice questions on traffic signs, and one mock test.
+
+**Paid:** the other nine chapters, the remaining practice questions and the other mock tests. When a user opens something locked, the app shows a screen with the available packages. Prices are shown in Ethiopian birr (ETB) before the user pays.
+
+### How a user pays
+
+The app offers two options, both processed outside the App Store:
+
+1. **Pay online.** The user is taken to the secure ArifPay page (Telebirr and other local channels) and returns to the app.
+2. **Pay and verify.** The user sends the exact amount by bank or Telebirr transfer to a listed account, then enters the receipt reference in the app. The reference is checked automatically against the bank's record, and access is activated when it matches.
+
+The app does not use Apple In-App Purchase or Google Play Billing. Access is tied to the user's account, so signing in again on another device restores it. There is nothing to "restore" from the store; "Restore purchases" in Settings refreshes the user's access from the server.
 
 ---
 
-## 8. Summary for Reviewers
+## 4. How to test
+
+1. Open the app and sign in with the demo Google account above. Everything is unlocked.
+2. Open the **Practice** tab, pick any topic, and answer a few questions.
+3. Open the **Mock test** tab and start a test. It runs against a timer and ends with a result.
+4. Open the **Learn** tab and read any chapter.
+5. In the **Learn** tab, open the traffic signs card and browse the signs.
+6. Sign out, then sign in with a different Google account to see the free tier and the package screen. (Completing a payment needs an Ethiopian bank or Telebirr account, so it cannot be tested from outside Ethiopia.)
+
+---
+
+## 5. Other features
+
+- **Light and dark mode** (Settings).
+- **Language:** the app menus can be changed at any time (Settings).
+- **Support:** a contact form and "My messages" inside the app; support@zeydrive.com.
+
+---
+
+## 6. Links
+
+- **Terms of Use:** https://www.zeydrive.com/en/terms
+- **Privacy Policy:** https://www.zeydrive.com/en/privacy
+- **Account deletion:** https://www.zeydrive.com/en/account-deletion
+- **Support:** support@zeydrive.com
+
+---
+
+## 7. Summary for reviewers
 
 | Item | Detail |
 |---|---|
-| Guest access available | Yes — full functionality, no sign-up required |
-| Guest can subscribe | Yes — through Apple In-App Purchase |
-| Guest upgrade to registered | Yes — enables cross-device sync |
-| Subscription required for | Practice Questions, Mock Tests |
-| Subscription product groups | 2 (With Translation, Without Translation) |
-| Restore Purchases locations | Profile, Settings, Paywall |
-| Manage Subscription locations | Profile, Settings |
-| Sign-in options | Email, Apple, Google, Guest |
-| Demo account has existing subscription | Yes — sign out first to test paywall flow |
-| External payment for digital content | No — Apple IAP only on mobile |
+| Sign-in options | Phone + SMS code, Google |
+| Demo account | Google account in section 2 (paid access already granted) |
+| Guest mode | Not offered |
+| Free content | Chapter 1, sign practice questions, 1 mock test |
+| Paid content | Other chapters, other practice questions, other mock tests |
+| Payment | ArifPay (online) and bank/Telebirr transfer with receipt check; no store billing |
+| Account deletion | In the app (Profile) and on the website |
+| Content language | Amharic (menus in English, Amharic, Oromo, Tigrinya) |

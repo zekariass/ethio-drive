@@ -13,7 +13,7 @@ const ACTIONS: { key: QuickActionKey; icon: LucideIcon; tone: "primary" | "accen
   { key: "signs", icon: Signpost, tone: "info", label: "home.actionSigns" },
 ];
 
-/** 2×2 grid of large entry tiles: read, practise, mock test, traffic signs. */
+/** 2×2 grid of entry tiles (icon beside the label): read, practise, mock test, traffic signs. */
 export function QuickActions({ onPress }: { onPress: (key: QuickActionKey) => void }) {
   const { t } = useTranslation();
   return (
@@ -24,11 +24,11 @@ export function QuickActions({ onPress }: { onPress: (key: QuickActionKey) => vo
           accessibilityRole="button"
           accessibilityLabel={t(a.label)}
           onPress={() => onPress(a.key)}
-          className="min-h-[104px] w-[48.5%] justify-between rounded-card border border-line/60 bg-surface p-4 dark:border-line-dark dark:bg-surface-dark active:opacity-80"
+          className="min-h-[76px] w-[48.5%] flex-row items-center gap-3 rounded-card border border-line/60 bg-surface p-3 dark:border-line-dark dark:bg-surface-dark active:opacity-80"
           style={shadows.sm}
         >
           <IconTile icon={a.icon} tone={a.tone} size={44} />
-          <Text variant="label" className="mt-3" numberOfLines={2}>
+          <Text variant="label" className="flex-1" numberOfLines={3}>
             {t(a.label)}
           </Text>
         </Pressable>

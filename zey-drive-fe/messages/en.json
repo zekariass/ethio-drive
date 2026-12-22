@@ -593,7 +593,7 @@
   "pricing": {
     "eyebrow": "Plans",
     "title": "One payment. Everything unlocked.",
-    "subtitle": "No subscriptions and no auto-renewal. Pay once with Telebirr or any ArifPay method and study until your exam.",
+    "subtitle": "No subscriptions and no auto-renewal. Pay once, online or by sending the money to our Telebirr or bank account, and study until your exam.",
     "periodLifetime": "One-time payment, lifetime access",
     "periodMonths": "{count, plural, =1 {for 1 month} other {for # months}}",
     "perMonth": "Only {price} a month",
@@ -621,9 +621,9 @@
     "activeLifetime": "You have lifetime access.",
     "extendHint": "Buying again adds time to your current plan.",
     "trustSecureTitle": "Secure payment",
-    "trustSecureBody": "Payments are processed by ArifPay. We never see your PIN or card number.",
-    "trustTelebirrTitle": "Telebirr in seconds",
-    "trustTelebirrBody": "Approve the payment from a prompt on your phone, even on a slow connection.",
+    "trustSecureBody": "Online payments go through ArifPay, and direct transfers are checked against the bank's or Telebirr's own record. We never see your PIN or card number.",
+    "trustTelebirrTitle": "Telebirr or your bank",
+    "trustTelebirrBody": "Pay online, or send the money directly and enter the transaction number from your receipt.",
     "trustNoRenewTitle": "No surprise charges",
     "trustNoRenewBody": "Plans never renew automatically. We remind you before access ends.",
     "faqTitle": "Questions about payment",
@@ -670,7 +670,49 @@
     "errorNetwork": "No connection. Check your internet and try again.",
     "errorAuth": "Your session has expired. Please sign in again.",
     "errorUnavailable": "Online payment is not available right now. Please try again later or contact us.",
-    "errorGeneric": "We couldn't start the payment. Please try again."
+    "errorGeneric": "We couldn't start the payment. Please try again.",
+    "errorExpired": "This payment has expired. Please try again.",
+    "verificationFailed": "Payment verification failed. Please check your details and try again.",
+    "verify": {
+      "optionTitle": "Pay and verify",
+      "optionBody": "Pay our account directly, then verify with your receipt",
+      "intro": "Send exactly {amount} to one of these accounts. Then click Verify and enter the details from your receipt.",
+      "none": "No account is available for direct payment right now. Please pay online.",
+      "button": "Verify",
+      "submit": "Verify payment",
+      "paidTo": "You paid to",
+      "formHint": "Enter the details exactly as they appear on your receipt or confirmation SMS.",
+      "noParams": "This payment method has no verification fields. Please choose another one.",
+      "back": "Back",
+      "bank": "Bank",
+      "accountNumber": "Account number",
+      "phone": "Phone number",
+      "accountName": "Account name",
+      "copy": "Copy"
+    },
+    "validation": {
+      "required": "{field} is required",
+      "minLength": "{field} must be at least {min} characters",
+      "maxLength": "{field} must be at most {max} characters",
+      "invalid": "{field} format is invalid",
+      "noParams": "This payment method has no verification fields. Please choose another one."
+    },
+    "fieldHint": {
+      "range": "{min}–{max} characters",
+      "min": "At least {min} characters",
+      "max": "Up to {max} characters"
+    },
+    "reasons": {
+      "amount_mismatch": "The amount on the receipt is not the package price. Send the exact amount.",
+      "wrong_receiver_account": "This receipt was not paid to our account. Check the account details above.",
+      "receipt_not_found": "We could not find this receipt. Check the number and try again.",
+      "invalid_reference": "The receipt number looks wrong. Check it and try again.",
+      "receipt_not_verified": "This receipt could not be verified. Check the details and try again.",
+      "transaction_not_completed": "This transaction is not completed yet.",
+      "transfer_too_old": "This receipt is too old to use.",
+      "duplicate_receipt_consumed": "This receipt was already used for another payment.",
+      "verifier_unavailable": "We could not check your receipt right now. Our team will review it."
+    }
   },
   "paymentReturn": {
     "pendingTitle": "Confirming your payment…",
@@ -769,7 +811,7 @@
       },
       "payment": {
         "q": "How do I pay?",
-        "a": "With Telebirr directly, or with CBE Birr, M-Pesa, bank cards and more through ArifPay. Each plan is a one-time payment."
+        "a": "Two ways: online through ArifPay (Telebirr, CBE Birr, M-Pesa, bank cards and more), or by sending the money directly to our Telebirr or bank account and entering the details from your receipt. Each plan is a one-time payment."
       },
       "devices": {
         "q": "Can I use one account on several devices?",
@@ -788,7 +830,7 @@
     "welcomeName": "Welcome back, {name}",
     "studyingFor": "Studying for:",
     "upgradeTitle": "Unlock every topic and unlimited mock tests",
-    "upgradeBody": "One payment, no auto-renewal. Pay with Telebirr in seconds.",
+    "upgradeBody": "One payment, no auto-renewal. Pay with Telebirr or your bank.",
     "upgradeCta": "See plans",
     "premiumUntil": "Premium is active until {date}.",
     "premiumLifetime": "You have lifetime Premium access.",
@@ -898,9 +940,6 @@
     "deletedProgress": "Your learning progress, practice history and mock test results",
     "deletedPreferences": "Your saved settings, such as language and licence category",
     "retentionNote": "Deleting your account can't be undone. Records we must keep by law, such as payment records, are kept only as long as the law requires.",
-    "guestTitle": "Guest users (mobile app only)",
-    "guestBody1": "Guest mode is only available in the Zey Drive mobile app. There are no guest accounts on the website.",
-    "guestBody2": "Guests can reset their history in the app. This clears the existing guest history data and automatically creates a new, empty guest account.",
     "helpTitle": "Need help?",
     "helpBody": "If you run into a problem, or can't open the app or website, email us from the address linked to your account and we'll help you delete it.",
     "contactForm": "Use the contact form",
@@ -1038,7 +1077,7 @@
   "legal": {
     "eyebrow": "Legal",
     "lastUpdated": "Last updated: {date}",
-    "updatedDate": "11 December 2026",
+    "updatedDate": "21 December 2026",
     "contents": "Contents",
     "questionsTitle": "Questions about this document?",
     "questionsBody": "Write to us at {email} and our team will reply as soon as possible. You can also use our [contact page](/contact).",
@@ -1105,7 +1144,7 @@
         ],
         "items": [
           "Online payments are processed by our payment partner ArifPay, which supports Telebirr, CBE Birr, bank cards and other payment methods. Your payment is also subject to the terms of ArifPay and of the payment method you choose.",
-          "If online payment is not available to you, you may pay by bank transfer and submit your receipt in the app. Your pass is activated after we have verified the receipt, which may take some time.",
+          "You can also pay directly into one of our Telebirr or bank accounts and then enter the details from your receipt, such as the transaction number, in the app or on the website. We check the receipt through our receipt-verification provider or, where it cannot be checked automatically, by hand. Your pass is activated once the payment is confirmed; a check by hand may take some time. You must send the exact price of the pass to an account we show you: a receipt for a payment to another account, for a different amount, or that was already used for another payment cannot be accepted.",
           "Zey Drive never receives or stores your full card number, your mobile-wallet PIN or your banking password.",
           "Passes do not renew automatically and you will never be charged without your action. When a pass expires, your account returns to the free plan and your progress is kept. You are charged again only if you choose to buy a new pass."
         ]
@@ -1225,7 +1264,7 @@
         "items": [
           "Account information: your name if you provide it, your email address or phone number, your password (stored only in encrypted, hashed form) and your preferred language.",
           "Learning data: your practice progress, mock-test results and scores, flagged questions and related study activity.",
-          "Payment information: the pass you bought, the amount, date, transaction reference and payment status we receive from ArifPay, and, for bank transfers, the receipt you upload. We never see your full card number or your mobile-wallet credentials.",
+          "Payment information: the pass you bought, the amount, date, transaction reference and payment status. For online payments we receive this from ArifPay. For direct transfers we keep the receipt details you enter (such as the transaction number and, for some banks, the last digits of the account you paid from) and the transfer details that the bank or mobile-money provider confirms, such as the amount, the date and the names and account numbers of the sender and the receiver. We never see your full card number or your mobile-wallet credentials.",
           "Device information: device identifier and model, operating system and app version, used to manage offline licence leases and device limits.",
           "Technical and diagnostic data: IP address, browser type, the screens you use, crash reports and error logs.",
           "Communications: messages you send to our support team and our replies."
@@ -1240,7 +1279,7 @@
         "items": [
           "create and manage your account and synchronise your progress across the web and mobile apps;",
           "show your progress and test results and help you focus on the topics you need to practise;",
-          "process payments, activate passes and verify bank-transfer receipts;",
+          "process payments, activate passes and verify direct-transfer receipts;",
           "manage offline licences and enforce device limits;",
           "send you service messages and, if you allow it, push notifications;",
           "diagnose crashes, fix errors and improve our content and features;",
@@ -1264,6 +1303,7 @@
         "items": [
           "cloud hosting providers that store and run the Service on our behalf;",
           "ArifPay and the payment providers connected to it, such as Telebirr, CBE Birr, banks and card networks, to process your payments;",
+          "Veritas, our receipt-verification provider, which receives the receipt details you enter for a direct transfer and checks them with your bank or mobile-money provider;",
           "analytics and error-monitoring services, including Sentry, which receive crash diagnostics and technical data;",
           "notification services provided by mobile platforms, such as Google and Apple, to deliver push notifications; and",
           "public authorities, where we are required to do so by law or need to protect the rights and safety of our users or of Zey Drive."

@@ -11,6 +11,7 @@ import { BottomTabBarHeightContext } from "@react-navigation/bottom-tabs";
 import { SafeAreaView, type Edge } from "react-native-safe-area-context";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { cn } from "./cn";
+import { GradientBackground } from "./GradientBackground";
 
 export interface ScreenProps {
   children: ReactNode;
@@ -64,7 +65,8 @@ export function Screen({
   const { colors } = useResolvedTheme();
   const insideTabs = useContext(BottomTabBarHeightContext) !== undefined;
   const safeEdges: Edge[] = edges ?? (insideTabs ? ["top"] : ["top", "bottom"]);
-  const bg = background === "canvas" ? "bg-canvas dark:bg-canvas-dark" : "bg-surface dark:bg-surface-dark";
+  const isCanvas = background === "canvas";
+  const bg = isCanvas ? "bg-canvas dark:bg-canvas-dark" : "bg-surface dark:bg-surface-dark";
   const pad = padded ? "px-screen" : "";
 
   const body = scroll ? (
@@ -101,6 +103,7 @@ export function Screen({
 
   return (
     <SafeAreaView edges={safeEdges} className={cn("flex-1", bg, className)}>
+      {isCanvas ? <GradientBackground /> : null}
       {keyboard ? (
         <KeyboardAvoidingView className="flex-1" behavior={Platform.OS === "ios" ? "padding" : undefined}>
           {inner}

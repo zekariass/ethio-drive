@@ -933,13 +933,10 @@ public class AuthService {
             throw new BadRequestException("Apple Sign-In did not provide an email. Please ensure you share your email with the app.");
         }
 
-        // Step 4: No existing user found — create new social user
-        if (jurisdictionId == null) {
-            throw new BadRequestException("Jurisdiction ID is required for new social sign-up");
-        }
-
-        var jurisdiction = jurisdictionRepository.findByIdAndDeletedAtIsNull(jurisdictionId)
-                .orElseThrow(() -> new BadRequestException("Invalid jurisdiction ID"));
+        // Step 4: No existing user found — create new social user. Like phone sign-in, a missing
+        // jurisdiction means the default one (Ethiopia): the web "Sign in" page has no country picker,
+        // and one Google button must both sign in and sign up.
+        var jurisdiction = resolveJurisdiction(jurisdictionId);
 
         User user = User.builder()
                 .email(socialInfo.getEmail())
@@ -954,8 +951,8 @@ public class AuthService {
         user = userRepository.save(user);
         log.info("{} user created with ID: {}", provider, user.getId());
 
-        setupUserJurisdictionAndSettings(user, jurisdiction, jurisdictionId, languageIds);
-        freeUsageService.createUserFreeUsage(user.getId(), jurisdictionId);
+        setupUserJurisdictionAndSettings(user, jurisdiction, jurisdiction.getId(), languageIds);
+        freeUsageService.createUserFreeUsage(user.getId(), jurisdiction.getId());
         userRepository.flush();
 
         UserJurisdiction activeJurisdiction = userJurisdictionRepository

@@ -17,10 +17,18 @@ class VeritasAdapterTest {
             new VeritasAdapter(new RestTemplateBuilder(), new ObjectMapper(), new VeritasProperties());
 
     @Test
+    void newerCbeReceiptCodesAndLinksKeepTheirCase() {
+        for (String ref : new String[] {"aB3dEf9Gh2Jk", "https://mbreciept.cbe.com.et/aB3dEf9Gh2"}) {
+            var call = adapter.buildCall(new VeritasAdapter.Submission("CBE", " " + ref + " ", null, null));
+            assertThat(call.body()).containsEntry("reference", ref);
+        }
+    }
+
+    @Test
     void buildsTheRouteAndBodyPerRail() {
-        var cbe = adapter.buildCall(new VeritasAdapter.Submission("CBE", " ft24abc ", "1234-5678", null));
+        var cbe = adapter.buildCall(new VeritasAdapter.Submission("CBE", " ft24123abc ", "1234-5678", null));
         assertThat(cbe.path()).isEqualTo("/verify-cbe");
-        assertThat(cbe.body()).containsEntry("reference", "FT24ABC").containsEntry("accountSuffix", "12345678");
+        assertThat(cbe.body()).containsEntry("reference", "FT24123ABC").containsEntry("accountSuffix", "12345678");
 
         var birr = adapter.buildCall(new VeritasAdapter.Submission("CBE_BIRR", "ab12", null, "0911 223344"));
         assertThat(birr.path()).isEqualTo("/verify-cbebirr");

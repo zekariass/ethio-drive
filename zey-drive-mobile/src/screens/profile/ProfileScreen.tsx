@@ -12,7 +12,6 @@ import {
   LifeBuoy,
   LogOut,
   Palette,
-  RotateCcw,
   Share2,
   ShieldCheck,
   UserX,
@@ -31,7 +30,6 @@ import { useLogout } from "@/hooks/useLogout";
 import { useSubscription } from "@/hooks/useSubscription";
 import { resolveAuthCase } from "@/services/subscriptionService";
 import { deleteAccount } from "@/api/profile";
-import { appStorage } from "@/utils/appStorage";
 import { SUPPORTED_LANGUAGES } from "@/i18n";
 import { ANDROID_STORE_URL, APP_NAME, APP_VERSION, IOS_STORE_URL } from "@/constants";
 import { goToTab } from "@/navigation/helpers";
@@ -113,28 +111,18 @@ export function ProfileScreen() {
     try {
       await deleteAccount();
       setShowDelete(false);
-      if (isGuest) {
-        // Keep the old guest id so its history can be migrated to the new guest.
-        const { userId } = useAuthStore.getState();
-        if (userId) await appStorage.setItem(appStorage.KEYS.PENDING_MIGRATION_OLD_USER_ID, userId);
-        // useJurisdictionFlow re-creates a guest automatically.
-        await useAuthStore.getState().markNeedsGuestRecreate();
-        goToTab(navigation, "Home");
-        Alert.alert(t("profile.deleteAccount.successTitleGuest"), t("profile.deleteAccount.successMessageGuest"));
-      } else {
-        await tokenService.clearTokens();
-        await sessionStorage.clearSessionMetadata();
-        goToTab(navigation, "Home");
-        navigation.navigate("SignInScreen");
-        Alert.alert(t("profile.deleteAccount.successTitle"), t("profile.deleteAccount.successMessage"));
-      }
+      await tokenService.clearTokens();
+      await sessionStorage.clearSessionMetadata();
+      goToTab(navigation, "Home");
+      navigation.navigate("SignInScreen");
+      Alert.alert(t("profile.deleteAccount.successTitle"), t("profile.deleteAccount.successMessage"));
     } catch (e: unknown) {
       const message = e instanceof Error ? e.message : t("profile.deleteAccount.error");
       Alert.alert(t("profile.common.error"), message);
     } finally {
       setIsDeleting(false);
     }
-  }, [isGuest, navigation, t]);
+  }, [navigation, t]);
 
   if (!isAuthenticated) return null;
 
@@ -212,27 +200,29 @@ export function ProfileScreen() {
         <ListItem icon={Heart} title={t("info.acknowledgements")} onPress={() => navigation.navigate("Acknowledgements")} />
       </Card>
 
-      <SectionHeader title={t("profile.sectionAccount")} />
-      <Card padding="none">
-        {canChangePassword ? (
-          <ListItem
-            icon={KeyRound}
-            title={t("profile.changePassword.title")}
-            onPress={() => navigation.navigate("ChangePassword")}
-            divider
-          />
-        ) : null}
-        {!isGuest ? (
-          <ListItem icon={LogOut} title={t("profile.logout.title")} onPress={() => setShowLogout(true)} destructive divider />
-        ) : null}
-        <ListItem
-          icon={isGuest ? RotateCcw : UserX}
-          title={isGuest ? t("profile.deleteAccount.buttonGuest") : t("profile.deleteAccount.button")}
-          onPress={() => setShowDelete(true)}
-          destructive
-          disabled={isDeleting}
-        />
-      </Card>
+      {!isGuest ? (
+        <>
+          <SectionHeader title={t("profile.sectionAccount")} />
+          <Card padding="none">
+            {canChangePassword ? (
+              <ListItem
+                icon={KeyRound}
+                title={t("profile.changePassword.title")}
+                onPress={() => navigation.navigate("ChangePassword")}
+                divider
+              />
+            ) : null}
+            <ListItem icon={LogOut} title={t("profile.logout.title")} onPress={() => setShowLogout(true)} destructive divider />
+            <ListItem
+              icon={UserX}
+              title={t("profile.deleteAccount.button")}
+              onPress={() => setShowDelete(true)}
+              destructive
+              disabled={isDeleting}
+            />
+          </Card>
+        </>
+      ) : null}
 
       <Text variant="caption" tone="subtle" align="center" className="mt-8">
         {t("common.appName")} · {t("common.version", { version: APP_VERSION })}
@@ -245,7 +235,6 @@ export function ProfileScreen() {
         onCancel={() => setShowDelete(false)}
         onConfirm={handleDeleteAccount}
         isDeleting={isDeleting}
-        isGuest={isGuest}
       />
     </Screen>
   );

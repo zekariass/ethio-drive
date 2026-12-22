@@ -12,7 +12,7 @@ export interface AuthMethods {
   guest: boolean
 }
 
-const DEFAULTS: AuthMethods = { phone: true, google: true, apple: true, email: false, guest: true }
+const DEFAULTS: AuthMethods = { phone: true, google: true, apple: true, email: false, guest: false }
 
 let cache: AuthMethods | null = null
 

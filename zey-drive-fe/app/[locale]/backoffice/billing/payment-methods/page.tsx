@@ -151,6 +151,12 @@ export default function PaymentMethodsPage() {
             The active gateway has no API key on the server (ARIFPAY_API_KEY), so learners don’t see “Pay online”.
           </p>
         )}
+        {!ch.accountReady && (
+          <p className="mb-3 flex items-center gap-2 rounded-lg bg-highlight-soft p-2 text-xs text-highlight-soft-foreground">
+            <AlertTriangle className="size-4 shrink-0" />
+            No active method has a real account to pay into, so learners don’t see “Pay and verify”.
+          </p>
+        )}
         {ch.enabled && ch.configEnabled && ch.activeMethods === 0 && (
           <p className="mb-3 flex items-center gap-2 rounded-lg bg-highlight-soft p-2 text-xs text-highlight-soft-foreground">
             <AlertTriangle className="size-4 shrink-0" />
@@ -180,6 +186,7 @@ export default function PaymentMethodsPage() {
                       ? <Pill tone="ok">Veritas: {RAIL_LABELS[m.verificationRail] ?? m.verificationRail}</Pill>
                       : <Pill tone="warn">admin review only</Pill>)}
                     {!m.isActive && <Pill tone="off">inactive</Pill>}
+                    {m.isActive && !m.hasAccount && <Pill tone="warn">hidden from learners: no account</Pill>}
                     {m.hasPlaceholders && <Pill tone="warn"><AlertTriangle className="size-3" /> placeholder details</Pill>}
                   </div>
                 </div>

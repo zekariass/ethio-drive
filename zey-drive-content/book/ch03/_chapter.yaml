@@ -2,5 +2,5 @@ code: ch03
 number: "3"
 title: { am: "መሰረታዊ የተሽከርካሪ ቴክኒክ ትምህርት" }
 sort: 30
-isFree: true   # TEMP (testing): all chapters free. Revert to false before release; only ch01 should be free.
+isFree: false
 licenceCategories: []

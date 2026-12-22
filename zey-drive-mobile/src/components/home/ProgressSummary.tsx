@@ -10,7 +10,7 @@ export function ReadinessCard({ readiness }: { readiness: number | null }) {
   const tone = readiness == null ? "primary" : readiness >= 0.8 ? "success" : readiness >= 0.5 ? "primary" : "accent";
   return (
     <Card className="flex-row items-center gap-4">
-      <ProgressRing value={readiness} size={104} strokeWidth={10} tone={tone} label={t("home.readinessLabel")} />
+      <ProgressRing value={readiness} size={92} strokeWidth={9} tone={tone} label={t("home.readinessLabel")} />
       <View className="flex-1">
         <Text variant="h3">{t("home.readinessTitle")}</Text>
         <Text variant="callout" tone="muted" className="mt-1">

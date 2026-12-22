@@ -248,9 +248,9 @@ export function useJurisdictionFlow() {
   // M-2: a local (offline) guest becomes a server guest as soon as we are online.
   const currentUserId = useAuthStore((st) => st.userId);
   useEffect(() => {
-    if (!jurisdiction || isOnline !== true || !isLocalUserId(currentUserId)) return;
+    if (!guestEnabled || !jurisdiction || isOnline !== true || !isLocalUserId(currentUserId)) return;
     upgradeLocalGuest(jurisdiction.id).catch(() => {});
-  }, [jurisdiction, isOnline, currentUserId]);
+  }, [guestEnabled, jurisdiction, isOnline, currentUserId]);
 
   const handleRetryGuest = () => {
     if (jurisdiction) {
@@ -296,7 +296,7 @@ export function useJurisdictionFlow() {
   };
 }
 
-function deriveFlowState(
+export function deriveFlowState(
   isLoaded: boolean,
   hasJurisdiction: boolean,
   isAuthenticated: boolean,
@@ -315,8 +315,12 @@ function deriveFlowState(
   // Storage not loaded yet or auth state still loading
   if (!isLoaded || authLoading) return "loading";
 
-  // CASE A: Have jurisdiction + already authenticated → ready
-  if (hasJurisdiction && isAuthenticated) return "ready";
+  // CASE A: Have jurisdiction + already authenticated → ready.
+  // Guest access off: a phone still on a guest account must sign in first. The guest session
+  // is kept, so signing in upgrades that account and its progress carries over.
+  if (hasJurisdiction && isAuthenticated) {
+    return userType === "guest" && methodsLoaded && !guestEnabled ? "signInRequired" : "ready";
+  }
 
   // Session refresh in progress (an existing guest or user session)
   if (hasJurisdiction && refreshing) return "authenticating";
@@ -325,8 +329,8 @@ function deriveFlowState(
   if (hasJurisdiction && userType === null && !methodsLoaded) return "loading";
 
   // Guest access off: anyone not signed in (no session, signed out, refresh rejected) must sign in.
-  // An existing guest session keeps working (it refreshes above) so its progress can be upgraded.
-  if (hasJurisdiction && !guestEnabled && userType !== "guest") return "signInRequired";
+  // A guest without an access token refreshes first (below), then is caught by CASE A.
+  if (hasJurisdiction && methodsLoaded && !guestEnabled && userType !== "guest") return "signInRequired";
 
   // Explicit sign-out → prompt sign-in (no recovery attempt)
   if (hasJurisdiction && authStatus === "signedOut") return "signedOut";

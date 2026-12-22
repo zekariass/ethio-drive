@@ -4,8 +4,13 @@ import type {
   BillingPackage,
   CreatePaymentBody,
   CreatePaymentResult,
+  ManualPaymentMethod,
+  ManualVerificationBody,
+  ManualVerificationResult,
+  PaymentChannels,
   PaymentPhase,
   PaymentStatusResult,
+  VerificationParam,
 } from '@/lib/billing/types';
 
 /**
@@ -45,11 +50,82 @@ export function billingErrorCode(error: unknown): string {
 
 const DEFAULT_JURISDICTION_ID = Number(process.env.NEXT_PUBLIC_DEFAULT_JURISDICTION_ID || 1);
 
-/** Whether "Pay online" works right now (switched on and the gateway has its keys). Needs a signed-in user. */
-export async function isOnlinePaymentAvailable(): Promise<boolean> {
+/**
+ * Which payment modes work right now: "Pay online" (switched on and the gateway has its keys) and
+ * "Pay and verify" (direct transfer; needs an active receiving account). Needs a signed-in user.
+ */
+export async function fetchPaymentChannels(): Promise<PaymentChannels> {
   const response = await api.get('/api/v1/billing/channels', { params: { jurisdictionId: DEFAULT_JURISDICTION_ID } });
-  const channels = unwrap<{ channel: string; available: boolean }[]>(response.data);
-  return channels.some((c) => c.channel === 'ONLINE_PAYMENT' && c.available);
+  const channels = unwrap<{ channel: string; available: boolean }[]>(response.data) ?? [];
+  const on = (name: string) => channels.some((c) => c.channel === name && c.available !== false);
+  return { online: on('ONLINE_PAYMENT'), manual: on('MANUAL_TRANSFER') };
+}
+
+export async function isOnlinePaymentAvailable(): Promise<boolean> {
+  return (await fetchPaymentChannels()).online;
+}
+
+// ── Pay and verify ────────────────────────────────────────────────────
+
+/**
+ * The server may return verificationParams as a real array, a JSON string, or the raw database
+ * wrapper [{type:"jsonb", value:"[...]"}]. Accept all three (same handling as the mobile app).
+ */
+function parseVerificationParams(value: unknown): VerificationParam[] {
+  let params: unknown = value;
+  if (Array.isArray(params) && params.length === 1 && params[0] && typeof params[0] === 'object'
+      && (params[0] as Record<string, unknown>).type === 'jsonb' && typeof (params[0] as Record<string, unknown>).value === 'string') {
+    params = (params[0] as Record<string, unknown>).value;
+  }
+  if (typeof params === 'string') {
+    try { params = JSON.parse(params); } catch { return []; }
+  }
+  if (!Array.isArray(params)) return [];
+  return (params as Record<string, unknown>[]).map((raw, i) => {
+    const name = String(raw.name ?? `param_${i}`);
+    return {
+      name,
+      label: String(raw.label ?? name),
+      type: String(raw.type ?? 'string'),
+      required: Boolean(raw.required),
+      example: raw.example != null ? String(raw.example) : undefined,
+      minLength: (raw.minLength ?? raw.min_length) as number | undefined,
+      maxLength: (raw.maxLength ?? raw.max_length) as number | undefined,
+      pattern: raw.pattern != null ? String(raw.pattern) : undefined,
+    };
+  });
+}
+
+function unwrapJsonbString(value: unknown): string | null {
+  if (typeof value === 'string') return value;
+  if (value && typeof value === 'object' && (value as Record<string, unknown>).type === 'jsonb'
+      && typeof (value as Record<string, unknown>).value === 'string') {
+    return (value as Record<string, unknown>).value as string;
+  }
+  return null;
+}
+
+/** Active direct-transfer methods (CBE, Telebirr…), with their accounts and receipt fields, in display order. */
+export async function fetchManualMethods(): Promise<ManualPaymentMethod[]> {
+  const res = await api.get('/api/v1/billing/manual-transfer/options', { params: { jurisdictionId: DEFAULT_JURISDICTION_ID } });
+  const data = unwrap<{ paymentMethods?: Record<string, unknown>[] }>(res.data);
+  return (data?.paymentMethods ?? [])
+    .map((m) => ({
+      id: Number(m.id),
+      code: String(m.code ?? ''),
+      displayName: String(m.displayName ?? m.code ?? ''),
+      displayOrder: Number(m.displayOrder ?? 0),
+      paymentInstructions: unwrapJsonbString(m.paymentInstructions),
+      verificationParams: parseVerificationParams(m.verificationParams),
+      receivingAccounts: Array.isArray(m.receivingAccounts) ? (m.receivingAccounts as ManualPaymentMethod['receivingAccounts']) : [],
+    }))
+    .sort((a, b) => a.displayOrder - b.displayOrder);
+}
+
+/** Send the receipt details for checking. Creates the payment and asks Veritas in one call. */
+export async function submitManualVerification(body: ManualVerificationBody): Promise<ManualVerificationResult> {
+  const res = await api.post('/api/v1/billing/payments/verify', body);
+  return unwrap<ManualVerificationResult>(res.data);
 }
 
 // ── Packages ──────────────────────────────────────────────────────────

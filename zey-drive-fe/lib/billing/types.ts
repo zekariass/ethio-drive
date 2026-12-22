@@ -52,3 +52,63 @@ export interface PaymentStatusResult {
   entitlementExpiresAt?: string | null;
   paymentMethodDisplayName?: string | null;
 }
+
+// ── Pay and verify (direct transfer + receipt check) ──────────────────
+
+/** Which payment modes the server offers right now (GET /billing/channels). */
+export interface PaymentChannels {
+  online: boolean;
+  manual: boolean;
+}
+
+/** One receipt field the verifier needs for a method (the first is the receipt reference). */
+export interface VerificationParam {
+  name: string;
+  label: string;
+  type: string;
+  required: boolean;
+  example?: string;
+  minLength?: number;
+  maxLength?: number;
+  pattern?: string;
+}
+
+/** An account to pay into. Fields the admin hid are absent. */
+export interface ReceivingAccount {
+  id: number;
+  label?: string;
+  bankName?: string;
+  accountHolderName?: string;
+  accountNumber?: string;
+  phoneNumber?: string;
+  note?: string;
+}
+
+export interface ManualPaymentMethod {
+  id: number;
+  code: string;
+  displayName: string;
+  displayOrder: number;
+  /** Admin-written HTML. Always sanitise before rendering. */
+  paymentInstructions: string | null;
+  verificationParams: VerificationParam[];
+  receivingAccounts: ReceivingAccount[];
+}
+
+export interface ManualVerificationBody {
+  subscriptionPackageId: number;
+  paymentMethodId: number;
+  /** The first verification field (receipt reference). */
+  referenceNumber: string;
+  /** The other fields, by name. */
+  verificationData?: Record<string, string>;
+}
+
+export interface ManualVerificationResult {
+  paymentId?: number;
+  paymentReference: string;
+  status: string;
+  message?: string | null;
+  /** Machine code such as amount_mismatch or receipt_not_found. */
+  failureReason?: string | null;
+}

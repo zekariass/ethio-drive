@@ -652,6 +652,8 @@ export interface PaymentChannelAdmin {
   activeMethods: number;
   /** False when the active online gateway has no API key on the server. */
   gatewayReady: boolean;
+  /** False when no active direct-transfer method has a real account to pay into. */
+  accountReady: boolean;
   /** Offered to learners right now. */
   effective: boolean;
 }
@@ -689,6 +691,8 @@ export interface PaymentMethodAdmin {
   verificationRail: string | null;
   verificationParams: Array<Record<string, unknown>> | null;
   receivingAccounts: ReceivingAccountAdmin[];
+  /** False for a direct-transfer method without a real account: learners don't see it. */
+  hasAccount: boolean;
   hasPlaceholders: boolean;
 }
 

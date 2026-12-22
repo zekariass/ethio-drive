@@ -178,7 +178,7 @@
   "pricing": {
     "eyebrow": "Karoorota",
     "title": "Kaffaltii takkaa. Hundi ni banama.",
-    "subtitle": "Galmee ji'aa fi haaromsa ofumaan hin jiru. Telebirr ykn mala ArifPay kamiinuu takkaa kaffaltee hanga qormaata keetti qo'adhu.",
+    "subtitle": "Galmee ji'aa fi haaromsa ofumaan hin jiru. Toora interneetiin, ykn maallaqa gara herrega Telebirr ykn baankii keenyaatti erguun takkaa kaffaltee hanga qormaata keetti qo'adhu.",
     "periodLifetime": "Kaffaltii takkaa, fayyadama umurii guutuu",
     "periodMonths": "{count, plural, =1 {ji'a 1f} other {ji'oota #f}}",
     "perMonth": "Ji'atti {price} qofa",
@@ -206,9 +206,9 @@
     "activeLifetime": "Fayyadama umurii guutuu qabda.",
     "extendHint": "Ammas yoo bitte, yeroon karoora kee amma jiru irratti dabalama.",
     "trustSecureTitle": "Kaffaltii nageenya qabu",
-    "trustSecureBody": "Kaffaltiiwwan karaa ArifPay raawwatamu. PIN kee ykn lakkoofsa kaardii kee gonkumaa hin arginu.",
-    "trustTelebirrTitle": "Telebirr sekondii muraasaan",
-    "trustTelebirrBody": "Ergaa bilbila kee irratti dhufuun kaffaltii mirkaneessi, interneetiin suuta yoo ta'ellee.",
+    "trustSecureBody": "Kaffaltiiwwan toora interneetii karaa ArifPay raawwatamu; kaffaltiiwwan kallattiin ergaman immoo galmee baankii ykn Telebirr waliin ni mirkanaa'u. PIN kee ykn lakkoofsa kaardii kee gonkumaa hin arginu.",
+    "trustTelebirrTitle": "Telebirr ykn baankii kee",
+    "trustTelebirrBody": "Toora interneetiin kaffali, ykn maallaqa kallattiin ergiitii lakkoofsa daldalaa nagahee kee irra jiru galchi.",
     "trustNoRenewTitle": "Kaffaltii hin eegamne hin jiru",
     "trustNoRenewBody": "Karoorri ofumaan hin haaromfamu. Fayyadamni kee osoo hin xumuramin si yaadachiifna.",
     "faqTitle": "Gaaffilee kaffaltii ilaalchisee",
@@ -240,8 +240,8 @@
     "methodLabel": "Akkamitti kaffaluu barbaadda?",
     "telebirrTitle": "Telebirr",
     "telebirrBody": "Bilbila keetti ergaa kaffaltii ni ergina. Mirkaneessuuf PIN Telebirr kee galchi.",
-    "checkoutTitle": "Pay online",
-    "checkoutBody": "Telebirr, CBE Birr, M-Pesa, bank cards and more. You continue on the secure ArifPay page.",
+    "checkoutTitle": "Toora interneetiin kaffali",
+    "checkoutBody": "Telebirr, CBE Birr, M-Pesa, kaardii baankii fi kanneen biroo. Fuula ArifPay amansiisaa irratti itti fufta.",
     "recommended": "Kan gorfamu",
     "phoneLabel": "Lakkoofsa bilbilaa Telebirr",
     "phoneHint": "Lakkoofsa Telebirr irratti galmaa'e, fkn. 0911 234 567.",
@@ -255,7 +255,49 @@
     "errorNetwork": "Walqunnamtiin hin jiru. Interneetii kee mirkaneeffadhuutii irra deebi'ii yaali.",
     "errorAuth": "Yeroon seensa keetii darbeera. Maaloo irra deebi'ii seeni.",
     "errorUnavailable": "Kaffaltiin toora interneetii amma hin jiru. Maaloo booda yaali ykn nu quunnami.",
-    "errorGeneric": "Kaffaltii jalqabuu hin dandeenye. Maaloo irra deebi'ii yaali."
+    "errorGeneric": "Kaffaltii jalqabuu hin dandeenye. Maaloo irra deebi'ii yaali.",
+    "errorExpired": "Yeroon kaffaltii kanaa darbeera. Maaloo irra deebi'ii yaali.",
+    "verificationFailed": "Mirkaneessi kaffaltii hin milkoofne. Maaloo odeeffannoo kee mirkaneessiitii irra deebi'ii yaali.",
+    "verify": {
+      "optionTitle": "Kaffaliitii mirkaneessi",
+      "optionBody": "Kallattiin herrega keenyaatti kaffaliitii nagahee keetiin mirkaneessi",
+      "intro": "Herrega kana keessaa tokkotti sirriitti {amount} ergi. Sana booda «Mirkaneessi» cuqaasitii odeeffannoo nagahee kee irra jiru galchi.",
+      "none": "Amma herregni kallattiin itti kaffaltan hin jiru. Maaloo toora interneetiin kaffali.",
+      "button": "Mirkaneessi",
+      "submit": "Kaffaltii mirkaneessi",
+      "paidTo": "Kan itti kaffalte",
+      "formHint": "Odeeffannoo akkuma nagahee kee ykn SMS mirkaneessaa irratti mul'atutti sirriitti galchi.",
+      "noParams": "Malli kaffaltii kun dirreewwan mirkaneessaa hin qabu. Maaloo kan biraa filadhu.",
+      "back": "Duubatti",
+      "bank": "Baankii",
+      "accountNumber": "Lakkoofsa herregaa",
+      "phone": "Lakkoofsa bilbilaa",
+      "accountName": "Maqaa abbaa herregaa",
+      "copy": "Garagalchi"
+    },
+    "validation": {
+      "required": "{field} barbaachisaadha",
+      "minLength": "{field} yoo xiqqaate qubee {min} qabaachuu qaba",
+      "maxLength": "{field} qubee {max} caaluu hin qabu",
+      "invalid": "Bifni {field} sirrii miti",
+      "noParams": "Malli kaffaltii kun dirreewwan mirkaneessaa hin qabu. Maaloo kan biraa filadhu."
+    },
+    "fieldHint": {
+      "range": "Qubee {min}–{max}",
+      "min": "Yoo xiqqaate qubee {min}",
+      "max": "Hanga qubee {max}"
+    },
+    "reasons": {
+      "amount_mismatch": "Hanga maallaqaa nagahee irra jiru gatii paakeejii waliin wal hin simu. Hanga sirrii ta'e ergi.",
+      "wrong_receiver_account": "Kaffaltiin nagahee kanaa herrega keenyaatti hin ergamne. Odeeffannoo herregaa armaan olii mirkaneeffadhu.",
+      "receipt_not_found": "Nagahee kana argachuu hin dandeenye. Lakkoofsa isaa mirkaneeffadhuutii irra deebi'ii yaali.",
+      "invalid_reference": "Lakkoofsi nagahee sirrii hin fakkaatu. Mirkaneeffadhuutii irra deebi'ii yaali.",
+      "receipt_not_verified": "Nagaheen kun mirkanaa'uu hin dandeenye. Odeeffannoo isaa mirkaneeffadhuutii irra deebi'ii yaali.",
+      "transaction_not_completed": "Daldalli kun ammallee hin xumuramne.",
+      "transfer_too_old": "Nagaheen kun baay'ee turaa waan ta'eef itti fayyadamuun hin danda'amu.",
+      "duplicate_receipt_consumed": "Nagaheen kun duraan kaffaltii biraatiif itti fayyadamameera.",
+      "verifier_unavailable": "Amma nagahee kee mirkaneessuu hin dandeenye. Gareen keenya ni ilaala."
+    }
   },
   "paymentReturn": {
     "pendingTitle": "Kaffaltii kee mirkaneessaa jirra…",
@@ -354,7 +396,7 @@
       },
       "payment": {
         "q": "Akkamitti kaffala?",
-        "a": "Kallattiin Telebirr fayyadamuun, ykn karaa ArifPay CBE Birr, M-Pesa, kaardii baankii fi kkf fayyadamuun. Karoorri hundi kaffaltii takkaati."
+        "a": "Karaa lamaan: toora interneetiin karaa ArifPay (Telebirr, CBE Birr, M-Pesa, kaardii baankii fi kkf), ykn maallaqa kallattiin gara herrega Telebirr ykn baankii keenyaatti erguun odeeffannoo nagahee kee galchuun. Karoorri hundi kaffaltii takkaati."
       },
       "devices": {
         "q": "Herrega tokko meeshaalee hedduu irratti fayyadamuu nan danda'aa?",
@@ -373,7 +415,7 @@
     "welcomeName": "Baga nagaan deebite, {name}",
     "studyingFor": "Kan itti qophaa'aa jirtu:",
     "upgradeTitle": "Mata-duree hunda fi qormaata fakkeenyaa daangaa malee bani",
-    "upgradeBody": "Kaffaltii takkaa, haaromsa ofumaan hin qabu. Karaa Telebirr sekondii muraasaan kaffali.",
+    "upgradeBody": "Kaffaltii takkaa, haaromsa ofumaan hin qabu. Telebirr ykn baankii keetiin kaffali.",
     "upgradeCta": "Karoorota ilaali",
     "premiumUntil": "Premium hanga {date}tti hojii irra jira.",
     "premiumLifetime": "Fayyadama Premium umurii guutuu qabda.",
@@ -898,9 +940,6 @@
     "deletedProgress": "Guddina barumsaa kee, seenaa shaakalaa fi bu'aa qormaata fakkeenyaa kee",
     "deletedPreferences": "Filannoowwan olkaa'atte, kan akka afaanii fi gosa hayyamaa",
     "retentionNote": "Herrega haquun booda deebisuun hin danda'amu. Galmeewwan seeraan qabachuu qabnu (fkn. galmee kaffaltii) hanga seerri barbaadutti qofa olkaa'amu.",
-    "guestTitle": "Fayyadamtoota keessummaa (appii mobaayilaa qofa)",
-    "guestBody1": "Haalli keessummaa appii mobaayilaa Zey Drive keessatti qofa argama. Weebsaayitii irratti herregni keessummaa hin jiru.",
-    "guestBody2": "Keessummoonni appii keessatti seenaa isaanii haaraatti jalqabsiisuu danda'u. Kun odeeffannoo seenaa keessummaa jiru haqa; herregni keessummaa haaraa fi duwwaan ofumaan uumama.",
     "helpTitle": "Gargaarsa barbaaddaa?",
     "helpBody": "Rakkoon yoo si mudate, ykn appii ykn weebsaayitii banuu yoo dadhabde, imeelii herrega kee waliin walqabateen nuuf barreessi; herrega kee haquuf si gargaarra.",
     "contactForm": "Unka quunnamtii fayyadami",
@@ -1038,7 +1077,7 @@
   "legal": {
     "eyebrow": "Seeraa",
     "lastUpdated": "Yeroo dhumaaf kan fooyya'e: {date}",
-    "updatedDate": "11 Mudde 2026",
+    "updatedDate": "21 Mudde 2026",
     "contents": "Qabiyyee",
     "questionsTitle": "Waa'ee sanada kanaa gaaffii qabduu?",
     "questionsBody": "Karaa {email} nuuf barreessaa; gareen keenya hamma danda'ametti dafee deebii ni kenna. Akkasumas [fuula quunnamtii keenyaa](/contact) fayyadamuu ni dandeessu.",
@@ -1105,7 +1144,7 @@
         ],
         "items": [
           "Kaffaltiiwwan toora interneetii michuu kaffaltii keenya ArifPay, kan Telebirr, CBE Birr, kaardii baankii fi malawwan kaffaltii biroo deeggaruun raawwatamu. Kaffaltiin keessan haalawwan ArifPay fi kan mala kaffaltii filattanii jalas ni kufa.",
-          "Kaffaltiin toora interneetii yoo isiniif hin argamne, karaa dabarsa baankii kaffaltanii nagahee keessan appii keessatti dhiyeessuu dandeessu. Karoorri keessan kan hojii jalqabu erga nageheen keenyaan mirkanaa'ee booda; mirkaneessi kunis yeroo muraasa fudhachuu danda'a.",
+          "Akkasumas maallaqa kallattiin gara herrega Telebirr ykn baankii keenyaatti ergitanii, odeeffannoo nagahee keessanii (fakkeenyaaf lakkoofsa daldalaa) appii ykn weebsaayitii irratti galchuu dandeessu. Nagahee kana karaa dhiyeessaa mirkaneessaa nagahee keenyaatiin, yoo ofumaan mirkaneessuun hin danda'amne immoo hojjettoota keenyaan ni mirkaneessina. Karoorri keessan kan hojii jalqabu erga kaffaltiin mirkanaa'ee booda; mirkaneessi hojjettootaan godhamu yeroo muraasa fudhachuu danda'a. Gatii karoorichaa sirrii ta'e gara herrega nuti isinitti agarsiifnuutti erguu qabdu; nagaheen gara herrega biraatti ergame, hanga adda ta'e qabu ykn kaffaltii biraaf duraan itti fayyadamame fudhatama hin qabu.",
           "Zey Drive lakkoofsa kaardii keessan guutuu, PIN waalleetii mobaayilaa keessan ykn jecha icciitii baankii keessan gonkumaa hin fudhatu, hin kuusus.",
           "Karoorri ofumaan hin haaromfamu; tarkaanfii isin fudhattan malee kaffaltiin isin irraa gonkumaa hin muramu. Yeroon karoora tokkoo yeroo xumuramu, herregni keessan gara karoora bilisaatti deebi'a; guddinni keessanis ni eegama. Kan irra deebiin kaffaltan yoo karoora haaraa bituu filattan qofa."
         ]
@@ -1225,7 +1264,7 @@
         "items": [
           "Odeeffannoo herregaa: maqaa keessan (yoo kennitan), teessoo imeelii ykn lakkoofsa bilbilaa keessan, jecha icciitii keessan (bifa icciitiidhaan koodeeffamee fi haashii (hash) ta'een qofa kan kuufamu) akkasumas afaan filattan.",
           "Daataa barnootaa: guddina shaakalaa keessan, bu'aa fi qabxii qormaata fakkeenyaa, gaaffilee mallatteessitan fi sochii qo'annoo wal qabatan.",
-          "Odeeffannoo kaffaltii: karoora bittan, hanga, guyyaa, lakkoofsa wabii daldalaa fi haala kaffaltii ArifPay irraa nu ga'u; dabarsa baankiitiif immoo nagahee isin olfe'attan. Lakkoofsa kaardii keessan guutuu ykn ragaa seensa waalleetii mobaayilaa keessan gonkumaa hin arginu.",
+          "Odeeffannoo kaffaltii: karoora bittan, hanga, guyyaa, lakkoofsa wabii daldalaa fi haala kaffaltii. Yeroo toora interneetiin kaffaltan, odeeffannoo kana ArifPay irraa argina. Yeroo kallattiin ergitan immoo, odeeffannoo nagahee isin galchitan (fakkeenyaaf lakkoofsa daldalaa, baankota tokko tokkoof immoo lakkoofsota dhumaa herrega irraa kaffaltanii) fi bal'ina kaffaltii baankiin ykn dhiyeessaan maallaqa mobaayilaa mirkaneessu, kanneen akka hanga, guyyaa fi maqaa fi lakkoofsa herregaa ergaa fi fudhataa, ni qabanna. Lakkoofsa kaardii keessan guutuu ykn ragaa seensa waalleetii mobaayilaa keessan gonkumaa hin arginu.",
           "Odeeffannoo meeshaa: eenyummeessaa (identifier) fi moodeela meeshaa, sirna hojii (operating system) fi gulaallii appii; kunis hayyama meeshaa interneetii malee fi daangaa meeshaalee bulchuuf oola.",
           "Daataa teeknikaa fi qorannoo rakkoo: teessoo IP, gosa brawuzarii, iskiriinota fayyadamtan, gabaasa kufaatii appii fi galmee dogoggoraa.",
           "Walqunnamtii: ergaawwan isin garee deeggarsa keenyaaf ergitan fi deebii keenya."
@@ -1240,7 +1279,7 @@
         "items": [
           "herrega keessan uumuu fi bulchuu, akkasumas guddina keessan weebii fi appiiwwan mobaayilaa gidduutti walsimsiisuu;",
           "guddina fi bu'aa qormaataa keessan agarsiisuu, akkasumas mata-dureewwan shaakaluu isin barbaachisu irratti akka xiyyeeffattan isin gargaaruu;",
-          "kaffaltii adeemsisuu, karoorota hojiirra oolchuu fi nagahee dabarsa baankii mirkaneessuu;",
+          "kaffaltii adeemsisuu, karoorota hojiirra oolchuu fi nagahee kaffaltii kallattiin ergamanii mirkaneessuu;",
           "hayyama interneetii malee bulchuu fi daangaa meeshaalee hojiirra oolchuu;",
           "ergaawwan tajaajilaa, akkasumas yoo hayyamtan, beeksisa appii (push notifications) isiniif erguu;",
           "rakkoo kufaatii appii qorachuu, dogoggora sirreessuu fi qabiyyee fi amaloota keenya fooyyessuu;",
@@ -1264,6 +1303,7 @@
         "items": [
           "dhiyeessitoota tajaajila kuusaa duumessaa (cloud hosting) bakka keenya bu'anii Tajaajila kuusanii fi hojjechiisan;",
           "kaffaltii keessan adeemsisuuf, ArifPay fi dhiyeessitoota kaffaltii isa waliin walqabatan kanneen akka Telebirr, CBE Birr, baankota fi networkii kaardii;",
+          "Veritas, dhiyeessaa mirkaneessaa nagahee keenya, kan odeeffannoo nagahee kaffaltii kallattiin ergamaniif isin galchitan fudhatee baankii ykn dhiyeessaa maallaqa mobaayilaa keessan waliin mirkaneessu;",
           "tajaajiloota xiinxalaa fi hordoffii dogoggoraa, Sentry dabalatee, kanneen odeeffannoo qorannoo kufaatii appii fi daataa teeknikaa fudhatan;",
           "beeksisa appii geessisuuf, tajaajiloota beeksisaa waltajjiiwwan mobaayilaa kanneen akka Google fi Apple'n kennaman; akkasumas",
           "qaamolee mootummaa, yeroo seeraan dirqamnu ykn mirgaa fi nageenya fayyadamtoota keenyaa ykn Zey Drive eeguun yeroo nu barbaachisu."

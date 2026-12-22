@@ -13,15 +13,15 @@ export interface AuthMethods {
 }
 
 /**
- * Used until the server has answered once. Guest stays on so an offline first launch is
- * never blocked; the server's answer (cached) takes over as soon as it arrives.
+ * Used until the server has answered once; the server's answer (cached) takes over as soon
+ * as it arrives. Guest access is off, so signing in is required to use the app.
  */
 export const DEFAULT_AUTH_METHODS: AuthMethods = {
   phone: true,
   google: true,
   apple: true,
   email: false,
-  guest: true,
+  guest: false,
 };
 
 interface AuthMethodsState {
