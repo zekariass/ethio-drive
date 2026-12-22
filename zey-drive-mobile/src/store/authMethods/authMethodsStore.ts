@@ -7,7 +7,10 @@ export interface AuthMethods {
   phone: boolean;
   google: boolean;
   apple: boolean;
+  /** Old learner email + password sign-up / sign-in. */
   email: boolean;
+  /** Email + 6-digit code sign-in (store-review accounts use their password). */
+  emailCode: boolean;
   /** Use the app without an account. Off: sign-in is required before the app opens. */
   guest: boolean;
 }
@@ -21,6 +24,7 @@ export const DEFAULT_AUTH_METHODS: AuthMethods = {
   google: true,
   apple: true,
   email: false,
+  emailCode: false,
   guest: false,
 };
 
@@ -41,6 +45,7 @@ function normalise(raw: Partial<AuthMethods> | null | undefined): AuthMethods {
     google: raw?.google ?? DEFAULT_AUTH_METHODS.google,
     apple: raw?.apple ?? DEFAULT_AUTH_METHODS.apple,
     email: raw?.email ?? DEFAULT_AUTH_METHODS.email,
+    emailCode: raw?.emailCode ?? DEFAULT_AUTH_METHODS.emailCode,
     guest: raw?.guest ?? DEFAULT_AUTH_METHODS.guest,
   };
 }

@@ -18,6 +18,8 @@ import {
   OPTION_LETTERS,
 } from "@/components/ui";
 import { usePracticeStarter } from "@/components/practice/usePracticeStarter";
+import { MediaImage } from "@/components/media/MediaImage";
+import { QuestionImage } from "@/components/media/QuestionImage";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { contentRepo, useLocalQuery, userRepo, type PracticeSession, type QuestionRow } from "@/offline";
 import type { AppNavigation, RootStackParamList } from "@/navigation/types";
@@ -188,12 +190,17 @@ export function PracticeSummaryScreen() {
               <Card key={q.id} variant="outlined" padding="md">
                 <View className="gap-3">
                   <Text variant="bodyStrong">{q.text}</Text>
+                  {q.mediaKey ? (
+                    <QuestionImage mediaKey={q.mediaKey} alt={t("practiceOffline.session.imageAlt")} maxWidth={240} />
+                  ) : null}
                   {chosen ? (
                     <AnswerLine
                       icon={<CircleX size={18} color={colors.danger} />}
                       label={t("practiceOffline.summary.yourAnswer")}
                       text={`${letterFor(q, chosen.id)}  ${chosen.text}`}
                       tone="danger"
+                      mediaKey={chosen.mediaKey}
+                      imageAlt={t("practiceOffline.session.imageAlt")}
                     />
                   ) : null}
                   {right ? (
@@ -202,6 +209,8 @@ export function PracticeSummaryScreen() {
                       label={t("practiceOffline.summary.correctAnswer")}
                       text={`${letterFor(q, right.id)}  ${right.text}`}
                       tone="success"
+                      mediaKey={right.mediaKey}
+                      imageAlt={t("practiceOffline.session.imageAlt")}
                     />
                   ) : null}
                   {q.primarySection ? (
@@ -246,11 +255,16 @@ function AnswerLine({
   label,
   text,
   tone,
+  mediaKey,
+  imageAlt,
 }: {
   icon: React.ReactNode;
   label: string;
   text: string;
   tone: "success" | "danger";
+  /** the option's picture (a sign), shown under the text */
+  mediaKey?: string | null;
+  imageAlt?: string;
 }) {
   return (
     <View className="flex-row gap-2">
@@ -262,6 +276,11 @@ function AnswerLine({
         <Text variant="body" tone={tone}>
           {text}
         </Text>
+        {mediaKey ? (
+          <View className="mt-2 self-start">
+            <MediaImage mediaKey={mediaKey} alt={imageAlt} width={140} />
+          </View>
+        ) : null}
       </View>
     </View>
   );

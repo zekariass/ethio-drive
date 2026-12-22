@@ -4,7 +4,10 @@ import { validatePassword } from "@/utils/validation";
 /** Hooks return either an i18n key ("auth.…") or a server message; resolve both. */
 export function authErrorText(t: TFunction, error: string | null | undefined): string | null {
   if (!error) return null;
-  return error.startsWith("auth.") ? t(error) : error;
+  if (!error.startsWith("auth.")) return error;
+  // "auth.errors.key|detail": a translated message plus a technical detail, e.g. a Google error code.
+  const [key, detail] = error.split("|");
+  return detail ? `${t(key)} (${detail})` : t(key);
 }
 
 /** First failing password rule as a translated message, or null when valid. */

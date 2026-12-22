@@ -90,26 +90,59 @@ export async function getGoogleIdToken(): Promise<string> {
 
   ensureGoogleConfigured();
 
-  // Android: ensure Google Play Services is available
-  if (Platform.OS === "android") {
-    await _GoogleSignin!.hasPlayServices({ showPlayServicesUpdateDialog: true });
-  }
-
-  // Sign out first so the account picker is always shown
-  try { await _GoogleSignin!.signOut(); } catch {}
-
-  const response = await _GoogleSignin!.signIn();
-
-  if (_isSuccessResponse!(response)) {
-    const idToken = response.data.idToken;
-    if (!idToken) {
-      throw new Error("GOOGLE_NO_ID_TOKEN");
+  try {
+    // Android: ensure Google Play Services is available
+    if (Platform.OS === "android") {
+      await _GoogleSignin!.hasPlayServices({ showPlayServicesUpdateDialog: true });
     }
-    return idToken;
-  }
 
-  // response.type === "cancelled"
-  throw new Error("GOOGLE_SIGN_IN_CANCELLED");
+    // Sign out first so the account picker is always shown
+    try { await _GoogleSignin!.signOut(); } catch {}
+
+    const response = await _GoogleSignin!.signIn();
+
+    if (_isSuccessResponse!(response)) {
+      const idToken = response.data.idToken;
+      if (!idToken) {
+        throw new Error("GOOGLE_NO_ID_TOKEN");
+      }
+      return idToken;
+    }
+
+    // response.type === "cancelled"
+    throw new Error("GOOGLE_SIGN_IN_CANCELLED");
+  } catch (e) {
+    throw wrapGoogleNativeError(e);
+  }
+}
+
+/**
+ * Keep our own error codes as they are. A failure from the native Google SDK
+ * (for example code "10" DEVELOPER_ERROR when the app's SHA-1 is not registered)
+ * becomes GOOGLE_NATIVE_ERROR with `detail` set, so the screen can show the real code.
+ */
+function wrapGoogleNativeError(e: unknown): Error {
+  if (e instanceof Error && e.message.startsWith("GOOGLE_")) return e;
+  const native = (e ?? {}) as { code?: unknown; message?: unknown };
+  const code = native.code == null ? "" : String(native.code);
+  if (code === "12501" || code === "SIGN_IN_CANCELLED") {
+    return new Error("GOOGLE_SIGN_IN_CANCELLED");
+  }
+  const text = typeof native.message === "string" ? native.message : "";
+  // First sentence only, e.g. "DEVELOPER_ERROR"; the SDK adds a long help link after a colon.
+  const short = text.split(/[:\n]/)[0].trim().slice(0, 60);
+  const detail = [code, short].filter(Boolean).join(" ");
+  const err = new Error("GOOGLE_NATIVE_ERROR") as Error & { detail?: string };
+  err.detail = detail || "unknown";
+  return err;
+}
+
+/** The native error code and short text to show next to "Google sign-in failed", or null. */
+export function googleFailureDetail(err: unknown): string | null {
+  if (err instanceof Error && err.message === "GOOGLE_NATIVE_ERROR") {
+    return (err as Error & { detail?: string }).detail ?? null;
+  }
+  return null;
 }
 
 // ── Apple Sign-In ─────────────────────────────────────────────────────

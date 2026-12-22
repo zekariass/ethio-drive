@@ -141,7 +141,11 @@ export type RootStackParamList = {
   EmailUpgradeScreen: undefined;
   ForgotPasswordScreen: undefined;
   PhoneInputScreen: undefined;
-  OtpVerificationScreen: { phoneNumber: string };
+  EmailInputScreen: undefined;
+  /** The 6-digit code screen: SMS code (phone) or emailed code. */
+  OtpVerificationScreen:
+    | { channel?: "phone"; phoneNumber: string }
+    | { channel: "email"; email: string; resendCooldownSeconds?: number };
 };
 
 export type RootRouteName = keyof RootStackParamList;

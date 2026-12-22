@@ -274,6 +274,22 @@
         "networkError": "Network error. Please check your connection."
       }
     },
+    "emailCode": {
+      "continueWithEmail": "Continue with email",
+      "emailScreen": {
+        "title": "Enter Your Email",
+        "subtitle": "We'll send you a 6-digit code by email.",
+        "passwordHint": "Enter the password for this account."
+      },
+      "codeScreen": {
+        "subtitle": "Enter the 6-digit code sent to {{email}}",
+        "checkSpam": "Can't find the email? Check your spam folder.",
+        "changeEmail": "Change email address"
+      },
+      "errors": {
+        "disabled": "Email sign-in is not available right now. Please use another sign-in method."
+      }
+    },
     "common": {
       "or": "or"
     }

@@ -6,4 +6,5 @@ export { AccountUpgradeScreen } from "./AccountUpgradeScreen";
 export { EmailUpgradeScreen } from "./EmailUpgradeScreen";
 export { ForgotPasswordScreen } from "./ForgotPasswordScreen";
 export { PhoneInputScreen } from "./PhoneInputScreen";
+export { EmailInputScreen } from "./EmailInputScreen";
 export { OtpVerificationScreen } from "./OtpVerificationScreen";

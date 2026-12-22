@@ -9,6 +9,7 @@ import {
   EmailUpgradeScreen,
   ForgotPasswordScreen,
   PhoneInputScreen,
+  EmailInputScreen,
   OtpVerificationScreen,
 } from "@/screens/auth";
 import { MissingLicenceCategoryScreen } from "@/screens/question-bank";
@@ -120,6 +121,7 @@ export function RootStack({ signInRequired = false }: RootStackProps = {}) {
         <Stack.Screen name="EmailUpgradeScreen" component={EmailUpgradeScreen} />
         <Stack.Screen name="ForgotPasswordScreen" component={ForgotPasswordScreen} />
         <Stack.Screen name="PhoneInputScreen" component={PhoneInputScreen} />
+        <Stack.Screen name="EmailInputScreen" component={EmailInputScreen} />
         <Stack.Screen name="OtpVerificationScreen" component={OtpVerificationScreen} />
       </Stack.Group>
     </Stack.Navigator>

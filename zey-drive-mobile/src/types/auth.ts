@@ -131,6 +131,29 @@ export interface VerifyOtpRequest {
   languageIds?: number[];
 }
 
+// ── Email code ───────────────────────────────────────────────────────
+
+export interface RequestEmailCodeRequest {
+  email: string;
+}
+
+/** "code": a 6-digit code was emailed. "password": store-review account, nothing sent; sign in with its password. */
+export type EmailSignInMethod = "code" | "password";
+
+export interface EmailCodeResponse {
+  method: EmailSignInMethod;
+  resendCooldownSeconds: number;
+  message: string;
+}
+
+export interface VerifyEmailCodeRequest {
+  email: string;
+  code: string;
+  /** For a new account (defaults to Ethiopia on the server). */
+  jurisdictionId?: number | null;
+  languageIds?: number[];
+}
+
 // ── Session metadata (persisted in AsyncStorage) ─────────────────────
 
 export type UserType = "guest" | "user";

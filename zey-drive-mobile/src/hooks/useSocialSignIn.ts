@@ -2,6 +2,7 @@ import { useState, useCallback } from "react";
 import { loginWithGoogle, loginWithApple, upgradeGuestAccount } from "@/services/auth/authService";
 import {
   getGoogleIdToken,
+  googleFailureDetail,
   getAppleIdToken,
 } from "@/services/auth/socialAuthService";
 import { useAuthStore } from "@/store/auth";
@@ -72,7 +73,8 @@ export function useSocialSignIn(): UseSocialSignInReturn {
       } else if (isProviderConflictError(err)) {
         setError("auth.errors.providerConflict");
       } else {
-        setError(extractAuthError(err, "auth.errors.googleFailed"));
+        const detail = googleFailureDetail(err);
+        setError(detail ? `auth.errors.googleFailed|${detail}` : extractAuthError(err, "auth.errors.googleFailed"));
       }
       return false;
     } finally {

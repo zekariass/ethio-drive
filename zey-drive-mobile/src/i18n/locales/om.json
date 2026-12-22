@@ -277,6 +277,22 @@
         "networkError": "Dogoggora networkii. Maaloo walqunnamtii kee mirkaneessi."
       }
     },
+    "emailCode": {
+      "continueWithEmail": "Imeeliidhaan itti fufi",
+      "emailScreen": {
+        "title": "Imeelii Kee Galchi",
+        "subtitle": "Koodii dijiitii 6 imeeliidhaan siif ergina.",
+        "passwordHint": "Jecha icciitii herrega kanaa galchi."
+      },
+      "codeScreen": {
+        "subtitle": "Koodii dijiitii 6 gara {{email}} ergame galchi",
+        "checkSpam": "Imeelii sana hin arganne? Kuusaa spam kee ilaali.",
+        "changeEmail": "Teessoo imeelii jijjiiri"
+      },
+      "errors": {
+        "disabled": "Imeeliidhaan seenuun amma hin danda'amu. Maaloo mala seensa biraa fayyadami."
+      }
+    },
     "common": {
       "or": "yookaan"
     }

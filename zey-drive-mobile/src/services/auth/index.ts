@@ -17,6 +17,7 @@ export { sessionStorage } from "./sessionStorage";
 export {
   isGoogleAuthConfigured,
   getGoogleIdToken,
+  googleFailureDetail,
   isAppleAuthAvailable,
   getAppleIdToken,
 } from "./socialAuthService";

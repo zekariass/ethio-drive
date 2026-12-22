@@ -274,6 +274,22 @@
         "networkError": "የኔትዎርክ ችግር። እባክዎ ግንኙነትዎን ያረጋግጡ።"
       }
     },
+    "emailCode": {
+      "continueWithEmail": "በኢሜይል ይቀጥሉ",
+      "emailScreen": {
+        "title": "ኢሜይልዎን ያስገቡ",
+        "subtitle": "6-አሃዝ ኮድ በኢሜይል እንልክልዎታለን።",
+        "passwordHint": "የዚህን መለያ የይለፍ ቃል ያስገቡ።"
+      },
+      "codeScreen": {
+        "subtitle": "ወደ {{email}} የተላከ 6-አሃዝ ኮድ ያስገቡ",
+        "checkSpam": "ኢሜይሉን ካላገኙት የspam ማህደርዎን ይመልከቱ።",
+        "changeEmail": "የኢሜይል አድራሻ ይቀይሩ"
+      },
+      "errors": {
+        "disabled": "በኢሜይል መግባት አሁን አይቻልም። እባክዎ ሌላ የመግቢያ መንገድ ይጠቀሙ።"
+      }
+    },
     "common": {
       "or": "ወይም"
     }

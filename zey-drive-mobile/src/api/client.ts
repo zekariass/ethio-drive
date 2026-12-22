@@ -145,6 +145,8 @@ const AUTH_SKIP_PATHS = [
   "/v1/auth/verify-email",
   "/v1/auth/phone/request-otp",
   "/v1/auth/phone/verify-otp",
+  "/v1/auth/email/request-code",
+  "/v1/auth/email/verify-code",
   "/v1/auth/methods",
   "/v1/users/guest/migrate-history",
 ];

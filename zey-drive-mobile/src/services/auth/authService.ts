@@ -18,6 +18,9 @@ import type {
   RequestOtpRequest,
   PhoneOtpResponse,
   VerifyOtpRequest,
+  RequestEmailCodeRequest,
+  EmailCodeResponse,
+  VerifyEmailCodeRequest,
 } from "@/types/auth";
 
 const AUTH_BASE = "/v1/auth";
@@ -268,6 +271,7 @@ export async function fetchAuthMethods(): Promise<{
   google?: boolean;
   apple?: boolean;
   email?: boolean;
+  emailCode?: boolean;
   guest?: boolean;
 }> {
   const response = await apiClient.get<ApiResponse<Record<string, boolean>>>(`${AUTH_BASE}/methods`, {
@@ -288,4 +292,36 @@ export async function verifyPhoneOtp(
     request,
   );
   return unwrap(response.data.data, "Verify OTP");
+}
+
+// ── Email code ─────────────────────────────────────────────────────────
+
+/**
+ * Ask for a 6-digit sign-in code by email.
+ * method "code": a code was sent. method "password": a store-review account;
+ * nothing was sent and the app signs in with loginUser instead.
+ */
+export async function requestEmailCode(
+  request: RequestEmailCodeRequest,
+): Promise<EmailCodeResponse> {
+  const response = await apiClient.post<ApiResponse<EmailCodeResponse>>(
+    `${AUTH_BASE}/email/request-code`,
+    request,
+  );
+  return unwrap(response.data.data, "Request email code");
+}
+
+/**
+ * Verify an emailed 6-digit code and authenticate the user.
+ * Creates a new account automatically if none exists for this email.
+ * If the caller has a guest Bearer token (attached by interceptor), the guest is upgraded.
+ */
+export async function verifyEmailCode(
+  request: VerifyEmailCodeRequest,
+): Promise<AuthResponse> {
+  const response = await apiClient.post<ApiResponse<AuthResponse>>(
+    `${AUTH_BASE}/email/verify-code`,
+    request,
+  );
+  return unwrap(response.data.data, "Verify email code");
 }

@@ -274,6 +274,22 @@
         "networkError": "ጸገም ኔትዎርክ። በጃኹም ርክብኩም ኣረጋግጹ።"
       }
     },
+    "emailCode": {
+      "continueWithEmail": "ብኢሜይል ቀጽሉ",
+      "emailScreen": {
+        "title": "ኢሜይልኩም ኣእትዉ",
+        "subtitle": "6 ኣሃዝ ዘለዎ ኮድ ብኢሜይል ክንሰደልኩም ኢና።",
+        "passwordHint": "ፓስዎርድ ናይዚ ኣካውንት ኣእትዉ።"
+      },
+      "codeScreen": {
+        "subtitle": "ናብ {{email}} ዝተላእከ 6 ኣሃዝ ዘለዎ ኮድ ኣእትዉ",
+        "checkSpam": "ኢሜይል እንተዘይረኺብኩም፡ ናይ spam ፎልደርኩም ርኣዩ።",
+        "changeEmail": "ኣድራሻ ኢሜይል ቀይሩ"
+      },
+      "errors": {
+        "disabled": "ብኢሜይል ምእታው ሕጂ ኣይከኣልን። በጃኹም ካልእ ኣገባብ ምእታው ተጠቐሙ።"
+      }
+    },
     "common": {
       "or": "ወይ"
     }

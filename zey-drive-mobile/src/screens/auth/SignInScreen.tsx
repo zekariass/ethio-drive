@@ -145,16 +145,29 @@ export function SignInScreen({
 
       {displayError ? <AuthNotice message={displayError} /> : null}
 
-      {/* Primary: phone number + SMS code */}
-      {navigation && methods.phone ? (
+      {/* Primary: phone number + SMS code, then email + emailed code */}
+      {navigation && (methods.phone || methods.emailCode) ? (
         <>
-          <Button
-            title={t("auth.phoneOtp.continueWithPhone")}
-            icon={Smartphone}
-            size="lg"
-            onPress={() => navigation.navigate("PhoneInputScreen")}
-            disabled={anyLoading}
-          />
+          {methods.phone ? (
+            <Button
+              title={t("auth.phoneOtp.continueWithPhone")}
+              icon={Smartphone}
+              size="lg"
+              onPress={() => navigation.navigate("PhoneInputScreen")}
+              disabled={anyLoading}
+            />
+          ) : null}
+          {methods.emailCode ? (
+            <Button
+              title={t("auth.emailCode.continueWithEmail")}
+              variant="secondary"
+              icon={Mail}
+              size="lg"
+              className={methods.phone ? "mt-3" : undefined}
+              onPress={() => navigation.navigate("EmailInputScreen")}
+              disabled={anyLoading}
+            />
+          ) : null}
           {hasSocial ? <AuthDivider label={t("auth.common.or")} /> : null}
         </>
       ) : null}
