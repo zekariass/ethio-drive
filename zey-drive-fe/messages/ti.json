@@ -237,7 +237,12 @@
     "resendIn": "Resend in {seconds}s",
     "staffSignIn": "Staff sign-in with email",
     "staffSignInTitle": "Staff sign-in",
-    "accountDeactivated": "እዚ ኣካውንት ተዓጽዩ ኣሎ። በጃኹም ብ support@zeydrive.com ርኸቡና።"
+    "accountDeactivated": "እዚ ኣካውንት ተዓጽዩ ኣሎ። በጃኹም ብ support@zeydrive.com ርኸቡና።",
+    "subtitlePhoneOrEmail": "ብቁጽሪ ስልክኹም ወይ ብኢሜይልኩም እተዉ። 6 ኣሃዝ ዘለዎ ኮድ ክንሰደልኩም ኢና።",
+    "subtitleEmail": "ብኢሜይልኩም እተዉ። 6 ኣሃዝ ዘለዎ ኮድ ብኢሜይል ክንሰደልኩም ኢና።",
+    "emailCodeSent": "6 ኣሃዝ ዘለዎ ኮድ ናብ {email} ሰዲድና ኣለና። እቲ ኮድ ን10 ደቓይቕ ይሰርሕ። እንተ ዘይረኺብኩምዎ፣ ናይ spam ፎልደርኩም ርኣዩ።",
+    "changeEmail": "ኢሜይል ቀይሩ",
+    "passwordFor": "ናይ {email} መሕለፊ ቓል ኣእትዉ።"
   },
   "registerPage": {
     "createAccount": "ኣካውንትኩም ፍጠሩ",

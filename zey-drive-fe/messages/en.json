@@ -237,7 +237,12 @@
     "resendIn": "Resend in {seconds}s",
     "staffSignIn": "Staff sign-in with email",
     "staffSignInTitle": "Staff sign-in",
-    "accountDeactivated": "This account has been deactivated. Please contact support@zeydrive.com."
+    "accountDeactivated": "This account has been deactivated. Please contact support@zeydrive.com.",
+    "subtitlePhoneOrEmail": "Sign in with your phone number or email. We send you a 6-digit code.",
+    "subtitleEmail": "Sign in with your email. We send you a 6-digit code.",
+    "emailCodeSent": "We sent a 6-digit code to {email}. It works for 10 minutes. Can't find it? Check your spam folder.",
+    "changeEmail": "Change email",
+    "passwordFor": "Enter the password for {email}."
   },
   "registerPage": {
     "createAccount": "Create your account",

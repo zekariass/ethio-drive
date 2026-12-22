@@ -237,7 +237,12 @@
     "resendIn": "በ{seconds} ሰከንድ እንደገና ላክ",
     "staffSignIn": "የሰራተኞች መግቢያ በኢሜይል",
     "staffSignInTitle": "የሰራተኞች መግቢያ",
-    "accountDeactivated": "ይህ መለያ ታግዷል። እባክዎ support@zeydrive.com ላይ ያግኙን።"
+    "accountDeactivated": "ይህ መለያ ታግዷል። እባክዎ support@zeydrive.com ላይ ያግኙን።",
+    "subtitlePhoneOrEmail": "በስልክ ቁጥርዎ ወይም በኢሜይልዎ ይግቡ። ባለ 6 አሃዝ ኮድ እንልክልዎታለን።",
+    "subtitleEmail": "በኢሜይልዎ ይግቡ። ባለ 6 አሃዝ ኮድ በኢሜይል እንልክልዎታለን።",
+    "emailCodeSent": "ባለ 6 አሃዝ ኮድ ወደ {email} ልከናል። ኮዱ ለ10 ደቂቃ ያገለግላል። ካላገኙት የspam ማህደርዎን ይመልከቱ።",
+    "changeEmail": "ኢሜይል ቀይር",
+    "passwordFor": "የ{email} የይለፍ ቃል ያስገቡ።"
   },
   "registerPage": {
     "createAccount": "አካውንትዎን ይፍጠሩ",

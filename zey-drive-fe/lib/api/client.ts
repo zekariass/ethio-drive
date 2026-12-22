@@ -3,6 +3,13 @@ import axios, { AxiosInstance, InternalAxiosRequestConfig, AxiosResponse, AxiosE
 
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:8085';
 const REFRESH_ENDPOINT = '/api/v1/auth/refresh';
+const SIGN_IN_ENDPOINTS = [
+  '/api/v1/auth/login',
+  '/api/v1/auth/register',
+  '/api/v1/auth/google',
+  '/api/v1/auth/phone/',
+  '/api/v1/auth/email/',
+];
 
 class ApiClient {
   private client: AxiosInstance;
@@ -89,7 +96,8 @@ class ApiClient {
         if (
           error.response?.status === 401 &&
           !originalRequest._retry &&
-          !this.isRefreshRequest(originalRequest)
+          !this.isRefreshRequest(originalRequest) &&
+          !this.isSignInRequest(originalRequest)
         ) {
           originalRequest._retry = true;
 
@@ -193,6 +201,15 @@ class ApiClient {
 
   private isRefreshRequest(config?: InternalAxiosRequestConfig): boolean {
     return config?.url?.includes(REFRESH_ENDPOINT) ?? false;
+  }
+
+  /**
+   * Sign-in calls answer 401 for a wrong password or code. That is not an expired session:
+   * pass the error to the form instead of refreshing (which, signed out, reloads /login).
+   */
+  private isSignInRequest(config?: InternalAxiosRequestConfig): boolean {
+    const url = config?.url ?? '';
+    return SIGN_IN_ENDPOINTS.some((path) => url.includes(path));
   }
 
   /**

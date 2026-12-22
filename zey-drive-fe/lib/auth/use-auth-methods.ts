@@ -8,15 +8,18 @@ export interface AuthMethods {
   phone: boolean
   google: boolean
   apple: boolean
+  /** Old learner email + password sign-up; stays off. Staff still sign in with email + password. */
   email: boolean
+  /** Email + 6-digit code (store-review accounts get a password step instead). */
+  emailCode: boolean
   guest: boolean
 }
 
-const DEFAULTS: AuthMethods = { phone: true, google: true, apple: true, email: false, guest: false }
+const DEFAULTS: AuthMethods = { phone: true, google: true, apple: true, email: false, emailCode: false, guest: false }
 
 let cache: AuthMethods | null = null
 
-/** Loads once per page load; until then the defaults apply (phone + Google, email off). */
+/** Loads once per page load; until then the defaults apply (phone + Google, both email methods off). */
 export function useAuthMethods(): { methods: AuthMethods; loaded: boolean } {
   const [methods, setMethods] = useState<AuthMethods>(cache ?? DEFAULTS)
   const [loaded, setLoaded] = useState(cache != null)

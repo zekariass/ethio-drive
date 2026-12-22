@@ -578,7 +578,12 @@
     "resendIn": "Resend in {seconds}s",
     "staffSignIn": "Staff sign-in with email",
     "staffSignInTitle": "Staff sign-in",
-    "accountDeactivated": "Herregni kun cufameera. Maaloo support@zeydrive.com irratti nu qunnami."
+    "accountDeactivated": "Herregni kun cufameera. Maaloo support@zeydrive.com irratti nu qunnami.",
+    "subtitlePhoneOrEmail": "Lakkoofsa bilbilaa ykn imeelii keetiin seeni. Koodii lakkoofsa 6 qabu siif ergina.",
+    "subtitleEmail": "Imeelii keetiin seeni. Koodii lakkoofsa 6 qabu imeeliin siif ergina.",
+    "emailCodeSent": "Koodii lakkoofsa 6 qabu gara {email} ergineerra. Koodiin kun daqiiqaa 10 hojjeta. Yoo hin argatin, kuusaa spam kee ilaali.",
+    "changeEmail": "Imeelii jijjiiri",
+    "passwordFor": "Jecha icciitii {email} galchi."
   },
   "registerPage": {
     "createAccount": "Herrega kee uumi",

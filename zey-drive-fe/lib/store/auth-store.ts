@@ -4,6 +4,11 @@ import { User, AuthResponse, ApiResponse } from '@/lib/types';
 import { apiClient } from '@/lib/api/client';
 import api from '@/lib/api/client';
 
+export interface EmailCodeRequest {
+  method: 'code' | 'password';
+  resendCooldownSeconds: number;
+}
+
 interface AuthState {
   user: User | null;
   isAuthenticated: boolean;
@@ -16,6 +21,13 @@ interface AuthState {
   requestPhoneOtp: (phoneNumber: string) => Promise<number>;
   /** Verifies the SMS code and signs in (the account is created on first sign-in). */
   phoneLogin: (phoneNumber: string, otp: string) => Promise<void>;
+  /**
+   * Asks for a 6-digit email code. "code": a code was emailed; "password": a store-review
+   * account, nothing was sent, sign in with `login` instead.
+   */
+  requestEmailCode: (email: string) => Promise<EmailCodeRequest>;
+  /** Verifies the email code and signs in (the account is created on first sign-in). */
+  verifyEmailCode: (email: string, code: string, jurisdictionId?: number, languageIds?: number[]) => Promise<void>;
   logout: () => Promise<void>;
   setUser: (user: User | null) => void;
   setSelectedLicenceCategoryId: (licenceCategoryId: number | null) => void;
@@ -119,6 +131,53 @@ export const useAuthStore = create<AuthState>()(
           const response = await api.post<ApiResponse<AuthResponse>>('/api/v1/auth/phone/verify-otp', {
             phoneNumber,
             otp,
+          });
+          const authData = response.data.data;
+          apiClient.setTokens(authData.accessToken, authData.refreshToken);
+          const user: User = {
+            id: authData.userId,
+            email: authData.email,
+            fullName: authData.fullName,
+            role: authData.role,
+            emailVerified: authData.emailVerified,
+            activeJurisdictionId: authData.activeJurisdiction?.id ?? authData.activeJurisdictionId,
+            activeJurisdiction: authData.activeJurisdiction ? {
+              id: authData.activeJurisdiction.id,
+              code: authData.activeJurisdiction.code,
+              name: authData.activeJurisdiction.name,
+              countryCode: authData.activeJurisdiction.country?.code ?? '',
+              country: authData.activeJurisdiction.country,
+            } : undefined,
+            userLanguages: authData.userLanguages,
+            createdAt: new Date().toISOString(),
+          };
+          set({ user, isAuthenticated: true, isLoading: false, selectedLicenceCategoryId: null });
+        } catch (error) {
+          set({ isLoading: false });
+          throw error;
+        }
+      },
+
+      requestEmailCode: async (email: string) => {
+        const response = await api.post<ApiResponse<Partial<EmailCodeRequest>>>(
+          '/api/v1/auth/email/request-code',
+          { email },
+        );
+        const data = response.data.data;
+        return {
+          method: data?.method === 'password' ? 'password' : 'code',
+          resendCooldownSeconds: data?.resendCooldownSeconds ?? 60,
+        };
+      },
+
+      verifyEmailCode: async (email: string, code: string, jurisdictionId?: number, languageIds?: number[]) => {
+        set({ isLoading: true });
+        try {
+          const response = await api.post<ApiResponse<AuthResponse>>('/api/v1/auth/email/verify-code', {
+            email,
+            code,
+            jurisdictionId,
+            languageIds,
           });
           const authData = response.data.data;
           apiClient.setTokens(authData.accessToken, authData.refreshToken);
