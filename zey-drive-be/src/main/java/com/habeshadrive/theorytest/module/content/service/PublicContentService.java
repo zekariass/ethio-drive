@@ -181,6 +181,7 @@ public class PublicContentService {
     // ------------------------------------------------------------------ traffic signs
 
     public List<SignCategoryView> trafficSigns() {
+        boolean premium = premium();
         Map<Long, List<TrafficSign>> byCategory = signRepository.findByDeletedAtIsNullOrderBySortOrderAscIdAsc().stream()
                 .filter(s -> Boolean.TRUE.equals(s.getIsActive()))
                 .collect(Collectors.groupingBy(s -> s.getCategory().getId(), LinkedHashMap::new, Collectors.toList()));
@@ -194,7 +195,7 @@ public class PublicContentService {
                             .description(t.get(TrafficSignCategoryTranslation::getDescription))
                             .sort(c.getSortOrder()).mediaKey(key).mediaUrl(mediaService.url(key))
                             .fallback(t.fallbackFlag())
-                            .signs(byCategory.getOrDefault(c.getId(), List.of()).stream().map(this::signView).toList())
+                            .signs(byCategory.getOrDefault(c.getId(), List.of()).stream().map(s -> signView(s, premium)).toList())
                             .build();
                 }).toList();
     }
@@ -203,15 +204,22 @@ public class PublicContentService {
         TrafficSign s = signRepository.findByIdAndDeletedAtIsNull(id)
                 .filter(x -> Boolean.TRUE.equals(x.getIsActive()))
                 .orElseThrow(() -> new ResourceNotFoundException("Traffic sign " + id + " not found"));
-        return signView(s);
+        return signView(s, premium());
     }
 
-    private SignView signView(TrafficSign s) {
+    /**
+     * A sign is free when its handbook section is (a sign without a section is free), like the question and section rules.
+     * A locked sign keeps its name but not its picture or meaning, as a locked section keeps only its first paragraph.
+     */
+    private SignView signView(TrafficSign s, boolean premium) {
         Localized<TrafficSignTranslation> t = text.pick(s);
-        String key = s.getMediaAsset() == null ? null : s.getMediaAsset().getKey();
+        boolean free = s.getSection() == null || s.getSection().isEffectivelyFree();
+        boolean locked = !free && !premium;
+        String key = locked || s.getMediaAsset() == null ? null : s.getMediaAsset().getKey();
         return SignView.builder().id(s.getId()).categoryId(s.getCategory().getId()).code(s.getCode())
-                .name(t.get(TrafficSignTranslation::getName)).description(t.get(TrafficSignTranslation::getDescription))
-                .mediaKey(key).mediaUrl(mediaService.url(key))
+                .name(t.get(TrafficSignTranslation::getName))
+                .description(locked ? null : t.get(TrafficSignTranslation::getDescription))
+                .mediaKey(key).mediaUrl(mediaService.url(key)).isFree(free).locked(locked)
                 .sectionId(s.getSection() == null ? null : s.getSection().getId())
                 .sectionNumber(s.getSection() == null ? null : s.getSection().getNumber())
                 .sort(s.getSortOrder()).fallback(t.fallbackFlag()).build();

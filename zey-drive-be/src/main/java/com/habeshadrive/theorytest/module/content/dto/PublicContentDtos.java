@@ -53,7 +53,8 @@ public final class PublicContentDtos {
     @Builder
     @JsonInclude(JsonInclude.Include.NON_NULL)
     public record SignView(Long id, Long categoryId, String code, String name, String description, String mediaKey,
-                           String mediaUrl, Long sectionId, String sectionNumber, Integer sort, Boolean fallback) {
+                           String mediaUrl, Long sectionId, String sectionNumber, Integer sort, Boolean fallback,
+                           Boolean isFree, Boolean locked) {
     }
 
     @Builder
