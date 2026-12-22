@@ -114,10 +114,11 @@ public class GlobalExceptionHandler {
 
     @ExceptionHandler(ForbiddenException.class)
     public ResponseEntity<ApiResponse<Void>> handleForbidden(ForbiddenException ex) {
-        log.error("Forbidden: {}", ex.getMessage());
+        log.warn("Forbidden: {}", ex.getMessage());
+        // ForbiddenException messages are written for staff ("Only an admin can ..."), so they are shown as they are.
         ErrorResponse error = ErrorResponse.builder()
                 .code("FORBIDDEN")
-                .message("Insufficient permissions")
+                .message(ex.getMessage() == null || ex.getMessage().isBlank() ? "Insufficient permissions" : ex.getMessage())
                 .build();
         return ResponseEntity.status(HttpStatus.FORBIDDEN)
                 .body(ApiResponse.error(error));

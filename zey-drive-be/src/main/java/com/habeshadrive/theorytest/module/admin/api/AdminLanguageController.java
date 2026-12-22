@@ -27,7 +27,7 @@ import java.util.List;
 @RequiredArgsConstructor
 @SecurityRequirement(name = "bearerAuth")
 @Tag(name = "Admin Language Management", description = "Admin endpoints for managing languages")
-@PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminLanguageController {
     
     private final AdminLanguageService adminLanguageService;
@@ -40,6 +40,7 @@ public class AdminLanguageController {
         return ResponseEntity.status(HttpStatus.CREATED).body(response);
     }
     
+    @PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
     @GetMapping
     @Operation(summary = "Get all languages (paginated)", description = "Get all languages with pagination support")
     public ResponseEntity<Page<LanguageResponse>> getAllLanguages(
@@ -58,6 +59,7 @@ public class AdminLanguageController {
         return ResponseEntity.ok(languages);
     }
     
+    @PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
     @GetMapping("/list")
     @Operation(summary = "Get all languages (list)", description = "Get all languages as a list without pagination")
     public ResponseEntity<List<LanguageResponse>> getAllLanguagesList(
@@ -68,6 +70,7 @@ public class AdminLanguageController {
         return ResponseEntity.ok(languages);
     }
     
+    @PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
     @GetMapping("/{id}")
     @Operation(summary = "Get language by ID", description = "Get a specific language by its ID")
     public ResponseEntity<LanguageResponse> getLanguageById(@PathVariable Long id) {
@@ -76,6 +79,7 @@ public class AdminLanguageController {
         return ResponseEntity.ok(response);
     }
     
+    @PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
     @GetMapping("/code/{code}")
     @Operation(summary = "Get language by code", description = "Get a specific language by its ISO code")
     public ResponseEntity<LanguageResponse> getLanguageByCode(@PathVariable String code) {

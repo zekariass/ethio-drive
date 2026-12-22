@@ -15,6 +15,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
 /**
@@ -26,6 +27,7 @@ import org.springframework.web.bind.annotation.*;
 @RequiredArgsConstructor
 @SecurityRequirement(name = "Bearer Authentication")
 @Tag(name = "Admin - Licence Categories")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminLicenceCategoryController {
 
     private final AdminLicenceCategoryService service;
@@ -36,6 +38,7 @@ public class AdminLicenceCategoryController {
         return ResponseEntity.status(HttpStatus.CREATED).body(ApiResponse.success(service.createLicenceCategory(request)));
     }
 
+    @PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
     @GetMapping("/licence-categories")
     @Operation(summary = "List licence categories")
     public ResponseEntity<ApiResponse<Page<LicenceCategoryResponse>>> list(
@@ -45,6 +48,7 @@ public class AdminLicenceCategoryController {
         return ResponseEntity.ok(ApiResponse.success(service.listLicenceCategories(jurisdictionId, page, size)));
     }
 
+    @PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
     @GetMapping("/licence-categories/{id}")
     @Operation(summary = "Licence category details (questionIds = published questions available through topic scope)")
     public ResponseEntity<ApiResponse<LicenceCategoryDetailResponse>> get(@PathVariable Long id) {
@@ -65,6 +69,7 @@ public class AdminLicenceCategoryController {
         return ResponseEntity.ok(ApiResponse.success());
     }
 
+    @PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
     @GetMapping("/licence-categories/{licenceCategoryId}/questions")
     @Operation(summary = "Published questions available for a licence category (topic scope), paged")
     public ResponseEntity<ApiResponse<Page<QuestionBasicResponse>>> questions(

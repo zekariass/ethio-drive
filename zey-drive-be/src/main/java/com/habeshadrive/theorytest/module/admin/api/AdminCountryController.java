@@ -25,7 +25,7 @@ import java.util.List;
 @RequiredArgsConstructor
 @SecurityRequirement(name = "Bearer Authentication")
 @Tag(name = "Admin - Country Management", description = "Administrative country management endpoints")
-@PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminCountryController {
     
     private final AdminCountryService adminCountryService;

@@ -2,6 +2,7 @@ package com.habeshadrive.theorytest.module.admin.service;
 
 import com.habeshadrive.theorytest.common.exception.BadRequestException;
 import com.habeshadrive.theorytest.common.exception.ResourceNotFoundException;
+import com.habeshadrive.theorytest.common.util.CurrentUser;
 import com.habeshadrive.theorytest.module.admin.dto.AdminContentDtos.*;
 import com.habeshadrive.theorytest.module.content.domain.*;
 import com.habeshadrive.theorytest.module.content.repository.*;
@@ -24,7 +25,13 @@ import org.springframework.transaction.annotation.Transactional;
 
 import java.util.*;
 
-/** Admin question CRUD (question + options + explanation in one payload), list filters, status, releases. */
+/**
+ * Admin question CRUD (question + options + explanation in one payload), list filters, status, releases.
+ *
+ * <p>Review: content staff (DATA_ENTRY) write questions as draft and submit them (in_review); only an admin
+ * publishes, returns or unpublishes. A staff edit to a published question sends it back to in_review, so learners
+ * never see wording an admin has not approved. Every write is logged ({@link ContentReviewService}).
+ */
 @Service
 @RequiredArgsConstructor
 public class AdminQuestionContentService {
@@ -36,6 +43,7 @@ public class AdminQuestionContentService {
     private final CategoryRepository categoryRepository;
     private final MediaService mediaService;
     private final ContentReleaseService releaseService;
+    private final ContentReviewService review;
 
     @Transactional(readOnly = true)
     public Page<QuestionListItem> list(Long topicId, Long sectionId, String status, String type, Boolean active,
@@ -100,31 +108,99 @@ public class AdminQuestionContentService {
 
     @Transactional
     public QuestionAdmin create(QuestionDraft d) {
+        if (!CurrentUser.isAdmin()) {
+            String status = d.getStatus() == null ? Question.STATUS_DRAFT : norm(d.getStatus());
+            if (Question.STATUS_PUBLISHED.equals(status)) {
+                throw AdminContentService.adminOnly("publish questions. Submit it for review instead");
+            }
+            d.setStatus(status);
+        }
         Question q = writer.upsertQuestion(d, null, false);
         writer.flush();
+        review.record(ContentChange.QUESTION, q.getId(), q.getCode(), "create", "status: " + q.getStatus());
         return view(q);
     }
 
     @Transactional
     public QuestionAdmin update(Long id, QuestionDraft d) {
-        Question q = writer.upsertQuestion(d, find(id), false);
+        Question existing = find(id);
+        String before = existing.getStatus();
+        boolean backToReview = false;
+        if (!CurrentUser.isAdmin()) {
+            String wanted = d.getStatus() == null ? null : norm(d.getStatus());
+            if (Question.STATUS_PUBLISHED.equals(before)) {
+                // A live question changed by content staff waits for an admin again.
+                if (wanted == null || Question.STATUS_PUBLISHED.equals(wanted)) {
+                    d.setStatus(Question.STATUS_IN_REVIEW);
+                    backToReview = true;
+                } else {
+                    d.setStatus(wanted);
+                }
+            } else if (Question.STATUS_PUBLISHED.equals(wanted)) {
+                throw AdminContentService.adminOnly("publish questions. Submit it for review instead");
+            } else if (wanted != null) {
+                d.setStatus(wanted);
+            }
+        }
+        Question q = writer.upsertQuestion(d, existing, false);
         writer.flush();
+        String summary = before.equals(q.getStatus()) ? null : "status: " + before + " → " + q.getStatus()
+                + (backToReview ? " (edited after publishing; waits for an admin)" : "");
+        review.record(ContentChange.QUESTION, q.getId(), q.getCode(), "update", summary);
         return view(q);
     }
 
     @Transactional
     public QuestionAdmin setStatus(Long id, String status) {
+        return setStatus(id, status, null);
+    }
+
+    /**
+     * Admin: any move (approve = in_review → published, return = in_review → draft, unpublish). Staff: between draft and
+     * in_review only, and never on a published question (editing it sends it to review instead).
+     */
+    @Transactional
+    public QuestionAdmin setStatus(Long id, String status, String note) {
         if (status == null) {
             throw new BadRequestException("status is required");
         }
-        Question q = writer.setStatus(find(id), status.trim().toLowerCase(Locale.ROOT));
+        Question q = find(id);
+        String from = q.getStatus();
+        String to = norm(status);
+        boolean admin = CurrentUser.isAdmin();
+        if (!admin) {
+            if (Question.STATUS_PUBLISHED.equals(to)) {
+                throw AdminContentService.adminOnly("publish questions. Submit it for review instead");
+            }
+            if (Question.STATUS_PUBLISHED.equals(from)) {
+                throw AdminContentService.adminOnly("take a published question off. Edit it instead: the edit goes to review");
+            }
+        }
+        q = writer.setStatus(q, to);
         writer.flush();
+        if (!from.equals(to)) {
+            String action = Question.STATUS_PUBLISHED.equals(to) ? (Question.STATUS_IN_REVIEW.equals(from) ? "approve" : "publish")
+                    : Question.STATUS_PUBLISHED.equals(from) ? "unpublish"
+                    : admin && Question.STATUS_IN_REVIEW.equals(from) ? "return"
+                    : Question.STATUS_IN_REVIEW.equals(to) ? "submit" : "status";
+            String text = from + " → " + to + (note == null || note.isBlank() ? "" : " — " + note.trim());
+            review.record(ContentChange.QUESTION, q.getId(), q.getCode(), action, text);
+        }
         return view(q);
     }
 
     @Transactional
     public void deactivate(Long id) {
-        find(id).setActive(false);
+        Question q = find(id);
+        if (!CurrentUser.isAdmin() && Question.STATUS_PUBLISHED.equals(q.getStatus())) {
+            throw AdminContentService.adminOnly("switch off a published question");
+        }
+        q.setActive(false);
+        review.record(ContentChange.QUESTION, q.getId(), q.getCode(), "deactivate", null);
+    }
+
+    private static String norm(String status) {
+        return status.trim().toLowerCase(Locale.ROOT);
     }
 
     private Question find(Long id) {

@@ -30,7 +30,7 @@ import java.util.UUID;
 @RequiredArgsConstructor
 @SecurityRequirement(name = "Bearer Authentication")
 @Tag(name = "Admin - Billing & Payment Verification", description = "Admin payment verification and management endpoints")
-@PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminBillingController {
 
     private final AdminPaymentVerificationService adminPaymentVerificationService;

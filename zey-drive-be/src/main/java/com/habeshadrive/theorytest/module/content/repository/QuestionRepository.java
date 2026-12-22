@@ -40,6 +40,8 @@ public interface QuestionRepository extends JpaRepository<Question, Long>, JpaSp
 
     long countByCategoryIdAndActiveTrueAndDeletedAtIsNull(Long categoryId);
 
+    long countByStatusAndActiveTrueAndDeletedAtIsNull(String status);
+
     @Query("SELECT COUNT(q) FROM Question q WHERE q.category.jurisdiction.id = :jurisdictionId AND q.active = true "
             + "AND q.deletedAt IS NULL AND q.status = 'published'")
     int countByJurisdictionIdAndActiveTrue(@Param("jurisdictionId") Long jurisdictionId);

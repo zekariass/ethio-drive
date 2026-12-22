@@ -30,4 +30,21 @@ public final class CurrentUser {
         return auth != null && auth.isAuthenticated() && auth.getAuthorities().stream()
                 .anyMatch(a -> "ROLE_ADMIN".equals(a.getAuthority()) || "ROLE_DATA_ENTRY".equals(a.getAuthority()));
     }
+
+    /** True only for ADMIN. Content staff (DATA_ENTRY) edit wording; free access, publishing and structure stay with admins. */
+    public static boolean isAdmin() {
+        Authentication auth = SecurityContextHolder.getContext().getAuthentication();
+        return auth != null && auth.isAuthenticated() && auth.getAuthorities().stream()
+                .anyMatch(a -> "ROLE_ADMIN".equals(a.getAuthority()));
+    }
+
+    /** "admin", "data_entry" or null, for the content change log. */
+    public static String roleOrNull() {
+        Authentication auth = SecurityContextHolder.getContext().getAuthentication();
+        if (auth == null || !auth.isAuthenticated()) {
+            return null;
+        }
+        return auth.getAuthorities().stream().map(a -> a.getAuthority())
+                .filter(a -> a.startsWith("ROLE_")).map(a -> a.substring(5).toLowerCase()).findFirst().orElse(null);
+    }
 }

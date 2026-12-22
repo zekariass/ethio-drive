@@ -81,8 +81,24 @@ public final class AdminContentDtos {
                              String storage, String url, Instant updatedAt) {
     }
 
-    /** PUT /admin/content/questions/{id}/status body. */
-    public record StatusRequest(String status) {
+    /** PUT /admin/content/questions/{id}/status body. note: optional, kept in the change log (e.g. why it was sent back). */
+    public record StatusRequest(String status, String note) {
+    }
+
+    /** GET /admin/content/review/summary: what an admin still has to look at. */
+    public record ReviewSummary(long questionsInReview, long changesToCheck, long total) {
+    }
+
+    /** One row of the content change log. */
+    @Builder
+    @JsonInclude(JsonInclude.Include.NON_NULL)
+    public record ContentChangeView(Long id, String entityType, Long entityId, String entityLabel, String action,
+                                    String summary, String changedBy, String changedByRole, Instant changedAt,
+                                    Boolean needsReview, String reviewedBy, Instant reviewedAt) {
+    }
+
+    /** POST /admin/content/review/changes/checked body. */
+    public record ChangeIdsRequest(List<Long> ids) {
     }
 
     /** PUT /admin/content/settings body (both optional). */

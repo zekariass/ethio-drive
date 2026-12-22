@@ -25,7 +25,7 @@ import java.util.List;
 @RequiredArgsConstructor
 @SecurityRequirement(name = "Bearer Authentication")
 @Tag(name = "Admin - Mock Test Configuration", description = "Administrative mock test configuration management endpoints")
-@PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminMockTestConfigController {
 
     private final AdminMockTestConfigService adminMockTestConfigService;

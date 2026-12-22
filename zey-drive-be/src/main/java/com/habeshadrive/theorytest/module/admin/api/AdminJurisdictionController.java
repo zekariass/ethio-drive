@@ -25,7 +25,7 @@ import java.util.List;
 @RequiredArgsConstructor
 @SecurityRequirement(name = "Bearer Authentication")
 @Tag(name = "Admin - Jurisdiction Management", description = "Administrative jurisdiction management endpoints")
-@PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminJurisdictionController {
     
     private final AdminJurisdictionService adminJurisdictionService;

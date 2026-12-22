@@ -1,9 +1,11 @@
 package com.habeshadrive.theorytest.module.admin.service;
 
 import com.habeshadrive.theorytest.common.exception.BadRequestException;
+import com.habeshadrive.theorytest.common.exception.ForbiddenException;
 import com.habeshadrive.theorytest.common.exception.ResourceNotFoundException;
 import com.habeshadrive.theorytest.common.i18n.BaseTranslation;
 import com.habeshadrive.theorytest.common.i18n.Translatable;
+import com.habeshadrive.theorytest.common.util.CurrentUser;
 import com.habeshadrive.theorytest.module.admin.dto.AdminContentDtos.*;
 import com.habeshadrive.theorytest.module.content.domain.*;
 import com.habeshadrive.theorytest.module.content.repository.*;
@@ -23,6 +25,11 @@ import java.util.stream.Collectors;
  * Admin CRUD for topics, books, sections, traffic signs, media, settings, plus the coverage report.
  * Writes go through {@link ContentWriter}, so the admin and the importer enforce the same rules.
  * DELETE never removes rows: it sets {@code active = false} (CONTRACT §2).
+ *
+ * <p>Roles: topics, books, sign categories, creating and switching off sections and signs, free access and replacing
+ * pictures are admin work (the controller and the guards below). Content staff (DATA_ENTRY) edit the wording and
+ * pictures of existing sections and signs; those edits go live at once and are logged for an admin to check
+ * ({@link ContentReviewService}).
  */
 @Service
 @RequiredArgsConstructor
@@ -38,6 +45,7 @@ public class AdminContentService {
     private final MediaAssetRepository mediaAssetRepository;
     private final MediaService mediaService;
     private final ContentSettingsService settings;
+    private final ContentReviewService review;
 
     // ------------------------------------------------------------------ topics
 
@@ -60,7 +68,9 @@ public class AdminContentService {
 
     @Transactional
     public TopicAdmin createTopic(TopicDraft d) {
-        return topic(writer.upsertTopic(d, null, null, false), countsByTopic(), null);
+        Category c = writer.upsertTopic(d, null, null, false);
+        review.record(ContentChange.TOPIC, c.getId(), c.getCode(), "create", null);
+        return topic(c, countsByTopic(), null);
     }
 
     @Transactional
@@ -70,12 +80,16 @@ public class AdminContentService {
             c.setParentCategory(null); // parentCode "" = make level 1
             d.setParentCode(null);
         }
-        return topic(writer.upsertTopic(d, c, null, false), countsByTopic(), null);
+        c = writer.upsertTopic(d, c, null, false);
+        review.record(ContentChange.TOPIC, c.getId(), c.getCode(), "update", d.getIsFree() == null ? null : "free: " + d.getIsFree());
+        return topic(c, countsByTopic(), null);
     }
 
     @Transactional
     public void deactivateTopic(Long id) {
-        findTopic(id).setActive(false);
+        Category c = findTopic(id);
+        c.setActive(false);
+        review.record(ContentChange.TOPIC, c.getId(), c.getCode(), "deactivate", null);
     }
 
     private TopicAdmin topic(Category c, Map<Long, Long> counts, List<TopicAdmin> children) {
@@ -130,17 +144,23 @@ public class AdminContentService {
 
     @Transactional
     public BookAdmin createBook(BookDraft d) {
-        return book(writer.upsertBook(d, null, false), 0, null);
+        Book b = writer.upsertBook(d, null, false);
+        review.record(ContentChange.BOOK, b.getId(), b.getCode(), "create", null);
+        return book(b, 0, null);
     }
 
     @Transactional
     public BookAdmin updateBook(Long id, BookDraft d) {
-        return book(writer.upsertBook(d, findBook(id), false), 0, null);
+        Book b = writer.upsertBook(d, findBook(id), false);
+        review.record(ContentChange.BOOK, b.getId(), b.getCode(), "update", d.getIsFree() == null ? null : "free: " + d.getIsFree());
+        return book(b, 0, null);
     }
 
     @Transactional
     public void deactivateBook(Long id) {
-        findBook(id).setActive(false);
+        Book b = findBook(id);
+        b.setActive(false);
+        review.record(ContentChange.BOOK, b.getId(), b.getCode(), "deactivate", null);
     }
 
     private BookAdmin book(Book b, int sectionCount, List<SectionAdmin> sections) {
@@ -162,18 +182,79 @@ public class AdminContentService {
 
     @Transactional
     public SectionAdmin createSection(SectionDraft d) {
-        return section(writer.upsertSection(d, null, false), true, 0L, null);
+        BookSection s = writer.upsertSection(d, null, false);
+        review.record(ContentChange.SECTION, s.getId(), s.getNumber(), "create", null);
+        return section(s, true, 0L, null);
     }
 
     @Transactional
     public SectionAdmin updateSection(Long id, SectionDraft d) {
-        BookSection s = writer.upsertSection(d, findSection(id), false);
+        BookSection s = findSection(id);
+        guardStaffSectionEdit(s, d);
+        Map<String, String> titleBefore = texts(s, BookSectionTranslation::getTitle);
+        Map<String, String> bodyBefore = texts(s, BookSectionTranslation::getBodyMd);
+        Integer sortBefore = s.getSortOrder();
+        Integer targetBefore = s.getTargetQuestions();
+        Boolean freeBefore = s.getIsFree();
+        s = writer.upsertSection(d, s, false);
+        List<String> changed = new ArrayList<>();
+        langDiff("title", titleBefore, texts(s, BookSectionTranslation::getTitle), changed);
+        langDiff("text", bodyBefore, texts(s, BookSectionTranslation::getBodyMd), changed);
+        if (!Objects.equals(sortBefore, s.getSortOrder())) {
+            changed.add("order");
+        }
+        if (!Objects.equals(targetBefore, s.getTargetQuestions())) {
+            changed.add("question target");
+        }
+        if (!Objects.equals(freeBefore, s.getIsFree())) {
+            changed.add("free access: " + (s.getIsFree() == null ? "as the chapter" : s.getIsFree() ? "free" : "paid"));
+        }
+        if (!changed.isEmpty()) { // a save with nothing changed is not worth an admin's time
+            review.record(ContentChange.SECTION, s.getId(), s.getNumber(), "update", summary(changed));
+        }
+        review.markItemChecked(ContentChange.SECTION, s.getId());
         return section(s, true, countsBySection().getOrDefault(s.getId(), 0L), null);
     }
 
     @Transactional
     public void deactivateSection(Long id) {
-        findSection(id).setActive(false);
+        BookSection s = findSection(id);
+        s.setActive(false);
+        review.record(ContentChange.SECTION, s.getId(), s.getNumber(), "deactivate", null);
+    }
+
+    /**
+     * Content staff edit a section's wording, order and question target. Free access, switching it on or off, its
+     * number or chapter and its licence categories decide who sees what, so only an admin changes them. Fields sent
+     * unchanged (a full form) are accepted and ignored.
+     */
+    private void guardStaffSectionEdit(BookSection s, SectionDraft d) {
+        if (CurrentUser.isAdmin()) {
+            return;
+        }
+        Boolean wantFree = Boolean.TRUE.equals(d.getInheritFree()) ? null : d.getIsFree() != null ? d.getIsFree() : s.getIsFree();
+        if (!Objects.equals(wantFree, s.getIsFree())) {
+            throw adminOnly("change free access");
+        }
+        if (d.getActive() != null && !d.getActive().equals(s.getActive())) {
+            throw adminOnly("switch a section on or off");
+        }
+        boolean moved = (d.getNumber() != null && !d.getNumber().isBlank() && !d.getNumber().trim().equals(s.getNumber()))
+                || (d.getBookId() != null && !d.getBookId().equals(s.getBook().getId()))
+                || (d.getBookCode() != null && !d.getBookCode().isBlank() && !d.getBookCode().equals(s.getBook().getCode()));
+        if (moved) {
+            throw adminOnly("renumber a section or move it to another chapter");
+        }
+        if ((d.getLicenceCategoryIds() != null && !new HashSet<>(d.getLicenceCategoryIds()).equals(new HashSet<>(lcIds(s.getLicenceCategories()))))
+                || (d.getLicenceCategories() != null && !new HashSet<>(d.getLicenceCategories()).equals(
+                s.getLicenceCategories().stream().map(LicenceCategory::getCode).collect(Collectors.toSet())))) {
+            throw adminOnly("change a section's licence categories");
+        }
+        d.setIsFree(null);
+        d.setInheritFree(null);
+        d.setActive(null);
+        d.setLicenceCategoryIds(null);
+        d.setLicenceCategories(null);
     }
 
     private SectionAdmin section(BookSection s, boolean withBody, long questionCount, List<SectionAdmin> children) {
@@ -205,20 +286,26 @@ public class AdminContentService {
 
     @Transactional
     public SignCategoryAdmin createSignCategory(SignCategoryDraft d) {
-        return signCategory(writer.upsertSignCategory(d, null, false), 0);
+        TrafficSignCategory c = writer.upsertSignCategory(d, null, false);
+        review.record(ContentChange.SIGN_CATEGORY, c.getId(), c.getCode(), "create", null);
+        return signCategory(c, 0);
     }
 
     @Transactional
     public SignCategoryAdmin updateSignCategory(Long id, SignCategoryDraft d) {
         TrafficSignCategory c = signCategoryRepository.findByIdAndDeletedAtIsNull(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Sign category " + id + " not found"));
-        return signCategory(writer.upsertSignCategory(d, c, false), signRepository.findByCategoryIdAndDeletedAtIsNull(id).size());
+        c = writer.upsertSignCategory(d, c, false);
+        review.record(ContentChange.SIGN_CATEGORY, c.getId(), c.getCode(), "update", null);
+        return signCategory(c, signRepository.findByCategoryIdAndDeletedAtIsNull(id).size());
     }
 
     @Transactional
     public void deactivateSignCategory(Long id) {
-        signCategoryRepository.findByIdAndDeletedAtIsNull(id)
-                .orElseThrow(() -> new ResourceNotFoundException("Sign category " + id + " not found")).setIsActive(false);
+        TrafficSignCategory c = signCategoryRepository.findByIdAndDeletedAtIsNull(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Sign category " + id + " not found"));
+        c.setIsActive(false);
+        review.record(ContentChange.SIGN_CATEGORY, c.getId(), c.getCode(), "deactivate", null);
     }
 
     private SignCategoryAdmin signCategory(TrafficSignCategory c, int count) {
@@ -245,17 +332,72 @@ public class AdminContentService {
 
     @Transactional
     public SignAdmin createSign(SignDraft d) {
-        return sign(writer.upsertSign(d, null, false));
+        TrafficSign s = writer.upsertSign(d, null, false);
+        review.record(ContentChange.SIGN, s.getId(), s.getCode(), "create", null);
+        return sign(s);
     }
 
     @Transactional
     public SignAdmin updateSign(Long id, SignDraft d) {
-        return sign(writer.upsertSign(d, findSign(id), false));
+        TrafficSign s = findSign(id);
+        guardStaffSignEdit(s, d);
+        Map<String, String> nameBefore = texts(s, TrafficSignTranslation::getName);
+        Map<String, String> descBefore = texts(s, TrafficSignTranslation::getDescription);
+        String mediaBefore = s.getMediaAsset() == null ? null : s.getMediaAsset().getKey();
+        Long categoryBefore = s.getCategory().getId();
+        Long sectionBefore = s.getSection() == null ? null : s.getSection().getId();
+        Integer sortBefore = s.getSortOrder();
+        s = writer.upsertSign(d, s, false);
+        List<String> changed = new ArrayList<>();
+        langDiff("name", nameBefore, texts(s, TrafficSignTranslation::getName), changed);
+        langDiff("meaning", descBefore, texts(s, TrafficSignTranslation::getDescription), changed);
+        String mediaAfter = s.getMediaAsset() == null ? null : s.getMediaAsset().getKey();
+        if (!Objects.equals(mediaBefore, mediaAfter)) {
+            changed.add("picture: " + mediaAfter);
+        }
+        if (!Objects.equals(categoryBefore, s.getCategory().getId())) {
+            changed.add("category: " + s.getCategory().getCode());
+        }
+        if (!Objects.equals(sectionBefore, s.getSection() == null ? null : s.getSection().getId())) {
+            changed.add("book section: " + (s.getSection() == null ? "none" : s.getSection().getNumber()));
+        }
+        if (!Objects.equals(sortBefore, s.getSortOrder())) {
+            changed.add("order");
+        }
+        if (!changed.isEmpty()) { // a save with nothing changed is not worth an admin's time
+            review.record(ContentChange.SIGN, s.getId(), s.getCode(), "update", summary(changed));
+        }
+        review.markItemChecked(ContentChange.SIGN, s.getId());
+        return sign(s);
     }
 
     @Transactional
     public void deactivateSign(Long id) {
-        findSign(id).setIsActive(false);
+        TrafficSign s = findSign(id);
+        s.setIsActive(false);
+        review.record(ContentChange.SIGN, s.getId(), s.getCode(), "deactivate", null);
+    }
+
+    /**
+     * Content staff edit a sign's name, meaning, picture, category and order. A sign is free when its book section is
+     * free, so moving it to another section is admin work, like switching it on or off.
+     */
+    private void guardStaffSignEdit(TrafficSign s, SignDraft d) {
+        if (CurrentUser.isAdmin()) {
+            return;
+        }
+        Long current = s.getSection() == null ? null : s.getSection().getId();
+        String currentNo = s.getSection() == null ? null : s.getSection().getNumber();
+        if ((d.getSectionId() != null && !d.getSectionId().equals(current))
+                || (d.getSection() != null && !d.getSection().isBlank() && !d.getSection().equals(currentNo))) {
+            throw adminOnly("move a sign to another book section (it decides whether the sign is free)");
+        }
+        if (d.getActive() != null && !d.getActive().equals(s.getIsActive())) {
+            throw adminOnly("switch a sign on or off");
+        }
+        d.setSectionId(null);
+        d.setSection(null);
+        d.setActive(null);
     }
 
     private TrafficSign findSign(Long id) {
@@ -284,8 +426,19 @@ public class AdminContentService {
             throw new BadRequestException("Media files must be at most 10 MB");
         }
         String k = key == null || key.isBlank() ? "uploads/" + file.getOriginalFilename() : key.trim();
+        boolean exists = mediaService.find(k).isPresent();
+        if (!CurrentUser.isAdmin()) {
+            if ("image/svg+xml".equals(MediaService.mimeFor(k))) {
+                throw adminOnly("upload SVG files. Use PNG, JPG, WebP or GIF");
+            }
+            if (exists) {
+                throw adminOnly("replace an existing picture. Upload it under a new name");
+            }
+        }
         try {
-            return media(mediaService.store(k, file.getBytes()));
+            MediaAsset m = mediaService.store(k, file.getBytes());
+            review.record(ContentChange.MEDIA, m.getId(), m.getKey(), exists ? "replace" : "upload", null);
+            return media(m);
         } catch (IOException e) {
             throw new BadRequestException("Could not read the upload: " + e.getMessage());
         }
@@ -429,6 +582,24 @@ public class AdminContentService {
     }
 
     // ------------------------------------------------------------------ helpers
+
+    static ForbiddenException adminOnly(String what) {
+        return new ForbiddenException("Only an admin can " + what + ".");
+    }
+
+    /** Adds e.g. "text (am, ti)" when any language of a text field changed. */
+    static void langDiff(String field, Map<String, String> before, Map<String, String> after, List<String> out) {
+        Set<String> langs = new TreeSet<>(before.keySet());
+        langs.addAll(after.keySet());
+        List<String> changed = langs.stream().filter(l -> !Objects.equals(before.get(l), after.get(l))).toList();
+        if (!changed.isEmpty()) {
+            out.add(field + " (" + String.join(", ", changed) + ")");
+        }
+    }
+
+    static String summary(List<String> changed) {
+        return "Changed: " + String.join("; ", changed);
+    }
 
     private Map<Long, Long> countsByTopic() {
         Map<Long, Long> m = new HashMap<>();

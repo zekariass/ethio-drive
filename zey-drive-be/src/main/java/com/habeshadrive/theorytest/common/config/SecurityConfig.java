@@ -86,7 +86,9 @@ public class SecurityConfig {
                         .requestMatchers("/api/v1/guest/contact/**").permitAll()
                         
                         // Admin endpoints. Content staff (DATA_ENTRY) reach the content API and the lists its
-                        // pages read; everything else (users, billing, support, settings…) is ADMIN only.
+                        // pages read; everything else (users, billing, payment methods, packages, entitlements,
+                        // support, settings…) is ADMIN only. The controllers repeat these rules in @PreAuthorize
+                        // (AdminRoleRulesTest checks them), and the content API narrows DATA_ENTRY further.
                         .requestMatchers("/api/v1/admin/content/**").hasAnyRole("ADMIN", "DATA_ENTRY")
                         .requestMatchers(HttpMethod.GET, "/api/v1/admin/languages/**",
                                 "/api/v1/admin/licence-categories/**").hasAnyRole("ADMIN", "DATA_ENTRY")

@@ -6,6 +6,7 @@ import com.habeshadrive.theorytest.common.exception.BadRequestException;
 import com.habeshadrive.theorytest.module.admin.dto.AdminContentDtos.*;
 import com.habeshadrive.theorytest.module.admin.service.AdminContentService;
 import com.habeshadrive.theorytest.module.admin.service.AdminQuestionContentService;
+import com.habeshadrive.theorytest.module.admin.service.ContentReviewService;
 import com.habeshadrive.theorytest.module.content.service.ContentDrafts.*;
 import com.habeshadrive.theorytest.module.contentpack.importer.ContentImportService;
 import com.habeshadrive.theorytest.module.contentpack.importer.ImportReport;
@@ -29,6 +30,11 @@ import java.util.Map;
 /**
  * Content admin for W-2 (CONTRACT §3.1). All writes run the same rules as the importer; violations come back as
  * 400 {@code CONTENT_VALIDATION} with {@code details: [{file, code, reason}]}. DELETE = deactivate.
+ *
+ * <p>Who does what: ADMIN does everything. DATA_ENTRY writes questions (draft → in_review; an admin publishes),
+ * edits the wording and pictures of existing book sections and signs (logged for an admin to check) and uploads new
+ * pictures. Topics, books, sign categories, creating or switching off sections and signs, free access, replacing
+ * pictures, settings, releases and import are ADMIN only (here and in the services' guards).
  */
 @RestController
 @RequestMapping("/api/v1/admin/content")
@@ -42,6 +48,7 @@ public class AdminContentController {
     private final AdminQuestionContentService questions;
     private final ContentImportService importService;
     private final PackBuilder packBuilder;
+    private final ContentReviewService review;
 
     // ---------------------------------------------------------------- topics
 
@@ -57,16 +64,19 @@ public class AdminContentController {
     }
 
     @PostMapping("/topics")
+    @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<ApiResponse<TopicAdmin>> createTopic(@RequestBody TopicDraft d) {
         return ResponseEntity.status(HttpStatus.CREATED).body(ApiResponse.success(content.createTopic(d)));
     }
 
     @PutMapping("/topics/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ApiResponse<TopicAdmin> updateTopic(@PathVariable Long id, @RequestBody TopicDraft d) {
         return ApiResponse.success(content.updateTopic(id, d));
     }
 
     @DeleteMapping("/topics/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ApiResponse<Void> deleteTopic(@PathVariable Long id) {
         content.deactivateTopic(id);
         return ApiResponse.success(null, "Topic deactivated");
@@ -86,16 +96,19 @@ public class AdminContentController {
     }
 
     @PostMapping("/books")
+    @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<ApiResponse<BookAdmin>> createBook(@RequestBody BookDraft d) {
         return ResponseEntity.status(HttpStatus.CREATED).body(ApiResponse.success(content.createBook(d)));
     }
 
     @PutMapping("/books/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ApiResponse<BookAdmin> updateBook(@PathVariable Long id, @RequestBody BookDraft d) {
         return ApiResponse.success(content.updateBook(id, d));
     }
 
     @DeleteMapping("/books/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ApiResponse<Void> deleteBook(@PathVariable Long id) {
         content.deactivateBook(id);
         return ApiResponse.success(null, "Book deactivated");
@@ -108,6 +121,7 @@ public class AdminContentController {
     }
 
     @PostMapping("/sections")
+    @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<ApiResponse<SectionAdmin>> createSection(@RequestBody SectionDraft d) {
         return ResponseEntity.status(HttpStatus.CREATED).body(ApiResponse.success(content.createSection(d)));
     }
@@ -118,6 +132,7 @@ public class AdminContentController {
     }
 
     @DeleteMapping("/sections/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ApiResponse<Void> deleteSection(@PathVariable Long id) {
         content.deactivateSection(id);
         return ApiResponse.success(null, "Section deactivated");
@@ -157,9 +172,10 @@ public class AdminContentController {
     }
 
     @PutMapping("/questions/{id}/status")
-    @Operation(summary = "draft → in_review → published (publishing re-validates; backwards moves allowed)")
+    @Operation(summary = "draft → in_review → published (publishing re-validates; backwards moves allowed). "
+            + "Content staff: draft ↔ in_review only. Optional note is kept in the change log.")
     public ApiResponse<QuestionAdmin> questionStatus(@PathVariable Long id, @RequestBody StatusRequest r) {
-        return ApiResponse.success(questions.setStatus(id, r.status()));
+        return ApiResponse.success(questions.setStatus(id, r.status(), r.note()));
     }
 
     @DeleteMapping("/questions/{id}")
@@ -176,16 +192,19 @@ public class AdminContentController {
     }
 
     @PostMapping("/traffic-sign-categories")
+    @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<ApiResponse<SignCategoryAdmin>> createSignCategory(@RequestBody SignCategoryDraft d) {
         return ResponseEntity.status(HttpStatus.CREATED).body(ApiResponse.success(content.createSignCategory(d)));
     }
 
     @PutMapping("/traffic-sign-categories/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ApiResponse<SignCategoryAdmin> updateSignCategory(@PathVariable Long id, @RequestBody SignCategoryDraft d) {
         return ApiResponse.success(content.updateSignCategory(id, d));
     }
 
     @DeleteMapping("/traffic-sign-categories/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ApiResponse<Void> deleteSignCategory(@PathVariable Long id) {
         content.deactivateSignCategory(id);
         return ApiResponse.success(null, "Sign category deactivated");
@@ -203,6 +222,7 @@ public class AdminContentController {
     }
 
     @PostMapping("/traffic-signs")
+    @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<ApiResponse<SignAdmin>> createSign(@RequestBody SignDraft d) {
         return ResponseEntity.status(HttpStatus.CREATED).body(ApiResponse.success(content.createSign(d)));
     }
@@ -213,6 +233,7 @@ public class AdminContentController {
     }
 
     @DeleteMapping("/traffic-signs/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ApiResponse<Void> deleteSign(@PathVariable Long id) {
         content.deactivateSign(id);
         return ApiResponse.success(null, "Traffic sign deactivated");
@@ -261,7 +282,14 @@ public class AdminContentController {
     @Operation(summary = "Publish a content release: one gzip pack per content language (am always)")
     public ResponseEntity<ApiResponse<List<ReleaseAdmin>>> publish(@RequestBody(required = false) ReleaseRequest r) {
         return ResponseEntity.status(HttpStatus.CREATED)
-                .body(ApiResponse.success(questions.publish(r == null ? null : r.notes())));
+                .body(ApiResponse.success(release(r)));
+    }
+
+    private List<ReleaseAdmin> release(ReleaseRequest r) {
+        List<ReleaseAdmin> out = questions.publish(r == null ? null : r.notes());
+        review.record("release", null, out.isEmpty() ? null : "v" + out.get(0).version(), "release",
+                r == null ? null : r.notes());
+        return out;
     }
 
     @GetMapping("/releases/preview")
@@ -280,9 +308,44 @@ public class AdminContentController {
         }
         try (InputStream in = file.getInputStream()) {
             ImportReport report = importService.importZip(in, dryRun);
+            if (!dryRun && report.isOk()) {
+                review.record("import", null, file.getOriginalFilename(), "import", null);
+            }
             return ApiResponse.success(report, report.isOk() ? (dryRun ? "Valid (dry run)" : "Imported") : "Invalid content");
         } catch (IOException e) {
             throw new BadRequestException("Could not read the zip: " + e.getMessage());
         }
+    }
+
+    // ---------------------------------------------------------------- review queue and change log
+
+    @GetMapping("/review/summary")
+    @PreAuthorize("hasRole('ADMIN')")
+    @Operation(summary = "What waits for an admin: questions in review and staff edits to check")
+    public ApiResponse<ReviewSummary> reviewSummary() {
+        return ApiResponse.success(review.summary());
+    }
+
+    @GetMapping("/review/changes")
+    @PreAuthorize("hasRole('ADMIN')")
+    @Operation(summary = "Change log, newest first. pending=true: staff edits to sections and signs not yet checked")
+    public ApiResponse<PageResponse<ContentChangeView>> changes(@RequestParam(defaultValue = "false") boolean pending,
+                                                               @RequestParam(required = false) String entityType,
+                                                               @RequestParam(defaultValue = "0") int page,
+                                                               @RequestParam(defaultValue = "20") int size) {
+        return ApiResponse.success(review.changes(pending, entityType, page, size));
+    }
+
+    @PostMapping("/review/changes/checked")
+    @PreAuthorize("hasRole('ADMIN')")
+    @Operation(summary = "Mark staff edits as checked")
+    public ApiResponse<Map<String, Integer>> markChecked(@RequestBody ChangeIdsRequest r) {
+        return ApiResponse.success(Map.of("checked", review.markChecked(r == null ? null : r.ids())));
+    }
+
+    @GetMapping("/review/history")
+    @Operation(summary = "Last 20 changes of one item (entityType: question, section, sign, topic, book, sign_category, media)")
+    public ApiResponse<List<ContentChangeView>> history(@RequestParam String entityType, @RequestParam Long entityId) {
+        return ApiResponse.success(review.history(entityType, entityId));
     }
 }

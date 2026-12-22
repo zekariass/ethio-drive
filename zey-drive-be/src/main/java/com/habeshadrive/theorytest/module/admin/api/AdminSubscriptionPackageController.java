@@ -23,7 +23,7 @@ import java.util.List;
 @RequiredArgsConstructor
 @Tag(name = "Admin - Subscription Packages", description = "Admin endpoints for managing subscription packages")
 @SecurityRequirement(name = "Bearer Authentication")
-@PreAuthorize("hasAnyRole('ADMIN','DATA_ENTRY')")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminSubscriptionPackageController {
     
     private final AdminSubscriptionPackageService packageService;
