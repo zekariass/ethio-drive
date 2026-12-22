@@ -3,5 +3,5 @@ number: "1"
 title: { am: "የትራፊክ ህጎችና ደንቦች" }
 description: { am: "ይህ ምዕራፍ የመንገድ ዳር ምልክቶችን፣ የመንገድ ላይ መስመሮችን እና ቅቦችን፣ የትራፊክ መብራቶችን እና የእጅ ምልክቶችን፣ የትራፊክ ሕጎችን እና የአሽከርካሪ ብቃት ማረጋገጫ ሕጎችን በተከታታይ ያቀርባል።" }
 sort: 10
-isFree: false  # only 1.1, 1.1.1 and 1.1.2 (warning and prohibition signs) are free; see their isFree
+isFree: false  # only 1.1 and 1.1.1 (warning signs) are free; see their isFree
 licenceCategories: []

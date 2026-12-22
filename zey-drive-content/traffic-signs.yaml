@@ -398,3 +398,444 @@ signs:
     media: signs/1.1.1/53.png
     section: "1.1.1"
     sort: 530
+  - code: r-01
+    category: regulatory
+    name: { am: "የተዘጋ መንገድ" }
+    description: { am: "ማንኛውም ዓይነት ተሽከርካሪ፣ በእጅ የሚገፉትንም ጨምሮ፣ እንዳያልፍበት የተዘጋ መንገድ ነው።" }
+    media: signs/1.1.2/1.png
+    section: "1.1.2"
+    sort: 10
+  - code: r-02
+    category: regulatory
+    name: { am: "ማለፍ ክልክል ነው" }
+    description: { am: "ምልክቱ ወደተተከለበት አቅጣጫ ተሽከርካሪ እያሽከረከሩ ማለፍ አይፈቀድም።" }
+    media: signs/1.1.2/2.png
+    section: "1.1.2"
+    sort: 20
+  - code: r-03
+    category: regulatory
+    name: { am: "ወደ ቀኝ መታጠፍ ክልክል ነው" }
+    description: { am: "ቀስቱ በሚያሳየው አቅጣጫ ወደ ቀኝ መታጠፍ አይፈቀድም።" }
+    media: signs/1.1.2/3.png
+    section: "1.1.2"
+    sort: 30
+  - code: r-04
+    category: regulatory
+    name: { am: "ወደ ግራ መታጠፍ ክልክል ነው" }
+    description: { am: "ቀስቱ በሚያሳየው አቅጣጫ ወደ ግራ መታጠፍ አይፈቀድም።" }
+    media: signs/1.1.2/4.png
+    section: "1.1.2"
+    sort: 40
+  - code: r-05
+    category: regulatory
+    name: { am: "መቅደም ክልክል ነው" }
+    description: { am: "ምልክቱ ከተተከለበት ቦታ አንስቶ \"መጨረሻ\" የሚል ሌላ ምልክት እስኪታለፍ ድረስ ከሁለት በላይ ጎማ ያላቸውን አነስተኛ ተሽከርካሪዎች መቅደም ክልክል ነው።" }
+    media: signs/1.1.2/5.png
+    section: "1.1.2"
+    sort: 50
+  - code: r-06
+    category: regulatory
+    name: { am: "ከሁለት በላይ ጎማ ያላቸው ተሽከርካሪዎች ክልክል ናቸው" }
+    description: { am: "ከሁለት በላይ ጎማ ያላቸው የሞተር ተሽከርካሪዎች በዚህ መንገድ መሄድ አይፈቀድላቸውም።" }
+    media: signs/1.1.2/6.png
+    section: "1.1.2"
+    sort: 60
+  - code: r-07
+    category: regulatory
+    name: { am: "ሞተር ብስክሌት ክልክል ነው" }
+    description: { am: "በዚህ መንገድ ሞተር ብስክሌት ማሽከርከር አይፈቀድም።" }
+    media: signs/1.1.2/7.png
+    section: "1.1.2"
+    sort: 70
+  - code: r-08
+    category: regulatory
+    name: { am: "የሞተር ተሽከርካሪዎች ክልክል ናቸው" }
+    description: { am: "በሞተር ኃይል የሚንቀሳቀስ የትኛውም ተሽከርካሪ እንዳያልፍበት የተከለከለ መንገድ ነው።" }
+    media: signs/1.1.2/8.png
+    section: "1.1.2"
+    sort: 80
+  - code: r-09
+    category: regulatory
+    name: { am: "ከክብደት ወሰን በላይ የሆኑ የጭነት ተሽከርካሪዎች ክልክል ናቸው" }
+    description: { am: "ጠቅላላ ክብደታቸው በምልክቱ ላይ ከተጻፈው የኪሎ ግራም መጠን የሚበልጥ የጭነት ተሽከርካሪዎች ማለፍ አይችሉም።" }
+    media: signs/1.1.2/9.png
+    section: "1.1.2"
+    sort: 90
+  - code: r-10
+    category: regulatory
+    name: { am: "ከክብደት ወሰን በላይ የሆኑ ተሽከርካሪዎች ክልክል ናቸው" }
+    description: { am: "ጠቅላላ ክብደቱ በምልክቱ ላይ ከተገለጸው በላይ የሆነ ማንኛውም ዓይነት ተሽከርካሪ ማለፍ አይፈቀድለትም።" }
+    media: signs/1.1.2/10.png
+    section: "1.1.2"
+    sort: 100
+  - code: r-11
+    category: regulatory
+    name: { am: "ወደ ግራ ዞሮ መመለስ ክልክል ነው" }
+    description: { am: "ቀስቱ እንደሚያሳየው ወደ ግራ ዞሮ ወደኋላ መመለስ ክልክል ነው።" }
+    media: signs/1.1.2/11.png
+    section: "1.1.2"
+    sort: 110
+  - code: r-12
+    category: regulatory
+    name: { am: "ብስክሌት ክልክል ነው" }
+    description: { am: "ምልክቱ በተተከለበት መንገድ ብስክሌት እየነዱ ማለፍ አይፈቀድም።" }
+    media: signs/1.1.2/12.png
+    section: "1.1.2"
+    sort: 120
+  - code: r-13
+    category: regulatory
+    name: { am: "እንስሳና በእንስሳ የሚሳብ ተሽከርካሪ ክልክል ነው" }
+    description: { am: "ማንኛውም እንስሳም ሆነ በእንስሳ የሚሳብ ተሽከርካሪ በዚህ በኩል ማለፍ አይችልም።" }
+    media: signs/1.1.2/13.png
+    section: "1.1.2"
+    sort: 130
+  - code: r-14
+    category: regulatory
+    name: { am: "በሰው ጉልበት የሚንቀሳቀስ ተሽከርካሪ ክልክል ነው" }
+    description: { am: "በሰው ጉልበት የሚንቀሳቀሱ ተሽከርካሪዎችን በዚህ መንገድ ማሳለፍ ክልክል ነው።" }
+    media: signs/1.1.2/14.png
+    section: "1.1.2"
+    sort: 140
+  - code: r-15
+    category: regulatory
+    name: { am: "እግረኞች ክልክል ናቸው" }
+    description: { am: "ምልክቱ ባለበት መንገድ ላይ እግረኞች መሄድ አይፈቀድላቸውም።" }
+    media: signs/1.1.2/15.png
+    section: "1.1.2"
+    sort: 150
+  - code: r-16
+    category: regulatory
+    name: { am: "ከአክስል ጭነት ወሰን በላይ ክልክል ነው" }
+    description: { am: "የአክስል ጭነታቸው በምልክቱ ላይ ከተጻፈው የኪሎ ግራም ክብደት የሚበልጥ ተሽከርካሪዎች ማለፍ አይችሉም።" }
+    media: signs/1.1.2/16.png
+    section: "1.1.2"
+    sort: 160
+  - code: r-17
+    category: regulatory
+    name: { am: "ከስፋት ወሰን በላይ ክልክል ነው" }
+    description: { am: "ጠቅላላ ስፋታቸው በምልክቱ ላይ ከተጠቀሰው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይፈቀድላቸውም።" }
+    media: signs/1.1.2/17.png
+    section: "1.1.2"
+    sort: 170
+  - code: r-18
+    category: regulatory
+    name: { am: "ከከፍታ ወሰን በላይ ክልክል ነው" }
+    description: { am: "ጠቅላላ ከፍታቸው በምልክቱ ላይ ከተጠቀሰው ሜትር በላይ የሆነ ተሽከርካሪዎች ማለፍ አይፈቀድላቸውም።" }
+    media: signs/1.1.2/18.png
+    section: "1.1.2"
+    sort: 180
+  - code: r-19
+    category: regulatory
+    name: { am: "የከተማ ክልል መጀመሪያ" }
+    description: { am: "የከተማ ክልል መጀመሩን ያሳያል፤ ከዚህ ጀምሮ በከተማ ውስጥ ለማሽከርከር የተደነገጉትን ሕጎች ማክበር ያስፈልጋል።" }
+    media: signs/1.1.2/19.png
+    section: "1.1.2"
+    sort: 190
+  - code: r-20
+    category: regulatory
+    name: { am: "የከተማ ክልል መጨረሻ" }
+    description: { am: "የከተማ ክልሉ እና የፍጥነት ገደቡ የሚያበቃበትን ቦታ ያሳያል።" }
+    media: signs/1.1.2/20.png
+    section: "1.1.2"
+    sort: 200
+  - code: r-21
+    category: regulatory
+    name: { am: "ጡሩንባ ማሰማት ክልክል ነው" }
+    description: { am: "የትኛውንም ዓይነት የማስጠንቀቂያ ወይም የጡሩንባ ድምጽ ማሰማት አይፈቀድም።" }
+    media: signs/1.1.2/21.png
+    section: "1.1.2"
+    sort: 210
+  - code: r-22
+    category: regulatory
+    name: { am: "ማቆም ፈጽሞ ክልክል ነው" }
+    description: { am: "ከምልክቱ ጀምሮ፦ መገናኛ ወይም መስቀለኛ መንገድ እስኪታለፍ ድረስ፣ ወይም \"መጨረሻ\" የሚል ጽሑፍ ያለበት ተመሳሳይ ምልክት እስኪታለፍ ድረስ ተሽከርካሪን ማቆም ፈጽሞ ክልክል ነው።" }
+    media: signs/1.1.2/22.png
+    section: "1.1.2"
+    sort: 220
+  - code: r-23
+    category: regulatory
+    name: { am: "ለረጅም ጊዜ ማቆም ክልክል ነው" }
+    description: { am: "ከምልክቱ ጀምሮ፦ ቀጣዩ መገናኛ ወይም መስቀለኛ መንገድ እስኪታለፍ ድረስ፣ ወይም \"መጨረሻ\" የሚል ጽሑፍ ያለበት ተመሳሳይ ምልክት እስኪታለፍ ድረስ ተሽከርካሪን ለረጅም ጊዜ ማቆም አይፈቀድም። ሆኖም አሽከርካሪው ከተሽከርካሪው ሳይወርድ ሰዎችን ለማሳፈር ወይም ዕቃ ለመጫንና ለማውረድ ብቻ ለአጭር ጊዜ ማቆም ይችላል።" }
+    media: signs/1.1.2/23.png
+    section: "1.1.2"
+    sort: 230
+  - code: r-24
+    category: regulatory
+    name: { am: "ቅድሚያ ሳይሰጡ ማሽከርከር ክልክል ነው" }
+    description: { am: "ምልክቱ ባለበት መንገድ ላይ ከፊት ለፊት ለሚመጣ ተሽከርካሪ ቅድሚያ ሳይሰጡ ማሽከርከር አይፈቀድም።" }
+    media: signs/1.1.2/24.png
+    section: "1.1.2"
+    sort: 240
+  - code: r-25
+    category: regulatory
+    name: { am: "የጉምሩክ ፍተሻ ቦታ" }
+    description: { am: "ቁም! የጉምሩክ መስሪያ ቤት (የፍተሻ ቦታ) ነው። ምልክቱ ባለበት ቦታ ሁሉ ማንኛውም አሽከርካሪ ተሽከርካሪውን አቁሞ በጉምሩክ ተቆጣጣሪዎች ሳይፈተሽ ማለፍ አይችልም።" }
+    media: signs/1.1.2/25.png
+    section: "1.1.2"
+    sort: 250
+  - code: r-26
+    category: regulatory
+    name: { am: "የማቆም ክልከላ መጨረሻ" }
+    description: { am: "መኪና ማቆምን የሚከለክለው ምልክት ትዕዛዝ የሚያበቃበትን ቦታ ያሳያል።" }
+    media: signs/1.1.2/26.png
+    section: "1.1.2"
+    sort: 260
+  - code: r-27
+    category: regulatory
+    name: { am: "ተጠግቶ ማሽከርከር ክልክል ነው" }
+    description: { am: "ከፊት ካለው ተሽከርካሪ በምልክቱ ላይ ከተጻፈው ርቀት ባነሰ ተጠግቶ ማሽከርከር አይፈቀድም።" }
+    media: signs/1.1.2/27.png
+    section: "1.1.2"
+    sort: 270
+  - code: r-28
+    category: regulatory
+    name: { am: "ማቆም ሁሉ ክልክል ነው" }
+    description: { am: "ከምልክቱ አንስቶ እስከሚቀጥለው መስቀለኛ መንገድ፣ ወይም \"መጨረሻ\" የሚል ጽሑፍ ያለበት ተመሳሳይ ምልክት እስከሚገኝበት ቦታ ድረስ ለአጭርም ሆነ ለረጅም ጊዜ ማቆም ክልክል ነው።" }
+    media: signs/1.1.2/28.png
+    section: "1.1.2"
+    sort: 280
+  - code: r-29
+    category: regulatory
+    name: { am: "አደገኛ ጭነት ያላቸው ተሽከርካሪዎች ይፈቀዳሉ" }
+    description: { am: "ፍንዳታ ሊያስከትል የሚችል አደገኛ ጭነት የጫኑ ተሽከርካሪዎች እንዲያልፉበት የተፈቀደ መንገድ ነው።" }
+    media: signs/1.1.2/29.png
+    section: "1.1.2"
+    sort: 290
+  - code: r-30
+    category: regulatory
+    name: { am: "አደገኛ ጭነት ያላቸው ተሽከርካሪዎች ክልክል ናቸው" }
+    description: { am: "ፍንዳታ ሊያስከትል የሚችል አደገኛ ጭነት የጫኑ ተሽከርካሪዎች ማለፍ አይፈቀድላቸውም።" }
+    media: signs/1.1.2/30.png
+    section: "1.1.2"
+    sort: 300
+  - code: r-31
+    category: regulatory
+    name: { am: "የጭነት ተሽከርካሪዎች ይፈቀዳሉ" }
+    description: { am: "የጭነት ተሽከርካሪዎች እንዲጓዙበት የተፈቀደ መንገድ ነው።" }
+    media: signs/1.1.2/31.png
+    section: "1.1.2"
+    sort: 310
+  - code: r-32
+    category: regulatory
+    name: { am: "የጭነት ተሽከርካሪዎች ክልክል ናቸው" }
+    description: { am: "የጭነት ተሽከርካሪዎች ማለፍ አይፈቀድላቸውም።" }
+    media: signs/1.1.2/32.png
+    section: "1.1.2"
+    sort: 320
+  - code: r-33
+    category: regulatory
+    name: { am: "መጎተት ክልክል ነው" }
+    description: { am: "የተበላሸ ተሽከርካሪን እየጎተቱ መሄድ የማይፈቀድበት መንገድ ነው።" }
+    media: signs/1.1.2/33.png
+    section: "1.1.2"
+    sort: 330
+  - code: r-34
+    category: regulatory
+    name: { am: "የብስክሌት መንገድ" }
+    description: { am: "ለብስክሌቶች ብቻ የተፈቀደ መንገድ ነው።" }
+    media: signs/1.1.2/34.png
+    section: "1.1.2"
+    sort: 340
+  - code: r-35
+    category: regulatory
+    name: { am: "ዝቅተኛ የፍጥነት ወሰን" }
+    description: { am: "በመንገዱ ላይ ሊጠበቅ የሚገባውን ዝቅተኛ የማሽከርከሪያ ፍጥነት ያሳያል።" }
+    media: signs/1.1.2/35.png
+    section: "1.1.2"
+    sort: 350
+  - code: r-36
+    category: regulatory
+    name: { am: "የዝቅተኛ ፍጥነት ወሰን መጨረሻ" }
+    description: { am: "የዝቅተኛ ፍጥነት ገደቡ የሚያበቃበትን ቦታ ያሳያል።" }
+    media: signs/1.1.2/36.png
+    section: "1.1.2"
+    sort: 360
+  - code: r-37
+    category: regulatory
+    name: { am: "ከርዝመት ወሰን በላይ ክልክል ነው" }
+    description: { am: "ጠቅላላ ርዝመታቸው በምልክቱ ላይ ከተጠቀሰው ሜትር የሚበልጥ ተሽከርካሪዎች ማለፍ አይፈቀድላቸውም።" }
+    media: signs/1.1.2/37.png
+    section: "1.1.2"
+    sort: 370
+  - code: m-01
+    category: mandatory
+    name: { am: "በቀኝ በኩል ብቻ ማለፍ" }
+    description: { am: "ቀስቱ እንደሚያሳየው በስተቀኝ በኩል ብቻ ማለፍ ግዴታ ነው።" }
+    media: signs/1.1.2.2/1.png
+    section: "1.1.2.2"
+    sort: 10
+  - code: m-02
+    category: mandatory
+    name: { am: "በግራ በኩል ብቻ ማለፍ" }
+    description: { am: "ቀስቱ እንደሚያሳየው በስተግራ በኩል ባለው መንገድ ላይ ብቻ ማለፍ ግዴታ ነው።" }
+    media: signs/1.1.2.2/2.png
+    section: "1.1.2.2"
+    sort: 20
+  - code: m-03
+    category: mandatory
+    name: { am: "በቀስቱ አቅጣጫ ብቻ ማሽከርከር" }
+    description: { am: "ማሽከርከር የሚቻለው ቀስቱ በሚያመለክተው አቅጣጫ ባለው መንገድ ላይ ብቻ ነው።" }
+    media: signs/1.1.2.2/3.png
+    section: "1.1.2.2"
+    sort: 30
+  - code: m-04
+    category: mandatory
+    name: { am: "ወደ ክቡ ለገባ ተሽከርካሪ ቅድሚያ መስጠት" }
+    description: { am: "ምልክቱ ባለበት ቦታ ቀድሞ ወደ ትራፊክ ክቡ (ደሴቱ) ለገባ ተሽከርካሪ ቅድሚያ መስጠት ያስፈልጋል።" }
+    media: signs/1.1.2.2/4.png
+    section: "1.1.2.2"
+    sort: 40
+  - code: m-05
+    category: mandatory
+    name: { am: "በግራ ወይም በቀኝ በኩል ማለፍ" }
+    description: { am: "ምልክቱ ከሚታይበት አቅጣጫ ሲመጡ፣ ቀስቶቹ እንደሚያሳዩት በምልክቱ ግራ ወይም ቀኝ በኩል ብቻ ማሽከርከር ይቻላል።" }
+    media: signs/1.1.2.2/5.png
+    section: "1.1.2.2"
+    sort: 50
+  - code: m-06
+    category: mandatory
+    name: { am: "የተወሰነ የማቆሚያ ክልል" }
+    description: { am: "ምልክቱ ባለበት አካባቢ ለተሽከርካሪዎች የተዘጋጀ (የተወሰነ) ማቆሚያ አለ። ተሽከርካሪን ማቆም የሚቻለው ቀስቱ በሚያመለክተው በኩል ባለው የማቆሚያ ክልል ውስጥ ብቻ ነው።" }
+    media: signs/1.1.2.2/6.png
+    section: "1.1.2.2"
+    sort: 60
+  - code: p-01
+    category: priority
+    name: { am: "ቁም (ማቆም ግዴታ)" }
+    description: { am: "ቁም! ይህ ምልክት ባለበት ቦታ የሚመጣ ማንኛውም ተሽከርካሪ ወደ መስቀለኛ መንገዱ ከመግባቱ በፊት መቆም ግዴታ አለበት።" }
+    media: signs/1.1.2.3/1.png
+    section: "1.1.2.3"
+    sort: 10
+  - code: p-02
+    category: priority
+    name: { am: "ቅድሚያ ያለው መንገድ" }
+    description: { am: "መንገዱ ቅድሚያ ያለው መንገድ መሆኑን ያመለክታል።" }
+    media: signs/1.1.2.3/2.png
+    section: "1.1.2.3"
+    sort: 20
+  - code: p-03
+    category: priority
+    name: { am: "የቅድሚያ መንገድ መጨረሻ" }
+    description: { am: "\"ቅድሚያ ያለው መንገድ\" የሚለው ምልክት ትዕዛዝ የሚያበቃበትን ቦታ ያሳያል።" }
+    media: signs/1.1.2.3/3.png
+    section: "1.1.2.3"
+    sort: 30
+  - code: p-04
+    category: priority
+    name: { am: "ለሚመጣ ተሽከርካሪ ቅድሚያ መስጠት" }
+    description: { am: "ከፊት ለፊት ለሚመጣ ተሽከርካሪ ቅድሚያ መስጠት ያስፈልጋል።" }
+    media: signs/1.1.2.3/4.png
+    section: "1.1.2.3"
+    sort: 40
+  - code: p-05
+    category: priority
+    name: { am: "ለተላላፊዎች ቅድሚያ ሰጥቶ ማለፍ" }
+    description: { am: "በመንገዱ ላይ ለሚተላለፉ ተሽከርካሪዎችና መንገደኞች ቅድሚያ ሰጥቶ በጥንቃቄ ማለፍ ያስፈልጋል።" }
+    media: signs/1.1.2.3/5.png
+    section: "1.1.2.3"
+    sort: 50
+  - code: p-06
+    category: priority
+    name: { am: "የደሴቱን ቀኝ ይዞ ማሽከርከር" }
+    description: { am: "የደሴቱን ቀኝ ይዞ ማሽከርከር ያስፈልጋል።" }
+    media: signs/1.1.2.3/6.png
+    section: "1.1.2.3"
+    sort: 60
+  - code: p-07
+    category: priority
+    name: { am: "የደሴቱን ግራ ይዞ ማሽከርከር" }
+    description: { am: "የደሴቱን ግራ ይዞ ማሽከርከር ያስፈልጋል።" }
+    media: signs/1.1.2.3/7.png
+    section: "1.1.2.3"
+    sort: 70
+  - code: p-08
+    category: priority
+    name: { am: "በረድፍ ዝቅተኛ ፍጥነት" }
+    description: { am: "በዚያ ረድፍ የሚያሽከረክር አሽከርካሪ ለረድፉ ከተቀመጠው ዝቅተኛ ፍጥነት በላይ እንዲያሽከረክር ያስገድዳል።" }
+    media: signs/1.1.2.3/8.png
+    section: "1.1.2.3"
+    sort: 80
+  - code: p-09
+    category: priority
+    name: { am: "የረድፍ የፍጥነት ወሰን" }
+    description: { am: "ለእያንዳንዱ ረድፍ ተፈጻሚ እንዲሆን የተቀመጠውን የፍጥነት ወሰን ያመለክታል።" }
+    media: signs/1.1.2.3/9.png
+    section: "1.1.2.3"
+    sort: 90
+  - code: i-01
+    category: informational
+    name: { am: "የነዳጅ ማደያ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ ነዳጅ የሚቀዳበት ቦታ።" }
+    media: signs/1.1.2.4/1.png
+    section: "1.1.2.4"
+    sort: 10
+  - code: i-02
+    category: informational
+    name: { am: "የእግር ጉዞ መነሻ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ የእግር ጉዞ የሚጀመርበት ቦታ።" }
+    media: signs/1.1.2.4/2.png
+    section: "1.1.2.4"
+    sort: 20
+  - code: i-03
+    category: informational
+    name: { am: "ሆቴል ወይም ሞቴል" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ ሆቴል ወይም ሞቴል።" }
+    media: signs/1.1.2.4/3.png
+    section: "1.1.2.4"
+    sort: 30
+  - code: i-04
+    category: informational
+    name: { am: "የጎብኚዎች ማረፊያ መንደር" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ የጎብኚዎች ማረፊያ መንደር።" }
+    media: signs/1.1.2.4/4.png
+    section: "1.1.2.4"
+    sort: 40
+  - code: i-05
+    category: informational
+    name: { am: "የምግብ ቤቶች አካባቢ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ ምግብ ቤቶች የሚገኙበት አካባቢ።" }
+    media: signs/1.1.2.4/5.png
+    section: "1.1.2.4"
+    sort: 50
+  - code: i-06
+    category: informational
+    name: { am: "መዝናኛ ወይም ቡና ቤት" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ መዝናኛ ወይም ቡና ቤት።" }
+    media: signs/1.1.2.4/6.png
+    section: "1.1.2.4"
+    sort: 60
+  - code: i-07
+    category: informational
+    name: { am: "የተጎታች ቤቶችና የድንኳን ማረፊያ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ ተጎታች ቤቶች (ሰረገላዎች) እና የማረፊያ ድንኳኖች የሚገኙበት አካባቢ።" }
+    media: signs/1.1.2.4/7.png
+    section: "1.1.2.4"
+    sort: 70
+  - code: i-08
+    category: informational
+    name: { am: "ስልክ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ ስልክ (ቴሌፎን)።" }
+    media: signs/1.1.2.4/8.png
+    section: "1.1.2.4"
+    sort: 80
+  - code: i-09
+    category: informational
+    name: { am: "የተሽከርካሪ ጥገና አገልግሎት" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ ለተበላሹ ተሽከርካሪዎች የጥገና አገልግሎት የሚሰጥበት ቦታ።" }
+    media: signs/1.1.2.4/9.png
+    section: "1.1.2.4"
+    sort: 90
+  - code: i-10
+    category: informational
+    name: { am: "የአቅጣጫ ምልክት፦ መገናኛ፣ ቦሌ ኤርፖርት፣ ቦሌ ሚካኤል፣ ደምበል" }
+    description: { am: "መንገዶቹ ወዴት እንደሚዘልቁ የሚያሳይ ምልክት፤ ከአደባባዩ ወደ መገናኛ፣ ቦሌ ኤርፖርት፣ ቦሌ ሚካኤል እና ደምበል የሚወስዱትን መውጫዎች ያመለክታል።" }
+    media: signs/1.1.2.4/10.png
+    section: "1.1.2.4"
+    sort: 100
+  - code: i-11
+    category: informational
+    name: { am: "የአቅጣጫ ምልክት፦ ደብረ ዘይት እና ጅማ" }
+    description: { am: "መንገዶቹ ወዴት እንደሚዘልቁ የሚያሳይ ምልክት፤ ወደ ደብረ ዘይት እና ወደ ጅማ የሚወስዱትን አቅጣጫዎች ያመለክታል።" }
+    media: signs/1.1.2.4/11.png
+    section: "1.1.2.4"
+    sort: 110
