@@ -149,7 +149,9 @@ app:
       google: ${AUTH_GOOGLE_ENABLED:true}
       apple: ${AUTH_APPLE_ENABLED:true}
       email: ${AUTH_EMAIL_ENABLED:false}      # email + password sign-up / sign-in for learners
+      email-code: ${AUTH_EMAIL_CODE_ENABLED:true}  # email + 6-digit code by email (no password)
       guest: ${AUTH_GUEST_ENABLED:false}      # use the app without an account (off: signing in is required)
+      review-emails: ${AUTH_REVIEW_EMAILS:}   # store-review accounts: email + password allowed for these emails only
     google:
       client-id: ${GOOGLE_CLIENT_ID:}
     apple:

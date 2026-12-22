@@ -51,6 +51,25 @@ public class AuthEmailService {
     }
     
     /**
+     * Send a 6-digit sign-in code. Unlike the other mails this one throws when sending fails:
+     * the learner is waiting for it, so the request must fail instead of looking sent.
+     * The code itself is never logged.
+     */
+    public void sendLoginCode(String email, String code, long expiryMinutes) {
+        Map<String, Object> variables = new HashMap<>();
+        variables.put("code", code);
+        variables.put("expiryMinutes", expiryMinutes);
+        variables.put("appName", appName);
+        try {
+            emailService.sendTemplateEmail(email, code + " is your " + appName + " sign-in code", "login-code", variables);
+        } catch (Exception e) {
+            log.error("Failed to send sign-in code email to {}: {}", email, e.getMessage());
+            throw new com.habeshadrive.theorytest.common.exception.BadRequestException(
+                    "We could not send the email. Please check the address and try again.");
+        }
+    }
+
+    /**
      * Send password reset email with HTML template
      */
     public void sendPasswordResetEmail(String email, String token) {

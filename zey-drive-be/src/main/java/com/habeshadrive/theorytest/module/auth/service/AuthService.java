@@ -60,7 +60,7 @@ public class AuthService {
 
     @Transactional
     public AuthResponse register(RegisterRequest request) {
-        authMethodsService.requireEmail();
+        authMethodsService.requireEmailFor(null, request.getEmail());
         try {
             log.info("Starting registration for email: {}", request.getEmail());
             String normalizedEmail = request.getEmail().trim();
@@ -272,7 +272,7 @@ public class AuthService {
                 new UsernamePasswordAuthenticationToken(normalizedEmail, request.getPassword())
         );
         // Learner email sign-in can be switched off; staff keep email + password for the backoffice.
-        authMethodsService.requireEmailFor(user.getRole());
+        authMethodsService.requireEmailFor(user.getRole(), user.getEmail());
         requireActiveAccount(user);
 
         // Get active jurisdiction
@@ -705,6 +705,77 @@ public class AuthService {
         }
 
         // Accounts created by the old phone flow had no jurisdiction; give every phone account one.
+        if (userJurisdictionRepository.findByUserIdAndIsActiveTrue(user.getId()).isEmpty()) {
+            var jurisdiction = resolveJurisdiction(jurisdictionId);
+            setupUserJurisdictionAndSettings(user, jurisdiction, jurisdiction.getId(),
+                    languageIds != null ? languageIds : List.of());
+            freeUsageService.createUserFreeUsage(user.getId(), jurisdiction.getId());
+        }
+        userRepository.flush();
+
+        AuthResponse response = buildSocialLoginResponse(user);
+        response.setMessage(message);
+        return response;
+    }
+
+    /**
+     * Email-code sign-in (the code was checked by EmailOtpService): the account with this email,
+     * else the calling guest upgraded, else a new student account. The code proves the learner owns
+     * the address, so the email is marked verified. Staff accounts keep their password sign-in.
+     */
+    @Transactional
+    public AuthResponse completeEmailSignIn(String email, Long jurisdictionId, List<Long> languageIds,
+                                            UUID currentUserId) {
+        Optional<User> existing = userRepository.findActiveByEmailIgnoreCaseForUpdate(email);
+        User guest = null;
+        if (currentUserId != null) {
+            guest = userRepository.findByIdAndDeletedAtIsNull(currentUserId)
+                    .filter(u -> Boolean.TRUE.equals(u.getIsGuest()))
+                    .orElse(null);
+        }
+
+        User user;
+        String message;
+        if (existing.isPresent()) {
+            user = existing.get();
+            if (user.getRole() != null && AuthMethodsService.STAFF_ROLES.contains(user.getRole().toLowerCase())) {
+                throw new BadRequestException("This account signs in with its password.");
+            }
+            requireActiveAccount(user);
+            if (!Boolean.TRUE.equals(user.getEmailVerified())) {
+                user.setEmailVerified(true);
+                userRepository.save(user);
+            }
+            if (guest != null && !guest.getId().equals(user.getId())) {
+                guestSessionService.revokeAllSessions(guest.getId());
+                guest.setDeletedAt(Instant.now());
+                userRepository.save(guest);
+                log.info("Guest {} signed in with email of existing user {}; guest retired", guest.getId(), user.getId());
+            }
+            message = "Email authentication successful.";
+        } else if (guest != null) {
+            user = guest;
+            requireActiveAccount(user);
+            user.setEmail(email);
+            user.setEmailVerified(true);
+            user.setAuthProvider(AuthProvider.EMAIL.getValue());
+            user.setIsGuest(false);
+            userRepository.save(user);
+            guestSessionService.revokeAllSessions(user.getId());
+            log.info("Guest {} upgraded to an email account", user.getId());
+            message = "Account upgraded successfully.";
+        } else {
+            user = userRepository.save(User.builder()
+                    .email(email)
+                    .authProvider(AuthProvider.EMAIL.getValue())
+                    .isGuest(false)
+                    .role("student")
+                    .emailVerified(true)
+                    .build());
+            log.info("New user {} created via email-code sign-in", user.getId());
+            message = "Account created successfully via email.";
+        }
+
         if (userJurisdictionRepository.findByUserIdAndIsActiveTrue(user.getId()).isEmpty()) {
             var jurisdiction = resolveJurisdiction(jurisdictionId);
             setupUserJurisdictionAndSettings(user, jurisdiction, jurisdiction.getId(),

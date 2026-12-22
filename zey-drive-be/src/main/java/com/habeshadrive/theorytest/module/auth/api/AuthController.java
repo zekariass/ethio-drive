@@ -1,5 +1,8 @@
 package com.habeshadrive.theorytest.module.auth.api;
 
+import com.habeshadrive.theorytest.module.auth.dto.request.RequestEmailCodeRequest;
+import com.habeshadrive.theorytest.module.auth.dto.request.VerifyEmailCodeRequest;
+import com.habeshadrive.theorytest.module.auth.dto.response.EmailCodeResponse;
 import com.habeshadrive.theorytest.common.dto.ApiResponse;
 import com.habeshadrive.theorytest.common.util.SecurityUtils;
 import com.habeshadrive.theorytest.module.auth.dto.request.*;
@@ -30,6 +33,7 @@ public class AuthController {
 
     private final AuthService authService;
     private final PhoneOtpService phoneOtpService;
+    private final com.habeshadrive.theorytest.module.auth.service.EmailOtpService emailOtpService;
     private final com.habeshadrive.theorytest.module.auth.service.AuthMethodsService authMethodsService;
     private final JwtTokenProvider jwtTokenProvider;
     private final SecurityUtils securityUtils;
@@ -165,6 +169,29 @@ public class AuthController {
         // A signed-in guest (valid bearer token) is upgraded to the phone account, keeping its progress.
         // The JWT filter skips /auth/**, and a stale token must not block sign-in, so it is read here.
         AuthResponse response = phoneOtpService.verifyOtp(request, optionalUserId(authHeader));
+        return ResponseEntity.ok(ApiResponse.success(response));
+    }
+
+    // ========== Email code Authentication ==========
+
+    @PostMapping("/email/request-code")
+    @Operation(summary = "Request email sign-in code",
+            description = "Send a 6-digit sign-in code by email. For a store-review account the answer is method=password and nothing is sent.")
+    public ResponseEntity<ApiResponse<EmailCodeResponse>> requestEmailCode(
+            @Valid @RequestBody RequestEmailCodeRequest request,
+            jakarta.servlet.http.HttpServletRequest httpRequest) {
+        EmailCodeResponse response = emailOtpService.requestCode(request, getClientIp(httpRequest));
+        return ResponseEntity.ok(ApiResponse.success(response));
+    }
+
+    @PostMapping("/email/verify-code")
+    @Operation(summary = "Verify email sign-in code",
+            description = "Verify the code and sign in, or create the account, by email.")
+    public ResponseEntity<ApiResponse<AuthResponse>> verifyEmailCode(
+            @Valid @RequestBody VerifyEmailCodeRequest request,
+            @RequestHeader(value = "Authorization", required = false) String authHeader) {
+        // Same as phone: a signed-in guest (valid bearer token) is upgraded, keeping its progress.
+        AuthResponse response = emailOtpService.verifyCode(request, optionalUserId(authHeader));
         return ResponseEntity.ok(ApiResponse.success(response));
     }
 

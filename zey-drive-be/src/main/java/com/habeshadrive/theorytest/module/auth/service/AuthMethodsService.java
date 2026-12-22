@@ -25,6 +25,7 @@ public class AuthMethodsService {
         m.put("google", props.isGoogle());
         m.put("apple", props.isApple());
         m.put("email", props.isEmail());
+        m.put("emailCode", props.isEmailCode());
         m.put("guest", props.isGuest());
         m.put("otpLength", 6);
         m.put("otpResendCooldownSeconds", otpResendCooldownSeconds);
@@ -53,10 +54,29 @@ public class AuthMethodsService {
         }
     }
 
+    public void requireEmailCode() {
+        if (!props.isEmailCode()) {
+            throw new AuthMethodDisabledException("emailCode", "Email sign-in is not available. Please use your phone number or Google.");
+        }
+    }
+
     public void requireEmail() {
         if (!props.isEmail()) {
             throw new AuthMethodDisabledException("email", "Email sign-in is not available. Please use your phone number, Google or Apple.");
         }
+    }
+
+    /** True when this email is a store-review account (AUTH_REVIEW_EMAILS). */
+    public boolean isReviewEmail(String email) {
+        if (email == null || props.getReviewEmails() == null) return false;
+        String e = email.trim();
+        return !e.isEmpty() && props.getReviewEmails().stream().anyMatch(r -> r != null && r.trim().equalsIgnoreCase(e));
+    }
+
+    /** Like {@link #requireEmailFor(String)}, but a store-review email is always allowed. */
+    public void requireEmailFor(String role, String email) {
+        if (isReviewEmail(email)) return;
+        requireEmailFor(role);
     }
 
     /** Email login stays open for staff even when learner email sign-in is off. */
