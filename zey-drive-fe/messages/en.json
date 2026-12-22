@@ -1470,6 +1470,7 @@
     "emptyBody": "The handbook for this licence category is not available yet.",
     "sectionsCount": "{count, plural, =1 {# section} other {# sections}}",
     "previewOnly": "Preview",
+    "partlyFree": "Partly free",
     "allChapters": "All chapters",
     "chapter": "Chapter {number}",
     "noSections": "This chapter has no sections yet.",

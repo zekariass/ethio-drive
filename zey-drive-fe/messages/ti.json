@@ -1470,6 +1470,7 @@
     "emptyBody": "እቲ መጽሓፍ ነዚ ዓይነት መንጃ ፍቓድ ገና ኣይቀረበን።",
     "sectionsCount": "{count, plural, =1 {# ክፍሊ} other {# ክፍልታት}}",
     "previewOnly": "ቅድመ ርእይቶ",
+    "partlyFree": "ብኸፊሉ ናጻ",
     "allChapters": "ኩሎም ምዕራፋት",
     "chapter": "ምዕራፍ {number}",
     "noSections": "እዚ ምዕራፍ ክሳብ ሕጂ ክፍልታት የብሉን።",

@@ -37,19 +37,28 @@ export function PracticeHomeScreen() {
 
   const openPaywall = useCallback(() => navigation.navigate("PaywallScreen"), [navigation]);
 
+  const data = overview.data;
+  const level1 = data?.topics.filter((x) => x.parentId == null) ?? [];
+
+  /** A paid level-1 topic with at least one free child (e.g. Traffic signs with free warning signs). */
+  const isPartlyFree = useCallback(
+    (topic: TopicRow) =>
+      isTopicLocked(ent, topic.id) &&
+      (data?.topics ?? []).some((c) => c.parentId === topic.id && !isTopicLocked(ent, c.id)),
+    [ent, data],
+  );
+
   const onTopic = useCallback(
     (topic: TopicRow) => {
-      if (isTopicLocked(ent, topic.id)) return openPaywall();
+      // A partly free topic opens its sub-topic list, where each child shows its own lock.
+      if (isTopicLocked(ent, topic.id) && !isPartlyFree(topic)) return openPaywall();
       if (topic.childCount > 0) return navigation.navigate("PracticeTopics", { parentId: topic.id });
       start({ mode: "topic", topicId: topic.id, title: topic.name });
     },
-    [ent, navigation, openPaywall, start],
+    [ent, isPartlyFree, navigation, openPaywall, start],
   );
 
   const modeTitle = (s: PracticeSession) => t(`practiceOffline.modes.${s.mode === "section" ? "topic" : s.mode}`);
-
-  const data = overview.data;
-  const level1 = data?.topics.filter((x) => x.parentId == null) ?? [];
   const anyLocked = !ent.premium && level1.some((x) => isTopicLocked(ent, x.id));
 
   return (
@@ -110,16 +119,20 @@ export function PracticeHomeScreen() {
                 message={t("practiceOffline.home.noTopicsMessage")}
               />
             ) : (
-              level1.map((topic) => (
-                <TopicCard
-                  key={topic.id}
-                  topic={topic}
-                  progress={data.byTopic.get(topic.id)}
-                  locked={isTopicLocked(ent, topic.id)}
-                  busy={busyKey === `topic:${topic.id}`}
-                  onPress={() => onTopic(topic)}
-                />
-              ))
+              level1.map((topic) => {
+                const partlyFree = isPartlyFree(topic);
+                return (
+                  <TopicCard
+                    key={topic.id}
+                    topic={topic}
+                    progress={data.byTopic.get(topic.id)}
+                    locked={isTopicLocked(ent, topic.id) && !partlyFree}
+                    partlyFree={partlyFree}
+                    busy={busyKey === `topic:${topic.id}`}
+                    onPress={() => onTopic(topic)}
+                  />
+                );
+              })
             )}
           </View>
         </>

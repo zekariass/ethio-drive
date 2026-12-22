@@ -61,7 +61,8 @@ export function BookCard({ book, locked, onPress }: { book: LibraryBook; locked:
   const { colors } = useResolvedTheme();
   const empty = book.sectionCount === 0;
   const done = !empty && book.completedCount >= book.sectionCount;
-  const partlyFree = !book.isFree && book.freeSectionCount > 0;
+  // Only for learners the chapter is locked for: Premium users see no badge.
+  const partlyFree = locked && book.freeSectionCount > 0;
   return (
     <Card
       variant="outlined"

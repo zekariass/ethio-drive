@@ -1470,6 +1470,7 @@
     "emptyBody": "Kitaabni gosa hayyama konkolaachisuu kanaaf ammaaf hin dhiyaanne.",
     "sectionsCount": "{count, plural, =1 {kutaa #} other {kutaalee #}}",
     "previewOnly": "Durargii",
+    "partlyFree": "Gartokkeen bilisa",
     "allChapters": "Boqonnaalee hunda",
     "chapter": "Boqonnaa {number}",
     "noSections": "Boqonnaan kun ammaaf kutaa hin qabu.",

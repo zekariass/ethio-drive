@@ -1470,6 +1470,7 @@
     "emptyBody": "ለዚህ የመንጃ ፈቃድ ምድብ መጽሐፉ ገና አልቀረበም።",
     "sectionsCount": "{count, plural, =1 {# ክፍል} other {# ክፍሎች}}",
     "previewOnly": "ቅድመ እይታ",
+    "partlyFree": "በከፊል ነጻ",
     "allChapters": "ሁሉም ምዕራፎች",
     "chapter": "ምዕራፍ {number}",
     "noSections": "ይህ ምዕራፍ እስካሁን ክፍሎች የሉትም።",

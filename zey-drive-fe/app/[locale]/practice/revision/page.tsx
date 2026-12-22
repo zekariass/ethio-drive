@@ -30,6 +30,7 @@ function sumStats(ids: number[], byTopic: Map<number, TopicProgress>, fallbackTo
 export default function TopicsPage() {
   const t = useTranslations('learn')
   const tc = useTranslations('common')
+  const tb = useTranslations('book')
   const router = useRouter()
   const { isAuthenticated, selectedLicenceCategoryId } = useAuthStore()
   const language = useContentLanguageStore((s) => s.language)
@@ -105,6 +106,8 @@ export default function TopicsPage() {
           {rows.map(({ topic, children, stats }, idx) => {
             const free = topic.isFree === true
             const locked = !free && !isPremium
+            // Paid topic with a free child (e.g. Traffic signs → Warning signs): no Premium lock on the card.
+            const partlyFree = locked && children.some((c) => c.isFree === true)
             const pct = stats.total > 0 ? Math.round((Math.min(stats.answered, stats.total) / stats.total) * 100) : 0
             const done = stats.total > 0 && stats.answered >= stats.total
             const accuracy = stats.answered > 0 ? Math.round((stats.correct / stats.answered) * 100) : null
@@ -125,14 +128,16 @@ export default function TopicsPage() {
                 >
                   <span className={cn(
                     'flex size-12 shrink-0 items-center justify-center rounded-2xl',
-                    done ? 'bg-success-soft text-success' : locked ? 'bg-muted text-subtle-foreground' : 'bg-primary-soft text-primary',
+                    done ? 'bg-success-soft text-success' : locked && !partlyFree ? 'bg-muted text-subtle-foreground' : 'bg-primary-soft text-primary',
                   )}>
                     <Icon className="size-6" />
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="flex items-start justify-between gap-2">
-                      <span className={cn('font-bold leading-snug', locked ? 'text-muted-foreground' : 'group-hover:text-primary')}>{topic.name}</span>
-                      {locked ? (
+                      <span className={cn('font-bold leading-snug', locked && !partlyFree ? 'text-muted-foreground' : 'group-hover:text-primary')}>{topic.name}</span>
+                      {partlyFree ? (
+                        <Badge variant="soft" className="shrink-0">{tb('partlyFree')}</Badge>
+                      ) : locked ? (
                         <Badge variant="highlight-soft" className="shrink-0"><Lock />{tc('premium')}</Badge>
                       ) : free && !isPremium ? (
                         <Badge variant="soft" className="shrink-0">{tc('free')}</Badge>

@@ -77,12 +77,18 @@ public class PublicContentService {
     // ------------------------------------------------------------------ books
 
     public List<BookView> books(Long licenceCategoryId) {
-        Map<Long, Long> sectionCounts = sectionRepository.findAll().stream().filter(s -> Boolean.TRUE.equals(s.getActive()))
+        List<BookSection> active = sectionRepository.findAll().stream().filter(s -> Boolean.TRUE.equals(s.getActive()))
+                .toList();
+        Map<Long, Long> sectionCounts = active.stream()
+                .collect(Collectors.groupingBy(s -> s.getBook().getId(), Collectors.counting()));
+        // Sections marked free on their own, so a paid chapter with free sections can say "partly free".
+        Map<Long, Long> freeCounts = active.stream().filter(s -> Boolean.TRUE.equals(s.getIsFree()))
                 .collect(Collectors.groupingBy(s -> s.getBook().getId(), Collectors.counting()));
         return bookRepository.findAllByOrderBySortOrderAscIdAsc().stream()
                 .filter(b -> Boolean.TRUE.equals(b.getActive()))
                 .filter(b -> ContentAccess.scopeAllows(b.getLicenceCategories(), licenceCategoryId))
-                .map(b -> bookView(b, sectionCounts.getOrDefault(b.getId(), 0L).intValue(), null))
+                .map(b -> bookView(b, sectionCounts.getOrDefault(b.getId(), 0L).intValue(),
+                        freeCounts.getOrDefault(b.getId(), 0L).intValue(), null))
                 .toList();
     }
 
@@ -93,7 +99,8 @@ public class PublicContentService {
                 .filter(s -> Boolean.TRUE.equals(s.getActive()))
                 .filter(s -> ContentAccess.sectionAvailable(s, licenceCategoryId))
                 .toList();
-        return bookView(b, sections.size(), tree(sections, premium));
+        int freeCount = (int) sections.stream().filter(s -> Boolean.TRUE.equals(s.getIsFree())).count();
+        return bookView(b, sections.size(), freeCount, tree(sections, premium));
     }
 
     private List<SectionNode> tree(List<BookSection> sections, boolean premium) {
@@ -123,13 +130,13 @@ public class PublicContentService {
         return out;
     }
 
-    private BookView bookView(Book b, int sectionCount, List<SectionNode> sections) {
+    private BookView bookView(Book b, int sectionCount, int freeSectionCount, List<SectionNode> sections) {
         Localized<BookTranslation> t = text.pick(b);
         return BookView.builder().id(b.getId()).code(b.getCode()).number(b.getNumber())
                 .title(t.get(BookTranslation::getTitle)).description(t.get(BookTranslation::getDescription))
                 .sort(b.getSortOrder()).isFree(Boolean.TRUE.equals(b.getIsFree()))
                 .licenceCategoryIds(ids(b.getLicenceCategories())).sectionCount(sectionCount)
-                .fallback(t.fallbackFlag()).sections(sections).build();
+                .freeSectionCount(freeSectionCount).fallback(t.fallbackFlag()).sections(sections).build();
     }
 
     // ------------------------------------------------------------------ section body

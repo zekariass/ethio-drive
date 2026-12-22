@@ -60,6 +60,8 @@ export default function BookPage() {
         <ol className="space-y-3">
           {books.map((book, i) => {
             const locked = !book.isFree && !isPremium
+            // A paid chapter with free sections opens normally; its locked sections show their own lock.
+            const partlyFree = locked && (book.freeSectionCount ?? 0) > 0
             return (
               <li key={book.id} className={cn('animate-fade-up', `delay-${Math.min(i + 1, 5)}`)}>
                 <Link
@@ -68,7 +70,7 @@ export default function BookPage() {
                 >
                   <span className={cn(
                     'flex size-12 shrink-0 items-center justify-center rounded-2xl text-lg font-bold tabular-nums',
-                    locked ? 'bg-muted text-muted-foreground' : 'bg-primary-soft text-primary',
+                    locked && !partlyFree ? 'bg-muted text-muted-foreground' : 'bg-primary-soft text-primary',
                   )}>
                     {book.number}
                   </span>
@@ -77,7 +79,8 @@ export default function BookPage() {
                     <span className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
                       {typeof book.sectionCount === 'number' && <span>{t('sectionsCount', { count: book.sectionCount })}</span>}
                       {book.isFree && !isPremium && <Badge variant="soft">{tc('free')}</Badge>}
-                      {locked && <Badge variant="highlight-soft"><Lock />{t('previewOnly')}</Badge>}
+                      {partlyFree && <Badge variant="soft">{t('partlyFree')}</Badge>}
+                      {locked && !partlyFree && <Badge variant="highlight-soft"><Lock />{t('previewOnly')}</Badge>}
                     </span>
                   </span>
                   <ChevronRight className="size-5 shrink-0 text-subtle-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />

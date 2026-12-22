@@ -103,6 +103,8 @@ export interface Book {
   sort?: number;
   isFree?: boolean;
   sectionCount?: number;
+  /** Sections free on their own in a paid chapter ("partly free"). */
+  freeSectionCount?: number;
   fallback?: boolean;
   sections?: SectionNode[];
 }

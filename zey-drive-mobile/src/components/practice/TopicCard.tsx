@@ -11,6 +11,8 @@ export interface TopicCardProps {
   topic: Pick<TopicRow, "id" | "name" | "icon" | "childCount" | "questionCount">;
   progress?: TopicProgress;
   locked: boolean;
+  /** Paid topic with free sub-topics: opens like an unlocked one, with a "Partly free" badge. */
+  partlyFree?: boolean;
   /** Overrides the title (e.g. "All of …"). */
   title?: string;
   onPress: () => void;
@@ -18,7 +20,7 @@ export interface TopicCardProps {
 }
 
 /** One practice topic: icon, name, question count, progress and accuracy, or a lock badge. */
-export function TopicCard({ topic, progress, locked, title, onPress, busy }: TopicCardProps) {
+export function TopicCard({ topic, progress, locked, partlyFree, title, onPress, busy }: TopicCardProps) {
   const { t } = useTranslation();
   const { colors } = useResolvedTheme();
   const acc = progress?.accuracy;
@@ -30,7 +32,7 @@ export function TopicCard({ topic, progress, locked, title, onPress, busy }: Top
       disabled={busy}
       accessibilityRole="button"
       accessibilityLabel={`${title ?? topic.name}. ${t("practiceOffline.topic.questions", { count: topic.questionCount })}${
-        locked ? `. ${t("practiceOffline.topic.locked")}` : ""
+        locked ? `. ${t("practiceOffline.topic.locked")}` : partlyFree ? `. ${t("learnOffline.partlyFree")}` : ""
       }`}
       className={cn(
         "min-h-[76px] flex-row items-center gap-3 rounded-card border border-line bg-surface p-4 dark:border-line-dark dark:bg-surface-dark active:opacity-80",
@@ -67,6 +69,11 @@ export function TopicCard({ topic, progress, locked, title, onPress, busy }: Top
       </View>
       {locked ? (
         <Badge label={t("practiceOffline.topic.locked")} tone="accent" icon={Lock} />
+      ) : partlyFree ? (
+        <View className="flex-row items-center gap-1">
+          <Badge label={t("learnOffline.partlyFree")} tone="success" />
+          <ChevronRight size={20} color={colors.textTertiary} />
+        </View>
       ) : (
         <ChevronRight size={20} color={colors.textTertiary} />
       )}

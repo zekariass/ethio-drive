@@ -21,8 +21,8 @@ public final class PublicContentDtos {
     @Builder
     @JsonInclude(JsonInclude.Include.NON_NULL)
     public record BookView(Long id, String code, String number, String title, String description, Integer sort,
-                           Boolean isFree, List<Long> licenceCategoryIds, Integer sectionCount, Boolean fallback,
-                           List<SectionNode> sections) {
+                           Boolean isFree, List<Long> licenceCategoryIds, Integer sectionCount,
+                           Integer freeSectionCount, Boolean fallback, List<SectionNode> sections) {
     }
 
     @Builder

@@ -25,7 +25,7 @@ export function BookTocScreen() {
   const sections = data?.sections ?? [];
   const completed = sections.filter((s) => data?.progress.get(s.id)?.completed).length;
   const bookLocked = book ? isBookLocked(ent, book) : false;
-  const partlyFree = book ? !book.isFree && book.freeSectionCount > 0 : false;
+  const partlyFree = bookLocked && (book?.freeSectionCount ?? 0) > 0;
 
   const header = (
     <Header
