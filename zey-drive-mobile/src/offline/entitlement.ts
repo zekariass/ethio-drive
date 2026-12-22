@@ -92,6 +92,11 @@ export function isSectionLocked(
   return !ent.premium && !section.isFree && !ent.freeBookIds.includes(section.bookId);
 }
 
+/** A sign is Premium when its handbook section is (CONTRACT free rules: sections decide). */
+export function isSignLocked(ent: Pick<Entitlement, "premium">, sign: { isFree: boolean }): boolean {
+  return !ent.premium && !sign.isFree;
+}
+
 export function isBookLocked(ent: Pick<Entitlement, "premium" | "freeBookIds">, book: { id: number; isFree: boolean }): boolean {
   return !ent.premium && !book.isFree && !ent.freeBookIds.includes(book.id);
 }

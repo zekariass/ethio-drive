@@ -61,6 +61,7 @@ export function BookCard({ book, locked, onPress }: { book: LibraryBook; locked:
   const { colors } = useResolvedTheme();
   const empty = book.sectionCount === 0;
   const done = !empty && book.completedCount >= book.sectionCount;
+  const partlyFree = !book.isFree && book.freeSectionCount > 0;
   return (
     <Card
       variant="outlined"
@@ -100,7 +101,8 @@ export function BookCard({ book, locked, onPress }: { book: LibraryBook; locked:
               </Text>
             )}
             {book.isFree ? <Badge label={t("common.free")} tone="success" /> : null}
-            {locked && !empty ? <Badge label={t("learnOffline.premium")} tone="accent" icon={Lock} /> : null}
+            {partlyFree && !empty ? <Badge label={t("learnOffline.partlyFree")} tone="success" /> : null}
+            {locked && !partlyFree && !empty ? <Badge label={t("learnOffline.premium")} tone="accent" icon={Lock} /> : null}
           </View>
         </View>
         {!empty ? <ChevronRight size={20} color={colors.textTertiary} style={{ marginTop: 14 }} /> : null}

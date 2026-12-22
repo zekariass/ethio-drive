@@ -59,7 +59,7 @@ A user can delete their account in the app (Profile tab, then Delete Account). I
 
 ## 3. What is free and what is paid
 
-**Free:** the warning-sign and prohibition-sign parts of chapter 1 (sections 1.1, 1.1.1, 1.1.2), the practice questions on those two kinds of sign, and one mock test. Every other section shows its first paragraph.
+**Free:** the warning-sign part of chapter 1 (sections 1.1 and 1.1.1), the warning signs in the traffic-sign library, their practice questions, and one mock test. Every other section shows its first paragraph, and the other sign categories show a lock.
 
 **Paid:** the other nine chapters, the remaining practice questions and the other mock tests. When a user opens something locked, the app shows a screen with the available packages. Prices are shown in Ethiopian birr (ETB) before the user pays.
 
@@ -109,7 +109,7 @@ The app does not use Apple In-App Purchase or Google Play Billing. Access is tie
 | Sign-in options | Phone + SMS code, Google |
 | Demo account | Google account in section 2 (paid access already granted) |
 | Guest mode | Not offered |
-| Free content | Warning and prohibition signs (book sections and practice questions), 1 mock test |
+| Free content | Warning signs (book, sign library, practice questions), 1 mock test |
 | Paid content | Other chapters, other practice questions, other mock tests |
 | Payment | ArifPay (online) and bank/Telebirr transfer with receipt check; no store billing |
 | Account deletion | In the app (Profile) and on the website |

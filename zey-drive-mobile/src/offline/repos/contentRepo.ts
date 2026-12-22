@@ -23,6 +23,8 @@ export interface BookRow {
   sort: number;
   isFree: boolean;
   sectionCount: number;
+  /** Sections open to everyone (own flag, or the chapter's). A paid chapter can have some. */
+  freeSectionCount: number;
   firstSectionId: number | null;
 }
 
@@ -105,6 +107,8 @@ export interface SignCategoryRow {
   sort: number;
   mediaKey: string | null;
   signCount: number;
+  /** Signs open to everyone (their handbook section is free). 0 = the whole category is Premium. */
+  freeSignCount: number;
 }
 
 export interface SignRow {
@@ -116,6 +120,8 @@ export interface SignRow {
   mediaKey: string | null;
   sectionId: number | null;
   sectionNumber: string | null;
+  /** Free when its handbook section is free (a sign without a section is free). */
+  isFree: boolean;
   sort: number;
 }
 
@@ -173,6 +179,7 @@ export async function listBooks(lcId: number | null = null): Promise<BookRow[]> 
   const f = lcFilter("b", "book_licences", "book_id", lcId);
   const rows = await db.getAllAsync<any>(
     `SELECT b.*, (SELECT COUNT(*) FROM sections s WHERE s.book_id = b.id) AS section_count,
+            (SELECT COUNT(*) FROM sections s WHERE s.book_id = b.id AND s.is_free = 1) AS free_section_count,
             (SELECT s.id FROM sections s WHERE s.book_id = b.id ORDER BY s.ord LIMIT 1) AS first_section_id
        FROM books b WHERE ${f.sql} ORDER BY b.sort, b.id`,
     ...f.params,
@@ -185,6 +192,7 @@ export async function listBooks(lcId: number | null = null): Promise<BookRow[]> 
     sort: r.sort,
     isFree: bool(r.is_free),
     sectionCount: r.section_count ?? 0,
+    freeSectionCount: r.free_section_count ?? 0,
     firstSectionId: r.first_section_id ?? null,
   }));
 }
@@ -510,7 +518,9 @@ export async function getMockConfig(lcId: number | null): Promise<MockConfigRow 
 export async function listSignCategories(): Promise<SignCategoryRow[]> {
   const db = await getContentDb();
   const rows = await db.getAllAsync<any>(
-    `SELECT c.*, (SELECT COUNT(*) FROM signs s WHERE s.category_id = c.id) AS sign_count
+    `SELECT c.*, (SELECT COUNT(*) FROM signs s WHERE s.category_id = c.id) AS sign_count,
+            (SELECT COUNT(*) FROM signs s LEFT JOIN sections x ON x.id = s.section_id
+              WHERE s.category_id = c.id AND (s.section_id IS NULL OR x.is_free = 1)) AS free_sign_count
        FROM sign_categories c ORDER BY c.sort, c.id`,
   );
   return rows.map((r) => ({
@@ -521,6 +531,7 @@ export async function listSignCategories(): Promise<SignCategoryRow[]> {
     sort: r.sort,
     mediaKey: r.media_key ?? null,
     signCount: r.sign_count ?? 0,
+    freeSignCount: r.free_sign_count ?? 0,
   }));
 }
 
@@ -534,6 +545,7 @@ function mapSign(r: any): SignRow {
     mediaKey: r.media_key ?? null,
     sectionId: r.section_id ?? null,
     sectionNumber: r.section_number ?? null,
+    isFree: r.section_id == null ? true : bool(r.section_is_free),
     sort: r.sort,
   };
 }
@@ -541,7 +553,7 @@ function mapSign(r: any): SignRow {
 export async function listSigns(categoryId: number | null = null): Promise<SignRow[]> {
   const db = await getContentDb();
   const rows = await db.getAllAsync<any>(
-    `SELECT s.*, sec.number AS section_number FROM signs s LEFT JOIN sections sec ON sec.id = s.section_id
+    `SELECT s.*, sec.number AS section_number, sec.is_free AS section_is_free FROM signs s LEFT JOIN sections sec ON sec.id = s.section_id
       ${categoryId != null ? "WHERE s.category_id = ?" : ""} ORDER BY s.category_id, s.sort, s.id`,
     ...(categoryId != null ? [categoryId] : []),
   );
@@ -551,7 +563,7 @@ export async function listSigns(categoryId: number | null = null): Promise<SignR
 export async function getSign(signId: number): Promise<SignRow | null> {
   const db = await getContentDb();
   const r = await db.getFirstAsync<any>(
-    "SELECT s.*, sec.number AS section_number FROM signs s LEFT JOIN sections sec ON sec.id = s.section_id WHERE s.id = ?",
+    "SELECT s.*, sec.number AS section_number, sec.is_free AS section_is_free FROM signs s LEFT JOIN sections sec ON sec.id = s.section_id WHERE s.id = ?",
     signId,
   );
   return r ? mapSign(r) : null;

@@ -25,6 +25,7 @@ export function BookTocScreen() {
   const sections = data?.sections ?? [];
   const completed = sections.filter((s) => data?.progress.get(s.id)?.completed).length;
   const bookLocked = book ? isBookLocked(ent, book) : false;
+  const partlyFree = book ? !book.isFree && book.freeSectionCount > 0 : false;
 
   const header = (
     <Header
@@ -55,7 +56,8 @@ export function BookTocScreen() {
                   {t("learnOffline.sectionsProgress", { done: completed, total: sections.length })}
                 </Text>
                 {book.isFree ? <Badge label={t("common.free")} tone="success" /> : null}
-                {bookLocked ? <Badge label={t("learnOffline.premium")} tone="accent" icon={Lock} /> : null}
+                {partlyFree ? <Badge label={t("learnOffline.partlyFree")} tone="success" /> : null}
+                {bookLocked && !partlyFree ? <Badge label={t("learnOffline.premium")} tone="accent" icon={Lock} /> : null}
               </View>
               {sections.length > 0 ? (
                 <ProgressBar

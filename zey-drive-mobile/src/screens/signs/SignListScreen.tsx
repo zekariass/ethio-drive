@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import { Signpost } from "lucide-react-native";
 import { EmptyState, ErrorState, Header, Screen, Skeleton, Text } from "@/components/ui";
 import { SignTile, gridTileWidth } from "@/components/signs/SignTile";
-import { contentRepo, useLocalQuery } from "@/offline";
+import { contentRepo, isSignLocked, useEntitlement, useLocalQuery } from "@/offline";
 import type { AppNavigation, RootStackParamList } from "@/navigation/types";
 
 /** All signs of one category as a picture grid. */
@@ -13,6 +13,7 @@ export function SignListScreen() {
   const navigation = useNavigation<AppNavigation>();
   const { categoryId } = useRoute<RouteProp<RootStackParamList, "SignList">>().params;
   const { width } = useWindowDimensions();
+  const ent = useEntitlement();
   const columns = width >= 600 ? 4 : width >= 380 ? 3 : 2;
   const tileWidth = gridTileWidth(width, columns);
 
@@ -49,15 +50,19 @@ export function SignListScreen() {
         <EmptyState icon={Signpost} title={t("signsOffline.emptyTitle")} message={t("signsOffline.emptyCategory")} />
       ) : (
         <View className="flex-row flex-wrap gap-3">
-          {signs.map((s) => (
-            <SignTile
-              key={s.id}
-              width={tileWidth}
-              mediaKey={s.mediaKey}
-              title={s.name}
-              onPress={() => navigation.navigate("SignDetail", { signId: s.id })}
-            />
-          ))}
+          {signs.map((s) => {
+            const locked = isSignLocked(ent, s);
+            return (
+              <SignTile
+                key={s.id}
+                width={tileWidth}
+                mediaKey={s.mediaKey}
+                title={s.name}
+                locked={locked}
+                onPress={() => (locked ? navigation.navigate("PaywallScreen") : navigation.navigate("SignDetail", { signId: s.id }))}
+              />
+            );
+          })}
         </View>
       )}
     </Screen>

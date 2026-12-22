@@ -4,14 +4,15 @@ import { useTranslation } from "react-i18next";
 import { Search, Signpost } from "lucide-react-native";
 import { EmptyState, ErrorState, Header, IconButton, Screen, Skeleton, Text } from "@/components/ui";
 import { SignTile, gridTileWidth } from "@/components/signs/SignTile";
-import { contentRepo, useLocalQuery } from "@/offline";
+import { contentRepo, useEntitlement, useLocalQuery } from "@/offline";
 import type { AppNavigation } from "@/navigation/types";
 
-/** Traffic-sign categories (free for everyone). */
+/** Traffic-sign categories; a category whose signs are all Premium shows a lock. */
 export function SignCategoriesScreen() {
   const { t } = useTranslation();
   const navigation = useNavigation<AppNavigation>();
   const { width } = useWindowDimensions();
+  const ent = useEntitlement();
   const columns = width >= 600 ? 3 : 2;
   const tileWidth = gridTileWidth(width, columns);
   const { data, loading, error, refetch } = useLocalQuery(() => contentRepo.listSignCategories(), [], ["content"]);
@@ -57,6 +58,7 @@ export function SignCategoriesScreen() {
               mediaKey={c.mediaKey}
               title={c.name}
               subtitle={t("signsOffline.signCount", { count: c.signCount })}
+              locked={!ent.premium && c.freeSignCount === 0}
               onPress={() => navigation.navigate("SignList", { categoryId: c.id })}
             />
           ))}

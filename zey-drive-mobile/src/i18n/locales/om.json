@@ -1194,6 +1194,7 @@
     "chapterN": "Boqonnaa {{number}}",
     "sectionsProgress": "Kutaalee: {{done}} / {{total}}",
     "premium": "Pireemiyeemii",
+    "partlyFree": "Gartokkeen bilisa",
     "lockedChapterHint": "Boqonnaan kun Pireemiyeemiidhaan banama. Kutaaleen cufaa hin qabne bilisa; kanneen cufaman jalqaba isaanii dubbisuu dandeessa.",
     "chapterEmpty": "Kutaaleen boqonnaa kanaa dhiyootti ni dabalamu.",
     "fontSize": "Hamma qubee",
@@ -1211,7 +1212,7 @@
   },
   "signsOffline": {
     "title": "Mallattoolee tiraafikaa",
-    "subtitle": "Mallattoolee gosaan ilaali — hundi bilisa.",
+    "subtitle": "Mallattooleen akeekkachiisaa bilisa. Gosoota kaan Pireemiyeemiin banu.",
     "entrySubtitle": "Mallattoolee hundaa fi hiika isaanii",
     "loadError": "Mallattoolee fe'uun hin danda'amne.",
     "emptyTitle": "Mallattoon hin jiru",
@@ -1224,7 +1225,9 @@
     "readInBook": "Kitaaba keessatti dubbisi §{{number}}",
     "readInBookPlain": "Kitaaba keessatti dubbisi",
     "missingTitle": "Mallattoon hin argamne",
-    "missing": "Mallattoon kun meeshaa kana irra hin jiru."
+    "missing": "Mallattoon kun meeshaa kana irra hin jiru.",
+    "lockedTitle": "Mallattoo kana Pireemiyeemiidhaan ilaali",
+    "lockedMessage": "Pireemiyeemiin mallattoolee tiraafikaa hunda fi hiikkaa isaanii ni banata."
   },
   "mockOffline": {
     "common": {

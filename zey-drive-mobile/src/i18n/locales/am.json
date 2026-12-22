@@ -1191,6 +1191,7 @@
     "chapterN": "ምዕራፍ {{number}}",
     "sectionsProgress": "ክፍሎች፦ {{done}} / {{total}}",
     "premium": "ፕሪሚየም",
+    "partlyFree": "በከፊል ነጻ",
     "lockedChapterHint": "ይህ ምዕራፍ በፕሪሚየም ይከፈታል። መቆለፊያ የሌላቸው ክፍሎች ነጻ ናቸው፤ የተቆለፉትን ክፍሎች መግቢያ ማንበብ ይችላሉ።",
     "chapterEmpty": "የዚህ ምዕራፍ ክፍሎች በቅርቡ ይታከላሉ።",
     "fontSize": "የፊደል መጠን",
@@ -1208,7 +1209,7 @@
   },
   "signsOffline": {
     "title": "የትራፊክ ምልክቶች",
-    "subtitle": "ምልክቶቹን በምድብ ይመልከቱ፤ ሁሉም ነጻ ናቸው።",
+    "subtitle": "የሚያስጠነቅቁ ምልክቶች ነጻ ናቸው። ሌሎቹን ምድቦች ፕሪሚየም ይከፍታል።",
     "entrySubtitle": "ሁሉም ምልክቶችና ትርጉማቸው",
     "loadError": "ምልክቶቹን መጫን አልተቻለም።",
     "emptyTitle": "ምልክቶች ገና የሉም",
@@ -1221,7 +1222,9 @@
     "readInBook": "በመጽሐፉ ያንብቡ §{{number}}",
     "readInBookPlain": "በመጽሐፉ ያንብቡ",
     "missingTitle": "ምልክቱ አልተገኘም",
-    "missing": "ይህ ምልክት በዚህ መሣሪያ ላይ የለም።"
+    "missing": "ይህ ምልክት በዚህ መሣሪያ ላይ የለም።",
+    "lockedTitle": "ይህን ምልክት በፕሪሚየም ይመልከቱ",
+    "lockedMessage": "ፕሪሚየም ሁሉንም የትራፊክ ምልክቶች ከትርጉማቸው ጋር ይከፍታል።"
   },
   "mockOffline": {
     "common": {

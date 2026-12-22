@@ -1,12 +1,12 @@
 import { View } from "react-native";
 import { useNavigation, useRoute, type RouteProp } from "@react-navigation/native";
 import { useTranslation } from "react-i18next";
-import { BookOpen, ImageOff, ZoomIn } from "lucide-react-native";
-import { Badge, Button, Card, ErrorState, Header, Screen, ScreenFooter, Skeleton, Text } from "@/components/ui";
+import { BookOpen, ImageOff, Lock, ZoomIn } from "lucide-react-native";
+import { Badge, Button, Card, ErrorState, Header, LockOverlay, Screen, ScreenFooter, Skeleton, Text } from "@/components/ui";
 import { MediaImage } from "@/components/media/MediaImage";
 import { SectionPager } from "@/components/learn/ReaderParts";
 import { loadSignDetail } from "@/components/learn/queries";
-import { useLocalQuery } from "@/offline";
+import { isSignLocked, useEntitlement, useLocalQuery } from "@/offline";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import type { AppNavigation, RootStackParamList } from "@/navigation/types";
 
@@ -18,6 +18,8 @@ export function SignDetailScreen() {
   const { signId } = useRoute<RouteProp<RootStackParamList, "SignDetail">>().params;
   const { data, loading } = useLocalQuery(() => loadSignDetail(signId), [signId], ["content"]);
   const sign = data?.sign ?? null;
+  const ent = useEntitlement();
+  const locked = sign ? isSignLocked(ent, sign) : false;
 
   const header = (
     <Header
@@ -65,25 +67,39 @@ export function SignDetailScreen() {
         ) : undefined
       }
     >
-      <Card variant="outlined" padding="lg" className="items-center">
-        <MediaImage mediaKey={sign.mediaKey} alt={sign.name} size={220} zoomable />
-        <View className="mt-3 flex-row items-center gap-1.5">
-          <ZoomIn size={14} color={colors.textTertiary} />
-          <Text variant="caption" tone="subtle">
-            {t("signsOffline.tapToZoom")}
-          </Text>
-        </View>
-      </Card>
+      {locked ? null : (
+        <Card variant="outlined" padding="lg" className="items-center">
+          <MediaImage mediaKey={sign.mediaKey} alt={sign.name} size={220} zoomable />
+          <View className="mt-3 flex-row items-center gap-1.5">
+            <ZoomIn size={14} color={colors.textTertiary} />
+            <Text variant="caption" tone="subtle">
+              {t("signsOffline.tapToZoom")}
+            </Text>
+          </View>
+        </Card>
+      )}
 
       <View className="gap-2">
         <View className="flex-row flex-wrap items-center gap-2">
           {sign.code ? <Badge label={sign.code} tone="neutral" /> : null}
-          <Badge label={t("common.free")} tone="success" />
+          {locked ? (
+            <Badge label={t("learnOffline.premium")} tone="accent" icon={Lock} />
+          ) : (
+            <Badge label={t("common.free")} tone="success" />
+          )}
         </View>
         <Text variant="h1">{sign.name}</Text>
       </View>
 
-      {sign.description ? (
+      {locked ? (
+        <LockOverlay
+          title={t("signsOffline.lockedTitle")}
+          message={t("signsOffline.lockedMessage")}
+          onUnlock={() => navigation.navigate("PaywallScreen")}
+        />
+      ) : null}
+
+      {!locked && sign.description ? (
         <View className="gap-1.5">
           <Text variant="captionStrong" tone="muted">
             {t("signsOffline.meaning")}
@@ -92,7 +108,7 @@ export function SignDetailScreen() {
         </View>
       ) : null}
 
-      {sign.sectionId ? (
+      {!locked && sign.sectionId ? (
         <Button
           title={sign.sectionNumber ? t("signsOffline.readInBook", { number: sign.sectionNumber }) : t("signsOffline.readInBookPlain")}
           variant="secondary"

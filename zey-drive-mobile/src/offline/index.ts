@@ -14,6 +14,7 @@ export {
   useEntitlement,
   isTopicLocked,
   isSectionLocked,
+  isSignLocked,
   isBookLocked,
   canStartMock,
 } from "./entitlement";

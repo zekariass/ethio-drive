@@ -1191,6 +1191,7 @@
     "chapterN": "Chapter {{number}}",
     "sectionsProgress": "Sections: {{done}} / {{total}}",
     "premium": "Premium",
+    "partlyFree": "Partly free",
     "lockedChapterHint": "Premium unlocks this chapter. Sections without a lock are free; for locked ones you can read the opening.",
     "chapterEmpty": "Sections for this chapter are coming soon.",
     "fontSize": "Text size",
@@ -1208,7 +1209,7 @@
   },
   "signsOffline": {
     "title": "Traffic signs",
-    "subtitle": "Browse signs by category — all free.",
+    "subtitle": "Warning signs are free. Premium unlocks the other categories.",
     "entrySubtitle": "Every sign and what it means",
     "loadError": "Couldn't load the signs.",
     "emptyTitle": "No signs yet",
@@ -1221,7 +1222,9 @@
     "readInBook": "Read in the handbook §{{number}}",
     "readInBookPlain": "Read in the handbook",
     "missingTitle": "Sign not found",
-    "missing": "This sign isn't on this device."
+    "missing": "This sign isn't on this device.",
+    "lockedTitle": "See this sign with Premium",
+    "lockedMessage": "Premium unlocks every traffic sign and what it means."
   },
   "mockOffline": {
     "common": {

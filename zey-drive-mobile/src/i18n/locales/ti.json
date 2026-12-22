@@ -1191,6 +1191,7 @@
     "chapterN": "ምዕራፍ {{number}}",
     "sectionsProgress": "ክፍልታት፦ {{done}} / {{total}}",
     "premium": "ፕሪምየም",
+    "partlyFree": "ብኸፊሉ ናጻ",
     "lockedChapterHint": "እዚ ምዕራፍ ብፕሪምየም ይኽፈት። ብዘይ መሸጎር ዘለዉ ክፍልታት ናጻ እዮም፤ መእተዊ ናይቶም ዝተሸጎሩ ክፍልታት ከተንብብ ትኽእል።",
     "chapterEmpty": "ክፍልታት እዚ ምዕራፍ ቀልጢፎም ክውሰኹ እዮም።",
     "fontSize": "ዓቐን ፊደል",
@@ -1208,7 +1209,7 @@
   },
   "signsOffline": {
     "title": "ምልክታት ትራፊክ",
-    "subtitle": "ምልክታት ብዓይነት ርአ — ኩሎም ነጻ እዮም።",
+    "subtitle": "ዘጠንቅቑ ምልክታት ናጻ እዮም። ካልኦት ምድባት ፕሪምየም የኽፍቶም።",
     "entrySubtitle": "ኩሎም ምልክታትን ትርጉሞምን",
     "loadError": "ምልክታት ክጽዓኑ ኣይተኻእለን።",
     "emptyTitle": "ምልክታት ገና የለን",
@@ -1221,7 +1222,9 @@
     "readInBook": "ኣብ መጽሓፍ ኣንብብ §{{number}}",
     "readInBookPlain": "ኣብ መጽሓፍ ኣንብብ",
     "missingTitle": "ምልክት ኣይተረኽበን",
-    "missing": "እዚ ምልክት ኣብዚ መሳርሒ የለን።"
+    "missing": "እዚ ምልክት ኣብዚ መሳርሒ የለን።",
+    "lockedTitle": "ነዚ ምልክት ብፕሪምየም ርአዮ",
+    "lockedMessage": "ፕሪምየም ኩሉ ምልክታት ትራፊክ ምስ ትርጉሞም የኽፍት።"
   },
   "mockOffline": {
     "common": {
