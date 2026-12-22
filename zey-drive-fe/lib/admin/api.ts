@@ -1,10 +1,10 @@
 import api from '@/lib/api/client';
 import type {
-  BillingSummary, BookAdmin, BookDraft, ContentSettings, CoverageReport, DeviceAdmin, EntitlementAdmin, ImportReport,
+  BillingSummary, BookAdmin, BookDraft, ContentChange, ContentSettings, CoverageReport, DeviceAdmin, EntitlementAdmin, ImportReport,
   LanguageAdmin, LicenceCategory, MarkdownCheck, MediaAdmin, MockTestAdmin, MockTestConfigAdmin, PackageAdmin,
   PackageWrite, Paged, PaymentAdmin, PaymentChannel, PaymentMethodAdmin, PaymentMethodWrite, PaymentSettingsAdmin,
   QuestionAdmin, ReceivingAccountAdmin, RevenueGroup, ReceivingAccountWrite, QuestionDraft, QuestionListItem, QuestionStatus, ReleaseAdmin,
-  SectionAdmin, SectionDraft, SupportStatus, SupportThread, SignAdmin, SignCategoryAdmin, SignCategoryDraft, SignDraft, SystemConfigItem,
+  ReviewSummary, SectionAdmin, SectionDraft, SupportStatus, SupportThread, SignAdmin, SignCategoryAdmin, SignCategoryDraft, SignDraft, SystemConfigItem,
   TopicAdmin, TopicDraft, TranslationCoverage, TranslationEntity, TranslationView, UserActivity, UserDetail,
   UserListItem,
 } from './types';
@@ -67,8 +67,17 @@ export const adminApi = {
   question: (id: number) => get<QuestionAdmin>(`${C}/questions/${id}`),
   createQuestion: (d: QuestionDraft) => post<QuestionAdmin>(`${C}/questions`, d),
   updateQuestion: (id: number, d: QuestionDraft) => put<QuestionAdmin>(`${C}/questions/${id}`, d),
-  setQuestionStatus: (id: number, status: QuestionStatus) => put<QuestionAdmin>(`${C}/questions/${id}/status`, { status }),
+  /** `note` is kept in the change log (an admin's reason when sending a question back). */
+  setQuestionStatus: (id: number, status: QuestionStatus, note?: string) =>
+    put<QuestionAdmin>(`${C}/questions/${id}/status`, { status, ...(note?.trim() ? { note: note.trim() } : {}) }),
   deactivateQuestion: (id: number) => del(`${C}/questions/${id}`),
+
+  // review queue and change log (summary/changes/checked: ADMIN; history: both roles)
+  reviewSummary: () => get<ReviewSummary>(`${C}/review/summary`),
+  reviewChanges: async (f: { pending: boolean; entityType?: string; page?: number; size?: number }) =>
+    paged<ContentChange>(await get(`${C}/review/changes`, clean(f))),
+  markChangesChecked: (ids: number[]) => post<{ checked: number }>(`${C}/review/changes/checked`, { ids }),
+  reviewHistory: (entityType: string, entityId: number) => get<ContentChange[]>(`${C}/review/history`, { entityType, entityId }),
 
   signCategories: () => get<SignCategoryAdmin[]>(`${C}/traffic-sign-categories`),
   createSignCategory: (d: SignCategoryDraft) => post<SignCategoryAdmin>(`${C}/traffic-sign-categories`, d),

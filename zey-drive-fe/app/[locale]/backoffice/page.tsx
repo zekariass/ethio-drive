@@ -1,8 +1,9 @@
 "use client"
 
 import { Link } from '@/i18n/routing'
-import { ArrowRight, FilePlus2, Gauge, PackageOpen, Rocket, Receipt, Users } from 'lucide-react'
+import { ArrowRight, ClipboardCheck, FilePlus2, Gauge, PackageOpen, Rocket, Receipt, Users } from 'lucide-react'
 import { adminApi } from '@/lib/admin/api'
+import { useReviewSummary } from '@/lib/admin/staff'
 import { formatBirr } from '@/lib/billing/money'
 import { isoDay } from '@/lib/admin/ops'
 import { Button } from '@/components/ui/button'
@@ -13,6 +14,8 @@ import { cn } from '@/lib/utils'
 export default function BackofficeDashboard() {
   const summary = useLoad(() => adminApi.billingSummary(isoDay(29), isoDay(0)), [])
   const coverage = useLoad(() => adminApi.coverage(), [])
+  // The dashboard is admin only (the layout sends content staff to Questions).
+  const review = useReviewSummary(true)
 
   const s = summary.data
   const toReview = s ? (s.paymentsCreatedByStatus['verification_pending'] ?? 0) + (s.paymentsCreatedByStatus['review_required'] ?? 0) : 0
@@ -32,6 +35,34 @@ export default function BackofficeDashboard() {
           </>
         }
       />
+
+      {/* Content waiting for an admin */}
+      <Panel
+        title="Waiting for review"
+        description="Questions from content staff wait for your approval; their edits to book sections and signs are live and listed for you to check."
+        actions={<Button asChild size="sm" variant={review && review.total > 0 ? 'highlight' : 'outline'}><Link href="/backoffice/content/review"><ClipboardCheck /> Open review</Link></Button>}
+      >
+        {!review ? (
+          <div className="grid grid-cols-2 gap-3">
+            {Array.from({ length: 2 }).map((_, i) => <div key={i} className="h-[92px] animate-pulse rounded-2xl bg-muted" />)}
+          </div>
+        ) : (
+          <div className="grid grid-cols-2 gap-3">
+            <Stat
+              label="Questions waiting for approval"
+              value={review.questionsInReview.toLocaleString()}
+              tone={review.questionsInReview > 0 ? 'warning' : undefined}
+              hint={review.questionsInReview > 0 ? 'Learners do not see them until approved' : 'Nothing waiting'}
+            />
+            <Stat
+              label="Live edits to check"
+              value={review.changesToCheck.toLocaleString()}
+              tone={review.changesToCheck > 0 ? 'warning' : undefined}
+              hint={review.changesToCheck > 0 ? 'Book sections and signs changed by staff' : 'All checked'}
+            />
+          </div>
+        )}
+      </Panel>
 
       {/* Billing KPIs */}
       {summary.error ? (

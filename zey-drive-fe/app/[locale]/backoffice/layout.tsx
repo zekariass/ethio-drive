@@ -4,16 +4,18 @@ import { useEffect, useState } from 'react'
 import { Link, usePathname, useRouter } from '@/i18n/routing'
 import {
   LayoutDashboard, FolderTree, BookOpen, FileQuestion, OctagonAlert, Images, Gauge, PackageOpen, Rocket, Languages,
-  Timer, CreditCard, Receipt, TrendingUp, Users, Settings, ArrowLeft, Menu, X, type LucideIcon, Landmark, MessageSquare } from 'lucide-react'
+  Timer, CreditCard, Receipt, TrendingUp, Users, Settings, ArrowLeft, Menu, X, type LucideIcon, Landmark, MessageSquare,
+  ClipboardCheck } from 'lucide-react'
 
 import { useAuthStore } from '@/lib/store'
+import { useReviewSummary } from '@/lib/admin/staff'
 import { useMounted } from '@/lib/hooks/use-mounted'
 import { cn } from '@/lib/utils'
 import { LogoMark } from '@/components/brand/logo'
 import { ThemeToggle } from '@/components/layout/theme-toggle'
 import { Toaster } from '@/components/ui/toaster'
 
-interface NavItem { label: string; href: string; icon: LucideIcon; adminOnly?: boolean; exact?: boolean }
+interface NavItem { label: string; href: string; icon: LucideIcon; adminOnly?: boolean; exact?: boolean; badge?: 'review' }
 interface NavGroup { label: string; items: NavItem[]; adminOnly?: boolean }
 
 /** Information architecture (W-2). DATA_ENTRY sees the Content group only, minus admin-only tools. */
@@ -22,6 +24,7 @@ const NAV: NavGroup[] = [
   {
     label: 'Content',
     items: [
+      { label: 'Review', href: '/backoffice/content/review', icon: ClipboardCheck, adminOnly: true, badge: 'review' },
       { label: 'Topics', href: '/backoffice/content/topics', icon: FolderTree },
       { label: 'Book', href: '/backoffice/content/book', icon: BookOpen },
       { label: 'Questions', href: '/backoffice/content/questions', icon: FileQuestion },
@@ -76,6 +79,9 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
   const allowed = isAdmin || isDataEntry
   const groups = navFor(isAdmin)
   const allowedHrefs = groups.flatMap((g) => g.items.map((i) => i.href))
+  // Pending review indicator (admins): questions waiting for approval + live staff edits to check.
+  const review = useReviewSummary(isMounted && isAuthenticated && isAdmin)
+  const pendingReview = review?.total ?? 0
 
   useEffect(() => {
     if (!isMounted) return
@@ -113,6 +119,15 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
                   {active && <span className="absolute start-0 top-1/2 h-5 w-[3px] -translate-y-1/2 rounded-e-full bg-primary" />}
                   <i.icon className="size-4 shrink-0" />
                   <span className="truncate">{i.label}</span>
+                  {i.badge === 'review' && pendingReview > 0 && (
+                    <span
+                      className="ms-auto inline-flex min-w-5 items-center justify-center rounded-full bg-highlight px-1.5 text-[11px] font-bold tabular-nums text-highlight-foreground"
+                      title={`${review?.questionsInReview ?? 0} questions waiting for approval · ${review?.changesToCheck ?? 0} live edits to check`}
+                      aria-label={`${pendingReview} waiting for review`}
+                    >
+                      {pendingReview > 99 ? '99+' : pendingReview}
+                    </span>
+                  )}
                 </Link>
               )
             })}
@@ -169,7 +184,10 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
 
       <main className="flex-1 overflow-y-auto" id="bo-main">
         <div className="sticky top-0 z-20 flex items-center gap-3 border-b border-border bg-card/95 px-4 py-2.5 backdrop-blur md:hidden">
-          <button onClick={() => setDrawer(true)} className="rounded-lg p-2 hover:bg-accent" aria-label="Open menu"><Menu className="size-5" /></button>
+          <button onClick={() => setDrawer(true)} className="relative rounded-lg p-2 hover:bg-accent" aria-label={pendingReview > 0 ? `Open menu (${pendingReview} waiting for review)` : 'Open menu'}>
+            <Menu className="size-5" />
+            {pendingReview > 0 && <span className="absolute end-1 top-1 size-2 rounded-full bg-highlight" />}
+          </button>
           <LogoMark className="size-7" />
           <span className="text-sm font-bold">Back office</span>
         </div>

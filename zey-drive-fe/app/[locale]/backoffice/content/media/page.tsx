@@ -7,11 +7,17 @@ import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { toast } from '@/components/ui/toaster';
 import { adminApi, errorText } from '@/lib/admin/api';
+import { useStaffRole } from '@/lib/admin/staff';
 import type { MediaAdmin } from '@/lib/admin/types';
 import { AInput, Empty, ErrorBox, Field, LoadingBlock, PageHeader, Panel, Spinner, fmtBytes, fmtDate, useLoad } from '@/components/backoffice/kit';
 import { CopyButton, MediaThumb } from '@/components/backoffice/pickers';
 
 const folderOf = (key: string) => (key.includes('/') ? key.slice(0, key.lastIndexOf('/')) : '');
+
+/** Content staff upload new raster pictures only (no SVG, no replacing an existing key). */
+const STAFF_ACCEPT = '.png,.jpg,.jpeg,.webp,.gif';
+const STAFF_FILE_RE = /\.(png|jpe?g|webp|gif)$/i;
+const STAFF_RULE = 'Only an admin can replace a picture or upload SVG.';
 
 export default function MediaPage() {
   const media = useLoad(() => adminApi.media(), []);
@@ -23,6 +29,7 @@ export default function MediaPage() {
   const [drag, setDrag] = React.useState(false);
   const [detail, setDetail] = React.useState<MediaAdmin | null>(null);
   const fileRef = React.useRef<HTMLInputElement>(null);
+  const { isAdmin } = useStaffRole();
 
   const items = React.useMemo(() => media.data ?? [], [media.data]);
   const folders = React.useMemo(() => {
@@ -58,6 +65,11 @@ export default function MediaPage() {
     for (let i = 0; i < files.length; i++) {
       const f = files[i];
       const key = isKey ? t.replace(/^\/+/, '') : `${dir}/${f.name}`;
+      if (!isAdmin && (!STAFF_FILE_RE.test(key) || items.some((m) => m.key === key))) {
+        const message = items.some((m) => m.key === key) ? `${key} already exists. Upload it under a new name. ${STAFF_RULE}` : `Use PNG, JPG, WebP or GIF. ${STAFF_RULE}`;
+        setUploads((u) => u.map((x, j) => (j === i ? { ...x, name: key, state: 'error', message } : x)));
+        continue;
+      }
       setUploads((u) => u.map((x, j) => (j === i ? { ...x, name: key, state: 'uploading' } : x)));
       try {
         const m = await adminApi.uploadMedia(f, key);
@@ -76,7 +88,11 @@ export default function MediaPage() {
     <div>
       <PageHeader
         title="Media library"
-        description="Images referenced by media keys (questions, signs, and ![alt](media:key) in Markdown). Uploading under an existing key replaces the file."
+        description={
+          isAdmin
+            ? 'Images referenced by media keys (questions, signs, and ![alt](media:key) in Markdown). Uploading under an existing key replaces the file.'
+            : `Images referenced by media keys (questions, signs, and ![alt](media:key) in Markdown). Upload new pictures under a new name. ${STAFF_RULE}`
+        }
         actions={
           <div className="inline-flex rounded-lg border border-border bg-card p-0.5">
             {(
@@ -150,7 +166,7 @@ export default function MediaPage() {
                 ref={fileRef}
                 type="file"
                 multiple
-                accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml"
+                accept={isAdmin ? 'image/png,image/jpeg,image/webp,image/gif,image/svg+xml' : STAFF_ACCEPT}
                 hidden
                 onChange={(e) => {
                   void uploadFiles(Array.from(e.target.files ?? []));
@@ -160,7 +176,9 @@ export default function MediaPage() {
               <Button size="sm" className="h-9" onClick={() => fileRef.current?.click()}>
                 <Upload /> Choose files
               </Button>
-              <p className="w-full text-xs text-muted-foreground">…or drop images here. PNG, JPG, WebP, GIF or SVG up to 10 MB.</p>
+              <p className="w-full text-xs text-muted-foreground">
+                {isAdmin ? '…or drop images here. PNG, JPG, WebP, GIF or SVG up to 10 MB.' : `…or drop images here. PNG, JPG, WebP or GIF up to 10 MB. ${STAFF_RULE}`}
+              </p>
             </div>
             {uploads.length > 0 && (
               <ul className="mt-3 space-y-1 text-xs">
@@ -287,17 +305,19 @@ export default function MediaPage() {
                     <ExternalLink /> Open original
                   </a>
                 </Button>
-                <Button
-                  size="sm"
-                  variant="ghost"
-                  onClick={() => {
-                    setTarget(detail.key);
-                    setDetail(null);
-                    fileRef.current?.click();
-                  }}
-                >
-                  <Upload /> Replace file
-                </Button>
+                {isAdmin && (
+                  <Button
+                    size="sm"
+                    variant="ghost"
+                    onClick={() => {
+                      setTarget(detail.key);
+                      setDetail(null);
+                      fileRef.current?.click();
+                    }}
+                  >
+                    <Upload /> Replace file
+                  </Button>
+                )}
                 <Button size="sm" variant="ghost" className="ms-auto" onClick={() => setDetail(null)}>
                   <X /> Close
                 </Button>

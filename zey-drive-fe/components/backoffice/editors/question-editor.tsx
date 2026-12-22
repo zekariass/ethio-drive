@@ -2,23 +2,24 @@
 
 import * as React from 'react';
 import {
-  AlertTriangle, ArrowDown, ArrowLeft, ArrowUp, CheckCircle2, CircleDot, Eye, EyeOff, ImageIcon, Plus, Save, Send,
-  Shuffle, Trash2, Undo2, X,
+  AlertTriangle, ArrowDown, ArrowLeft, ArrowUp, CheckCircle2, CircleDot, Eye, EyeOff, ImageIcon, MessageSquareWarning, Plus,
+  Save, Send, Shuffle, Trash2, Undo2, X,
 } from 'lucide-react';
 import { Link, useRouter } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { toast } from '@/components/ui/toaster';
 import { adminApi, errorText, validationIssues } from '@/lib/admin/api';
-import type { QuestionStatus, QuestionType, TranslationView } from '@/lib/admin/types';
+import type { ContentChange, QuestionStatus, QuestionType, TranslationView } from '@/lib/admin/types';
 import { flattenTopics, useBookTree, useContentSettings, useTopics } from '@/lib/admin/ref-data';
+import { actionLabel, changeNote, notifyReviewChanged, roleLabel, useStaffRole } from '@/lib/admin/staff';
 import {
   ANSWER_LETTERS, HARD_MAX_OPTIONS, STATUS_LABEL, TRUE_FALSE_TEXTS, blankOption, draftFromForm, emptyQuestion,
   formFromQuestion, issuesFor, newKey, referencesOtherOptions, targetOfReason, validateQuestion, type Issue,
   type QuestionForm,
 } from '@/lib/admin/editors';
 import {
-  AInput, ASelect, ATextarea, ConfirmDialog, Field, Kbd, PageHeader, Panel, Spinner, StatusPill, Toggle,
+  AInput, ASelect, ATextarea, ConfirmDialog, Field, Kbd, PageHeader, Panel, Spinner, StatusPill, Toggle, fmtDate,
   useSaveShortcut, useUnsavedGuard,
 } from '@/components/backoffice/kit';
 import { LangTabs, MediaField, MediaPickerDialog, MediaThumb, SectionPicker } from '@/components/backoffice/pickers';
@@ -26,6 +27,8 @@ import { MarkdownEditor } from '@/components/backoffice/markdown-editor';
 import { QuestionPreview } from './question-preview';
 
 const FLOW: QuestionStatus[] = ['draft', 'in_review', 'published'];
+/** Change-log actions that move a question between statuses. */
+const STATUS_ACTIONS = new Set(['submit', 'approve', 'return', 'publish', 'unpublish', 'status']);
 
 interface Props {
   /** Initial form (from the server for edits, or a blank pre-filled one). */
@@ -52,10 +55,33 @@ export function QuestionEditor({ initial }: Props) {
   const [shuffleTouched, setShuffleTouched] = React.useState(!isNew);
   const [showPreview, setShowPreview] = React.useState(true);
   const [translations, setTranslations] = React.useState<TranslationView[] | null>(null);
+  const [history, setHistory] = React.useState<ContentChange[] | null>(null);
+  const [sendBackOpen, setSendBackOpen] = React.useState(false);
+  const [sendBackNote, setSendBackNote] = React.useState('');
   const textRef = React.useRef<HTMLTextAreaElement>(null);
+  const { isAdmin, isDataEntry } = useStaffRole();
+  /** Content staff edit a live question → the server sends it back to review. */
+  const liveForStaff = isDataEntry && !isNew && form.status === 'published';
+  const flow = isAdmin ? FLOW : FLOW.filter((s) => s !== 'published' || form.status === 'published');
 
   const dirty = JSON.stringify(draftFromForm(form)) !== baseline;
   useUnsavedGuard(dirty);
+
+  // Change history of this question (both roles); reloads after every save or status change.
+  React.useEffect(() => {
+    if (!form.id) return;
+    let cancelled = false;
+    adminApi
+      .reviewHistory('question', form.id)
+      .then((h) => !cancelled && setHistory(h))
+      .catch(() => !cancelled && setHistory(null));
+    return () => {
+      cancelled = true;
+    };
+  }, [form.id, baseline]);
+  // The admin's note stays visible while the writer edits the draft (until the next status move).
+  const lastMove = history?.find((h) => STATUS_ACTIONS.has(h.action));
+  const lastReturn = form.status === 'draft' && lastMove?.action === 'return' ? lastMove : null;
 
   // Load translation statuses (ADMIN only; DATA_ENTRY gets 403 → hidden)
   React.useEffect(() => {
@@ -131,24 +157,36 @@ export function QuestionEditor({ initial }: Props) {
   const all = [...issues, ...serverIssues];
   const fieldErrors = (t: Parameters<typeof issuesFor>[1]) => issuesFor(all, t);
 
-  const save = async (opts: { status?: QuestionStatus; andNew?: boolean } = {}) => {
-    if (saving) return;
+  /** Saves the form; resolves true when the server accepted it. */
+  const save = async (opts: { status?: QuestionStatus; andNew?: boolean } = {}): Promise<boolean> => {
+    if (saving) return false;
     const status = opts.status ?? form.status;
-    const blocking = issuesFor_(status);
+    if (!isAdmin && status === 'published' && !liveForStaff) {
+      toast.error('Only an admin can publish questions', 'Submit it for review instead.');
+      return false;
+    }
+    // A live question edited by content staff goes back to review (the server does the same).
+    const sendStatus: QuestionStatus = liveForStaff && status === 'published' ? 'in_review' : status;
+    const blocking = issuesFor_(sendStatus);
     if (blocking.length) {
       toast.error(`Cannot save: ${blocking.length} problem${blocking.length > 1 ? 's' : ''}`, blocking[0].message);
-      return;
+      return false;
     }
     if (!isNew && !dirty && status === form.status && !opts.andNew) {
       toast.info('No changes to save');
-      return;
+      return true;
     }
     setSaving(opts.status && opts.status !== form.status ? 'status' : 'save');
     try {
-      const body = draftFromForm(form, status);
+      const body = draftFromForm(form, sendStatus);
       const saved = form.id ? await adminApi.updateQuestion(form.id, body) : await adminApi.createQuestion(body);
       setServerIssues([]);
-      toast.success(isNew ? `Created ${saved.code}` : `Saved ${saved.code}`, status !== initial.status || opts.status ? STATUS_LABEL[saved.status] : undefined);
+      notifyReviewChanged();
+      if (form.status === 'published' && saved.status === 'in_review') {
+        toast.success(`Saved ${saved.code}`, 'Sent to an admin for review. Learners will see the change once it is approved.');
+      } else {
+        toast.success(isNew ? `Created ${saved.code}` : `Saved ${saved.code}`, status !== initial.status || opts.status ? STATUS_LABEL[saved.status] : undefined);
+      }
       if (opts.andNew) {
         const next = emptyQuestion({ topicId: form.topicId, sectionIds: form.sectionIds, type: form.type, difficulty: form.difficulty });
         if (isNew) {
@@ -160,38 +198,58 @@ export function QuestionEditor({ initial }: Props) {
         } else {
           router.push(`/backoffice/content/questions/new?${new URLSearchParams({ sectionId: String(form.sectionIds[0] ?? ''), topicId: String(form.topicId ?? '') })}`);
         }
-        return;
+        return true;
       }
       const f = formFromQuestion(saved);
       setForm(f);
       setBaseline(JSON.stringify(draftFromForm(f)));
       if (isNew) router.replace(`/backoffice/content/questions/${saved.id}`);
+      return true;
     } catch (e) {
       const vi = validationIssues(e);
       if (vi.length) {
         setServerIssues(vi.map((i) => ({ target: targetOfReason(i.reason), message: i.reason })));
         toast.error('The server rejected the question', vi.map((i) => i.reason).join(' · '));
       } else toast.error('Save failed', errorText(e));
+      return false;
     } finally {
       setSaving(null);
     }
   };
 
-  const changeStatus = async (status: QuestionStatus) => {
-    if (isNew || dirty) return save({ status });
+  /**
+   * Moves the question to another status. Unsaved edits are saved first. `note` is kept in the change log
+   * (an admin's reason when sending a question back).
+   */
+  const changeStatus = async (status: QuestionStatus, note?: string) => {
+    if (isNew) {
+      await save({ status });
+      return;
+    }
     if (!form.id || saving) return;
+    if (!isAdmin && (status === 'published' || form.status === 'published')) {
+      toast.error('Only an admin can do this', status === 'published' ? 'Submit it for review instead.' : 'Edit the question instead: the edit goes to review.');
+      return;
+    }
     const blocking = issuesFor_(status);
     if (blocking.length) {
       toast.error(`Cannot move to ${STATUS_LABEL[status]}`, blocking[0].message);
       return;
     }
+    if (dirty && !(await save())) return;
     setSaving('status');
     try {
-      const saved = await adminApi.setQuestionStatus(form.id, status);
+      const saved = await adminApi.setQuestionStatus(form.id, status, note);
       const f = formFromQuestion(saved);
       setForm(f);
       setBaseline(JSON.stringify(draftFromForm(f)));
-      toast.success(`${saved.code} → ${STATUS_LABEL[saved.status]}`);
+      notifyReviewChanged();
+      const approved = form.status === 'in_review' && saved.status === 'published';
+      const returned = isAdmin && form.status === 'in_review' && saved.status === 'draft';
+      toast.success(
+        approved ? `${saved.code} approved` : returned ? `${saved.code} sent back to draft` : `${saved.code} → ${STATUS_LABEL[saved.status]}`,
+        approved ? 'Live on the website now; the app gets it with the next release.' : saved.status === 'in_review' ? 'An admin will review it.' : undefined,
+      );
     } catch (e) {
       const vi = validationIssues(e);
       if (vi.length) setServerIssues(vi.map((i) => ({ target: targetOfReason(i.reason), message: i.reason })));
@@ -268,7 +326,7 @@ export function QuestionEditor({ initial }: Props) {
         }
         actions={
           <>
-            {!isNew && (
+            {!isNew && !(form.active && liveForStaff) && (
               <Button variant="ghost" size="sm" onClick={() => (form.active ? setConfirmDeactivate(true) : void setActive(true))}>
                 {form.active ? <><Trash2 /> Deactivate</> : <><Undo2 /> Reactivate</>}
               </Button>
@@ -286,9 +344,9 @@ export function QuestionEditor({ initial }: Props) {
       {/* Status workflow */}
       <div className="mb-5 flex flex-wrap items-center gap-3 rounded-2xl border border-border bg-card px-4 py-3 shadow-card">
         <ol className="flex items-center gap-1 text-xs font-semibold">
-          {FLOW.map((s, i) => {
+          {flow.map((s, i) => {
             const active = form.status === s;
-            const done = FLOW.indexOf(form.status) > i;
+            const done = flow.indexOf(form.status) > i;
             return (
               <li key={s} className="flex items-center gap-1">
                 {i > 0 && <span className={cn('h-px w-5', done || active ? 'bg-primary' : 'bg-border')} />}
@@ -311,26 +369,65 @@ export function QuestionEditor({ initial }: Props) {
           })}
         </ol>
         <span className="text-xs text-muted-foreground">
-          {isNew ? 'Initial status. Only published questions count for coverage and reach learners.' : 'Only published questions reach learners.'}
+          {isNew
+            ? isAdmin
+              ? 'Initial status. Only published questions count for coverage and reach learners.'
+              : 'New questions start as drafts. Submit for review when ready; an admin publishes them.'
+            : isAdmin
+              ? 'Only published questions reach learners.'
+              : 'Only published questions reach learners. An admin approves questions in review.'}
         </span>
         <div className="ms-auto flex flex-wrap gap-2">
           {form.status === 'draft' && (
-            <Button size="sm" variant="outline" onClick={() => void changeStatus('in_review')} disabled={!!saving}>
-              <Send /> {isNew ? 'Save for review' : 'Send to review'}
+            <Button size="sm" variant={isAdmin ? 'outline' : 'soft'} onClick={() => void changeStatus('in_review')} disabled={!!saving}>
+              <Send /> {isNew ? 'Save for review' : isAdmin ? 'Send to review' : dirty ? 'Save & submit for review' : 'Submit for review'}
             </Button>
           )}
-          {form.status !== 'published' && (
+          {isAdmin && form.status === 'in_review' && !isNew && (
+            <>
+              <Button size="sm" variant="outline" onClick={() => { setSendBackNote(''); setSendBackOpen(true); }} disabled={!!saving}>
+                <Undo2 /> Send back
+              </Button>
+              <Button size="sm" onClick={() => void changeStatus('published')} disabled={!!saving || publishIssues.length > 0} title={publishIssues[0]?.message}>
+                {saving === 'status' ? <Spinner /> : <CheckCircle2 />} {dirty ? 'Save & approve' : 'Approve'}
+              </Button>
+            </>
+          )}
+          {isAdmin && form.status !== 'published' && (isNew || form.status !== 'in_review') && (
             <Button size="sm" variant="soft" onClick={() => void changeStatus('published')} disabled={!!saving || publishIssues.length > 0} title={publishIssues[0]?.message}>
               {saving === 'status' ? <Spinner /> : <CheckCircle2 />} {isNew || dirty ? 'Save & publish' : 'Publish'}
             </Button>
           )}
-          {form.status !== 'draft' && !isNew && (
+          {isAdmin && form.status === 'published' && !isNew && (
             <Button size="sm" variant="ghost" onClick={() => void changeStatus('draft')} disabled={!!saving}>
-              <Undo2 /> {form.status === 'published' ? 'Unpublish' : 'Back to draft'}
+              <Undo2 /> Unpublish
+            </Button>
+          )}
+          {!isAdmin && form.status === 'in_review' && !isNew && (
+            <Button size="sm" variant="ghost" onClick={() => void changeStatus('draft')} disabled={!!saving}>
+              <Undo2 /> Back to draft
             </Button>
           )}
         </div>
       </div>
+
+      {liveForStaff && (
+        <div role="note" className="mb-5 flex items-start gap-2 rounded-2xl border border-highlight/30 bg-highlight-soft px-4 py-3 text-sm text-highlight-soft-foreground">
+          <AlertTriangle className="mt-0.5 size-4 shrink-0" />
+          <span>This question is live. Saving sends it back to an admin for review; learners will not see it until it is approved.</span>
+        </div>
+      )}
+
+      {lastReturn && (
+        <div role="note" className="mb-5 flex items-start gap-2 rounded-2xl border border-highlight/30 bg-highlight-soft px-4 py-3 text-sm text-highlight-soft-foreground">
+          <MessageSquareWarning className="mt-0.5 size-4 shrink-0" />
+          <span>
+            <b>Sent back by {lastReturn.changedBy || 'an admin'}</b> ({fmtDate(lastReturn.changedAt)}){changeNote(lastReturn) ? ': ' : '.'}
+            {changeNote(lastReturn) && <span className="whitespace-pre-wrap">{changeNote(lastReturn)}</span>}
+            {!isAdmin && <span className="mt-1 block text-xs opacity-90">Fix it, then submit it for review again.</span>}
+          </span>
+        </div>
+      )}
 
       <div className={cn('grid gap-5', showPreview && 'xl:grid-cols-[minmax(0,1fr)_400px]')}>
         <div className="min-w-0 space-y-5">
@@ -557,8 +654,44 @@ export function QuestionEditor({ initial }: Props) {
               <QuestionPreview form={form} sectionNumbers={linkedNumbers} />
             </Panel>
           )}
+          {!isNew && history && (
+            <Panel title="History" bodyClassName="py-3">
+              {history.length === 0 ? (
+                <p className="text-xs text-subtle-foreground">No changes recorded yet.</p>
+              ) : (
+                <ol className="space-y-2.5">
+                  {history.map((h) => (
+                    <li key={h.id} className="text-xs">
+                      <p className="flex flex-wrap items-baseline justify-between gap-x-2">
+                        <span className="font-semibold">{actionLabel(h.action)}</span>
+                        <span className="text-subtle-foreground">{fmtDate(h.changedAt)}</span>
+                      </p>
+                      <p className="text-muted-foreground">
+                        {h.changedBy || '—'}
+                        {h.changedByRole ? ` · ${roleLabel(h.changedByRole)}` : ''}
+                      </p>
+                      {h.summary && <p className="mt-0.5 whitespace-pre-wrap break-words text-muted-foreground">{h.summary}</p>}
+                    </li>
+                  ))}
+                </ol>
+              )}
+            </Panel>
+          )}
         </aside>
       </div>
+
+      <ConfirmDialog
+        open={sendBackOpen}
+        onOpenChange={setSendBackOpen}
+        title={`Send ${form.code || 'this question'} back to draft?`}
+        description="The writer sees your note at the top of this editor. The question stays hidden from learners."
+        confirmLabel={dirty ? 'Save & send back' : 'Send back'}
+        onConfirm={() => changeStatus('draft', sendBackNote)}
+      >
+        <Field label="Note for the writer (optional)">
+          <ATextarea autoFocus rows={3} value={sendBackNote} onChange={(e) => setSendBackNote(e.target.value)} placeholder="What should be fixed?" maxLength={800} />
+        </Field>
+      </ConfirmDialog>
 
       <ConfirmDialog
         open={confirmDeactivate}

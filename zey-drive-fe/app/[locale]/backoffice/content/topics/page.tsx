@@ -10,6 +10,7 @@ import { Button } from '@/components/ui/button';
 import { toast } from '@/components/ui/toaster';
 import { adminApi, errorText } from '@/lib/admin/api';
 import { invalidateRef, useTopics } from '@/lib/admin/ref-data';
+import { useStaffRole } from '@/lib/admin/staff';
 import type { LangMap, TopicAdmin, TopicDraft } from '@/lib/admin/types';
 import { TOPIC_ICON_SUGGESTIONS } from '@/lib/admin/content-tools';
 import {
@@ -75,6 +76,9 @@ function TopicsPage() {
   const [saving, setSaving] = React.useState(false);
   const [confirmDeactivate, setConfirmDeactivate] = React.useState(false);
   const [reordering, setReordering] = React.useState(false);
+  // Topics decide free access and licence scope: read only for content staff.
+  const { isAdmin } = useStaffRole();
+  const readOnly = !isAdmin;
 
   const all = React.useMemo(() => topics.flatMap((t) => [t, ...(t.children ?? [])]), [topics]);
   const byId = React.useMemo(() => new Map(all.map((t) => [t.id, t])), [all]);
@@ -122,7 +126,7 @@ function TopicsPage() {
   const nameError = form && !form.name.am?.trim() ? 'Amharic name is required' : undefined;
   const codeError =
     form && selection?.mode === 'new' && (!form.code.trim() ? 'Code is required' : !CODE_RE.test(form.code.trim()) ? 'Lowercase letters, digits and . _ - (e.g. signs.warning)' : undefined);
-  const canSave = !!form && !nameError && !codeError && dirty && !saving;
+  const canSave = !!form && !nameError && !codeError && dirty && !saving && !readOnly;
 
   const save = async () => {
     if (!form || !selection) return;
@@ -162,7 +166,7 @@ function TopicsPage() {
       setSaving(false);
     }
   };
-  useSaveShortcut(() => void save(), !!form);
+  useSaveShortcut(() => void save(), !!form && !readOnly);
 
   const move = async (t: TopicAdmin, dir: -1 | 1) => {
     const siblings = (t.parentId == null ? topics : byId.get(t.parentId)?.children ?? []).slice();
@@ -222,7 +226,7 @@ function TopicsPage() {
             {t.questionCount ?? 0}
           </span>
         </button>
-        <div className="flex opacity-0 transition-opacity group-focus-within:opacity-100 group-hover:opacity-100">
+        <div className={cn('flex opacity-0 transition-opacity group-focus-within:opacity-100 group-hover:opacity-100', readOnly && 'hidden')}>
           <button type="button" disabled={index === 0 || reordering} onClick={() => move(t, -1)} className="rounded p-1 hover:bg-card disabled:opacity-30" aria-label="Move up">
             <ArrowUp className="size-3.5" />
           </button>
@@ -245,11 +249,17 @@ function TopicsPage() {
     <div>
       <PageHeader
         title="Topics"
-        description="The practice topic tree (two levels). Questions belong to a topic; a topic is free when it or its parent is free."
+        description={
+          readOnly
+            ? 'The practice topic tree (two levels). Topics are managed by an admin; you can view them here.'
+            : 'The practice topic tree (two levels). Questions belong to a topic; a topic is free when it or its parent is free.'
+        }
         actions={
-          <Button size="sm" onClick={() => select({ mode: 'new', parentId: null })}>
-            <FolderPlus /> New level-1 topic
-          </Button>
+          !readOnly && (
+            <Button size="sm" onClick={() => select({ mode: 'new', parentId: null })}>
+              <FolderPlus /> New level-1 topic
+            </Button>
+          )
         }
       />
       <div className="grid gap-4 lg:grid-cols-[minmax(300px,380px)_1fr]">
@@ -286,7 +296,7 @@ function TopicsPage() {
           <Empty
             icon={ChevronRight}
             title="Select a topic"
-            description="Pick a topic on the left to edit it, or create a new one. Hover a row to reorder it or add a child."
+            description={readOnly ? 'Pick a topic on the left to see it.' : 'Pick a topic on the left to edit it, or create a new one. Hover a row to reorder it or add a child.'}
           />
         ) : (
           <Panel
@@ -302,21 +312,23 @@ function TopicsPage() {
             }
             description={selection.mode === 'edit' ? `${current?.code} · id ${current?.id}` : undefined}
             actions={
-              <>
-                {dirty && (
-                  <Button size="sm" variant="ghost" onClick={() => setForm(JSON.parse(base))}>
-                    <Undo2 /> Revert
+              !readOnly && (
+                <>
+                  {dirty && (
+                    <Button size="sm" variant="ghost" onClick={() => setForm(JSON.parse(base))}>
+                      <Undo2 /> Revert
+                    </Button>
+                  )}
+                  <Button size="sm" onClick={() => void save()} disabled={!canSave}>
+                    {saving ? <Spinner /> : <Save />} Save <Kbd>Ctrl S</Kbd>
                   </Button>
-                )}
-                <Button size="sm" onClick={() => void save()} disabled={!canSave}>
-                  {saving ? <Spinner /> : <Save />} Save <Kbd>Ctrl S</Kbd>
-                </Button>
-              </>
+                </>
+              )
             }
           >
             <div className="grid gap-5 xl:grid-cols-2">
               <div className="space-y-4">
-                <div className="grid grid-cols-2 gap-3">
+                <fieldset disabled={readOnly} className="m-0 grid min-w-0 grid-cols-2 gap-3 border-0 p-0">
                   <Field label="Code" required={selection.mode === 'new'} error={codeError || undefined} hint={selection.mode === 'edit' ? 'Codes are permanent (used by the importer).' : 'e.g. signs.warning'}>
                     <AInput value={form.code} disabled={selection.mode === 'edit'} onChange={(e) => set('code', e.target.value)} className="font-mono" autoFocus={selection.mode === 'new'} />
                   </Field>
@@ -336,8 +348,9 @@ function TopicsPage() {
                         ))}
                     </ASelect>
                   </Field>
-                </div>
+                </fieldset>
                 <LangMapFields
+                  readOnly={readOnly}
                   fields={[
                     { key: 'name', label: 'Name', required: true },
                     { key: 'description', label: 'Description', multiline: true },
@@ -346,17 +359,17 @@ function TopicsPage() {
                   errors={{ name: nameError }}
                   onChange={(field, lang, v) => set(field as 'name' | 'description', { ...form[field as 'name' | 'description'], [lang]: v })}
                 />
-                <div className="grid grid-cols-2 gap-3">
+                <fieldset disabled={readOnly} className="m-0 grid min-w-0 grid-cols-2 gap-3 border-0 p-0">
                   <Field label="Sort" hint="Lower first. Use the arrows in the tree to reorder.">
                     <AInput type="number" value={form.sort} onChange={(e) => set('sort', Number(e.target.value) || 0)} />
                   </Field>
                   <div className="space-y-3 pt-6">
                     <Toggle checked={form.active} onChange={(v) => set('active', v)} label="Active" hint="Inactive topics are hidden from learners and packs." />
                   </div>
-                </div>
+                </fieldset>
               </div>
 
-              <div className="space-y-4">
+              <fieldset disabled={readOnly} className="m-0 min-w-0 space-y-4 border-0 p-0">
                 <div className="rounded-xl border border-border p-3">
                   <Toggle
                     checked={form.isFree}
@@ -415,7 +428,7 @@ function TopicsPage() {
                           <FileQuestion /> Questions
                         </Link>
                       </Button>
-                      {current.active !== false && (
+                      {current.active !== false && !readOnly && (
                         <Button size="sm" variant="ghost" className="text-destructive" onClick={() => setConfirmDeactivate(true)}>
                           <Trash2 /> Deactivate
                         </Button>
@@ -423,7 +436,7 @@ function TopicsPage() {
                     </div>
                   </div>
                 )}
-              </div>
+              </fieldset>
             </div>
           </Panel>
         )}

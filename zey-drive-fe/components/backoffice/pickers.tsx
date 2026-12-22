@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { adminApi, errorText } from '@/lib/admin/api';
 import { useBookTree, useLicences, type FlatSection } from '@/lib/admin/ref-data';
+import { useStaffRole } from '@/lib/admin/staff';
 import type { MediaAdmin } from '@/lib/admin/types';
 import { CONTENT_LANGS } from '@/lib/admin/types';
 import { toast } from '@/components/ui/toaster';
@@ -225,6 +226,8 @@ export function MediaPickerDialog({
   const [q, setQ] = React.useState(prefix);
   const [uploading, setUploading] = React.useState(false);
   const fileRef = React.useRef<HTMLInputElement>(null);
+  // Content staff upload new PNG/JPG/WebP/GIF files only (the server refuses SVG and replacing a key).
+  const { isAdmin } = useStaffRole();
 
   React.useEffect(() => {
     if (!open || items !== null) return;
@@ -275,7 +278,7 @@ export function MediaPickerDialog({
           <input
             ref={fileRef}
             type="file"
-            accept="image/*"
+            accept={isAdmin ? 'image/*' : '.png,.jpg,.jpeg,.webp,.gif'}
             hidden
             onChange={(e) => {
               const f = e.target.files?.[0];

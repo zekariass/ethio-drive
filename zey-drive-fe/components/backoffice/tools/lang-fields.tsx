@@ -25,11 +25,14 @@ export function LangMapFields({
   values,
   onChange,
   errors,
+  readOnly,
 }: {
   fields: LangFieldDef[];
   values: Record<string, LangMap>;
   onChange: (field: string, lang: string, value: string) => void;
   errors?: Record<string, string | undefined>;
+  /** Show the values without letting them change (the language tabs still work). */
+  readOnly?: boolean;
 }) {
   const [lang, setLang] = React.useState('am');
   const filled = (l: string) => fields.some((f) => !!values[f.key]?.[l]?.trim());
@@ -38,7 +41,7 @@ export function LangMapFields({
     <div className="space-y-3">
       <div className="flex items-center justify-between gap-2">
         <LangTabs value={lang} onChange={setLang} filled={filled} />
-        {lang !== 'am' && <span className="text-[11px] text-muted-foreground">Saved as a {nativeOf} translation (published)</span>}
+        {lang !== 'am' && !readOnly && <span className="text-[11px] text-muted-foreground">Saved as a {nativeOf} translation (published)</span>}
       </div>
       {fields.map((f) => {
         const v = values[f.key]?.[lang] ?? '';
@@ -47,9 +50,9 @@ export function LangMapFields({
         return (
           <Field key={f.key} htmlFor={id} label={`${f.label} · ${nativeOf}`} required={f.required && lang === 'am'} error={lang === 'am' ? errors?.[f.key] : undefined}>
             {f.multiline ? (
-              <ATextarea id={id} value={v} lang={lang} onChange={(e) => onChange(f.key, lang, e.target.value)} placeholder={f.placeholder} rows={3} />
+              <ATextarea id={id} value={v} lang={lang} readOnly={readOnly} onChange={(e) => onChange(f.key, lang, e.target.value)} placeholder={f.placeholder} rows={3} />
             ) : (
-              <AInput id={id} value={v} lang={lang} onChange={(e) => onChange(f.key, lang, e.target.value)} placeholder={f.placeholder} />
+              <AInput id={id} value={v} lang={lang} readOnly={readOnly} onChange={(e) => onChange(f.key, lang, e.target.value)} placeholder={f.placeholder} />
             )}
             {lang !== 'am' && src && <p className="rounded-md bg-muted/60 px-2 py-1 text-xs text-muted-foreground" lang="am">አማ: {src}</p>}
           </Field>

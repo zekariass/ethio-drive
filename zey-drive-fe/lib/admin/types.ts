@@ -312,6 +312,35 @@ export interface ImportReport {
   created: Record<string, number>;
 }
 
+// ------------------------------------------------------------------ review queue and change log
+
+/** Entity types in the content change log. */
+export type ChangeEntityType = 'question' | 'section' | 'sign' | 'topic' | 'book' | 'sign_category' | 'media' | 'import' | 'release';
+
+/** One row of the content change log (`/admin/content/review/changes`, `/review/history`). */
+export interface ContentChange {
+  id: number;
+  entityType: ChangeEntityType | string;
+  entityId?: number | null;
+  entityLabel?: string | null;
+  /** create, update, deactivate, submit, approve, return, unpublish, publish, status, upload, replace, import, release */
+  action: string;
+  summary?: string | null;
+  changedBy?: string | null;
+  changedByRole?: string | null;
+  changedAt: string;
+  needsReview?: boolean | null;
+  reviewedBy?: string | null;
+  reviewedAt?: string | null;
+}
+
+/** What waits for an admin (ADMIN only). */
+export interface ReviewSummary {
+  questionsInReview: number;
+  changesToCheck: number;
+  total: number;
+}
+
 // ------------------------------------------------------------------ translations
 
 export type TranslationEntity =

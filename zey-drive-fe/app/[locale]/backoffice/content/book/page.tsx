@@ -6,6 +6,7 @@ import { BookOpen, Plus } from 'lucide-react';
 import { useRouter } from '@/i18n/routing';
 import { Button } from '@/components/ui/button';
 import { useBookTree } from '@/lib/admin/ref-data';
+import { useStaffRole } from '@/lib/admin/staff';
 import type { BookAdmin, SectionAdmin } from '@/lib/admin/types';
 import { ConfirmDialog, Empty, ErrorBox, LoadingBlock } from '@/components/backoffice/kit';
 import { BookTree, type Selection } from '@/components/backoffice/editors/book-tree';
@@ -21,6 +22,8 @@ function BookWorkspace() {
   const router = useRouter();
   const params = useSearchParams();
   const { books, sections, loading, error, reload } = useBookTree();
+  // Content staff edit existing sections only; creating chapters and sections is admin work.
+  const { isAdmin } = useStaffRole();
   const dirtyRef = useRef(false);
   const [pending, setPending] = useState<Selection | undefined>(undefined);
   const [chapterOpen, setChapterOpen] = useState(false);
@@ -72,10 +75,10 @@ function BookWorkspace() {
         <Empty
           icon={BookOpen}
           title="No chapters yet"
-          description="Import the content folder (Content → Import) or create the first chapter."
-          action={<Button onClick={() => setChapterOpen(true)}><Plus /> New chapter</Button>}
+          description={isAdmin ? 'Import the content folder (Content → Import) or create the first chapter.' : 'An admin adds the chapters first.'}
+          action={isAdmin ? <Button onClick={() => setChapterOpen(true)}><Plus /> New chapter</Button> : undefined}
         />
-        <NewChapterDialog open={chapterOpen} onOpenChange={setChapterOpen} books={books} onCreated={(b) => go({ kind: 'book', id: b.id })} />
+        {isAdmin && <NewChapterDialog open={chapterOpen} onOpenChange={setChapterOpen} books={books} onCreated={(b) => go({ kind: 'book', id: b.id })} />}
       </>
     );
   }
@@ -95,6 +98,7 @@ function BookWorkspace() {
               onSelect={select}
               onNewChapter={() => setChapterOpen(true)}
               onNewSection={(bookId) => setSectionDialog({ open: true, bookId: bookId ?? currentBook?.id })}
+              canCreate={isAdmin}
             />
           </div>
         </div>
@@ -134,15 +138,19 @@ function BookWorkspace() {
           setPending(undefined);
         }}
       />
-      <NewChapterDialog open={chapterOpen} onOpenChange={setChapterOpen} books={books} onCreated={(b) => select({ kind: 'book', id: b.id })} />
-      <NewSectionDialog
-        open={sectionDialog.open}
-        onOpenChange={(v) => setSectionDialog((s) => ({ ...s, open: v }))}
-        books={books}
-        sections={sections}
-        defaults={sectionDefaults}
-        onCreated={(s) => select({ kind: 'section', id: s.id })}
-      />
+      {isAdmin && (
+        <>
+          <NewChapterDialog open={chapterOpen} onOpenChange={setChapterOpen} books={books} onCreated={(b) => select({ kind: 'book', id: b.id })} />
+          <NewSectionDialog
+            open={sectionDialog.open}
+            onOpenChange={(v) => setSectionDialog((s) => ({ ...s, open: v }))}
+            books={books}
+            sections={sections}
+            defaults={sectionDefaults}
+            onCreated={(s) => select({ kind: 'section', id: s.id })}
+          />
+        </>
+      )}
     </div>
   );
 }

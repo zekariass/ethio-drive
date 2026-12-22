@@ -1,0 +1,113 @@
+'use client';
+
+/**
+ * Who does what in the back office, and the admin review queue.
+ *
+ * - ADMIN does everything.
+ * - DATA_ENTRY writes questions (draft → in review; an admin approves), edits the wording and pictures of existing
+ *   book sections and signs (live at once, an admin checks them afterwards) and uploads new pictures.
+ * The backend enforces these rules (403 with a readable message); the UI only hides what would be refused.
+ */
+import * as React from 'react';
+import { useAuthStore } from '@/lib/store';
+import { adminApi } from './api';
+import type { ContentChange, ReviewSummary } from './types';
+
+export function useStaffRole() {
+  const role = useAuthStore((s) => s.user?.role?.toLowerCase());
+  return { role, isAdmin: role === 'admin', isDataEntry: role === 'data_entry' };
+}
+
+/** Fired on `window` after an approve / send back / mark checked, so the nav badge refreshes at once. */
+export const REVIEW_CHANGED_EVENT = 'zd:review-changed';
+
+export function notifyReviewChanged() {
+  if (typeof window !== 'undefined') window.dispatchEvent(new Event(REVIEW_CHANGED_EVENT));
+}
+
+/**
+ * What waits for an admin. Loads on mount, every 60 seconds, when the window gets focus and on
+ * {@link REVIEW_CHANGED_EVENT}. Returns null while loading, on error, or when `enabled` is false (non-admins).
+ */
+export function useReviewSummary(enabled: boolean): ReviewSummary | null {
+  const [summary, setSummary] = React.useState<ReviewSummary | null>(null);
+  React.useEffect(() => {
+    if (!enabled) return;
+    let cancelled = false;
+    const load = () => {
+      adminApi
+        .reviewSummary()
+        .then((s) => !cancelled && setSummary(s))
+        .catch(() => undefined);
+    };
+    load();
+    const timer = window.setInterval(load, 60_000);
+    window.addEventListener('focus', load);
+    window.addEventListener(REVIEW_CHANGED_EVENT, load);
+    return () => {
+      cancelled = true;
+      window.clearInterval(timer);
+      window.removeEventListener('focus', load);
+      window.removeEventListener(REVIEW_CHANGED_EVENT, load);
+    };
+  }, [enabled]);
+  return enabled ? summary : null;
+}
+
+export const CHANGE_ENTITY_LABEL: Record<string, string> = {
+  question: 'Question',
+  section: 'Book section',
+  sign: 'Sign',
+  topic: 'Topic',
+  book: 'Chapter',
+  sign_category: 'Sign category',
+  media: 'Media',
+  import: 'Import',
+  release: 'Release',
+};
+
+export const CHANGE_ACTION_LABEL: Record<string, string> = {
+  create: 'Created',
+  update: 'Edited',
+  deactivate: 'Switched off',
+  submit: 'Submitted for review',
+  approve: 'Approved',
+  return: 'Sent back',
+  unpublish: 'Unpublished',
+  publish: 'Published',
+  status: 'Status changed',
+  upload: 'Uploaded',
+  replace: 'Replaced',
+  import: 'Imported',
+  release: 'Released',
+};
+
+export const actionLabel = (a: string) => CHANGE_ACTION_LABEL[a] ?? a;
+export const entityLabel = (t: string) => CHANGE_ENTITY_LABEL[t] ?? t;
+export const roleLabel = (r: string | null | undefined) => (r ? r.toLowerCase().replace(/_/g, ' ') : '');
+
+/** The editor of a logged item, when there is one. */
+export function changeHref(c: ContentChange): string | null {
+  if (c.entityId == null) return null;
+  switch (c.entityType) {
+    case 'question':
+      return `/backoffice/content/questions/${c.entityId}`;
+    case 'section':
+      return `/backoffice/content/book?section=${c.entityId}`;
+    case 'book':
+      return `/backoffice/content/book?book=${c.entityId}`;
+    case 'topic':
+      return `/backoffice/content/topics?id=${c.entityId}`;
+    case 'sign':
+      return `/backoffice/content/signs?sign=${c.entityId}`;
+    default:
+      return null;
+  }
+}
+
+/** The note kept with a status change ("in_review → draft — note"), if any. */
+export function changeNote(c: ContentChange): string | null {
+  const s = c.summary ?? '';
+  const i = s.indexOf(' — ');
+  return i >= 0 ? s.slice(i + 3).trim() || null : null;
+}

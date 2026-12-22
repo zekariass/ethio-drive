@@ -15,10 +15,12 @@ interface Props {
   onSelect: (s: Selection) => void;
   onNewChapter: () => void;
   onNewSection: (bookId?: number) => void;
+  /** Chapters and sections are created by an admin only; content staff get no create buttons. */
+  canCreate?: boolean;
 }
 
 /** Chapters → sections tree with search, free/paid indicators and question counts. */
-export function BookTree({ books, selection, onSelect, onNewChapter, onNewSection }: Props) {
+export function BookTree({ books, selection, onSelect, onNewChapter, onNewSection, canCreate = true }: Props) {
   const [q, setQ] = React.useState('');
   const [showInactive, setShowInactive] = React.useState(false);
   const [open, setOpen] = React.useState<Set<number>>(() => new Set());
@@ -52,10 +54,12 @@ export function BookTree({ books, selection, onSelect, onNewChapter, onNewSectio
         </div>
         <div className="flex items-center justify-between gap-2">
           <Toggle checked={showInactive} onChange={setShowInactive} label={<span className="text-xs">Show inactive</span>} />
-          <div className="flex gap-1">
-            <Button size="sm" variant="ghost" onClick={onNewChapter} title="New chapter"><Plus /> Chapter</Button>
-            <Button size="sm" variant="ghost" onClick={() => onNewSection(selectedBookId ?? undefined)} title="New section"><Plus /> Section</Button>
-          </div>
+          {canCreate && (
+            <div className="flex gap-1">
+              <Button size="sm" variant="ghost" onClick={onNewChapter} title="New chapter"><Plus /> Chapter</Button>
+              <Button size="sm" variant="ghost" onClick={() => onNewSection(selectedBookId ?? undefined)} title="New section"><Plus /> Section</Button>
+            </div>
+          )}
         </div>
       </div>
       <nav className="min-h-0 flex-1 overflow-y-auto p-2" aria-label="Book">
@@ -88,7 +92,7 @@ export function BookTree({ books, selection, onSelect, onNewChapter, onNewSectio
                     {(b.sections ?? []).filter(visible).map((s) => (
                       <SectionNode key={s.id} node={s} depth={0} selection={selection} onSelect={onSelect} visible={visible} />
                     ))}
-                    {(b.sections ?? []).filter(visible).length === 0 && (
+                    {canCreate && (b.sections ?? []).filter(visible).length === 0 && (
                       <button type="button" onClick={() => onNewSection(b.id)} className="flex w-full items-center gap-1.5 rounded-lg px-2 py-1.5 text-xs text-muted-foreground hover:bg-accent hover:text-foreground">
                         <Plus className="size-3.5" /> Add the first section
                       </button>

@@ -1,13 +1,14 @@
 'use client';
 
 import * as React from 'react';
-import { AlertTriangle, Plus, Save } from 'lucide-react';
+import { AlertTriangle, Info, Plus, Save } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { toast } from '@/components/ui/toaster';
 import { adminApi, errorText, validationIssues } from '@/lib/admin/api';
 import { invalidateRef, type FlatSection } from '@/lib/admin/ref-data';
 import { SECTION_NUMBER_RE, parentNumber, trimMap } from '@/lib/admin/editors';
+import { useStaffRole } from '@/lib/admin/staff';
 import type { BookAdmin, BookDraft, LangMap, SectionAdmin } from '@/lib/admin/types';
 import { CONTENT_LANGS } from '@/lib/admin/types';
 import {
@@ -42,7 +43,7 @@ const toDraft = (f: ChapterForm): BookDraft => ({
   active: f.active,
 });
 
-/** Chapter (book) editor: titles, description, free flag, licence scope, order and active. */
+/** Chapter (book) editor: titles, description, free flag, licence scope, order and active. Read only for content staff. */
 export function ChapterEditor({
   book,
   onDirtyChange,
@@ -59,6 +60,8 @@ export function ChapterEditor({
   const [lang, setLang] = React.useState('am');
   const [saving, setSaving] = React.useState(false);
   const [issues, setIssues] = React.useState<string[]>([]);
+  const { isAdmin } = useStaffRole();
+  const readOnly = !isAdmin;
   const dirty = JSON.stringify(toDraft(form)) !== baseline;
   useUnsavedGuard(dirty);
   React.useEffect(() => onDirtyChange(dirty), [dirty, onDirtyChange]);
@@ -70,7 +73,7 @@ export function ChapterEditor({
   };
 
   const save = async () => {
-    if (saving || !dirty) return;
+    if (saving || !dirty || readOnly) return;
     if (!form.title.am?.trim()) {
       toast.error('Cannot save', 'Amharic title is required');
       return;
@@ -108,13 +111,22 @@ export function ChapterEditor({
             {dirty && <span className="rounded-full bg-highlight-soft px-2 py-0.5 text-[11px] font-semibold text-highlight-soft-foreground">unsaved</span>}
           </h1>
         </div>
-        <div className="flex gap-2">
-          <Button size="sm" variant="outline" onClick={() => onNewSection(book.id)}><Plus /> New section</Button>
-          <Button size="sm" onClick={() => void save()} disabled={saving || !dirty}>
-            {saving ? <Spinner /> : <Save />} Save <Kbd>Ctrl S</Kbd>
-          </Button>
-        </div>
+        {!readOnly && (
+          <div className="flex gap-2">
+            <Button size="sm" variant="outline" onClick={() => onNewSection(book.id)}><Plus /> New section</Button>
+            <Button size="sm" onClick={() => void save()} disabled={saving || !dirty}>
+              {saving ? <Spinner /> : <Save />} Save <Kbd>Ctrl S</Kbd>
+            </Button>
+          </div>
+        )}
       </div>
+
+      {readOnly && (
+        <div role="note" className="flex items-start gap-2 rounded-xl border border-border bg-muted/50 px-3 py-2 text-sm text-muted-foreground">
+          <Info className="mt-0.5 size-4 shrink-0" />
+          <span>Chapters are changed by an admin. Open a section below or in the tree to edit its text.</span>
+        </div>
+      )}
 
       {issues.length > 0 && (
         <div role="alert" className="rounded-xl border border-destructive/30 bg-destructive-soft p-3 text-sm text-destructive-soft-foreground">
@@ -127,25 +139,25 @@ export function ChapterEditor({
           <div className="space-y-3">
             {lang !== 'am' && <p className="rounded-lg bg-muted/60 px-3 py-2 text-sm">{form.title.am}</p>}
             <Field label={`Title (${langName})`} required={lang === 'am'}>
-              <AInput value={form.title[lang] ?? ''} onChange={(e) => set({ title: { ...form.title, [lang]: e.target.value } })} className="h-10 text-base font-semibold" />
+              <AInput value={form.title[lang] ?? ''} readOnly={readOnly} onChange={(e) => set({ title: { ...form.title, [lang]: e.target.value } })} className="h-10 text-base font-semibold" />
             </Field>
             {lang !== 'am' && form.description.am && <p className="whitespace-pre-wrap rounded-lg bg-muted/60 px-3 py-2 text-sm">{form.description.am}</p>}
             <Field label={`Description (${langName})`} hint="Shown on the chapter card in the reader.">
-              <ATextarea rows={4} value={form.description[lang] ?? ''} onChange={(e) => set({ description: { ...form.description, [lang]: e.target.value } })} />
+              <ATextarea rows={4} value={form.description[lang] ?? ''} readOnly={readOnly} onChange={(e) => set({ description: { ...form.description, [lang]: e.target.value } })} />
             </Field>
           </div>
         </Panel>
         <div className="space-y-4">
           <Panel title="Access and order">
             <div className="space-y-4">
-              <Toggle checked={form.isFree} onChange={(v) => set({ isFree: v })} label="Free chapter" hint="Sections inherit this unless they set their own value." />
+              <Toggle checked={form.isFree} onChange={(v) => set({ isFree: v })} disabled={readOnly} label="Free chapter" hint="Sections inherit this unless they set their own value." />
               <Field label="Licence categories" hint="Empty = every licence category.">
-                <LicenceScopePicker value={form.licenceCategoryIds} onChange={(ids) => set({ licenceCategoryIds: ids })} />
+                <LicenceScopePicker value={form.licenceCategoryIds} onChange={(ids) => set({ licenceCategoryIds: ids })} disabled={readOnly} />
               </Field>
               <Field label="Sort">
-                <AInput inputMode="numeric" value={form.sort} onChange={(e) => set({ sort: e.target.value })} />
+                <AInput inputMode="numeric" value={form.sort} readOnly={readOnly} onChange={(e) => set({ sort: e.target.value })} />
               </Field>
-              <Toggle checked={form.active} onChange={(v) => set({ active: v })} label="Active" hint="Inactive chapters are hidden from learners." />
+              <Toggle checked={form.active} onChange={(v) => set({ active: v })} disabled={readOnly} label="Active" hint="Inactive chapters are hidden from learners." />
             </div>
           </Panel>
           <Panel title={`Sections (${book.sectionCount ?? top.length})`}>

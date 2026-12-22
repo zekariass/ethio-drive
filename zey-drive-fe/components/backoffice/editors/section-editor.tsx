@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { AlertTriangle, ExternalLink, Eye, FileQuestion, Code2, Lock, Plus, Save, Unlock } from 'lucide-react';
+import { AlertTriangle, ExternalLink, Eye, FileQuestion, Code2, Info, Lock, Plus, Save, Unlock } from 'lucide-react';
 import { Link } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
@@ -10,6 +10,7 @@ import { MarkdownView } from '@/components/content/markdown-view';
 import { adminApi, errorText, validationIssues } from '@/lib/admin/api';
 import { invalidateRef } from '@/lib/admin/ref-data';
 import { trimMap } from '@/lib/admin/editors';
+import { notifyReviewChanged, useStaffRole } from '@/lib/admin/staff';
 import type { BookAdmin, LangMap, SectionAdmin, SectionDraft, TranslationStatus, TranslationView } from '@/lib/admin/types';
 import { CONTENT_LANGS } from '@/lib/admin/types';
 import {
@@ -57,6 +58,15 @@ function toDraft(f: SectionForm): SectionDraft {
   };
 }
 
+/**
+ * Content staff may change the wording, order and question target only. Free access, active, number/chapter and
+ * licence categories are admin work, so they are left out of the request.
+ */
+function toStaffDraft(f: SectionForm): SectionDraft {
+  const { title, bodyMd, targetQuestions, sort } = toDraft(f);
+  return { title, bodyMd, ...(targetQuestions !== undefined ? { targetQuestions } : {}), ...(sort !== undefined ? { sort } : {}) };
+}
+
 const TR_STATUSES: TranslationStatus[] = ['draft', 'machine', 'reviewed', 'published'];
 
 interface Props {
@@ -95,6 +105,7 @@ function SectionForm({
   const [mdErrors, setMdErrors] = React.useState<string[]>([]);
   const [translations, setTranslations] = React.useState<TranslationView[] | null>(null);
   const [trTick, setTrTick] = React.useState(0);
+  const { isAdmin } = useStaffRole();
 
   const dirty = JSON.stringify(toDraft(form)) !== baseline;
   useUnsavedGuard(dirty);
@@ -140,14 +151,15 @@ function SectionForm({
     }
     setSaving(true);
     try {
-      const saved = await adminApi.updateSection(section.id, toDraft(form));
+      const saved = await adminApi.updateSection(section.id, isAdmin ? toDraft(form) : toStaffDraft(form));
       const f = toForm(saved);
       setForm(f);
       setBaseline(JSON.stringify(toDraft(f)));
       setIssues([]);
       setTrTick((t) => t + 1);
-      toast.success(`Saved ${saved.number}`);
+      toast.success(`Saved ${saved.number}`, isAdmin ? undefined : 'Live now. An admin will check the change.');
       void invalidateRef('books');
+      notifyReviewChanged();
     } catch (e) {
       const vi = validationIssues(e);
       setIssues(vi.length ? vi.map((i) => i.reason) : [errorText(e)]);
@@ -205,14 +217,23 @@ function SectionForm({
           <Button asChild size="sm" variant="outline">
             <Link href={`/backoffice/content/questions/new?sectionId=${section.id}`}><Plus /> Add question</Link>
           </Button>
-          <Button size="sm" variant="ghost" onClick={() => onAddSubsection(`${section.number}.`, section.bookId)}>
-            <Plus /> Subsection
-          </Button>
+          {isAdmin && (
+            <Button size="sm" variant="ghost" onClick={() => onAddSubsection(`${section.number}.`, section.bookId)}>
+              <Plus /> Subsection
+            </Button>
+          )}
           <Button size="sm" onClick={() => void save()} disabled={saving || !dirty} title="Ctrl+S">
             {saving ? <Spinner /> : <Save />} Save <Kbd>Ctrl S</Kbd>
           </Button>
         </div>
       </div>
+
+      {!isAdmin && (
+        <div role="note" className="flex items-start gap-2 rounded-xl border border-highlight/30 bg-highlight-soft px-3 py-2 text-sm text-highlight-soft-foreground">
+          <Info className="mt-0.5 size-4 shrink-0" />
+          <span>Your changes go live at once. An admin will check them. Free access, switching the section on or off and its licence categories are set by an admin.</span>
+        </div>
+      )}
 
       {(issues.length > 0 || localIssues.length > 0) && (
         <div role="alert" className="rounded-xl border border-destructive/30 bg-destructive-soft p-3 text-sm text-destructive-soft-foreground">
@@ -312,10 +333,10 @@ function SectionForm({
 
         {/* Settings */}
         <aside className="space-y-4">
-          <Panel title="Access">
+          <Panel title="Access" description={isAdmin ? undefined : 'Set by an admin.'}>
             <div className="space-y-4">
               <Field label="Free to read">
-                <div className="grid grid-cols-3 rounded-lg border border-border bg-muted/50 p-0.5">
+                <div className={cn('grid grid-cols-3 rounded-lg border border-border bg-muted/50 p-0.5', !isAdmin && 'opacity-60')}>
                   {(
                     [
                       ['inherit', 'Inherit'],
@@ -327,8 +348,9 @@ function SectionForm({
                       key={m}
                       type="button"
                       onClick={() => set({ freeMode: m })}
+                      disabled={!isAdmin}
                       aria-pressed={form.freeMode === m}
-                      className={cn('h-8 rounded-md text-xs font-semibold', form.freeMode === m ? 'bg-card text-foreground shadow-sm' : 'text-muted-foreground hover:text-foreground')}
+                      className={cn('h-8 rounded-md text-xs font-semibold disabled:cursor-not-allowed', form.freeMode === m ? 'bg-card text-foreground shadow-sm' : 'text-muted-foreground enabled:hover:text-foreground')}
                     >
                       {label}
                     </button>
@@ -346,7 +368,7 @@ function SectionForm({
                 </span>
               </div>
               <Field label="Licence categories" hint="Empty = every licence category.">
-                <LicenceScopePicker value={form.licenceCategoryIds} onChange={(ids) => set({ licenceCategoryIds: ids })} />
+                <LicenceScopePicker value={form.licenceCategoryIds} onChange={(ids) => set({ licenceCategoryIds: ids })} disabled={!isAdmin} />
               </Field>
             </div>
           </Panel>
@@ -372,7 +394,13 @@ function SectionForm({
               </Field>
             </div>
             <div className="mt-4">
-              <Toggle checked={form.active} onChange={(v) => set({ active: v })} label="Active" hint="Inactive sections are hidden from learners and the next release." />
+              <Toggle
+                checked={form.active}
+                onChange={(v) => set({ active: v })}
+                disabled={!isAdmin}
+                label="Active"
+                hint={isAdmin ? 'Inactive sections are hidden from learners and the next release.' : 'Only an admin switches a section on or off.'}
+              />
             </div>
           </Panel>
 

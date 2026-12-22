@@ -1,13 +1,15 @@
 'use client';
 
 import * as React from 'react';
-import { OctagonAlert, Pencil, Plus, Save, Search, Trash2 } from 'lucide-react';
+import { useSearchParams } from 'next/navigation';
+import { Info, OctagonAlert, Pencil, Plus, Save, Search, Trash2 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { toast } from '@/components/ui/toaster';
 import { adminApi, errorText } from '@/lib/admin/api';
-import type { LangMap, SignAdmin, SignCategoryAdmin } from '@/lib/admin/types';
+import { notifyReviewChanged, useStaffRole } from '@/lib/admin/staff';
+import type { LangMap, SignAdmin, SignCategoryAdmin, SignDraft } from '@/lib/admin/types';
 import {
   AInput, ASelect, ConfirmDialog, Empty, ErrorBox, Field, Kbd, LoadingBlock, PageHeader, Panel, Spinner, Toggle, am,
   useLoad, useSaveShortcut,
@@ -18,16 +20,34 @@ import { LangMapFields, compactMap } from '@/components/backoffice/tools/lang-fi
 const CODE_RE = /^[a-z0-9]+([._-][a-z0-9]+)*$/i;
 
 export default function SignsPage() {
+  return (
+    <React.Suspense fallback={<LoadingBlock rows={8} />}>
+      <SignsWorkspace />
+    </React.Suspense>
+  );
+}
+
+function SignsWorkspace() {
+  const params = useSearchParams();
   const cats = useLoad(() => adminApi.signCategories(), []);
   const signs = useLoad(() => adminApi.signs(), []);
   const [catId, setCatId] = React.useState<number | null>(null);
   const [q, setQ] = React.useState('');
   const [showInactive, setShowInactive] = React.useState(false);
   const [catEdit, setCatEdit] = React.useState<SignCategoryAdmin | 'new' | null>(null);
-  const [signEdit, setSignEdit] = React.useState<SignAdmin | 'new' | null>(null);
+  const [signEditState, setSignEdit] = React.useState<SignAdmin | 'new' | null>(null);
+  // Content staff edit existing signs (wording, picture, category, order); creating, switching off,
+  // moving a sign to another book section and sign categories are admin work.
+  const { isAdmin } = useStaffRole();
+
+  // ?sign=<id> (links from the review page) opens that sign once.
+  const [urlDismissed, setUrlDismissed] = React.useState(false);
+  const signParam = Number(params.get('sign')) || null;
+  const fromUrl = !urlDismissed && signParam ? signs.data?.find((s) => s.id === signParam) : undefined;
+  const signEdit = signEditState ?? fromUrl ?? null;
 
   const categories = React.useMemo(() => (cats.data ?? []).slice().sort((a, b) => (a.sort ?? 0) - (b.sort ?? 0)), [cats.data]);
-  const selected = categories.find((c) => c.id === catId) ?? categories[0];
+  const selected = categories.find((c) => c.id === (catId ?? fromUrl?.categoryId)) ?? categories[0];
   const list = React.useMemo(() => {
     const n = q.trim().toLowerCase();
     return (signs.data ?? [])
@@ -53,16 +73,22 @@ export default function SignsPage() {
     <div>
       <PageHeader
         title="Traffic signs"
-        description="Sign categories and signs shown in the learner sign catalogue. Link each sign to the book section that explains it."
+        description={
+          isAdmin
+            ? 'Sign categories and signs shown in the learner sign catalogue. Link each sign to the book section that explains it.'
+            : 'Signs shown in the learner sign catalogue. You can edit a sign’s name, meaning, picture, category and order; your changes go live at once and an admin checks them.'
+        }
         actions={
-          <>
-            <Button size="sm" variant="outline" onClick={() => setCatEdit('new')}>
-              <Plus /> Category
-            </Button>
-            <Button size="sm" onClick={() => setSignEdit('new')} disabled={!categories.length}>
-              <Plus /> Sign
-            </Button>
-          </>
+          isAdmin && (
+            <>
+              <Button size="sm" variant="outline" onClick={() => setCatEdit('new')}>
+                <Plus /> Category
+              </Button>
+              <Button size="sm" onClick={() => setSignEdit('new')} disabled={!categories.length}>
+                <Plus /> Sign
+              </Button>
+            </>
+          )
         }
       />
       {cats.error ? (
@@ -73,7 +99,7 @@ export default function SignsPage() {
             {cats.loading && !cats.data ? (
               <LoadingBlock rows={5} />
             ) : categories.length === 0 ? (
-              <Empty title="No categories" action={<Button size="sm" onClick={() => setCatEdit('new')}>Create one</Button>} />
+              <Empty title="No categories" action={isAdmin ? <Button size="sm" onClick={() => setCatEdit('new')}>Create one</Button> : undefined} />
             ) : (
               <div className="space-y-0.5">
                 {categories.map((c) => (
@@ -93,9 +119,11 @@ export default function SignsPage() {
                       </span>
                       <span className="text-xs tabular-nums text-muted-foreground">{c.signCount ?? 0}</span>
                     </button>
-                    <button type="button" onClick={() => setCatEdit(c)} className="rounded p-1 opacity-0 hover:bg-card group-hover:opacity-100" aria-label="Edit category">
-                      <Pencil className="size-3.5" />
-                    </button>
+                    {isAdmin && (
+                      <button type="button" onClick={() => setCatEdit(c)} className="rounded p-1 opacity-0 hover:bg-card group-hover:opacity-100" aria-label="Edit category">
+                        <Pencil className="size-3.5" />
+                      </button>
+                    )}
                   </div>
                 ))}
               </div>
@@ -115,7 +143,7 @@ export default function SignsPage() {
             ) : signs.loading && !signs.data ? (
               <LoadingBlock rows={6} />
             ) : list.length === 0 ? (
-              <Empty icon={OctagonAlert} title="No signs here" description={q ? 'Nothing matches the search.' : 'Add the first sign of this category.'} />
+              <Empty icon={OctagonAlert} title="No signs here" description={q ? 'Nothing matches the search.' : isAdmin ? 'Add the first sign of this category.' : 'This category has no signs yet.'} />
             ) : (
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-5 2xl:grid-cols-6">
                 {list.map((s) => (
@@ -141,13 +169,18 @@ export default function SignsPage() {
         </div>
       )}
 
-      {catEdit && <CategoryDialog cat={catEdit === 'new' ? null : catEdit} onClose={() => setCatEdit(null)} onSaved={reloadAll} />}
-      {signEdit && (
+      {catEdit && isAdmin && <CategoryDialog cat={catEdit === 'new' ? null : catEdit} onClose={() => setCatEdit(null)} onSaved={reloadAll} />}
+      {signEdit && (isAdmin || signEdit !== 'new') && (
         <SignDialog
+          key={signEdit === 'new' ? 'new' : signEdit.id}
           sign={signEdit === 'new' ? null : signEdit}
           categories={categories}
           defaultCategoryId={selected?.id}
-          onClose={() => setSignEdit(null)}
+          staff={!isAdmin}
+          onClose={() => {
+            setSignEdit(null);
+            setUrlDismissed(true);
+          }}
           onSaved={reloadAll}
         />
       )}
@@ -262,12 +295,15 @@ function SignDialog({
   sign,
   categories,
   defaultCategoryId,
+  staff,
   onClose,
   onSaved,
 }: {
   sign: SignAdmin | null;
   categories: SignCategoryAdmin[];
   defaultCategoryId?: number;
+  /** Content staff: no book section, active or switch off (admin work); those fields are not sent. */
+  staff?: boolean;
   onClose: () => void;
   onSaved: () => void;
 }) {
@@ -293,19 +329,19 @@ function SignDialog({
       return;
     }
     setSaving(true);
-    const body = {
+    const body: SignDraft = {
       categoryId,
       name: compactMap(name),
       description: compactMap(description),
       media: media.key ?? '', // '' clears the image
-      sectionId: sectionIds[0] ?? null,
       sort,
-      active,
+      ...(staff ? {} : { sectionId: sectionIds[0] ?? null, active }),
     };
     try {
       if (sign) await adminApi.updateSign(sign.id, body);
       else await adminApi.createSign({ ...body, code: code.trim() });
-      toast.success(sign ? 'Sign saved' : 'Sign created');
+      toast.success(sign ? 'Sign saved' : 'Sign created', staff ? 'Live now. An admin will check the change.' : undefined);
+      notifyReviewChanged();
       onSaved();
       onClose();
     } catch (e) {
@@ -323,6 +359,12 @@ function SignDialog({
           <DialogTitle>{sign ? `Edit sign ${sign.code}` : 'New sign'}</DialogTitle>
         </DialogHeader>
         <div className="max-h-[68vh] space-y-4 overflow-y-auto pe-1">
+          {staff && (
+            <p role="note" className="flex items-start gap-2 rounded-xl border border-highlight/30 bg-highlight-soft px-3 py-2 text-sm text-highlight-soft-foreground">
+              <Info className="mt-0.5 size-4 shrink-0" />
+              Your changes go live at once. An admin will check them.
+            </p>
+          )}
           <div className="grid grid-cols-3 gap-3">
             <Field label="Code" required={!sign} error={codeErr || undefined}>
               <AInput value={code} disabled={!!sign} onChange={(e) => setCode(e.target.value)} className="font-mono" placeholder="w-54" autoFocus={!sign} />
@@ -353,13 +395,21 @@ function SignDialog({
             errors={{ description: descErr }}
             onChange={(f, l, v) => (f === 'name' ? setName((m) => ({ ...m, [l]: v })) : setDescription((m) => ({ ...m, [l]: v })))}
           />
-          <Field label="Book section" hint="The section that explains this sign (e.g. 1.1.1). The server cannot unlink a section yet; pick another one instead.">
-            <SectionPicker single value={sectionIds} onChange={setSectionIds} />
-          </Field>
-          <Toggle checked={active} onChange={setActive} label="Active" />
+          {staff ? (
+            <Field label="Book section" hint="Set by an admin: the section decides whether the sign is free.">
+              <p className="text-sm">{sign?.sectionNumber ? `§${sign.sectionNumber}` : <span className="text-subtle-foreground">None</span>}</p>
+            </Field>
+          ) : (
+            <>
+              <Field label="Book section" hint="The section that explains this sign (e.g. 1.1.1). The server cannot unlink a section yet; pick another one instead.">
+                <SectionPicker single value={sectionIds} onChange={setSectionIds} />
+              </Field>
+              <Toggle checked={active} onChange={setActive} label="Active" />
+            </>
+          )}
         </div>
         <DialogFooter className="gap-2 sm:justify-between">
-          {sign && sign.active !== false ? (
+          {sign && sign.active !== false && !staff ? (
             <Button variant="ghost" className="text-destructive" onClick={() => setConfirm(true)}>
               <Trash2 /> Deactivate
             </Button>
