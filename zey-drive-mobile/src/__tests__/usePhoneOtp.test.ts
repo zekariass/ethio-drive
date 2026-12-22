@@ -5,7 +5,7 @@
  * and success routing logic.
  */
 
-import { renderHook, act } from "@testing-library/react-hooks";
+import { renderHook, act } from "./helpers/renderHook";
 import { requestPhoneOtp, verifyPhoneOtp } from "@/services/auth/authService";
 import { useAuthStore } from "@/store/auth";
 import { clearUserDataOnSignIn } from "@/utils/dataClear";
