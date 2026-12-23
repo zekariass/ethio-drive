@@ -1,0 +1,723 @@
+# Zey Drive: handbook for a new developer or DevOps engineer
+
+This is the one document to read first if you are taking over Zey Drive and know nothing about it. It explains what the product is, how the code is laid out, how the parts talk to each other, how to run everything locally, how production is set up and deployed, how the mobile app is released, where every secret lives, and what is unfinished or risky.
+
+Written 2026-12-23. Facts that change often (release numbers, counts, open items) are marked "at the time of writing": check them against the live system and `WORKLOG.md`.
+
+> **The GitHub repository is public.** Never commit a secret, password, private key, `.env` file or service-account key. This handbook names variables and file locations only, never their values.
+
+---
+
+## Contents
+
+1. [The product in one page](#1-the-product-in-one-page)
+2. [Repository map](#2-repository-map)
+3. [Architecture and data flows](#3-architecture-and-data-flows)
+4. [Environments, URLs and outside services](#4-environments-urls-and-outside-services)
+5. [Local development setup](#5-local-development-setup)
+6. [Backend (`zey-drive-be`)](#6-backend-zey-drive-be)
+7. [Website and backoffice (`zey-drive-fe`)](#7-website-and-backoffice-zey-drive-fe)
+8. [Mobile app (`zey-drive-mobile`)](#8-mobile-app-zey-drive-mobile)
+9. [Learning content (`zey-drive-content`)](#9-learning-content-zey-drive-content)
+10. [Production server and deployment](#10-production-server-and-deployment)
+11. [Releasing the mobile app](#11-releasing-the-mobile-app)
+12. [Secrets and keys inventory](#12-secrets-and-keys-inventory)
+13. [Running the business: backoffice tasks](#13-running-the-business-backoffice-tasks)
+14. [Known issues, risks and open decisions](#14-known-issues-risks-and-open-decisions)
+15. [Which documents to trust](#15-which-documents-to-trust)
+16. [Working conventions](#16-working-conventions)
+17. [Handover checklist (accounts and access)](#17-handover-checklist-accounts-and-access)
+18. [Glossary](#18-glossary)
+
+---
+
+## 1. The product in one page
+
+**Zey Drive** (Amharic: ዜይ ድራይቭ) helps people in Ethiopia prepare for the written (theory) part of the driving licence exam.
+
+- **Learners** read the official driver-training book (rewritten in our own Amharic), practise questions by topic, learn the traffic signs, and take timed mock tests.
+- **Platforms:** an Android app (main channel; iOS is planned but not live), and a website at `www.zeydrive.com` that offers the same learning plus the staff **backoffice**.
+- **Language:** content is **Amharic only** today. The app and website interface is available in Amharic (default), Afaan Oromo, Tigrinya and English. The data model supports translated content (per-entity translation tables), but only Amharic content is published.
+- **Offline first.** Most learners use low-end Android phones on poor connections. The app ships with the whole content pack inside it, works without internet, records activity locally and syncs later. Paid access works offline through a signed, time-limited **lease**.
+- **Business model:** a free tier plus paid packages (1 month, 6 months, 1 year, lifetime), priced in Ethiopian birr. Payment is either online through **ArifPay** (not switched on yet: no keys) or a **direct bank / Telebirr transfer** whose receipt is checked automatically by **Veritas** or reviewed by an admin. Google Play billing is not used (Play billing is not available in Ethiopia).
+- **Free tier (at the time of writing):** book sections 1.1 and 1.1.x, the warning-signs practice topic, the 53 warning signs, and one mock test. Everything else needs a paid package.
+- **Content size (at the time of writing):** 10 chapters, 213 book sections, about 3,594 published questions, 116 traffic signs, 52 practice topics, 11 licence categories.
+- **Content rule:** the official book is the **only** source. Questions and text are written in our own words from the book; no outside regulations are added.
+
+**Status at the time of writing (2026-12-23):**
+
+- Backend and website are **live** on one VPS since 2026-12-21.
+- Android app 1.0.0 (versionCode 3) is on the Google Play **internal testing** track (submitted 2026-12-22). Version 1.0.1 is committed but not yet built.
+- Production content release is **v6** (2026-12-22).
+- Online payment (ArifPay) is off; manual transfer with Veritas is on.
+
+**History you will see in the code:** the project was forked from a UK driving-theory product, then renamed Habesha Drive, then Ethio Drive, then Zey Drive. That is why the Java package is `com.habeshadrive.theorytest`, the Sentry organisation is `habesha-drive`, the app still accepts the `ethiodrive://` link scheme, and the GitHub repo is called `ethio-drive`. Do not rename these casually (see [§14](#14-known-issues-risks-and-open-decisions)).
+
+---
+
+## 2. Repository map
+
+One Git monorepo, branch `main`, remote `https://github.com/zekariass/ethio-drive.git` (public).
+
+```
+ZEY DRIVE/
+├── HANDBOOK.md            ← this file
+├── CONTRACT.md            the technical contract shared by backend, web and app (formats, APIs, algorithms)
+├── IMPLEMENTATION_PLAN.md the original plan (2026-12-11) and its phases
+├── WORKLOG.md             dated log of everything done and decided: read the last entries
+├── ISSUES.md              backlog of known problems, by area
+├── zey-drive-be/          backend: Spring Boot 3.4, Java 21, PostgreSQL, Flyway
+├── zey-drive-fe/          website + backoffice: Next.js 16, React 19, next-intl, Tailwind 4
+├── zey-drive-mobile/      app: Expo SDK 54, React Native 0.81, SQLite, offline first
+├── zey-drive-content/     the learning content as files (YAML + Markdown + images): source of truth
+├── deploy/                production stack: docker-compose, Caddy, scripts (setup, backup, push)
+├── store-assets/play/     Google Play screenshots and the scripts that make them
+├── _handoff/              reports from the build phase, content review lists, the content-work handover
+├── materials/             (git-ignored except 20 transcriptions) scans of the printed book
+├── .devdb/                (git-ignored) local PostgreSQL data folder and start/stop scripts
+└── _backup/               (git-ignored) archives and old per-repo .git folders
+```
+
+Stray `hs_err_pid*.log` / `replay_pid*.log` files at the root are old JVM crash dumps (git-ignored); they can be deleted.
+
+---
+
+## 3. Architecture and data flows
+
+### 3.1 Overview
+
+```
+                       ┌───────────────────────── one VPS (Ubuntu, Docker) ─────────────────────────┐
+  Android app  ──HTTPS──►  Caddy (80/443, Let's Encrypt)                                            │
+  (offline SQLite)     │     ├── api.zeydrive.com ──► backend  (Spring Boot, :8085) ──► db (Postgres 17)
+                       │     ├── www.zeydrive.com ──► web      (Next.js,   :3000)        (no public port)
+  Browser ─────HTTPS──►│     └── zeydrive.com     ──► redirect to www                    │
+                       │   backend stores media + content packs in the `media` Docker volume │
+                       │   nightly pg_dump ──► deploy/backups ──► Cloudflare R2 (off-server) │
+                       └────────────────────────────────────────────────────────────────────┘
+  Outside services used by the backend: ZeptoMail (email), SMS Ethiopia (SMS codes), Veritas (receipt checks),
+  ArifPay (online payments, not yet keyed), Google (ID-token check for Google sign-in).
+  Outside services used by the app: Google Sign-In, Sentry (crash reports), Expo EAS (builds), Google Play.
+```
+
+### 3.2 How content gets from the book to a phone
+
+1. Authors edit files in `zey-drive-content/` (book sections in Markdown, questions in YAML, signs, topics, media).
+2. The **importer** (the backend jar run with the `import` profile) validates the folder and upserts it into PostgreSQL. It never deletes; to retire something, set `active: false`. Staff can also edit content in the **backoffice**, which writes straight to the database.
+3. An admin **publishes a release** (Backoffice → Content → Releases). The backend builds a gzipped JSON **content pack** per content language (`packs/am/<version>.json.gz`) with a sha256 and a media list.
+4. Phones call `GET /api/v1/content/manifest?lang=am` (every 12 hours, Wi-Fi only by default), download a newer pack and changed media, check the sha256, and swap it in atomically.
+5. Before each app store build, the newest production pack is also **bundled into the app** (`zey-drive-mobile/assets/content/pack-am.zdpack`) so a fresh install works offline from the first launch.
+
+Release numbers are per database: production is at v6, the developer database was at v24. A phone only ever moves to a **higher** pack version.
+
+### 3.3 Sign-in
+
+- Methods: **phone + SMS code** (main), **Google**, **email + 6-digit code**. Apple sign-in exists but is off. Guest mode exists but is off. Email + password is off for learners but always available for staff.
+- The server decides which methods are on (`GET /api/v1/auth/methods`, driven by `AUTH_*` variables).
+- Tokens: a 15-minute JWT access token and a 30-day refresh token (both HS256 with `JWT_SECRET`, marked by a `typ` claim of `access` or `refresh`). The API accepts only access tokens as `Bearer`; `/auth/refresh` accepts only refresh tokens. Tokens issued before the `typ` claim are classified by their `role` claim (only access tokens had one). The app keeps tokens in the secure store; the website keeps them in `localStorage`.
+- **Store-review account:** emails listed in `AUTH_REVIEW_EMAILS` may sign in with email + password even though learner password login is off. The app reveals that form after 7 taps on the logo on the sign-in screen. This exists for Google/Apple reviewers (see [§14](#14-known-issues-risks-and-open-decisions)).
+
+### 3.4 Paid access offline: the lease
+
+- When a learner is premium, the app asks `POST /api/v1/license/lease` for a **lease**: a compact JWS signed with **Ed25519** by the server's licence signing key (key id `k1` in production).
+- The app verifies the lease with the public key built into it (`EXPO_PUBLIC_LICENSE_PUBLIC_KEYS`) and also fetches `GET /api/v1/license/public-keys`.
+- A lease lasts up to 14 days (60 for lifetime packages) and never beyond the subscription end; the app renews it when online. If the lease is missing, expired, for another device or fails to verify, the app falls back to the free tier.
+- Device limit: default 2 devices per premium user; the least recently seen device is revoked.
+- **The production licence key must never be lost or regenerated.** Installed apps only trust the public keys they know. To rotate, add the old public key to `LICENSE_PREVIOUS_PUBLIC_KEYS` and ship an app that knows the new key first.
+
+### 3.5 Sync
+
+The app records practice answers, finished mock tests, reading progress, flags and bookmarks in a local **outbox**, then calls `POST /api/v1/sync/push` (batches of 200) and `GET /api/v1/sync/pull`. Events are idempotent by client event id; last write wins; mock tests are re-graded on the server.
+
+### 3.6 Payments
+
+- **Online (ArifPay):** `POST /api/v1/billing/payments` returns a hosted checkout URL; the app/website opens it; success is confirmed only by asking ArifPay's status API (the webhook just triggers a re-check). A scheduler re-checks pending payments. Off at the time of writing: `ARIFPAY_API_KEY` is not set.
+- **Direct transfer:** the learner pays one of our receiving accounts (Telebirr or bank), then submits the receipt details. **Veritas** checks amount, receiver, date and duplicates. Anything uncertain lands in Backoffice → Billing → Payments for an admin to approve or reject.
+- A successful payment creates an **entitlement** (premium until a date, or lifetime). Premium-only API calls return 403 `SUBSCRIPTION_REQUIRED` or `FREE_USAGE_EXCEEDED`.
+- A channel is offered only if both its environment switch (`BILLING_ONLINE_ENABLED`, `BILLING_MANUAL_ENABLED`) and its database setting (Backoffice → Billing → Payment methods) are on.
+
+### 3.7 Mock tests
+
+Mock tests draw questions with a weighted random algorithm defined in `CONTRACT.md` §5. It is implemented twice and must stay identical: `zey-drive-mobile/src/offline/mockDraw.ts` and the backend `MockDrawService` (a parity test exists). Exam rules (50 questions, 60 minutes, pass mark 37) are configurable and still need confirming against the official exam.
+
+---
+
+## 4. Environments, URLs and outside services
+
+### 4.1 Environments
+
+| Environment | What | Where |
+|---|---|---|
+| Production | backend, website, database, Caddy | one VPS, user `ubuntu`, stack in `/opt/zeydrive/app/deploy` |
+| Local development | backend on port 8085, PostgreSQL on 5433, Metro on 8090, website on 3000 | a developer PC (the original was Windows 11 with Git Bash) |
+
+There is **no staging environment and no CI**. Note that every EAS build profile of the app, including `development`, points at the **production** API.
+
+### 4.2 Public addresses
+
+| Address | Serves |
+|---|---|
+| `https://www.zeydrive.com` | website and backoffice (`/am/...`, `/en/...`; backoffice at `/en/backoffice`) |
+| `https://zeydrive.com` | permanent redirect to www |
+| `https://api.zeydrive.com` | backend API (`/api/v1/...`) and media (`/media/...`) |
+| Play Store | package `com.zeydrive.app` (internal testing at the time of writing) |
+
+`/swagger-ui*`, `/api-docs*` and `/actuator*` are blocked from outside by Caddy (they return 404). Check health from inside the server (see [§10](#10-production-server-and-deployment)).
+
+### 4.3 Outside services
+
+| Service | Used for | Configured in |
+|---|---|---|
+| VPS provider | the production server (2 vCPU / 4 GB, Ubuntu, Docker) | SSH key `~/.ssh/zeydrive-vps` on the owner's PC; host in `deploy/scripts/push-to-server.sh` |
+| Domain registrar + **Cloudflare DNS** | `zeydrive.com`; A records for `@`, `www`, `api` point at the VPS, **proxy off** | Cloudflare dashboard |
+| **Cloudflare R2** | private bucket `zeydrive` for off-server database backups (rclone). R2 media storage is supported but not used. | `/opt/zeydrive/rclone.conf` on the server |
+| Let's Encrypt | HTTPS certificates, automatic through Caddy | `ACME_EMAIL` in `deploy/.env` |
+| **ZeptoMail** (Zoho) | transactional email: login codes, password reset, support replies | `ZEPTOMAIL_*` in `deploy/backend.env` |
+| **SMS Ethiopia** | SMS login codes (needs an approved sender ID; numbers as `2519…`/`2517…`) | `SMS_PROVIDER`, `SMS_ETHIOPIA_*`. AfroMessage is an alternative adapter. |
+| **Veritas** (veritas.et) | checks transfer receipts (Telebirr, CBE, CBE Birr, M-Pesa, Dashen, Abyssinia) | `BILLING_VERIFIER=VERITAS`, `VERITAS_*`. verify.et is an alternative. |
+| **ArifPay** | online checkout | `ARIFPAY_*` (**not set**; `ARIFPAY_SANDBOX` defaults to true) |
+| Chapa | old adapter, inactive | `CHAPA_*` |
+| **Google Cloud** (OAuth) | Google sign-in: one Web client id shared by backend, website and app, plus Android clients for the upload and Play signing keys | `GOOGLE_CLIENT_ID` (backend, website), `EXPO_PUBLIC_GOOGLE_*` (app, `eas.json`) |
+| **Google Play Console** | app listing, internal testing track | service-account key for `eas submit` (kept outside git) |
+| **Expo EAS** | cloud builds and store submission; project slug `zey-drive`, owner `zekariasn` | `eas.json`, EAS environment variables |
+| **Sentry** | crash reports from the app; org `habesha-drive`, project `zeydrive-mobile` | DSN in `eas.json`; `SENTRY_AUTH_TOKEN` as an EAS secret |
+| Apple | not live: Apple sign-in off, no App Store app yet; `eas.json` still has old IDs | — |
+| GitHub | source code | repo `zekariass/ethio-drive` |
+
+---
+
+## 5. Local development setup
+
+### 5.1 Tools
+
+- **Java 21** (Temurin or Oracle JDK). Maven comes with the wrapper (`./mvnw`).
+- **Node.js 22** (the website Docker image uses Node 22) and npm.
+- **PostgreSQL 17** binaries (for the local database cluster).
+- **Android SDK** with `adb`, an Android phone or emulator, and an Expo account with access to the EAS project.
+- **Python 3** with Pillow (content tools and screenshot scripts). On Windows use `python -X utf8`.
+- Git Bash on Windows (most commands in the docs are bash).
+
+### 5.2 Database
+
+The original setup is a project-local PostgreSQL cluster in `.devdb/` on **port 5433**, database `zeydrive_dev`, role `zeydrive`. It is not a Windows service: start it with `.devdb/start.bat` (stop with `stop.bat`) after every reboot. The scripts call `C:\Program Files\PostgreSQL\17\bin\pg_ctl.exe`.
+
+On a new machine you can instead run the dev container in `zey-drive-be/docker-compose.yml` (PostGIS 17, host port 5440) or any PostgreSQL 17, then point `DB_URL` at it. Flyway creates the schema on first start.
+
+### 5.3 Backend
+
+```bash
+cd zey-drive-be
+cp .env.example .env          # fill in DB_URL, DB_USERNAME, DB_PASSWORD, JWT_SECRET (>= 32 chars) at least
+# Every secret variable must exist in .env, even if empty: there are no secret defaults.
+# Useful local values: SMS_PROVIDER=dummy (codes go to the log), STORAGE_PROVIDER=local,
+# SMS_EXPOSE_OTP_IN_DEV=true, APP_RATELIMIT_APIREQUESTSPERMINUTE=1000
+./mvnw spring-boot:run        # or: ./mvnw -o package -DskipTests && java -jar target/theorytest-0.0.1-SNAPSHOT.jar
+```
+
+- `.env` is loaded automatically (spring-dotenv). It is git-ignored.
+- Without `LICENSE_SIGNING_PRIVATE_KEY`, a development licence key is generated into `zey-drive-be/.dev-license-key` (git-ignored). Its public key is in `_handoff/dev-license-public-key.txt`.
+- A fresh database has a **seeded admin** (`admin@zeydrive.com`, created by migration V2 with a well-known default password). Fine locally; it was changed in production.
+- Swagger UI locally: `http://localhost:8085/swagger-ui.html`.
+- Tests: `./mvnw test` (on Windows with a space in the JDK path: `JAVA_HOME="/c/Program Files/Java/jdk-21" ./mvnw -q -o test`). About 274 tests at the time of writing. If a `-q` run fails to compile, run again without `-q`. The full-context test only runs when `DB_URL` is set.
+
+### 5.4 Loading content locally
+
+From `zey-drive-be`, after packaging the jar:
+
+```bash
+java -jar target/theorytest-0.0.1-SNAPSHOT.jar --spring.profiles.active=import --server.port=0 \
+     --content.import.path=../zey-drive-content --content.import.dry-run=true   # expect "DRY RUN OK"
+java -jar target/theorytest-0.0.1-SNAPSHOT.jar --spring.profiles.active=import --server.port=0 \
+     --content.import.path=../zey-drive-content
+```
+
+Then sign in to the backoffice as an admin and publish a release (Content → Releases), or `POST /api/v1/admin/content/releases`. A full import takes a while; later imports of a few changed files are quick.
+
+### 5.5 Website
+
+```bash
+cd zey-drive-fe
+cp .env.local.example .env.local    # NEXT_PUBLIC_API_BASE_URL=http://localhost:8085, optional NEXT_PUBLIC_GOOGLE_CLIENT_ID
+npm install
+npm run dev                         # http://localhost:3000/am
+npx tsc --noEmit                    # type check
+npm run lint                        # eslint
+```
+
+### 5.6 Mobile app
+
+```bash
+cd zey-drive-mobile
+npm install                         # .npmrc sets legacy-peer-deps=true: keep it
+cp .env.example .env                # EXPO_PUBLIC_API_BASE_URL etc. (see §8)
+```
+
+The app uses native modules, so it needs a **development client** build (not Expo Go):
+
+- Build one with `eas build --profile development --platform android`, or locally with `npx expo run:android` (this generates the git-ignored `android/` folder through prebuild).
+- Start Metro: `EXPO_PUBLIC_APP_ENV=development CI=1 npx expo start --dev-client --port 8090 --clear`. Port 8090 was chosen because 8081/8082 were taken on the original PC.
+- Phone over USB or wireless adb: `adb reverse tcp:8090 tcp:8090` (and `tcp:8085` if the app should reach a local backend at `http://localhost:8085`), then open the dev client and enter `http://localhost:8090`. The current dev client's link scheme is `exp+zey-drive://` (older notes say `exp+ethio-drive://`, which only matches an old build).
+- Metro's file watcher sometimes misses changes on Windows: restart Metro with `--clear` after syncing a content pack.
+- Unit tests: `npm test` (Jest, about 75 tests).
+
+### 5.7 Content tools
+
+From `zey-drive-content`: `node tools/validate-questions.js` (fast rule check, no database), `node tools/option-length-report.js`, `python tools/question-coverage.py`, `python tools/figures.py`, `python tools/optimize-media.py`. See [§9](#9-learning-content-zey-drive-content).
+
+---
+
+## 6. Backend (`zey-drive-be`)
+
+### 6.1 Stack
+
+Spring Boot 3.4.5, Java 21, Spring Security with a custom JWT filter (jjwt 0.12), Spring Data JPA (Hibernate `ddl-auto: validate`), Flyway, PostgreSQL 17, Caffeine, bucket4j rate limiting, MapStruct, Lombok, springdoc-openapi, Thymeleaf email templates, AWS SDK v2 S3 (for R2), spring-dotenv. Main class: `com.habeshadrive.theorytest.TheoryTestApplication`.
+
+### 6.2 Code layout (`src/main/java/com/habeshadrive/theorytest/`)
+
+| Package | Purpose |
+|---|---|
+| `common/config` | Security (URL rules), CORS, async, OpenAPI |
+| `common/dto` | `ApiResponse` envelope `{success, data, message, error}`, page types |
+| `common/exception` | `GlobalExceptionHandler` and typed exceptions (e.g. `ForbiddenException` returns its own message) |
+| `common/i18n` | translation framework and content-language resolution (falls back to Amharic) |
+| `common/storage` | `StorageService` (local disk or R2); `StorageWebConfig` serves `/media/**` with a strict Content-Security-Policy |
+| `common/util` | `CurrentUser` (`isAdmin()`, role helpers) |
+| `security` | `JwtAuthenticationFilter`, `JwtTokenProvider`, `RateLimitFilter` |
+| `module/admin` | every `/api/v1/admin/*` controller and service, including content editing and the review queue (`ContentReviewService`) |
+| `module/assessment` | online mock tests, `MockDrawService`, grading |
+| `module/auth` | register/login, phone and email codes, Google/Apple, guest, SMS providers |
+| `module/compliance` | countries, jurisdictions (Ethiopia = 1), languages |
+| `module/content` | books, sections, topics, questions, options, signs, licence categories, media, access rules (`ContentAccess`) |
+| `module/contentpack` | CLI importer, pack builder, releases, manifest and pack download API |
+| `module/device` | device limits, revoke/restore |
+| `module/learning` | practice answers, progress, flags, bookmarks, reading progress |
+| `module/license` | Ed25519 lease signing |
+| `module/payment` | billing, ArifPay / Veritas / verify.et / Chapa adapters, finalisation, reconciliation schedulers, revenue reports |
+| `module/subscription` | entitlements, free usage |
+| `module/support` | support tickets (users and guests), issue reports |
+| `module/sync` | push/pull, gzip request filter |
+| `module/system` | `system_config` key-value settings |
+| `module/user` | profile, settings, languages |
+
+### 6.3 API
+
+Everything is under `/api/v1`. Responses are wrapped as `{success, data, message, error}`. The live OpenAPI document is the most precise reference (Swagger UI locally; blocked in production). Main groups:
+
+- **Public:** `/auth/*`, `/content/*` (topics, books, sections, signs, licence categories, settings, `manifest`, `packs/{lang}/{version}`), `/license/public-keys`, `/jurisdictions/**`, `/countries/**`, `/subscription-packages/**`, `/media/**`, `/guest/contact/**`, payment webhooks `/webhooks/billing/*`.
+- **Signed-in learner:** `/users/me`, `/practice/*`, `/flags/*`, `/mock-tests/*`, `/leaderboard`, `/billing/*`, `/license/lease`, `/sync/push|pull`, `/contact`, `/report-issues`.
+- **Staff:** `/admin/*` (see roles below).
+
+### 6.4 Roles
+
+Database roles: `student`, `data_entry`, `admin` (authorities `ROLE_STUDENT`, `ROLE_DATA_ENTRY`, `ROLE_ADMIN`). Enforced three ways: URL rules in `SecurityConfig`, `@PreAuthorize` on every admin controller (checked by `AdminRoleRulesTest`), and guards inside the content services (checked by `ContentStaffRulesTest`).
+
+| | Admin | Data entry (content staff) |
+|---|---|---|
+| Questions | everything, including publish | create (starts as draft), edit, submit for review. Cannot publish or switch off a published question. Editing a published question sends it back to review. |
+| Book sections, signs | everything | edit text, pictures, order. Cannot change free access, active, numbering, section or licence categories. Edits go live but are flagged for an admin to check. |
+| Media | everything | upload new png/jpg/webp/gif. Cannot replace existing files or upload SVG. |
+| Topics, books, sign categories | everything | read only |
+| Releases, import, translations, settings, review queue | yes | no |
+| Billing, packages, payment methods, users, entitlements, system config | yes | no |
+
+Every content write is recorded in the `content_changes` table. Admins see a **Review** page with a count badge (questions waiting for approval plus staff edits to check).
+
+### 6.5 Database and migrations
+
+Flyway migrations in `src/main/resources/db/migration`:
+
+| Version | Content |
+|---|---|
+| V1 | clean Ethiopian baseline (about 66 tables); the old UK migrations are kept in `docs/legacy-migrations/` for reference only |
+| V2 | seed: Ethiopia, languages, licence categories, `system_config`, packages with placeholder prices, payment methods, mock configs, bootstrap admin |
+| V3 | content v2: coverage, release media manifest and min app version, topic-based licence scope, `media_assets`, `mock_test_configs` |
+| V4 | billing and offline columns, sync tombstones |
+| V5 | payment channel settings and receiving accounts (Veritas) |
+| V6 | `data_entry` role, account deactivation |
+| V7 | received amount on payments |
+| V8 | `email_otps` |
+| V9 | `content_changes` (audit log and review queue) |
+
+Rules: **never edit an applied migration** (production has run them all); add a new `V10__...sql`. Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
+
+### 6.6 Configuration
+
+All configuration is in `src/main/resources/application.yml`, read from environment variables. Profiles: `prod` (requires the licence signing key) and `import` (no web server; content CLI). Important variables, grouped (full list with comments in `zey-drive-be/.env.example` and `deploy/backend.env.example`):
+
+- Database: `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`
+- Tokens and URLs: `JWT_SECRET`, `BACKEND_BASE_URL`, `FRONTEND_BASE_URL`, `PUBLIC_WEB_URL`, `CORS_ALLOWED_ORIGINS`, `PAYMENT_ALLOWED_REDIRECT_HOSTS`
+- Sign-in: `AUTH_PHONE_ENABLED`, `AUTH_GOOGLE_ENABLED`, `AUTH_APPLE_ENABLED`, `AUTH_EMAIL_ENABLED`, `AUTH_EMAIL_CODE_ENABLED`, `AUTH_GUEST_ENABLED`, `AUTH_REVIEW_EMAILS`, `GOOGLE_CLIENT_ID`, `APPLE_CLIENT_ID`
+- SMS: `SMS_PROVIDER` (`SMS_ETHIOPIA` | `AFROMESSAGE` | `dummy`), `SMS_ETHIOPIA_*`, `AFROMESSAGE_*`, `SMS_OTP_*` limits
+- Email: `ZEPTOMAIL_*`
+- Storage and content: `STORAGE_PROVIDER` (`local` | `r2`), `STORAGE_LOCAL_DIR`, `STORAGE_PUBLIC_BASE_URL`, `R2_*`, `CONTENT_MIN_APP_VERSION`
+- Billing: `BILLING_ONLINE_ENABLED`, `BILLING_MANUAL_ENABLED`, `BILLING_VERIFIER`, `BILLING_MAX_TRANSFER_AGE_HOURS`, `ARIFPAY_*`, `VERITAS_*`, `VERIFY_ET_*`, `CHAPA_*`
+- Licence: `LICENSE_SIGNING_KEY_ID`, `LICENSE_SIGNING_PRIVATE_KEY`, `LICENSE_PREVIOUS_PUBLIC_KEYS`
+- Rate limits: `APP_RATELIMIT_AUTHREQUESTSPERMINUTE` (default 20), `APP_RATELIMIT_APIREQUESTSPERMINUTE` (default 100)
+
+### 6.7 Background jobs
+
+ArifPay and verify.et reconciliation schedulers (every 2 minutes for pending payments). No other cron-like jobs; the nightly backup is a server cron job, not part of the backend.
+
+---
+
+## 7. Website and backoffice (`zey-drive-fe`)
+
+### 7.1 Stack
+
+Next.js 16.1 (App Router, `output: 'standalone'`), React 19, next-intl 4, Tailwind CSS 4, shadcn-style Radix components, zustand, axios, `@react-oauth/google`, Quill (backoffice editor). No automated tests.
+
+### 7.2 Layout
+
+- `app/[locale]/...`: every page sits under a locale (`/am`, `/om`, `/ti`, `/en`; default `am`). Use the locale-aware `Link`/`useRouter` from `i18n/routing.ts`, not `next/link`.
+- Learner pages: landing, `login`, `register`, `practice` (home), practice topics and runner, `practice/book/...` (reader), `practice/traffic-signs`, `practice/mock-test/...`, `practice/flags`, `leaderboard`, `pricing`, `payment/return`, `profile`, `contact`, legal pages.
+- `app/[locale]/backoffice/...` (English only): dashboard, content (review, topics, book, questions, signs, media, coverage, import, releases, translations), mock tests, billing (packages, payments, payment methods, revenue), users, support, settings.
+- `messages/{am,om,ti,en}.json`: interface text. Amharic is the source; missing keys in other languages silently fall back to Amharic.
+- `lib/api/client.ts`: axios client (token refresh, `Accept-Language`, retry of GET on 429, paywall redirect). `lib/admin/api.ts` + `lib/admin/types.ts`: backoffice API. `lib/admin/staff.ts`: role helpers and the review-count badge.
+- `middleware.ts`: next-intl routing plus a fix for redirect headers behind a proxy.
+
+### 7.3 Configuration
+
+Only public build-time variables (no server secrets): `NEXT_PUBLIC_API_BASE_URL`, `NEXT_PUBLIC_APP_URL`, `NEXT_PUBLIC_FILES_BASE_URL`, `NEXT_PUBLIC_GOOGLE_CLIENT_ID`, `NEXT_PUBLIC_DEFAULT_JURISDICTION_ID`, `NEXT_PUBLIC_ANDROID_APP_URL`, `NEXT_PUBLIC_IOS_APP_URL`, `NEXT_PUBLIC_SUPPORT_EMAIL`. **They are baked in at build time**: changing one in production means rebuilding the `web` image. In production they are passed as build arguments by `deploy/docker-compose.yml`.
+
+### 7.4 Things to know
+
+- Sign-in state lives only in the browser (`localStorage`); the backoffice gate is client-side, and the backend enforces the real rules (403).
+- `images.remotePatterns` allows any https host.
+- Some fallbacks still point at an old public R2 bucket URL and `localhost:8085`; production overrides them through build arguments.
+- `@ducanh2912/next-pwa` is installed but unused; the service worker is `public/sw.js`.
+
+---
+
+## 8. Mobile app (`zey-drive-mobile`)
+
+### 8.1 Stack
+
+Expo SDK 54, React Native 0.81.5 (New Architecture on), React 19.1, TypeScript, React Navigation 7, NativeWind 4 (Tailwind 3), expo-sqlite, zustand, TanStack Query, axios, i18next, Sentry, Google Sign-In, `@noble/ed25519` (lease check), fflate (gunzip).
+
+### 8.2 Identity and versions
+
+- Name **Zey Drive**, slug `zey-drive`, Android package and iOS bundle id `com.zeydrive.app`, link schemes `zeydrive://` and `ethiodrive://` (kept for old builds).
+- `app.json` `version` is the user-visible version (**1.0.1** at the time of writing). The rule agreed with the owner: raise it by 0.01 for each new store build (1.0.1 → 1.0.2 …).
+- `versionCode` / `buildNumber` are **not** in `app.json`: `eas.json` uses `appVersionSource: remote` and `autoIncrement`, so EAS assigns them (versionCode 3 was the first successful build).
+
+### 8.3 Code layout (`src/`)
+
+- `navigation/`: five tabs (Home, Learn, Practice, Mock, Profile) plus pushed screens (book reader, search, signs, practice session, mock test and review, paywall, settings, sign-in screens). Practice, Mock and Profile need sign-in.
+- `offline/`: the core.
+  - `db/`: three SQLite databases: `content.db` (the content pack, full-text search), `content-staging.db` (for atomic swaps) and `user.db` (progress, outbox, lease).
+  - `bootstrap.ts`: first launch imports the bundled pack; later launches swap in a newer bundled pack, load the lease, start sync and check for updates.
+  - `contentUpdater.ts`: manifest check, resumable download, sha256 check, media download, swap. Blocks updates if the pack needs a newer app (`minAppVersion`).
+  - `sync.ts`, `outbox.ts`: push/pull with back-off.
+  - `lease.ts`, `jws.ts`: lease fetch and Ed25519 verification.
+  - `entitlement.ts`: `useEntitlement()` decides free vs premium.
+  - `mockDraw.ts`: mock-test draw (must match the backend).
+- `api/`, `services/auth/`, `store/`: network calls, sign-in, zustand stores.
+- `i18n/locales/{am,om,ti,en}.json`: interface text. `config/theme.ts`: colours (primary `#047857`, accent `#F59E0B`) and fonts (Noto Sans Ethiopic). Tablets get 1.3× text from 768 dp.
+- `plugins/withAndroidReleaseOptimizations.js`: Android release settings. Because `android/` is regenerated on every build, **native changes must go into config plugins**, never into `android/`. Do not turn on R8 full optimisation (it breaks expo-sqlite).
+
+### 8.4 Configuration
+
+Variables read by the app (`src/config/env.ts`, `src/config/license.ts`): `EXPO_PUBLIC_API_BASE_URL` (production: `https://api.zeydrive.com/api`), `EXPO_PUBLIC_ASSETS_BASE_URL`, `EXPO_PUBLIC_APP_ENV`, `EXPO_PUBLIC_DEFAULT_JURISDICTION_ID`, `EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID`, `EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID`, `EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID`, `EXPO_PUBLIC_APPLE_SERVICE_ID`, `EXPO_PUBLIC_SENTRY_DSN`, `EXPO_PUBLIC_LICENSE_PUBLIC_KEYS`.
+
+- For EAS builds they are set per profile in `eas.json` (they are public values). `SENTRY_AUTH_TOKEN` is a secret EAS environment variable.
+- Locally they come from `zey-drive-mobile/.env` (git-ignored; `.env.example` is the template).
+- `EXPO_PUBLIC_REVENUECAT_*` entries in `eas.json` are leftovers; nothing reads them.
+- If `EXPO_PUBLIC_LICENSE_PUBLIC_KEYS` is missing from a build, every user is treated as free.
+
+### 8.5 Bundled content
+
+`assets/content/pack-am.zdpack` (about 4.5 MB of JSON) plus `assets/content/media/` (sign and figure images), and the generated `src/offline/pack/bundledMedia.generated.ts` (holds `BUNDLED_PACK_VERSION`). Refresh them with `scripts/sync-content-pack.js` (see [§11](#11-releasing-the-mobile-app)). Do not edit the generated file by hand.
+
+---
+
+## 9. Learning content (`zey-drive-content`)
+
+This folder is the source of truth for what learners read and practise. The binding format is `CONTRACT.md` §2 and §2.1; the authoring guide is `zey-drive-content/README.md`.
+
+### 9.1 Layout
+
+| Path | Content |
+|---|---|
+| `settings.yaml` | max answer options (4, cap 5), free mock tests (1), lease days (14 / 60 lifetime), devices (2) |
+| `licence-categories.yaml` | 11 codes: `ALL` (default), MOTO, AUTO, TAXI1/2, PUBLIC1/2, DRY1/2, LIQUID1/2 |
+| `topics.yaml` | the practice topic tree (52 codes): free flag, icon, licence categories, linked sections |
+| `traffic-signs.yaml` | 6 categories, 116 signs |
+| `book/ch01..ch10/` | `_chapter.yaml` plus one Markdown file per section (`1.1.2.md` …) with YAML front matter (`number`, `title`, `sort`, `isFree`/`inheritFree`, `licenceCategories`, `targetQuestions`) |
+| `questions/<section>.yaml` | questions per section |
+| `facts/<section>.md` | checklist of testable facts per section (questions cite them in `sourceRef`; `[CONFIRM]` = needs the owner's confirmation). Not imported. |
+| `media/signs/`, `media/figures/` | images, referenced as `media:<key>` |
+| `GLOSSARY.md`, `FIGURES.md` | agreed terms; figure list |
+| `dist/` | generated export (git-ignored) |
+| `tools/` | `validate-questions.js`, `option-length-report.js`, `question-coverage.py`, `figures.py`, `optimize-media.py` |
+
+### 9.2 Rules that the importer enforces
+
+- Text fields are language maps (`{am, om, ti, en}`); `am` is required.
+- Markdown dialect: `##`–`####` headings (no `#`), paragraphs, bold/italic, lists, GFM tables, `> **ማስታወሻ:**` notes, `---`, images `![caption](media:key)`. **No** raw HTML, links, code blocks or footnotes. The first paragraph of a section is the free teaser and must stand alone.
+- Questions: exactly one correct option; 2 to max options; true/false uses exactly እውነት/ሀሰት; unique option texts; published questions need an explanation; every media key must exist; set `shuffleOptions: false` when an option refers to other options.
+- The import is all-or-nothing and upserts by `code` (sections by `number`). It never deletes: set `active: false` instead.
+- Voice: gender-neutral Amharic, our own wording, normalised spelling (no ሠ ሣ ሥ ጐ ዉ ፀ variants).
+
+### 9.3 Two ways content changes
+
+1. **Files + import** (bulk changes, new chapters): edit files, run `node tools/validate-questions.js`, import with a dry run, import, publish a release. Commit the files.
+2. **Backoffice** (small fixes by staff): edit in the browser; content staff edits wait for admin review. Then an admin publishes a release. Note: backoffice edits are **not** written back to the files, so the files and the database can drift. Before a bulk re-import, check that you won't overwrite backoffice fixes.
+
+---
+
+## 10. Production server and deployment
+
+### 10.1 Server layout
+
+- Ubuntu with Docker and Docker Compose, 2 GB swap, ufw (22/80/443 open), fail2ban, unattended upgrades (set up by `deploy/scripts/server-setup.sh`).
+- SSH: user `ubuntu`, key-only login. The original operator connects with `ssh -i ~/.ssh/zeydrive-vps -o IdentitiesOnly=yes ubuntu@<server>`. The host address is in `deploy/scripts/push-to-server.sh`.
+
+| Path on the server | What |
+|---|---|
+| `/opt/zeydrive/app/` | a **plain copy** of `deploy/`, `zey-drive-be/` and `zey-drive-fe/` (**not** a git checkout) |
+| `/opt/zeydrive/app/deploy/.env` | `DOMAIN`, `ACME_EMAIL`, `DB_PASSWORD`, website build values (mode 600) |
+| `/opt/zeydrive/app/deploy/backend.env` | all backend secrets (mode 600) |
+| `/opt/zeydrive/app/deploy/backups/` | nightly database dumps (must stay owned by `ubuntu`) |
+| `/opt/zeydrive/content/` | copy of `zey-drive-content`, mounted read-only into the backend as `/content` |
+| `/opt/zeydrive/backup.env`, `/opt/zeydrive/rclone.conf` | backup settings and the R2 credentials (mode 600) |
+| `/opt/zeydrive/admin-password.txt` | the production admin login (keys `email`, `password`); never print it |
+| `/opt/zeydrive/mobile-licence-public-key.txt` | the licence public key for app builds |
+| `/opt/zeydrive/<name>-before.bak/` | backups of files replaced by earlier deploys |
+
+Docker Compose project `zeydrive` (`/opt/zeydrive/app/deploy/docker-compose.yml`). Containers: `zeydrive-db-1` (Postgres 17, 1 GB, no published port), `zeydrive-backend-1` (1.2 GB, JVM heap 768 MB, `media` volume at `/app/storage`), `zeydrive-web-1` (600 MB), `zeydrive-caddy-1`. Logs rotate at 10 MB × 3.
+
+### 10.2 How deploys are actually done
+
+`deploy/README.md` describes a `git clone` / `git pull` flow. **In practice the server has no git checkout.** The first install used `deploy/scripts/push-to-server.sh` (tars `deploy`, `zey-drive-be`, `zey-drive-fe` without secrets and build output, copies and extracts them into `/opt/zeydrive/app`). Since then, each deploy copies only the changed files:
+
+1. **Commit first.** Deploy only what is committed, so the server always equals a known commit.
+2. **Check the server matches the previous commit** for the files you will replace: compare `sha256sum` on the server with `git show <prev>:<path> | sha256sum` locally. If they differ, someone changed the server by hand: stop and find out why.
+3. **Back up the files you will replace** on the server: `tar -cf /opt/zeydrive/<change>-before.bak/files.tar <paths>`.
+4. **Back up the database** if the change has a migration: `bash /opt/zeydrive/app/deploy/scripts/backup.sh` (or wait for the nightly dump), then make sure it finished.
+5. **Copy the changed files** (`scp` or `tar | ssh`), then verify their hashes on the server.
+6. **Rebuild and restart** only the affected service, from `/opt/zeydrive/app/deploy`:
+   ```bash
+   docker compose build backend && docker compose up -d backend     # or: web
+   ```
+   Build one image at a time (the server has 4 GB). Expect 30–90 s of downtime for that service; the backend takes about a minute to start.
+7. **Check:**
+   ```bash
+   docker compose ps
+   docker compose logs --tail 100 backend                 # Flyway lines, "Started TheoryTestApplication"
+   docker compose exec backend curl -s http://localhost:8085/actuator/health
+   curl -s -o /dev/null -w '%{http_code}\n' https://www.zeydrive.com/en
+   ```
+   Then try the changed feature live.
+8. **Record it** in `WORKLOG.md` (what, which commit, backups made, checks done).
+
+**Rollback:** restore the files from the `*-before.bak` tar and rebuild. If the change included a migration, the old code may no longer match the new schema (Hibernate validates it at start-up). Prefer fixing forward with a new migration; restoring the database from a dump loses everything written since the dump.
+
+It would be worth replacing this manual process with a git checkout or CI-built images (see [§14](#14-known-issues-risks-and-open-decisions)).
+
+### 10.3 Updating content in production
+
+1. Copy the changed content files to `/opt/zeydrive/content/` (keep the same folder structure; verify checksums afterwards).
+2. Dry run, then import (from `/opt/zeydrive/app/deploy`):
+   ```bash
+   docker compose run --rm backend --spring.profiles.active=import,prod --content.import.path=/content --content.import.dry-run=true
+   docker compose run --rm backend --spring.profiles.active=import,prod --content.import.path=/content
+   ```
+   A full import of everything took about an hour on this server; copying only changed files into a separate folder and importing that is much faster.
+3. Publish a release in the backoffice (Content → Releases). Phones pick it up within 12 hours on Wi-Fi.
+
+### 10.4 Backups
+
+- `deploy/scripts/backup.sh` runs from cron at 02:00 as `ubuntu`: `pg_dump` to `deploy/backups/zeydrive-YYYY-MM-DD.sql.gz` (kept 14 days), then rclone copies it to the R2 bucket `zeydrive` (kept 30 days). Log: `/var/log/zeydrive-backup.log`.
+- `deploy/scripts/restore-test.sh` loads the newest dump into a throw-away database, prints row counts and drops it. Run it after any backup change and every few months.
+- **Not in the dump:** `.env`, `backend.env` (keep copies in a password manager; the licence key in it must never be lost), and the `media` volume (uploaded images and published packs; re-importing content and publishing a release rebuilds them).
+
+### 10.5 Everyday commands (in `/opt/zeydrive/app/deploy`)
+
+| Task | Command |
+|---|---|
+| Status, memory | `docker compose ps`, `docker stats --no-stream`, `free -h` |
+| Logs | `docker compose logs -f --tail 200 backend` |
+| Restart a service | `docker compose restart backend` |
+| Database shell | `docker compose exec db psql -U zeydrive zeydrive` |
+| Disk | `df -h`, `docker system df`, `docker image prune -f` |
+| Health | `docker compose exec backend curl -s http://localhost:8085/actuator/health` |
+| Admin API token (never print the password) | read the email and password from `/opt/zeydrive/admin-password.txt` into shell variables, `POST /api/v1/auth/login`, use `data.accessToken` |
+
+### 10.6 First-time setup of a new server
+
+Follow `deploy/README.md` sections 0–5 (DNS, `server-setup.sh`, `.env` and `backend.env` from the examples, `docker compose up -d --build`, change the seeded admin, import content, publish a release, set up backups). Two corrections to that README: the repository is public, and the server copy is pushed with `push-to-server.sh` rather than cloned. **Do not** run `gen-license-key.sh` for an existing installation: reuse the existing production licence key from the password manager.
+
+---
+
+## 11. Releasing the mobile app
+
+1. **Bundle the newest production content** (from `zey-drive-mobile`):
+   ```bash
+   node scripts/sync-content-pack.js --api https://api.zeydrive.com/api --lang am
+   ```
+   Check that `BUNDLED_PACK_VERSION` in `src/offline/pack/bundledMedia.generated.ts` equals the latest production release.
+2. **Raise the version** in `app.json` by 0.01 (for example 1.0.1 → 1.0.2). EAS sets the versionCode.
+3. Run `npm test` and `npx tsc --noEmit`.
+4. **Build:** `eas build --platform android --profile production` (add `--clear-cache` after dependency changes). The build uses the `production` profile values in `eas.json`, including `EXPO_PUBLIC_LICENSE_PUBLIC_KEYS`, and uploads Sentry symbols (needs the `SENTRY_AUTH_TOKEN` EAS secret).
+5. **Submit:** `eas submit --platform android --profile production --latest`. It goes to the Play **internal** track (`eas.json` → `submit.production.android.track`). Promote to closed/open testing or production in Play Console.
+6. Install from the Play internal-testing link and check sign-in (phone, Google, email code), a practice session, a mock test, the paywall and an offline restart.
+7. Commit the version bump and the bundled pack, and add a `WORKLOG.md` entry.
+
+Store listing material: screenshots in `store-assets/play/screenshots/` (see `store-assets/play/README.md`), current review notes in `zey-drive-mobile/review_information.md`. `google_app_metadata.md` and `apple_app_metadata.md` in the app folder are from the old Ethio Drive listing.
+
+If you change `CONTENT_MIN_APP_VERSION` on the backend, older apps stop receiving new content packs: only raise it when a pack truly needs a newer app.
+
+---
+
+## 12. Secrets and keys inventory
+
+Values never go in git or in chat. Keep all of these in a password manager the owner controls.
+
+| Secret | Lives in | Notes |
+|---|---|---|
+| Database password | `deploy/.env` (`DB_PASSWORD`) | |
+| JWT signing secret | `deploy/backend.env` (`JWT_SECRET`) | changing it signs everyone out |
+| **Licence signing private key** (Ed25519, kid `k1`) | `deploy/backend.env` (`LICENSE_SIGNING_*`) | **never lose or regenerate**; public half in `eas.json` and `/opt/zeydrive/mobile-licence-public-key.txt` |
+| ZeptoMail API key | `deploy/backend.env` | the current token was once pasted in a chat: **rotate it** |
+| SMS Ethiopia API key | `deploy/backend.env` | |
+| Veritas API key | `deploy/backend.env` | |
+| ArifPay API key | `deploy/backend.env` | not set yet |
+| Google OAuth client ids | `deploy/.env`, `deploy/backend.env`, `eas.json` | client ids are public; the Google Cloud project is the asset |
+| R2 access key and secret | `/opt/zeydrive/rclone.conf` | backup bucket only |
+| Production admin login | `/opt/zeydrive/admin-password.txt` | |
+| Store-review account password | owner | remove or rotate after review (§14) |
+| SSH key for the VPS | owner's PC `~/.ssh/zeydrive-vps` | add your own key; don't share keys |
+| Play service-account key (JSON) | owner's PC, git-ignored (`zey-drive-mobile/google-*-key.json`) | used by `eas submit`; better stored in EAS |
+| Android upload key / Play app signing | EAS credentials / Google Play | `eas credentials -p android` |
+| `SENTRY_AUTH_TOKEN` | EAS secret environment variable | |
+| Local developer secrets | `zey-drive-be/.env`, `zey-drive-mobile/.env`, `.devdb/credentials.txt` | git-ignored |
+
+Older configuration files once contained real keys as defaults; those were removed, and `ISSUES.md` ("Leaked secrets") lists which ones to rotate.
+
+---
+
+## 13. Running the business: backoffice tasks
+
+Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-staff account.
+
+- **Staff accounts:** Users → open a user → set the role (`admin`, `data_entry`). Deactivating a user takes effect immediately.
+- **Review queue** (admins): Content → Review. Approve or send back questions, mark staff edits as checked. The badge shows the count.
+- **Publish content:** Content → Releases → publish. Required for any content change to reach the app.
+- **Payments:** Billing → Payments: approve or reject transfers that Veritas could not confirm. Billing → Payment methods: switch channels on/off and maintain the **receiving accounts** (the bank/Telebirr accounts learners pay into; replace any placeholder accounts before launch). Billing → Packages: prices (placeholder prices were seeded). Billing → Revenue: totals and CSV.
+- **Grant access manually:** Users → user → Entitlements (no payment row is created).
+- **Support:** Support inbox for learner messages (replies go out by email).
+- **Settings:** lease and device settings (`system_config`).
+
+---
+
+## 14. Known issues, risks and open decisions
+
+At the time of writing. The full backlog is `ISSUES.md`; the latest state is at the end of `WORKLOG.md`.
+
+### Security
+
+- **Logout does not revoke tokens.** Refresh tokens are stateless JWTs, so a stolen one keeps working until it expires (30 days) unless the account is deactivated. Fix: store refresh-token ids (hashed), rotate them on refresh and revoke them on logout. (Refresh tokens can no longer be used as access tokens since 2026-12-23.)
+- The rate limiter trusts the first `X-Forwarded-For` value (spoofable) and its per-IP buckets are never evicted.
+- Swagger is enabled in code (blocked only by Caddy); actuator metrics are open to any signed-in user.
+- Error responses include messages (`server.error.include-message: always`).
+- Rotate the ZeptoMail token (pasted in chat) and the old leaked keys listed in `ISSUES.md`.
+- The **store-review account** (in `AUTH_REVIEW_EMAILS`) has lifetime premium and a password login. After store review, rotate its password or empty the variable.
+- Paid book text is inside the offline pack on the phone and can be extracted by a determined user (accepted trade-off of offline-first).
+- The repository is public and already contains the server address and the seeded default admin login (changed in production; still the default in any fresh database).
+
+### App and store
+
+- App 1.0.1 (email sign-in, mistake-review pictures, Google error code) is not yet built or submitted.
+- **Google sign-in on Android is not confirmed working** from a store build. 1.0.1 shows the native error code to help. Check that every Play signing SHA-1 (including any new key) has an Android OAuth client in Google Cloud.
+- iOS: no iOS Google client, no App Store Connect app; `eas.json` still has the old Apple ids. Apple's in-app purchase rules are a risk for selling access outside the App Store: Android first.
+- `SENTRY_AUTH_TOKEN` must exist as an EAS secret for production builds.
+- Phones that ever installed a developer build with a higher pack version (v15) won't accept production packs: reinstall them.
+
+### Payments and providers
+
+- ArifPay keys are missing (online payment off). No real Veritas receipt and no real end-to-end SMS have been recorded as tested in production.
+- Receiving accounts and package prices must be checked before launch.
+- Refunds are not recorded; manual grants create no payment row.
+
+### Content
+
+- The owner still has to review the chapter and question review lists in `_handoff/` and about 193 `[CONFIRM]` facts.
+- The names of the 63 non-warning signs, all om/ti/en interface text, legal pages, email templates and store captions were drafted without a native speaker: they need review.
+- Licence categories differ from Proclamation 1074/2018 (DRY3 missing); exam rules (50 / 60 min / 37) unconfirmed; book page 128 missing from the scans; a few images need replacing (see `ISSUES.md`).
+- Backoffice edits and the content files can drift apart (§9.3).
+
+### Engineering debt
+
+- No CI, no staging, manual file-copy deploys, no website tests.
+- Many old documents are from the UK fork (see §15). Legacy names everywhere (`habeshadrive`, `theorytest`, `ethio-drive`). Renaming the Java package is safe but large; renaming the app package, link schemes, Sentry org or EAS project is **not** safe without a migration plan.
+- Unused code: legacy R2 service in `service/storage/`, unused Caffeine cache, RevenueCat variables, about 60 unused mobile files, empty website route folders.
+- The rate limit (100/min) is low for staff using the backoffice heavily.
+- `deploy/README.md`, `zey-drive-content/README.md` and `CONTRACT.md` §3 have small stale statements (git clone, "chapter 2 is free"); `backend.env.example` lacks `AUTH_REVIEW_EMAILS` and `AUTH_EMAIL_CODE_ENABLED`.
+
+---
+
+## 15. Which documents to trust
+
+| Trust (current) | Use with care (partly stale) | Historical only |
+|---|---|---|
+| `HANDBOOK.md` (this file) | `deploy/README.md` (git clone/pull is wrong) | `zey-drive-be/START_HERE.md`, `DOCKER_SETUP.md`, `HELP.md`, `commands.md`, `Notes.txt`, `docs/` |
+| `WORKLOG.md`, `ISSUES.md` | `IMPLEMENTATION_PLAN.md` (plan, not current state) | `zey-drive-fe/docs/`, `SETUP_ASSETS.md`, `RADIX_DIALOG_MIGRATION.md`, `ADMIN_TRAFFIC_SIGN_MANAGEMENT.md` |
+| `CONTRACT.md` (formats, algorithms, API rules) | `_handoff/HANDOVER.md` (content-work recipe; machine-specific details) | `zey-drive-mobile/project_context.md`, `app_screen_design.md`, `api_docs/`, `google_app_metadata.md`, `apple_app_metadata.md` |
+| `zey-drive-content/README.md`, `store-assets/play/README.md` | `_handoff/BE-*.md`, `M-*.md`, `W-*.md` (build-phase reports) | |
+| `application.yml`, `.env.example`, `deploy/*.env.example`, `eas.json` | | |
+
+When code and documents disagree, the code wins; then fix the document.
+
+---
+
+## 16. Working conventions
+
+- **Git:** one monorepo, work on `main` or short branches; small, descriptive commits ("Backend: …", "Website: …", "App 1.0.1: …", "Notes: …"). Deploy only committed code.
+- **Write it down:** every change, deploy and decision gets a short dated entry in `WORKLOG.md`; every new problem goes into `ISSUES.md`.
+- **Secrets:** never in git, logs, screenshots or chat. Read server secrets into shell variables instead of printing them.
+- **Formatting:** don't run Prettier over the code base (it would rewrite many files). Keep each file's existing line endings (some are CRLF, some LF).
+- **Content:** the official book is the only source; our own wording; Amharic first.
+- **App version:** +0.01 per store build; the licence key never changes.
+- **Database:** never edit an applied migration; add a new one.
+- **Android native changes** go into config plugins, not the generated `android/` folder.
+- **Mock draw:** change `mockDraw.ts` and `MockDrawService` together, with the parity test.
+
+---
+
+## 17. Handover checklist (accounts and access)
+
+The new owner of operations needs access to each of these. The current owner should transfer or share them through a password manager, never by chat or email.
+
+- [ ] GitHub repository `zekariass/ethio-drive` (collaborator or transfer)
+- [ ] VPS provider account, plus your own SSH key added to `~ubuntu/.ssh/authorized_keys`
+- [ ] Domain registrar and Cloudflare (DNS and R2)
+- [ ] Google Play Console (developer account, app `com.zeydrive.app`)
+- [ ] Google Cloud project with the OAuth clients
+- [ ] Expo account / EAS project `zey-drive` (owner `zekariasn`), including credentials and environment variables
+- [ ] Sentry organisation `habesha-drive`
+- [ ] ZeptoMail, SMS Ethiopia, Veritas, ArifPay (and AfroMessage / verify.et if used) accounts
+- [ ] Password-manager entries: `deploy/.env`, `deploy/backend.env` (including the licence signing key), R2 keys, production admin login, review account, Play service-account key, Android keystore details
+- [ ] A personal admin account in the backoffice (instead of sharing the bootstrap admin)
+- [ ] Confirm the nightly backup and run `restore-test.sh` once yourself
+
+---
+
+## 18. Glossary
+
+| Term | Meaning |
+|---|---|
+| Content pack | gzipped JSON of all published content for one language, versioned by release |
+| Release | a published snapshot of the content; phones update to the highest release |
+| Bundled pack | the pack built into the app (`pack-am.zdpack`) so it works offline on first launch |
+| Lease | signed, time-limited proof of premium access that the app checks offline (Ed25519 JWS) |
+| Entitlement | the server record that a user has premium access until a date (or lifetime) |
+| Outbox / sync | queue of learner events stored on the phone and pushed to the server later |
+| Data entry | the content-staff role; can edit content but not publish or touch billing |
+| Review queue | admin page listing questions waiting for approval and staff edits to check |
+| Licence category | the type of driving licence (motorcycle, automobile, taxi, public transport, dry/liquid cargo); filters chapters and topics. `ALL` = no filter |
+| Topic | a practice group of questions linked to book sections |
+| Fact checklist | per-section list of testable facts used to make sure questions cover the book |
+| Santim | 1/100 birr; all amounts are stored in santim |
+| Veritas | Ethiopian service that verifies bank and Telebirr transfer receipts |
+| ArifPay | Ethiopian online payment gateway (hosted checkout) |
+| EAS | Expo Application Services: cloud builds and store submission |
