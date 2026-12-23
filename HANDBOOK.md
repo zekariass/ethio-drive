@@ -771,7 +771,7 @@ Each procedure says when to use it, what you need, the steps, how to check the r
 When: code in `zey-drive-be/` or `zey-drive-fe/` changed. Needs: push access to the GitHub repository.
 
 1. Commit the change and push it to `main`. Wait for the **CI** run of that push to turn green (GitHub → Actions → CI). If it is red, fix it first; Deploy would stop on the same checks anyway.
-2. If the change adds a database migration (`zey-drive-be/src/main/resources/db/migration/V…`), back up the database first: *on the server* `bash scripts/backup.sh` (§19.13), then check that it printed `backup ok`.
+2. If the change adds a database migration (`zey-drive-be/src/main/resources/db/migration/V…`), back up the database first: *on the server* `cd /opt/zeydrive/app/deploy && bash scripts/backup.sh` (§19.13), then check that it printed `backup ok`.
 3. Open GitHub → **Actions** → **Deploy** (left list) → **Run workflow** (right). Branch `main`. *What to deploy*: `backend`, `web` or `both`. Leave *version* empty. Press **Run workflow**.
    From a terminal instead: `gh workflow run deploy.yml -f target=both`, then `gh run watch`.
 4. Wait about 7 minutes. The run shows four parts: *Checks* (about 1.5 minutes), *Build backend image* and *Build website image* (about 3.5–4 minutes, in parallel), *Deploy to the server* (about 1 minute). The backend restart makes the API unavailable for about 45 seconds; the website for a few seconds. (Times from the first run, 2026-12-23.)
@@ -911,7 +911,7 @@ Not yet tried end to end in production (at the time of writing). Staff sign in w
 1. *On the server*: `tail -5 /var/log/zeydrive-backup.log`. Expect `off-server copy ok: r2:zeydrive/zeydrive-<date>.sql.gz` and `backup ok: backups/zeydrive-<date>.sql.gz`. (One `NotImplemented` retry line before it is normal.)
 2. `ls -lh backups/` shows one file per day (about 2 MB each).
 3. Every few months, and after any change to backups: `bash scripts/restore-test.sh`. It loads the newest dump into a temporary database, prints row counts (users, payments, questions, …) and deletes the temporary database. It ends with `restore test OK`. The live database is not touched.
-4. Make a backup by hand (before a risky change): `bash scripts/backup.sh`. It overwrites today's file, which is fine.
+4. Make a backup by hand (before a risky change): `cd /opt/zeydrive/app/deploy && bash scripts/backup.sh`. It overwrites today's file, which is fine.
 
 ### 19.14 Restore the database from a backup (emergency only)
 
