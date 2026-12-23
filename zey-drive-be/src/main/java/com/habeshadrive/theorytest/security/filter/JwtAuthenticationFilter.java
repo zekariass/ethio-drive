@@ -47,7 +47,8 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
             String jwt = getJwtFromRequest(request);
             
             if (StringUtils.hasText(jwt)) {
-                if (!tokenProvider.validateToken(jwt)) {
+                // Only access tokens are bearer tokens: a refresh token here is refused like an invalid one.
+                if (!tokenProvider.validateToken(jwt) || !tokenProvider.isAccessToken(jwt)) {
                     log.warn("Invalid JWT token received for request: {}", request.getServletPath());
                     response.setContentType("application/json");
                     response.setStatus(HttpServletResponse.SC_UNAUTHORIZED);

@@ -321,6 +321,10 @@ public class AuthService {
                 throw new UnauthorizedException("Invalid refresh token");
             }
         }
+        // An access token must not be usable to mint new tokens.
+        if (!jwtTokenProvider.isRefreshToken(token)) {
+            throw new UnauthorizedException("Invalid refresh token");
+        }
 
         User user = userRepository.findByIdAndDeletedAtIsNull(userId)
                 .orElseThrow(() -> new UnauthorizedException("Invalid refresh token"));

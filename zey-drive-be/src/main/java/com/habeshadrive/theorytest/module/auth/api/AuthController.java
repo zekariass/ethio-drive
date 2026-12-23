@@ -211,7 +211,8 @@ public class AuthController {
         if (authHeader == null || !authHeader.startsWith("Bearer ")) return null;
         String token = authHeader.substring(7);
         try {
-            return jwtTokenProvider.validateToken(token) ? jwtTokenProvider.getUserIdFromToken(token) : null;
+            return jwtTokenProvider.validateToken(token) && jwtTokenProvider.isAccessToken(token)
+                    ? jwtTokenProvider.getUserIdFromToken(token) : null;
         } catch (Exception e) {
             return null;
         }

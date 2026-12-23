@@ -88,6 +88,28 @@ class JwtAuthenticationFilterTest {
     }
 
     @Test
+    @DisplayName("A refresh token sent as Bearer is refused with 401")
+    void protectedApi_refreshTokenAsBearer_refused() throws ServletException, IOException {
+        HttpServletRequest request = mock(HttpServletRequest.class);
+        org.springframework.mock.web.MockHttpServletResponse response = new org.springframework.mock.web.MockHttpServletResponse();
+        FilterChain filterChain = mock(FilterChain.class);
+
+        lenient().when(request.getServletPath()).thenReturn("/api/v1/users/me");
+        when(request.getHeader("Authorization")).thenReturn("Bearer valid.refresh.token");
+        when(tokenProvider.validateToken("valid.refresh.token")).thenReturn(true);
+        when(tokenProvider.isAccessToken("valid.refresh.token")).thenReturn(false);
+
+        SecurityContextHolder.clearContext();
+
+        jwtAuthenticationFilter.doFilterInternal(request, response, filterChain);
+
+        assertThat(SecurityContextHolder.getContext().getAuthentication()).isNull();
+        assertThat(response.getStatus()).isEqualTo(HttpServletResponse.SC_UNAUTHORIZED);
+        verify(filterChain, never()).doFilter(any(), any());
+        verifyNoInteractions(userDetailsService);
+    }
+
+    @Test
     @DisplayName("Refresh endpoint accepts request without any access token")
     void refreshEndpoint_acceptsRequestWithoutAccessToken() {
         HttpServletRequest request = mock(HttpServletRequest.class);

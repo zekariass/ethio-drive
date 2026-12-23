@@ -15,7 +15,17 @@ import java.util.UUID;
 @Slf4j
 @Component
 public class JwtTokenProvider {
-    
+
+    /**
+     * Token type claim. Access and refresh tokens share one signing key, so without this a 30-day
+     * refresh token would also work as a bearer token on every API. Tokens issued before this claim
+     * existed carry no "typ": an old access token always has a "role" claim, an old refresh token never
+     * does, and {@link #typeOf(Claims)} uses that to classify them (no one is signed out by the change).
+     */
+    static final String TYPE_CLAIM = "typ";
+    static final String TYPE_ACCESS = "access";
+    static final String TYPE_REFRESH = "refresh";
+
     @Value("${app.jwt.secret}")
     private String jwtSecret;
     
@@ -54,6 +64,7 @@ public class JwtTokenProvider {
         
         return Jwts.builder()
                 .subject(userId.toString())
+                .claim(TYPE_CLAIM, TYPE_ACCESS)
                 .claim("email", email)
                 .claim("role", role)
                 .claim("activeJurisdictionId", activeJurisdictionId)
@@ -72,6 +83,7 @@ public class JwtTokenProvider {
         
         return Jwts.builder()
                 .subject(userId.toString())
+                .claim(TYPE_CLAIM, TYPE_REFRESH)
                 .issuedAt(now)
                 .expiration(expiryDate)
                 .signWith(getSigningKey())
@@ -120,6 +132,39 @@ public class JwtTokenProvider {
         } catch (Exception ex) {
             return null;
         }
+    }
+
+    /** True if the token is a validly signed, unexpired access token (the only kind the API accepts as Bearer). */
+    public boolean isAccessToken(String token) {
+        try {
+            Claims claims = Jwts.parser().verifyWith(getSigningKey()).build().parseSignedClaims(token).getPayload();
+            return TYPE_ACCESS.equals(typeOf(claims));
+        } catch (JwtException | IllegalArgumentException ex) {
+            return false;
+        }
+    }
+
+    /**
+     * True if the token is a validly signed refresh token. Expiry is not checked here: the refresh flow
+     * decides what an expired token may still do (guest session recovery).
+     */
+    public boolean isRefreshToken(String token) {
+        try {
+            Claims claims = Jwts.parser().verifyWith(getSigningKey()).build().parseSignedClaims(token).getPayload();
+            return TYPE_REFRESH.equals(typeOf(claims));
+        } catch (ExpiredJwtException ex) {
+            return TYPE_REFRESH.equals(typeOf(ex.getClaims()));
+        } catch (JwtException | IllegalArgumentException ex) {
+            return false;
+        }
+    }
+
+    static String typeOf(Claims claims) {
+        if (claims == null) return null;
+        String type = claims.get(TYPE_CLAIM, String.class);
+        if (type != null) return type;
+        // Issued before the "typ" claim: only access tokens carried a role.
+        return claims.get("role") != null ? TYPE_ACCESS : TYPE_REFRESH;
     }
 
     public boolean validateToken(String token) {

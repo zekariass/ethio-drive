@@ -68,6 +68,9 @@ class AuthServiceGuestRefreshTest {
 
     @BeforeEach
     void setUp() {
+        // The tokens in these tests are refresh tokens unless a test says otherwise.
+        lenient().when(jwtTokenProvider.isRefreshToken(any())).thenReturn(true);
+
         guestUserId = UUID.randomUUID();
 
         guestUser = User.builder()
@@ -353,5 +356,22 @@ class AuthServiceGuestRefreshTest {
         assertThatThrownBy(() -> authService.refreshToken(request))
                 .isInstanceOf(UnauthorizedException.class)
                 .hasMessageContaining("Invalid refresh token");
+    }
+
+    @Test
+    @DisplayName("An access token cannot be used to refresh")
+    void accessToken_cannotRefresh() {
+        String accessToken = "a-valid-access-token";
+        when(jwtTokenProvider.validateToken(accessToken)).thenReturn(true);
+        when(jwtTokenProvider.getUserIdFromToken(accessToken)).thenReturn(registeredUser.getId());
+        when(jwtTokenProvider.isRefreshToken(accessToken)).thenReturn(false);
+
+        RefreshTokenRequest request = RefreshTokenRequest.builder().refreshToken(accessToken).build();
+
+        assertThatThrownBy(() -> authService.refreshToken(request))
+                .isInstanceOf(UnauthorizedException.class)
+                .hasMessageContaining("Invalid refresh token");
+        verifyNoInteractions(userRepository, guestSessionService);
+        verify(jwtTokenProvider, never()).generateRefreshToken(any());
     }
 }
