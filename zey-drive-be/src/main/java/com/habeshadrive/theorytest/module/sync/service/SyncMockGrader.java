@@ -1,15 +1,21 @@
 package com.habeshadrive.theorytest.module.sync.service;
 
 import com.habeshadrive.theorytest.module.assessment.service.GradingService;
+import com.habeshadrive.theorytest.module.content.repository.QuestionRepository;
+import com.habeshadrive.theorytest.module.subscription.service.EntitlementService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Component;
 
+import java.sql.Timestamp;
+import java.time.Instant;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.UUID;
 
 /**
  * Server-side re-grading of an offline mock test (CONTRACT §5 grading, §7 MOCK_TEST_COMPLETED):
@@ -27,6 +33,16 @@ public class SyncMockGrader {
 
     private final JdbcTemplate jdbc;
     private final GradingService gradingService;
+    private final EntitlementService entitlementService;
+
+    /**
+     * The mock-test bank of a licence category, counted as the online draw counts it (MockTestService):
+     * published live questions in its topics with at least two options and exactly one correct one.
+     */
+    private static final String BANK_SIZE_SQL = "SELECT count(*) FROM questions q WHERE " + QuestionRepository.LIVE
+            + " AND q.category_id IN (" + QuestionRepository.AVAILABLE_TOPICS_SQL + ")"
+            + " AND (SELECT count(*) FROM options o WHERE o.question_id = q.id AND o.deleted_at IS NULL) >= 2"
+            + " AND (SELECT count(*) FROM options o WHERE o.question_id = q.id AND o.deleted_at IS NULL AND o.is_correct) = 1";
 
     public record Item(long questionId, Long selectedOptionId, boolean correct) { }
 
@@ -54,6 +70,28 @@ public class SyncMockGrader {
         }
         int score = graded.score();
         return new Result(score, answered, items);
+    }
+
+    /** How many questions an online mock test for this licence category could draw from. */
+    public int bankSize(long licenceCategoryId) {
+        String sql = BANK_SIZE_SQL.replace(":licenceCategoryId", "?");
+        int params = (BANK_SIZE_SQL.length() - sql.length()) / (":licenceCategoryId".length() - 1);
+        Integer n = jdbc.queryForObject(sql, Integer.class, Collections.nCopies(params, licenceCategoryId).toArray());
+        return n == null ? 0 : n;
+    }
+
+    /** Whether the user held Premium at {@code at} (an entitlement covering that moment, ended or not). */
+    public boolean premiumAt(UUID userId, Instant at) {
+        Integer n = jdbc.queryForObject("""
+                SELECT count(*) FROM entitlements WHERE user_id = ? AND deleted_at IS NULL
+                  AND status IN ('active', 'expired') AND starts_at <= ? AND (expires_at IS NULL OR expires_at >= ?)""",
+                Integer.class, userId, Timestamp.from(at), Timestamp.from(at));
+        return n != null && n > 0;
+    }
+
+    /** Whether a free learner has free mock tests left (the same count the lease and the online start use). */
+    public boolean freeMockTestLeft(UUID userId) {
+        return entitlementService.freeMockTestsUsed(userId) < entitlementService.freeMockTestsAllowed();
     }
 
     /** Ids among {@code questionIds} that do not exist (or are deleted). */

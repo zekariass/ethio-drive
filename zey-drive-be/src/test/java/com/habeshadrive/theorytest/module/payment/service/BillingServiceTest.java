@@ -120,12 +120,14 @@ class BillingServiceTest {
         @Mock com.habeshadrive.theorytest.module.payment.repository.EntitlementRepository entitlementRepo;
 
         private PaymentFinalizationService svc;
+        private com.habeshadrive.theorytest.common.util.TransactionLocks locks;
 
         @BeforeEach
         void init() {
             lenient().when(billingProperties.getMaxTransferAgeHours()).thenReturn(24);
+            locks = org.mockito.Mockito.mock(com.habeshadrive.theorytest.common.util.TransactionLocks.class);
             svc = new PaymentFinalizationService(
-                    paymentRepo, verificationRepo, entitlementRepo, billingProperties);
+                    paymentRepo, verificationRepo, entitlementRepo, billingProperties, locks);
         }
 
         @Test
@@ -322,29 +324,49 @@ class BillingServiceTest {
         }
 
         @Test
-        @DisplayName("duplicate receipt (DB constraint) → review_required")
-        void duplicateReceiptGoesToReview() {
+        @DisplayName("same receipt sent by two learners at once → the second waits for the receipt lock, then goes to review")
+        void concurrentDuplicateReceiptGoesToReview() {
             when(verificationRepo.lockById(10L)).thenReturn(Optional.of(baseVerification));
             when(paymentRepo.lockById(100L)).thenReturn(Optional.of(basePayment));
-            lenient().when(entitlementRepo.findActiveEntitlementIgnoringExpiration(any(), any()))
-                    .thenReturn(Optional.empty());
-            when(entitlementRepo.save(any())).thenReturn(
-                    com.habeshadrive.theorytest.module.payment.domain.Entitlement.builder()
-                            .id(99L).userId(USER_ID).startsAt(Instant.now())
-                            .saleTypeApplied(com.habeshadrive.theorytest.module.payment.domain.SaleType.NONE)
-                            .saleAmount(java.math.BigDecimal.ZERO).build());
             when(verificationRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
-            when(paymentRepo.save(any()))
-                    .thenThrow(new DataIntegrityViolationException("duplicate key"))
-                    .thenAnswer(inv -> inv.getArgument(0));
+            lenient().when(paymentRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            // What the first learner's transaction committed while this one waited for the lock.
+            Payment winner = Payment.builder().id(200L).userId(UUID.randomUUID()).status("succeeded").build();
+            when(paymentRepo.findByProviderTransactionIdAndPaymentMethodRef_Id(any(), eq(basePayment.getPaymentMethodRef().getId())))
+                    .thenReturn(Optional.of(winner));
 
-            NormalizedVerifyEtResult result = successResult(true, new BigDecimal("100.00"), true);
-
-            FinalizationResult fr = svc.applyTerminalVerification(10L, result,
+            FinalizationResult fr = svc.applyTerminalVerification(10L, successResult(true, new BigDecimal("100.00"), true),
                     PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
 
             assertThat(fr.getOutcome()).isEqualTo(FinalizationResult.Outcome.REVIEW_REQUIRED);
             assertThat(fr.getReason()).isEqualTo("duplicate_receipt_consumed");
+            var order = inOrder(locks, paymentRepo);
+            order.verify(locks).lock(org.mockito.ArgumentMatchers.startsWith("receipt:" + basePayment.getPaymentMethodRef().getId() + ":"));
+            order.verify(paymentRepo).findByProviderTransactionIdAndPaymentMethodRef_Id(any(), any());
+            verify(entitlementRepo, never()).save(any());
+        }
+
+        @Test
+        @DisplayName("successful receipt → the user's entitlement is locked before it is read or written")
+        void entitlementIsLockedBeforeItIsRead() {
+            when(verificationRepo.lockById(10L)).thenReturn(Optional.of(baseVerification));
+            when(paymentRepo.lockById(100L)).thenReturn(Optional.of(basePayment));
+            lenient().when(entitlementRepo.findActiveEntitlementIgnoringExpiration(any(), any())).thenReturn(Optional.empty());
+            when(entitlementRepo.save(any())).thenAnswer(inv -> {
+                com.habeshadrive.theorytest.module.payment.domain.Entitlement e = inv.getArgument(0);
+                e.setId(99L);
+                return e;
+            });
+            when(verificationRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            when(paymentRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+
+            FinalizationResult fr = svc.applyTerminalVerification(10L, successResult(true, new BigDecimal("100.00"), true),
+                    PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
+
+            assertThat(fr.getOutcome()).isEqualTo(FinalizationResult.Outcome.SUCCEEDED);
+            var order = inOrder(locks, entitlementRepo);
+            order.verify(locks).lock(org.mockito.ArgumentMatchers.startsWith("entitlement:" + basePayment.getUserId() + ":"));
+            order.verify(entitlementRepo).save(any());
         }
 
         @Test
@@ -593,7 +615,8 @@ class BillingServiceTest {
         void init() {
             lenient().when(billingProperties.getMaxTransferAgeHours()).thenReturn(24);
             svc = new PaymentFinalizationService(
-                    paymentRepo, verificationRepo, entitlementRepo, billingProperties);
+                    paymentRepo, verificationRepo, entitlementRepo, billingProperties,
+                    org.mockito.Mockito.mock(com.habeshadrive.theorytest.common.util.TransactionLocks.class));
         }
 
         @Test

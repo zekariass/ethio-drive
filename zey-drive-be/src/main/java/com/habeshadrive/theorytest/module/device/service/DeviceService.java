@@ -1,6 +1,7 @@
 package com.habeshadrive.theorytest.module.device.service;
 
 import com.habeshadrive.theorytest.common.exception.BadRequestException;
+import com.habeshadrive.theorytest.common.util.TransactionLocks;
 import com.habeshadrive.theorytest.common.exception.ResourceNotFoundException;
 import com.habeshadrive.theorytest.module.device.DeviceRevokedException;
 import com.habeshadrive.theorytest.module.device.dto.DeviceView;
@@ -20,7 +21,11 @@ import java.util.UUID;
 /**
  * Devices (CONTRACT §6): every lease/sync call upserts the row and bumps last_seen; the device limit
  * revokes the least recently seen device. A revoked device gets 403 DEVICE_REVOKED on its next lease
- * call, unless it reclaims (only for DEVICE_LIMIT revocations, never for ADMIN ones).
+ * call, unless it reclaims (only for DEVICE_LIMIT revocations, never for ADMIN ones, and at most
+ * {@code device.reclaims_per_30_days} times per account in any 30 days).
+ * <p>
+ * Every lease or sync call of a user takes the same per-user lock before its device row is touched, so two
+ * new phones asking at the same moment are counted one after the other and cannot both get in.
  */
 @Service
 @RequiredArgsConstructor
@@ -29,9 +34,13 @@ public class DeviceService {
 
     public static final String REASON_LIMIT = "DEVICE_LIMIT";
     public static final String REASON_ADMIN = "ADMIN";
+    /** The account already took a seat back too often; it waits or asks support. */
+    public static final String REASON_RECLAIM_LIMIT = "RECLAIM_LIMIT";
+    static final int DEFAULT_RECLAIMS_PER_30_DAYS = 3;
 
     private final DeviceRepository deviceRepository;
     private final JdbcTemplate jdbc;
+    private final TransactionLocks transactionLocks;
 
     public static UUID parseDeviceId(String raw) {
         if (raw == null || raw.isBlank()) throw new BadRequestException("deviceId is required");
@@ -45,6 +54,8 @@ public class DeviceService {
     /** Insert-or-touch (atomic), returning the managed entity. Platform/model/version are kept when null. */
     @Transactional
     public Device upsert(UUID userId, UUID deviceUuid, String platform, String model, String appVersion) {
+        // Before any device row is locked (see the class comment); held until the lease or sync call ends.
+        transactionLocks.lock("devices:" + userId);
         Long id = jdbc.queryForObject("""
                 INSERT INTO devices (user_id, device_uuid, platform, model, app_version, first_seen, last_seen)
                 VALUES (?, ?, ?, ?, ?, NOW(), NOW())
@@ -59,6 +70,16 @@ public class DeviceService {
     }
 
     /**
+     * For a call that upserted the device in an earlier transaction (sync push): takes the user's device lock
+     * again and re-reads the device, so a revocation made in the meantime is seen.
+     */
+    @Transactional
+    public Device relock(Device device) {
+        transactionLocks.lock("devices:" + device.getUserId());
+        return deviceRepository.findById(device.getId()).orElse(device);
+    }
+
+    /**
      * Throws DEVICE_REVOKED for a revoked device, or (when {@code reclaim} and the revocation came from the
      * device limit) reactivates it; the caller then re-applies the limit, which signs out another device.
      */
@@ -66,6 +87,18 @@ public class DeviceService {
     public Device ensureUsable(Device device, boolean reclaim) {
         if (device.getRevokedAt() == null) return device;
         if (reclaim && !REASON_ADMIN.equals(device.getRevokedReason())) {
+            int allowed = reclaimsPer30Days();
+            Integer recent = jdbc.queryForObject(
+                    "SELECT count(*) FROM device_reclaims WHERE user_id = ? AND reclaimed_at > NOW() - INTERVAL '30 days'",
+                    Integer.class, device.getUserId());
+            if (recent != null && recent >= allowed) {
+                log.info("Device {} of user {} may not reclaim: {} reclaims in 30 days", device.getDeviceUuid(),
+                        device.getUserId(), recent);
+                throw new DeviceRevokedException(
+                        "This account has moved between devices too often. Try again later or contact support.",
+                        REASON_RECLAIM_LIMIT);
+            }
+            jdbc.update("INSERT INTO device_reclaims (user_id, device_id) VALUES (?, ?)", device.getUserId(), device.getId());
             log.info("Device {} of user {} reclaimed after {}", device.getDeviceUuid(), device.getUserId(),
                     device.getRevokedReason());
             device.setRevokedAt(null);
@@ -134,6 +167,17 @@ public class DeviceService {
         d.setRevokedAt(null);
         d.setRevokedReason(null);
         return DeviceView.of(deviceRepository.save(d));
+    }
+
+    private int reclaimsPer30Days() {
+        String v = jdbc.query("SELECT value FROM system_config WHERE name = 'device.reclaims_per_30_days' ORDER BY id LIMIT 1",
+                rs -> rs.next() ? rs.getString(1) : null);
+        if (v == null) return DEFAULT_RECLAIMS_PER_30_DAYS;
+        try {
+            return Math.max(0, Integer.parseInt(v.trim()));
+        } catch (NumberFormatException e) {
+            return DEFAULT_RECLAIMS_PER_30_DAYS;
+        }
     }
 
     static String normalizePlatform(String p) {

@@ -252,6 +252,11 @@ public class SyncEventApplier {
         int allocatedSec;
         if (config != null) {
             int cfgTotal = ((Number) config.get("total_questions")).intValue();
+            // The app draws the configured number of questions, fewer only when the bank is smaller (as online).
+            // A shorter test from a changed app would otherwise be stored, and could pass, with a single question.
+            if (total < cfgTotal && total < Math.min(cfgTotal, grader.bankSize(licenceCategoryId))) {
+                return "MOCK_TOO_SHORT";
+            }
             int cfgPass = ((Number) config.get("pass_mark")).intValue();
             // A shorter test (small bank) keeps the same pass ratio.
             passMark = total == cfgTotal ? cfgPass : (int) Math.ceil((double) cfgPass * total / cfgTotal);
@@ -262,6 +267,12 @@ public class SyncEventApplier {
             allocatedSec = 60 * 60;
         }
         passMark = Math.max(1, Math.min(passMark, total));
+
+        // Offline mock tests count against the free allowance like online ones: a learner who was not Premium
+        // when taking it needs a free mock test left (the app checks the same before starting one).
+        if (!grader.premiumAt(userId, occurredAt) && !grader.freeMockTestLeft(userId)) {
+            return "FREE_USAGE_EXCEEDED";
+        }
 
         SyncMockGrader.Result g = grader.grade(questionIds, answers);
         boolean passed = g.score() >= passMark;

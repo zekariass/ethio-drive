@@ -71,6 +71,7 @@ public class LeaseService {
      */
     @Transactional
     public LeaseResponse issueIfUsable(UUID userId, Device device) {
+        device = deviceService.relock(device);
         if (device.getRevokedAt() != null) return null;
         return issueFor(userId, device);
     }

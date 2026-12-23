@@ -1,5 +1,6 @@
 package com.habeshadrive.theorytest.module.payment.service;
 
+import com.habeshadrive.theorytest.common.util.TransactionLocks;
 import com.habeshadrive.theorytest.module.payment.config.BillingProperties;
 import com.habeshadrive.theorytest.module.payment.domain.Entitlement;
 import com.habeshadrive.theorytest.module.payment.domain.Payment;
@@ -15,7 +16,6 @@ import com.habeshadrive.theorytest.module.payment.repository.PaymentRepository;
 import com.habeshadrive.theorytest.module.payment.repository.PaymentVerificationRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -37,6 +37,7 @@ public class PaymentFinalizationService {
     private final PaymentVerificationRepository paymentVerificationRepository;
     private final EntitlementRepository entitlementRepository;
     private final BillingProperties billingProperties;
+    private final TransactionLocks transactionLocks;
 
     public enum ResultSource { DIRECT_RESPONSE, WEBHOOK, POLLER }
 
@@ -154,10 +155,14 @@ public class PaymentFinalizationService {
             return FinalizationResult.retryableFailure("missing_receipt_identifier");
         }
 
-        // Step 7: Pre-check receipt ownership before attempting DB claim
+        // Step 7: Receipt ownership. The claim (provider_transaction_id) is only written at commit, so two
+        // learners sending the same receipt at the same moment would both pass a plain check and the second
+        // would fail at commit with a unique-index error. The receipt lock makes the second one wait here;
+        // its check then sees the first claim and sends the payment to admin review.
         Long paymentMethodId = payment.getPaymentMethodRef() != null
                 ? payment.getPaymentMethodRef().getId() : null;
         if (paymentMethodId != null) {
+            transactionLocks.lock("receipt:" + paymentMethodId + ":" + canonicalTxId);
             Optional<Payment> existingHolder = paymentRepository
                     .findByProviderTransactionIdAndPaymentMethodRef_Id(canonicalTxId, paymentMethodId);
             if (existingHolder.isPresent()) {
@@ -176,44 +181,30 @@ public class PaymentFinalizationService {
             }
         }
 
-        // Step 11: Atomically claim receipt, finalize payment, create entitlement
-        try {
-            payment.setProviderTransactionId(canonicalTxId);
-            payment.setGatewayReference(result.getRequestId());
-            payment.setStatus("succeeded");
-            payment.setPaidAt(dbNow);
-            payment.setVerificationCompletedAt(dbNow);
+        // Step 11: Claim receipt, finalize payment, create entitlement. The receipt lock above (held until
+        // commit) means no other transaction can claim this receipt in between; the unique index
+        // ux_payments_method_reference remains the last line of defence.
+        payment.setProviderTransactionId(canonicalTxId);
+        payment.setGatewayReference(result.getRequestId());
+        payment.setStatus("succeeded");
+        payment.setPaidAt(dbNow);
+        payment.setVerificationCompletedAt(dbNow);
 
-            verification.setCanonicalTransactionId(canonicalTxId);
-            verification.setTerminalOutcome("auto_succeeded");
-            verification.setTerminalAppliedAt(dbNow);
-            verification.setCompletedAt(dbNow);
-            verification.setProviderProcessingStatus("completed");
+        verification.setCanonicalTransactionId(canonicalTxId);
+        verification.setTerminalOutcome("auto_succeeded");
+        verification.setTerminalAppliedAt(dbNow);
+        verification.setCompletedAt(dbNow);
+        verification.setProviderProcessingStatus("completed");
 
-            // Step 12: Create or renew entitlement
-            Entitlement entitlement = activateOrExtendEntitlement(payment, dbNow);
-            payment.setEntitlement(entitlement);
+        // Step 12: Create or renew entitlement
+        Entitlement entitlement = activateOrExtendEntitlement(payment, dbNow);
+        payment.setEntitlement(entitlement);
 
-            paymentRepository.save(payment);
-            paymentVerificationRepository.save(verification);
+        paymentRepository.save(payment);
+        paymentVerificationRepository.save(verification);
 
-            log.info("Payment {} succeeded — entitlement {}, txId={}", payment.getId(), entitlement.getId(), canonicalTxId);
-            return FinalizationResult.succeeded();
-
-        } catch (DataIntegrityViolationException dup) {
-            // Race: another TX claimed this receipt between our pre-check and save
-            log.warn("Receipt {} claimed concurrently for payment {} — checking ownership", canonicalTxId, payment.getId());
-            if (paymentMethodId != null) {
-                Optional<Payment> winner = paymentRepository
-                        .findByProviderTransactionIdAndPaymentMethodRef_Id(canonicalTxId, paymentMethodId);
-                if (winner.isPresent() && winner.get().getId().equals(payment.getId())) {
-                    return FinalizationResult.alreadyApplied();
-                }
-            }
-            finalizeReview(payment, verification, "duplicate_receipt_consumed",
-                    Map.of("transactionId", canonicalTxId));
-            return FinalizationResult.reviewRequired("duplicate_receipt_consumed");
-        }
+        log.info("Payment {} succeeded — entitlement {}, txId={}", payment.getId(), entitlement.getId(), canonicalTxId);
+        return FinalizationResult.succeeded();
     }
 
     /**
@@ -491,6 +482,10 @@ public class PaymentFinalizationService {
 
         Short durationMonths = payment.getDurationMonthsSnapshot();
         boolean isLifetime = "LIFETIME".equals(payment.getSubscriptionPeriodSnapshot()) || durationMonths == null;
+
+        // Two payments of one user finishing at the same moment must not both extend from the same expiry
+        // (or both create a first entitlement): the second waits here and then reads the first one's result.
+        transactionLocks.lock("entitlement:" + payment.getUserId() + ":" + jurisdictionId);
 
         Entitlement existing = (jurisdictionId != null)
                 ? entitlementRepository.findActiveEntitlementIgnoringExpiration(payment.getUserId(), jurisdictionId)
