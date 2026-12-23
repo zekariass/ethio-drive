@@ -6,6 +6,8 @@ Written 2026-12-23. Facts that change often (release numbers, counts, open items
 
 > **The GitHub repository is public.** Never commit a secret, password, private key, `.env` file or service-account key. This handbook names variables and file locations only, never their values.
 
+> **Looking for how to do something** (deploy, roll back, import content, publish a release, restore a backup, add a staff member …)? Go straight to [§19 Step-by-step procedures](#19-step-by-step-procedures-runbooks). The other sections explain how things work.
+
 ---
 
 ## Contents
@@ -28,6 +30,7 @@ Written 2026-12-23. Facts that change often (release numbers, counts, open items
 16. [Working conventions](#16-working-conventions)
 17. [Handover checklist (accounts and access)](#17-handover-checklist-accounts-and-access)
 18. [Glossary](#18-glossary)
+19. [Step-by-step procedures (runbooks)](#19-step-by-step-procedures-runbooks)
 
 ---
 
@@ -219,7 +222,7 @@ cp .env.example .env          # fill in DB_URL, DB_USERNAME, DB_PASSWORD, JWT_SE
 - Without `LICENSE_SIGNING_PRIVATE_KEY`, a development licence key is generated into `zey-drive-be/.dev-license-key` (git-ignored). Its public key is in `_handoff/dev-license-public-key.txt`.
 - A fresh database has a **seeded admin** (`admin@zeydrive.com`, created by migration V2 with a well-known default password). Fine locally; it was changed in production.
 - Swagger UI locally: `http://localhost:8085/swagger-ui.html`.
-- Tests: `./mvnw test` (on Windows with a space in the JDK path: `JAVA_HOME="/c/Program Files/Java/jdk-21" ./mvnw -q -o test`). About 274 tests at the time of writing. If a `-q` run fails to compile, run again without `-q`. The full-context test only runs when `DB_URL` is set.
+- Tests: `./mvnw test` (on Windows with a space in the JDK path: `JAVA_HOME="/c/Program Files/Java/jdk-21" ./mvnw -q -o test`). About 315 tests at the time of writing. If a `-q` run fails to compile, run again without `-q`. The full-context test only runs when `DB_URL` is set.
 
 ### 5.4 Loading content locally
 
@@ -259,7 +262,7 @@ The app uses native modules, so it needs a **development client** build (not Exp
 - Start Metro: `EXPO_PUBLIC_APP_ENV=development CI=1 npx expo start --dev-client --port 8090 --clear`. Port 8090 was chosen because 8081/8082 were taken on the original PC.
 - Phone over USB or wireless adb: `adb reverse tcp:8090 tcp:8090` (and `tcp:8085` if the app should reach a local backend at `http://localhost:8085`), then open the dev client and enter `http://localhost:8090`. The current dev client's link scheme is `exp+zey-drive://` (older notes say `exp+ethio-drive://`, which only matches an old build).
 - Metro's file watcher sometimes misses changes on Windows: restart Metro with `--clear` after syncing a content pack.
-- Unit tests: `npm test` (Jest, about 75 tests).
+- Unit tests: `npm test` (Jest, about 84 tests).
 
 ### 5.7 Content tools
 
@@ -502,9 +505,11 @@ Docker Compose project `zeydrive` (`/opt/zeydrive/app/deploy/docker-compose.yml`
 
 ### 10.2 How deploys are done
 
+Step by step: deploy §19.1, roll back §19.2, without GitHub §19.3, server setup files §19.4. This section explains how it works.
+
 **Normal way: the GitHub Deploy workflow** (`.github/workflows/deploy.yml`). Push to `main`, then GitHub → Actions → **Deploy** → Run workflow, choose `both`, `backend` or `web`, leave *version* empty.
 1. It runs the CI checks on that commit; any failure stops it.
-2. It builds the images on GitHub and pushes them to GitHub's container registry: `ghcr.io/<owner>/zeydrive-backend:<commit>` and `zeydrive-web:<commit>` (free; the server builds nothing, which matters on 4 GB).
+2. It builds the images on GitHub and pushes them to GitHub's container registry: `ghcr.io/<owner>/zeydrive-backend:<commit>` and `zeydrive-web:<commit>` (free; the server builds nothing, which matters on 4 GB). The images are **public**, like the repository: they contain only what is already in the public code (secrets come from `backend.env` when the container starts; the website's build values are public anyway). They can be made private under the owner's GitHub profile → Packages → package → Package settings; the deploy logs in with a token, but that setup has not been tried.
 3. It connects to the server with the deploy key, which can only run `deploy/scripts/ci-deploy.sh`, and passes a short-lived read-only registry token on stdin (not stored).
 4. `ci-deploy.sh`, per service, backend first: pulls the image, sets `BACKEND_IMAGE` / `WEB_IMAGE` in `deploy/.env`, restarts that service only, waits until it is healthy (backend) or answers (website). If not, it puts the previous image back and the run fails. If the backend fails, the website is not touched. It keeps the three newest images per service.
 5. Afterwards: check the changed feature live and record the deploy in `WORKLOG.md`.
@@ -541,6 +546,8 @@ Docker Compose project `zeydrive` (`/opt/zeydrive/app/deploy/docker-compose.yml`
 
 ### 10.3 Updating content in production
 
+Step by step: §19.7–19.11 (backoffice fix, import page, server import, release).
+
 1. Copy the changed content files to `/opt/zeydrive/content/` (keep the same folder structure; verify checksums afterwards).
 2. Dry run, then import (from `/opt/zeydrive/app/deploy`):
    ```bash
@@ -551,6 +558,8 @@ Docker Compose project `zeydrive` (`/opt/zeydrive/app/deploy/docker-compose.yml`
 3. Publish a release in the backoffice (Content → Releases). Phones pick it up within 12 hours on Wi-Fi.
 
 ### 10.4 Backups
+
+Step by step: check and test §19.13, emergency restore §19.14.
 
 - `deploy/scripts/backup.sh` runs from cron at 02:00 as `ubuntu`: `pg_dump` to `deploy/backups/zeydrive-YYYY-MM-DD.sql.gz` (kept 14 days), then rclone copies it to the R2 bucket `zeydrive` (kept 30 days). Log: `/var/log/zeydrive-backup.log`.
 - `deploy/scripts/restore-test.sh` loads the newest dump into a throw-away database, prints row counts and drops it. Run it after any backup change and every few months.
@@ -612,6 +621,8 @@ Values never go in git or in chat. Keep all of these in a password manager the o
 | Production admin login | `/opt/zeydrive/admin-password.txt` | |
 | Store-review account password | owner | remove or rotate after review (§14) |
 | SSH key for the VPS | owner's PC `~/.ssh/zeydrive-vps` | add your own key; don't share keys |
+| GitHub deploy key | GitHub secret `DEPLOY_SSH_KEY` only (no other copy); public half in the server's `authorized_keys`, restricted to `ci-deploy.sh` | replace with §19.17 |
+| Other GitHub Actions secrets | `DEPLOY_HOST`, `DEPLOY_KNOWN_HOSTS` (not secret values, kept as secrets so they stay out of logs) | the registry token is created per run by GitHub |
 | Play service-account key (JSON) | owner's PC, git-ignored (`zey-drive-mobile/google-*-key.json`) | used by `eas submit`; better stored in EAS |
 | Android upload key / Play app signing | EAS credentials / Google Play | `eas credentials -p android` |
 | `SENTRY_AUTH_TOKEN` | EAS secret environment variable | |
@@ -621,7 +632,7 @@ Values never go in git or in chat. Keep all of these in a password manager the o
 
 ## 13. Running the business: backoffice tasks
 
-Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-staff account.
+Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-staff account. Step-by-step versions of these tasks are in [§19](#19-step-by-step-procedures-runbooks) (§19.8–19.12, 19.15, 19.16, 19.18).
 
 - **Staff accounts:** Users → open a user → set the role (`admin`, `data_entry`). Deactivating a user takes effect immediately.
 - **Review queue** (admins): Content → Review. Approve or send back questions, mark staff edits as checked. The badge shows the count.
@@ -707,7 +718,7 @@ When code and documents disagree, the code wins; then fix the document.
 
 The new owner of operations needs access to each of these. The current owner should transfer or share them through a password manager, never by chat or email.
 
-- [ ] GitHub repository `zekariass/ethio-drive` (collaborator or transfer)
+- [ ] GitHub repository `zekariass/ethio-drive` (collaborator or transfer), including its Actions secrets and variables (§10.2) and the container images under the owner's *Packages*
 - [ ] VPS provider account, plus your own SSH key added to `~ubuntu/.ssh/authorized_keys`
 - [ ] Domain registrar and Cloudflare (DNS and R2)
 - [ ] Google Play Console (developer account, app `com.zeydrive.app`)
@@ -740,3 +751,226 @@ The new owner of operations needs access to each of these. The current owner sho
 | Veritas | Ethiopian service that verifies bank and Telebirr transfer receipts |
 | ArifPay | Ethiopian online payment gateway (hosted checkout) |
 | EAS | Expo Application Services: cloud builds and store submission |
+| CI | the GitHub Actions workflow `ci.yml` that checks every push (tests, type checks, build) |
+| Deploy workflow | the hand-started GitHub Actions workflow `deploy.yml` that builds the images and puts them on the server |
+| GHCR | GitHub Container Registry (`ghcr.io`), GitHub's free store for Docker images; holds `zeydrive-backend` and `zeydrive-web` per commit |
+| Dry run | an import that only checks the files and writes nothing |
+| Backoffice edit (import) | an item whose current version was made in the backoffice; an import asks before overwriting it |
+
+---
+
+## 19. Step-by-step procedures (runbooks)
+
+Each procedure says when to use it, what you need, the steps, how to check the result and what to do if it fails. Commands marked *on the server* run after `ssh -i ~/.ssh/zeydrive-vps -o IdentitiesOnly=yes ubuntu@<server>` and `cd /opt/zeydrive/app/deploy`. After every procedure that changes production, add a dated line to `WORKLOG.md`.
+
+### 19.1 Deploy the backend and/or the website (normal way)
+
+When: code in `zey-drive-be/` or `zey-drive-fe/` changed. Needs: push access to the GitHub repository.
+
+1. Commit the change and push it to `main`. Wait for the **CI** run of that push to turn green (GitHub → Actions → CI). If it is red, fix it first; Deploy would stop on the same checks anyway.
+2. If the change adds a database migration (`zey-drive-be/src/main/resources/db/migration/V…`), back up the database first: *on the server* `bash scripts/backup.sh` (§19.13), then check that it printed `backup ok`.
+3. Open GitHub → **Actions** → **Deploy** (left list) → **Run workflow** (right). Branch `main`. *What to deploy*: `backend`, `web` or `both`. Leave *version* empty. Press **Run workflow**.
+   From a terminal instead: `gh workflow run deploy.yml -f target=both`, then `gh run watch`.
+4. Wait about 7 minutes. The run shows four parts: *Checks* (about 1.5 minutes), *Build backend image* and *Build website image* (about 3.5–4 minutes, in parallel), *Deploy to the server* (about 1 minute). The backend restart makes the API unavailable for about 45 seconds; the website for a few seconds. (Times from the first run, 2026-12-23.)
+5. When it is green, open the run's *Deploy to the server* step: it ends with `DEPLOY OK (both <commit>)`, and each service says `live`.
+6. Check by hand:
+   - `https://www.zeydrive.com/am` loads; sign in to `https://www.zeydrive.com/en/backoffice`.
+   - Try the feature you changed.
+   - *On the server* (optional): `docker compose ps` (all `Up`, backend `healthy`), `grep _IMAGE= .env` (shows the new commit id).
+7. Write the WORKLOG entry: what, which commit, which run, what you checked.
+
+If it fails:
+- **Checks failed**: nothing was built or deployed. Open the red job, fix the code, push, run Deploy again.
+- **Build failed**: nothing was deployed. Same as above.
+- **Deploy step failed** with `going back to …`: the new version did not become healthy; the server is running the previous version again. Open the step's log (it includes the last 40 lines of the service log), fix, deploy again.
+- **Deploy step failed** with `Set the DEPLOY_HOST, DEPLOY_SSH_KEY and DEPLOY_KNOWN_HOSTS secrets` or `Permission denied` or `Host key verification failed`: the GitHub secrets or the server key are wrong; see §19.17.
+
+### 19.2 Roll back to an earlier version
+
+When: a deploy went live but the new version misbehaves.
+
+1. Find the commit id of the last good version: GitHub → Actions → Deploy → the last good run shows its commit; or `git log --oneline`. It must be a commit that was deployed with the Deploy workflow (only those have images).
+2. GitHub → Actions → Deploy → Run workflow. *What to deploy*: the part that misbehaves. *Version*: the commit id (short or full). Run.
+3. The checks and builds are skipped; only *Deploy to the server* runs (1–3 minutes).
+4. Check as in §19.1 step 6, and write a WORKLOG entry.
+
+Caution: if the bad version added a database migration, the old backend may refuse to start against the newer database. The script then puts the newer version back and the run fails. In that case fix forward (a new commit) instead of rolling back.
+
+### 19.3 Deploy without GitHub (fallback)
+
+When: GitHub Actions is unavailable, or for an emergency fix. Slower and riskier: the server builds the image itself (the build needs most of the 4 GB).
+
+1. Commit the change.
+2. Copy the source to the server. Simplest: `bash deploy/scripts/push-to-server.sh` from the repository root on your PC (copies `deploy/`, `zey-drive-be/`, `zey-drive-fe/` without secrets; it never touches `deploy/.env` or `deploy/backend.env`). This also makes the server's source copy current, which matters because GitHub deploys do not update it.
+3. *On the server*: make compose use a locally built image again: `cp -p .env .env.before-manual && sed -i '/^BACKEND_IMAGE=/d; /^WEB_IMAGE=/d' .env`.
+4. *On the server*: `docker compose build backend && docker compose up -d backend` (then the same with `web` if needed). One at a time.
+5. Check: `docker compose ps`, `docker compose logs --tail 100 backend` (look for `Started TheoryTestApplication`), the website, the changed feature. WORKLOG entry.
+6. The next GitHub Deploy sets the `_IMAGE` lines again by itself.
+
+### 19.4 Change server setup files (`deploy/`)
+
+When: `deploy/docker-compose.yml`, `deploy/Caddyfile` or a script in `deploy/scripts/` changed. GitHub Deploy does **not** copy these.
+
+1. Commit the change.
+2. *On the server*, back up the file: `mkdir -p /opt/zeydrive/<change>-before.bak && cp -p <file> /opt/zeydrive/<change>-before.bak/`.
+3. From your PC copy just that file, for example `scp -i ~/.ssh/zeydrive-vps deploy/Caddyfile ubuntu@<server>:/opt/zeydrive/app/deploy/Caddyfile`. For scripts, afterwards *on the server*: `sed -i 's/\r$//' scripts/*.sh && chmod +x scripts/*.sh` (Windows line endings break bash).
+4. Check and apply *on the server*:
+   - compose file: `docker compose config -q` (no output = valid), then `docker compose up -d` (recreates only what changed).
+   - Caddyfile: `docker compose exec caddy caddy validate --config /etc/caddy/Caddyfile`, then `docker compose exec caddy caddy reload --config /etc/caddy/Caddyfile`.
+5. Check the sites load. WORKLOG entry.
+
+### 19.5 Change a backend setting or secret (`backend.env`)
+
+When: a key changes (SMS, ZeptoMail, Veritas, ArifPay …) or a switch (`AUTH_*`, `BILLING_*`).
+
+1. *On the server*: `cp -p backend.env /opt/zeydrive/backend.env.before-<change>` (it stays mode 600).
+2. Edit: `nano backend.env`. One `NAME=value` per line, no quotes, no spaces around `=`. Never paste the value into chat, email or the WORKLOG.
+3. Apply: `docker compose up -d backend` (recreates the container with the new values; `restart` would **not** reload them). About a minute of API downtime.
+4. Check: `docker compose ps` shows `healthy` after about a minute; `docker compose logs --tail 50 backend` has no errors; try the feature (for example send yourself an SMS code).
+5. WORKLOG entry: which variable changed (never its value).
+
+Special cases: changing `JWT_SECRET` signs everybody out. **Never** change `LICENSE_SIGNING_PRIVATE_KEY` / `LICENSE_SIGNING_KEY_ID` (§3.4).
+
+### 19.6 Change a public website value
+
+When: `GOOGLE_CLIENT_ID`, the domain, the iOS app link or the default jurisdiction changes. These are baked into the website at build time.
+
+1. *On the server*: change the value in `deploy/.env` (keeps manual builds right).
+2. GitHub → Settings → Secrets and variables → Actions → **Variables**: set the same value (`DOMAIN`, `GOOGLE_CLIENT_ID`, `DEFAULT_JURISDICTION_ID`, `IOS_APP_URL`).
+3. Deploy the website (§19.1, target `web`).
+
+### 19.7 Fix content: which way?
+
+- **A typo or small fix in one question, section or sign** → backoffice (§19.8). Fast, no files.
+- **Many changes, a new chapter, new questions in bulk** → files and import (§19.9 or §19.10).
+- Either way, learners see nothing until a **release** is published (§19.11).
+- Keep the two in step: while the owner works with files, copy any backoffice fix into the files too, or the next import will ask about it (§9.3).
+
+### 19.8 Fix content in the backoffice
+
+1. Sign in at `https://www.zeydrive.com/en/backoffice`.
+2. Content → **Questions**, **Book** or **Traffic signs** → find the item → edit → save.
+   - Content staff: a new or changed question goes to *in review*; an admin approves it in Content → **Review**. Section and sign edits go live in the database at once and appear in Review for an admin to check.
+3. Publish a release (§19.11).
+
+### 19.9 Import content files from the backoffice (the "Import" page)
+
+When: you changed files in `zey-drive-content/` and want them in production without the server command line. Admins only.
+
+1. Check the files locally: from `zey-drive-content`, `node tools/validate-questions.js` (must end without errors).
+2. Make a zip of the `zey-drive-content` folder without `dist/` (Windows: right-click the folder → Send to → Compressed (zipped) folder). Only the changed files are also fine, as long as every picture they use is included or already uploaded.
+3. Backoffice → Content → **Import** → *Choose zip* → **1 · Dry run**. Nothing is written.
+4. Read the result:
+   - **Errors**: fix the files, zip again, dry run again. Import stays locked until the dry run passes.
+   - **Warnings**: read them; they do not block.
+   - **"N item(s) were changed in the backoffice"** (yellow panel): those items were edited in the backoffice after the files last wrote them. Choose **Keep the backoffice version** (they are skipped; copy the fix into the files later) or **Replace with the file version** (the backoffice change is lost; the change log still shows it). Import stays locked until you choose.
+5. **2 · Import** → confirm. It runs in one transaction: all or nothing.
+6. Publish a release (§19.11). Commit the content files to git.
+
+### 19.10 Import content files on the server (command line)
+
+When: you work from the repository and the server, or the browser upload fails (its limit is 50 MB; the whole content folder is about 11 MB, so normally either way works).
+
+1. Check the files locally (`node tools/validate-questions.js`).
+2. Copy the changed files to the server's content copy, keeping the folder structure, for example `scp -i ~/.ssh/zeydrive-vps zey-drive-content/questions/1.1.2.yaml ubuntu@<server>:/opt/zeydrive/content/questions/`. That copy must stay equal to the repository.
+   **Faster for a few files** (a full import took about an hour; a few files take seconds): also put just the changed files, with the same structure, into a separate folder such as `/opt/zeydrive/content-partial/` (include the pictures they use if those are new), and in steps 3 and 4 add `-v /opt/zeydrive/content-partial:/partial:ro` after `run --rm` and use `--content.import.path=/partial`. Delete the folder afterwards.
+3. *On the server*, dry run:
+   ```bash
+   docker compose run --rm backend --spring.profiles.active=import,prod --content.import.path=/content --content.import.dry-run=true
+   ```
+   The end of the output says `DRY RUN OK` or lists `ERROR` lines (file :: code :: reason). Lines starting with `EDITED` are items changed in the backoffice.
+4. Import:
+   ```bash
+   docker compose run --rm backend --spring.profiles.active=import,prod --content.import.path=/content
+   ```
+   If there were `EDITED` lines, add `--content.import.backoffice-edits=keep` (skip them) or `--content.import.backoffice-edits=replace` (overwrite them); without it the import refuses and writes nothing. It ends with `IMPORT OK`.
+5. Publish a release (§19.11). Commit the content files to git. WORKLOG entry.
+
+### 19.11 Publish a content release
+
+1. Backoffice → Content → **Releases** → **Publish new release** (optionally write release notes) → **Publish**.
+2. The new version appears at the top of the list.
+3. The website shows the change at once. Phones download it at their next check (every 12 hours, on Wi-Fi by default). To get it right away on a phone: app → Profile → **Offline content** → **Check for updates** → **Update now**.
+4. Before the next app store build, bundle this release into the app (§11 step 1).
+
+### 19.12 Make someone content staff or admin
+
+Not yet tried end to end in production (at the time of writing). Staff sign in with email and password; the email-code sign-in refuses staff accounts.
+
+1. The person signs in once at `https://www.zeydrive.com/en/login` with **their email** and the 6-digit code they receive. This creates a normal account.
+2. An admin opens Backoffice → **Users**, searches for that email, opens the user, **Role** → `data_entry` (content staff) or `admin` → **Change role**.
+3. The person signs out, goes to the login page, enters the email: it now asks for a password. They choose **Forgot password**, open the email, set a password, and sign in. The backoffice is at `/en/backoffice`.
+4. Check: content staff see only the Content menu; they cannot publish releases or open billing.
+5. To remove access: set the role back to `student`, or **Deactivate** the account (takes effect immediately).
+
+### 19.13 Check last night's backup, prove it can be restored
+
+1. *On the server*: `tail -5 /var/log/zeydrive-backup.log`. Expect `off-server copy ok: r2:zeydrive/zeydrive-<date>.sql.gz` and `backup ok: backups/zeydrive-<date>.sql.gz`. (One `NotImplemented` retry line before it is normal.)
+2. `ls -lh backups/` shows one file per day (about 2 MB each).
+3. Every few months, and after any change to backups: `bash scripts/restore-test.sh`. It loads the newest dump into a temporary database, prints row counts (users, payments, questions, …) and deletes the temporary database. It ends with `restore test OK`. The live database is not touched.
+4. Make a backup by hand (before a risky change): `bash scripts/backup.sh`. It overwrites today's file, which is fine.
+
+### 19.14 Restore the database from a backup (emergency only)
+
+This replaces **all** production data with the backup: everything written since (sign-ups, payments, progress) is lost. Do it only when the database is broken or wrongly changed, and write down why.
+
+1. *On the server*, stop the backend so nothing writes: `docker compose stop backend`.
+2. Save the current state, even if broken: `docker compose exec -T db pg_dump -U zeydrive --no-owner zeydrive | gzip > backups/before-restore-$(date +%F-%H%M).sql.gz`.
+3. Pick the dump: `ls -lh backups/`. If the server's copies are gone, fetch one from R2: `rclone --config /opt/zeydrive/rclone.conf copy r2:zeydrive/zeydrive-<date>.sql.gz backups/`.
+4. Prove that dump works first: `bash scripts/restore-test.sh backups/zeydrive-<date>.sql.gz`.
+5. Replace the database:
+   ```bash
+   docker compose exec -T db psql -U zeydrive -d postgres -c "DROP DATABASE zeydrive" -c "CREATE DATABASE zeydrive OWNER zeydrive"
+   gunzip -c backups/zeydrive-<date>.sql.gz | docker compose exec -T db psql -U zeydrive -v ON_ERROR_STOP=1 -q -d zeydrive
+   ```
+6. Start the backend: `docker compose start backend`; wait until `docker compose ps` shows `healthy`; sign in to the backoffice and look at recent users and payments.
+7. WORKLOG entry: why, which dump, what was lost.
+
+Pictures and published packs live in the `media` volume, not in the dump; they are not affected.
+
+### 19.15 Payments that need an admin
+
+1. Backoffice → Billing → **Payments**. Search by reference, phone, email or transaction id.
+2. Open a payment waiting for review. Compare the receipt (amount, receiver name and number, date) with the receiving account and the package price.
+3. **Approve** gives the learner premium at once; **Reject** asks for a reason (write it so the learner understands it).
+4. Billing → **Payment methods**: keep each receiving account's holder name exactly as it appears on Telebirr and bank receipts; otherwise masked receipts always end up here for review (§3.6). Replace any account marked *placeholder*.
+
+### 19.16 Give or remove premium by hand
+
+1. Backoffice → **Users** → open the user → **Premium access** → **Grant access**: lifetime, or a subscription with start and end dates. No payment row is created.
+2. To end it: change that entitlement's status (for example to canceled). The app keeps premium until its offline lease ends (up to 14 days, 60 for lifetime).
+
+### 19.17 Replace the GitHub deploy key or fix its secrets
+
+When: a deploy fails with `Permission denied`, `Host key verification failed` or missing secrets, or the key may have leaked.
+
+1. On your PC: `ssh-keygen -t ed25519 -N "" -C github-actions-deploy -f ./gh_deploy` (creates `gh_deploy` and `gh_deploy.pub`).
+2. *On the server*: `cp -p ~/.ssh/authorized_keys ~/.ssh/authorized_keys.bak`, then `nano ~/.ssh/authorized_keys`: delete the old line ending in `github-actions-deploy` and add one line: `restrict,command="/opt/zeydrive/app/deploy/scripts/ci-deploy.sh" ` followed by the whole content of `gh_deploy.pub`.
+3. On your PC, in the repository folder: `gh secret set DEPLOY_SSH_KEY < gh_deploy`. If the server address changed: `printf '%s' '<server address>' | gh secret set DEPLOY_HOST` and `ssh-keyscan -t ed25519 <server address> | gh secret set DEPLOY_KNOWN_HOSTS` (check the scanned key against the one you see when you log in).
+4. Delete `gh_deploy` and `gh_deploy.pub` from your PC.
+5. Test: `ssh -i ~/.ssh/zeydrive-vps ubuntu@<server>` still works for you (your own key is a different line), and a Deploy run passes.
+
+### 19.18 Change the exam rules (questions, minutes, pass mark)
+
+1. Backoffice → **Mock tests** → the licence category → set the number of questions, minutes and **Pass mark** → save.
+2. Takes effect for new online mock tests at once; the app gets the new rules with the next content release (§19.11).
+
+### 19.19 Server health, logs and common problems
+
+*On the server*:
+
+| Symptom | Check | Fix |
+|---|---|---|
+| Site or API down | `docker compose ps` | `docker compose up -d` starts anything stopped |
+| API errors | `docker compose logs --tail 200 backend` | look for `ERROR`; a bad setting → §19.5 |
+| Slow or killed services | `docker stats --no-stream`, `free -h` | restart the service; if it repeats, the server needs more memory |
+| Disk full | `df -h`, `docker system df` | `docker image prune -f`; old dumps older than 14 days are deleted by the backup itself |
+| HTTPS certificate | `docker compose logs --tail 50 caddy` | Caddy renews by itself; DNS must still point at the server with the Cloudflare proxy **off** |
+| After a server reboot | `docker compose ps` | containers restart on their own (`restart: unless-stopped`) |
+
+### 19.20 Give a new developer access
+
+1. GitHub: Settings → Collaborators → add their account (they can then push and run Deploy).
+2. Server: they send their **public** SSH key; *on the server* append it as one new line to `~/.ssh/authorized_keys` (no `restrict` prefix for a person). Never share the owner's private key.
+3. Backoffice: create a personal admin account for them (§19.12).
+4. Point them to this handbook, `WORKLOG.md` (last entries) and `ISSUES.md`.
