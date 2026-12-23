@@ -101,6 +101,36 @@ class JwtTokenProviderTest {
     }
 
     @Test
+    @DisplayName("Both tokens of a sign-in carry its session id; guest and older tokens carry none")
+    void sessionId() {
+        String access = provider.generateAccessToken(userId, "a@example.com", "student", 1L, true, "phone", false, "sid-1");
+        String refresh = provider.generateRefreshToken(userId, "sid-1");
+        assertThat(provider.getSessionId(access)).isEqualTo("sid-1");
+        assertThat(provider.getSessionId(refresh)).isEqualTo("sid-1");
+        assertThat(provider.isAccessToken(access)).isTrue();
+        assertThat(provider.isRefreshToken(refresh)).isTrue();
+
+        assertThat(provider.getSessionId(provider.generateRefreshToken(userId))).isNull();
+        assertThat(provider.getSessionId(access())).isNull();
+    }
+
+    @Test
+    @DisplayName("An expired access token still names its owner and session (for logout); a forged one does not")
+    void claimsOfExpiredToken() {
+        Date past = new Date(System.currentTimeMillis() - 60_000);
+        String expired = Jwts.builder().subject(userId.toString()).claim("typ", "access").claim("role", "student")
+                .claim("sid", "sid-9").issuedAt(new Date(past.getTime() - 60_000)).expiration(past)
+                .signWith(key(SECRET)).compact();
+        assertThat(provider.claimsAllowExpired(expired).getSubject()).isEqualTo(userId.toString());
+        assertThat(provider.getSessionId(expired)).isEqualTo("sid-9");
+
+        String forged = Jwts.builder().subject(userId.toString()).claim("sid", "sid-9")
+                .signWith(key("another-secret-another-secret-another-secret-01")).compact();
+        assertThat(provider.claimsAllowExpired(forged)).isNull();
+        assertThat(provider.getSessionId(forged)).isNull();
+    }
+
+    @Test
     @DisplayName("Tokens signed with another key are neither kind")
     void foreignKey() {
         Date now = new Date();

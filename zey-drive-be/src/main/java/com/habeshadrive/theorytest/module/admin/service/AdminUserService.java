@@ -35,6 +35,7 @@ public class AdminUserService {
     private final UserRepository userRepository;
     private final com.habeshadrive.theorytest.module.payment.repository.EntitlementRepository entitlementRepository;
     private final com.habeshadrive.theorytest.module.user.repository.UserJurisdictionRepository userJurisdictionRepository;
+    private final com.habeshadrive.theorytest.module.auth.service.RefreshSessionService refreshSessions;
     
     /**
      * List all users with filtering
@@ -134,6 +135,10 @@ public class AdminUserService {
 
         user.setDeactivatedAt(active ? null : Instant.now());
         user = userRepository.save(user);
+        if (!active) {
+            // End every sign-in session, so reactivating later does not bring old sessions back.
+            refreshSessions.revokeAll(userId);
+        }
         log.info("Admin {} {} user {}", actingAdminId, active ? "reactivated" : "deactivated", userId);
         return toAdminUserDetailResponse(user);
     }

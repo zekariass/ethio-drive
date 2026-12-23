@@ -25,6 +25,7 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.lenient;
 import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
 @ExtendWith(MockitoExtension.class)
@@ -33,6 +34,7 @@ class AdminUserServiceTest {
     @Mock private UserRepository userRepository;
     @Mock private EntitlementRepository entitlementRepository;
     @Mock private UserJurisdictionRepository userJurisdictionRepository;
+    @Mock private com.habeshadrive.theorytest.module.auth.service.RefreshSessionService refreshSessions;
     @InjectMocks private AdminUserService service;
 
     private final UUID admin = UUID.randomUUID();
@@ -71,10 +73,12 @@ class AdminUserServiceTest {
         assertThat(off.getActive()).isFalse();
         assertThat(off.getDeactivatedAt()).isNotNull();
         assertThat(user.isDeactivated()).isTrue();
+        verify(refreshSessions).revokeAll(user.getId()); // deactivating ends every sign-in session
 
         AdminUserDetailResponse on = service.updateUserStatus(admin, user.getId(), new UpdateUserStatusRequest(true));
         assertThat(on.getActive()).isTrue();
         assertThat(user.getDeactivatedAt()).isNull();
+        verify(refreshSessions, times(1)).revokeAll(any()); // reactivating does not
     }
 
     @Test

@@ -34,6 +34,7 @@ public class UserProfileController {
     
     private final UserProfileService userProfileService;
     private final SecurityUtils securityUtils;
+    private final com.habeshadrive.theorytest.security.jwt.JwtTokenProvider jwtTokenProvider;
     
     @GetMapping
     @Operation(summary = "Get current user profile")
@@ -58,9 +59,10 @@ public class UserProfileController {
     @Operation(summary = "Change password")
     public ResponseEntity<ApiResponse<Void>> changePassword(
             @AuthenticationPrincipal UserDetails userDetails,
+            @RequestHeader(value = "Authorization", required = false) String authHeader,
             @Valid @RequestBody ChangePasswordRequest request) {
         UUID userId = securityUtils.getUserIdFromUserDetails(userDetails);
-        userProfileService.changePassword(userId, request);
+        userProfileService.changePassword(userId, request, jwtTokenProvider.getSessionIdFromHeader(authHeader));
         return ResponseEntity.ok(ApiResponse.success(null, "Password successfully changed"));
     }
     

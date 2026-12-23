@@ -56,6 +56,7 @@ class AuthServiceGuestRefreshTest {
     @Mock private SocialTokenVerifierService socialTokenVerifierService;
     @Mock private GuestSessionService guestSessionService;
     @Mock private AuthMethodsService authMethodsService;
+    @Mock private RefreshSessionService refreshSessions;
 
     @InjectMocks
     private AuthService authService;
@@ -237,9 +238,11 @@ class AuthServiceGuestRefreshTest {
         when(jwtTokenProvider.getUserIdFromToken(validToken)).thenReturn(regUserId);
         when(userRepository.findByIdAndDeletedAtIsNull(regUserId)).thenReturn(Optional.of(registeredUser));
         when(userJurisdictionRepository.findByUserIdAndIsActiveTrue(regUserId)).thenReturn(Optional.of(regJurisdiction));
-        when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean())).thenReturn("access");
-        when(jwtTokenProvider.generateRefreshToken(any())).thenReturn("refresh");
+        when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean(), any())).thenReturn("access");
+        when(jwtTokenProvider.generateRefreshToken(any(), any())).thenReturn("refresh");
         when(userLanguageRepository.findByUserId(regUserId)).thenReturn(Collections.emptyList());
+        when(jwtTokenProvider.getSessionId(validToken)).thenReturn("sid-1");
+        when(refreshSessions.renew("sid-1", regUserId)).thenReturn(true);
 
         RefreshTokenRequest request = RefreshTokenRequest.builder().refreshToken(validToken).build();
         AuthResponse response = authService.refreshToken(request);
@@ -265,9 +268,11 @@ class AuthServiceGuestRefreshTest {
         when(jwtTokenProvider.getUserIdFromToken(validToken)).thenReturn(regUserId);
         when(userRepository.findByIdAndDeletedAtIsNull(regUserId)).thenReturn(Optional.of(registeredUser));
         when(userJurisdictionRepository.findByUserIdAndIsActiveTrue(regUserId)).thenReturn(Optional.of(regJurisdiction));
-        when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean())).thenReturn("access");
-        when(jwtTokenProvider.generateRefreshToken(any())).thenReturn("refresh");
+        when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean(), any())).thenReturn("access");
+        when(jwtTokenProvider.generateRefreshToken(any(), any())).thenReturn("refresh");
         when(userLanguageRepository.findByUserId(regUserId)).thenReturn(Collections.emptyList());
+        when(jwtTokenProvider.getSessionId(validToken)).thenReturn("sid-1");
+        when(refreshSessions.renew("sid-1", regUserId)).thenReturn(true);
 
         RefreshTokenRequest request = RefreshTokenRequest.builder().refreshToken(validToken).build();
         AuthResponse response = authService.refreshToken(request);
@@ -356,6 +361,91 @@ class AuthServiceGuestRefreshTest {
         assertThatThrownBy(() -> authService.refreshToken(request))
                 .isInstanceOf(UnauthorizedException.class)
                 .hasMessageContaining("Invalid refresh token");
+    }
+
+    private void stubRegisteredRefresh(String token, UUID regUserId) {
+        UserJurisdiction regJurisdiction = UserJurisdiction.builder()
+                .userId(regUserId).jurisdiction(jurisdiction).isActive(true).build();
+        when(jwtTokenProvider.validateToken(token)).thenReturn(true);
+        when(jwtTokenProvider.getUserIdFromToken(token)).thenReturn(regUserId);
+        when(userRepository.findByIdAndDeletedAtIsNull(regUserId)).thenReturn(Optional.of(registeredUser));
+        lenient().when(userJurisdictionRepository.findByUserIdAndIsActiveTrue(regUserId)).thenReturn(Optional.of(regJurisdiction));
+        lenient().when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean(), any())).thenReturn("access");
+        lenient().when(jwtTokenProvider.generateRefreshToken(any(), any())).thenReturn("refresh");
+        lenient().when(userLanguageRepository.findByUserId(regUserId)).thenReturn(Collections.emptyList());
+    }
+
+    @Test
+    @DisplayName("Refresh continues an active sign-in session and keeps its id")
+    void refresh_activeSession_keepsSessionId() {
+        UUID regUserId = registeredUser.getId();
+        stubRegisteredRefresh("rt", regUserId);
+        when(jwtTokenProvider.getSessionId("rt")).thenReturn("sid-1");
+        when(refreshSessions.renew("sid-1", regUserId)).thenReturn(true);
+
+        authService.refreshToken(RefreshTokenRequest.builder().refreshToken("rt").build());
+
+        verify(jwtTokenProvider).generateRefreshToken(regUserId, "sid-1");
+        verify(refreshSessions, never()).start(any());
+    }
+
+    @Test
+    @DisplayName("Refresh is refused after logout (session revoked)")
+    void refresh_revokedSession_refused() {
+        UUID regUserId = registeredUser.getId();
+        stubRegisteredRefresh("rt", regUserId);
+        when(jwtTokenProvider.getSessionId("rt")).thenReturn("sid-1");
+        when(refreshSessions.renew("sid-1", regUserId)).thenReturn(false);
+
+        assertThatThrownBy(() -> authService.refreshToken(RefreshTokenRequest.builder().refreshToken("rt").build()))
+                .isInstanceOf(UnauthorizedException.class)
+                .hasMessageContaining("Invalid refresh token");
+        verify(jwtTokenProvider, never()).generateRefreshToken(any(), any());
+    }
+
+    @Test
+    @DisplayName("A refresh token from before sessions existed moves to a new session (nobody signed out)")
+    void refresh_tokenWithoutSession_startsOne() {
+        UUID regUserId = registeredUser.getId();
+        stubRegisteredRefresh("old-rt", regUserId);
+        Instant issued = Instant.now().minus(2, java.time.temporal.ChronoUnit.DAYS);
+        when(jwtTokenProvider.getSessionId("old-rt")).thenReturn(null);
+        when(jwtTokenProvider.getIssuedAt("old-rt")).thenReturn(issued);
+        when(refreshSessions.tokenWithoutSessionAllowed(regUserId, issued)).thenReturn(true);
+        when(refreshSessions.start(regUserId)).thenReturn("new-sid");
+
+        authService.refreshToken(RefreshTokenRequest.builder().refreshToken("old-rt").build());
+
+        verify(jwtTokenProvider).generateRefreshToken(regUserId, "new-sid");
+        verify(refreshSessions, never()).renew(any(), any());
+    }
+
+    @Test
+    @DisplayName("A refresh token without a session is refused once the user's tokens were revoked after it")
+    void refresh_tokenWithoutSession_revokedLater_refused() {
+        UUID regUserId = registeredUser.getId();
+        stubRegisteredRefresh("old-rt", regUserId);
+        Instant issued = Instant.now().minus(2, java.time.temporal.ChronoUnit.DAYS);
+        when(jwtTokenProvider.getSessionId("old-rt")).thenReturn(null);
+        when(jwtTokenProvider.getIssuedAt("old-rt")).thenReturn(issued);
+        when(refreshSessions.tokenWithoutSessionAllowed(regUserId, issued)).thenReturn(false);
+
+        assertThatThrownBy(() -> authService.refreshToken(RefreshTokenRequest.builder().refreshToken("old-rt").build()))
+                .isInstanceOf(UnauthorizedException.class)
+                .hasMessageContaining("Invalid refresh token");
+        verify(refreshSessions, never()).start(any());
+    }
+
+    @Test
+    @DisplayName("Logout ends the token's session; an older token without one ends only tokens without a session")
+    void logout_revokesSession() {
+        UUID regUserId = registeredUser.getId();
+        authService.logout(regUserId, "sid-1");
+        verify(refreshSessions).revoke("sid-1", regUserId);
+
+        authService.logout(regUserId, null);
+        verify(refreshSessions).revokeTokensWithoutSession(regUserId);
+        verify(refreshSessions, never()).revokeAll(any());
     }
 
     @Test

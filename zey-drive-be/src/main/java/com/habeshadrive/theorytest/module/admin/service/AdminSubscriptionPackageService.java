@@ -59,6 +59,21 @@ public class AdminSubscriptionPackageService {
         } catch (IllegalArgumentException e) {
             throw new BadRequestException("Invalid billing period: " + e.getMessage());
         }
+        // The period is copied onto payments and entitlements, whose table only accepts N_MONTH / N_YEAR /
+        // LIFETIME in capitals, and access length comes from durationMonths: anything else (MONTHLY, 2_WEEK)
+        // would let a learner pay and then fail to get access.
+        String period = request.getPeriod().trim().toUpperCase();
+        if (!period.matches("LIFETIME|[1-9][0-9]*_(MONTH|YEAR)")) {
+            throw new BadRequestException("Billing period must be N_MONTH, N_YEAR or LIFETIME (for example 3_MONTH)");
+        }
+        if (!period.equals("LIFETIME") && request.getDurationMonths() != null) {
+            int n = Integer.parseInt(period.substring(0, period.indexOf('_')));
+            int months = period.endsWith("_YEAR") ? n * 12 : n;
+            if (request.getDurationMonths() != months) {
+                throw new BadRequestException("durationMonths must be " + months + " for period " + period);
+            }
+        }
+        request.setPeriod(period);
         
         SubscriptionPackage pkg = SubscriptionPackage.builder()
                 .jurisdictionId(request.getJurisdictionId())

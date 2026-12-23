@@ -32,6 +32,13 @@ public final class ReceivingAccountMatcher {
                     hits.add(a);
                 }
             }
+            if (!hits.isEmpty() && masked && !hits.stream().anyMatch(a -> namesMatch(receiverName, a.getAccountHolderName()))) {
+                // A masked phone shows little more than its last 4 digits (every number starts 2519), so a
+                // stranger's number can look like ours. Without the holder name agreeing, an admin confirms.
+                return SettlementAccountMatch.builder().matched(true).ambiguous(false)
+                        .matchConfidence("medium").matchType("masked_account").candidateCount(1)
+                        .reason("receiver_masked_name_unconfirmed").requiresReview(true).build();
+            }
             if (!hits.isEmpty()) {
                 // Several hits are all ours (e.g. two numbers with the same masked form): the money reached us.
                 return SettlementAccountMatch.builder().matched(true).ambiguous(false)

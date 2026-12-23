@@ -548,7 +548,9 @@ public class PaymentFinalizationService {
         if (existing != null) {
             existing.setStatus("expired");
             existing.setAutoRenew(false);
-            entitlementRepository.save(existing);
+            // Written now, not at commit: the new row's INSERT runs immediately (IDENTITY id), and while the
+            // old row is still 'active' it breaks the one-active-entitlement unique index.
+            entitlementRepository.saveAndFlush(existing);
         }
 
         SubscriptionPackage pkg = payment.getSubscriptionPackage();

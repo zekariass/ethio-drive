@@ -64,6 +64,7 @@ class AuthServiceAccountLinkingTest {
     @Mock private SocialTokenVerifierService socialTokenVerifierService;
     @Mock private GuestSessionService guestSessionService;
     @Mock private AuthMethodsService authMethodsService;
+    @Mock private RefreshSessionService refreshSessions;
 
     @InjectMocks
     private AuthService authService;
@@ -117,6 +118,9 @@ class AuthServiceAccountLinkingTest {
         lenient().when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean()))
                 .thenReturn("access-token");
         lenient().when(jwtTokenProvider.generateRefreshToken(any())).thenReturn("refresh-token");
+        lenient().when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean(), any()))
+                .thenReturn("access-token");
+        lenient().when(jwtTokenProvider.generateRefreshToken(any(), any())).thenReturn("refresh-token");
         lenient().when(userLanguageRepository.findByUserId(any())).thenReturn(Collections.emptyList());
     }
 
@@ -362,8 +366,8 @@ class AuthServiceAccountLinkingTest {
             when(emailVerificationService.createEmailVerificationToken(any(UUID.class))).thenReturn("token");
             doNothing().when(authEmailService).sendVerificationEmail(anyString(), anyString());
             when(freeUsageService.createUserFreeUsage(any(UUID.class), anyLong())).thenReturn(null);
-            when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean())).thenReturn("access-token");
-            when(jwtTokenProvider.generateRefreshToken(any())).thenReturn("refresh-token");
+            when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), anyBoolean(), any(), anyBoolean(), any())).thenReturn("access-token");
+            when(jwtTokenProvider.generateRefreshToken(any(), any())).thenReturn("refresh-token");
 
             when(jurisdictionLanguageRepository.findByJurisdictionIdAndIsActiveTrueAndIsPublicTrue(1L))
                     .thenReturn(List.of(publicJl));

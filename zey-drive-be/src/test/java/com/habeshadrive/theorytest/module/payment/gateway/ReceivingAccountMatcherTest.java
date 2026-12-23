@@ -20,9 +20,21 @@ class ReceivingAccountMatcherTest {
     @Test
     void exactAndMaskedNumbersMatch() {
         assertThat(ReceivingAccountMatcher.match("1000123455678", null, ours).isStrictlyMatched()).isTrue();
-        assertThat(ReceivingAccountMatcher.match("1****5678", null, ours).isStrictlyMatched()).isTrue();
-        assertThat(ReceivingAccountMatcher.match("2519****5678", null, ours).isStrictlyMatched()).isTrue();
+        assertThat(ReceivingAccountMatcher.match("1****5678", "Zey Drive PLC", ours).isStrictlyMatched()).isTrue();
+        assertThat(ReceivingAccountMatcher.match("2519****5678", "ZEY DRIVE plc", ours).isStrictlyMatched()).isTrue();
         assertThat(ReceivingAccountMatcher.match("251922225678", null, ours).isStrictlyMatched()).isTrue();
+    }
+
+    @Test
+    void maskedNumberWithoutMatchingNameNeedsReview() {
+        // Only the last 4 digits of a masked phone really count: a stranger's number can look like ours.
+        for (String name : new String[] {null, "Someone Else"}) {
+            SettlementAccountMatch m = ReceivingAccountMatcher.match("2519****5678", name, ours);
+            assertThat(m.getMatched()).isTrue();
+            assertThat(m.getRequiresReview()).isTrue();
+            assertThat(m.isStrictlyMatched()).isFalse();
+            assertThat(m.getReason()).isEqualTo("receiver_masked_name_unconfirmed");
+        }
     }
 
     @Test

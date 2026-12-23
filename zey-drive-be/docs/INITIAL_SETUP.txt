@@ -1,6 +1,0 @@
-Initial setups
-
-1. Create countries and jurisdictions
-2. Create languages
-3. Create jurisdiction languages
-4. Create free usage

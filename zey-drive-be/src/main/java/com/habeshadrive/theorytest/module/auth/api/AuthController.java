@@ -62,12 +62,17 @@ public class AuthController {
 
     @PostMapping("/logout")
     @Operation(summary = "Logout user")
-    public ResponseEntity<ApiResponse<Void>> logout(@RequestHeader("Authorization") String authHeader) {
-        // Extract token and get user ID
-        String token = authHeader.substring(7); // Remove "Bearer " prefix
-        var userId = jwtTokenProvider.getUserIdFromToken(token);
-
-        authService.logout(userId);
+    public ResponseEntity<ApiResponse<Void>> logout(
+            @RequestHeader(value = "Authorization", required = false) String authHeader) {
+        // An access token that expired a moment ago still names its session, so it is accepted here:
+        // logging out only ends that session. Anything else (no token, bad signature, a refresh token)
+        // changes nothing, and logout still answers success so the client can clear its own state.
+        if (authHeader != null && authHeader.startsWith("Bearer ")) {
+            var claims = jwtTokenProvider.claimsAllowExpired(authHeader.substring(7));
+            if (claims != null && JwtTokenProvider.TYPE_ACCESS.equals(JwtTokenProvider.typeOf(claims))) {
+                authService.logout(java.util.UUID.fromString(claims.getSubject()), claims.get(JwtTokenProvider.SESSION_CLAIM, String.class));
+            }
+        }
         return ResponseEntity.ok(ApiResponse.success(null, "Successfully logged out"));
     }
 
@@ -98,10 +103,10 @@ public class AuthController {
     @Operation(summary = "Change password", description = "Change password for the currently authenticated user. Requires valid current password.")
     public ResponseEntity<ApiResponse<Void>> changePassword(
             @AuthenticationPrincipal UserDetails userDetails,
+            @RequestHeader(value = "Authorization", required = false) String authHeader,
             @Valid @RequestBody ChangePasswordRequest request) {
-        log.info(">>>>> Change password request for user: {}", userDetails.getUsername());
         UUID userId = securityUtils.getUserIdFromUserDetails(userDetails);
-        authService.changePassword(userId, request);
+        authService.changePassword(userId, request, jwtTokenProvider.getSessionIdFromHeader(authHeader));
         return ResponseEntity.ok(ApiResponse.success(null, "Password changed successfully"));
     }
 

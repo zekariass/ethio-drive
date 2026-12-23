@@ -52,6 +52,7 @@ public class UserProfileService {
     private final EntitlementRepository entitlementRepository;
     private final PasswordEncoder passwordEncoder;
     private final UserMapper mapper;
+    private final com.habeshadrive.theorytest.module.auth.service.RefreshSessionService refreshSessions;
     
     public UserProfileResponse getUserProfile(UUID userId) {
         User user = userRepository.findByIdAndDeletedAtIsNull(userId)
@@ -148,18 +149,20 @@ public class UserProfileService {
         return getUserProfile(userId);
     }
     
+    /** Changes the password and ends the user's other sign-in sessions (the caller's own session stays). */
     @Transactional
-    public void changePassword(UUID userId, ChangePasswordRequest request) {
+    public void changePassword(UUID userId, ChangePasswordRequest request, String currentSessionId) {
         User user = userRepository.findByIdAndDeletedAtIsNull(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User", "id", userId));
-        
-        if (!passwordEncoder.matches(request.getCurrentPassword(), user.getPassword())) {
+
+        if (user.getPassword() == null || !passwordEncoder.matches(request.getCurrentPassword(), user.getPassword())) {
             throw new UnauthorizedException("Current password is incorrect");
         }
-        
+
         user.setPassword(passwordEncoder.encode(request.getNewPassword()));
         userRepository.save(user);
-        
+        refreshSessions.revokeAllExcept(userId, currentSessionId);
+
         log.info("Password changed for user: {}", userId);
     }
     

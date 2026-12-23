@@ -57,6 +57,7 @@ public class AuthService {
     private final SocialTokenVerifierService socialTokenVerifierService;
     private final GuestSessionService guestSessionService;
     private final AuthMethodsService authMethodsService;
+    private final RefreshSessionService refreshSessions;
 
     @Transactional
     public AuthResponse register(RegisterRequest request) {
@@ -152,11 +153,12 @@ public class AuthService {
             userRepository.flush();
             log.info("Database flush completed for user: {}", user.getId());
 
+            String sessionId = refreshSessions.start(user.getId());
             String accessToken = jwtTokenProvider.generateAccessToken(
                     user.getId(), user.getEmail(), user.getRole(),
-                    request.getJurisdictionId(), user.getEmailVerified()
+                    request.getJurisdictionId(), user.getEmailVerified(), "email", false, sessionId
             );
-            String refreshToken = jwtTokenProvider.generateRefreshToken(user.getId());
+            String refreshToken = jwtTokenProvider.generateRefreshToken(user.getId(), sessionId);
             log.info("JWT tokens generated for user: {}", user.getId());
 
             log.info("User registered successfully: {}", user.getEmail());
@@ -213,12 +215,13 @@ public class AuthService {
                 .findByUserIdAndIsActiveTrue(existingUser.getId())
                 .orElseThrow(() -> new BadRequestException("No active jurisdiction found"));
 
+        String sessionId = refreshSessions.start(existingUser.getId());
         String accessToken = jwtTokenProvider.generateAccessToken(
                 existingUser.getId(), existingUser.getEmail(), existingUser.getRole(),
                 activeJurisdiction.getJurisdiction().getId(), existingUser.getEmailVerified(),
-                existingUser.getAuthProvider(), false
+                existingUser.getAuthProvider(), false, sessionId
         );
-        String refreshToken = jwtTokenProvider.generateRefreshToken(existingUser.getId());
+        String refreshToken = jwtTokenProvider.generateRefreshToken(existingUser.getId(), sessionId);
 
         String message = linkedProvider == AuthProvider.EMAIL_GOOGLE
                 ? "Your email login has been added to your existing Google account."
@@ -281,12 +284,13 @@ public class AuthService {
                 .orElseThrow(() -> new BadRequestException("No active jurisdiction found"));
 
         // Generate tokens
+        String sessionId = refreshSessions.start(user.getId());
         String accessToken = jwtTokenProvider.generateAccessToken(
                 user.getId(), user.getEmail(), user.getRole(),
                 activeJurisdiction.getJurisdiction().getId(), user.getEmailVerified(),
-                user.getAuthProvider(), false
+                user.getAuthProvider(), false, sessionId
         );
-        String refreshToken = jwtTokenProvider.generateRefreshToken(user.getId());
+        String refreshToken = jwtTokenProvider.generateRefreshToken(user.getId(), sessionId);
 
         log.info("User logged in: {}", user.getEmail());
 
@@ -340,7 +344,21 @@ public class AuthService {
             throw new UnauthorizedException("Invalid refresh token");
         }
 
-        // Existing registered-user refresh behavior
+        // The sign-in session must still be active (not logged out, not revoked). Tokens issued before
+        // sessions existed (2026-12-23) carry no session id: they move to a new session, so nobody is
+        // signed out, unless the user's tokens were revoked after this one was issued (password reset or
+        // change, deactivation, logout with an old token, guest upgrade). They all expire within 30 days
+        // of the deploy, after which this fallback can go.
+        String sessionId = jwtTokenProvider.getSessionId(token);
+        if (sessionId == null) {
+            if (!refreshSessions.tokenWithoutSessionAllowed(user.getId(), jwtTokenProvider.getIssuedAt(token))) {
+                throw new UnauthorizedException("Invalid refresh token");
+            }
+            sessionId = refreshSessions.start(user.getId());
+        } else if (!refreshSessions.renew(sessionId, user.getId())) {
+            throw new UnauthorizedException("Invalid refresh token");
+        }
+
         UserJurisdiction activeJurisdiction = userJurisdictionRepository
                 .findByUserIdAndIsActiveTrue(user.getId())
                 .orElseThrow(() -> new BadRequestException("No active jurisdiction found"));
@@ -348,9 +366,9 @@ public class AuthService {
         String accessToken = jwtTokenProvider.generateAccessToken(
                 user.getId(), user.getEmail(), user.getRole(),
                 activeJurisdiction.getJurisdiction().getId(), user.getEmailVerified(),
-                user.getAuthProvider(), false
+                user.getAuthProvider(), false, sessionId
         );
-        String newRefreshToken = jwtTokenProvider.generateRefreshToken(user.getId());
+        String newRefreshToken = jwtTokenProvider.generateRefreshToken(user.getId(), sessionId);
 
         return AuthResponse.builder()
                 .userId(user.getId())
@@ -489,16 +507,20 @@ public class AuthService {
         log.info("Created {} user language records for user {}", jurisdictionLanguages.size(), userId);
     }
 
+    /**
+     * Ends the sign-in session the access token belongs to, so its refresh token stops working. The access
+     * token itself stays valid until it expires (at most 15 minutes). A token from before sessions existed
+     * names no session: then the user's old tokens without a session end, and real sessions on other
+     * devices stay signed in.
+     */
     @Transactional
-    public void logout(UUID userId) {
-        // In a real implementation, you would:
-        // 1. Blacklist the current access token (store in Redis with TTL)
-        // 2. Revoke all refresh tokens for the user
-        // For now, we'll just log the logout
+    public void logout(UUID userId, String sessionId) {
+        if (sessionId != null) {
+            refreshSessions.revoke(sessionId, userId);
+        } else {
+            refreshSessions.revokeTokensWithoutSession(userId);
+        }
         log.info("User logged out: {}", userId);
-
-        // TODO: Implement token blacklisting with Redis
-        // redisTemplate.opsForValue().set("blacklist:" + token, "true", 15, TimeUnit.MINUTES);
     }
 
     @Transactional
@@ -527,6 +549,8 @@ public class AuthService {
         // Update password
         user.setPassword(passwordEncoder.encode(newPassword));
         userRepository.save(user);
+        // Whoever knew the old password may be signed in somewhere: end every session.
+        refreshSessions.revokeAll(userId);
 
         // Mark token as used
         emailVerificationService.markPasswordResetTokenAsUsed(token);
@@ -537,8 +561,12 @@ public class AuthService {
         log.info("Password reset successfully for user: {}", user.getEmail());
     }
 
+    /**
+     * Changes the password. Every other sign-in session of the user ends (whoever knew the old password may
+     * be signed in elsewhere); the session given, the caller's own, stays.
+     */
     @Transactional
-    public void changePassword(UUID userId, ChangePasswordRequest request) {
+    public void changePassword(UUID userId, ChangePasswordRequest request, String currentSessionId) {
         User user = userRepository.findByIdAndDeletedAtIsNull(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User", "id", userId));
 
@@ -571,6 +599,7 @@ public class AuthService {
         // Update password
         user.setPassword(passwordEncoder.encode(request.getNewPassword()));
         userRepository.save(user);
+        refreshSessions.revokeAllExcept(userId, currentSessionId);
 
         // Send confirmation email
         authEmailService.sendPasswordChangedEmail(user.getEmail());
@@ -831,12 +860,11 @@ public class AuthService {
                 }
                 Optional<User> existingEmailUser = userRepository.findActiveByEmailIgnoreCaseForUpdate(request.getEmail().trim());
                 if (existingEmailUser.isPresent() && !existingEmailUser.get().getId().equals(guestUserId)) {
-                    guestSessionService.revokeAllSessions(guestUserId);
-                    guestUser.setDeletedAt(Instant.now());
-                    userRepository.save(guestUser);
-                    log.info("Guest {} upgrade: email already belongs to user {}. Soft-deleted guest and signing in as existing user.",
+                    // Typing an address proves nothing: signing in as its owner here would hand any account
+                    // (staff included) to whoever names its email. The guest has to sign in normally instead.
+                    log.info("Guest {} upgrade refused: the email already belongs to user {}",
                             guestUserId, existingEmailUser.get().getId());
-                    return buildSocialLoginResponse(existingEmailUser.get());
+                    throw new ConflictException("An account with this email already exists. Please sign in instead.");
                 }
                 upgradeToEmail(guestUser, request);
             }
@@ -888,8 +916,10 @@ public class AuthService {
             }
         }
 
-        // Revoke all guest sessions since user is no longer a guest
+        // Revoke all guest sessions since user is no longer a guest. Its guest refresh tokens carry no
+        // session id; without this they would pass as old registered tokens and start a session.
         guestSessionService.revokeAllSessions(guestUserId);
+        refreshSessions.revokeTokensWithoutSession(guestUserId);
 
         userRepository.save(guestUser);
         userRepository.flush();
@@ -898,12 +928,13 @@ public class AuthService {
                 .findByUserIdAndIsActiveTrue(guestUser.getId())
                 .orElseThrow(() -> new BadRequestException("No active jurisdiction found"));
 
+        String sessionId = refreshSessions.start(guestUser.getId());
         String accessToken = jwtTokenProvider.generateAccessToken(
                 guestUser.getId(), guestUser.getEmail(), guestUser.getRole(),
                 activeJurisdiction.getJurisdiction().getId(), guestUser.getEmailVerified(),
-                guestUser.getAuthProvider(), false
+                guestUser.getAuthProvider(), false, sessionId
         );
-        String refreshToken = jwtTokenProvider.generateRefreshToken(guestUser.getId());
+        String refreshToken = jwtTokenProvider.generateRefreshToken(guestUser.getId(), sessionId);
 
         log.info("Guest account {} upgraded to {} provider", guestUser.getId(), guestUser.getAuthProvider());
 
@@ -1034,12 +1065,13 @@ public class AuthService {
                 .findByUserIdAndIsActiveTrue(user.getId())
                 .orElseThrow(() -> new BadRequestException("No active jurisdiction found"));
 
+        String sessionId = refreshSessions.start(user.getId());
         String accessToken = jwtTokenProvider.generateAccessToken(
                 user.getId(), user.getEmail(), user.getRole(),
                 activeJurisdiction.getJurisdiction().getId(), user.getEmailVerified(),
-                user.getAuthProvider(), false
+                user.getAuthProvider(), false, sessionId
         );
-        String refreshToken = jwtTokenProvider.generateRefreshToken(user.getId());
+        String refreshToken = jwtTokenProvider.generateRefreshToken(user.getId(), sessionId);
 
         return AuthResponse.builder()
                 .userId(user.getId())
@@ -1158,12 +1190,13 @@ public class AuthService {
                 .findByUserIdAndIsActiveTrue(existingUser.getId())
                 .orElseThrow(() -> new BadRequestException("No active jurisdiction found"));
 
+        String sessionId = refreshSessions.start(existingUser.getId());
         String accessToken = jwtTokenProvider.generateAccessToken(
                 existingUser.getId(), existingUser.getEmail(), existingUser.getRole(),
                 activeJurisdiction.getJurisdiction().getId(), existingUser.getEmailVerified(),
-                existingUser.getAuthProvider(), false
+                existingUser.getAuthProvider(), false, sessionId
         );
-        String refreshToken = jwtTokenProvider.generateRefreshToken(existingUser.getId());
+        String refreshToken = jwtTokenProvider.generateRefreshToken(existingUser.getId(), sessionId);
 
         return AuthResponse.builder()
                 .userId(existingUser.getId())
@@ -1195,12 +1228,13 @@ public class AuthService {
                 .findByUserIdAndIsActiveTrue(user.getId())
                 .orElseThrow(() -> new BadRequestException("No active jurisdiction found"));
 
+        String sessionId = refreshSessions.start(user.getId());
         String accessToken = jwtTokenProvider.generateAccessToken(
                 user.getId(), user.getEmail(), user.getRole(),
                 activeJurisdiction.getJurisdiction().getId(), user.getEmailVerified(),
-                user.getAuthProvider(), Boolean.TRUE.equals(user.getIsGuest())
+                user.getAuthProvider(), Boolean.TRUE.equals(user.getIsGuest()), sessionId
         );
-        String refreshToken = jwtTokenProvider.generateRefreshToken(user.getId());
+        String refreshToken = jwtTokenProvider.generateRefreshToken(user.getId(), sessionId);
 
         return AuthResponse.builder()
                 .userId(user.getId())

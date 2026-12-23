@@ -1,5 +1,7 @@
 package com.habeshadrive.theorytest.module.admin.service;
 
+import com.habeshadrive.theorytest.common.exception.BadRequestException;
+import com.habeshadrive.theorytest.common.exception.ConflictException;
 import com.habeshadrive.theorytest.common.exception.ResourceNotFoundException;
 import com.habeshadrive.theorytest.module.admin.dto.request.GrantEntitlementRequest;
 import com.habeshadrive.theorytest.module.admin.dto.request.UpdateEntitlementStatusRequest;
@@ -27,6 +29,9 @@ import java.util.stream.Collectors;
 @Transactional(readOnly = true)
 public class AdminEntitlementService {
     
+    /** The statuses the entitlements table accepts (chk_entitlements_status). */
+    private static final List<String> ALLOWED_STATUSES = List.of("active", "expired", "canceled", "past_due", "unpaid");
+
     private final EntitlementRepository entitlementRepository;
     private final UserRepository userRepository;
     private final JurisdictionRepository jurisdictionRepository;
@@ -68,18 +73,43 @@ public class AdminEntitlementService {
                     .orElseThrow(() -> new ResourceNotFoundException("Jurisdiction", "any", "none"));
         }
         
+        // Values must satisfy the table's checks (purchase type, billing period) and its rule of one active
+        // entitlement per user and jurisdiction; breaking either used to surface as a 500.
+        String type = request.getType().trim().toLowerCase();
+        if (!type.equals("subscription") && !type.equals("lifetime")) {
+            throw new BadRequestException("Type must be 'subscription' or 'lifetime'");
+        }
+        boolean lifetime = type.equals("lifetime");
+        if (!lifetime && (request.getExpiresAt() == null || !request.getExpiresAt().isAfter(request.getStartsAt()))) {
+            throw new BadRequestException("A time-limited grant needs an end date after its start date");
+        }
+        Long jurisdictionId = jurisdiction.getId();
+        var current = entitlementRepository.findActiveEntitlementIgnoringExpiration(request.getUserId(), jurisdictionId);
+        if (current.isPresent()) {
+            Entitlement old = current.get();
+            if (old.getExpiresAt() != null && old.getExpiresAt().isBefore(Instant.now())) {
+                // Ran out but was never marked: close it so the new grant can be the active one.
+                old.setStatus("expired");
+                old.setAutoRenew(false);
+                entitlementRepository.saveAndFlush(old);
+            } else {
+                throw new ConflictException("This user already has active access (entitlement " + old.getId()
+                        + "). End or change that entitlement first.");
+            }
+        }
+
         Entitlement entitlement = Entitlement.builder()
                 .userId(request.getUserId())
                 .jurisdiction(jurisdiction)
                 .provider(PaymentProvider.CHAPA)
-                .purchaseType(request.getType()) // subscription or lifetime
-                .billingPeriod(request.getType().equals("lifetime") ? "lifetime" : "manual")
+                .purchaseType(type)
+                .billingPeriod(lifetime ? "lifetime" : null)
                 .status("active")
                 .startsAt(request.getStartsAt())
-                .expiresAt(request.getExpiresAt())
+                .expiresAt(lifetime ? null : request.getExpiresAt())
                 .autoRenew(false)
                 .build();
-        
+
         entitlement = entitlementRepository.save(entitlement);
         
         log.info("Manually granted {} entitlement to user {} - Reason: {}", 
@@ -96,9 +126,24 @@ public class AdminEntitlementService {
         Entitlement entitlement = entitlementRepository.findById(entitlementId)
                 .orElseThrow(() -> new ResourceNotFoundException("Entitlement", "id", entitlementId));
         
-        entitlement.setStatus(request.getStatus());
-        
-        if ("canceled".equalsIgnoreCase(request.getStatus()) || "cancelled".equalsIgnoreCase(request.getStatus()) || "expired".equalsIgnoreCase(request.getStatus())) {
+        String status = request.getStatus().trim().toLowerCase();
+        if (status.equals("cancelled")) {
+            status = "canceled"; // the table only knows the American spelling
+        }
+        if (!ALLOWED_STATUSES.contains(status)) {
+            throw new BadRequestException("Status must be one of " + ALLOWED_STATUSES);
+        }
+        if (status.equals("active") && !"active".equals(entitlement.getStatus())) {
+            Long jurisdictionId = entitlement.getJurisdiction() != null ? entitlement.getJurisdiction().getId() : null;
+            var other = entitlementRepository.findActiveEntitlementIgnoringExpiration(entitlement.getUserId(), jurisdictionId);
+            if (other.isPresent() && !other.get().getId().equals(entitlementId)) {
+                throw new ConflictException("This user already has another active entitlement (" + other.get().getId()
+                        + "). End it first.");
+            }
+        }
+        entitlement.setStatus(status);
+
+        if (!status.equals("active")) {
             entitlement.setAutoRenew(false);
         }
         

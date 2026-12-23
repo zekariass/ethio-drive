@@ -700,7 +700,10 @@ public class BillingService {
      * client sees success even when the notify callback cannot reach this server.
      */
     public PaymentDetailResponse getPaymentStatus(UUID userId, String idOrReference) {
-        Payment payment = (idOrReference.chars().allMatch(Character::isDigit)
+        // Up to 18 digits is an id (fits a long); a longer number is looked up as a reference, not a crash.
+        boolean numericId = !idOrReference.isEmpty() && idOrReference.length() <= 18
+                && idOrReference.chars().allMatch(Character::isDigit);
+        Payment payment = (numericId
                 ? paymentRepository.findById(Long.parseLong(idOrReference))
                 : paymentRepository.findByPaymentReference(idOrReference))
                 .orElseThrow(() -> new ResourceNotFoundException("Payment", "reference", idOrReference));
@@ -723,9 +726,11 @@ public class BillingService {
 
     @Transactional(readOnly = true)
     public List<PaymentDetailResponse> getPaymentHistory(UUID userId, Long jurisdictionId) {
-        return paymentRepository.findByUserIdAndJurisdiction_Id(
-                        userId, jurisdictionId,
-                        org.springframework.data.domain.PageRequest.of(0, 100))
+        var page = org.springframework.data.domain.PageRequest.of(0, 100);
+        // Without a jurisdiction, all of the user's payments (a null id used to match nothing).
+        return (jurisdictionId == null
+                        ? paymentRepository.findByUserId(userId, page)
+                        : paymentRepository.findByUserIdAndJurisdiction_Id(userId, jurisdictionId, page))
                 .stream()
                 .map(this::toPaymentDetailResponse)
                 .collect(Collectors.toList());

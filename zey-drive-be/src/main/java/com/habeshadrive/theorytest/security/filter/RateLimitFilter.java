@@ -1,5 +1,7 @@
 package com.habeshadrive.theorytest.security.filter;
 
+import com.github.benmanes.caffeine.cache.Cache;
+import com.github.benmanes.caffeine.cache.Caffeine;
 import io.github.bucket4j.Bandwidth;
 import io.github.bucket4j.Bucket;
 import io.github.bucket4j.Refill;
@@ -13,9 +15,8 @@ import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 
 import java.io.IOException;
+import java.net.InetAddress;
 import java.time.Duration;
-import java.util.Map;
-import java.util.concurrent.ConcurrentHashMap;
 
 @Slf4j
 @Component
@@ -27,8 +28,14 @@ public class RateLimitFilter extends OncePerRequestFilter {
     @Value("${app.rate-limit.api-requests-per-minute}")
     private int apiRequestsPerMinute;
     
-    private final Map<String, Bucket> authBuckets = new ConcurrentHashMap<>();
-    private final Map<String, Bucket> apiBuckets = new ConcurrentHashMap<>();
+    // One bucket per client IP. Buckets idle for 10 minutes are dropped (a full minute's refill has long
+    // happened by then), so memory stays bounded however many addresses call us.
+    private final Cache<String, Bucket> authBuckets = newBucketCache();
+    private final Cache<String, Bucket> apiBuckets = newBucketCache();
+
+    private static Cache<String, Bucket> newBucketCache() {
+        return Caffeine.newBuilder().expireAfterAccess(Duration.ofMinutes(10)).maximumSize(200_000).build();
+    }
     
     @Override
     protected void doFilterInternal(HttpServletRequest request, 
@@ -42,9 +49,9 @@ public class RateLimitFilter extends OncePerRequestFilter {
         // launch, so they use the general bucket (users behind a carrier NAT share one IP).
         if (path.startsWith("/api/v1/auth") && !path.startsWith("/api/v1/auth/methods")
                 && !path.startsWith("/api/v1/auth/refresh")) {
-            bucket = authBuckets.computeIfAbsent(clientIp, k -> createBucket(authRequestsPerMinute));
+            bucket = authBuckets.get(clientIp, k -> createBucket(authRequestsPerMinute));
         } else {
-            bucket = apiBuckets.computeIfAbsent(clientIp, k -> createBucket(apiRequestsPerMinute));
+            bucket = apiBuckets.get(clientIp, k -> createBucket(apiRequestsPerMinute));
         }
         
         if (bucket.tryConsume(1)) {
@@ -60,11 +67,37 @@ public class RateLimitFilter extends OncePerRequestFilter {
         return Bucket.builder().addLimit(limit).build();
     }
     
-    private String getClientIP(HttpServletRequest request) {
+    /**
+     * The caller's IP. X-Forwarded-For is believed only when the request came from our own proxy (Caddy, on
+     * the private Docker network), and then only its last entry: the address the proxy itself saw. Earlier
+     * entries are written by the client and could be anything, which would let a caller pick a fresh
+     * bucket for every request.
+     */
+    static String getClientIP(HttpServletRequest request) {
+        String remote = request.getRemoteAddr();
         String xfHeader = request.getHeader("X-Forwarded-For");
-        if (xfHeader == null) {
-            return request.getRemoteAddr();
+        if (xfHeader == null || xfHeader.isBlank() || !isPrivateAddress(remote)) {
+            return remote;
         }
-        return xfHeader.split(",")[0];
+        String[] hops = xfHeader.split(",");
+        if (hops.length == 0) { // the header was only commas
+            return remote;
+        }
+        String last = hops[hops.length - 1].trim();
+        return last.isEmpty() ? remote : last;
+    }
+
+    private static boolean isPrivateAddress(String ip) {
+        // Only IP literals are parsed, so getByName never does a DNS lookup here.
+        if (ip == null || !ip.matches("[0-9A-Fa-f:.]+")) {
+            return false;
+        }
+        try {
+            InetAddress a = InetAddress.getByName(ip);
+            return a.isLoopbackAddress() || a.isSiteLocalAddress() || a.isLinkLocalAddress()
+                    || (a.getAddress().length == 16 && (a.getAddress()[0] & 0xfe) == 0xfc); // IPv6 unique local
+        } catch (java.net.UnknownHostException e) {
+            return false;
+        }
     }
 }

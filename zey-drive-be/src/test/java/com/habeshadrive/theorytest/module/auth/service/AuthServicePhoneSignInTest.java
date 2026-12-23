@@ -52,6 +52,7 @@ class AuthServicePhoneSignInTest {
     @Mock private SocialTokenVerifierService socialTokenVerifierService;
     @Mock private GuestSessionService guestSessionService;
     @Mock private AuthMethodsService authMethodsService;
+    @Mock private RefreshSessionService refreshSessions;
 
     @InjectMocks
     private AuthService authService;
@@ -99,6 +100,9 @@ class AuthServicePhoneSignInTest {
         lenient().when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), any(Boolean.class), any(), any(Boolean.class)))
                 .thenReturn("access");
         lenient().when(jwtTokenProvider.generateRefreshToken(any())).thenReturn("refresh");
+        lenient().when(jwtTokenProvider.generateAccessToken(any(), any(), any(), any(), any(Boolean.class), any(), any(Boolean.class), any()))
+                .thenReturn("access");
+        lenient().when(jwtTokenProvider.generateRefreshToken(any(), any())).thenReturn("refresh");
     }
 
     @Test
