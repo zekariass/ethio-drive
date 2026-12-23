@@ -88,6 +88,10 @@ public class Payment {
     @Column(name = "duration_months_snapshot")
     private Short durationMonthsSnapshot;
 
+    /** The package's length in days, for an N_DAY package (V11). */
+    @Column(name = "duration_days_snapshot")
+    private Short durationDaysSnapshot;
+
     @Type(JsonBinaryType.class)
     @Column(name = "payment_instruction_snapshot", columnDefinition = "jsonb")
     private Map<String, Object> paymentInstructionSnapshot;

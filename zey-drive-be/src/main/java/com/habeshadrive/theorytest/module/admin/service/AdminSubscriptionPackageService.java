@@ -59,14 +59,27 @@ public class AdminSubscriptionPackageService {
         } catch (IllegalArgumentException e) {
             throw new BadRequestException("Invalid billing period: " + e.getMessage());
         }
-        // The period is copied onto payments and entitlements, whose table only accepts N_MONTH / N_YEAR /
-        // LIFETIME in capitals, and access length comes from durationMonths: anything else (MONTHLY, 2_WEEK)
-        // would let a learner pay and then fail to get access.
+        // The period is copied onto payments and entitlements, whose table only accepts N_DAY / N_MONTH /
+        // N_YEAR / LIFETIME in capitals, and access length comes from durationMonths or durationDays:
+        // anything else (MONTHLY, 2_WEEK) would let a learner pay and then fail to get access.
         String period = request.getPeriod().trim().toUpperCase();
-        if (!period.matches("LIFETIME|[1-9][0-9]*_(MONTH|YEAR)")) {
-            throw new BadRequestException("Billing period must be N_MONTH, N_YEAR or LIFETIME (for example 3_MONTH)");
+        if (!period.matches("LIFETIME|[1-9][0-9]*_(MONTH|YEAR)|[1-9][0-9]{0,2}_DAY")) {
+            throw new BadRequestException("Billing period must be N_DAY (up to 999), N_MONTH, N_YEAR or LIFETIME (for example 7_DAY or 3_MONTH)");
         }
-        if (!period.equals("LIFETIME") && request.getDurationMonths() != null) {
+        Short durationDays = null;
+        if (period.endsWith("_DAY")) {
+            short days = Short.parseShort(period.substring(0, period.indexOf('_')));
+            if (request.getDurationMonths() != null) {
+                throw new BadRequestException("A day package (" + period + ") must not have durationMonths");
+            }
+            if (request.getDurationDays() != null && request.getDurationDays() != days) {
+                throw new BadRequestException("durationDays must be " + days + " for period " + period);
+            }
+            durationDays = days;
+        } else if (request.getDurationDays() != null) {
+            throw new BadRequestException("durationDays is only for N_DAY packages");
+        }
+        if (!period.equals("LIFETIME") && !period.endsWith("_DAY") && request.getDurationMonths() != null) {
             int n = Integer.parseInt(period.substring(0, period.indexOf('_')));
             int months = period.endsWith("_YEAR") ? n * 12 : n;
             if (request.getDurationMonths() != months) {
@@ -81,6 +94,7 @@ public class AdminSubscriptionPackageService {
                 .amountMinor(request.getAmountMinor())
                 .currency(request.getCurrency() != null ? request.getCurrency() : "ETB")
                 .durationMonths(request.getDurationMonths())
+                .durationDays(durationDays)
                 .sortOrder(request.getSortOrder() != null ? request.getSortOrder() : 0)
                 .badge(request.getBadge())
                 .availableFrom(request.getAvailableFrom())
@@ -206,11 +220,18 @@ public class AdminSubscriptionPackageService {
             throw new BadRequestException("offlineLeaseDays must be at least 1");
         }
         boolean lifetime = "LIFETIME".equalsIgnoreCase(pkg.getPeriod());
-        if (lifetime && pkg.getDurationMonths() != null) {
+        boolean days = pkg.getPeriod() != null && pkg.getPeriod().toUpperCase().endsWith("_DAY");
+        if (lifetime && (pkg.getDurationMonths() != null || pkg.getDurationDays() != null)) {
             throw new BadRequestException("A LIFETIME package must not have durationMonths");
         }
-        if (!lifetime && pkg.getDurationMonths() == null) {
-            throw new BadRequestException("durationMonths is required unless period is LIFETIME");
+        if (days && pkg.getDurationMonths() != null) {
+            throw new BadRequestException("A day package (" + pkg.getPeriod() + ") must not have durationMonths");
+        }
+        if (days && pkg.getDurationDays() == null) {
+            throw new BadRequestException("durationDays is required for a day package");
+        }
+        if (!lifetime && !days && pkg.getDurationMonths() == null) {
+            throw new BadRequestException("durationMonths is required unless period is LIFETIME or N_DAY");
         }
     }
 
@@ -351,6 +372,7 @@ public class AdminSubscriptionPackageService {
                         com.habeshadrive.theorytest.module.payment.domain.SubscriptionPackageTranslation::getFeaturesMd))
                 .translations(translationService.toMap(pkg, TranslationDescriptors.SUBSCRIPTION_PACKAGES))
                 .durationMonths(pkg.getDurationMonths())
+                .durationDays(pkg.getDurationDays())
                 .sortOrder(pkg.getSortOrder())
                 .badge(pkg.getBadge())
                 .availableFrom(pkg.getAvailableFrom())

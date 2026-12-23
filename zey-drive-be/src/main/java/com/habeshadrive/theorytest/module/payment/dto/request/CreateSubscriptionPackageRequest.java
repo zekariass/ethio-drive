@@ -53,8 +53,11 @@ public class CreateSubscriptionPackageRequest {
     
     private Instant saleExpireAt;
     
-    /** Duration in months; null = lifetime */
+    /** Duration in months; null = lifetime or an N_DAY package */
     private Short durationMonths;
+
+    /** Duration in days for an N_DAY package; optional (taken from the period), must match it if given */
+    private Short durationDays;
 
     private Integer sortOrder;
 

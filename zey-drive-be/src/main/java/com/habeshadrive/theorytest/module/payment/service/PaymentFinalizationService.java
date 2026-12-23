@@ -467,6 +467,13 @@ public class PaymentFinalizationService {
         return "veritas".equalsIgnoreCase(payment.getVerificationMode()) ? PaymentProvider.VERITAS : PaymentProvider.VERIFY_ET;
     }
 
+    /** End of a paid period: N days for an N_DAY package, otherwise N calendar months (UTC). */
+    static Instant periodEnd(Instant from, Short months, Short days) {
+        return days != null
+                ? from.plus(java.time.Duration.ofDays(days))
+                : from.atZone(ZoneOffset.UTC).plusMonths(months).toInstant();
+    }
+
     private Entitlement activateOrExtendEntitlement(Payment payment, Instant paidAt) {
         Long jurisdictionId = payment.getJurisdiction() != null ? payment.getJurisdiction().getId() : null;
         return activateOrExtendEntitlementForJurisdiction(payment, jurisdictionId, paidAt, transferProvider(payment));
@@ -481,7 +488,9 @@ public class PaymentFinalizationService {
             Payment payment, Long jurisdictionId, Instant paidAt, PaymentProvider provider) {
 
         Short durationMonths = payment.getDurationMonthsSnapshot();
-        boolean isLifetime = "LIFETIME".equals(payment.getSubscriptionPeriodSnapshot()) || durationMonths == null;
+        Short durationDays = payment.getDurationDaysSnapshot();
+        boolean isLifetime = "LIFETIME".equals(payment.getSubscriptionPeriodSnapshot())
+                || (durationMonths == null && durationDays == null);
 
         // Two payments of one user finishing at the same moment must not both extend from the same expiry
         // (or both create a first entitlement): the second waits here and then reads the first one's result.
@@ -512,7 +521,7 @@ public class PaymentFinalizationService {
                     ? existing.getExpiresAt()
                     : paidAt;
             currentPeriodStart = renewalStart;
-            currentPeriodEnd = renewalStart.atZone(ZoneOffset.UTC).plusMonths(durationMonths).toInstant();
+            currentPeriodEnd = periodEnd(renewalStart, durationMonths, durationDays);
             expiresAt = currentPeriodEnd;
             startsAt = existing.getStartsAt();
 
@@ -536,7 +545,7 @@ public class PaymentFinalizationService {
             currentPeriodEnd = null;
             expiresAt = null;
         } else {
-            currentPeriodEnd = paidAt.atZone(ZoneOffset.UTC).plusMonths(durationMonths).toInstant();
+            currentPeriodEnd = periodEnd(paidAt, durationMonths, durationDays);
             expiresAt = currentPeriodEnd;
         }
 

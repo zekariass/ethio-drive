@@ -252,6 +252,7 @@ public class BillingService {
                 .status("initiated")
                 .subscriptionPeriodSnapshot(pkg.getPeriod())
                 .durationMonthsSnapshot(pkg.getDurationMonths())
+                .durationDaysSnapshot(pkg.getDurationDays())
                 .build();
         payment = paymentRepository.save(payment);
         log.info("Created payment {} for user {} (ONLINE_PAYMENT, method={})",
@@ -322,6 +323,7 @@ public class BillingService {
                 .verificationMode(verificationMode())
                 .subscriptionPeriodSnapshot(pkg.getPeriod())
                 .durationMonthsSnapshot(pkg.getDurationMonths())
+                .durationDaysSnapshot(pkg.getDurationDays())
                 .paymentInstructionSnapshot(instructionSnapshot)
                 .paymentExpiresAt(expiresAt)
                 .idempotencyKey(request.getIdempotencyKey())
@@ -749,6 +751,7 @@ public class BillingService {
                 .currency(payment.getCurrency())
                 .subscriptionPeriodSnapshot(payment.getSubscriptionPeriodSnapshot())
                 .durationMonthsSnapshot(payment.getDurationMonthsSnapshot())
+                .durationDaysSnapshot(payment.getDurationDaysSnapshot())
                 .paymentInstructions(method != null ? method.getPaymentInstructions() : null)
                 .checkoutUrl(checkoutUrl)
                 .method(payment.getCheckoutMethod())
@@ -768,6 +771,7 @@ public class BillingService {
                 .currency(payment.getCurrency())
                 .subscriptionPeriodSnapshot(payment.getSubscriptionPeriodSnapshot())
                 .durationMonthsSnapshot(payment.getDurationMonthsSnapshot())
+                .durationDaysSnapshot(payment.getDurationDaysSnapshot())
                 .gatewayReference(payment.getGatewayReference())
                 .providerTransactionId(payment.getProviderTransactionId())
                 .verificationMode(payment.getVerificationMode())

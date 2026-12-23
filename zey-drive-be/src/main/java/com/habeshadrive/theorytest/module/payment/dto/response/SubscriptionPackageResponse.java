@@ -33,6 +33,8 @@ public class SubscriptionPackageResponse {
     private BigDecimal saleValue;
     private Instant saleExpireAt;
     private Short durationMonths;
+    /** Length in days for an N_DAY package (then durationMonths is null). */
+    private Short durationDays;
     private Integer sortOrder;
     private String badge;
     private Instant availableFrom;

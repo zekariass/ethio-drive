@@ -24,6 +24,7 @@ public class PaymentDetailResponse {
     private String currency;
     private String subscriptionPeriodSnapshot;
     private Short durationMonthsSnapshot;
+    private Short durationDaysSnapshot;
     private String paymentInstructions;
     private String checkoutUrl;
     /** ARIFPAY_CHECKOUT | ARIFPAY_TELEBIRR | CHAPA; null for manual transfers. */

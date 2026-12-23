@@ -132,6 +132,7 @@ public class AdminPaymentVerificationService {
                         ? payment.getSubscriptionPackage().getCode() : null)
                 .subscriptionPeriodSnapshot(payment.getSubscriptionPeriodSnapshot())
                 .durationMonthsSnapshot(payment.getDurationMonthsSnapshot())
+                .durationDaysSnapshot(payment.getDurationDaysSnapshot())
                 .verificationMode(payment.getVerificationMode())
                 .providerTransactionId(payment.getProviderTransactionId())
                 .gatewayReference(payment.getGatewayReference())

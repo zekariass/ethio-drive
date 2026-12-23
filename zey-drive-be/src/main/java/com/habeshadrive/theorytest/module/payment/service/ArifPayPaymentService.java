@@ -119,6 +119,7 @@ public class ArifPayPaymentService {
                 .status("initiated")
                 .subscriptionPeriodSnapshot(pkg.getPeriod())
                 .durationMonthsSnapshot(pkg.getDurationMonths())
+                .durationDaysSnapshot(pkg.getDurationDays())
                 .paymentExpiresAt(expiresAt)
                 .paymentInstructionSnapshot(snapshot)
                 .build();

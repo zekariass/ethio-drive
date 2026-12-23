@@ -53,12 +53,16 @@ public class SubscriptionPackage implements Translatable<SubscriptionPackageTran
     @Builder.Default
     private String currency = "ETB";
 
-    /** 1_MONTH, 6_MONTH, 1_YEAR, LIFETIME ... */
+    /** 1_MONTH, 6_MONTH, 1_YEAR, 7_DAY, LIFETIME ... */
     @Column(nullable = false, length = 20)
     private String period;
 
     @Column(name = "duration_months")
     private Short durationMonths;
+
+    /** Set instead of durationMonths for an N_DAY package (V11). */
+    @Column(name = "duration_days")
+    private Short durationDays;
 
     @Column(name = "is_active", nullable = false)
     @Builder.Default
@@ -135,7 +139,7 @@ public class SubscriptionPackage implements Translatable<SubscriptionPackageTran
     }
 
     public boolean isLifetime() {
-        return "LIFETIME".equalsIgnoreCase(period) || durationMonths == null;
+        return "LIFETIME".equalsIgnoreCase(period) || (durationMonths == null && durationDays == null);
     }
 
     /**

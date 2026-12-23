@@ -93,6 +93,7 @@ public class SubscriptionPackagePublicService {
                 .featuresMd(contentText.packageFeatures(pkg))
                 .fallback(contentText.packageFallback(pkg))
                 .durationMonths(pkg.getDurationMonths())
+                .durationDays(pkg.getDurationDays())
                 .sortOrder(pkg.getSortOrder())
                 .badge(pkg.getBadge())
                 .availableFrom(pkg.getAvailableFrom())

@@ -35,6 +35,7 @@ public class AdminPaymentListResponse {
     private String subscriptionPackageCode;
     private String subscriptionPeriodSnapshot;
     private Short durationMonthsSnapshot;
+    private Short durationDaysSnapshot;
     private String verificationMode;
     private String providerTransactionId;
     private String gatewayReference;

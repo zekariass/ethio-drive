@@ -87,6 +87,45 @@ class ArifPayFinalizationTest {
     }
 
     @Test
+    void dayPackageGivesExactlyThatManyDays() {
+        pkg.setPeriod("7_DAY");
+        pkg.setDurationMonths(null);
+        pkg.setDurationDays((short) 7);
+        payment.setSubscriptionPeriodSnapshot("7_DAY");
+        payment.setDurationMonthsSnapshot(null);
+        payment.setDurationDaysSnapshot((short) 7);
+        Instant before = Instant.now();
+        assertThat(svc.applyOnlineGatewayResult(50L, st("succeeded", 60000L), PaymentProvider.ARIFPAY).isSucceeded()).isTrue();
+        ArgumentCaptor<Entitlement> cap = ArgumentCaptor.forClass(Entitlement.class);
+        verify(entitlementRepo).save(cap.capture());
+        assertThat(cap.getValue().getPurchaseType()).isEqualTo("subscription");
+        assertThat(cap.getValue().getBillingPeriod()).isEqualTo("7_DAY");
+        assertThat(cap.getValue().getExpiresAt()).isBetween(before.plus(Duration.ofDays(7)), Instant.now().plus(Duration.ofDays(7)));
+    }
+
+    @Test
+    void dayPackageRenewalExtendsFromTheCurrentExpiry() {
+        payment.setSubscriptionPeriodSnapshot("1_DAY");
+        payment.setDurationMonthsSnapshot(null);
+        payment.setDurationDaysSnapshot((short) 1);
+        Instant currentEnd = Instant.now().plus(Duration.ofHours(5));
+        Entitlement current = Entitlement.builder().id(6L).userId(USER).purchaseType("subscription").status("active")
+                .startsAt(Instant.now().minus(Duration.ofDays(1))).expiresAt(currentEnd).build();
+        payment.setJurisdiction(new com.habeshadrive.theorytest.module.compliance.domain.Jurisdiction());
+        payment.getJurisdiction().setId(1L);
+        when(entitlementRepo.findActiveEntitlementIgnoringExpiration(USER, 1L)).thenReturn(Optional.of(current));
+        svc.applyOnlineGatewayResult(50L, st("succeeded", 60000L), PaymentProvider.ARIFPAY);
+        assertThat(current.getExpiresAt()).isEqualTo(currentEnd.plus(Duration.ofDays(1)));
+    }
+
+    @Test
+    void periodEndUsesDaysOrCalendarMonths() {
+        Instant jan31 = Instant.parse("2027-01-31T10:00:00Z");
+        assertThat(PaymentFinalizationService.periodEnd(jan31, null, (short) 1)).isEqualTo(Instant.parse("2027-02-01T10:00:00Z"));
+        assertThat(PaymentFinalizationService.periodEnd(jan31, (short) 1, null)).isEqualTo(Instant.parse("2027-02-28T10:00:00Z"));
+    }
+
+    @Test
     void amountMismatchGoesToReview() {
         FinalizationResult r = svc.applyOnlineGatewayResult(50L, st("succeeded", 100L), PaymentProvider.ARIFPAY);
         assertThat(r.getOutcome()).isEqualTo(FinalizationResult.Outcome.REVIEW_REQUIRED);
