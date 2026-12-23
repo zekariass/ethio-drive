@@ -119,7 +119,16 @@ export type RootStackParamList = {
   MockTestHistoryScreen: undefined;
 
   // Billing
-  PaywallScreen: { fromCategories?: CategoriesParams; verifyOnly?: boolean; /** ArifPay return reference (deep link) */ ref?: string } | undefined;
+  PaywallScreen:
+    | {
+        fromCategories?: CategoriesParams;
+        verifyOnly?: boolean;
+        /** Payment to poll: an ArifPay return (deep link) or one opened from the Home payment banner. */
+        ref?: string;
+        /** `ref` is a pay-and-verify payment. */
+        manual?: boolean;
+      }
+    | undefined;
 
   // Profile area
   Settings: undefined;

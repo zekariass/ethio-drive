@@ -3,6 +3,7 @@ import { CreditCard, ReceiptText, type LucideIcon } from "lucide-react-native";
 import type {
   OnlinePaymentMethod,
   PaymentChannel,
+  PaymentMethod,
   PaymentStatus,
   SubscriptionPackage,
   VerificationParam,
@@ -183,6 +184,11 @@ export function classifyPaymentStatus(status: PaymentStatus | string | null | un
 }
 
 // ── Manual verification form ──────────────────────────────────────────
+
+/** Pay-and-verify methods in the order the admin set (Backoffice → Payment methods). */
+export function sortMethods(methods: PaymentMethod[]): PaymentMethod[] {
+  return methods.slice().sort((a, b) => (a.displayOrder ?? 0) - (b.displayOrder ?? 0));
+}
 
 function compilePattern(pattern: string): RegExp | null {
   try {

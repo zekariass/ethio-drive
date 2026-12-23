@@ -22,6 +22,7 @@ import type { ManualTransferOptions, PaymentMethod } from "@/types/billing";
 import {
   ONLINE_CHECKOUT_METHOD,
   buildPayOptions,
+  sortMethods,
   classifyPaymentStatus,
   defaultPackage,
   sortPackages,
@@ -35,7 +36,7 @@ type PaywallNav = NativeStackNavigationProp<RootStackParamList>;
 export type FlowState =
   | "loading"
   | "packages"
-  | "manualMethods"
+  /** "Pay and verify" on one screen: amount, account (a tab per method), receipt details. */
   | "manualVerification"
   | "processing"
   | "polling"
@@ -51,12 +52,27 @@ export interface PaywallErrorView {
   detail: string | null;
 }
 
+/** What the learner sent, shown on the "being checked" screen (any field may be unknown). */
+export interface ReviewSummary {
+  amountMinor: number | null;
+  currency: string;
+  methodName: string | null;
+  /** The account or phone number paid into. */
+  account: string | null;
+  /** The receipt number the learner typed. */
+  transactionNumber: string | null;
+  /** ISO time the receipt was submitted. */
+  submittedAt: string | null;
+}
+
 export interface UsePaywallFlowOptions {
   verifyOnly: boolean;
   /** Came from a locked category: success resets to Home instead of going back. */
   fromCategories: boolean;
-  /** ArifPay return reference from `zeydrive://payment/return?ref=…`. */
+  /** ArifPay return reference from `zeydrive://payment/return?ref=…`, or a payment opened from the Home banner. */
   paymentRef?: string;
+  /** `paymentRef` is a pay-and-verify payment (a failure is then a verification failure). */
+  manualRef?: boolean;
 }
 
 /** CONTRACT §8: poll every 3 s for up to 3 min, then "we'll confirm when the payment arrives". */
@@ -74,12 +90,12 @@ const errMessage = (err: unknown, fallback: string) => (err instanceof Error ? e
 /**
  * The paywall state machine:
  * loading → packages → (online) processing (ArifPay hosted checkout) → polling → success | delayed | error
- *                    → (verify) manualMethods (where to pay, Verify per method) → manualVerification (receipt form)
+ *                    → (verify) manualVerification (one screen: amount, account per method tab, receipt form)
  *                               → processing → success | reviewRequired | error
  * plus verifyOnly (straight to "pay and verify"), the guest "save your subscription" prompt and ArifPay deep-link returns.
  * Every poll goes to `GET /v1/billing/payments/{reference}`; success refreshes the offline lease (CONTRACT §8).
  */
-export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePaywallFlowOptions) {
+export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualRef = false }: UsePaywallFlowOptions) {
   const { t, i18n } = useTranslation();
   const navigation = useNavigation<PaywallNav>();
   const isGuest = useAuthStore((s) => s.isGuest);
@@ -95,6 +111,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
   const [errorCode, setErrorCode] = useState<string | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [reviewMessage, setReviewMessage] = useState<string | null>(null);
+  const [reviewSummary, setReviewSummary] = useState<ReviewSummary | null>(null);
   const [showGuestDialog, setShowGuestDialog] = useState(false);
 
   const [payOptions, setPayOptions] = useState<PayOption[]>([]);
@@ -275,10 +292,11 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
       try {
         const options = await fetchManualOptions(jurisdictionId);
         setManualOptions(options);
-        setSelectedMethod(null);
+        // One screen: the first method (admin order) is open; the others are tabs on the same screen.
+        setSelectedMethod(sortMethods(options.paymentMethods ?? [])[0] ?? null);
         setVerificationData({});
         setFieldErrors({});
-        setFlowState("manualMethods");
+        setFlowState("manualVerification");
       } catch (err) {
         fail(errCode(err, BILLING_ERROR.NETWORK_ERROR), errMessage(err, "Failed to load manual transfer options"));
       }
@@ -314,12 +332,18 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
   }, [selectedPackage, selectedChannel, verifyOnly, isGuest, proceedWithOption]);
 
   // ── Manual transfer ─────────────────────────────────────────────────
-  const selectMethod = useCallback((method: PaymentMethod) => {
-    setSelectedMethod(method);
-    setVerificationData({});
-    setFieldErrors({});
-    setFlowState("manualVerification");
-  }, []);
+  /** Switch the method tab. Each method has its own receipt fields, so typed values are cleared. */
+  const selectedMethodId = selectedMethod?.id ?? null;
+  const selectMethod = useCallback(
+    (method: PaymentMethod) => {
+      if (method.id === selectedMethodId) return;
+      haptics.selection();
+      setSelectedMethod(method);
+      setVerificationData({});
+      setFieldErrors({});
+    },
+    [selectedMethodId],
+  );
 
   const setVerificationValue = useCallback((name: string, value: string) => {
     setVerificationData((prev) => ({ ...prev, [name]: value }));
@@ -346,6 +370,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
 
     setFlowState("processing");
     setErrorCode(null);
+    const firstAccount = (selectedMethod.receivingAccounts ?? [])[0];
 
     try {
       const result = await submitManualVerification(
@@ -354,6 +379,14 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
         primaryValue,
         Object.keys(extraData).length > 0 ? extraData : undefined,
       );
+      setReviewSummary({
+        amountMinor: result.amountMinor ?? null,
+        currency: result.currency || selectedPackage.currency,
+        methodName: result.paymentMethodDisplayName || selectedMethod.displayName,
+        account: firstAccount?.accountNumber ?? firstAccount?.phoneNumber ?? null,
+        transactionNumber: primaryValue || null,
+        submittedAt: result.submittedAt ?? new Date().toISOString(),
+      });
 
       if (classifyPaymentStatus(result.status) === "success") {
         await completePurchase();
@@ -417,6 +450,18 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
           const detail = await getPaymentStatus(pollRef);
           status = detail.status;
           failureReason = detail.failureReason ?? null;
+          // Opened from the Home banner: no submission on this screen, so describe it from the server.
+          setReviewSummary(
+            (prev) =>
+              prev ?? {
+                amountMinor: detail.amountMinor ?? null,
+                currency: detail.currency,
+                methodName: detail.paymentMethodDisplayName || null,
+                account: null,
+                transactionNumber: detail.providerTransactionId ?? null,
+                submittedAt: detail.createdAt ?? null,
+              },
+          );
         } catch (err) {
           if (cancelled) return;
           // Unknown reference: stop polling; the server grants access when the payment lands.
@@ -458,7 +503,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
     if (flowStateRef.current === "processing") return;
     if (isPremium && !verifyOnly) return;
 
-    pollKindRef.current = "online";
+    pollKindRef.current = manualRef ? "manual" : "online";
     setPollRef(paymentRef);
     setFlowState("polling");
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -506,14 +551,12 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
   }, [packages.length, loadInitialData]);
 
   const canStepBack =
-    flowState === "manualMethods" ||
     flowState === "manualVerification" ||
     flowState === "reviewRequired" ||
     (flowState === "error" && packages.length > 0);
 
   const stepBack = useCallback(() => {
-    if (flowState === "manualVerification") setFlowState("manualMethods");
-    else if (flowState === "manualMethods" || flowState === "error" || flowState === "reviewRequired") backToPlans();
+    if (flowState === "manualVerification" || flowState === "error" || flowState === "reviewRequired") backToPlans();
     else navigation.goBack();
   }, [flowState, backToPlans, navigation]);
 
@@ -531,6 +574,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
   }, [pollRef]);
 
 
+  const openHelp = useCallback(() => navigation.navigate("HelpScreen"), [navigation]);
   const openTerms = useCallback(() => navigation.navigate("TermsAndConditions"), [navigation]);
   const openPrivacy = useCallback(() => navigation.navigate("PrivacyPolicy"), [navigation]);
 
@@ -583,6 +627,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
     verificationData,
     fieldErrors,
     reviewMessage,
+    reviewSummary,
     errorView,
     showGuestDialog,
     canCheckAgain: pollRef != null,
@@ -603,6 +648,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef }: UsePa
     close,
     finish,
     checkAgain,
+    openHelp,
     openTerms,
     openPrivacy,
   };

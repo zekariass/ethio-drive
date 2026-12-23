@@ -6,13 +6,25 @@ import { BadgeCheck, ChevronRight, Crown, Download, Flag, Sparkles } from "lucid
 import { Badge, Card, IconTile, ListItem, OfflineChip, Screen, SectionHeader, Text } from "@/components/ui";
 import { DeviceRevokedBanner, LeaseCountdownBanner } from "@/components/home/OfflineBanners";
 import { LanguageButton } from "@/components/language";
-import { ContinueCard, DailyStats, LicenceCategorySwitcher, QuickActions, ReadinessCard, type QuickActionKey } from "@/components/home";
+import {
+  ContinueCard,
+  DailyStats,
+  LicenceCategorySwitcher,
+  PaymentBannerCard,
+  QuickActions,
+  ReadinessCard,
+  pickWeakTopics,
+  usePaymentBanner,
+  type QuickActionKey,
+  type WeakTopic,
+} from "@/components/home";
+import { loadPracticeOverview, usePracticeStarter } from "@/components/practice";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { useNetworkStatus } from "@/hooks/useNetworkStatus";
 import { useLearningStats } from "@/hooks/useLearningStats";
 import { useHomeLanguages } from "@/hooks/useHomeLanguages";
 import { useAuthStore } from "@/store/auth";
-import { runSync, startPractice, useActiveLicenceCategory, useEntitlement } from "@/offline";
+import { isTopicLocked, runSync, startPractice, useActiveLicenceCategory, useEntitlement, useLocalQuery } from "@/offline";
 import { useLanguageStore } from "@/store/language";
 import { goToTab } from "@/navigation/helpers";
 import type { AppNavigation } from "@/navigation/types";
@@ -43,6 +55,40 @@ export function HomeScreen() {
   // Premium comes only from the signed offline lease (CONTRACT §6).
   const isPremium = entitlement.premium;
   const { lcId } = useActiveLicenceCategory();
+  const { banner: paymentBanner, dismiss: dismissPaymentBanner } = usePaymentBanner({
+    enabled: isAuthenticated && isOnline !== false,
+    premium: isPremium,
+  });
+
+  // Readiness card: the main topics that need practice most (same measure as the ring).
+  const overview = useLocalQuery(() => loadPracticeOverview(lcId), [lcId], ["content", "attempts"]);
+  const weakTopics = useMemo(() => {
+    const data = overview.data;
+    if (!data) return [];
+    return pickWeakTopics(
+      data.topics.map((tp) => ({
+        id: tp.id,
+        name: tp.name,
+        sort: tp.sort,
+        parentId: tp.parentId,
+        questionCount: tp.questionCount,
+        correct: data.byTopic.get(tp.id)?.correct ?? 0,
+      })),
+    );
+  }, [overview.data]);
+  /** Locked, and no free sub-topic to practise (a partly free topic practises its free questions). */
+  const lockedWeakIds = useMemo(() => {
+    const topics = overview.data?.topics ?? [];
+    return weakTopics
+      .filter(
+        (w) =>
+          isTopicLocked(entitlement, w.id) &&
+          !topics.some((c) => c.parentId === w.id && !isTopicLocked(entitlement, c.id)),
+      )
+      .map((w) => w.id);
+  }, [weakTopics, overview.data, entitlement]);
+  const { start: startTopicPractice, busyKey, dialog: practiceDialog } = usePracticeStarter();
+  const busyTopicId = busyKey?.startsWith("topic:") ? Number(busyKey.slice("topic:".length)) : null;
 
   // Pull down to sync now.
   const [refreshing, setRefreshing] = useState(false);
@@ -96,6 +142,18 @@ export function HomeScreen() {
     [navigation, requireAuth],
   );
 
+  const practiseWeakTopic = useCallback(
+    (topic: WeakTopic) => {
+      if (!requireAuth()) return;
+      if (lockedWeakIds.includes(topic.id)) {
+        navigation.navigate("PaywallScreen");
+        return;
+      }
+      startTopicPractice({ mode: "topic", topicId: topic.id, title: topic.name });
+    },
+    [lockedWeakIds, navigation, requireAuth, startTopicPractice],
+  );
+
   const openFlagged = useCallback(async () => {
     if (!requireAuth()) return;
     // Flags can point at premium questions (flagged on the web or while premium): free users only get free ones.
@@ -145,6 +203,15 @@ export function HomeScreen() {
       </View>
 
       <View className="mt-4 gap-3">
+        {paymentBanner ? (
+          <PaymentBannerCard
+            banner={paymentBanner}
+            onOpen={() =>
+              navigation.navigate("PaywallScreen", { ref: paymentBanner.payment.paymentReference, manual: true })
+            }
+            onDismiss={() => dismissPaymentBanner(paymentBanner.payment.paymentReference)}
+          />
+        ) : null}
         {entitlement.deviceRevoked ? (
           <DeviceRevokedBanner onSignIn={() => navigation.navigate(isGuest ? "SignUpScreen" : "SignInScreen")} />
         ) : null}
@@ -158,7 +225,14 @@ export function HomeScreen() {
       <QuickActions onPress={onQuickAction} />
 
       <View className="mt-6">
-        <ReadinessCard readiness={stats.readiness} />
+        <ReadinessCard
+          readiness={stats.readiness}
+          weakTopics={weakTopics}
+          lockedTopicIds={lockedWeakIds}
+          onPractice={practiseWeakTopic}
+          busyTopicId={busyTopicId}
+          onSeeAll={() => (requireAuth() ? goToTab(navigation, "Practice") : undefined)}
+        />
       </View>
 
       <SectionHeader title={t("home.dailyGoal")} />
@@ -202,6 +276,7 @@ export function HomeScreen() {
           onPress={() => navigation.navigate("PaywallScreen", { verifyOnly: true })}
         />
       </Card>
+      {practiceDialog}
     </Screen>
   );
 }

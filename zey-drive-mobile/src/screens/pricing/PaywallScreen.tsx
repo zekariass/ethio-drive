@@ -1,5 +1,5 @@
-import type { ReactNode } from "react";
-import { ScrollView, View } from "react-native";
+import { useState, type ReactNode } from "react";
+import { View } from "react-native";
 import { KeyboardAwareScrollView } from "react-native-keyboard-aware-scroll-view";
 import { useTranslation } from "react-i18next";
 import { useRoute, type RouteProp } from "@react-navigation/native";
@@ -14,13 +14,13 @@ import {
 } from "@/components/ui";
 import {
   GuestSaveDialog,
-  ManualMethodList,
-  ManualTransferForm,
+  ManualPayment,
   PackageList,
   PaymentMethodPicker,
   PaymentStatusView,
   PaywallHero,
   PaywallLegalLinks,
+  ReceiptHelpSheet,
   formatPrice,
   getPricing,
   usePaywallFlow,
@@ -70,7 +70,9 @@ export function PaywallScreen() {
     verifyOnly: route.params?.verifyOnly ?? false,
     fromCategories: !!route.params?.fromCategories,
     paymentRef: route.params?.ref,
+    manualRef: route.params?.manual ?? false,
   });
+  const [receiptHelp, setReceiptHelp] = useState(false);
   const {
     flowState,
     verifyOnly,
@@ -80,11 +82,9 @@ export function PaywallScreen() {
   } = flow;
 
   const headerTitle =
-    flowState === "manualVerification" && selectedMethod
-      ? selectedMethod.displayName
-      : flowState === "manualMethods"
-        ? t("paywall.option.verify.title")
-        : flowState === "packages" && verifyOnly
+    flowState === "manualVerification"
+      ? t("paywall.manual.headerTitle")
+      : flowState === "packages" && verifyOnly
           ? t("subscriptions.verifyPaymentTitle")
           : undefined;
 
@@ -147,11 +147,12 @@ export function PaywallScreen() {
         status={statusKind}
         channel={selectedChannel}
         isGuest={flow.isGuest}
-        reviewMessage={flow.reviewMessage}
+        reviewSummary={flow.reviewSummary}
         errorTitle={flow.errorView.title}
         errorMessage={flow.errorView.message}
         errorDetail={flow.errorView.detail}
         onContinue={flowState === "delayed" ? flow.close : flow.finish}
+        onHelp={flow.openHelp}
         onRetry={flow.loadInitialData}
         onBack={
           flowState === "error" && flow.packages.length === 0
@@ -192,21 +193,7 @@ export function PaywallScreen() {
         </View>
       </KeyboardAwareScrollView>
     );
-  } else if (flowState === "manualMethods" && flow.manualOptions) {
-    body = (
-      <ScrollView
-        className="flex-1"
-        contentContainerClassName="px-screen pb-8"
-        showsVerticalScrollIndicator={false}
-      >
-        <ManualMethodList
-          methods={flow.manualOptions.paymentMethods}
-          selectedPackage={selectedPackage}
-          onSelect={flow.selectMethod}
-        />
-      </ScrollView>
-    );
-  } else if (flowState === "manualVerification" && selectedMethod) {
+  } else if (flowState === "manualVerification") {
     body = (
       <KeyboardAwareScrollView
         style={{ flex: 1 }}
@@ -217,12 +204,15 @@ export function PaywallScreen() {
         extraScrollHeight={20}
       >
         <View className="px-screen pb-8">
-          <ManualTransferForm
-            method={selectedMethod}
+          <ManualPayment
+            methods={flow.manualOptions?.paymentMethods ?? []}
             selectedPackage={selectedPackage}
+            selectedMethod={selectedMethod}
+            onSelectMethod={flow.selectMethod}
             values={flow.verificationData}
             errors={flow.fieldErrors}
             onChange={flow.setVerificationValue}
+            onReceiptHelp={() => setReceiptHelp(true)}
           />
         </View>
       </KeyboardAwareScrollView>
@@ -237,6 +227,11 @@ export function PaywallScreen() {
       footer={footer}
     >
       {body}
+      <ReceiptHelpSheet
+        visible={receiptHelp}
+        onClose={() => setReceiptHelp(false)}
+        amountText={selectedPackage ? (getPricing(selectedPackage).payMinor / 100).toFixed(2) : undefined}
+      />
       <GuestSaveDialog
         visible={flow.showGuestDialog}
         onCreateAccount={flow.guestCreateAccount}

@@ -87,7 +87,17 @@
     "premiumActive": "ፕሪምየም ንጡፍ እዩ",
     "more": "ተወሳኺ",
     "flaggedDesc": "ምልክት ዝገበርኩምሎም ሕቶታት ከልሱ",
-    "verifyPaymentDesc": "ብባንክ ወይ ብTelebirr ኣሰጋጊርኩም ከፊልኩም? ኣብዚ ኣረጋግጹ።"
+    "verifyPaymentDesc": "ብባንክ ወይ ብTelebirr ኣሰጋጊርኩም ከፊልኩም? ኣብዚ ኣረጋግጹ።",
+    "payment": {
+      "failedTitle": "ክፍሊትኩም ከነረጋግጽ ኣይከኣልናን",
+      "failedBody": "ምኽንያቱ ንምርኣይን እንደገና ንምፍታንን ጠውቑ።",
+      "dismiss": "ዕጸው"
+    },
+    "readinessWeakTitle": "ዝያዳ ልምምድ ዘድልዮም ኣርእስታት",
+    "readinessPractice": "ተለማመዱ",
+    "readinessPracticeA11y": "«{{topic}}» ተለማመዱ",
+    "readinessTopicValue": "{{topic}}፦ {{percent}}% ድሉው",
+    "readinessSeeAll": "ኩሎም ኣርእስታት ርኣዩ"
   },
   "readingMaterial": {
     "title": "ናይ ንባብ ጽሑፍ",
@@ -1036,7 +1046,12 @@
     },
     "manual": {
       "headerTitle": "ምስግጋር ባንክ",
-      "subtitle": "ገንዘብ ዝሰደድኩምሉ ሕሳብ ምረጹ፣ ድሕሪኡ ኣብ መቐበሊ SMS ዘሎ ቁጽሪ ምንቅስቓስ ኣእትዉ።"
+      "subtitle": "ገንዘብ ዝሰደድኩምሉ ሕሳብ ምረጹ፣ ድሕሪኡ ኣብ መቐበሊ SMS ዘሎ ቁጽሪ ምንቅስቓስ ኣእትዉ።",
+      "step1": "ነዚ መጠን ስደዱ",
+      "step2": "ናብዚ ሕሳብ",
+      "step3": "ኣብ ደረሰኝ ዘሎ ሓበሬታ ኣእትዉ",
+      "methodLabel": "መገዲ ክፍሊት",
+      "examplePlaceholder": "ንኣብነት {{example}}"
     },
     "status": {
       "checkoutTitle": "ክፍሊትኩም ዛዝሙ",
@@ -1078,16 +1093,43 @@
         "desc": "ብቐጥታ ናብ ሕሳብና ክፈሉ፣ ድሕሪኡ ብቅብሊትኩም ኣረጋግጹ"
       }
     },
+    "copy": {
+      "action": "ቅዳሕ",
+      "done": "ተቐዲሑ",
+      "label": "{{what}} ቅዳሕ"
+    },
     "verify": {
       "intro": "ልክዕ {{amount}} ናብ ሓደ ካብዞም ሕሳባት ስደዱ። ድሕሪኡ «ኣረጋግጽ» ጠውቑ እሞ ኣብ ቅብሊትኩም ዘሎ ሓበሬታ ኣእትዉ።",
       "introNoAmount": "ዋጋ ጥቕሊል ናብ ሓደ ካብዞም ሕሳባት ስደዱ። ድሕሪኡ «ኣረጋግጽ» ጠውቑ እሞ ኣብ ቅብሊትኩም ዘሎ ሓበሬታ ኣእትዉ።",
+      "amountLabel": "ዝስደድ መጠን",
       "button": "ኣረጋግጽ",
       "submit": "ክፍሊት ኣረጋግጽ",
       "paidTo": "ዝኸፈልኩምሉ",
       "formHint": "ሓበሬታ ከምቲ ኣብ ቅብሊትኩም ወይ ኣብ ናይ ምርግጋጽ SMS ዘሎ ብልክዕ ኣእትዉ።",
       "none": "ሕጂ ብቐጥታ ንምኽፋል ዝኸውን ሕሳብ የለን። በጃኹም ብኦንላይን ክፈሉ።"
     },
-    "onlineSecureNote": "ናይ ኦንላይን ክፍሊታት ብArifPay ብውሑስ መንገዲ ይፍጸሙ።"
+    "onlineSecureNote": "ናይ ኦንላይን ክፍሊታት ብArifPay ብውሑስ መንገዲ ይፍጸሙ።",
+    "receiptHelp": {
+      "link": "ቁጽሪ ልውውጥ ኣበይ ኣሎ?",
+      "title": "ቁጽሪ ልውውጥ ኣበይ ኣሎ?",
+      "intro": "ድሕሪ ምኽፋልኩም ኤስኤምኤስ ወይ ደረሰኝ ይበጽሓኩም። ምልክት ዝተገብረሉ ቁጽሪ ከም ዝተጻሕፈ ብልክዕ ኣእትዉ።",
+      "telebirr": "ኤስኤምኤስ ቴሌብር",
+      "bank": "ደረሰኝ ባንኪ",
+      "example": "ኣብነት",
+      "note": "ኣጸሓሕፋ ከከም ባንኩ ይፈላለ። «transaction number»፣ «Transaction ID» ወይ «Reference» ድለዩ። ኣብዚ ዘለዉ ቁጽርታት ኣብነት ጥራይ እዮም።",
+      "marked": "እተእትውዎ ቁጽሪ፦ {{number}}",
+      "ok": "ተረዲኡኒ"
+    },
+    "review": {
+      "title": "ክፍሊትኩም ይምርመር ኣሎ",
+      "message": "ደረሰኝኩም በጺሑና ኣሎ። ኣመሓዳሪ ቀልጢፉ ከረጋግጾ እዩ፤ ምስ ተረጋገጸ ምሉእ ተጠቃምነት ባዕሉ ይኽፈት። ነዚ ገጽ ክትዓጽውዎ ትኽእሉ ኢኹም።",
+      "amount": "መጠን",
+      "sentTo": "ዝተሰደደሉ",
+      "transaction": "ቁጽሪ ልውውጥ",
+      "submitted": "ዝተሰደደሉ ግዜ",
+      "continue": "ትምህርቲ ቀጽሉ",
+      "help": "ሓገዝ ርኸቡ"
+    }
   },
   "offline": {
     "gate": {

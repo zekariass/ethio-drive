@@ -87,7 +87,17 @@
     "premiumActive": "Premium active",
     "more": "More",
     "flaggedDesc": "Review the questions you marked",
-    "verifyPaymentDesc": "Paid by bank or Telebirr transfer? Confirm it here."
+    "verifyPaymentDesc": "Paid by bank or Telebirr transfer? Confirm it here.",
+    "payment": {
+      "failedTitle": "We could not confirm your payment",
+      "failedBody": "Tap to see why and try again.",
+      "dismiss": "Dismiss"
+    },
+    "readinessWeakTitle": "Topics that need more practice",
+    "readinessPractice": "Practise",
+    "readinessPracticeA11y": "Practise {{topic}}",
+    "readinessTopicValue": "{{topic}}: {{percent}}% ready",
+    "readinessSeeAll": "See all topics"
   },
   "readingMaterial": {
     "title": "Reading Material",
@@ -1036,7 +1046,12 @@
     },
     "manual": {
       "headerTitle": "Bank transfer",
-      "subtitle": "Choose the account you sent the money to, then enter the reference from your receipt SMS."
+      "subtitle": "Choose the account you sent the money to, then enter the reference from your receipt SMS.",
+      "step1": "Send this amount",
+      "step2": "To this account",
+      "step3": "Enter the details from your receipt",
+      "methodLabel": "Payment method",
+      "examplePlaceholder": "e.g. {{example}}"
     },
     "status": {
       "checkoutTitle": "Complete your payment",
@@ -1078,16 +1093,43 @@
         "desc": "Pay our account directly, then verify with your receipt"
       }
     },
+    "copy": {
+      "action": "Copy",
+      "done": "Copied",
+      "label": "Copy {{what}}"
+    },
     "verify": {
       "intro": "Send exactly {{amount}} to one of these accounts. Then tap Verify and enter the details from your receipt.",
       "introNoAmount": "Send the package price to one of these accounts. Then tap Verify and enter the details from your receipt.",
+      "amountLabel": "Amount to send",
       "button": "Verify",
       "submit": "Verify payment",
       "paidTo": "You paid to",
       "formHint": "Enter the details exactly as they appear on your receipt or confirmation SMS.",
       "none": "No account is available for direct payment right now. Please pay online."
     },
-    "onlineSecureNote": "Online payments are processed securely by ArifPay."
+    "onlineSecureNote": "Online payments are processed securely by ArifPay.",
+    "receiptHelp": {
+      "link": "Where is the transaction number?",
+      "title": "Where is the transaction number?",
+      "intro": "After you pay, you get an SMS or a receipt. Enter the marked number exactly as it is written.",
+      "telebirr": "Telebirr SMS",
+      "bank": "Bank receipt",
+      "example": "Example",
+      "note": "The wording differs by bank. Look for “transaction number”, “Transaction ID” or “Reference”. The numbers here are examples.",
+      "marked": "The number to enter: {{number}}",
+      "ok": "Got it"
+    },
+    "review": {
+      "title": "Your payment is being checked",
+      "message": "We have your receipt. An admin will check it soon; full access unlocks by itself once it is confirmed. You can close this screen.",
+      "amount": "Amount",
+      "sentTo": "Sent to",
+      "transaction": "Transaction number",
+      "submitted": "Submitted",
+      "continue": "Continue learning",
+      "help": "Get help"
+    }
   },
   "offline": {
     "gate": {

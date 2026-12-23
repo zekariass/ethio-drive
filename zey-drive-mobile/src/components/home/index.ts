@@ -3,3 +3,8 @@ export { ContinueCard } from "./ContinueCard";
 export { QuickActions } from "./QuickActions";
 export type { QuickActionKey } from "./QuickActions";
 export { ReadinessCard, DailyStats } from "./ProgressSummary";
+export type { ReadinessCardProps } from "./ProgressSummary";
+export { PaymentBannerCard, usePaymentBanner } from "./PaymentBanner";
+export type { PaymentBannerCardProps } from "./PaymentBanner";
+export { pickPaymentBanner, pickWeakTopics } from "./homeCards";
+export type { PaymentBanner, WeakTopic } from "./homeCards";

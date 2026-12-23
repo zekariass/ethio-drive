@@ -2,10 +2,13 @@ import { View } from "react-native";
 import { useTranslation } from "react-i18next";
 import { Text } from "@/components/ui";
 import type { ReceivingAccount } from "@/types/billing";
+import { CopyButton } from "./CopyButton";
+import { copyableNumber } from "./copyValues";
 
 /**
  * One account to pay into, with only the fields the admin chose to show
- * (e.g. CBE: account number + name; Telebirr: phone + name). Numbers are selectable to copy.
+ * (e.g. CBE: account number + name; Telebirr: phone + name). Account and phone numbers get a Copy button
+ * (and stay selectable), so they can be pasted into Telebirr or a banking app.
  */
 export function ReceivingAccountDetails({ account }: { account: ReceivingAccount }) {
   const { t } = useTranslation();
@@ -23,21 +26,35 @@ export function ReceivingAccountDetails({ account }: { account: ReceivingAccount
           {account.label}
         </Text>
       ) : null}
-      {rows.map(([label, value, emphasise]) => (
-        <View key={label} className="mb-1 flex-row items-baseline justify-between gap-3">
-          <Text variant="caption" tone="muted">
-            {label}
-          </Text>
-          <Text
-            variant={emphasise ? "bodyStrong" : "body"}
-            selectable
-            className="flex-shrink text-right"
-            accessibilityLabel={`${label}: ${value}`}
-          >
-            {value}
-          </Text>
-        </View>
-      ))}
+      {rows.map(([label, value, copyable]) =>
+        copyable ? (
+          <View key={label} className="mb-2">
+            <Text variant="caption" tone="muted">
+              {label}
+            </Text>
+            <View className="flex-row items-center justify-between gap-3">
+              <Text
+                variant="bodyStrong"
+                selectable
+                className="flex-shrink text-lg"
+                accessibilityLabel={`${label}: ${value}`}
+              >
+                {value}
+              </Text>
+              <CopyButton value={copyableNumber(value)} what={label} />
+            </View>
+          </View>
+        ) : (
+          <View key={label} className="mb-1 flex-row items-baseline justify-between gap-3">
+            <Text variant="caption" tone="muted">
+              {label}
+            </Text>
+            <Text variant="body" selectable className="flex-shrink text-right" accessibilityLabel={`${label}: ${value}`}>
+              {value}
+            </Text>
+          </View>
+        ),
+      )}
       {account.note ? (
         <Text variant="caption" tone="muted" className="mt-1">
           {account.note}

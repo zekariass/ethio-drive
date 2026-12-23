@@ -90,7 +90,17 @@
     "premiumActive": "Premium hojii irra jira",
     "more": "Dabalata",
     "flaggedDesc": "Gaaffiiwwan mallatteessite deebi'ii ilaali",
-    "verifyPaymentDesc": "Baankii ykn Telebirr'n kaffalteettaa? Asitti mirkaneessi."
+    "verifyPaymentDesc": "Baankii ykn Telebirr'n kaffalteettaa? Asitti mirkaneessi.",
+    "payment": {
+      "failedTitle": "Kaffaltii keessan mirkaneessuu hin dandeenye",
+      "failedBody": "Sababa ilaaluu fi irra deebi’anii yaaluuf tuqaa.",
+      "dismiss": "Cufi"
+    },
+    "readinessWeakTitle": "Mata-dureewwan shaakala dabalataa barbaadan",
+    "readinessPractice": "Shaakalaa",
+    "readinessPracticeA11y": "{{topic}} shaakalaa",
+    "readinessTopicValue": "{{topic}}: {{percent}}% qophaa’e",
+    "readinessSeeAll": "Mata-dureewwan hunda ilaalaa"
   },
   "readingMaterial": {
     "title": "Barruu Dubbisaa",
@@ -1039,7 +1049,12 @@
     },
     "manual": {
       "headerTitle": "Dabarsa baankii",
-      "subtitle": "Herrega maallaqa itti ergite filadhu, sana booda lakkoofsa daldalaa SMS ragaa irra jiru galchi."
+      "subtitle": "Herrega maallaqa itti ergite filadhu, sana booda lakkoofsa daldalaa SMS ragaa irra jiru galchi.",
+      "step1": "Hanga kana ergaa",
+      "step2": "Gara herrega kanaatti",
+      "step3": "Odeeffannoo nagahee irra jiru galchaa",
+      "methodLabel": "Mala kaffaltii",
+      "examplePlaceholder": "Fkn. {{example}}"
     },
     "status": {
       "checkoutTitle": "Kaffaltii kee xumuri",
@@ -1081,16 +1096,43 @@
         "desc": "Kallattiin herrega keenyaatti kaffaliitii nagahee keetiin mirkaneessi"
       }
     },
+    "copy": {
+      "action": "Garagalchi",
+      "done": "Garagalfameera",
+      "label": "{{what}} garagalchi"
+    },
     "verify": {
       "intro": "Herrega kana keessaa tokkotti sirriitti {{amount}} ergi. Sana booda «Mirkaneessi» tuqitii odeeffannoo nagahee kee irra jiru galchi.",
       "introNoAmount": "Herrega kana keessaa tokkotti gatii paakeejii ergi. Sana booda «Mirkaneessi» tuqitii odeeffannoo nagahee kee irra jiru galchi.",
+      "amountLabel": "Hanga ergitu",
       "button": "Mirkaneessi",
       "submit": "Kaffaltii mirkaneessi",
       "paidTo": "Kan itti kaffalte",
       "formHint": "Odeeffannoo akkuma nagahee kee ykn SMS mirkaneessaa irratti mul'atutti sirriitti galchi.",
       "none": "Amma herregni kallattiin itti kaffaltan hin jiru. Maaloo toora interneetiin kaffali."
     },
-    "onlineSecureNote": "Kaffaltiiwwan toora interneetii karaa ArifPay haala amansiisaa ta'een raawwatamu."
+    "onlineSecureNote": "Kaffaltiiwwan toora interneetii karaa ArifPay haala amansiisaa ta'een raawwatamu.",
+    "receiptHelp": {
+      "link": "Lakkoofsi daldalaa eessa jira?",
+      "title": "Lakkoofsi daldalaa eessa jira?",
+      "intro": "Erga kaffaltanii booda SMS ykn nagahee ni argattu. Lakkoofsa mallatteeffame akkuma barreeffametti galchaa.",
+      "telebirr": "SMS Telebirr",
+      "bank": "Nagahee baankii",
+      "example": "Fakkeenya",
+      "note": "Barreeffamni akka baankiitti adda adda. «transaction number», «Transaction ID» ykn «Reference» barbaadaa. Lakkoofsonni asii fakkeenya qofa.",
+      "marked": "Lakkoofsa galchitan: {{number}}",
+      "ok": "Hubadheera"
+    },
+    "review": {
+      "title": "Kaffaltiin keessan sakatta’amaa jira",
+      "message": "Nagaheen keessan nu gaheera. Bulchaan yeroo dhihootti ni mirkaneessa; erga mirkanaa’ee booda faayidaan guutuun ofumaan banama. Fuula kana cufuu dandeessu.",
+      "amount": "Hanga",
+      "sentTo": "Kan itti ergame",
+      "transaction": "Lakkoofsa daldalaa",
+      "submitted": "Yeroo ergame",
+      "continue": "Barnoota itti fufaa",
+      "help": "Gargaarsa argadhaa"
+    }
   },
   "offline": {
     "gate": {
