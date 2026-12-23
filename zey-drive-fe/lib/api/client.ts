@@ -3,6 +3,8 @@ import axios, { AxiosInstance, InternalAxiosRequestConfig, AxiosResponse, AxiosE
 
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:8085';
 const REFRESH_ENDPOINT = '/api/v1/auth/refresh';
+/** Server time minus this computer's time, in ms (see rememberClockSkew). */
+const CLOCK_SKEW_KEY = 'zd:clockSkewMs';
 const SIGN_IN_ENDPOINTS = [
   '/api/v1/auth/login',
   '/api/v1/auth/register',
@@ -118,7 +120,7 @@ class ApiClient {
     );
   }
 
-  private decodeJwtPayload(token: string): { exp?: number } | null {
+  private decodeJwtPayload(token: string): { exp?: number; iat?: number } | null {
     try {
       const base64Url = token.split('.')[1];
       if (!base64Url) {
@@ -140,8 +142,24 @@ class ApiClient {
       return true;
     }
 
-    const now = Math.floor(Date.now() / 1000);
+    // Judged on the server's clock: a computer clock far ahead would otherwise refresh before every request.
+    const now = Math.floor((Date.now() + this.clockSkewMs()) / 1000);
     return payload.exp <= now;
+  }
+
+  /** Server time minus this computer's time, measured when the last access token arrived (its `iat`). */
+  private clockSkewMs(): number {
+    if (typeof window === 'undefined') return 0;
+    const n = Number(localStorage.getItem(CLOCK_SKEW_KEY));
+    return Number.isFinite(n) ? n : 0;
+  }
+
+  private rememberClockSkew(accessToken: string): void {
+    const iat = this.decodeJwtPayload(accessToken)?.iat;
+    if (!iat) return;
+    const skew = iat * 1000 - Date.now();
+    // Within a minute is network delay, not a wrong clock.
+    localStorage.setItem(CLOCK_SKEW_KEY, String(Math.abs(skew) < 60_000 ? 0 : skew));
   }
 
   private async ensureValidAccessToken(): Promise<string | null> {
@@ -273,6 +291,7 @@ class ApiClient {
       localStorage.removeItem('accessToken');
       localStorage.removeItem('refreshToken');
       localStorage.removeItem('auth-storage');
+      localStorage.removeItem(CLOCK_SKEW_KEY);
     }
   }
 
@@ -280,10 +299,12 @@ class ApiClient {
     return this.client;
   }
 
+  /** Store freshly issued tokens (just received from the server, so their `iat` tells the server's time). */
   public setTokens(accessToken: string, refreshToken: string): void {
     if (typeof window !== 'undefined') {
       localStorage.setItem('accessToken', accessToken);
       localStorage.setItem('refreshToken', refreshToken);
+      this.rememberClockSkew(accessToken);
     }
   }
 

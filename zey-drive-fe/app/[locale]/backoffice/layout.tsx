@@ -79,6 +79,9 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
   const allowed = isAdmin || isDataEntry
   const groups = navFor(isAdmin)
   const allowedHrefs = groups.flatMap((g) => g.items.map((i) => i.href))
+  // Content staff may open only the pages in their menu. Anything else (the admin dashboard at /backoffice)
+  // is not rendered at all, so its admin-only calls never run before the redirect below.
+  const pageAllowed = !isDataEntry || allowedHrefs.some((h) => pathname === h || pathname.startsWith(h + '/'))
   // Pending review indicator (admins): questions waiting for approval + live staff edits to check.
   const review = useReviewSummary(isMounted && isAuthenticated && isAdmin)
   const pendingReview = review?.total ?? 0
@@ -87,13 +90,10 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
     if (!isMounted) return
     if (!isAuthenticated) { router.push('/login?next=/backoffice'); return }
     if (!allowed) { router.push('/practice'); return }
-    if (isDataEntry) {
-      const ok = allowedHrefs.some((h) => pathname === h || pathname.startsWith(h + '/'))
-      if (!ok) router.replace('/backoffice/content/questions')
-    }
-  }, [isMounted, isAuthenticated, allowed, isDataEntry, pathname, router, allowedHrefs])
+    if (!pageAllowed) router.replace('/backoffice/content/questions')
+  }, [isMounted, isAuthenticated, allowed, pageAllowed, router])
 
-  if (!isMounted || !isAuthenticated || !allowed) return null
+  if (!isMounted || !isAuthenticated || !allowed || !pageAllowed) return null
 
   const isActive = (i: NavItem) => (i.exact ? pathname === i.href : pathname === i.href || pathname.startsWith(i.href + '/'))
 
