@@ -16,14 +16,25 @@ const LEASE_KEYS: { key: string; label: string; hint: string; def: number }[] = 
   { key: 'lease.lifetime_days', label: 'Lifetime lease (days)', hint: 'Offline lease length for LIFETIME packages.', def: 60 },
   { key: 'lease.free_days', label: 'Free-tier lease (days)', hint: 'Lease length for users without premium.', def: 30 },
   { key: 'device.default_max', label: 'Devices per account', hint: 'Premium devices allowed at once, unless the package sets its own.', def: 2 },
+  { key: 'device.reclaims_per_30_days', label: 'Device switches per 30 days', hint: 'How often an account may take its seat back from another phone in any 30 days.', def: 3 },
+]
+/** Payment keys. Missing keys fall back to the server environment (BILLING_MAX_TRANSFER_AGE_HOURS). */
+const PAYMENT_KEYS: { key: string; label: string; hint: string; def: number }[] = [
+  {
+    key: 'payment.max_transfer_age_hours',
+    label: 'Transfer valid for (hours)',
+    hint: 'A bank or Telebirr receipt is accepted only if the transfer was made at most this many hours ago. It is also how long a started payment stays open. 1 to 720.',
+    def: 48,
+  },
 ]
 const CONTENT_KEYS = ['question.max_options', 'free.mock_tests']
 
 export default function SettingsPage() {
   return (
     <div className="space-y-6">
-      <PageHeader title="Settings" description="System-wide rules for content, offline access and languages. The apps receive content settings with the next release and lease settings at their next sync." />
+      <PageHeader title="Settings" description="System-wide rules for content, payments, offline access and languages. The apps receive content settings with the next release and lease settings at their next sync." />
       <ContentPanel />
+      <PaymentPanel />
       <LeasePanel />
       <LanguagesPanel />
     </div>
@@ -104,7 +115,9 @@ function SettingField({ label, hint, value, error, onChange }: { label: string; 
 function LeasePanel() {
   const cfg = useLoad(() => adminApi.systemConfig(), [])
   const byName = new Map((cfg.data ?? []).map((c) => [c.name, c]))
-  const others = (cfg.data ?? []).filter((c) => !CONTENT_KEYS.includes(c.name) && !LEASE_KEYS.some((k) => k.key === c.name))
+  const others = (cfg.data ?? []).filter(
+    (c) => !CONTENT_KEYS.includes(c.name) && !LEASE_KEYS.some((k) => k.key === c.name) && !PAYMENT_KEYS.some((k) => k.key === c.name),
+  )
 
   const update = (saved: SystemConfigItem) => cfg.setData((xs) => (xs ?? []).map((x) => (x.name === saved.name ? saved : x)))
 
@@ -143,6 +156,39 @@ function LeasePanel() {
               </div>
             </details>
           )}
+        </div>
+      )}
+    </Panel>
+  )
+}
+
+// ------------------------------------------------------------------ payments
+
+function PaymentPanel() {
+  const cfg = useLoad(() => adminApi.systemConfig(), [])
+  const byName = new Map((cfg.data ?? []).map((c) => [c.name, c]))
+  const update = (saved: SystemConfigItem) => cfg.setData((xs) => (xs ?? []).map((x) => (x.name === saved.name ? saved : x)))
+
+  return (
+    <Panel title="Payments" description="Rules for pay by transfer. A change applies to the next receipt that is checked.">
+      {cfg.error ? (
+        <ErrorBox error={cfg.error} onRetry={cfg.reload} />
+      ) : !cfg.data ? (
+        <LoadingBlock rows={1} />
+      ) : (
+        <div className="divide-y divide-border">
+          {PAYMENT_KEYS.map((k) => (
+            <ConfigRow
+              key={k.key}
+              name={k.key}
+              label={k.label}
+              hint={k.hint}
+              item={byName.get(k.key)}
+              fallback={k.def}
+              validate={(v) => (/^\d+$/.test(v.trim()) && Number(v) >= 1 && Number(v) <= 720 ? undefined : 'Whole number of hours, 1 to 720')}
+              onSaved={update}
+            />
+          ))}
         </div>
       )}
     </Panel>
