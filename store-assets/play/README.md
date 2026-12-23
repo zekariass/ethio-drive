@@ -1,19 +1,61 @@
 # Google Play screenshots
 
-`make_screenshots.py` turns plain app screenshots into finished Play Console images:
+`screenshots/` holds the finished set: 8 screens for each slot, all 24-bit PNG without transparency, under 8 MB each.
 
-- **Phone:** 1440 × 2560 (9:16), brand background, a short caption on top, one set per language in `captions.json` (`out/phone-am/`, `out/phone-en/`).
-- **Tablets:** 9:16 (16:9 for landscape captures), brand background, **no text** (Google advises against extra text on large screens): 7-inch at 1440 × 2560 (`out/tablet-7/`), 10-inch at 1800 × 3200 (`out/tablet-10/`).
+| Folder | Size | Text on top | Play Console slot |
+|---|---|---|---|
+| `screenshots/phone-en/` | 1440 × 2560 | English caption | Phone screenshots, English (default) listing |
+| `screenshots/phone-am/` | 1440 × 2560 | Amharic caption | Phone screenshots, Amharic translation |
+| `screenshots/tablet-7/` | 1440 × 2560 | none | 7-inch tablet screenshots |
+| `screenshots/tablet-10/` | 1800 × 3200 | none | 10-inch tablet screenshots |
 
-All output is 24-bit PNG without transparency, under 8 MB, within Play's size limits.
+The screens, in the order Play shows them: `01-learn`, `02-practice`, `03-mock-test`, `04-signs`, `05-reader`, `06-home`, `07-review`, `08-search`. Phone listings take 2 to 8 screenshots, and at least 4 make the app eligible for Google's larger placements. Each tablet size needs at least 4. Google advises against extra text on large screens, so the tablet images have none.
 
-`samples-not-for-upload/` holds samples made from **drawn** screens: 3 phone screens in two languages, and 4 screens each for 7-inch and 10-inch tablets. Use them only to judge the design. Google requires screenshots of the real app, so don't upload them.
+The Amharic captions in `captions.json` were written by Claude. Have a native speaker read them before you upload.
 
-## Make the real ones
+## How they are made
 
-### 1. Capture the screens
+Two steps, from the repo root.
 
-Use an emulator with a 1080-wide screen (the `Pixel_9` AVD on this PC). A phone below 1080 px wide is too small: Play wants at least 1080 × 1920 for its larger placements.
+### 1. Draw the app screens
+
+`draw_screens.js` draws each screen in HTML from the app's real content pack (`zey-drive-mobile/assets/content/pack-am.zdpack`), with the app's colours, font, Amharic labels and icons, and photographs it with Chrome at the device's pixel size:
+
+- phone: 360 × 808 dp at 3× (1080 × 2424, like a Pixel 9);
+- 7-inch tablet: 600 × 960 dp at 2× (the app keeps its phone layout);
+- 10-inch tablet: 800 × 1280 dp at 2× (the app scales text 1.3×).
+
+The person's name, scores and progress are examples. Every question, sign, section and label comes from the app.
+
+Needs Google Chrome, `npm install` done in `zey-drive-mobile` (for the font and icons), and `puppeteer-core` installed anywhere:
+
+```bash
+PUPPETEER_CORE=<path to node_modules/puppeteer-core> node store-assets/play/draw_screens.js store-assets/play/captures
+```
+
+This writes `captures/phone/`, `captures/tablet-7/` and `captures/tablet-10/`. Set `ONLY=05-reader,06-home` to redraw only some screens, and `CHROME=<path>` if Chrome is somewhere else.
+
+### 2. Build the store images
+
+Needs Python with Pillow:
+
+```bash
+python -X utf8 store-assets/play/make_screenshots.py \
+  --phone store-assets/play/captures/phone \
+  --tablet7 store-assets/play/captures/tablet-7 \
+  --tablet10 store-assets/play/captures/tablet-10 \
+  --out store-assets/play/screenshots
+```
+
+It puts each capture on the brand background and, on phone, adds the caption from `captions.json` for each language. The file names must match the keys in `captions.json`; add a key for each new screen.
+
+## Upload
+
+Play Console → your app → **Store presence → Main store listing** (and the Amharic translation for `phone-am`). Use the folders as shown in the table above.
+
+## Capturing from a device instead
+
+`make_screenshots.py` takes any plain captures. To use real ones from an emulator with a 1080-wide screen (the `Pixel_9` AVD on this PC):
 
 ```bash
 ADB="$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe"
@@ -28,45 +70,11 @@ ADB="$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe"
 
 # open a screen in the app, then:
 "$ADB" exec-out screencap -p > store-assets/play/captures/phone/01-learn.png
-```
 
-Name the files to match the keys in `captions.json` (`01-learn`, `02-practice`, `03-mock-test`, …). Add a key for each new screen. Play shows them in file-name order. Phone listings take 2 to 8 screenshots, and at least 4 make the app eligible for Google's larger placements.
-
-**Tablets:** switch the same emulator to a tablet screen, capture, then switch back. The app is portrait-only, so capture in portrait.
-
-```bash
-# 7-inch (600 dp wide: the app keeps its phone layout)
-"$ADB" shell wm size 1200x1920 && "$ADB" shell wm density 320
-# restart the app, open each screen, capture into store-assets/play/captures/tablet-7/
-
-# 10-inch (800 dp wide: the app scales its text 1.3x)
-"$ADB" shell wm size 1600x2560 && "$ADB" shell wm density 320
-# restart the app, open each screen, capture into store-assets/play/captures/tablet-10/
-
+# tablets (portrait; restart the app after each change, it picks text scaling at start)
+"$ADB" shell wm size 1200x1920 && "$ADB" shell wm density 320   # 7-inch
+"$ADB" shell wm size 1600x2560 && "$ADB" shell wm density 320   # 10-inch
 "$ADB" shell wm size reset && "$ADB" shell wm density reset
 ```
 
-Each tablet size needs at least 4 screenshots. Restart the app after changing the size, because it decides on tablet text scaling when it starts.
-
-### 2. Build the store images
-
-From the repo root (needs Python with Pillow, and `npm install` done in `zey-drive-mobile` for the font):
-
-```bash
-python store-assets/play/make_screenshots.py \
-  --phone store-assets/play/captures/phone \
-  --tablet7 store-assets/play/captures/tablet-7 \
-  --tablet10 store-assets/play/captures/tablet-10 \
-  --out store-assets/play/out
-```
-
-`--crop-top 130` cuts the status bar off if you'd rather not show it.
-
-### 3. Upload
-
-Play Console → your app → **Store presence → Main store listing**:
-
-- **Phone screenshots:** `out/phone-en/` on the English (default) listing, `out/phone-am/` on the Amharic translation.
-- **7-inch tablet screenshots:** `out/tablet-7/`. **10-inch tablet screenshots:** `out/tablet-10/`.
-
-The Amharic captions in `captions.json` were written by Claude. Have them read by a native speaker before you upload.
+Then run step 2. `--crop-top 130` cuts the status bar off.

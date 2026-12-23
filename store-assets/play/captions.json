@@ -10,5 +10,25 @@
   "03-mock-test": {
     "am": { "headline": "በጊዜ የተገደበ ሞዴል ፈተና", "sub": "50 ጥያቄዎች · 60 ደቂቃ" },
     "en": { "headline": "Timed mock tests", "sub": "50 questions · 60 minutes" }
+  },
+  "04-signs": {
+    "am": { "headline": "116ቱም የትራፊክ ምልክቶች", "sub": "እያንዳንዱ ምልክት ከትርጉሙ ጋር" },
+    "en": { "headline": "All 116 traffic signs", "sub": "Every sign with its meaning" }
+  },
+  "05-reader": {
+    "am": { "headline": "መጽሐፉን ክፍል በክፍል ያንብቡ", "sub": "213 ክፍሎች ከሥዕሎችና ሰንጠረዦች ጋር" },
+    "en": { "headline": "Read the book section by section", "sub": "213 sections with pictures and tables" }
+  },
+  "06-home": {
+    "am": { "headline": "ምን ያህል ዝግጁ እንደሆኑ ይወቁ", "sub": "ዝግጁነት፣ የዕለቱ ግብና ተከታታይ ቀናት" },
+    "en": { "headline": "See how ready you are", "sub": "Readiness, daily goal and streak" }
+  },
+  "07-review": {
+    "am": { "headline": "ከስህተቶችዎ ይማሩ", "sub": "ትክክለኛውን መልስ ይዩ፣ ደንቡን በመጽሐፉ ያንብቡ" },
+    "en": { "headline": "Learn from your mistakes", "sub": "See the right answer and read the rule" }
+  },
+  "08-search": {
+    "am": { "headline": "መጽሐፉን በሙሉ ይፈልጉ", "sub": "ክፍሎች፣ ምልክቶችና ጥያቄዎች · ያለ ኢንተርኔትም" },
+    "en": { "headline": "Search the whole book", "sub": "Sections, signs and questions · even offline" }
   }
 }
