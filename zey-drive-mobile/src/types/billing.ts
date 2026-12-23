@@ -101,6 +101,8 @@ export interface SubscriptionPackage {
   isActive?: boolean;
   // ── CONTRACT §8 ──
   durationMonths?: number | null;
+  /** Length in days for an N_DAY package (then durationMonths is null). */
+  durationDays?: number | null;
   isLifetime?: boolean | null;
   badge?: string | null;
   sortOrder?: number | null;

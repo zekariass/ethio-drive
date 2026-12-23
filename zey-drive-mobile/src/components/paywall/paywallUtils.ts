@@ -74,9 +74,14 @@ const PERIOD_KEYS: Record<string, string> = {
   LIFETIME: "paywall.period.lifetime",
 };
 
-/** Localised period ("6 months"); falls back to the API's periodDisplay. */
+/** Localised period ("6 months", "7 days"); falls back to the API's periodDisplay. */
 export function periodLabel(pkg: PaywallPackage, t: TFunction): string {
   if (pkg.isLifetime) return t("paywall.period.lifetime");
+  const days = /^(\d+)_DAY$/.exec(String(pkg.period ?? "").toUpperCase());
+  if (days) {
+    const n = Number(days[1]);
+    return n === 1 ? t("paywall.period.oneDay") : t("paywall.period.days", { count: n });
+  }
   const key = PERIOD_KEYS[String(pkg.period ?? "").toUpperCase()];
   return key ? t(key) : (pkg.periodDisplay ?? pkg.name);
 }

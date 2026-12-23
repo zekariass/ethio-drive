@@ -1019,6 +1019,8 @@
     },
     "plansTitle": "Choose your plan",
     "period": {
+      "oneDay": "1 day",
+      "days": "{{count}} days",
       "oneMonth": "1 month",
       "threeMonths": "3 months",
       "sixMonths": "6 months",

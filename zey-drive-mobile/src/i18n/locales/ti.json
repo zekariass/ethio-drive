@@ -1019,6 +1019,8 @@
     },
     "plansTitle": "መደብኩም ምረጹ",
     "period": {
+      "oneDay": "1 መዓልቲ",
+      "days": "{{count}} መዓልታት",
       "oneMonth": "1 ወርሒ",
       "threeMonths": "3 ኣዋርሕ",
       "sixMonths": "6 ኣዋርሕ",

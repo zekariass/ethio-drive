@@ -1019,6 +1019,8 @@
     },
     "plansTitle": "እቅድዎን ይምረጡ",
     "period": {
+      "oneDay": "1 ቀን",
+      "days": "{{count}} ቀናት",
       "oneMonth": "1 ወር",
       "threeMonths": "3 ወር",
       "sixMonths": "6 ወር",

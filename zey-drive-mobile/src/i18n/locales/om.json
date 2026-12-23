@@ -1022,6 +1022,8 @@
     },
     "plansTitle": "Karoora kee filadhu",
     "period": {
+      "oneDay": "Guyyaa 1",
+      "days": "Guyyoota {{count}}",
       "oneMonth": "Ji'a 1",
       "threeMonths": "Ji'a 3",
       "sixMonths": "Ji'a 6",
