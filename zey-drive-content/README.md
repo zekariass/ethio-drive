@@ -110,9 +110,9 @@ The body, in the Markdown dialect below.
 
 ### Free and paid content
 
-- **Reading.** A section is free when its own `isFree` is true. If `isFree` is not set, the chapter's `isFree` decides. Only **chapter 2** is free at the moment.
+- **Reading.** A section is free when its own `isFree` is true. If `isFree` is not set, the chapter's `isFree` decides. At the time of writing (2026-12-23) no chapter is free; only sections **1.1 and 1.1.1** (warning signs) are, through their own front matter.
 - **The teaser.** Everyone can read the **first paragraph of every section**, including locked ones. Write the first paragraph as a good summary of the section.
-- **Questions.** A question is free when its topic, or the topic's parent, has `isFree: true`. Only the **signs** topic is free at the moment.
+- **Questions.** A question is free when its topic, or the topic's parent, has `isFree: true`. At the time of writing only the **`signs.warning`** topic is free.
 - Admins can change all of these flags in the backoffice.
 
 ## Markdown dialect (section bodies and explanations)

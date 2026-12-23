@@ -115,6 +115,7 @@ Release numbers are per database: production is at v6, the developer database wa
 - Methods: **phone + SMS code** (main), **Google**, **email + 6-digit code**. Apple sign-in exists but is off. Guest mode exists but is off. Email + password is off for learners but always available for staff.
 - The server decides which methods are on (`GET /api/v1/auth/methods`, driven by `AUTH_*` variables).
 - Tokens: a 15-minute JWT access token and a 30-day refresh token (both HS256 with `JWT_SECRET`, marked by a `typ` claim of `access` or `refresh`). The API accepts only access tokens as `Bearer`; `/auth/refresh` accepts only refresh tokens. Tokens issued before the `typ` claim are classified by their `role` claim (only access tokens had one). The app keeps tokens in the secure store; the website keeps them in `localStorage`.
+- **Sessions:** every registered sign-in starts a session, a row in `refresh_tokens` whose `token` column holds a random session id (not the token itself). Both tokens carry it as the `sid` claim. `/auth/refresh` works only while that session is active, and each refresh extends it by 30 days (one conditional SQL update, so a logout at the same moment is never undone). Logout revokes the session. A password change revokes all of the user's other sessions; a password reset and an admin deactivating a user revoke all of them. A daily job (03:30) deletes long-expired rows. Refresh tokens from before sessions existed (no `sid`) start a session on their first refresh, unless the user's tokens were revoked after the token was issued: every "revoke all" also writes a marker row (already revoked, `token` starting with `all:`) that such tokens are checked against. The fallback can be removed 30 days after the deploy, when the last of those tokens has expired. Guest tokens use `guest_sessions` instead.
 - **Store-review account:** emails listed in `AUTH_REVIEW_EMAILS` may sign in with email + password even though learner password login is off. The app reveals that form after 7 taps on the logo on the sign-in screen. This exists for Google/Apple reviewers (see [§14](#14-known-issues-risks-and-open-decisions)).
 
 ### 3.4 Paid access offline: the lease
@@ -132,13 +133,13 @@ The app records practice answers, finished mock tests, reading progress, flags a
 ### 3.6 Payments
 
 - **Online (ArifPay):** `POST /api/v1/billing/payments` returns a hosted checkout URL; the app/website opens it; success is confirmed only by asking ArifPay's status API (the webhook just triggers a re-check). A scheduler re-checks pending payments. Off at the time of writing: `ARIFPAY_API_KEY` is not set.
-- **Direct transfer:** the learner pays one of our receiving accounts (Telebirr or bank), then submits the receipt details. **Veritas** checks amount, receiver, date and duplicates. Anything uncertain lands in Backoffice → Billing → Payments for an admin to approve or reject.
+- **Direct transfer:** the learner pays one of our receiving accounts (Telebirr or bank), then submits the receipt details. **Veritas** checks amount, receiver, date and duplicates. Anything uncertain lands in Backoffice → Billing → Payments for an admin to approve or reject. Receipts usually mask the receiving number (`2519****1234`), which proves little more than the last 4 digits, so a masked match is approved automatically only if the receiver **name** on the receipt also matches the account holder name of that receiving account; otherwise it goes to review. Set each receiving account's holder name exactly as it appears on Telebirr and bank receipts.
 - A successful payment creates an **entitlement** (premium until a date, or lifetime). Premium-only API calls return 403 `SUBSCRIPTION_REQUIRED` or `FREE_USAGE_EXCEEDED`.
 - A channel is offered only if both its environment switch (`BILLING_ONLINE_ENABLED`, `BILLING_MANUAL_ENABLED`) and its database setting (Backoffice → Billing → Payment methods) are on.
 
 ### 3.7 Mock tests
 
-Mock tests draw questions with a weighted random algorithm defined in `CONTRACT.md` §5. It is implemented twice and must stay identical: `zey-drive-mobile/src/offline/mockDraw.ts` and the backend `MockDrawService` (a parity test exists). Exam rules (50 questions, 60 minutes, pass mark 37) are configurable and still need confirming against the official exam.
+Mock tests draw questions with a weighted random algorithm defined in `CONTRACT.md` §5. It is implemented twice and must stay identical: `zey-drive-mobile/src/offline/mockDraw.ts` and the backend `MockDrawService` (a parity test exists). Exam rules are set per licence category in Backoffice → Mock tests (`mock_test_configs`: number of questions, minutes, pass mark). 50 questions and 60 minutes are confirmed by the owner; the pass mark (seeded as 37) still has to be confirmed and can be changed there at any time.
 
 ---
 
@@ -151,7 +152,7 @@ Mock tests draw questions with a weighted random algorithm defined in `CONTRACT.
 | Production | backend, website, database, Caddy | one VPS, user `ubuntu`, stack in `/opt/zeydrive/app/deploy` |
 | Local development | backend on port 8085, PostgreSQL on 5433, Metro on 8090, website on 3000 | a developer PC (the original was Windows 11 with Git Bash) |
 
-There is **no staging environment and no CI**. Note that every EAS build profile of the app, including `development`, points at the **production** API.
+There is **no staging environment**. CI (`.github/workflows/ci.yml`, GitHub Actions) runs on every push to `main` and every pull request: backend tests, website type check + lint + build, app type check + tests, and the content validator. It only checks; it does not deploy. Note that every EAS build profile of the app, including `development`, points at the **production** API.
 
 ### 4.2 Public addresses
 
@@ -352,11 +353,15 @@ All configuration is in `src/main/resources/application.yml`, read from environm
 - Storage and content: `STORAGE_PROVIDER` (`local` | `r2`), `STORAGE_LOCAL_DIR`, `STORAGE_PUBLIC_BASE_URL`, `R2_*`, `CONTENT_MIN_APP_VERSION`
 - Billing: `BILLING_ONLINE_ENABLED`, `BILLING_MANUAL_ENABLED`, `BILLING_VERIFIER`, `BILLING_MAX_TRANSFER_AGE_HOURS`, `ARIFPAY_*`, `VERITAS_*`, `VERIFY_ET_*`, `CHAPA_*`
 - Licence: `LICENSE_SIGNING_KEY_ID`, `LICENSE_SIGNING_PRIVATE_KEY`, `LICENSE_PREVIOUS_PUBLIC_KEYS`
-- Rate limits: `APP_RATELIMIT_AUTHREQUESTSPERMINUTE` (default 20), `APP_RATELIMIT_APIREQUESTSPERMINUTE` (default 100)
+- Rate limits: `APP_RATELIMIT_AUTHREQUESTSPERMINUTE` (default 20), `APP_RATELIMIT_APIREQUESTSPERMINUTE` (default 100). Counted per client IP. The filter trusts `X-Forwarded-For` only when the request comes from a private address (Caddy on the Docker network) and then uses the last entry, which Caddy sets; buckets expire after 10 minutes idle.
 
 ### 6.7 Background jobs
 
-ArifPay and verify.et reconciliation schedulers (every 2 minutes for pending payments). No other cron-like jobs; the nightly backup is a server cron job, not part of the backend.
+ArifPay and verify.et reconciliation schedulers (every 2 minutes for pending payments) and the daily 03:30 purge of expired sign-in sessions. The nightly backup is a server cron job, not part of the backend.
+
+### 6.8 Operational endpoints
+
+`/actuator/health` is public (used by Docker's health check). Every other actuator endpoint needs an admin token; Prometheus is not exposed. Swagger UI is turned off in production by `deploy/docker-compose.yml`. Error responses carry a message but never a stack trace.
 
 ---
 
@@ -364,7 +369,7 @@ ArifPay and verify.et reconciliation schedulers (every 2 minutes for pending pay
 
 ### 7.1 Stack
 
-Next.js 16.1 (App Router, `output: 'standalone'`), React 19, next-intl 4, Tailwind CSS 4, shadcn-style Radix components, zustand, axios, `@react-oauth/google`, Quill (backoffice editor). No automated tests.
+Next.js 16.1 (App Router, `output: 'standalone'`), React 19, next-intl 4, Tailwind CSS 4, shadcn-style Radix components, zustand, axios, `@react-oauth/google`, recharts (revenue chart). No automated tests; CI runs the type check, lint and build.
 
 ### 7.2 Layout
 
@@ -384,7 +389,8 @@ Only public build-time variables (no server secrets): `NEXT_PUBLIC_API_BASE_URL`
 - Sign-in state lives only in the browser (`localStorage`); the backoffice gate is client-side, and the backend enforces the real rules (403).
 - `images.remotePatterns` allows any https host.
 - Some fallbacks still point at an old public R2 bucket URL and `localhost:8085`; production overrides them through build arguments.
-- `@ducanh2912/next-pwa` is installed but unused; the service worker is `public/sw.js`.
+- The service worker is the hand-written `public/sw.js` (no PWA plugin).
+- Old rich text in the database is Quill HTML; the `.quill-content` styles in `app/globals.css` display it, so keep them.
 
 ---
 
@@ -421,7 +427,6 @@ Variables read by the app (`src/config/env.ts`, `src/config/license.ts`): `EXPO_
 
 - For EAS builds they are set per profile in `eas.json` (they are public values). `SENTRY_AUTH_TOKEN` is a secret EAS environment variable.
 - Locally they come from `zey-drive-mobile/.env` (git-ignored; `.env.example` is the template).
-- `EXPO_PUBLIC_REVENUECAT_*` entries in `eas.json` are leftovers; nothing reads them.
 - If `EXPO_PUBLIC_LICENSE_PUBLIC_KEYS` is missing from a build, every user is treated as free.
 
 ### 8.5 Bundled content
@@ -512,7 +517,7 @@ Docker Compose project `zeydrive` (`/opt/zeydrive/app/deploy/docker-compose.yml`
 
 **Rollback:** restore the files from the `*-before.bak` tar and rebuild. If the change included a migration, the old code may no longer match the new schema (Hibernate validates it at start-up). Prefer fixing forward with a new migration; restoring the database from a dump loses everything written since the dump.
 
-It would be worth replacing this manual process with a git checkout or CI-built images (see [§14](#14-known-issues-risks-and-open-decisions)).
+It would be worth replacing this manual process with images built by CI and pulled by the server (see [§14](#14-known-issues-risks-and-open-decisions)).
 
 ### 10.3 Updating content in production
 
@@ -545,7 +550,7 @@ It would be worth replacing this manual process with a git checkout or CI-built 
 
 ### 10.6 First-time setup of a new server
 
-Follow `deploy/README.md` sections 0–5 (DNS, `server-setup.sh`, `.env` and `backend.env` from the examples, `docker compose up -d --build`, change the seeded admin, import content, publish a release, set up backups). Two corrections to that README: the repository is public, and the server copy is pushed with `push-to-server.sh` rather than cloned. **Do not** run `gen-license-key.sh` for an existing installation: reuse the existing production licence key from the password manager.
+Follow `deploy/README.md` sections 0–5 (DNS, `server-setup.sh`, `.env` and `backend.env` from the examples, `docker compose up -d --build`, change the seeded admin, import content, publish a release, set up backups). The server copy is pushed with `push-to-server.sh`, not cloned. **Do not** run `gen-license-key.sh` for an existing installation: reuse the existing production licence key from the password manager.
 
 ---
 
@@ -563,7 +568,7 @@ Follow `deploy/README.md` sections 0–5 (DNS, `server-setup.sh`, `.env` and `ba
 6. Install from the Play internal-testing link and check sign-in (phone, Google, email code), a practice session, a mock test, the paywall and an offline restart.
 7. Commit the version bump and the bundled pack, and add a `WORKLOG.md` entry.
 
-Store listing material: screenshots in `store-assets/play/screenshots/` (see `store-assets/play/README.md`), current review notes in `zey-drive-mobile/review_information.md`. `google_app_metadata.md` and `apple_app_metadata.md` in the app folder are from the old Ethio Drive listing.
+Store listing material: screenshots in `store-assets/play/screenshots/` (see `store-assets/play/README.md`), current review notes in `zey-drive-mobile/review_information.md`.
 
 If you change `CONTENT_MIN_APP_VERSION` on the backend, older apps stop receiving new content packs: only raise it when a pack truly needs a newer app.
 
@@ -578,7 +583,7 @@ Values never go in git or in chat. Keep all of these in a password manager the o
 | Database password | `deploy/.env` (`DB_PASSWORD`) | |
 | JWT signing secret | `deploy/backend.env` (`JWT_SECRET`) | changing it signs everyone out |
 | **Licence signing private key** (Ed25519, kid `k1`) | `deploy/backend.env` (`LICENSE_SIGNING_*`) | **never lose or regenerate**; public half in `eas.json` and `/opt/zeydrive/mobile-licence-public-key.txt` |
-| ZeptoMail API key | `deploy/backend.env` | the current token was once pasted in a chat: **rotate it** |
+| ZeptoMail API key | `deploy/backend.env` | |
 | SMS Ethiopia API key | `deploy/backend.env` | |
 | Veritas API key | `deploy/backend.env` | |
 | ArifPay API key | `deploy/backend.env` | not set yet |
@@ -591,8 +596,6 @@ Values never go in git or in chat. Keep all of these in a password manager the o
 | Android upload key / Play app signing | EAS credentials / Google Play | `eas credentials -p android` |
 | `SENTRY_AUTH_TOKEN` | EAS secret environment variable | |
 | Local developer secrets | `zey-drive-be/.env`, `zey-drive-mobile/.env`, `.devdb/credentials.txt` | git-ignored |
-
-Older configuration files once contained real keys as defaults; those were removed, and `ISSUES.md` ("Leaked secrets") lists which ones to rotate.
 
 ---
 
@@ -616,26 +619,22 @@ At the time of writing. The full backlog is `ISSUES.md`; the latest state is at 
 
 ### Security
 
-- **Logout does not revoke tokens.** Refresh tokens are stateless JWTs, so a stolen one keeps working until it expires (30 days) unless the account is deactivated. Fix: store refresh-token ids (hashed), rotate them on refresh and revoke them on logout. (Refresh tokens can no longer be used as access tokens since 2026-12-23.)
-- The rate limiter trusts the first `X-Forwarded-For` value (spoofable) and its per-IP buckets are never evicted.
-- Swagger is enabled in code (blocked only by Caddy); actuator metrics are open to any signed-in user.
-- Error responses include messages (`server.error.include-message: always`).
-- Rotate the ZeptoMail token (pasted in chat) and the old leaked keys listed in `ISSUES.md`.
+- After logout, the access token in hand stays valid for up to 15 minutes (it is not checked against the session), the normal trade-off of short-lived JWTs. Deactivation is different: every request loads the user, so a deactivated account is refused at once.
+- Error responses include messages (`server.error.include-message: always`); stack traces are never included.
 - The **store-review account** (in `AUTH_REVIEW_EMAILS`) has lifetime premium and a password login. After store review, rotate its password or empty the variable.
-- Paid book text is inside the offline pack on the phone and can be extracted by a determined user (accepted trade-off of offline-first).
+- Paid book text and premium questions (with answers) are inside the offline pack: in the APK itself, and published packs can be downloaded from `/api/v1/content/packs/...` without an account. A determined person can extract them (accepted trade-off of offline-first; the premium gate is the lease and the online API, not secrecy of the pack).
 - The repository is public and already contains the server address and the seeded default admin login (changed in production; still the default in any fresh database).
 
 ### App and store
 
 - App 1.0.1 (email sign-in, mistake-review pictures, Google error code) is not yet built or submitted.
-- **Google sign-in on Android is not confirmed working** from a store build. 1.0.1 shows the native error code to help. Check that every Play signing SHA-1 (including any new key) has an Android OAuth client in Google Cloud.
+- Google sign-in on Android works from the store build. If Play ever adds a new signing key, its SHA-1 needs an Android OAuth client in Google Cloud, or Google sign-in breaks for that build.
 - iOS: no iOS Google client, no App Store Connect app; `eas.json` still has the old Apple ids. Apple's in-app purchase rules are a risk for selling access outside the App Store: Android first.
-- `SENTRY_AUTH_TOKEN` must exist as an EAS secret for production builds.
 - Phones that ever installed a developer build with a higher pack version (v15) won't accept production packs: reinstall them.
 
 ### Payments and providers
 
-- ArifPay keys are missing (online payment off). No real Veritas receipt and no real end-to-end SMS have been recorded as tested in production.
+- ArifPay keys are missing (online payment off). SMS sign-in works in production. Payments (a real Veritas receipt end to end) are still to be tested by the owner.
 - Receiving accounts and package prices must be checked before launch.
 - Refunds are not recorded; manual grants create no payment row.
 
@@ -643,28 +642,28 @@ At the time of writing. The full backlog is `ISSUES.md`; the latest state is at 
 
 - The owner still has to review the chapter and question review lists in `_handoff/` and about 193 `[CONFIRM]` facts.
 - The names of the 63 non-warning signs, all om/ti/en interface text, legal pages, email templates and store captions were drafted without a native speaker: they need review.
-- Licence categories differ from Proclamation 1074/2018 (DRY3 missing); exam rules (50 / 60 min / 37) unconfirmed; book page 128 missing from the scans; a few images need replacing (see `ISSUES.md`).
+- Licence categories differ from Proclamation 1074/2018 (DRY3 missing); the exam pass mark is unconfirmed (50 questions / 60 minutes are confirmed); book page 128 missing from the scans; a few images need replacing (see `ISSUES.md`).
 - Backoffice edits and the content files can drift apart (§9.3).
 
 ### Engineering debt
 
-- No CI, no staging, manual file-copy deploys, no website tests.
-- Many old documents are from the UK fork (see §15). Legacy names everywhere (`habeshadrive`, `theorytest`, `ethio-drive`). Renaming the Java package is safe but large; renaming the app package, link schemes, Sentry org or EAS project is **not** safe without a migration plan.
-- Unused code: legacy R2 service in `service/storage/`, unused Caffeine cache, RevenueCat variables, about 60 unused mobile files, empty website route folders.
+- No staging, manual file-copy deploys, no website tests. CI checks but does not deploy.
+- Legacy names everywhere (`habeshadrive`, `theorytest`, `ethio-drive`). Renaming the Java package is safe but large; renaming the app package, link schemes, Sentry org or EAS project is **not** safe without a migration plan.
 - The rate limit (100/min) is low for staff using the backoffice heavily.
-- `deploy/README.md`, `zey-drive-content/README.md` and `CONTRACT.md` §3 have small stale statements (git clone, "chapter 2 is free"); `backend.env.example` lacks `AUTH_REVIEW_EMAILS` and `AUTH_EMAIL_CODE_ENABLED`.
 
 ---
 
 ## 15. Which documents to trust
 
-| Trust (current) | Use with care (partly stale) | Historical only |
-|---|---|---|
-| `HANDBOOK.md` (this file) | `deploy/README.md` (git clone/pull is wrong) | `zey-drive-be/START_HERE.md`, `DOCKER_SETUP.md`, `HELP.md`, `commands.md`, `Notes.txt`, `docs/` |
-| `WORKLOG.md`, `ISSUES.md` | `IMPLEMENTATION_PLAN.md` (plan, not current state) | `zey-drive-fe/docs/`, `SETUP_ASSETS.md`, `RADIX_DIALOG_MIGRATION.md`, `ADMIN_TRAFFIC_SIGN_MANAGEMENT.md` |
-| `CONTRACT.md` (formats, algorithms, API rules) | `_handoff/HANDOVER.md` (content-work recipe; machine-specific details) | `zey-drive-mobile/project_context.md`, `app_screen_design.md`, `api_docs/`, `google_app_metadata.md`, `apple_app_metadata.md` |
-| `zey-drive-content/README.md`, `store-assets/play/README.md` | `_handoff/BE-*.md`, `M-*.md`, `W-*.md` (build-phase reports) | |
-| `application.yml`, `.env.example`, `deploy/*.env.example`, `eas.json` | | |
+| Trust (current) | Use with care (partly stale) |
+|---|---|
+| `HANDBOOK.md` (this file) | `IMPLEMENTATION_PLAN.md` (plan, not current state) |
+| `WORKLOG.md`, `ISSUES.md` | `_handoff/HANDOVER.md` (content-work recipe; machine-specific details) |
+| `CONTRACT.md` (formats, algorithms, API rules) | `_handoff/BE-*.md`, `M-*.md`, `W-*.md` (build-phase reports) |
+| `deploy/README.md`, `zey-drive-content/README.md`, `store-assets/play/README.md` | `zey-drive-be/docs/legacy-migrations/` (old SQL, kept for reference only) |
+| `application.yml`, `.env.example`, `deploy/*.env.example`, `eas.json` | |
+
+The old documents from the UK fork (`zey-drive-be/START_HERE.md`, `docs/`, `zey-drive-fe/docs/`, `zey-drive-mobile/project_context.md` and others) were deleted on 2026-12-23; git history still has them.
 
 When code and documents disagree, the code wins; then fix the document.
 

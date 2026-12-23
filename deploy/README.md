@@ -11,10 +11,13 @@ Public addresses: `https://www.<DOMAIN>` (website), `https://api.<DOMAIN>` (back
 
 ## 1. Prepare the server (once)
 ```bash
-ssh root@<VPS-IP>
-git clone https://github.com/zekariass/ethio-drive.git /opt/zeydrive/app     # private repo: use a deploy key or token
+# from your PC, in the repo root: copies deploy/, zey-drive-be/ and zey-drive-fe/ (no secrets, no build output)
+HOST=ubuntu@<VPS-IP> KEY=~/.ssh/<your-key> bash deploy/scripts/push-to-server.sh
+# then on the server
+ssh -i ~/.ssh/<your-key> ubuntu@<VPS-IP>
 bash /opt/zeydrive/app/deploy/scripts/server-setup.sh                        # Docker, swap, firewall, fail2ban
 ```
+The server copy is a plain file copy, not a git checkout (the repository is public; no deploy key is needed to read it).
 Then create a normal user for daily work and disable password SSH login (recommended).
 
 ## 2. Configure
@@ -51,7 +54,7 @@ Flyway creates the schema on first start.
    docker compose run --rm backend --spring.profiles.active=import,prod --content.import.path=/content --content.import.dry-run=true
    docker compose run --rm backend --spring.profiles.active=import,prod --content.import.path=/content
    ```
-   Then publish the release in the backoffice. Remember: revert the TEMP "all chapters free" flag first (see `ISSUES.md`).
+   Then publish the release in the backoffice.
 3. Open `https://www.<DOMAIN>` and sign in to the backoffice.
 
 ## 5. Backups (do this before launch)
@@ -72,11 +75,17 @@ Do this after any change to the backup setup and every few months. `deploy/backu
 Not in the dump: `backend.env` and `.env` (keep a copy in a password manager; the licence signing key in it must never be lost or changed after release), and the `media` volume (uploaded images and content packs; re-importing the content folder rebuilds them).
 
 ## 6. Updating
-```bash
-cd /opt/zeydrive/app && git pull
-cd deploy && docker compose up -d --build backend     # or: web
-```
-Back up first when a release contains database migrations. A rebuild causes ~30-60 s of downtime for that service.
+The server has no git checkout. Copy the changed files of a commit, then rebuild the affected service:
+1. Check that the server copies of the files you will replace still equal the previously deployed commit (compare sha256).
+2. Back them up on the server (`tar -cf /opt/zeydrive/<change>-before.bak/files.tar <paths>`), and back up the database when the change has a migration (`bash scripts/backup.sh`).
+3. Copy the new files (`scp` or `tar | ssh`) and verify their hashes on the server.
+4. Rebuild and restart, one service at a time:
+   ```bash
+   cd /opt/zeydrive/app/deploy && docker compose build backend && docker compose up -d backend     # or: web
+   ```
+5. Check `docker compose ps`, the logs and the health endpoint, then the changed feature.
+
+The step-by-step version with commands is in `HANDBOOK.md` §10.2. A rebuild causes about 30–90 s of downtime for that service.
 
 ## 7. Everyday commands
 | Task | Command (in `deploy/`) |

@@ -136,8 +136,8 @@ Nothing else is allowed: no raw HTML except `<br>` inside table cells. *(BE-2)* 
 - `system_config` keys: `question.max_options`, `free.mock_tests`, `lease.default_days`, `lease.lifetime_days`, `device.default_max`.
 - **Free rules:** a question is free when its topic, or the topic's parent, `is_free`. A section is free when its own `is_free`, or failing that its book's `is_free`, is true.
 - **Seed:**
-  - Questions: the `signs` topic is free.
-  - Reading: **only chapter 2 (driving behaviour) is free**, and every section's first paragraph is shown as a teaser to everyone.
+  - Reading: free sections are set in the content files. At the time of writing (2026-12-23) only sections 1.1 and 1.1.1 (warning signs) are free; every section's first paragraph is shown as a teaser to everyone.
+  - Questions: at the time of writing only the `signs.warning` topic is free.
   - Admins can change both.
 
 ### 3.1 As built by BE-1 (added 2026-12-11; details in `_handoff/BE-1.md`)
