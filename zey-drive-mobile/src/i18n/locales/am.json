@@ -1235,6 +1235,7 @@
     "searchQuestions": "ጥያቄዎች",
     "noResultsTitle": "ምንም አልተገኘም",
     "noResults": "ለ“{{query}}” የሚዛመድ ውጤት የለም። ሌላ ቃል ይሞክሩ።",
+    "searchLocked": "በፕሪሚየም ይዘት ውስጥ ተገኝቷል",
     "bookmarks": "ምልክት የተደረገባቸው",
     "addBookmark": "ምልክት አድርግ",
     "removeBookmark": "ምልክቱን አንሳ",
@@ -1485,7 +1486,8 @@
       "previous": "ያለፈው",
       "next": "ቀጣይ",
       "finish": "ጨርስ",
-      "notFound": "ይህ ልምምድ አልተገኘም"
+      "notFound": "ይህ ልምምድ አልተገኘም",
+      "lockedTitle": "እነዚህ ጥያቄዎች ፕሪሚየም ያስፈልጋቸዋል"
     },
     "summary": {
       "title": "የልምምድ ውጤት",

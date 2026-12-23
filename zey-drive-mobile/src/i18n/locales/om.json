@@ -1238,6 +1238,7 @@
     "searchQuestions": "Gaaffilee",
     "noResultsTitle": "Bu'aan hin argamne",
     "noResults": "“{{query}}” waliin kan walsimu hin jiru. Jecha biraa yaali.",
+    "searchLocked": "Qabiyyee Pireemiyeemii keessatti argame",
     "bookmarks": "Mallatteeffamoo",
     "addBookmark": "Mallatteessi",
     "removeBookmark": "Mallattoo haqi",
@@ -1488,7 +1489,8 @@
       "previous": "Kan duraa",
       "next": "Itti aanu",
       "finish": "Xumuri",
-      "notFound": "Shaakalli kun hin argamne"
+      "notFound": "Shaakalli kun hin argamne",
+      "lockedTitle": "Gaaffileen kun Pireemiyeemii barbaadu"
     },
     "summary": {
       "title": "Bu'aa shaakalaa",

@@ -188,9 +188,18 @@ function deviceModel(): string {
 }
 
 /**
- * POST /license/lease. Throws DeviceRevokedError on 403 DEVICE_REVOKED (the
- * stored lease keeps working until it expires, CONTRACT §6).
+ * The server signed this device out (403 DEVICE_REVOKED, or `deviceRevoked` in a sync answer): Premium ends
+ * on this phone now, not when the stored lease would have run out. The free tier stays. A lease that
+ * arrives later (support restored the device) clears the flag again.
  */
+export async function markDeviceRevoked(): Promise<void> {
+  const db = await getUserDb();
+  await db.runAsync("DELETE FROM lease");
+  useOfflineStore.getState().setLease({ deviceRevoked: true });
+  await loadLease();
+}
+
+/** POST /license/lease. Throws DeviceRevokedError on 403 DEVICE_REVOKED, after dropping the stored lease. */
 export async function fetchLease(): Promise<LeaseEvaluation | null> {
   const deviceId = await getDeviceId();
   await setMeta(META.lastLeaseAttempt, Date.now());
@@ -205,7 +214,7 @@ export async function fetchLease(): Promise<LeaseEvaluation | null> {
     return storeLease(body);
   } catch (e) {
     if (isDeviceRevoked(e)) {
-      useOfflineStore.getState().setLease({ deviceRevoked: true });
+      await markDeviceRevoked();
       throw new DeviceRevokedError();
     }
     throw e;

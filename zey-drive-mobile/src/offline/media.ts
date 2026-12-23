@@ -22,6 +22,11 @@ export function markMediaDownloaded(key: string, sha256: string): void {
   downloaded.set(key, sha256);
 }
 
+/** The downloaded copy is being replaced or is gone: resolve the key from the bundle or the server again. */
+export function unmarkMediaDownloaded(key: string): void {
+  downloaded.delete(key);
+}
+
 export function getDownloadedMedia(): Record<string, string> {
   return Object.fromEntries(downloaded);
 }

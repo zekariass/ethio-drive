@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { LEASE_WARNING_DAYS } from "@/config/license";
 import { getContentDb } from "./db";
-import { getPackSettings } from "./repos/contentRepo";
+import { getPackSettings, type SearchHit } from "./repos/contentRepo";
 import { countFreeMocksUsed } from "./repos/userRepo";
 import type { LeaseStatus } from "./lease";
 import { useOfflineStore } from "./store";
@@ -99,6 +99,23 @@ export function isSignLocked(ent: Pick<Entitlement, "premium">, sign: { isFree: 
 
 export function isBookLocked(ent: Pick<Entitlement, "premium" | "freeBookIds">, book: { id: number; isFree: boolean }): boolean {
   return !ent.premium && !book.isFree && !ent.freeBookIds.includes(book.id);
+}
+
+/**
+ * Whether a search result is locked for the learner, by the same rules as the screen it opens: a section by
+ * its own lock, a sign by its handbook section, a question when both its topic and its level-1 topic are
+ * locked (as in the section reader).
+ */
+export function isSearchHitLocked(
+  ent: Pick<Entitlement, "premium" | "freeBookIds" | "freeTopicIds">,
+  hit: Pick<SearchHit, "kind" | "access">,
+): boolean {
+  if (ent.premium) return false;
+  const a = hit.access;
+  if (hit.kind === "section") return a.bookId == null ? !a.isFree : isSectionLocked(ent, { isFree: a.isFree, bookId: a.bookId });
+  if (hit.kind === "sign") return isSignLocked(ent, { isFree: a.isFree });
+  if (a.topicId == null) return true;
+  return isTopicLocked(ent, a.topicId) && isTopicLocked(ent, a.level1TopicId ?? a.topicId);
 }
 
 /** True when a mock test can be started (premium, or free tests left). */

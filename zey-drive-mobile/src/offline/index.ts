@@ -16,6 +16,7 @@ export {
   isSectionLocked,
   isSignLocked,
   isBookLocked,
+  isSearchHitLocked,
   canStartMock,
 } from "./entitlement";
 export type { Entitlement } from "./entitlement";

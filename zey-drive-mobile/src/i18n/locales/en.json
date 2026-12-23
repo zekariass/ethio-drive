@@ -1235,6 +1235,7 @@
     "searchQuestions": "Questions",
     "noResultsTitle": "No results",
     "noResults": "Nothing matches “{{query}}”. Try another word.",
+    "searchLocked": "Found in Premium content",
     "bookmarks": "Bookmarks",
     "addBookmark": "Add bookmark",
     "removeBookmark": "Remove bookmark",
@@ -1485,7 +1486,8 @@
       "previous": "Previous",
       "next": "Next",
       "finish": "Finish",
-      "notFound": "This practice session wasn't found"
+      "notFound": "This practice session wasn't found",
+      "lockedTitle": "These questions need Premium"
     },
     "summary": {
       "title": "Practice results",

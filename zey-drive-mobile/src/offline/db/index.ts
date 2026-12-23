@@ -74,6 +74,28 @@ export function isFtsAvailable(): boolean {
   return ftsAvailable === true;
 }
 
+const transactionQueues = new WeakMap<DB, Promise<unknown>>();
+
+/**
+ * Runs `task` between BEGIN and COMMIT on `db`, after any transaction already running on it. Each database
+ * has one connection here, so two `withTransactionAsync` calls at the same moment (a mock-test submit while
+ * a sync merge runs) would nest BEGIN inside BEGIN and fail, or mix their statements. A plain query run
+ * meanwhile still joins the open transaction, so writes that belong together go inside `task`.
+ * Never call it again from inside `task` on the same database: the inner call would wait for the outer one.
+ */
+export function inTransaction<T>(db: DB, task: () => Promise<T>): Promise<T> {
+  const previous = transactionQueues.get(db) ?? Promise.resolve();
+  const run = previous.then(async () => {
+    let result!: T;
+    await db.withTransactionAsync(async () => {
+      result = await task();
+    });
+    return result;
+  });
+  transactionQueues.set(db, run.catch(() => {}));
+  return run;
+}
+
 /** Absolute path of a database file in the default SQLite directory (for ATTACH). */
 export function databaseFilePath(name: string): string {
   const dir = String(SQLite.defaultDatabaseDirectory ?? "").replace(/^file:\/\//, "");

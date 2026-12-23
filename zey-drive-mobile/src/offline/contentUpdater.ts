@@ -21,6 +21,7 @@ import {
   MEDIA_DIR,
   getDownloadedMedia,
   markMediaDownloaded,
+  unmarkMediaDownloaded,
   mediaFileUri,
   setRemoteMediaBase,
 } from "./media";
@@ -214,13 +215,25 @@ export async function syncMedia(manifest: ContentManifest): Promise<{ downloaded
   const worker = async () => {
     for (let m = queue.shift(); m; m = queue.shift()) {
       const dest = mediaFileUri(m.key);
+      // Download beside the old file and check it first: a dropped connection or a wrong file never
+      // replaces a picture that works.
+      const part = `${dest}.part`;
       try {
         await FileSystem.makeDirectoryAsync(dest.slice(0, dest.lastIndexOf("/")), { intermediates: true }).catch(() => {});
-        const r = await FileSystem.downloadAsync(base + m.key, dest);
+        const r = await FileSystem.downloadAsync(base + m.key, part);
         if (r.status >= 400) throw new Error(`HTTP ${r.status}`);
+        if (m.sha256) {
+          const actual = await sha256Hex(await new File(part).bytes());
+          if (actual.toLowerCase() !== m.sha256.toLowerCase()) throw new Error("sha256 mismatch");
+        }
+        // While the file is swapped the key resolves to the bundled copy or the server.
+        unmarkMediaDownloaded(m.key);
+        await FileSystem.deleteAsync(dest, { idempotent: true });
+        await FileSystem.moveAsync({ from: part, to: dest });
         markMediaDownloaded(m.key, m.sha256 ?? "");
         downloaded++;
       } catch {
+        await FileSystem.deleteAsync(part, { idempotent: true }).catch(() => {});
         failed++;
       }
     }

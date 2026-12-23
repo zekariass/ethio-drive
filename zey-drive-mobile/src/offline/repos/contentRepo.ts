@@ -3,7 +3,7 @@
  * pack language. `lcId` filters by licence category; null = no filter.
  * A row with no licence links is available to every category (CONTRACT §2).
  */
-import { getContentDb, isFtsAvailable, parseJson, placeholders } from "../db";
+import { type DB, getContentDb, isFtsAvailable, parseJson, placeholders } from "../db";
 import type { PackMockTestConfig, PackSettings, QuestionType } from "../pack/types";
 
 export interface LicenceCategoryRow {
@@ -130,6 +130,11 @@ export interface SearchHit {
   refId: number;
   title: string;
   snippet: string;
+  /**
+   * What the lock rules need (offline/entitlement.ts `isSearchHitLocked`): a section's or sign's free flag and
+   * book, a question's topics. A locked hit shows no snippet, so search never reads out Premium text.
+   */
+  access: { isFree: boolean; bookId?: number; topicId?: number; level1TopicId?: number };
 }
 
 const bool = (v: unknown) => v === 1 || v === true;
@@ -628,10 +633,50 @@ export async function search(query: string, limit = 40): Promise<SearchHit[]> {
       terms.every((t) => `${r.title} ${r.body}`.includes(t)),
     );
   }
-  return rows.slice(0, limit).map((r) => ({
+  const picked = rows.slice(0, limit);
+  const idsOf = (kind: string) => picked.filter((r) => r.kind === kind).map((r) => Number(r.ref_id));
+  const access = await searchAccess(db, idsOf("section"), idsOf("sign"), idsOf("question"));
+  return picked.map((r) => ({
     kind: r.kind as SearchHit["kind"],
     refId: Number(r.ref_id),
     title: r.title || "",
     snippet: snippetOf(r.body || "", firstTerm),
+    // Unknown rows count as Premium: better a hidden snippet than a leaked one.
+    access: access.get(`${r.kind}:${Number(r.ref_id)}`) ?? { isFree: false },
   }));
+}
+
+async function searchAccess(
+  db: DB,
+  sectionIds: number[],
+  signIds: number[],
+  questionIds: number[],
+): Promise<Map<string, SearchHit["access"]>> {
+  const out = new Map<string, SearchHit["access"]>();
+  if (sectionIds.length) {
+    const rows = await db.getAllAsync<any>(
+      `SELECT id, is_free, book_id FROM sections WHERE id IN (${placeholders(sectionIds.length)})`,
+      ...sectionIds,
+    );
+    for (const r of rows) out.set(`section:${r.id}`, { isFree: bool(r.is_free), bookId: r.book_id });
+  }
+  if (signIds.length) {
+    const rows = await db.getAllAsync<any>(
+      `SELECT g.id, g.section_id, s.is_free FROM signs g LEFT JOIN sections s ON s.id = g.section_id
+        WHERE g.id IN (${placeholders(signIds.length)})`,
+      ...signIds,
+    );
+    for (const r of rows) out.set(`sign:${r.id}`, { isFree: r.section_id == null ? true : bool(r.is_free) });
+  }
+  if (questionIds.length) {
+    const rows = await db.getAllAsync<any>(
+      `SELECT q.id, q.topic_id, COALESCE(t.parent_id, t.id) AS level1 FROM questions q
+         LEFT JOIN topics t ON t.id = q.topic_id WHERE q.id IN (${placeholders(questionIds.length)})`,
+      ...questionIds,
+    );
+    for (const r of rows) {
+      out.set(`question:${r.id}`, { isFree: false, topicId: r.topic_id, level1TopicId: r.level1 ?? r.topic_id });
+    }
+  }
+  return out;
 }

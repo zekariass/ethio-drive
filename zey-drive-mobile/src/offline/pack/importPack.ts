@@ -3,6 +3,7 @@ import {
   CONTENT_STAGING_DB_NAME,
   databaseFilePath,
   getContentDb,
+  inTransaction,
   isFtsAvailable,
   type DB,
 } from "../db";
@@ -238,7 +239,7 @@ async function rebuildSearchIndex(db: DB): Promise<void> {
 export async function importPackIntoContentDb(pack: ContentPack, onProgress?: ImportProgress): Promise<void> {
   assertPack(pack);
   const db = await getContentDb();
-  await db.withTransactionAsync(async () => {
+  await inTransaction(db, async () => {
     await insertAll(db, "main", pack, (f) => onProgress?.(f * 0.95));
     await rebuildSearchIndex(db);
   });
@@ -267,7 +268,7 @@ export async function importPackViaStaging(pack: ContentPack, onProgress?: Impor
   const path = databaseFilePath(CONTENT_STAGING_DB_NAME).replace(/'/g, "''");
   await db.execAsync(`ATTACH DATABASE '${path}' AS stg;`);
   try {
-    await db.withTransactionAsync(async () => {
+    await inTransaction(db, async () => {
       for (const table of CONTENT_TABLES) {
         const cols = await db.getAllAsync<{ name: string }>(`PRAGMA main.table_info(${table})`);
         const list = cols.map((c) => c.name).join(", ");

@@ -3,6 +3,8 @@
  *
  * Runs on app start, on foreground, on NetInfo reconnect and after a mock test.
  * Order: renew lease if due → push outbox in batches of 200 → pull and merge.
+ * A device the server signed out (DEVICE_REVOKED) loses its Premium lease but still pushes and pulls:
+ * the learner's answers and progress are never held back by the device limit.
  * Failures back off exponentially (5 s · 2^n, max 15 min, ±20 % jitter).
  */
 import { AppState, type AppStateStatus } from "react-native";
@@ -12,9 +14,18 @@ import { apiClient } from "@/api/client";
 import { useAuthStore } from "@/store/auth";
 import { getUserDb } from "./db";
 import { notify } from "./events";
-import { DeviceRevokedError, fetchLease, getDeviceId, leaseRefreshDue, recordServerTime, refreshPublicKeys, storeLease } from "./lease";
+import {
+  DeviceRevokedError,
+  fetchLease,
+  getDeviceId,
+  leaseRefreshDue,
+  markDeviceRevoked,
+  recordServerTime,
+  refreshPublicKeys,
+  storeLease,
+} from "./lease";
 import { META, getMeta, getMetaNumber, setMeta } from "./meta";
-import { markAttemptFailed, peekBatch, refreshOutboxCount, removeEvents } from "./outbox";
+import { dropExhaustedEvents, markAttemptFailed, peekBatch, refreshOutboxCount, removeEvents } from "./outbox";
 import { mergeRemoteState, type RemoteBookmark, type RemoteFlag, type RemoteReadingProgress } from "./repos/userRepo";
 import { useOfflineStore } from "./store";
 
@@ -86,16 +97,24 @@ async function resetBackoff(): Promise<void> {
 interface PushResponse {
   accepted?: string[];
   rejected?: { id: string; reason: string }[];
+  /** Server-side errors: kept for a later run (CONTRACT §7). */
+  failed?: { id: string; reason: string }[];
   serverTime?: string;
   lease?: { token: string; keyId?: string; serverTime?: string } | null;
+  /** Same meaning as 403 DEVICE_REVOKED; comes without a lease. */
+  deviceRevoked?: boolean;
 }
 
-async function pushAll(deviceId: string): Promise<{ pushed: number; rejected: number }> {
+async function pushAll(deviceId: string): Promise<{ pushed: number; rejected: number; deviceRevoked: boolean }> {
   let pushed = 0;
   let rejected = 0;
+  let deviceRevoked = false;
+  const failedThisRun = new Set<string>();
   for (let i = 0; i < MAX_BATCHES_PER_RUN; i++) {
     const batch = await peekBatch(BATCH_SIZE);
     if (batch.length === 0) break;
+    // Only events the server already failed in this run are left: they wait for the next run.
+    if (batch.every((b) => failedThisRun.has(b.id))) break;
     let body: PushResponse;
     try {
       const res = await apiClient.post("/v1/sync/push", { deviceId, events: batch }, { timeout: 30000 });
@@ -109,17 +128,25 @@ async function pushAll(deviceId: string): Promise<{ pushed: number; rejected: nu
     if (__DEV__ && rej.length) console.log("[sync] rejected events:", rej.slice(0, 5));
     // Rejected events are dropped too: they can never succeed (CONTRACT §7).
     await removeEvents([...accepted, ...rej.map((r) => r.id)]);
+    const failed = body.failed ?? [];
+    if (failed.length) {
+      await markAttemptFailed(failed.map((f) => f.id), failed[0]?.reason ?? "RETRY_LATER", true);
+      for (const f of failed) failedThisRun.add(f.id);
+    }
     pushed += accepted.length;
     rejected += rej.length;
+    if (body.deviceRevoked) deviceRevoked = true;
     if (body.serverTime) {
       await setMeta(META.serverTime, body.serverTime);
       await recordServerTime(body.serverTime);
     }
     if (body.lease?.token) await storeLease(body.lease);
-    if (accepted.length + rej.length === 0) break; // server ignored the batch; avoid a tight loop
+    if (accepted.length + rej.length === 0) break; // nothing moved on; avoid a tight loop
     if (batch.length < BATCH_SIZE) break;
   }
-  return { pushed, rejected };
+  const dropped = await dropExhaustedEvents();
+  if (__DEV__ && dropped) console.log(`[sync] gave up ${dropped} event(s) the server kept failing`);
+  return { pushed, rejected, deviceRevoked };
 }
 
 interface PullResponse {
@@ -177,13 +204,14 @@ async function doSync(reason: SyncReason): Promise<SyncResult> {
   store.set({ syncing: true, syncError: null });
   try {
     const deviceId = await getDeviceId();
+    let revoked = false;
 
     if (reason === "payment" || reason === "login" || (await leaseRefreshDue())) {
       try {
         await fetchLease();
       } catch (e) {
-        if (e instanceof DeviceRevokedError) throw e;
-        if (__DEV__) console.log("[sync] lease refresh failed:", describe(e));
+        if (e instanceof DeviceRevokedError) revoked = true; // the lease is already dropped; still push and pull
+        else if (__DEV__) console.log("[sync] lease refresh failed:", describe(e));
       }
       refreshPublicKeys().catch(() => {});
     }
@@ -191,19 +219,24 @@ async function doSync(reason: SyncReason): Promise<SyncResult> {
     const pushed = await pushAll(deviceId);
     result.pushed = pushed.pushed;
     result.rejected = pushed.rejected;
+    if (pushed.deviceRevoked && !revoked) {
+      revoked = true;
+      await markDeviceRevoked();
+    }
     result.merged = await pull();
     result.ok = true;
 
     const now = Date.now();
     await setMeta(META.lastSyncedAt, now);
     await resetBackoff();
-    useOfflineStore.getState().set({ lastSyncedAt: now, syncing: false, syncError: null });
-    return result;
+    const syncError = revoked ? "DEVICE_REVOKED" : null;
+    useOfflineStore.getState().set({ lastSyncedAt: now, syncing: false, syncError });
+    return revoked ? { ...result, error: "DEVICE_REVOKED" } : result;
   } catch (e) {
-    const msg = e instanceof DeviceRevokedError ? "DEVICE_REVOKED" : describe(e);
+    const msg = describe(e);
     if (__DEV__) console.log(`[sync] failed (${reason}):`, msg);
     useOfflineStore.getState().set({ syncing: false, syncError: msg });
-    if (!(e instanceof DeviceRevokedError)) await scheduleRetry();
+    await scheduleRetry();
     return { ...result, error: msg };
   } finally {
     refreshOutboxCount().catch(() => {});

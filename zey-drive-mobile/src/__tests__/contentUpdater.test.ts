@@ -19,6 +19,7 @@ jest.mock("@/offline/media", () => ({
   MEDIA_DIR: "file:///test/media/",
   getDownloadedMedia: () => ({}),
   markMediaDownloaded: () => {},
+  unmarkMediaDownloaded: () => {},
   mediaFileUri: (k: string) => `file:///test/media/${k}`,
   setRemoteMediaBase: () => {},
 }));

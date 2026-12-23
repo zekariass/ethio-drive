@@ -2,10 +2,10 @@ import { useEffect, useMemo, useState } from "react";
 import { Pressable, ScrollView, View } from "react-native";
 import { useNavigation, useRoute, type RouteProp } from "@react-navigation/native";
 import { useTranslation } from "react-i18next";
-import { BookOpen, CircleHelp, SearchX, Search, Signpost, X, type LucideIcon } from "lucide-react-native";
+import { BookOpen, CircleHelp, Lock, SearchX, Search, Signpost, X, type LucideIcon } from "lucide-react-native";
 import { EmptyState, Header, IconTile, Screen, SectionHeader, SkeletonList, Text, TextInput, cn } from "@/components/ui";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
-import { contentRepo, useLocalQuery, type SearchHit } from "@/offline";
+import { contentRepo, isSearchHitLocked, useEntitlement, useLocalQuery, type SearchHit } from "@/offline";
 import type { AppNavigation, RootStackParamList } from "@/navigation/types";
 
 const DEBOUNCE_MS = 250;
@@ -41,6 +41,7 @@ export function ContentSearchScreen() {
   const { t } = useTranslation();
   const { colors } = useResolvedTheme();
   const navigation = useNavigation<AppNavigation>();
+  const ent = useEntitlement();
   const initial = useRoute<RouteProp<RootStackParamList, "ContentSearch">>().params?.query ?? "";
   const [query, setQuery] = useState(initial);
   const [debounced, setDebounced] = useState(initial.trim());
@@ -108,6 +109,8 @@ export function ContentSearchScreen() {
               <SectionHeader title={`${groupTitle(g.kind)} · ${g.items.length}`} />
               {g.items.map((hit) => {
                 const meta = KIND_META[hit.kind];
+                // Locked results keep their title (as the book's contents do) but never show Premium text.
+                const locked = isSearchHitLocked(ent, hit);
                 return (
                   <Pressable
                     key={`${hit.kind}-${hit.refId}`}
@@ -125,9 +128,18 @@ export function ContentSearchScreen() {
                           {hit.title}
                         </Text>
                       ) : null}
-                      <Text variant="callout" tone="muted" numberOfLines={3}>
-                        <Highlighted text={hit.snippet} term={term} />
-                      </Text>
+                      {locked ? (
+                        <View className="flex-row items-center gap-1.5">
+                          <Lock size={14} color={colors.textTertiary} />
+                          <Text variant="callout" tone="muted">
+                            {t("learnOffline.searchLocked")}
+                          </Text>
+                        </View>
+                      ) : (
+                        <Text variant="callout" tone="muted" numberOfLines={3}>
+                          <Highlighted text={hit.snippet} term={term} />
+                        </Text>
+                      )}
                     </View>
                   </Pressable>
                 );

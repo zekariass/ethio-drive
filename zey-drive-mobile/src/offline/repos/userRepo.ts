@@ -2,10 +2,10 @@
  * The learner's own data in user.db. Every user action that the server must
  * know about also writes an outbox event (CONTRACT §7).
  */
-import { getUserDb, parseJson, placeholders } from "../db";
+import { getUserDb, inTransaction, parseJson, placeholders } from "../db";
 import { notify } from "../events";
 import { uuid } from "../ids";
-import { enqueue } from "../outbox";
+import { enqueue, insertOutboxRow, outboxChanged } from "../outbox";
 
 // ── Practice attempts ─────────────────────────────────────────────────
 
@@ -527,7 +527,8 @@ export async function saveMockState(
  * Grade and close a mock session (CONTRACT §5: score = correct answers,
  * unanswered = wrong, passed = score ≥ passMark), store the answers as
  * attempts (source 'mock', no outbox event: the server re-grades from
- * MOCK_TEST_COMPLETED) and queue MOCK_TEST_COMPLETED.
+ * MOCK_TEST_COMPLETED) and queue MOCK_TEST_COMPLETED, all in one transaction:
+ * a result is never stored without the event that sends it to the server.
  */
 export async function completeMockSession(
   id: string,
@@ -545,7 +546,7 @@ export async function completeMockSession(
   const passed = score >= s.passMark;
   const usedSec = Math.min(s.durationSec, Math.max(0, Math.round((now - s.startedAt) / 1000)));
   const db = await getUserDb();
-  await db.withTransactionAsync(async () => {
+  await inTransaction(db, async () => {
     await db.runAsync(
       "UPDATE mock_sessions SET status = 'completed', score = ?, passed = ?, completed_at = ?, used_sec = ? WHERE id = ?",
       score,
@@ -569,16 +570,17 @@ export async function completeMockSession(
         now,
       );
     }
+    await insertOutboxRow(db, "MOCK_TEST_COMPLETED", {
+      sessionId: s.id,
+      licenceCategoryId: s.licenceCategoryId,
+      configId: s.configId,
+      startedAt: new Date(s.startedAt).toISOString(),
+      durationSec: usedSec,
+      questionIds: s.questionIds,
+      answers: s.questionIds.map((q) => ({ questionId: q, selectedOptionId: s.answers[String(q)] ?? null })),
+    });
   });
-  await enqueue("MOCK_TEST_COMPLETED", {
-    sessionId: s.id,
-    licenceCategoryId: s.licenceCategoryId,
-    configId: s.configId,
-    startedAt: new Date(s.startedAt).toISOString(),
-    durationSec: usedSec,
-    questionIds: s.questionIds,
-    answers: s.questionIds.map((q) => ({ questionId: q, selectedOptionId: s.answers[String(q)] ?? null })),
-  });
+  outboxChanged();
   notify("mock", "attempts");
   return getMockSession(id);
 }
@@ -629,7 +631,7 @@ export async function mergeRemoteState(input: {
 }): Promise<number> {
   const db = await getUserDb();
   let changed = 0;
-  await db.withTransactionAsync(async () => {
+  await inTransaction(db, async () => {
     for (const f of input.flags ?? []) {
       const ts = Date.parse(f.updatedAt);
       if (!Number.isFinite(ts)) continue;

@@ -1235,6 +1235,7 @@
     "searchQuestions": "ሕቶታት",
     "noResultsTitle": "ዝተረኽበ የለን",
     "noResults": "ምስ “{{query}}” ዝሰማማዕ የለን። ካልእ ቃል ፈትን።",
+    "searchLocked": "ኣብ ትሕዝቶ ፕሪምየም ተረኺቡ",
     "bookmarks": "ዝተመልከቱ",
     "addBookmark": "ምልክት ግበር",
     "removeBookmark": "ምልክት ኣልግስ",
@@ -1485,7 +1486,8 @@
       "previous": "ዝሓለፈ",
       "next": "ቀጻሊ",
       "finish": "ወድእ",
-      "notFound": "እዚ ልምምድ ኣይተረኽበን"
+      "notFound": "እዚ ልምምድ ኣይተረኽበን",
+      "lockedTitle": "እዞም ሕቶታት ፕሪምየም የድልዮም"
     },
     "summary": {
       "title": "ውጽኢት ልምምድ",

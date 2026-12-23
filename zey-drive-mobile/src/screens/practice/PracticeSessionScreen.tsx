@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Pressable, ScrollView, View } from "react-native";
 import { useNavigation, useRoute, type RouteProp } from "@react-navigation/native";
 import { useTranslation } from "react-i18next";
-import { ChevronLeft, ChevronRight, Flag, FlagOff, Check } from "lucide-react-native";
+import { ChevronLeft, ChevronRight, Flag, FlagOff, Check, Lock } from "lucide-react-native";
 import {
   Badge,
   Button,
@@ -23,8 +23,10 @@ import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import {
   answerPractice,
   contentRepo,
+  isTopicLocked,
   optionOrderFor,
   resolveMedia,
+  useEntitlement,
   userRepo,
   type PracticeSession,
   type QuestionRow,
@@ -47,7 +49,18 @@ export function PracticeSessionScreen() {
 
   const [state, setState] = useState<LoadState>("loading");
   const [session, setSession] = useState<PracticeSession | null>(null);
-  const [questions, setQuestions] = useState<QuestionRow[]>([]);
+  const [allQuestions, setQuestions] = useState<QuestionRow[]>([]);
+  const ent = useEntitlement();
+  // A session started while Premium only keeps the questions that are open now: Premium may have ended
+  // since. Same rule as the section reader (locked when both the topic and its level-1 topic are).
+  const questions = useMemo(
+    () =>
+      ent.premium
+        ? allQuestions
+        : allQuestions.filter((q) => !(isTopicLocked(ent, q.topicId) && isTopicLocked(ent, q.level1TopicId))),
+    [allQuestions, ent],
+  );
+  const lockedOut = allQuestions.length > 0 && questions.length === 0;
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [flagged, setFlagged] = useState<Set<number>>(new Set());
@@ -81,6 +94,10 @@ export function PracticeSessionScreen() {
 
   const question = questions[index] ?? null;
   const total = questions.length;
+  // Fewer questions once locked ones are left out: stay on the last one that is still there.
+  useEffect(() => {
+    if (total > 0 && index >= total) setIndex(total - 1);
+  }, [index, total]);
   const answeredCount = useMemo(() => questions.filter((q) => answers[String(q.id)] != null).length, [questions, answers]);
 
   // Reset the answer timer and remember the position whenever the question changes.
@@ -191,6 +208,14 @@ export function PracticeSessionScreen() {
           </View>
         ) : state === "error" ? (
           <ErrorState onRetry={load} />
+        ) : lockedOut ? (
+          <EmptyState
+            icon={Lock}
+            title={t("practiceOffline.session.lockedTitle")}
+            message={t("learnOffline.lockedMessage")}
+            actionLabel={t("mockOffline.start.unlock")}
+            onAction={() => navigation.navigate("PaywallScreen")}
+          />
         ) : (
           <EmptyState
             icon={FlagOff}
