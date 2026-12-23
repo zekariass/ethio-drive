@@ -18,7 +18,9 @@ const publicRoutes = [
 /** Pages anyone can open; signed-in users see them inside the app shell. */
 /** Public pages without their own chrome: wrapped in the public header and footer here. */
 const shellRoutes = ['/login', '/register', '/password/forgot-password', '/password/reset-password', '/account-deletion'];
-const hybridRoutes = ['/pricing', '/payment/return'];
+const hybridRoutes = ['/pricing', '/payment/return', '/partner'];
+/** Share links (/r/CODE): anyone can open them. */
+const hybridPrefixes = ['/r/'];
 /** Pages with their own layout (back office). */
 const standaloneRoutes = ['/backoffice'];
 
@@ -31,7 +33,7 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
   const [isSessionReady, setIsSessionReady] = useState(false);
 
   const isPublicRoute = publicRoutes.includes(pathname);
-  const isHybridRoute = hybridRoutes.includes(pathname);
+  const isHybridRoute = hybridRoutes.includes(pathname) || hybridPrefixes.some((p) => pathname.startsWith(p));
   const isStandaloneRoute = standaloneRoutes.some((route) => pathname.startsWith(route));
 
   useEffect(() => {

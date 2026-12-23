@@ -7,6 +7,7 @@ import { ArrowLeft, Check, CheckCircle2, CircleHelp, Copy, Loader2, MessageSquar
 import type { BillingPackage, ManualPaymentMethod, ReceivingAccount, VerificationParam } from '@/lib/billing/types'
 import { copyableNumber, formatBirr, plainAmount } from '@/lib/billing/money'
 import { billingErrorCode, fetchManualMethods, submitManualVerification } from '@/lib/api/billing'
+import { referralRefusalReason, type ReferralReason } from '@/lib/api/referrals'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
@@ -15,8 +16,14 @@ import { cn } from '@/lib/utils'
 
 interface ManualTransferProps {
   pkg: BillingPackage
-  /** What the buyer pays now (sale applied), in santim. */
+  /** What the buyer pays now (sale or referral discount applied), in santim. */
   price: number
+  /** A referral code the server accepted for this package; sent with the receipt. */
+  referralCode?: string | null
+  /** The server refused the referral code when the receipt was sent. */
+  onReferralRefused?: (reason: ReferralReason) => void
+  /** Shown above the steps (the referral code box). */
+  header?: ReactNode
   /** Back to the "how would you like to pay" choice. Omitted when this is the only way to pay. */
   onBack?: () => void
   /** The payment was created: go and watch its status. */
@@ -106,7 +113,7 @@ function compilePattern(pattern: string): RegExp | null {
   }
 }
 
-export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }: ManualTransferProps) {
+export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, header, onBack, onSubmitted, onBusyChange }: ManualTransferProps) {
   const t = useTranslations('checkout')
   const locale = useLocale()
   const [methods, setMethods] = useState<ManualPaymentMethod[] | null>(null)
@@ -186,6 +193,7 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
         paymentMethodId: method.id,
         referenceNumber,
         ...(Object.keys(verificationData).length > 0 ? { verificationData } : {}),
+        ...(referralCode ? { referralCode } : {}),
       })
       const status = (result.status ?? '').toLowerCase()
       if (status === 'failed' || status === 'expired' || status === 'rejected') {
@@ -203,6 +211,14 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
       try { sessionStorage.setItem(LAST_MANUAL_SUBMIT_KEY, JSON.stringify(submitted)) } catch { /* private mode: the summary just has fewer rows */ }
       onSubmitted(result.paymentReference)
     } catch (e) {
+      const refusal = referralRefusalReason(e)
+      if (refusal) {
+        // Nothing was created: the code stopped working. Show the full price before they transfer again.
+        onReferralRefused?.(refusal)
+        setError(t('referral.refusedAtPayment'))
+        setSubmitting(false)
+        return
+      }
       const code = billingErrorCode(e)
       setError(code === 'NETWORK_ERROR' ? t('errorNetwork') : code === 'NOT_AUTHENTICATED' ? t('errorAuth') : t('verificationFailed'))
       setSubmitting(false)
@@ -244,6 +260,7 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
   // ── One screen, three steps: the amount, where to send it, what the receipt says ──
   return (
     <div className="space-y-3">
+      {header}
       <Step n={1} title={t('verify.step1')}>
         <div className="flex items-center justify-between gap-3 rounded-xl border border-primary/30 bg-primary-soft/60 p-3">
           <p className="select-all text-2xl font-bold text-foreground">{amount}</p>

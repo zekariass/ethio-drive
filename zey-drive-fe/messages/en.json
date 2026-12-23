@@ -592,7 +592,8 @@
     "cookies": "Cookie policy",
     "accountDeletion": "Delete account",
     "rights": "All rights reserved.",
-    "madeIn": "Made in Addis Ababa, Ethiopia"
+    "madeIn": "Made in Addis Ababa, Ethiopia",
+    "partners": "Become a partner"
   },
   "store": {
     "getItOn": "Get it on",
@@ -737,6 +738,24 @@
       "note": "The wording differs by bank. Look for “transaction number”, “Transaction ID” or “Reference”. The numbers here are examples.",
       "marked": "The number to enter: {number}",
       "ok": "Got it"
+    },
+    "referral": {
+      "toggle": "Have a referral code?",
+      "label": "Referral code",
+      "placeholder": "e.g. SELAM",
+      "apply": "Apply",
+      "remove": "Remove the code",
+      "applied": "{name}'s code: {percent}% off your first purchase",
+      "saving": "You save {amount}.",
+      "noExtra": "Your price is already lower than this code's discount.",
+      "error": "Could not check the code. Try again.",
+      "refusedAtPayment": "The referral code no longer works, so nothing was charged. The price above is without it; check it and send again.",
+      "reasons": {
+        "NOT_FOUND": "This code does not exist. Check the spelling.",
+        "NOT_APPROVED": "This code is not active.",
+        "OWN_CODE": "You cannot use your own code.",
+        "NOT_FIRST_PURCHASE": "Referral codes work only on your first purchase."
+      }
     }
   },
   "paymentReturn": {
@@ -1556,5 +1575,83 @@
     "reviewAndSubmit": "Review & submit",
     "reviewBody": "Check unanswered and flagged questions before you submit.",
     "mockKeyboardHint": "Keys 1–5 to answer · F to flag · ← → to move"
+  },
+  "referralLanding": {
+    "checking": "Checking the code",
+    "title": "You are invited to Zey Drive",
+    "body": "{name} invited you. With the code {code} you get {percent}% off your first Premium plan.",
+    "saved": "The code is saved on this device and filled in when you pay.",
+    "invalidTitle": "This code is not active",
+    "invalidBody": "You can still look at our plans and start practising for free.",
+    "error": "Could not check the code right now. You can still look at our plans.",
+    "cta": "See the plans"
+  },
+  "partnerPage": {
+    "title": "Zey Drive partners",
+    "intro": "Driving instructors, driving schools and social media creators can share a Zey Drive code. Learners get a discount on their first purchase, and you earn a commission on each one.",
+    "signIn": "Sign in to apply",
+    "loadError": "Could not load your partner page. Try again.",
+    "benefits": {
+      "one": "Your own code and share link, ready once we approve you.",
+      "two": "Learners who use it get a discount on their first Premium plan.",
+      "three": "You earn a share of every first purchase, paid to your Telebirr or bank account."
+    },
+    "types": {
+      "instructor": "Driving instructor",
+      "school": "Driving school",
+      "influencer": "Social media creator",
+      "other": "Other"
+    },
+    "form": {
+      "displayName": "Name learners will see",
+      "displayNameHint": "For example your name or your school's name.",
+      "partnerType": "You are a",
+      "phone": "Phone",
+      "email": "Email",
+      "socialLink": "Social media or website link",
+      "note": "Tell us about your learners or followers",
+      "preferredCode": "Code you would like",
+      "preferredCodeHint": "3 to 20 letters (A–Z) and digits. Leave it empty and we make one.",
+      "payoutDetails": "How we pay you",
+      "payoutHint": "For example: Telebirr 09…, or the bank, account name and number.",
+      "submit": "Apply",
+      "required": "{field} is required.",
+      "codeTaken": "That code is taken. Choose another one.",
+      "codeInvalid": "Use 3 to 20 letters (A–Z) and digits.",
+      "guest": "Create an account before applying.",
+      "error": "Could not send. Try again."
+    },
+    "pending": {
+      "title": "Application received",
+      "body": "We will check it soon. Once approved, your code is {code}."
+    },
+    "rejected": {
+      "title": "Your application was not approved",
+      "body": "You can apply again with more details about your learners or followers."
+    },
+    "suspended": {
+      "title": "Your code is paused",
+      "body": "Learners cannot use {code} right now. Contact us if you think this is a mistake."
+    },
+    "yourCode": "Your code",
+    "shareLink": "Your share link",
+    "copy": "Copy",
+    "copied": "Copied",
+    "terms": "Learners get {discount}% off their first purchase. You earn {commission}% of what they pay.",
+    "students": "Learners",
+    "owed": "To be paid",
+    "paid": "Paid to you",
+    "history": "Commissions",
+    "refresh": "Refresh",
+    "none": "No commissions yet. Share your link to start.",
+    "status": {
+      "owed": "To be paid",
+      "paid": "Paid",
+      "cancelled": "Cancelled"
+    },
+    "payoutRef": "Payout reference: {ref}",
+    "details": "Your details",
+    "save": "Save",
+    "saved": "Saved"
   }
 }

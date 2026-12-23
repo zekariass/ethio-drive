@@ -5,7 +5,7 @@ import { Link, usePathname, useRouter } from '@/i18n/routing'
 import {
   LayoutDashboard, FolderTree, BookOpen, FileQuestion, OctagonAlert, Images, Gauge, PackageOpen, Rocket, Languages,
   Timer, CreditCard, Receipt, TrendingUp, Users, Settings, ArrowLeft, Menu, X, type LucideIcon, Landmark, MessageSquare,
-  ClipboardCheck } from 'lucide-react'
+  ClipboardCheck, BadgePercent } from 'lucide-react'
 
 import { useAuthStore } from '@/lib/store'
 import { useReviewSummary } from '@/lib/admin/staff'
@@ -44,6 +44,7 @@ const NAV: NavGroup[] = [
       { label: 'Packages', href: '/backoffice/billing/packages', icon: CreditCard },
       { label: 'Payments', href: '/backoffice/billing/payments', icon: Receipt },
       { label: 'Payment methods', href: '/backoffice/billing/payment-methods', icon: Landmark },
+      { label: 'Referrals', href: '/backoffice/billing/referrals', icon: BadgePercent },
       { label: 'Revenue', href: '/backoffice/billing/revenue', icon: TrendingUp },
     ],
   },

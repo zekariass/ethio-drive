@@ -538,6 +538,10 @@ export interface PaymentAdmin {
   amountMinor: number;
   /** What was received when an admin approved a different amount; null = amountMinor. */
   receivedAmountMinor?: number | null;
+  /** The referral code used, the price before its discount, and the discount (null when none). */
+  referralCode?: string | null;
+  listAmountMinor?: number | null;
+  referralDiscountMinor?: number | null;
   /** Why the payment was flagged (review_required), e.g. amount_mismatch. */
   verificationFailureCode?: string | null;
   verificationFailureDetails?: Record<string, unknown> | null;
@@ -558,8 +562,27 @@ export interface PaymentAdmin {
   reviewNote?: string | null;
   paymentExpiresAt?: string | null;
   paidAt?: string | null;
+  refundedAt?: string | null;
+  refundedBy?: string | null;
+  refundReason?: string | null;
+  refundReference?: string | null;
   createdAt: string;
   updatedAt?: string;
+}
+
+/** What a refund changed (POST /admin/billing/payments/{id}/refund). */
+export interface RefundResult {
+  payment: PaymentAdmin;
+  /** shortened | ended | unchanged | already_ended | none */
+  accessAction: string;
+  accessUntil?: string | null;
+  restoredEntitlementId?: number | null;
+  restoredUntil?: string | null;
+  /** none | cancelled | already_paid | already_cancelled */
+  commissionAction: string;
+  commissionMinor?: number | null;
+  partnerCode?: string | null;
+  notes: string[];
 }
 
 export type RevenueGroup = 'day' | 'week' | 'month' | 'year';
@@ -760,4 +783,81 @@ export interface PaymentSettingsAdmin {
   channels: PaymentChannelAdmin[];
   methods: PaymentMethodAdmin[];
   verificationRails: string[];
+}
+
+// ---------------------------------------------------------------- referrals
+
+export type PartnerType = 'instructor' | 'school' | 'influencer' | 'other';
+export type PartnerStatus = 'pending' | 'approved' | 'suspended' | 'rejected';
+export type CommissionStatus = 'owed' | 'paid' | 'cancelled';
+
+export interface ReferralStats {
+  /** Learners whose first purchase earned a commission (cancelled ones excluded). */
+  students: number;
+  owedMinor: number;
+  paidMinor: number;
+  owedCount: number;
+  paidCount: number;
+}
+
+export interface ReferralPartnerAdmin {
+  id: number;
+  code: string;
+  displayName: string;
+  partnerType: PartnerType;
+  status: PartnerStatus;
+  commissionPercent: number;
+  discountPercent: number;
+  phone?: string | null;
+  email?: string | null;
+  socialLink?: string | null;
+  payoutDetails?: string | null;
+  applicationNote?: string | null;
+  adminNote?: string | null;
+  userId?: string | null;
+  userEmail?: string | null;
+  userName?: string | null;
+  createdAt: string;
+  approvedAt?: string | null;
+  /** Payments that used the code; the code is fixed once this is above 0. */
+  referredPayments: number;
+  stats: ReferralStats;
+}
+
+export interface ReferralPartnerWrite {
+  displayName: string;
+  partnerType?: PartnerType;
+  code?: string;
+  commissionPercent?: number;
+  discountPercent?: number;
+  phone?: string;
+  email?: string;
+  socialLink?: string;
+  payoutDetails?: string;
+  adminNote?: string;
+  /** The partner's account by email: undefined keeps it, '' unlinks it. */
+  userEmail?: string;
+  /** On create only: pending or approved. */
+  status?: 'pending' | 'approved';
+}
+
+export interface ReferralCommissionAdmin {
+  id: number;
+  partnerId: number;
+  partnerName?: string | null;
+  partnerCode?: string | null;
+  paymentId: number;
+  paymentReference?: string | null;
+  learnerUserId: string;
+  learnerEmail?: string | null;
+  learnerName?: string | null;
+  baseAmountMinor: number;
+  commissionPercent: number;
+  commissionMinor: number;
+  status: CommissionStatus;
+  payoutReference?: string | null;
+  paidAt?: string | null;
+  cancelledAt?: string | null;
+  cancelReason?: string | null;
+  createdAt: string;
 }

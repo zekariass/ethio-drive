@@ -2,7 +2,7 @@ import api from '@/lib/api/client';
 import type {
   BackofficeEditsChoice, BillingSummary, BookAdmin, BookDraft, ContentChange, ContentSettings, CoverageReport, DeviceAdmin, EntitlementAdmin, ImportReport,
   LanguageAdmin, LicenceCategory, MarkdownCheck, MediaAdmin, MockTestAdmin, MockTestConfigAdmin, PackageAdmin,
-  PackageWrite, Paged, PaymentAdmin, PaymentChannel, PaymentMethodAdmin, PaymentMethodWrite, PaymentSettingsAdmin,
+  PackageWrite, Paged, PaymentAdmin, PaymentChannel, RefundResult, ReferralCommissionAdmin, ReferralPartnerAdmin, ReferralPartnerWrite, PartnerStatus, CommissionStatus, PaymentMethodAdmin, PaymentMethodWrite, PaymentSettingsAdmin,
   QuestionAdmin, ReceivingAccountAdmin, RevenueGroup, ReceivingAccountWrite, QuestionDraft, QuestionListItem, QuestionStatus, ReleaseAdmin,
   ReviewSummary, SectionAdmin, SectionDraft, SupportStatus, SupportThread, SignAdmin, SignCategoryAdmin, SignCategoryDraft, SignDraft, SystemConfigItem,
   TopicAdmin, TopicDraft, TranslationCoverage, TranslationEntity, TranslationView, UserActivity, UserDetail,
@@ -145,6 +145,9 @@ export const adminApi = {
   approvePayment: (id: number, reviewNote?: string, receivedAmountMinor?: number) =>
     post<PaymentAdmin>(`/api/v1/admin/billing/payments/${id}/approve`, { paymentId: id, reviewNote, receivedAmountMinor }),
   rejectPayment: (id: number, reviewNote?: string) => post<PaymentAdmin>(`/api/v1/admin/billing/payments/${id}/reject`, { paymentId: id, reviewNote }),
+  /** Records a refund made by hand: the payment becomes refunded, its access is taken back, an owed commission is cancelled. */
+  refundPayment: (id: number, reason: string, refundReference?: string) =>
+    post<RefundResult>(`/api/v1/admin/billing/payments/${id}/refund`, { reason, refundReference }),
   billingSummary: (from?: string, to?: string, groupBy?: RevenueGroup) =>
     get<BillingSummary>('/api/v1/admin/billing/summary', clean({ from, to, groupBy })),
   /** Paid payments in the range as a CSV file (opens in Excel). */
@@ -159,6 +162,18 @@ export const adminApi = {
     post<ReceivingAccountAdmin>(`/api/v1/admin/billing/payment-methods/${methodId}/receiving-accounts`, b),
   updateReceivingAccount: (id: number, b: ReceivingAccountWrite) => put<ReceivingAccountAdmin>(`/api/v1/admin/billing/receiving-accounts/${id}`, b),
   deleteReceivingAccount: (id: number) => del(`/api/v1/admin/billing/receiving-accounts/${id}`),
+
+  // ---------------------------------------------------------------- referrals (ADMIN)
+  referralPartners: (status?: PartnerStatus) => get<ReferralPartnerAdmin[]>('/api/v1/admin/referrals/partners', clean({ status })),
+  createReferralPartner: (b: ReferralPartnerWrite) => post<ReferralPartnerAdmin>('/api/v1/admin/referrals/partners', b),
+  updateReferralPartner: (id: number, b: ReferralPartnerWrite) => put<ReferralPartnerAdmin>(`/api/v1/admin/referrals/partners/${id}`, b),
+  setReferralPartnerStatus: (id: number, status: PartnerStatus) =>
+    put<ReferralPartnerAdmin>(`/api/v1/admin/referrals/partners/${id}/status`, { status }),
+  referralCommissions: (f: { partnerId?: number; status?: CommissionStatus } = {}) =>
+    get<ReferralCommissionAdmin[]>('/api/v1/admin/referrals/commissions', clean(f)),
+  markCommissionsPaid: (ids: number[], payoutReference: string) =>
+    post<ReferralCommissionAdmin[]>('/api/v1/admin/referrals/commissions/mark-paid', { ids, payoutReference }),
+  cancelCommission: (id: number, reason: string) => post<ReferralCommissionAdmin>(`/api/v1/admin/referrals/commissions/${id}/cancel`, { reason }),
 
   // ---------------------------------------------------------------- users
   users: async (f: { role?: string; status?: string; search?: string; page?: number; size?: number }) =>

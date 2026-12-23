@@ -33,6 +33,8 @@ export interface CreatePaymentBody {
   idempotencyKey?: string;
   successUrl?: string;
   cancelUrl?: string;
+  /** A partner's referral code (the server re-checks it and fixes the discounted price). */
+  referralCode?: string;
 }
 
 export interface CreatePaymentResult {
@@ -104,6 +106,8 @@ export interface ManualVerificationBody {
   referenceNumber: string;
   /** The other fields, by name. */
   verificationData?: Record<string, string>;
+  /** A partner's referral code (the server re-checks it and fixes the discounted price). */
+  referralCode?: string;
 }
 
 export interface ManualVerificationResult {

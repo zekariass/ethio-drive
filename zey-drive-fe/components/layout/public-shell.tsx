@@ -67,6 +67,7 @@ export function PublicFooter() {
             <li><Link className="hover:text-foreground" href="/pricing">{t('pricing')}</Link></li>
             <li><Link className="hover:text-foreground" href="/#faq">{t('faq')}</Link></li>
             <li><Link className="hover:text-foreground" href="/contact">{t('contact')}</Link></li>
+            <li><Link className="hover:text-foreground" href="/partner">{t('partners')}</Link></li>
           </ul>
         </div>
         <div>

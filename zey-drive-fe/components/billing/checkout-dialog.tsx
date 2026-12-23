@@ -10,6 +10,8 @@ import { formatBirr } from '@/lib/billing/money'
 import type { PaymentChannels } from '@/lib/billing/types'
 import { billingErrorCode, createPayment, fetchPaymentChannels } from '@/lib/api/billing'
 import { ManualTransfer } from '@/components/billing/manual-transfer'
+import { ReferralCode } from '@/components/billing/referral-code'
+import { referralRefusalReason, type ReferralQuote, type ReferralReason } from '@/lib/api/referrals'
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { Button } from '@/components/ui/button'
 import { Alert, AlertDescription } from '@/components/ui/alert'
@@ -39,6 +41,8 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
   const [channels, setChannels] = useState<PaymentChannels | null>(null)
   const [chosen, setChosen] = useState<PayMode | null>(null)
   const [verifyBusy, setVerifyBusy] = useState(false)
+  const [referral, setReferral] = useState<ReferralQuote | null>(null)
+  const [refused, setRefused] = useState<ReferralReason | null>(null)
 
   // Reset when a different package is opened (adjust-state-during-render pattern).
   const [prevPkg, setPrevPkg] = useState<typeof pkg>(null)
@@ -49,6 +53,8 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
       setSubmitting(false)
       setChosen(null)
       setVerifyBusy(false)
+      setReferral(null)
+      setRefused(null)
     }
   }
 
@@ -71,7 +77,10 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
   const canGoBack = options.length > 1
   const unavailable = channels !== null && options.length === 0
 
-  const price = pkg ? pkg.payableMinor ?? pkg.salePriceMinor ?? pkg.amountMinor : 0
+  const basePrice = pkg ? pkg.payableMinor ?? pkg.salePriceMinor ?? pkg.amountMinor : 0
+  // With a working referral code the server's quote is the price (the lower of the sale and the code's discount).
+  const price = referral?.valid ? referral.payableMinor : basePrice
+  const referralCode = referral?.valid ? referral.code : null
 
   const errorMessage = (code: string) => {
     switch (code) {
@@ -97,6 +106,7 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
         idempotencyKey: crypto.randomUUID(),
         successUrl: `${origin}/${locale}/payment/return`,
         cancelUrl: `${origin}/${locale}/pricing`,
+        ...(referralCode ? { referralCode } : {}),
       })
       sessionStorage.setItem(LAST_PAYMENT_KEY, result.paymentReference)
 
@@ -108,7 +118,13 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
       onOpenChange(false)
       router.push(`/payment/return?ref=${encodeURIComponent(result.paymentReference)}`)
     } catch (e) {
-      setError(errorMessage(billingErrorCode(e)))
+      const refusal = referralRefusalReason(e)
+      if (refusal) {
+        setRefused(refusal)
+        setError(t('referral.refusedAtPayment'))
+      } else {
+        setError(errorMessage(billingErrorCode(e)))
+      }
       setSubmitting(false)
     }
   }
@@ -118,6 +134,17 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
     onOpenChange(false)
     router.push(`/payment/return?ref=${encodeURIComponent(paymentReference)}`)
   }
+
+  const referralBox = pkg && (
+    <ReferralCode
+      key={pkg.id}
+      pkg={pkg}
+      value={referral}
+      onChange={(q) => { setReferral(q); if (q) setRefused(null) }}
+      disabled={submitting || verifyBusy}
+      refused={refused}
+    />
+  )
 
   const backButton = canGoBack && (
     <Button variant="ghost" className="w-full" disabled={submitting} onClick={() => { setChosen(null); setError(null) }}>
@@ -147,6 +174,7 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
           <Alert variant="destructive"><AlertDescription>{t('errorUnavailable')}</AlertDescription></Alert>
         ) : mode === null ? (
           <div className="space-y-3">
+            {referralBox}
             <p className="text-sm font-semibold">{t('methodLabel')}</p>
             <button
               type="button"
@@ -175,12 +203,16 @@ export function CheckoutDialog({ pkg, onOpenChange }: CheckoutDialogProps) {
           <ManualTransfer
             pkg={pkg}
             price={price}
+            referralCode={referralCode}
+            onReferralRefused={setRefused}
+            header={referralBox}
             onBack={canGoBack ? () => setChosen(null) : undefined}
             onSubmitted={onVerifySubmitted}
             onBusyChange={setVerifyBusy}
           />
         ) : (
           <div className="space-y-5">
+            {referralBox}
             <div className="flex items-start gap-3 rounded-2xl border border-primary bg-primary-soft/60 p-4">
               <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground">
                 <CreditCard className="size-5" />

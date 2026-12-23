@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { Check, X } from 'lucide-react';
+import { Check, RotateCcw, X } from 'lucide-react';
 import { formatPhone } from '@/lib/admin/ops'
 import { Link } from '@/i18n/routing';
 import { Button } from '@/components/ui/button';
@@ -9,7 +9,7 @@ import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, D
 import { toast } from '@/components/ui/toaster';
 import { adminApi, errorText } from '@/lib/admin/api';
 import { formatBirr } from '@/lib/billing/money';
-import type { PaymentAdmin } from '@/lib/admin/types';
+import type { PaymentAdmin, RefundResult } from '@/lib/admin/types';
 import { AInput, ATextarea, Field, Spinner, StatusPill, fmtDate } from '@/components/backoffice/kit';
 import { CopyButton } from '@/components/backoffice/pickers';
 import { KV } from './table';
@@ -34,12 +34,63 @@ function toMinor(text: string): number | null {
   return v > 0 ? v : null;
 }
 
-/** Payment detail with approve / reject for payments that need review or were flagged by an automatic check. */
+/** What the refund did to the learner's access, in plain words. */
+function accessText(r: RefundResult): string {
+  switch (r.accessAction) {
+    case 'ended': return r.restoredEntitlementId
+      ? `Access from this payment ended; the earlier subscription it replaced is back until ${fmtDate(r.restoredUntil)}.`
+      : 'Access from this payment ended.';
+    case 'shortened': return `This payment's time was taken off; the learner keeps access until ${fmtDate(r.accessUntil)} from their other payments.`;
+    case 'unchanged': return "The learner's access did not change (this payment added none of its own).";
+    case 'already_ended': return 'The access had already ended.';
+    default: return 'This payment gave no access.';
+  }
+}
+
+function commissionText(r: RefundResult): string | null {
+  switch (r.commissionAction) {
+    case 'cancelled': return `The commission of ${formatBirr(r.commissionMinor ?? 0, 'en')} owed to ${r.partnerCode} was cancelled.`;
+    case 'already_paid': return `The commission of ${formatBirr(r.commissionMinor ?? 0, 'en')} was already paid to ${r.partnerCode}.`;
+    case 'already_cancelled': return 'Its referral commission was already cancelled.';
+    default: return null;
+  }
+}
+
+/**
+ * Payment detail with approve / reject for payments that need review or were flagged by an automatic check,
+ * and refund for a succeeded one (the money goes back by hand; this keeps access and commission right).
+ */
 export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { payment: PaymentAdmin | null; onOpenChange: (v: boolean) => void; onChanged: (p: PaymentAdmin) => void }) {
   const [note, setNote] = React.useState('');
-  const [busy, setBusy] = React.useState<'approve' | 'reject' | null>(null);
+  const [busy, setBusy] = React.useState<'approve' | 'reject' | 'refund' | null>(null);
   const p = payment;
   const reviewable = p?.status === 'verification_pending' || p?.status === 'review_required';
+  // The refund form and its result belong to one payment.
+  const [refund, setRefund] = React.useState<{ id: number; reason: string; reference: string } | null>(null);
+  const [refunded, setRefunded] = React.useState<{ id: number; result: RefundResult } | null>(null);
+  const refundForm = p && refund?.id === p.id ? refund : null;
+  const refundResult = p && refunded?.id === p.id ? refunded.result : null;
+  const canRefund = p?.status === 'succeeded';
+
+  const doRefund = async () => {
+    if (!p || !refundForm) return;
+    if (!refundForm.reason.trim()) {
+      toast.error('Add the reason', 'Say why the money was given back.');
+      return;
+    }
+    setBusy('refund');
+    try {
+      const r = await adminApi.refundPayment(p.id, refundForm.reason.trim(), refundForm.reference.trim() || undefined);
+      toast.success('Refund recorded', p.paymentReference);
+      setRefunded({ id: p.id, result: r });
+      setRefund(null);
+      onChanged({ ...p, ...r.payment });
+    } catch (e) {
+      toast.error('Could not record the refund', errorText(e));
+    } finally {
+      setBusy(null);
+    }
+  };
   // Prefill what was received: the amount the gateway or receipt reported for a mismatch, else the price.
   const reported = p?.verificationFailureDetails?.['reportedMinor'];
   const initialReceived = p ? (typeof reported === 'number' ? reported : p.amountMinor) : 0;
@@ -102,6 +153,7 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
                 ['User', <Link key="u" href={`/backoffice/users/${p.userId}`} className="text-primary hover:underline">{formatPhone(p.userPhone) || p.userEmail || p.userId}</Link>],
                 ['Amount', `${formatBirr(p.amountMinor, 'en')} (${p.currency})`],
                 ...(p.receivedAmountMinor != null ? [['Received', formatBirr(p.receivedAmountMinor, 'en')] as [string, React.ReactNode]] : []),
+                ...(p.referralCode ? [['Referral code', `${p.referralCode}${p.referralDiscountMinor ? ` · ${formatBirr(p.referralDiscountMinor, 'en')} off ${formatBirr(p.listAmountMinor ?? p.amountMinor + p.referralDiscountMinor, 'en')}` : ''}`] as [string, React.ReactNode]] : []),
                 ...(p.verificationFailureCode ? [['Flagged because', FLAG_REASONS[p.verificationFailureCode] ?? p.verificationFailureCode] as [string, React.ReactNode]] : []),
                 ['Package', `${p.subscriptionPackageCode ?? '—'}${p.durationDaysSnapshot ? ` · ${p.durationDaysSnapshot} day${p.durationDaysSnapshot === 1 ? '' : 's'}` : p.durationMonthsSnapshot ? ` · ${p.durationMonthsSnapshot} months` : p.subscriptionPeriodSnapshot === 'LIFETIME' ? ' · lifetime' : ''}`],
                 ['Channel', p.paymentChannel],
@@ -113,6 +165,11 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
                 ['Expires', fmtDate(p.paymentExpiresAt)],
                 ['Reviewed', p.reviewedAt ? `${fmtDate(p.reviewedAt)}${p.reviewedBy ? ` by ${p.reviewedBy.slice(0, 8)}` : ''}` : '—'],
                 ['Review note', p.reviewNote],
+                ...(p.refundedAt ? [
+                  ['Refunded', `${fmtDate(p.refundedAt)}${p.refundedBy ? ` by ${p.refundedBy.slice(0, 8)}` : ''}`] as [string, React.ReactNode],
+                  ['Refund reason', p.refundReason] as [string, React.ReactNode],
+                  ['Refund reference', p.refundReference ? <span className="font-mono text-xs">{p.refundReference}</span> : '—'] as [string, React.ReactNode],
+                ] : []),
                 ['Updated', fmtDate(p.updatedAt)],
               ]}
             />
@@ -135,8 +192,47 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
               </div>
             ) : null}
 
+            {refundResult && (
+              <div className="space-y-1.5 rounded-xl border border-border bg-muted/40 p-3 text-sm" role="status">
+                <p className="font-semibold">Refund recorded</p>
+                <p>{accessText(refundResult)}</p>
+                {commissionText(refundResult) && <p>{commissionText(refundResult)}</p>}
+                {refundResult.notes.length > 0 && (
+                  <ul className="list-disc space-y-0.5 pl-5 text-xs text-muted-foreground">
+                    {refundResult.notes.map((n) => <li key={n}>{n}</li>)}
+                  </ul>
+                )}
+              </div>
+            )}
+
+            {canRefund && refundForm && (
+              <div className="space-y-3 rounded-xl border border-destructive/30 bg-destructive/5 p-3">
+                <p className="text-sm font-semibold">Record a refund</p>
+                <p className="text-xs text-muted-foreground">
+                  Send the money back first ({p.paymentChannel === 'ONLINE_PAYMENT' ? 'in the ArifPay dashboard' : 'by Telebirr or bank'}).
+                  Recording it marks the payment refunded, takes back the access it paid for (only its own time if other payments
+                  extended the same access) and cancels the partner&apos;s commission if it is still owed. It cannot be undone.
+                </p>
+                <Field label="Reason" hint="Kept on the payment for the records.">
+                  <ATextarea rows={2} value={refundForm.reason} onChange={(e) => setRefund({ ...refundForm, reason: e.target.value })} placeholder="e.g. Paid twice by mistake" />
+                </Field>
+                <Field label="Refund transfer reference" hint="The transaction number of the money you sent back (optional).">
+                  <AInput value={refundForm.reference} onChange={(e) => setRefund({ ...refundForm, reference: e.target.value })} className="max-w-xs" />
+                </Field>
+              </div>
+            )}
+
             <DialogFooter>
               <Button variant="outline" onClick={() => onOpenChange(false)} disabled={!!busy}>Close</Button>
+              {canRefund && !refundForm && (
+                <Button variant="outline" onClick={() => setRefund({ id: p.id, reason: '', reference: '' })} disabled={!!busy}><RotateCcw /> Refund…</Button>
+              )}
+              {canRefund && refundForm && (
+                <>
+                  <Button variant="outline" onClick={() => setRefund(null)} disabled={!!busy}>Keep payment</Button>
+                  <Button variant="destructive" onClick={doRefund} disabled={!!busy}>{busy === 'refund' ? <Spinner /> : <RotateCcw />} Record refund</Button>
+                </>
+              )}
               {reviewable && (
                 <>
                   <Button variant="destructive" onClick={() => act('reject')} disabled={!!busy}>{busy === 'reject' ? <Spinner /> : <X />} Reject</Button>

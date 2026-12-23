@@ -17,6 +17,7 @@ const FILTERS = [
   { value: 'succeeded', label: 'Succeeded' },
   { value: 'failed', label: 'Failed' },
   { value: 'expired', label: 'Expired' },
+  { value: 'refunded', label: 'Refunded' },
 ] as const
 type Filter = (typeof FILTERS)[number]['value']
 

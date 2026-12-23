@@ -169,7 +169,8 @@
     "cookies": "Imaammata kuukii",
     "accountDeletion": "Herrega haqi",
     "rights": "Mirgi hundi seeraan eegamaadha.",
-    "madeIn": "Finfinnee, Itoophiyaatti kan hojjetame"
+    "madeIn": "Finfinnee, Itoophiyaatti kan hojjetame",
+    "partners": "Michuu ta'i"
   },
   "store": {
     "getItOn": "Irraa argadhu",
@@ -314,6 +315,24 @@
       "note": "Barreeffamni akka baankiitti adda adda. «transaction number», «Transaction ID» ykn «Reference» barbaadaa. Lakkoofsonni asii fakkeenya qofa.",
       "marked": "Lakkoofsa galchitan: {number}",
       "ok": "Hubadheera"
+    },
+    "referral": {
+      "toggle": "Koodii riferaalii qabdaa?",
+      "label": "Koodii riferaalii",
+      "placeholder": "fkn. SELAM",
+      "apply": "Fayyadami",
+      "remove": "Koodii haqi",
+      "applied": "Koodii {name}: bittaa kee jalqabaa irratti hir'ina {percent}%",
+      "saving": "{amount} qusatta.",
+      "noExtra": "Gatiin kee duraanuu hir'ina koodii kanaa gadi.",
+      "error": "Koodii mirkaneessuu hin dandeenye. Irra deebi'ii yaali.",
+      "refusedAtPayment": "Koodiin riferaalii kun amma hin hojjetu; homtuu hin kaffalamne. Gatiin olii koodii malee ti; mirkaneessiitii irra deebi'ii ergi.",
+      "reasons": {
+        "NOT_FOUND": "Koodiin kun hin jiru. Barreeffama isaa mirkaneessi.",
+        "NOT_APPROVED": "Koodiin kun hojii irra hin jiru.",
+        "OWN_CODE": "Koodii mataa keetii fayyadamuu hin dandeessu.",
+        "NOT_FIRST_PURCHASE": "Koodiin riferaalii bittaa jalqabaa qofa irratti hojjeta."
+      }
     }
   },
   "paymentReturn": {
@@ -1556,5 +1575,83 @@
     "reviewAndSubmit": "Ilaali fi galchi",
     "reviewBody": "Osoo hin galchin dura gaaffilee hin deebi'amne fi mallattoo qaban ilaalaa.",
     "mockKeyboardHint": "Deebisuuf 1–5 · Mallattoo gochuuf F · Socho'uuf ← →"
+  },
+  "referralLanding": {
+    "checking": "Koodiin mirkanaa'aa jira",
+    "title": "Gara Zey Drive afeeramteetta",
+    "body": "{name} si afeereera. Koodii {code}n karoora Premium kee jalqabaa irratti hir'ina {percent}% argatta.",
+    "saved": "Koodiin meeshaa kana irratti kuufameera; yeroo kaffaltu ofumaan guutama.",
+    "invalidTitle": "Koodiin kun hojii irra hin jiru",
+    "invalidBody": "Karoorota keenya ilaaluu fi bilisaan shaakaluu jalqabuu dandeessa.",
+    "error": "Amma koodii mirkaneessuu hin dandeenye. Karoorota keenya ilaaluu dandeessa.",
+    "cta": "Karoorota ilaali"
+  },
+  "partnerPage": {
+    "title": "Michoota Zey Drive",
+    "intro": "Barsiisonni konkolaachisuu, manneen barnoota konkolaachisuu fi uumtoonni miidiyaa hawaasaa koodii Zey Drive qooduu danda'u. Barattoonni bittaa isaanii jalqabaa irratti hir'ina argatu; ati immoo bittaa tokkoon tokkoo irraa komishinii argatta.",
+    "signIn": "Iyyachuuf seeni",
+    "loadError": "Fuula michummaa kee fe'uu hin dandeenye. Irra deebi'ii yaali.",
+    "benefits": {
+      "one": "Erga si mirkaneessinee booda koodii fi liinkii qoodinsaa mataa keetii qophaa'a.",
+      "two": "Barattoonni koodii kana fayyadaman karoora Premium isaanii jalqabaa irratti hir'ina argatu.",
+      "three": "Bittaa jalqabaa hunda irraa qooda argatta; gara Telebirr ykn herrega baankii keetti siif kaffalama."
+    },
+    "types": {
+      "instructor": "Barsiisaa konkolaachisuu",
+      "school": "Mana barnoota konkolaachisuu",
+      "influencer": "Uumaa miidiyaa hawaasaa",
+      "other": "Kan biraa"
+    },
+    "form": {
+      "displayName": "Maqaa barattoonni arguu",
+      "displayNameHint": "Fkn. maqaa kee ykn maqaa mana barnoota keetii.",
+      "partnerType": "Ati",
+      "phone": "Bilbila",
+      "email": "Imeelii",
+      "socialLink": "Liinkii miidiyaa hawaasaa ykn marsariitii",
+      "note": "Waa'ee barattoota ykn hordoftoota keetii nutti himi",
+      "preferredCode": "Koodii barbaaddu",
+      "preferredCodeHint": "Qubee (A–Z) fi lakkoofsa 3 hanga 20. Duwwaa yoo dhiifte nuti siif uumna.",
+      "payoutDetails": "Akkamitti siif kaffalla",
+      "payoutHint": "Fkn.: Telebirr 09…, ykn baankii, maqaa fi lakkoofsa herregaa.",
+      "submit": "Iyyadhu",
+      "required": "{field} barbaachisaadha.",
+      "codeTaken": "Koodiin kun qabameera. Kan biraa filadhu.",
+      "codeInvalid": "Qubee (A–Z) fi lakkoofsa 3 hanga 20 fayyadami.",
+      "guest": "Osoo hin iyyatin dura herrega uumi.",
+      "error": "Erguu hin dandeenye. Irra deebi'ii yaali."
+    },
+    "pending": {
+      "title": "Iyyannoon kee nu ga'eera",
+      "body": "Dhiyootti ni ilaalla. Erga mirkanaa'ee booda koodiin kee {code} ta'a."
+    },
+    "rejected": {
+      "title": "Iyyannoon kee hin mirkanoofne",
+      "body": "Odeeffannoo dabalataa waa'ee barattoota ykn hordoftoota keetii qabattee irra deebi'ii iyyachuu dandeessa."
+    },
+    "suspended": {
+      "title": "Koodiin kee yeroof dhaabbateera",
+      "body": "Barattoonni amma {code} fayyadamuu hin danda'an. Dogoggora jettee yoo yaadde nu quunnami."
+    },
+    "yourCode": "Koodii kee",
+    "shareLink": "Liinkii qoodinsaa kee",
+    "copy": "Garagalchi",
+    "copied": "Garagalfameera",
+    "terms": "Barattoonni bittaa isaanii jalqabaa irratti hir'ina {discount}% argatu. Ati waan isaan kaffalan irraa {commission}% argatta.",
+    "students": "Barattoota",
+    "owed": "Kan siif kaffalamu",
+    "paid": "Kan siif kaffalame",
+    "history": "Komishinoota",
+    "refresh": "Haaromsi",
+    "none": "Hanga ammaatti komishiniin hin jiru. Jalqabuuf liinkii kee qoodi.",
+    "status": {
+      "owed": "Kan kaffalamu",
+      "paid": "Kaffalameera",
+      "cancelled": "Haqameera"
+    },
+    "payoutRef": "Wabii kaffaltii: {ref}",
+    "details": "Odeeffannoo kee",
+    "save": "Olkaa'i",
+    "saved": "Olkaa'ameera"
   }
 }
