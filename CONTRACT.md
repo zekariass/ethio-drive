@@ -361,5 +361,5 @@ The look is modern, calm and confident, and it must be **fully legible in Amhari
 - **Icons:** lucide only.
 - **Motion:** short (150–250 ms) and purposeful. Respect reduce-motion. No heavy animation on low-end Android.
 - **Mobile navigation:** bottom tabs **Home · Learn (book) · Practice · Mock test · Profile**.
-  - Home has a greeting, an exam-readiness ring, "continue where you left off", a daily goal and streak, a sync and offline chip, and a licence-category switcher.
+  - Home has a greeting, a banner while a bank or Telebirr payment is being checked or after it failed, an exam-readiness ring with the three weakest topics to practise, "continue where you left off", a daily goal and streak, a sync and offline chip, and a licence-category switcher.
 - **States:** every list has skeleton, empty, error and offline states. Locked content shows a soft lock overlay and a single "Unlock" CTA that opens the paywall.
