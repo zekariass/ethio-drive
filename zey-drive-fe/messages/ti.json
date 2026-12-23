@@ -604,6 +604,7 @@
     "subtitle": "ወርሓዊ ምዝገባ ወይ ባዕሉ ዝሕደስ ክፍሊት የለን። ብኦንላይን፣ ወይ ገንዘብ ናብ Telebirr ወይ ሕሳብ ባንክና ብምስዳድ ሓደ ግዜ ክፈሉ፣ ክሳዕ ፈተናኹም ድማ ኣጽንዑ።",
     "periodLifetime": "ሓደ ግዜ ክፍሊት፣ ዕድመ ልኽ ተጠቃምነት",
     "periodMonths": "{count, plural, =1 {ን1 ወርሒ} other {ን# ኣዋርሕ}}",
+    "periodDays": "{count, plural, =1 {ን1 መዓልቲ} other {ን# መዓልታት}}",
     "perMonth": "ኣብ ወርሒ {price} ጥራይ",
     "sale": "ቅናሽ",
     "saleEnds": "እዚ ቅናሽ ብ{date} ይውዳእ",

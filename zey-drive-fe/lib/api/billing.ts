@@ -145,6 +145,12 @@ type RawPackage = Partial<BillingPackage> & {
 const LIFETIME_PERIODS = new Set(['LIFETIME', 'lifetime']);
 const PERIOD_MONTHS: Record<string, number> = { '1_MONTH': 1, '3_MONTH': 3, '6_MONTH': 6, '1_YEAR': 12, MONTHLY: 1, YEARLY: 12 };
 
+/** N for an N_DAY period (7_DAY → 7), else null. */
+const dayCount = (period: string): number | null => {
+  const m = /^(\d+)_DAY$/i.exec(period);
+  return m ? Number(m[1]) : null;
+};
+
 /** Accepts both the v2 package shape and the legacy one (saleType/saleValue). */
 export function normalizePackage(raw: RawPackage, index = 0): BillingPackage {
   const amountMinor = Number(raw.amountMinor ?? 0);
@@ -173,7 +179,8 @@ export function normalizePackage(raw: RawPackage, index = 0): BillingPackage {
     amountMinor,
     currency: raw.currency ?? 'ETB',
     period,
-    durationMonths: raw.durationMonths ?? (isLifetime ? null : PERIOD_MONTHS[period] ?? null),
+    durationMonths: raw.durationMonths ?? (isLifetime || dayCount(period) ? null : PERIOD_MONTHS[period] ?? null),
+    durationDays: raw.durationDays ?? (isLifetime ? null : dayCount(period)),
     isLifetime,
     badge: raw.badge ?? null,
     sortOrder: raw.sortOrder ?? (index + 1) * 10,

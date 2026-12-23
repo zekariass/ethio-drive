@@ -30,9 +30,11 @@ export function PackageCard({ pkg, featured, onSelect, ctaLabel, compact }: Pack
 
   const periodLabel = pkg.isLifetime
     ? t('periodLifetime')
-    : pkg.durationMonths
-      ? t('periodMonths', { count: pkg.durationMonths })
-      : pkg.period
+    : pkg.durationDays
+      ? t('periodDays', { count: pkg.durationDays })
+      : pkg.durationMonths
+        ? t('periodMonths', { count: pkg.durationMonths })
+        : pkg.period
 
   const features = [
     t('featureAllTopics'),

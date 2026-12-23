@@ -484,6 +484,8 @@ export interface PackageAdmin {
   saleValue?: number | null;
   saleExpireAt?: string | null;
   durationMonths: number | null;
+  /** Set instead of durationMonths for an N_DAY package. */
+  durationDays?: number | null;
   sortOrder: number;
   badge?: string | null;
   availableFrom?: string | null;
@@ -509,6 +511,7 @@ export interface PackageWrite {
   currency?: string;
   period?: string;
   durationMonths?: number | null;
+  durationDays?: number | null;
   isActive?: boolean;
   sortOrder?: number;
   badge?: string | null;
@@ -546,6 +549,7 @@ export interface PaymentAdmin {
   subscriptionPackageCode?: string;
   subscriptionPeriodSnapshot?: string;
   durationMonthsSnapshot?: number | null;
+  durationDaysSnapshot?: number | null;
   verificationMode?: string | null;
   providerTransactionId?: string | null;
   gatewayReference?: string | null;

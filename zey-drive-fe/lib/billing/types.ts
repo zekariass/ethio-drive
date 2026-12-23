@@ -11,6 +11,8 @@ export interface BillingPackage {
   currency: string;
   period: string;
   durationMonths: number | null;
+  /** Length in days for an N_DAY package (then durationMonths is null). */
+  durationDays: number | null;
   isLifetime: boolean;
   badge: string | null;
   sortOrder: number;

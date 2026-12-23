@@ -119,7 +119,7 @@ export default function PackagesPage() {
                   </div>
                   <p className="mt-0.5 line-clamp-1 text-xs text-muted-foreground">{p.description || '—'}</p>
                   <div className="mt-1 flex flex-wrap gap-x-4 gap-y-0.5 text-[11px] text-subtle-foreground">
-                    <span>{p.isLifetime ? 'No expiry' : `${p.durationMonths} month${p.durationMonths === 1 ? '' : 's'}`}</span>
+                    <span>{p.isLifetime ? 'No expiry' : p.durationDays ? `${p.durationDays} day${p.durationDays === 1 ? '' : 's'}` : `${p.durationMonths} month${p.durationMonths === 1 ? '' : 's'}`}</span>
                     <span className="inline-flex items-center gap-1"><MonitorSmartphone className="size-3" />{p.maxDevices ?? 'default'} devices</span>
                     <span className="inline-flex items-center gap-1"><WifiOff className="size-3" />{p.offlineLeaseDays ?? 'default'} days offline</span>
                     <span>{p.licenceCategoryScope?.length ? p.licenceCategoryScope.join(', ') : 'All licences'}</span>

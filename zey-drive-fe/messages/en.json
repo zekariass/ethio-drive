@@ -604,6 +604,7 @@
     "subtitle": "No subscriptions and no auto-renewal. Pay once, online or by sending the money to our Telebirr or bank account, and study until your exam.",
     "periodLifetime": "One-time payment, lifetime access",
     "periodMonths": "{count, plural, =1 {for 1 month} other {for # months}}",
+    "periodDays": "{count, plural, =1 {for 1 day} other {for # days}}",
     "perMonth": "Only {price} a month",
     "sale": "Sale",
     "saleEnds": "Offer ends {date}",

@@ -604,6 +604,7 @@
     "subtitle": "ወርሃዊ ምዝገባ ወይም ራስ-ሰር እድሳት የለም። በኦንላይን ወይም ገንዘቡን ወደ ቴሌብር ወይም የባንክ ሂሳባችን በመላክ አንድ ጊዜ ከፍለው እስከ ፈተናዎ ድረስ ያጥኑ።",
     "periodLifetime": "አንድ ጊዜ ክፍያ፣ የዕድሜ ልክ መዳረሻ",
     "periodMonths": "{count, plural, =1 {ለ1 ወር} other {ለ# ወራት}}",
+    "periodDays": "{count, plural, =1 {ለ1 ቀን} other {ለ# ቀናት}}",
     "perMonth": "በወር {price} ብቻ",
     "sale": "ቅናሽ",
     "saleEnds": "ቅናሹ የሚያበቃው {date}",

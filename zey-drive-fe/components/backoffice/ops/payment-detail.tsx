@@ -103,7 +103,7 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
                 ['Amount', `${formatBirr(p.amountMinor, 'en')} (${p.currency})`],
                 ...(p.receivedAmountMinor != null ? [['Received', formatBirr(p.receivedAmountMinor, 'en')] as [string, React.ReactNode]] : []),
                 ...(p.verificationFailureCode ? [['Flagged because', FLAG_REASONS[p.verificationFailureCode] ?? p.verificationFailureCode] as [string, React.ReactNode]] : []),
-                ['Package', `${p.subscriptionPackageCode ?? '—'}${p.durationMonthsSnapshot ? ` · ${p.durationMonthsSnapshot} months` : p.subscriptionPeriodSnapshot === 'LIFETIME' ? ' · lifetime' : ''}`],
+                ['Package', `${p.subscriptionPackageCode ?? '—'}${p.durationDaysSnapshot ? ` · ${p.durationDaysSnapshot} day${p.durationDaysSnapshot === 1 ? '' : 's'}` : p.durationMonthsSnapshot ? ` · ${p.durationMonthsSnapshot} months` : p.subscriptionPeriodSnapshot === 'LIFETIME' ? ' · lifetime' : ''}`],
                 ['Channel', p.paymentChannel],
                 ['Method', p.paymentMethodDisplayName || p.paymentMethodCode],
                 ['Provider transaction', p.providerTransactionId ? <span className="font-mono text-xs">{p.providerTransactionId}</span> : '—'],

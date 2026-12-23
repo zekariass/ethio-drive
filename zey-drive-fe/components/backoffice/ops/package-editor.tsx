@@ -14,6 +14,8 @@ import { AInput, ASelect, ATextarea, Field, Kbd, Spinner, Toggle, useSaveShortcu
 import { LangTabs, LicenceCodePicker } from '@/components/backoffice/pickers';
 
 const PERIODS: { value: string; label: string; months: number | null }[] = [
+  { value: '1_DAY', label: '1 day', months: null },
+  { value: '7_DAY', label: '7 days (a week)', months: null },
   { value: '1_MONTH', label: '1 month', months: 1 },
   { value: '3_MONTH', label: '3 months', months: 3 },
   { value: '6_MONTH', label: '6 months', months: 6 },
@@ -98,6 +100,10 @@ export function PackageEditor({
 
   const period = d.period === 'custom' ? d.customPeriod.trim().toUpperCase() : d.period;
   const lifetime = period === 'LIFETIME';
+  // N_DAY packages (1–999 days): the length is the period's number, and they have no months.
+  const isDays = /_DAY$/.test(period);
+  const dayMatch = /^([1-9]\d{0,2})_DAY$/.exec(period);
+  const days = dayMatch ? Number(dayMatch[1]) : null;
   const priceMinor = toMinor(d.price);
   const saleMinor = toMinor(d.salePrice);
 
@@ -106,7 +112,8 @@ export function PackageEditor({
   if (!d.text.am.name.trim()) errors.name = 'Amharic name is required';
   if (priceMinor == null || !Number.isFinite(priceMinor) || priceMinor < 0) errors.price = 'Enter a price in birr';
   if (!period) errors.period = 'Choose a period';
-  if (!lifetime) {
+  if (isDays && days == null) errors.period = 'Use N_DAY with N from 1 to 999 (e.g. 7_DAY)';
+  if (!lifetime && !isDays) {
     const m = toInt(d.durationMonths);
     if (m == null || !Number.isInteger(m) || m < 1) errors.durationMonths = 'Whole months ≥ 1 (LIFETIME has none)';
   }
@@ -134,7 +141,7 @@ export function PackageEditor({
       licenceCategoryScope: d.scope,
       translations,
     };
-    if (!lifetime) body.durationMonths = toInt(d.durationMonths);
+    if (!lifetime && !isDays) body.durationMonths = toInt(d.durationMonths);
     if (toInt(d.maxDevices) != null) body.maxDevices = toInt(d.maxDevices);
     if (toInt(d.offlineLeaseDays) != null) body.offlineLeaseDays = toInt(d.offlineLeaseDays);
     if (saleMinor != null) {
@@ -159,7 +166,8 @@ export function PackageEditor({
           code: d.code,
           currency: 'ETB',
           period,
-          durationMonths: lifetime ? null : toInt(d.durationMonths),
+          durationMonths: lifetime || isDays ? null : toInt(d.durationMonths),
+          durationDays: isDays ? days : null,
           sortOrder: nextSort,
         });
       }
@@ -200,11 +208,17 @@ export function PackageEditor({
               {PERIODS.map((p) => <option key={p.value} value={p.value}>{p.label}</option>)}
               <option value="custom">Custom…</option>
             </ASelect>
-            {d.period === 'custom' && <AInput className="mt-1.5" placeholder="e.g. 2_MONTH" value={d.customPeriod} disabled={!!pkg} onChange={(e) => set('customPeriod', e.target.value.toUpperCase())} />}
+            {d.period === 'custom' && <AInput className="mt-1.5" placeholder="e.g. 2_MONTH or 14_DAY" value={d.customPeriod} disabled={!!pkg} onChange={(e) => set('customPeriod', e.target.value.toUpperCase())} />}
           </Field>
-          <Field label="Duration (months)" error={errors.durationMonths} hint={lifetime ? 'Lifetime: no expiry' : undefined}>
-            <AInput type="number" min={1} value={lifetime ? '' : d.durationMonths} disabled={lifetime} onChange={(e) => set('durationMonths', e.target.value)} aria-invalid={!!errors.durationMonths} />
-          </Field>
+          {isDays ? (
+            <Field label="Duration (days)" hint="Set by the period">
+              <AInput type="number" value={days ?? ''} disabled />
+            </Field>
+          ) : (
+            <Field label="Duration (months)" error={errors.durationMonths} hint={lifetime ? 'Lifetime: no expiry' : undefined}>
+              <AInput type="number" min={1} value={lifetime ? '' : d.durationMonths} disabled={lifetime} onChange={(e) => set('durationMonths', e.target.value)} aria-invalid={!!errors.durationMonths} />
+            </Field>
+          )}
         </div>
 
         <div className="space-y-2 rounded-xl border border-border p-3">

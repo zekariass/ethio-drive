@@ -181,6 +181,7 @@
     "subtitle": "Galmee ji'aa fi haaromsa ofumaan hin jiru. Toora interneetiin, ykn maallaqa gara herrega Telebirr ykn baankii keenyaatti erguun takkaa kaffaltee hanga qormaata keetti qo'adhu.",
     "periodLifetime": "Kaffaltii takkaa, fayyadama umurii guutuu",
     "periodMonths": "{count, plural, =1 {ji'a 1f} other {ji'oota #f}}",
+    "periodDays": "{count, plural, =1 {guyyaa 1f} other {guyyoota #f}}",
     "perMonth": "Ji'atti {price} qofa",
     "sale": "Hir'isa",
     "saleEnds": "Hir'isni {date} xumurama",
