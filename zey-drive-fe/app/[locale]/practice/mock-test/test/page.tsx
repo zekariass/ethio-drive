@@ -86,21 +86,28 @@ function MockTestRunner() {
     }
   }, [finish, router, t])
 
-  // Countdown from the server's expiresAt; auto-submit at zero.
+  // Countdown from the server's expiresAt; auto-submit once at zero. If that submit fails, the error
+  // shows and the learner retries with the submit button (no retry every second).
   const expiresAt = ready ? session?.expiresAt : undefined
+  const autoSubmittedRef = useRef(false)
   useEffect(() => {
     if (!expiresAt) return
+    let id: ReturnType<typeof setInterval> | undefined
     const tick = () => {
       const left = secondsLeft(expiresAt)
       setRemaining(left)
-      if (left <= 0 && !submittedRef.current) {
-        setTimeUp(true)
-        void submit()
+      if (left <= 0) {
+        if (id) clearInterval(id)
+        if (!autoSubmittedRef.current && !submittedRef.current) {
+          autoSubmittedRef.current = true
+          setTimeUp(true)
+          void submit()
+        }
       }
     }
     tick()
-    const id = setInterval(tick, 1000)
-    return () => clearInterval(id)
+    if (secondsLeft(expiresAt) > 0) id = setInterval(tick, 1000)
+    return () => { if (id) clearInterval(id) }
   }, [expiresAt, submit])
 
   const questions: LearnQuestion[] = ready ? session!.questions! : []

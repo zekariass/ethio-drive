@@ -163,13 +163,14 @@ class ApiClient {
     }
 
     this.refreshPromise = (async () => {
-      const refreshToken = this.getRefreshToken();
-      if (!refreshToken || this.isTokenExpired(refreshToken)) {
-        this.handleAuthFailure();
-        return null;
-      }
-
       try {
+        const refreshToken = this.getRefreshToken();
+        // The server decides whether the refresh token is still good (the device clock may be wrong).
+        if (!refreshToken) {
+          this.handleAuthFailure();
+          return null;
+        }
+
         const response = await axios.post(`${API_BASE_URL}${REFRESH_ENDPOINT}`, {
           refreshToken,
         });
@@ -178,8 +179,13 @@ class ApiClient {
         this.setTokens(accessToken, newRefreshToken ?? refreshToken);
 
         return accessToken;
-      } catch {
-        this.handleAuthFailure();
+      } catch (caught) {
+        // Only a refusal ends the sign-in. A network error, timeout, 429 or 5xx (for example during a
+        // deploy) keeps the tokens: this request fails, and the next one tries again.
+        const status = (caught as AxiosError)?.response?.status;
+        if (status === 400 || status === 401 || status === 403) {
+          this.handleAuthFailure();
+        }
         return null;
       } finally {
         this.refreshPromise = null;
@@ -289,6 +295,24 @@ class ApiClient {
 
     const refreshedToken = await this.refreshAccessToken();
     return !!refreshedToken;
+  }
+
+  /**
+   * Asks the server to end this sign-in session, with the stored access token as it is: the server
+   * accepts an expired one for logout, so no refresh (which could fail and redirect) is needed first.
+   * Errors are ignored: signing out locally must never depend on the network.
+   */
+  public async revokeSession(): Promise<void> {
+    const accessToken = this.getAccessToken();
+    if (!accessToken) return;
+    try {
+      await axios.post(`${API_BASE_URL}/api/v1/auth/logout`, null, {
+        headers: { Authorization: `Bearer ${accessToken}` },
+        timeout: 10000,
+      });
+    } catch {
+      // ignored: the tokens are cleared locally anyway
+    }
   }
 
   public logout(): void {

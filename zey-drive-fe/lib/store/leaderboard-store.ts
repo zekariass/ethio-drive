@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { LeaderboardEntry, ApiResponse } from '@/lib/types';
 import api from '@/lib/api/client';
+import type { AxiosError } from 'axios';
 
 type LeaderboardPeriod = 'DAILY' | 'WEEKLY' | 'MONTHLY';
 
@@ -41,7 +42,8 @@ export const useLeaderboardStore = create<LeaderboardState>((set, get) => ({
         currentUserRank,
         isLoading: false 
       });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to fetch leaderboard',
         isLoading: false 

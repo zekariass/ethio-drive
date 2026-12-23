@@ -8,7 +8,7 @@ export interface ApiResponse<T> {
 export interface ErrorResponse {
   code: string;
   message: string;
-  details?: Record<string, any>;
+  details?: Record<string, unknown>;
   retryAfter?: number;
   requestId?: string;
 }

@@ -160,7 +160,7 @@ export default function UserDetailPage() {
                     <Td><StatusPill status={e.status} /></Td>
                     <Td className="whitespace-nowrap">{fmtDate(e.startsAt, false)}</Td>
                     <Td className="whitespace-nowrap">{e.expiresAt ? fmtDate(e.expiresAt, false) : 'never'}</Td>
-                    <Td className="text-xs text-muted-foreground">{e.type === 'manual' || e.type === 'lifetime' ? 'manual grant' : e.provider}</Td>
+                    <Td className="text-xs text-muted-foreground">{!e.type || e.type === 'manual' || e.type === 'lifetime' ? 'manual grant' : e.provider}</Td>
                     <Td align="right">
                       <ASelect value={e.status} onChange={(ev) => void setEntStatus(e, ev.target.value)} className="h-8 w-28 text-xs" aria-label="Entitlement status">
                         <option value="active">active</option>

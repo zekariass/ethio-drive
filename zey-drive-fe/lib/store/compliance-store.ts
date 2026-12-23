@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { Country, Jurisdiction, ApiResponse } from '@/lib/types';
 import api from '@/lib/api/client';
+import type { AxiosError } from 'axios';
 
 interface PageResponse<T> {
   content: T[];
@@ -44,7 +45,8 @@ export const useComplianceStore = create<ComplianceState>((set, get) => ({
       );
 
       set({ countries: response.data.data, isLoading: false });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to fetch countries',
         isLoading: false 
@@ -68,7 +70,8 @@ export const useComplianceStore = create<ComplianceState>((set, get) => ({
         jurisdictions: response.data.data.content,
         isLoading: false 
       });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to fetch jurisdictions',
         isLoading: false 

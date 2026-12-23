@@ -6,6 +6,7 @@ import {
   ApiResponse 
 } from '@/lib/types';
 import api from '@/lib/api/client';
+import type { AxiosError } from 'axios';
 
 interface UserState {
   jurisdictions: UserJurisdiction[];
@@ -44,7 +45,8 @@ export const useUserStore = create<UserState>((set, get) => ({
         jurisdictions: response.data.data,
         isLoading: false 
       });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to fetch jurisdictions',
         isLoading: false 
@@ -59,7 +61,8 @@ export const useUserStore = create<UserState>((set, get) => ({
       await api.post('/api/v1/users/me/jurisdictions', { jurisdictionId });
       await get().fetchJurisdictions();
       set({ isLoading: false });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to add jurisdiction',
         isLoading: false 
@@ -74,7 +77,8 @@ export const useUserStore = create<UserState>((set, get) => ({
       await api.delete(`/api/v1/users/me/jurisdictions/${id}`);
       await get().fetchJurisdictions();
       set({ isLoading: false });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to remove jurisdiction',
         isLoading: false 
@@ -89,7 +93,8 @@ export const useUserStore = create<UserState>((set, get) => ({
       await api.patch(`/api/v1/users/me/jurisdictions/${id}/activate`);
       await get().fetchJurisdictions();
       set({ isLoading: false });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to activate jurisdiction',
         isLoading: false 
@@ -114,7 +119,8 @@ export const useUserStore = create<UserState>((set, get) => ({
         settings: settingsMap,
         isLoading: false 
       });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to fetch settings',
         isLoading: false 
@@ -133,7 +139,8 @@ export const useUserStore = create<UserState>((set, get) => ({
         settings: { ...settings, [name]: value },
         isLoading: false 
       });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to update setting',
         isLoading: false 
@@ -153,7 +160,8 @@ export const useUserStore = create<UserState>((set, get) => ({
         settings: remainingSettings,
         isLoading: false 
       });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to delete setting',
         isLoading: false 
@@ -173,7 +181,8 @@ export const useUserStore = create<UserState>((set, get) => ({
         subscriptionPackages: response.data.data,
         isLoading: false 
       });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       set({ 
         error: error.response?.data?.message || 'Failed to fetch subscription packages',
         isLoading: false 

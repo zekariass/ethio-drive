@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
+import type { AxiosError } from 'axios';
 import { User, AuthResponse, ApiResponse } from '@/lib/types';
 import { apiClient } from '@/lib/api/client';
 import api from '@/lib/api/client';
@@ -244,9 +245,7 @@ export const useAuthStore = create<AuthState>()(
 
       logout: async () => {
         try {
-          await api.post('/api/v1/auth/logout');
-        } catch (error) {
-          console.error('Logout error:', error);
+          await apiClient.revokeSession();
         } finally {
           apiClient.logout();
           set({ user: null, isAuthenticated: false, selectedLicenceCategoryId: null });
@@ -293,7 +292,12 @@ export const useAuthStore = create<AuthState>()(
           
           set({ user, isAuthenticated: true });
         } catch (error) {
-          set({ user: null, isAuthenticated: false });
+          // Only a refusal means signed out. A network error, 429 or 5xx keeps the cached user, so a
+          // blip doesn't push the backoffice to the login page.
+          const status = (error as AxiosError)?.response?.status;
+          if (status === 401 || status === 403) {
+            set({ user: null, isAuthenticated: false });
+          }
           throw error;
         }
       },

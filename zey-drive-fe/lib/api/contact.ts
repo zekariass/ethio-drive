@@ -1,5 +1,6 @@
 import axios from 'axios';
 import { apiClient } from './client';
+import type { AxiosError } from 'axios';
 
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:8085';
 
@@ -80,7 +81,8 @@ export const guestContactApi = {
     try {
       const response = await guestAxios.post('/api/v1/guest/contact', data);
       return response.data;
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       console.error('[Guest Contact API] ❌ ERROR DETAILS:');
       console.error('[Guest Contact API] Status:', error.response?.status);
       console.error('[Guest Contact API] Status Text:', error.response?.statusText);

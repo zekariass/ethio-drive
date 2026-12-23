@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { JurisdictionLanguage, ApiResponse } from '@/lib/types';
 import api from '@/lib/api/client';
+import type { AxiosError } from 'axios';
 
 interface JurisdictionLanguageState {
   languages: JurisdictionLanguage[];
@@ -32,7 +33,8 @@ export const useJurisdictionLanguageStore = create<JurisdictionLanguageState>((s
       // Auto-select all languages by default
       const allLanguageIds = languages.map(lang => lang.id);
       set({ selectedLanguageIds: allLanguageIds });
-    } catch (error: any) {
+    } catch (caught) {
+      const error = caught as AxiosError<{ message?: string }>;
       console.error('Failed to fetch jurisdiction languages:', error);
       set({ 
         languages: [], 
