@@ -2,6 +2,10 @@
 
 Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]` with the date, and don't delete them.
 
+## Before public launch
+
+- [ ] **Make the GitHub repository and both container images private, then test a deploy (2026-12-23).** Today the repository `zekariass/ethio-drive` is public, and so are the images `ghcr.io/zekariass/zeydrive-backend` and `zeydrive-web` (they followed the repository's visibility). Nothing secret is in them, but the server address, the code and the default admin login of a fresh database are visible to anyone. Steps: (1) GitHub → repository → Settings → General → Danger zone → Change visibility → Private. (2) GitHub profile → Packages → each image → Package settings → Change visibility → Private; under *Manage Actions access* check that `ethio-drive` has read access. (3) Run Deploy (`both`, HANDBOOK §19.1) and check it ends with `DEPLOY OK`; if pulling fails with "denied", fix step 2's Actions access. (4) Check GitHub's current free Actions minutes for private repositories: a deploy uses about 11 job-minutes, each push to `main` a few more for CI (Settings → Billing shows the usage).
+
 ## Content (book and questions)
 
 - [ ] **Chapter 1 rules to confirm against the current regulation.** The full list, with pages, is in `_handoff/content-ch01-review.md`. The main ones:

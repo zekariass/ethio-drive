@@ -648,13 +648,15 @@ Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-sta
 
 At the time of writing. The full backlog is `ISSUES.md`; the latest state is at the end of `WORKLOG.md`.
 
+**About `ISSUES.md`.** It is the to-do list of known problems and open decisions, kept at the repository root. Sections: *Before public launch* (must be done before the app is opened to the public, for example making the repository and images private), then *Content*, *Backend*, *Mobile*, *Web and backoffice*. Each item is a checkbox with the date it was found and enough detail to act on it. Rules: add new items at the end of their section; when something is fixed, tick it (`[x]`), add the date and a few words on how, and **don't delete it** (the history stays readable); record the work itself in `WORKLOG.md`. Before a launch or a release, read the open items (`- [ ]`) of *Before public launch* first.
+
 ### Security
 
 - After logout, the access token in hand stays valid for up to 15 minutes (it is not checked against the session), the normal trade-off of short-lived JWTs. Deactivation is different: every request loads the user, so a deactivated account is refused at once.
 - Error responses include messages (`server.error.include-message: always`); stack traces are never included.
 - The **store-review account** (in `AUTH_REVIEW_EMAILS`) has lifetime premium and a password login. After store review, rotate its password or empty the variable.
 - Paid book text and premium questions (with answers) are inside the offline pack: in the APK itself, and published packs can be downloaded from `/api/v1/content/packs/...` without an account. A determined person can extract them (accepted trade-off of offline-first; the premium gate is the lease and the online API, not secrecy of the pack).
-- The repository is public and already contains the server address and the seeded default admin login (changed in production; still the default in any fresh database).
+- The repository is public and already contains the server address and the seeded default admin login (changed in production; still the default in any fresh database). The container images are public too. Making both private is a launch item in `ISSUES.md`.
 
 ### App and store
 
@@ -689,7 +691,7 @@ At the time of writing. The full backlog is `ISSUES.md`; the latest state is at 
 | Trust (current) | Use with care (partly stale) |
 |---|---|
 | `HANDBOOK.md` (this file) | `IMPLEMENTATION_PLAN.md` (plan, not current state) |
-| `WORKLOG.md`, `ISSUES.md` | `_handoff/HANDOVER.md` (content-work recipe; machine-specific details) |
+| `WORKLOG.md` (what was done), `ISSUES.md` (what is still open, see §14) | `_handoff/HANDOVER.md` (content-work recipe; machine-specific details) |
 | `CONTRACT.md` (formats, algorithms, API rules) | `_handoff/BE-*.md`, `M-*.md`, `W-*.md` (build-phase reports) |
 | `deploy/README.md`, `zey-drive-content/README.md`, `store-assets/play/README.md` | `zey-drive-be/docs/legacy-migrations/` (old SQL, kept for reference only) |
 | `application.yml`, `.env.example`, `deploy/*.env.example`, `eas.json` | |
