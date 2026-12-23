@@ -1,0 +1,167 @@
+# Deploy the backend and/or the website to the production server. Started by hand only:
+# GitHub → Actions → Deploy → Run workflow.
+#
+# Version empty (normal case): runs the CI checks on the newest main, builds the images on GitHub, pushes them to
+# GitHub's registry (ghcr.io/<owner>/zeydrive-backend and -web, tagged with the commit id), then tells the server
+# to pull and start them. The server builds nothing.
+# Version = an earlier commit id: deploys that commit's images again (they must have been built by an earlier
+# Deploy run). This is the rollback. Note: after a release with a database migration, an older backend may not
+# start; the server then keeps the current one (see deploy/scripts/ci-deploy.sh).
+#
+# Needs these repository settings (Settings → Secrets and variables → Actions):
+#   secrets   DEPLOY_HOST (server address), DEPLOY_SSH_KEY (private key whose public half is in the server's
+#             ~/.ssh/authorized_keys with command="…/deploy/scripts/ci-deploy.sh",restrict), DEPLOY_KNOWN_HOSTS
+#             (the server's host key line, from ssh-keyscan)
+#   variables DOMAIN, GOOGLE_CLIENT_ID, DEFAULT_JURISDICTION_ID, IOS_APP_URL (the website's public build values,
+#             the same as in the server's deploy/.env)
+# Changes to deploy/ itself (compose file, Caddyfile, scripts) still go to the server with push-to-server.sh.
+name: Deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: What to deploy
+        type: choice
+        options: [both, backend, web]
+        default: both
+      version:
+        description: Commit id to deploy again (rollback). Leave empty to build and deploy the newest main.
+        type: string
+        required: false
+        default: ""
+
+# One deploy at a time; a second one waits instead of cancelling the first.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Checks
+    if: inputs.version == ''
+    uses: ./.github/workflows/ci.yml
+
+  build-backend:
+    name: Build backend image
+    needs: checks
+    if: inputs.version == '' && inputs.target != 'web'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: zey-drive-be
+          push: true
+          tags: ghcr.io/${{ github.repository_owner }}/zeydrive-backend:${{ github.sha }}
+          labels: |
+            org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
+            org.opencontainers.image.revision=${{ github.sha }}
+          cache-from: type=gha,scope=backend
+          cache-to: type=gha,mode=max,scope=backend
+
+  build-web:
+    name: Build website image
+    needs: checks
+    if: inputs.version == '' && inputs.target != 'backend'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Check the website build values
+        env:
+          DOMAIN: ${{ vars.DOMAIN }}
+        run: |
+          if [ -z "$DOMAIN" ]; then echo "::error::Repository variable DOMAIN is not set"; exit 1; fi
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      # Same values as the web build args in deploy/docker-compose.yml.
+      - uses: docker/build-push-action@v6
+        with:
+          context: zey-drive-fe
+          push: true
+          tags: ghcr.io/${{ github.repository_owner }}/zeydrive-web:${{ github.sha }}
+          labels: |
+            org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
+            org.opencontainers.image.revision=${{ github.sha }}
+          build-args: |
+            NEXT_PUBLIC_API_BASE_URL=https://api.${{ vars.DOMAIN }}
+            NEXT_PUBLIC_APP_URL=https://www.${{ vars.DOMAIN }}
+            NEXT_PUBLIC_FILES_BASE_URL=https://api.${{ vars.DOMAIN }}
+            NEXT_PUBLIC_GOOGLE_CLIENT_ID=${{ vars.GOOGLE_CLIENT_ID }}
+            NEXT_PUBLIC_DEFAULT_JURISDICTION_ID=${{ vars.DEFAULT_JURISDICTION_ID }}
+            NEXT_PUBLIC_ANDROID_APP_URL=https://play.google.com/store/apps/details?id=com.zeydrive.app
+            NEXT_PUBLIC_IOS_APP_URL=${{ vars.IOS_APP_URL }}
+            NEXT_PUBLIC_SUPPORT_EMAIL=support@${{ vars.DOMAIN }}
+          cache-from: type=gha,scope=web
+          cache-to: type=gha,mode=max,scope=web
+
+  deploy:
+    name: Deploy to the server
+    needs: [checks, build-backend, build-web]
+    # Runs after the checks and builds, or alone for a rollback (those jobs are then skipped). A failed check
+    # makes the builds skip, so checks is listed here too: its failure stops the deploy.
+    if: ${{ !cancelled() && !contains(needs.*.result, 'failure') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Which commit
+        id: version
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          if [ -z "$VERSION" ]; then
+            echo "tag=$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+          elif [[ "$VERSION" =~ ^[0-9a-fA-F]{7,40}$ ]] && full=$(git rev-parse --verify --quiet "$VERSION^{commit}"); then
+            echo "tag=$full" >> "$GITHUB_OUTPUT"
+          else
+            echo "::error::$VERSION is not a commit id of this repository"; exit 1
+          fi
+      - name: Pull and start on the server
+        env:
+          SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET: ${{ inputs.target }}
+          TAG: ${{ steps.version.outputs.tag }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          if [ -z "$SSH_KEY" ] || [ -z "$HOST" ] || [ -z "$KNOWN_HOSTS" ]; then
+            echo "::error::Set the DEPLOY_HOST, DEPLOY_SSH_KEY and DEPLOY_KNOWN_HOSTS secrets first"; exit 1
+          fi
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          # The server's key only runs ci-deploy.sh; the line below is its input. The token (valid for this job
+          # only, read-only packages) goes on stdin so it is never part of a command line.
+          printf '%s\n' "$TOKEN" | ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes \
+            -o ServerAliveInterval=30 "ubuntu@$HOST" "$TARGET $TAG $ACTOR"
+          rm -f ~/.ssh/deploy_key

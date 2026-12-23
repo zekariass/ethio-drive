@@ -1,6 +1,8 @@
 # Zey Drive production stack for ONE 2 vCPU / 4 GB VPS: Caddy (HTTPS) + website + backend + PostgreSQL.
 # Run from this folder:  docker compose up -d --build
 # Settings come from ./.env (copy .env.example) and ./backend.env (copy backend.env.example).
+# Images: built on this server by default. The GitHub Deploy workflow instead sets BACKEND_IMAGE / WEB_IMAGE in
+# ./.env to images it built (ghcr.io/...:<commit>); see deploy/README.md before building here again.
 name: zeydrive
 
 services:
@@ -40,6 +42,7 @@ services:
       options: { max-size: "10m", max-file: "3" }
 
   backend:
+    image: ${BACKEND_IMAGE:-zeydrive-backend}
     build:
       context: ../zey-drive-be
     restart: unless-stopped
@@ -73,6 +76,7 @@ services:
     logging: *logging
 
   web:
+    image: ${WEB_IMAGE:-zeydrive-web}
     build:
       context: ../zey-drive-fe
       args:

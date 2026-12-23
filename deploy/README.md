@@ -52,6 +52,7 @@ Flyway creates the schema on first start.
    ```bash
    # copy the content folder to the server first (from your PC):  scp -r zey-drive-content root@<VPS-IP>:/opt/zeydrive/content
    docker compose run --rm backend --spring.profiles.active=import,prod --content.import.path=/content --content.import.dry-run=true
+   # if it lists EDITED items (changed in the backoffice), add --content.import.backoffice-edits=keep (skip them) or =replace
    docker compose run --rm backend --spring.profiles.active=import,prod --content.import.path=/content
    ```
    Then publish the release in the backoffice.
@@ -75,7 +76,9 @@ Do this after any change to the backup setup and every few months. `deploy/backu
 Not in the dump: `backend.env` and `.env` (keep a copy in a password manager; the licence signing key in it must never be lost or changed after release), and the `media` volume (uploaded images and content packs; re-importing the content folder rebuilds them).
 
 ## 6. Updating
-The server has no git checkout. Copy the changed files of a commit, then rebuild the affected service:
+**Normal way:** push to `main`, then GitHub → Actions → **Deploy** → Run workflow (`both`, `backend` or `web`). GitHub runs the checks, builds the images, pushes them to its registry (`ghcr.io`) and the server pulls and starts them; if a service does not come up healthy, the previous image is put back. To roll back, run Deploy with *version* = an earlier commit id. Details and the repository secrets it needs: `HANDBOOK.md` §10.2 and `scripts/ci-deploy.sh`.
+
+**By hand** (changes to `deploy/` itself, or if GitHub is unavailable). The server has no git checkout. Copy the changed files of a commit, then rebuild the affected service. If a GitHub deploy ran before, copy *all* source files changed since the last manual copy and delete the `BACKEND_IMAGE=` / `WEB_IMAGE=` lines in `deploy/.env` first, or the build runs older code under the GitHub image name:
 1. Check that the server copies of the files you will replace still equal the previously deployed commit (compare sha256).
 2. Back them up on the server (`tar -cf /opt/zeydrive/<change>-before.bak/files.tar <paths>`), and back up the database when the change has a migration (`bash scripts/backup.sh`).
 3. Copy the new files (`scp` or `tar | ssh`) and verify their hashes on the server.

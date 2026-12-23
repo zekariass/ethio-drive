@@ -152,7 +152,7 @@ Mock tests draw questions with a weighted random algorithm defined in `CONTRACT.
 | Production | backend, website, database, Caddy | one VPS, user `ubuntu`, stack in `/opt/zeydrive/app/deploy` |
 | Local development | backend on port 8085, PostgreSQL on 5433, Metro on 8090, website on 3000 | a developer PC (the original was Windows 11 with Git Bash) |
 
-There is **no staging environment**. CI (`.github/workflows/ci.yml`, GitHub Actions) runs on every push to `main` and every pull request: backend tests, website type check + lint + build, app type check + tests, and the content validator. It only checks; it does not deploy. Note that every EAS build profile of the app, including `development`, points at the **production** API.
+There is **no staging environment**. CI (`.github/workflows/ci.yml`, GitHub Actions) runs on every push to `main` and every pull request: backend tests, website type check + lint + build, app type check + tests, and the content validator. It only checks. Deploying is a separate, hand-started workflow (`.github/workflows/deploy.yml`, §10.2). Note that every EAS build profile of the app, including `development`, points at the **production** API.
 
 ### 4.2 Public addresses
 
@@ -466,7 +466,15 @@ This folder is the source of truth for what learners read and practise. The bind
 ### 9.3 Two ways content changes
 
 1. **Files + import** (bulk changes, new chapters): edit files, run `node tools/validate-questions.js`, import with a dry run, import, publish a release. Commit the files.
-2. **Backoffice** (small fixes by staff): edit in the browser; content staff edits wait for admin review. Then an admin publishes a release. Note: backoffice edits are **not** written back to the files, so the files and the database can drift. Before a bulk re-import, check that you won't overwrite backoffice fixes.
+2. **Backoffice** (small fixes by staff): edit in the browser; content staff edits wait for admin review. Then an admin publishes a release. Backoffice edits are **not** written back to the files, so the files and the database can drift.
+
+**Protection against overwriting backoffice edits.** Every backoffice content write is in the change log (`content_changes`). The importer lists every item in the folder whose newest change is a backoffice write (questions, sections, topics, books, signs, sign categories, pictures; by code, section number or media key) under `backofficeEdits`. A dry run just shows them. A real import with such items writes nothing until the admin chooses:
+- **keep**: those items are skipped, the rest is imported. They stay listed on later imports until the files catch up and an import replaces them, so copy the backoffice fix into the files soon.
+- **replace**: the file version overwrites them; the log gets an `import-replace` row per item, so they stop being listed.
+
+The backoffice import page shows the list and the two choices after the dry run. On the command line add `--content.import.backoffice-edits=keep` or `=replace`. Every import is logged as an `import` row (web and command line).
+
+Rule of thumb: while only the owner edits content, the files are the master (fix the files and import; copy any backoffice fix into the files). Once content staff work in the backoffice, the backoffice is the master and only new material is imported.
 
 ---
 
@@ -480,7 +488,8 @@ This folder is the source of truth for what learners read and practise. The bind
 | Path on the server | What |
 |---|---|
 | `/opt/zeydrive/app/` | a **plain copy** of `deploy/`, `zey-drive-be/` and `zey-drive-fe/` (**not** a git checkout) |
-| `/opt/zeydrive/app/deploy/.env` | `DOMAIN`, `ACME_EMAIL`, `DB_PASSWORD`, website build values (mode 600) |
+| `/opt/zeydrive/app/deploy/.env` | `DOMAIN`, `ACME_EMAIL`, `DB_PASSWORD`, website build values (mode 600); after a GitHub deploy also `BACKEND_IMAGE` / `WEB_IMAGE` (the running images). `.env.before-ci-deploy` is its copy from before the last GitHub deploy |
+| `~ubuntu/.ssh/authorized_keys` | the operator's key, and the GitHub deploy key (`github-actions-deploy`), which may only run `deploy/scripts/ci-deploy.sh` (`restrict,command=…`) |
 | `/opt/zeydrive/app/deploy/backend.env` | all backend secrets (mode 600) |
 | `/opt/zeydrive/app/deploy/backups/` | nightly database dumps (must stay owned by `ubuntu`) |
 | `/opt/zeydrive/content/` | copy of `zey-drive-content`, mounted read-only into the backend as `/content` |
@@ -491,10 +500,22 @@ This folder is the source of truth for what learners read and practise. The bind
 
 Docker Compose project `zeydrive` (`/opt/zeydrive/app/deploy/docker-compose.yml`). Containers: `zeydrive-db-1` (Postgres 17, 1 GB, no published port), `zeydrive-backend-1` (1.2 GB, JVM heap 768 MB, `media` volume at `/app/storage`), `zeydrive-web-1` (600 MB), `zeydrive-caddy-1`. Logs rotate at 10 MB × 3.
 
-### 10.2 How deploys are actually done
+### 10.2 How deploys are done
 
-`deploy/README.md` describes a `git clone` / `git pull` flow. **In practice the server has no git checkout.** The first install used `deploy/scripts/push-to-server.sh` (tars `deploy`, `zey-drive-be`, `zey-drive-fe` without secrets and build output, copies and extracts them into `/opt/zeydrive/app`). Since then, each deploy copies only the changed files:
+**Normal way: the GitHub Deploy workflow** (`.github/workflows/deploy.yml`). Push to `main`, then GitHub → Actions → **Deploy** → Run workflow, choose `both`, `backend` or `web`, leave *version* empty.
+1. It runs the CI checks on that commit; any failure stops it.
+2. It builds the images on GitHub and pushes them to GitHub's container registry: `ghcr.io/<owner>/zeydrive-backend:<commit>` and `zeydrive-web:<commit>` (free; the server builds nothing, which matters on 4 GB).
+3. It connects to the server with the deploy key, which can only run `deploy/scripts/ci-deploy.sh`, and passes a short-lived read-only registry token on stdin (not stored).
+4. `ci-deploy.sh`, per service, backend first: pulls the image, sets `BACKEND_IMAGE` / `WEB_IMAGE` in `deploy/.env`, restarts that service only, waits until it is healthy (backend) or answers (website). If not, it puts the previous image back and the run fails. If the backend fails, the website is not touched. It keeps the three newest images per service.
+5. Afterwards: check the changed feature live and record the deploy in `WORKLOG.md`.
 
+**Rollback:** run Deploy again with *version* = an earlier commit id that was deployed this way (its images are still in the registry). After a release with a database migration, an older backend may refuse to start; `ci-deploy.sh` then keeps the current one. Fix forward instead.
+
+**Repository settings it needs** (Settings → Secrets and variables → Actions): secrets `DEPLOY_HOST`, `DEPLOY_SSH_KEY`, `DEPLOY_KNOWN_HOSTS`; variables `DOMAIN`, `GOOGLE_CLIENT_ID` (and, if ever used, `DEFAULT_JURISDICTION_ID`, `IOS_APP_URL`). The variables are the website's public build values and must match `deploy/.env`. To replace the key: make a new ed25519 key, put its public half into the server's `authorized_keys` with the same `restrict,command="/opt/zeydrive/app/deploy/scripts/ci-deploy.sh"` prefix, store the private half in `DEPLOY_SSH_KEY`, remove the old line.
+
+**What it does not do:** changes to `deploy/` itself (compose file, Caddyfile, scripts) and content files still go to the server by file copy (below).
+
+**Fallback: file copy and build on the server.** `deploy/README.md` describes a `git clone` / `git pull` flow. **In practice the server has no git checkout.** The first install used `deploy/scripts/push-to-server.sh` (tars `deploy`, `zey-drive-be`, `zey-drive-fe` without secrets and build output, copies and extracts them into `/opt/zeydrive/app`). Since then, a manual deploy copies only the changed files. **Since GitHub deploys exist, the source copy on the server can be older than what is running:** copy all changed source files first, and remove the `BACKEND_IMAGE=` / `WEB_IMAGE=` lines from `deploy/.env` so the build gets the local image name again; otherwise a server build would run older code.
 1. **Commit first.** Deploy only what is committed, so the server always equals a known commit.
 2. **Check the server matches the previous commit** for the files you will replace: compare `sha256sum` on the server with `git show <prev>:<path> | sha256sum` locally. If they differ, someone changed the server by hand: stop and find out why.
 3. **Back up the files you will replace** on the server: `tar -cf /opt/zeydrive/<change>-before.bak/files.tar <paths>`.
@@ -517,7 +538,6 @@ Docker Compose project `zeydrive` (`/opt/zeydrive/app/deploy/docker-compose.yml`
 
 **Rollback:** restore the files from the `*-before.bak` tar and rebuild. If the change included a migration, the old code may no longer match the new schema (Hibernate validates it at start-up). Prefer fixing forward with a new migration; restoring the database from a dump loses everything written since the dump.
 
-It would be worth replacing this manual process with images built by CI and pulled by the server (see [§14](#14-known-issues-risks-and-open-decisions)).
 
 ### 10.3 Updating content in production
 
@@ -527,7 +547,7 @@ It would be worth replacing this manual process with images built by CI and pull
    docker compose run --rm backend --spring.profiles.active=import,prod --content.import.path=/content --content.import.dry-run=true
    docker compose run --rm backend --spring.profiles.active=import,prod --content.import.path=/content
    ```
-   A full import of everything took about an hour on this server; copying only changed files into a separate folder and importing that is much faster.
+   A full import of everything took about an hour on this server; copying only changed files into a separate folder and importing that is much faster. If the dry run lists `EDITED` items (changed in the backoffice), add `--content.import.backoffice-edits=keep` or `=replace` to the import (§9.3).
 3. Publish a release in the backoffice (Content → Releases). Phones pick it up within 12 hours on Wi-Fi.
 
 ### 10.4 Backups
@@ -643,11 +663,11 @@ At the time of writing. The full backlog is `ISSUES.md`; the latest state is at 
 - The owner still has to review the chapter and question review lists in `_handoff/` and about 193 `[CONFIRM]` facts.
 - The names of the 63 non-warning signs, all om/ti/en interface text, legal pages, email templates and store captions were drafted without a native speaker: they need review.
 - Licence categories differ from Proclamation 1074/2018 (DRY3 missing); the exam pass mark is unconfirmed (50 questions / 60 minutes are confirmed); book page 128 missing from the scans; a few images need replacing (see `ISSUES.md`).
-- Backoffice edits and the content files can drift apart (§9.3).
+- Backoffice edits and the content files can drift apart. The importer no longer overwrites backoffice edits without a choice (§9.3), but the files still have to be updated by hand.
 
 ### Engineering debt
 
-- No staging, manual file-copy deploys, no website tests. CI checks but does not deploy.
+- No staging, no website tests. Deploys run from GitHub (§10.2), but changes to `deploy/` and content still go by file copy.
 - Legacy names everywhere (`habeshadrive`, `theorytest`, `ethio-drive`). Renaming the Java package is safe but large; renaming the app package, link schemes, Sentry org or EAS project is **not** safe without a migration plan.
 - The rate limit (100/min) is low for staff using the backoffice heavily.
 

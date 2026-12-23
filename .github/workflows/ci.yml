@@ -1,5 +1,6 @@
 # Checks every push to main and every pull request: backend tests, website type check / lint / build,
-# app type check / unit tests, and the content question rules. Nothing is deployed from here.
+# app type check / unit tests, and the content question rules. Nothing is deployed from here; the Deploy
+# workflow (deploy.yml) runs these same checks first through workflow_call.
 name: CI
 
 on:
@@ -7,10 +8,12 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  workflow_call:
 
+# github.workflow is the caller's name when Deploy calls this file, so a push run never cancels a deploy's checks.
 concurrency:
-  group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-checks-${{ github.ref }}
+  cancel-in-progress: ${{ github.workflow == 'CI' }}
 
 permissions:
   contents: read
