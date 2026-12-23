@@ -3,6 +3,7 @@ import { logoutUser } from "@/services/auth/authService";
 import { tokenService } from "@/services/auth/tokenService";
 import { useAuthStore } from "@/store/auth";
 import { useSubscriptionStore } from "@/store/subscription";
+import { clearLease } from "@/offline/lease";
 
 interface UseLogoutReturn {
   isLoading: boolean;
@@ -15,7 +16,8 @@ interface UseLogoutReturn {
  * 1. Calls POST /auth/logout (best-effort — failures are ignored).
  * 2. Clears tokens from SecureStore.
  * 3. Marks the store as "signedOut" (preserves identity metadata).
- * 4. Marks premium state as unknown.
+ * 4. Marks premium state as unknown and drops the offline premium lease
+ *    (it belongs to this account; signed out, the device is on the free tier).
  *
  * Guest users must NOT call this — the UI should not expose sign-out
  * for guests.
@@ -37,6 +39,7 @@ export function useLogout(): UseLogoutReturn {
       await tokenService.clearTokens();
       markSignedOut();
       markPremiumUnknown();
+      await clearLease().catch(() => {});
       setIsLoading(false);
     }
   }, [markSignedOut, markPremiumUnknown]);

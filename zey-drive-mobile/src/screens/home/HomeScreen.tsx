@@ -98,10 +98,17 @@ export function HomeScreen() {
 
   const openFlagged = useCallback(async () => {
     if (!requireAuth()) return;
-    const session = await startPractice({ mode: "flagged", lcId, title: t("home.flaggedQuestions"), limit: 0 }).catch(() => null);
+    // Flags can point at premium questions (flagged on the web or while premium): free users only get free ones.
+    const session = await startPractice({
+      mode: "flagged",
+      lcId,
+      title: t("home.flaggedQuestions"),
+      limit: 0,
+      allowedTopicIds: entitlement.premium ? undefined : entitlement.freeTopicIds,
+    }).catch(() => null);
     if (session) navigation.navigate("PracticeSession", { sessionId: session.id });
     else goToTab(navigation, "Practice");
-  }, [lcId, navigation, requireAuth, t]);
+  }, [lcId, navigation, requireAuth, t, entitlement.premium, entitlement.freeTopicIds]);
 
   return (
     <Screen scroll refreshing={refreshing} onRefresh={onRefresh} contentClassName="pt-2">

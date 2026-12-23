@@ -5,7 +5,7 @@ import { sessionStorage } from "@/services/auth/sessionStorage";
 import { refreshTokens } from "@/services/auth/refreshService";
 import { useAuthStore } from "@/store/auth";
 import { appStorage } from "@/utils/appStorage";
-import { isLocalUserId, isNetworkError } from "@/services/auth/offlineAuth";
+import { isLocalUserId, isTemporaryError } from "@/services/auth/offlineAuth";
 
 export const apiClient = axios.create({
   baseURL: ENV.API_BASE_URL,
@@ -251,10 +251,11 @@ apiClient.interceptors.response.use(
       originalRequest.headers.Authorization = `Bearer ${newToken}`;
       return apiClient(originalRequest);
     } catch (refreshError) {
-      // M-2: being offline is not a logout. Only a refresh the server
-      // rejected (4xx, or no refresh token) clears the session.
-      if (isNetworkError(refreshError)) {
-        if (__DEV__) console.log("[API] Token refresh unreachable (offline), keeping session");
+      // M-2: being offline is not a logout, and neither is a busy or briefly
+      // broken server (429, 5xx). Only a refresh the server rejected (400,
+      // 401, 403, or no refresh token) clears the session.
+      if (isTemporaryError(refreshError)) {
+        if (__DEV__) console.log("[API] Token refresh failed for now (offline or server busy), keeping session");
         return Promise.reject(refreshError);
       }
       if (__DEV__) console.log("[API] Token refresh failed, clearing auth");

@@ -212,6 +212,11 @@ async function doSync(reason: SyncReason): Promise<SyncResult> {
 
 /** Single-flight sync. Manual/payment/mock/login triggers bypass the backoff window. */
 export function runSync(reason: SyncReason): Promise<SyncResult> {
+  // A sign-in or payment must get its own run (new account, new lease); a run that started before it
+  // may still have used the old session, so it runs again once that one is done.
+  if (running && (reason === "login" || reason === "payment")) {
+    return running.catch(() => undefined).then(() => runSync(reason));
+  }
   if (running) return running.then(() => ({ ok: false, skipped: "busy", pushed: 0, rejected: 0, merged: 0 }));
   const bypass = reason === "manual" || reason === "payment" || reason === "mock" || reason === "login" || reason === "retry";
   if (!bypass && Date.now() < nextAllowedAt) {

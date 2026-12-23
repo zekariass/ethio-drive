@@ -20,6 +20,7 @@ import { BUNDLED_PACK_VERSION } from "./pack/bundledMedia.generated";
 import { getInstalledPackInfo, importPackIntoContentDb, importPackViaStaging } from "./pack/importPack";
 import { useOfflineStore } from "./store";
 import { hydrateSyncState, runSync, startSyncTriggers } from "./sync";
+import { watchAccountSwitch } from "@/utils/dataClear";
 
 let booting: Promise<void> | null = null;
 let stopTriggers: (() => void) | null = null;
@@ -67,6 +68,7 @@ async function boot(): Promise<void> {
   await hydrateUpdaterState(language);
 
   if (!stopTriggers) stopTriggers = startSyncTriggers();
+  watchAccountSwitch();
   // Network work is fire-and-forget: the app is fully usable offline from here.
   runSync("start").catch(() => {});
   autoUpdate(language).catch(() => {});

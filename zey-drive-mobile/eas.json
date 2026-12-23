@@ -16,12 +16,7 @@
         "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "1059817063826-c4vms2k27bl3vipjbsl4k7bd22gite4e.apps.googleusercontent.com",
         "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "468672650625-tb6ff9dldaveqvdrj03vg103paengbuk.apps.googleusercontent.com",
         "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "468672650625-bi40fnvated1k0ds8evbljuvkci6241d.apps.googleusercontent.com",
-        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.zeydrive.app.signin",
-        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITH_TRANSLATION": "full_access_with_translation",
-        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITHOUT_TRANSLATION": "full_access_without_translation",
-        "EXPO_PUBLIC_REVENUECAT_OFFERING_ID": "default",
-        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITH_TRANSLATION": "with_translation_1_month,with_translation_2_month,with_translation_3_month",
-        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITHOUT_TRANSLATION": "without_translation_1_month,without_translation_2_month,without_translation_3_month"
+        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.zeydrive.app.signin"
       }
     },
     "ios-simulator": {
@@ -39,12 +34,7 @@
         "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "1059817063826-c4vms2k27bl3vipjbsl4k7bd22gite4e.apps.googleusercontent.com",
         "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "468672650625-tb6ff9dldaveqvdrj03vg103paengbuk.apps.googleusercontent.com",
         "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "468672650625-bi40fnvated1k0ds8evbljuvkci6241d.apps.googleusercontent.com",
-        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.zeydrive.app.signin",
-        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITH_TRANSLATION": "full_access_with_translation",
-        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITHOUT_TRANSLATION": "full_access_without_translation",
-        "EXPO_PUBLIC_REVENUECAT_OFFERING_ID": "default",
-        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITH_TRANSLATION": "with_translation_1_month,with_translation_2_month,with_translation_3_month",
-        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITHOUT_TRANSLATION": "without_translation_1_month,without_translation_2_month,without_translation_3_month"
+        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.zeydrive.app.signin"
       }
     },
     "preview": {
@@ -58,12 +48,7 @@
         "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "1059817063826-c4vms2k27bl3vipjbsl4k7bd22gite4e.apps.googleusercontent.com",
         "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "468672650625-tb6ff9dldaveqvdrj03vg103paengbuk.apps.googleusercontent.com",
         "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "468672650625-bi40fnvated1k0ds8evbljuvkci6241d.apps.googleusercontent.com",
-        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.zeydrive.app.signin",
-        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITH_TRANSLATION": "full_access_with_translation",
-        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITHOUT_TRANSLATION": "full_access_without_translation",
-        "EXPO_PUBLIC_REVENUECAT_OFFERING_ID": "default",
-        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITH_TRANSLATION": "with_translation_1_month,with_translation_2_month,with_translation_3_month",
-        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITHOUT_TRANSLATION": "without_translation_1_month,without_translation_2_month,without_translation_3_month"
+        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.zeydrive.app.signin"
       }
     },
     "production": {
@@ -84,12 +69,7 @@
         "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "1059817063826-c4vms2k27bl3vipjbsl4k7bd22gite4e.apps.googleusercontent.com",
         "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "468672650625-tb6ff9dldaveqvdrj03vg103paengbuk.apps.googleusercontent.com",
         "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "468672650625-bi40fnvated1k0ds8evbljuvkci6241d.apps.googleusercontent.com",
-        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.zeydrive.app.signin",
-        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITH_TRANSLATION": "full_access_with_translation",
-        "EXPO_PUBLIC_REVENUECAT_ENTITLEMENT_WITHOUT_TRANSLATION": "full_access_without_translation",
-        "EXPO_PUBLIC_REVENUECAT_OFFERING_ID": "default",
-        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITH_TRANSLATION": "with_translation_1_month,with_translation_2_month,with_translation_3_month",
-        "EXPO_PUBLIC_REVENUECAT_PACKAGES_WITHOUT_TRANSLATION": "without_translation_1_month,without_translation_2_month,without_translation_3_month"
+        "EXPO_PUBLIC_APPLE_SERVICE_ID": "com.zeydrive.app.signin"
       }
     }
   },

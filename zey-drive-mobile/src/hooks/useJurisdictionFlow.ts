@@ -7,7 +7,8 @@ import { refreshTokens } from "@/services/auth/refreshService";
 import { useJurisdictions } from "./useJurisdictions";
 import { useGuestAuth, type GuestAuthStatus } from "./useGuestAuth";
 import { captureGuestForMigration } from "@/services/auth/guestMigrationService";
-import { isLocalUserId, isNetworkError, upgradeLocalGuest } from "@/services/auth/localGuest";
+import { isLocalUserId, upgradeLocalGuest } from "@/services/auth/localGuest";
+import { isTemporaryError } from "@/services/auth/offlineAuth";
 import { useNetworkStatus } from "./useNetworkStatus";
 import { useAuthMethodsStore } from "@/store/authMethods";
 import { ENV } from "@/config";
@@ -220,9 +221,9 @@ export function useJurisdictionFlow() {
       }
     } catch (err) {
       const state = useAuthStore.getState();
-      // M-2: offline is not a logout. Keep the stored session usable; the API
-      // client refreshes the token once the server is reachable again.
-      if (isNetworkError(err) && state.userId) {
+      // M-2: offline (or a busy, briefly broken server) is not a logout. Keep
+      // the stored session usable; the API client refreshes the token later.
+      if (isTemporaryError(err) && state.userId) {
         if (state.userType === "guest") setGuestSession(state.userId);
         else useAuthStore.getState().setUserSession(state.userId);
         setRefreshing(false);

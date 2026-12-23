@@ -8,6 +8,8 @@ import { useComplianceStore } from "@/store/compliance";
 import { useMockTestStore } from "@/store/mock-test";
 import { clearLease } from "@/offline/lease";
 import { runSync } from "@/offline/sync";
+import { clearUserData } from "@/offline/repos/userRepo";
+import { useAuthStore } from "@/store/auth";
 
 /**
  * Clears all user-specific cached data when transitioning from guest to user.
@@ -35,4 +37,30 @@ export function clearUserDataOnSignIn(): void {
   clearLease()
     .then(() => runSync("login"))
     .catch(() => {});
+}
+
+let watchingAccounts = false;
+
+/**
+ * When a different registered account signs in on this device (A signed out, B signs in), drop A's
+ * local data: progress, flags, bookmarks, the outbox (its events must not be pushed under B) and,
+ * above all, A's premium lease, which would otherwise keep B premium until it expires. Runs once
+ * B's tokens are stored, so the sync that follows fetches B's own lease. Call once at app start.
+ */
+export function watchAccountSwitch(): void {
+  if (watchingAccounts) return;
+  watchingAccounts = true;
+  useAuthStore.subscribe((state, prev) => {
+    const switched =
+      state.authStatus === "authenticated" &&
+      state.userType === "user" &&
+      !!state.userId &&
+      prev.userType === "user" &&
+      !!prev.userId &&
+      prev.userId !== state.userId;
+    if (!switched) return;
+    clearUserData()
+      .catch(() => {})
+      .finally(() => clearUserDataOnSignIn());
+  });
 }
