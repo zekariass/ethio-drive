@@ -78,6 +78,8 @@ public class SecurityConfig {
                         // BE-3: package list (CONTRACT §8) and lease verification keys (§6)
                         .requestMatchers(HttpMethod.GET, "/api/v1/subscription-packages", "/api/v1/subscription-packages/**").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/v1/license/public-keys").permitAll()
+                        // Referral share links: whether a code works, before the visitor signs in
+                        .requestMatchers(HttpMethod.GET, "/api/v1/referrals/codes/*").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/v1/content/jurisdictions/*/licence-categories").permitAll()
                         // BE-2: public content read API, content packs/manifest, local media files
                         .requestMatchers(HttpMethod.GET, "/api/v1/content/**").permitAll()

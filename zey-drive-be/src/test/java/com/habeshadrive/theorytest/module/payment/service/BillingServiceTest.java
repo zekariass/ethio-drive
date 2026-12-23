@@ -122,6 +122,7 @@ class BillingServiceTest {
 
         private PaymentFinalizationService svc;
         private com.habeshadrive.theorytest.common.util.TransactionLocks locks;
+        private com.habeshadrive.theorytest.module.referral.service.ReferralService referral;
         private org.springframework.jdbc.core.JdbcTemplate jdbc;
 
         @BeforeEach
@@ -132,7 +133,8 @@ class BillingServiceTest {
             svc = new PaymentFinalizationService(
                     paymentRepo, verificationRepo, entitlementRepo, billingProperties, locks,
                     new ReceiptGuard(paymentRepo, verificationRepo, locks, jdbc),
-                    new BillingSettings(jdbc, billingProperties));
+                    new BillingSettings(jdbc, billingProperties),
+                    referral = org.mockito.Mockito.mock(com.habeshadrive.theorytest.module.referral.service.ReferralService.class));
         }
 
         @Test
@@ -159,6 +161,7 @@ class BillingServiceTest {
             ArgumentCaptor<Payment> paymentCaptor = ArgumentCaptor.forClass(Payment.class);
             verify(paymentRepo, atLeastOnce()).save(paymentCaptor.capture());
             assertThat(paymentCaptor.getAllValues()).anyMatch(p -> "succeeded".equals(p.getStatus()));
+            verify(referral).onPaymentSucceeded(basePayment);
         }
 
         @Test
@@ -699,7 +702,8 @@ class BillingServiceTest {
             svc = new PaymentFinalizationService(
                     paymentRepo, verificationRepo, entitlementRepo, billingProperties, locks,
                     new ReceiptGuard(paymentRepo, verificationRepo, locks, org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class)),
-                    new BillingSettings(org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class), billingProperties));
+                    new BillingSettings(org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class), billingProperties),
+                    org.mockito.Mockito.mock(com.habeshadrive.theorytest.module.referral.service.ReferralService.class));
         }
 
         @Test

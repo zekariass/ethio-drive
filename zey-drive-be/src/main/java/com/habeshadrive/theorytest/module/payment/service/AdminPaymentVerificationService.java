@@ -89,6 +89,9 @@ public class AdminPaymentVerificationService {
                 } else if ("succeeded".equals(o.getStatus())) {
                     throw new ConflictException("Receipt " + receipt + " already gave access through payment "
                             + o.getPaymentReference() + ". Reject this payment instead.");
+                } else if ("refunded".equals(o.getStatus())) {
+                    throw new ConflictException("Receipt " + receipt + " belongs to payment " + o.getPaymentReference()
+                            + ", which was refunded. Reject this payment instead.");
                 } else {
                     throw new ConflictException("Payment " + o.getPaymentReference() + " (" + o.getStatus()
                             + ") also uses receipt " + receipt + ". Approve or reject that one first.");
@@ -141,7 +144,8 @@ public class AdminPaymentVerificationService {
         return toAdminPaymentListResponse(payment);
     }
 
-    private AdminPaymentListResponse toAdminPaymentListResponse(Payment payment) {
+    /** Also used by {@link PaymentRefundService}. */
+    public AdminPaymentListResponse toAdminPaymentListResponse(Payment payment) {
         AdminPaymentListResponse.AdminPaymentListResponseBuilder builder = AdminPaymentListResponse.builder()
                 .id(payment.getId())
                 .paymentReference(payment.getPaymentReference())
@@ -149,6 +153,9 @@ public class AdminPaymentVerificationService {
                 .paymentChannel(payment.getPaymentChannel())
                 .amountMinor(payment.getAmountMinor())
                 .receivedAmountMinor(payment.getReceivedAmountMinor())
+                .referralCode(payment.getReferralCode())
+                .listAmountMinor(payment.getListAmountMinor())
+                .referralDiscountMinor(payment.getReferralDiscountMinor())
                 .verificationFailureCode(payment.getVerificationFailureCode())
                 .verificationFailureDetails(payment.getVerificationFailureDetails())
                 .currency(payment.getCurrency())
@@ -170,6 +177,10 @@ public class AdminPaymentVerificationService {
                 .reviewNote(payment.getReviewNote())
                 .paymentExpiresAt(payment.getPaymentExpiresAt())
                 .paidAt(payment.getPaidAt())
+                .refundedAt(payment.getRefundedAt())
+                .refundedBy(payment.getRefundedBy())
+                .refundReason(payment.getRefundReason())
+                .refundReference(payment.getRefundReference())
                 .createdAt(payment.getCreatedAt())
                 .updatedAt(payment.getUpdatedAt());
 

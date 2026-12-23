@@ -40,6 +40,7 @@ public class PaymentFinalizationService {
     private final TransactionLocks transactionLocks;
     private final ReceiptGuard receiptGuard;
     private final BillingSettings billingSettings;
+    private final com.habeshadrive.theorytest.module.referral.service.ReferralService referralService;
 
     public enum ResultSource { DIRECT_RESPONSE, WEBHOOK, POLLER }
 
@@ -491,6 +492,8 @@ public class PaymentFinalizationService {
         // Two payments of one user finishing at the same moment must not both extend from the same expiry
         // (or both create a first entitlement): the second waits here and then reads the first one's result.
         transactionLocks.lock("entitlement:" + payment.getUserId() + ":" + jurisdictionId);
+        // Every success route passes here (receipt, admin approval, online gateway), under the user's lock.
+        referralService.onPaymentSucceeded(payment);
 
         Entitlement existing = (jurisdictionId != null)
                 ? entitlementRepository.findActiveEntitlementIgnoringExpiration(payment.getUserId(), jurisdictionId)

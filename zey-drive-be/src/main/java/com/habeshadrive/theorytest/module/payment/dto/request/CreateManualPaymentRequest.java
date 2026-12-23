@@ -19,4 +19,7 @@ public class CreateManualPaymentRequest {
     private Long paymentMethodId;
 
     private String idempotencyKey;
+
+    /** Optional referral code (CONTRACT §8, referrals). */
+    private String referralCode;
 }

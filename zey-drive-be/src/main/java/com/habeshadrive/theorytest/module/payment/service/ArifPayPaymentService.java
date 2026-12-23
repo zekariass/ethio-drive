@@ -77,7 +77,8 @@ public class ArifPayPaymentService {
     public Created create(UUID userId, User user, SubscriptionPackage pkg, PaymentMethod method,
                           com.habeshadrive.theorytest.module.compliance.domain.Jurisdiction jurisdiction,
                           String checkoutMethod, String rawPhone, String idempotencyKey, String reference,
-                          String packageName) {
+                          String packageName,
+                          com.habeshadrive.theorytest.module.referral.service.ReferralService.Quote quote) {
         if (!adapter.isConfigured()) {
             throw new BadRequestException("Online payment is not available right now (ArifPay is not configured)");
         }
@@ -96,13 +97,14 @@ public class ArifPayPaymentService {
 
         Instant now = Instant.now();
         Instant expiresAt = now.plus(Duration.ofMinutes(props.getSessionExpiryMinutes()));
-        int amount = pkg.effectivePriceMinor(now);
+        long amount = quote != null ? quote.payableMinor() : pkg.effectivePriceMinor(now);
 
         Map<String, Object> snapshot = new LinkedHashMap<>();
         snapshot.put("method", checkoutMethod);
         snapshot.put("packageCode", pkg.getCode());
         snapshot.put("listPriceMinor", pkg.getAmountMinor());
         if (amount != pkg.getAmountMinor()) snapshot.put("salePriceMinor", amount);
+        if (quote != null && quote.referred()) snapshot.put("referralCode", quote.code());
         if (phone != null) snapshot.put("phoneMasked", mask(phone));
 
         Payment payment = Payment.builder()
@@ -123,6 +125,7 @@ public class ArifPayPaymentService {
                 .paymentExpiresAt(expiresAt)
                 .paymentInstructionSnapshot(snapshot)
                 .build();
+        if (quote != null) com.habeshadrive.theorytest.module.referral.service.ReferralService.applyTo(payment, quote);
         payment = paymentRepository.save(payment);
 
         String returnBase = publicWebUrl() + "/payment/return?ref=" + enc(reference);

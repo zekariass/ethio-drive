@@ -40,6 +40,7 @@ class ArifPayFinalizationTest {
     @Mock EntitlementRepository entitlementRepo;
 
     PaymentFinalizationService svc;
+    com.habeshadrive.theorytest.module.referral.service.ReferralService referral;
     Payment payment;
     SubscriptionPackage pkg;
     static final UUID USER = UUID.randomUUID();
@@ -50,7 +51,8 @@ class ArifPayFinalizationTest {
         BillingProperties props = new BillingProperties();
         svc = new PaymentFinalizationService(paymentRepo, verificationRepo, entitlementRepo, props, locks,
                 new ReceiptGuard(paymentRepo, verificationRepo, locks, org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class)),
-                new BillingSettings(org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class), props));
+                new BillingSettings(org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class), props),
+                referral = org.mockito.Mockito.mock(com.habeshadrive.theorytest.module.referral.service.ReferralService.class));
         pkg = SubscriptionPackage.builder().id(2L).code("6_MONTH").period("6_MONTH").durationMonths((short) 6)
                 .amountMinor(60000).currency("ETB").isActive(true).jurisdictionId(1L).build();
         payment = Payment.builder().id(50L).userId(USER).paymentReference("PAY-X").paymentChannel("ONLINE_PAYMENT")
@@ -87,6 +89,8 @@ class ArifPayFinalizationTest {
         FinalizationResult again = svc.applyOnlineGatewayResult(50L, st("succeeded", 60000L), PaymentProvider.ARIFPAY);
         assertThat(again.isAlreadyApplied()).isTrue();
         verify(entitlementRepo, times(1)).save(any());
+        // the referral commission hook runs once, on the success that granted access
+        verify(referral, times(1)).onPaymentSucceeded(payment);
     }
 
     @Test

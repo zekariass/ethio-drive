@@ -21,6 +21,10 @@ public class PaymentDetailResponse {
     private String paymentMethodCode;
     private String paymentMethodDisplayName;
     private Long amountMinor;
+    /** The referral code used, the price before its discount and the discount (null when none). */
+    private String referralCode;
+    private Long listAmountMinor;
+    private Long referralDiscountMinor;
     private String currency;
     private String subscriptionPeriodSnapshot;
     private Short durationMonthsSnapshot;

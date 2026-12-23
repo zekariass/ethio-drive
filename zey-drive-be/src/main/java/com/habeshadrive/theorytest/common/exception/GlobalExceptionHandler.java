@@ -168,6 +168,18 @@ public class GlobalExceptionHandler {
                 .body(ApiResponse.error(error));
     }
     
+    @ExceptionHandler(com.habeshadrive.theorytest.module.referral.service.ReferralCodeException.class)
+    public ResponseEntity<ApiResponse<Void>> handleReferralCode(com.habeshadrive.theorytest.module.referral.service.ReferralCodeException ex) {
+        log.info("Referral code refused: {}", ex.getReason());
+        ErrorResponse error = ErrorResponse.builder()
+                .code("REFERRAL_CODE_INVALID")
+                .message(ex.getMessage())
+                .details(ex.getReason())
+                .build();
+        return ResponseEntity.status(HttpStatus.BAD_REQUEST)
+                .body(ApiResponse.error(error));
+    }
+
     @ExceptionHandler(SubscriptionRequiredException.class)
     public ResponseEntity<ApiResponse<Void>> handleSubscriptionRequired(SubscriptionRequiredException ex) {
         log.error("Subscription required: {}", ex.getMessage());

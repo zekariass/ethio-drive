@@ -22,6 +22,10 @@ public class AdminPaymentListResponse {
     private Long amountMinor;
     /** What was received when an admin approved a different amount; null = amountMinor. */
     private Long receivedAmountMinor;
+    /** The referral code used, the price before its discount and the discount (null when none). */
+    private String referralCode;
+    private Long listAmountMinor;
+    private Long referralDiscountMinor;
     /** Why the payment was flagged (review_required), e.g. amount_mismatch, duplicate_receipt_consumed. */
     private String verificationFailureCode;
     private java.util.Map<String, Object> verificationFailureDetails;
@@ -44,6 +48,10 @@ public class AdminPaymentListResponse {
     private String reviewNote;
     private Instant paymentExpiresAt;
     private Instant paidAt;
+    private Instant refundedAt;
+    private UUID refundedBy;
+    private String refundReason;
+    private String refundReference;
     private Instant createdAt;
     private Instant updatedAt;
 }

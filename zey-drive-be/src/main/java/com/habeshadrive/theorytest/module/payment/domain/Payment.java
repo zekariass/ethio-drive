@@ -122,6 +122,15 @@ public class Payment {
     @Column(name = "refunded_at")
     private Instant refundedAt;
 
+    @Column(name = "refunded_by")
+    private UUID refundedBy;
+
+    @Column(name = "refund_reason", columnDefinition = "TEXT")
+    private String refundReason;
+
+    @Column(name = "refund_reference", length = 100)
+    private String refundReference;
+
     @Column(name = "reviewed_by")
     private UUID reviewedBy;
 
@@ -147,6 +156,24 @@ public class Payment {
     /** ARIFPAY_CHECKOUT | ARIFPAY_TELEBIRR | CHAPA (V4); NULL for manual transfers. */
     @Column(name = "checkout_method", length = 30)
     private String checkoutMethod;
+
+    /** The approved referral partner whose code the learner used (V13); null without a code. */
+    @Column(name = "referral_partner_id")
+    private Long referralPartnerId;
+
+    @Column(name = "referral_code", length = 20)
+    private String referralCode;
+
+    /** The price before the referral discount (V13). */
+    @Column(name = "list_amount_minor")
+    private Long listAmountMinor;
+
+    @Column(name = "referral_discount_minor")
+    private Long referralDiscountMinor;
+
+    /** The partner's commission rate when the payment started (V13). */
+    @Column(name = "referral_commission_percent", precision = 5, scale = 2)
+    private java.math.BigDecimal referralCommissionPercent;
 
     /** Last time the gateway was asked for this payment's status (V4). */
     @Column(name = "last_gateway_check_at")

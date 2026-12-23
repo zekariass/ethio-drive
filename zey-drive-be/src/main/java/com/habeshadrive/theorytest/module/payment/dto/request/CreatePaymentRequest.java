@@ -23,6 +23,9 @@ public class CreatePaymentRequest {
 
     private String idempotencyKey;
 
+    /** Optional referral code (CONTRACT §8, referrals). */
+    private String referralCode;
+
     private String successUrl;
     private String cancelUrl;
 

@@ -2,9 +2,12 @@ package com.habeshadrive.theorytest.module.admin.api;
 
 import com.habeshadrive.theorytest.common.dto.ApiResponse;
 import com.habeshadrive.theorytest.common.util.SecurityUtils;
+import com.habeshadrive.theorytest.module.payment.dto.request.AdminRefundPaymentRequest;
 import com.habeshadrive.theorytest.module.payment.dto.request.AdminReviewPaymentRequest;
 import com.habeshadrive.theorytest.module.payment.dto.response.AdminPaymentListResponse;
+import com.habeshadrive.theorytest.module.payment.dto.response.AdminRefundResponse;
 import com.habeshadrive.theorytest.module.payment.service.AdminPaymentVerificationService;
+import com.habeshadrive.theorytest.module.payment.service.PaymentRefundService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.security.SecurityRequirement;
@@ -34,6 +37,7 @@ import java.util.UUID;
 public class AdminBillingController {
 
     private final AdminPaymentVerificationService adminPaymentVerificationService;
+    private final PaymentRefundService paymentRefundService;
     private final SecurityUtils securityUtils;
 
     @GetMapping("/payments")
@@ -85,6 +89,21 @@ public class AdminBillingController {
         String reviewNote = request != null ? request.getReviewNote() : null;
         AdminPaymentListResponse response = adminPaymentVerificationService
                 .rejectPayment(adminUserId, id, reviewNote);
+        return ResponseEntity.ok(ApiResponse.success(response));
+    }
+
+    @PostMapping("/payments/{id}/refund")
+    @Operation(summary = "Record a refund of a succeeded payment",
+               description = "The money is sent back by hand. Marks the payment refunded, takes back the access it paid for "
+                       + "(only its own time when other payments extended the same access) and cancels an owed referral commission.")
+    public ResponseEntity<ApiResponse<AdminRefundResponse>> refundPayment(
+            @AuthenticationPrincipal UserDetails userDetails,
+            @PathVariable Long id,
+            @Valid @RequestBody AdminRefundPaymentRequest request) {
+
+        UUID adminUserId = securityUtils.getUserIdFromUserDetails(userDetails);
+        AdminRefundResponse response = paymentRefundService
+                .refund(adminUserId, id, request.getReason(), request.getRefundReference());
         return ResponseEntity.ok(ApiResponse.success(response));
     }
 }

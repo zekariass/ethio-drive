@@ -25,4 +25,7 @@ public class SubmitVerificationRequest {
     private String referenceNumber;
 
     private Map<String, Object> verificationData;
+
+    /** Optional referral code (CONTRACT §8, referrals). */
+    private String referralCode;
 }

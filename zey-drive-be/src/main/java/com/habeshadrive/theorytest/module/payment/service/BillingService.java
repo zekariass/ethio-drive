@@ -64,6 +64,7 @@ public class BillingService {
     private final PaymentVerificationRepository paymentVerificationRepository;
     private final BillingProperties billingProperties;
     private final BillingSettings billingSettings;
+    private final com.habeshadrive.theorytest.module.referral.service.ReferralService referralService;
     private final VerifyEtProperties verifyEtProperties;
     private final SubscriptionPackagePublicService subscriptionPackagePublicService;
     private final PaymentSettingsService paymentSettingsService;
@@ -158,7 +159,8 @@ public class BillingService {
     // ========== Create Payment (ONLINE_PAYMENT only) ==========
 
     private record OnlineContext(SubscriptionPackage pkg, Jurisdiction jurisdiction, PaymentMethod method,
-                                 User user, String providerCode, String packageName, Payment existing) { }
+                                 User user, String providerCode, String packageName, Payment existing,
+                                 com.habeshadrive.theorytest.module.referral.service.ReferralService.Quote quote) { }
 
     /**
      * CONTRACT §8: {subscriptionPackageId, method: ARIFPAY_CHECKOUT | ARIFPAY_TELEBIRR, phone?}.
@@ -176,7 +178,7 @@ public class BillingService {
             String method = resolveArifPayMethod(request.getMethod());
             ArifPayPaymentService.Created created = arifPayPaymentService.create(userId, ctx.user(), ctx.pkg(),
                     ctx.method(), ctx.jurisdiction(), method, request.getPhone(), request.getIdempotencyKey(),
-                    reference, ctx.packageName());
+                    reference, ctx.packageName(), ctx.quote());
             CreatePaymentResponse resp = toCreatePaymentResponse(created.payment(), ctx.method(), created.checkoutUrl());
             resp.setMessage(created.message());
             return resp;
@@ -215,7 +217,8 @@ public class BillingService {
         }
         String provider = paymentMethod.getProviderCode() != null ? paymentMethod.getProviderCode() : paymentMethod.getCode();
         String name = com.habeshadrive.theorytest.common.i18n.AdminText.packageName(pkg);
-        return new OnlineContext(pkg, jurisdiction, paymentMethod, user, provider, name, existing);
+        var quote = existing != null ? null : referralService.quote(userId, pkg, request.getReferralCode(), Instant.now());
+        return new OnlineContext(pkg, jurisdiction, paymentMethod, user, provider, name, existing, quote);
     }
 
     static String resolveArifPayMethod(String method) {
@@ -248,13 +251,14 @@ public class BillingService {
                 .idempotencyKey(request.getIdempotencyKey())
                 .paymentChannel("ONLINE_PAYMENT")
                 .checkoutMethod(ctx.providerCode().toUpperCase())
-                .amountMinor((long) pkg.effectivePriceMinor(Instant.now()))
+                .amountMinor(ctx.quote().payableMinor())
                 .currency(pkg.getCurrency())
                 .status("initiated")
                 .subscriptionPeriodSnapshot(pkg.getPeriod())
                 .durationMonthsSnapshot(pkg.getDurationMonths())
                 .durationDaysSnapshot(pkg.getDurationDays())
                 .build();
+        com.habeshadrive.theorytest.module.referral.service.ReferralService.applyTo(payment, ctx.quote());
         payment = paymentRepository.save(payment);
         log.info("Created payment {} for user {} (ONLINE_PAYMENT, method={})",
                 payment.getId(), userId, paymentMethod.getCode());
@@ -310,6 +314,7 @@ public class BillingService {
 
         Map<String, Object> instructionSnapshot = buildInstructionSnapshot(paymentMethod);
         Instant expiresAt = Instant.now().plus(Duration.ofHours(billingSettings.maxTransferAgeHours()));
+        var quote = referralService.quote(userId, pkg, request.getReferralCode(), Instant.now());
 
         Payment payment = Payment.builder()
                 .userId(userId)
@@ -318,7 +323,7 @@ public class BillingService {
                 .paymentMethodRef(paymentMethod)
                 .paymentReference(generatePaymentReference())
                 .paymentChannel("MANUAL_TRANSFER")
-                .amountMinor((long) pkg.effectivePriceMinor(Instant.now()))
+                .amountMinor(quote.payableMinor())
                 .currency(pkg.getCurrency())
                 .status("verification_pending")
                 .verificationMode(verificationMode())
@@ -329,6 +334,7 @@ public class BillingService {
                 .paymentExpiresAt(expiresAt)
                 .idempotencyKey(request.getIdempotencyKey())
                 .build();
+        com.habeshadrive.theorytest.module.referral.service.ReferralService.applyTo(payment, quote);
 
         payment = paymentRepository.save(payment);
         log.info("Created manual payment {} for user {} method={}", payment.getId(), userId, paymentMethod.getCode());
@@ -583,6 +589,7 @@ public class BillingService {
         CreateManualPaymentRequest createRequest = CreateManualPaymentRequest.builder()
                 .subscriptionPackageId(request.getSubscriptionPackageId())
                 .paymentMethodId(request.getPaymentMethodId())
+                .referralCode(request.getReferralCode())
                 .build();
         VerificationSubmissionResponse createResp = createManualPayment(userId, createRequest);
 
@@ -769,6 +776,9 @@ public class BillingService {
                 .status(payment.getStatus())
                 .paymentChannel(payment.getPaymentChannel())
                 .amountMinor(payment.getAmountMinor())
+                .referralCode(payment.getReferralCode())
+                .listAmountMinor(payment.getListAmountMinor())
+                .referralDiscountMinor(payment.getReferralDiscountMinor())
                 .currency(payment.getCurrency())
                 .subscriptionPeriodSnapshot(payment.getSubscriptionPeriodSnapshot())
                 .durationMonthsSnapshot(payment.getDurationMonthsSnapshot())

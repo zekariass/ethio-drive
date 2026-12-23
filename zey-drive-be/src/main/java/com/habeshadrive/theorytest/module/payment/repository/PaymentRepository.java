@@ -27,7 +27,18 @@ public interface PaymentRepository extends JpaRepository<Payment, Long> {
 
     Page<Payment> findByEntitlement_Id(Long entitlementId, Pageable pageable);
 
+    /** The payments with this status that paid into one entitlement (a refund must know the others). */
+    List<Payment> findByEntitlement_IdAndStatus(Long entitlementId, String status);
+
     Optional<Payment> findByPaymentReference(String paymentReference);
+
+    boolean existsByUserIdAndStatus(UUID userId, String status);
+
+    long countByReferralPartnerId(Long referralPartnerId);
+
+    /** Payments that used each partner's code: [partnerId, count]. */
+    @Query("SELECT p.referralPartnerId, COUNT(p) FROM Payment p WHERE p.referralPartnerId IS NOT NULL GROUP BY p.referralPartnerId")
+    List<Object[]> countByReferralPartner();
 
     Optional<Payment> findByUserIdAndIdempotencyKey(UUID userId, String idempotencyKey);
 
