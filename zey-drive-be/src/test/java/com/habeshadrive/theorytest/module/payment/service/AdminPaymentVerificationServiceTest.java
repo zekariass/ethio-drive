@@ -30,6 +30,7 @@ class AdminPaymentVerificationServiceTest {
     @Mock PaymentRepository paymentRepository;
     @Mock UserRepository userRepository;
     @Mock PaymentFinalizationService finalization;
+    @Mock ReceiptGuard receiptGuard;
     @InjectMocks AdminPaymentVerificationService service;
 
     private final UUID admin = UUID.randomUUID();
@@ -56,6 +57,79 @@ class AdminPaymentVerificationServiceTest {
         assertThat(p.getVerificationMode()).isEqualTo("admin_review");
         assertThat(res.getVerificationFailureCode()).isEqualTo("duplicate_receipt_consumed");
         verify(finalization).finalizePayment(eq(p), any(), any());
+    }
+
+    private static com.habeshadrive.theorytest.module.payment.domain.PaymentMethod cbe() {
+        return com.habeshadrive.theorytest.module.payment.domain.PaymentMethod.builder().id(1L).code("CBE").build();
+    }
+
+    @Test
+    void approvalIsRefusedWhenTheReceiptAlreadyGaveAccess() {
+        Payment p = payment("review_required");
+        p.setPaymentMethodRef(cbe());
+        when(receiptGuard.receiptOf(p)).thenReturn("FT123");
+        when(receiptGuard.lockAndFindOther(1L, "FT123", 7L))
+                .thenReturn(Optional.of(Payment.builder().id(3L).paymentReference("ZD-3").status("succeeded").build()));
+
+        assertThatThrownBy(() -> service.approvePayment(admin, 7L, "ok", null))
+                .isInstanceOf(com.habeshadrive.theorytest.common.exception.ConflictException.class)
+                .hasMessageContaining("ZD-3");
+        assertThat(p.getStatus()).isEqualTo("review_required");
+        verify(finalization, never()).finalizePayment(any(), any(), any());
+    }
+
+    @Test
+    void approvalIsRefusedWhileAnotherPaymentWithTheReceiptWaits() {
+        Payment p = payment("review_required");
+        p.setPaymentMethodRef(cbe());
+        when(receiptGuard.receiptOf(p)).thenReturn("FT123");
+        when(receiptGuard.lockAndFindOther(1L, "FT123", 7L))
+                .thenReturn(Optional.of(Payment.builder().id(4L).paymentReference("ZD-4").status("review_required").build()));
+
+        assertThatThrownBy(() -> service.approvePayment(admin, 7L, "ok", null))
+                .isInstanceOf(com.habeshadrive.theorytest.common.exception.ConflictException.class)
+                .hasMessageContaining("ZD-4");
+        verify(finalization, never()).finalizePayment(any(), any(), any());
+    }
+
+    @Test
+    void approvalRecordsTheReceipt() {
+        Payment p = payment("verification_pending");
+        p.setPaymentMethodRef(cbe());
+        when(receiptGuard.receiptOf(p)).thenReturn("FT123");
+        when(receiptGuard.lockAndFindOther(1L, "FT123", 7L)).thenReturn(Optional.empty());
+
+        service.approvePayment(admin, 7L, "Checked the bank statement", null);
+
+        assertThat(p.getStatus()).isEqualTo("succeeded");
+        assertThat(p.getProviderTransactionId()).isEqualTo("FT123");
+        verify(finalization).finalizePayment(eq(p), any(), any());
+    }
+
+    @Test
+    void approvalTakesTheReceiptFromARejectedPayment() {
+        Payment p = payment("review_required");
+        p.setPaymentMethodRef(cbe());
+        Payment rejected = Payment.builder().id(5L).paymentReference("ZD-5").status("failed").providerTransactionId("FT123").build();
+        when(receiptGuard.receiptOf(p)).thenReturn("FT123");
+        when(receiptGuard.lockAndFindOther(1L, "FT123", 7L)).thenReturn(Optional.of(rejected));
+
+        service.approvePayment(admin, 7L, "The real payer", null);
+
+        assertThat(rejected.getProviderTransactionId()).isNull();
+        verify(paymentRepository).saveAndFlush(rejected);
+        assertThat(p.getProviderTransactionId()).isEqualTo("FT123");
+    }
+
+    @Test
+    void rejectionGivesTheReceiptBack() {
+        Payment p = payment("review_required");
+        p.setProviderTransactionId("FT123");
+
+        service.rejectPayment(admin, 7L, "Not our transfer");
+
+        assertThat(p.getStatus()).isEqualTo("failed");
+        assertThat(p.getProviderTransactionId()).isNull();
     }
 
     @Test

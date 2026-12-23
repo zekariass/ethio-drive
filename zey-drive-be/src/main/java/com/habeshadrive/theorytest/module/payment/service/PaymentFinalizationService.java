@@ -38,6 +38,8 @@ public class PaymentFinalizationService {
     private final EntitlementRepository entitlementRepository;
     private final BillingProperties billingProperties;
     private final TransactionLocks transactionLocks;
+    private final ReceiptGuard receiptGuard;
+    private final BillingSettings billingSettings;
 
     public enum ResultSource { DIRECT_RESPONSE, WEBHOOK, POLLER }
 
@@ -110,7 +112,8 @@ public class PaymentFinalizationService {
             return FinalizationResult.expired(expiry.getReason());
         }
         if (expiry.requiresReview()) {
-            finalizeReview(payment, verification, expiry.getReason(), Map.of());
+            finalizeReview(payment, verification, expiry.getReason(), Map.of(),
+                    ReceiptGuard.normalise(result.canonicalTransactionId()));
             return FinalizationResult.reviewRequired(expiry.getReason());
         }
 
@@ -136,7 +139,8 @@ public class PaymentFinalizationService {
         // Permanent policy check — requires admin review
         String permanentFailure = checkPermanentPolicy(result);
         if (permanentFailure != null) {
-            finalizeReview(payment, verification, permanentFailure, Map.of());
+            finalizeReview(payment, verification, permanentFailure, Map.of(),
+                    ReceiptGuard.normalise(result.canonicalTransactionId()));
             return FinalizationResult.reviewRequired(permanentFailure);
         }
 
@@ -144,13 +148,14 @@ public class PaymentFinalizationService {
         SettlementAccountMatch weak = result.getSettlementAccountMatch();
         if (weak != null && Boolean.TRUE.equals(weak.getRequiresReview())) {
             String reason = weak.getReason() != null ? weak.getReason() : "settlement_needs_review";
-            finalizeReview(payment, verification, reason, Map.of());
+            finalizeReview(payment, verification, reason, Map.of(),
+                    ReceiptGuard.normalise(result.canonicalTransactionId()));
             return FinalizationResult.reviewRequired(reason);
         }
 
         // Step 6: Validate normalized receipt identifier
-        String canonicalTxId = result.canonicalTransactionId();
-        if (canonicalTxId == null || canonicalTxId.isBlank()) {
+        String canonicalTxId = ReceiptGuard.normalise(result.canonicalTransactionId());
+        if (canonicalTxId == null) {
             finalizeRetryable(verification, dbNow, "completed", "missing_receipt_identifier");
             return FinalizationResult.retryableFailure("missing_receipt_identifier");
         }
@@ -158,26 +163,17 @@ public class PaymentFinalizationService {
         // Step 7: Receipt ownership. The claim (provider_transaction_id) is only written at commit, so two
         // learners sending the same receipt at the same moment would both pass a plain check and the second
         // would fail at commit with a unique-index error. The receipt lock makes the second one wait here;
-        // its check then sees the first claim and sends the payment to admin review.
-        Long paymentMethodId = payment.getPaymentMethodRef() != null
-                ? payment.getPaymentMethodRef().getId() : null;
+        // its check then sees the first claim and sends the payment to admin review. A receipt held by a
+        // payment under review counts too, as does one an admin approved before receipts were recorded.
+        Long paymentMethodId = ReceiptGuard.methodId(payment);
         if (paymentMethodId != null) {
-            transactionLocks.lock("receipt:" + paymentMethodId + ":" + canonicalTxId);
-            Optional<Payment> existingHolder = paymentRepository
-                    .findByProviderTransactionIdAndPaymentMethodRef_Id(canonicalTxId, paymentMethodId);
+            Optional<Payment> existingHolder = receiptGuard.lockAndFindOther(paymentMethodId, canonicalTxId, payment.getId());
             if (existingHolder.isPresent()) {
                 Payment other = existingHolder.get();
-                if (other.getId().equals(payment.getId())) {
-                    if ("succeeded".equals(other.getStatus())) {
-                        return FinalizationResult.alreadyApplied();
-                    }
-                    // Same payment, not yet succeeded — continue to claim
-                } else {
-                    String receiptFailure = classifyReceiptConflict(other);
-                    finalizeReview(payment, verification, receiptFailure,
-                            Map.of("conflictingPaymentId", other.getId()));
-                    return FinalizationResult.reviewRequired(receiptFailure);
-                }
+                String receiptFailure = classifyReceiptConflict(other);
+                finalizeReview(payment, verification, receiptFailure,
+                        Map.of("conflictingPaymentId", other.getId()), null);
+                return FinalizationResult.reviewRequired(receiptFailure);
             }
         }
 
@@ -448,7 +444,7 @@ public class PaymentFinalizationService {
         }
 
         // Transfer must not be too old: now - providerTransactionTime <= max-transfer-age-hours
-        Duration maxAge = Duration.ofHours(billingProperties.getMaxTransferAgeHours());
+        Duration maxAge = Duration.ofHours(billingSettings.maxTransferAgeHours());
         if (!dbNow.isBefore(providerTransactionAt.plus(maxAge))) {
             return ExpiryDecision.expired("transfer_too_old");
         }
@@ -619,9 +615,16 @@ public class PaymentFinalizationService {
         log.info("Payment {} expired, reason={}", payment.getId(), reason);
     }
 
+    /**
+     * Sends the payment to admin review. {@code receiptId}, when known and not held by another payment,
+     * is recorded on the payment, so the same receipt cannot pass for a second payment while this one waits.
+     */
     private void finalizeReview(Payment payment, PaymentVerification verification,
-                                 String reason, Map<String, Object> details) {
+                                 String reason, Map<String, Object> details, String receiptId) {
         Instant now = Instant.now();
+        if (receiptId != null && receiptGuard.claimIfFree(payment, receiptId)) {
+            verification.setCanonicalTransactionId(receiptId);
+        }
         payment.setStatus("review_required");
         payment.setVerificationFailureCode(reason);
         payment.setVerificationFailureDetails(details.isEmpty() ? null : details);

@@ -63,6 +63,7 @@ public class BillingService {
     private final VerifyEtAdapter verifyEtAdapter;
     private final PaymentVerificationRepository paymentVerificationRepository;
     private final BillingProperties billingProperties;
+    private final BillingSettings billingSettings;
     private final VerifyEtProperties verifyEtProperties;
     private final SubscriptionPackagePublicService subscriptionPackagePublicService;
     private final PaymentSettingsService paymentSettingsService;
@@ -308,7 +309,7 @@ public class BillingService {
         }
 
         Map<String, Object> instructionSnapshot = buildInstructionSnapshot(paymentMethod);
-        Instant expiresAt = Instant.now().plus(Duration.ofHours(billingProperties.getMaxTransferAgeHours()));
+        Instant expiresAt = Instant.now().plus(Duration.ofHours(billingSettings.maxTransferAgeHours()));
 
         Payment payment = Payment.builder()
                 .userId(userId)

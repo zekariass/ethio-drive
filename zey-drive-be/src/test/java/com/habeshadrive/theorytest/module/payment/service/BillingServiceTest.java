@@ -31,6 +31,7 @@ import org.springframework.dao.DataIntegrityViolationException;
 
 import java.math.BigDecimal;
 import java.time.Instant;
+import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.UUID;
@@ -121,13 +122,17 @@ class BillingServiceTest {
 
         private PaymentFinalizationService svc;
         private com.habeshadrive.theorytest.common.util.TransactionLocks locks;
+        private org.springframework.jdbc.core.JdbcTemplate jdbc;
 
         @BeforeEach
         void init() {
             lenient().when(billingProperties.getMaxTransferAgeHours()).thenReturn(24);
             locks = org.mockito.Mockito.mock(com.habeshadrive.theorytest.common.util.TransactionLocks.class);
+            jdbc = org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class);
             svc = new PaymentFinalizationService(
-                    paymentRepo, verificationRepo, entitlementRepo, billingProperties, locks);
+                    paymentRepo, verificationRepo, entitlementRepo, billingProperties, locks,
+                    new ReceiptGuard(paymentRepo, verificationRepo, locks, jdbc),
+                    new BillingSettings(jdbc, billingProperties));
         }
 
         @Test
@@ -343,6 +348,82 @@ class BillingServiceTest {
             var order = inOrder(locks, paymentRepo);
             order.verify(locks).lock(org.mockito.ArgumentMatchers.startsWith("receipt:" + basePayment.getPaymentMethodRef().getId() + ":"));
             order.verify(paymentRepo).findByProviderTransactionIdAndPaymentMethodRef_Id(any(), any());
+            verify(entitlementRepo, never()).save(any());
+        }
+
+        @Test
+        @DisplayName("a receipt sent to admin review is held, so it cannot pass for another payment meanwhile")
+        void reviewHoldsTheReceipt() {
+            when(verificationRepo.lockById(10L)).thenReturn(Optional.of(baseVerification));
+            when(paymentRepo.lockById(100L)).thenReturn(Optional.of(basePayment));
+            lenient().when(verificationRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            lenient().when(paymentRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            NormalizedVerifyEtResult r = successResult(true, new BigDecimal("100.00"), true);
+            r.setSettlementAccountMatch(SettlementAccountMatch.builder().matched(true).ambiguous(false)
+                    .matchConfidence("medium").matchType("name").candidateCount(1)
+                    .reason("receiver_name_only").requiresReview(true).build());
+
+            FinalizationResult fr = svc.applyTerminalVerification(10L, r, PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
+
+            assertThat(fr.getReason()).isEqualTo("receiver_name_only");
+            assertThat(basePayment.getStatus()).isEqualTo("review_required");
+            assertThat(basePayment.getProviderTransactionId()).isEqualTo("TXN001");
+            verify(entitlementRepo, never()).save(any());
+        }
+
+        @Test
+        @DisplayName("a receipt held by a payment under review → the second payment goes to review too, no access")
+        void receiptHeldByAPaymentUnderReview() {
+            when(verificationRepo.lockById(10L)).thenReturn(Optional.of(baseVerification));
+            when(paymentRepo.lockById(100L)).thenReturn(Optional.of(basePayment));
+            lenient().when(verificationRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            lenient().when(paymentRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            Payment waiting = Payment.builder().id(201L).status("review_required").providerTransactionId("TXN001").build();
+            when(paymentRepo.findByProviderTransactionIdAndPaymentMethodRef_Id(eq("TXN001"), eq(1L))).thenReturn(Optional.of(waiting));
+
+            FinalizationResult fr = svc.applyTerminalVerification(10L, successResult(true, new BigDecimal("100.00"), true),
+                    PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
+
+            assertThat(fr.getReason()).isEqualTo("receipt_already_processing");
+            assertThat(basePayment.getProviderTransactionId()).isNull();
+            verify(entitlementRepo, never()).save(any());
+        }
+
+        @Test
+        @DisplayName("a receipt an admin approved before receipts were recorded (matched on the typed number) → review")
+        void receiptUsedByAnEarlierAdminApproval() {
+            when(verificationRepo.lockById(10L)).thenReturn(Optional.of(baseVerification));
+            when(paymentRepo.lockById(100L)).thenReturn(Optional.of(basePayment));
+            lenient().when(verificationRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            lenient().when(paymentRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            when(jdbc.queryForList(org.mockito.ArgumentMatchers.anyString(), eq(Long.class), eq(1L), eq(100L), eq("TXN001")))
+                    .thenReturn(List.of(300L));
+            when(paymentRepo.findById(300L)).thenReturn(Optional.of(Payment.builder().id(300L).status("succeeded").build()));
+
+            FinalizationResult fr = svc.applyTerminalVerification(10L, successResult(true, new BigDecimal("100.00"), true),
+                    PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
+
+            assertThat(fr.getReason()).isEqualTo("duplicate_receipt_consumed");
+            verify(entitlementRepo, never()).save(any());
+        }
+
+        @Test
+        @DisplayName("the transfer age limit comes from Settings (payment.max_transfer_age_hours)")
+        void transferAgeLimitFromSettings() {
+            when(verificationRepo.lockById(10L)).thenReturn(Optional.of(baseVerification));
+            when(paymentRepo.lockById(100L)).thenReturn(Optional.of(basePayment));
+            lenient().when(verificationRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            lenient().when(paymentRepo.save(any())).thenAnswer(inv -> inv.getArgument(0));
+            when(jdbc.query(org.mockito.ArgumentMatchers.anyString(),
+                    org.mockito.ArgumentMatchers.<org.springframework.jdbc.core.ResultSetExtractor<String>>any(),
+                    eq(BillingSettings.MAX_TRANSFER_AGE_HOURS))).thenReturn("1");
+            NormalizedVerifyEtResult r = successResult(true, new BigDecimal("100.00"), true);
+            r.setProviderTransactionAt(Instant.now().minus(java.time.Duration.ofHours(2)));
+
+            FinalizationResult fr = svc.applyTerminalVerification(10L, r, PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
+
+            assertThat(fr.getOutcome()).isEqualTo(FinalizationResult.Outcome.EXPIRED);
+            assertThat(fr.getReason()).isEqualTo("transfer_too_old");
             verify(entitlementRepo, never()).save(any());
         }
 
@@ -614,9 +695,11 @@ class BillingServiceTest {
         @BeforeEach
         void init() {
             lenient().when(billingProperties.getMaxTransferAgeHours()).thenReturn(24);
+            var locks = org.mockito.Mockito.mock(com.habeshadrive.theorytest.common.util.TransactionLocks.class);
             svc = new PaymentFinalizationService(
-                    paymentRepo, verificationRepo, entitlementRepo, billingProperties,
-                    org.mockito.Mockito.mock(com.habeshadrive.theorytest.common.util.TransactionLocks.class));
+                    paymentRepo, verificationRepo, entitlementRepo, billingProperties, locks,
+                    new ReceiptGuard(paymentRepo, verificationRepo, locks, org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class)),
+                    new BillingSettings(org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class), billingProperties));
         }
 
         @Test

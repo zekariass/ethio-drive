@@ -11,7 +11,7 @@ import org.springframework.context.annotation.Configuration;
 @Setter
 public class BillingProperties {
 
-    private int maxTransferAgeHours = 24;
+    private int maxTransferAgeHours = 48;
 
     /** Backend-level switches. A payment mode is offered only when it is on here AND in the database. */
     private Channels channels = new Channels();

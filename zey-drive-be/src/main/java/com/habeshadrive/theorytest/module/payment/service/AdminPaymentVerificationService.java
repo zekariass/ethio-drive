@@ -1,6 +1,7 @@
 package com.habeshadrive.theorytest.module.payment.service;
 
 import com.habeshadrive.theorytest.common.exception.BadRequestException;
+import com.habeshadrive.theorytest.common.exception.ConflictException;
 import com.habeshadrive.theorytest.common.exception.ResourceNotFoundException;
 import com.habeshadrive.theorytest.module.payment.domain.Payment;
 import com.habeshadrive.theorytest.module.payment.dto.response.AdminPaymentListResponse;
@@ -17,6 +18,7 @@ import org.springframework.transaction.annotation.Transactional;
 import java.time.Instant;
 import java.util.Arrays;
 import java.util.List;
+import java.util.Optional;
 import java.util.UUID;
 
 @Service
@@ -27,6 +29,7 @@ public class AdminPaymentVerificationService {
     private final PaymentRepository paymentRepository;
     private final UserRepository userRepository;
     private final PaymentFinalizationService paymentFinalizationService;
+    private final ReceiptGuard receiptGuard;
 
     @Transactional(readOnly = true)
     public Page<AdminPaymentListResponse> listPaymentsForReview(
@@ -72,6 +75,28 @@ public class AdminPaymentVerificationService {
             throw new BadRequestException("Add a review note explaining the different amount");
         }
 
+        // One receipt gives access once: refuse when another payment already used or holds this receipt,
+        // and record it on this payment so it cannot be used again.
+        String receipt = receiptGuard.receiptOf(payment);
+        Long methodId = ReceiptGuard.methodId(payment);
+        if (receipt != null && methodId != null && !receipt.equals(payment.getProviderTransactionId())) {
+            Optional<Payment> other = receiptGuard.lockAndFindOther(methodId, receipt, payment.getId());
+            if (other.isPresent()) {
+                Payment o = other.get();
+                if ("failed".equals(o.getStatus()) || "expired".equals(o.getStatus())) {
+                    o.setProviderTransactionId(null);
+                    paymentRepository.saveAndFlush(o);
+                } else if ("succeeded".equals(o.getStatus())) {
+                    throw new ConflictException("Receipt " + receipt + " already gave access through payment "
+                            + o.getPaymentReference() + ". Reject this payment instead.");
+                } else {
+                    throw new ConflictException("Payment " + o.getPaymentReference() + " (" + o.getStatus()
+                            + ") also uses receipt " + receipt + ". Approve or reject that one first.");
+                }
+            }
+            payment.setProviderTransactionId(receipt);
+        }
+
         payment.setReceivedAmountMinor(differentAmount ? receivedAmountMinor : null);
         payment.setStatus("succeeded");
         payment.setVerificationMode("admin_review");
@@ -100,6 +125,10 @@ public class AdminPaymentVerificationService {
         }
 
         payment.setStatus("failed");
+        // A rejected transfer gives its receipt back, so the person who really paid can still use it.
+        if ("MANUAL_TRANSFER".equals(payment.getPaymentChannel())) {
+            payment.setProviderTransactionId(null);
+        }
         payment.setVerificationMode("admin_review");
         payment.setReviewedBy(adminUserId);
         payment.setReviewedAt(Instant.now());

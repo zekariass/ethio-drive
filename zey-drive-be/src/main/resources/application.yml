@@ -81,7 +81,7 @@ app:
       region: auto
   
   billing:
-    max-transfer-age-hours: ${BILLING_MAX_TRANSFER_AGE_HOURS:24000}
+    max-transfer-age-hours: ${BILLING_MAX_TRANSFER_AGE_HOURS:48}
     chapa:
       base-url: ${CHAPA_BASE_URL:https://api.chapa.co/v1}
       secret-key: ${CHAPA_SECRET_KEY}

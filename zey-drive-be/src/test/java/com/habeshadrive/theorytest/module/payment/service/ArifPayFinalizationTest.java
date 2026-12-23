@@ -46,8 +46,11 @@ class ArifPayFinalizationTest {
 
     @BeforeEach
     void setUp() {
-        svc = new PaymentFinalizationService(paymentRepo, verificationRepo, entitlementRepo, new BillingProperties(),
-                org.mockito.Mockito.mock(com.habeshadrive.theorytest.common.util.TransactionLocks.class));
+        var locks = org.mockito.Mockito.mock(com.habeshadrive.theorytest.common.util.TransactionLocks.class);
+        BillingProperties props = new BillingProperties();
+        svc = new PaymentFinalizationService(paymentRepo, verificationRepo, entitlementRepo, props, locks,
+                new ReceiptGuard(paymentRepo, verificationRepo, locks, org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class)),
+                new BillingSettings(org.mockito.Mockito.mock(org.springframework.jdbc.core.JdbcTemplate.class), props));
         pkg = SubscriptionPackage.builder().id(2L).code("6_MONTH").period("6_MONTH").durationMonths((short) 6)
                 .amountMinor(60000).currency("ETB").isActive(true).jurisdictionId(1L).build();
         payment = Payment.builder().id(50L).userId(USER).paymentReference("PAY-X").paymentChannel("ONLINE_PAYMENT")
