@@ -244,7 +244,8 @@ public class AuthService {
                 .build();
     }
 
-    @Transactional(readOnly = true)
+    // Not read-only: a sign-in writes its session row (RefreshSessionService.start).
+    @Transactional
     public AuthResponse login(LoginRequest request) {
         String normalizedEmail = request.getEmail().trim();
 
