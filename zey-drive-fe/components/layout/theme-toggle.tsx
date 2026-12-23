@@ -20,7 +20,7 @@ export function ThemeToggle({ className }: { className?: string }) {
   const { theme, resolvedTheme, setTheme } = useTheme()
   const mounted = useMounted()
 
-  const Icon = !mounted ? Sun : resolvedTheme === "dark" ? Moon : Sun
+  const Icon = !mounted ? Moon : resolvedTheme === "dark" ? Moon : Sun
 
   return (
     <DropdownMenu>
@@ -37,7 +37,7 @@ export function ThemeToggle({ className }: { className?: string }) {
         </button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="min-w-40">
-        <DropdownMenuRadioGroup value={mounted ? theme : "system"} onValueChange={setTheme}>
+        <DropdownMenuRadioGroup value={mounted ? theme : "dark"} onValueChange={setTheme}>
           <DropdownMenuRadioItem value="light"><Sun className="mr-2 size-4" />{t("themeLight")}</DropdownMenuRadioItem>
           <DropdownMenuRadioItem value="dark"><Moon className="mr-2 size-4" />{t("themeDark")}</DropdownMenuRadioItem>
           <DropdownMenuRadioItem value="system"><Monitor className="mr-2 size-4" />{t("themeSystem")}</DropdownMenuRadioItem>

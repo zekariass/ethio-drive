@@ -18,10 +18,8 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#047857' },
-    { media: '(prefers-color-scheme: dark)', color: '#0B1220' },
-  ],
+  // The site opens dark by default, whatever the device prefers.
+  themeColor: '#0B1220',
 };
 
 export async function generateMetadata({
@@ -84,7 +82,7 @@ export default async function LocaleLayout({
       </head>
       <body className="min-h-dvh bg-background font-sans text-foreground antialiased">
         <NextIntlClientProvider messages={messages}>
-          <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+          <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
             <AppLayout>{children}</AppLayout>
           </ThemeProvider>
         </NextIntlClientProvider>
