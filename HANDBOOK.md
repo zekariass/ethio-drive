@@ -342,8 +342,9 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V8 | `email_otps` |
 | V9 | `content_changes` (audit log and review queue) |
 | V10 | `device_reclaims` and `system_config` `device.reclaims_per_30_days` = 3 |
+| V11 | day packages: `subscription_packages.duration_days`, `payments.duration_days_snapshot` |
 
-Rules: **never edit an applied migration** (production has run them all); add a new `V11__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
+Rules: **never edit an applied migration** (production has run them all); add a new `V12__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
 ### 6.6 Configuration
 
@@ -638,7 +639,7 @@ Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-sta
 - **Staff accounts:** Users → open a user → set the role (`admin`, `data_entry`). Deactivating a user takes effect immediately.
 - **Review queue** (admins): Content → Review. Approve or send back questions, mark staff edits as checked. The badge shows the count.
 - **Publish content:** Content → Releases → publish. Required for any content change to reach the app.
-- **Payments:** Billing → Payments: approve or reject transfers that Veritas could not confirm. Billing → Payment methods: switch channels on/off and maintain the **receiving accounts** (the bank/Telebirr accounts learners pay into; replace any placeholder accounts before launch). Billing → Packages: prices (placeholder prices were seeded). Billing → Revenue: totals and CSV.
+- **Payments:** Billing → Payments: approve or reject transfers that Veritas could not confirm. Billing → Payment methods: switch channels on/off and maintain the **receiving accounts** (the bank/Telebirr accounts learners pay into; replace any placeholder accounts before launch). Billing → Packages: prices (placeholder prices were seeded) and lengths: months, years, lifetime or days (*Period* → 1 day, 7 days, or *Custom…* `N_DAY`, for example `14_DAY`). An active package is shown to every learner: for a private test keep it inactive, or switch it off right after. Billing → Revenue: totals and CSV.
 - **Grant access manually:** Users → user → Entitlements (no payment row is created).
 - **Support:** Support inbox for learner messages (replies go out by email).
 - **Settings:** lease and device settings (`system_config`).
