@@ -346,6 +346,9 @@ Grading: score = number of correct answers; `passed = score >= passMark`; an una
 - On success, the client calls `POST /license/lease` to refresh access.
 - *(BE-3)* **Premium gates answer 403** (previously 402), with `error.code` = `SUBSCRIPTION_REQUIRED` or `FREE_USAGE_EXCEEDED`. `error.details` may hold a module-specific code. Open the paywall on either code.
 
+- *(2026-12-23)* **Pay by transfer, receipt rules.** A receipt is approved automatically only when Veritas confirms it, the amount is exactly the price in ETB, the money went to one of the method's active receiving accounts (a masked number also needs the holder's name to agree), the bank matches, and the transfer is at most `payment.max_transfer_age_hours` old (system_config, default 48, Back office → Settings → Payments; falls back to `BILLING_MAX_TRANSFER_AGE_HOURS`, values outside 1–720 are ignored). The same number is also how long a started payment stays open.
+- **One receipt, one access.** A payment records its receipt (`provider_transaction_id`, unique per payment method) when it succeeds **or goes to admin review**, so the same receipt cannot pass for another payment meanwhile (that one goes to review: `receipt_already_processing` or `duplicate_receipt_consumed`). An admin approval is refused (409) when another payment already gave access with the receipt or still holds it; otherwise it records the receipt. A rejection gives the receipt back. Payments an admin approved before 2026-12-23 did not record the receipt; they are matched on the number the learner typed.
+
 ## 9. Design system (mobile and web)
 
 The look is modern, calm and confident, and it must be **fully legible in Amharic**.

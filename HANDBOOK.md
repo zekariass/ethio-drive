@@ -343,8 +343,9 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V9 | `content_changes` (audit log and review queue) |
 | V10 | `device_reclaims` and `system_config` `device.reclaims_per_30_days` = 3 |
 | V11 | day packages: `subscription_packages.duration_days`, `payments.duration_days_snapshot` |
+| V12 | `system_config` `payment.max_transfer_age_hours` = 48 |
 
-Rules: **never edit an applied migration** (production has run them all); add a new `V12__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
+Rules: **never edit an applied migration** (production has run them all); add a new `V13__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
 ### 6.6 Configuration
 
@@ -356,7 +357,7 @@ All configuration is in `src/main/resources/application.yml`, read from environm
 - SMS: `SMS_PROVIDER` (`SMS_ETHIOPIA` | `AFROMESSAGE` | `dummy`), `SMS_ETHIOPIA_*`, `AFROMESSAGE_*`, `SMS_OTP_*` limits
 - Email: `ZEPTOMAIL_*`
 - Storage and content: `STORAGE_PROVIDER` (`local` | `r2`), `STORAGE_LOCAL_DIR`, `STORAGE_PUBLIC_BASE_URL`, `R2_*`, `CONTENT_MIN_APP_VERSION`
-- Billing: `BILLING_ONLINE_ENABLED`, `BILLING_MANUAL_ENABLED`, `BILLING_VERIFIER`, `BILLING_MAX_TRANSFER_AGE_HOURS`, `ARIFPAY_*`, `VERITAS_*`, `VERIFY_ET_*`, `CHAPA_*`
+- Billing: `BILLING_ONLINE_ENABLED`, `BILLING_MANUAL_ENABLED`, `BILLING_VERIFIER`, `BILLING_MAX_TRANSFER_AGE_HOURS` (fallback only: Back office → Settings → Payments wins), `ARIFPAY_*`, `VERITAS_*`, `VERIFY_ET_*`, `CHAPA_*`
 - Licence: `LICENSE_SIGNING_KEY_ID`, `LICENSE_SIGNING_PRIVATE_KEY`, `LICENSE_PREVIOUS_PUBLIC_KEYS`
 - Rate limits: `APP_RATELIMIT_AUTHREQUESTSPERMINUTE` (default 20), `APP_RATELIMIT_APIREQUESTSPERMINUTE` (default 100). Counted per client IP. The filter trusts `X-Forwarded-For` only when the request comes from a private address (Caddy on the Docker network) and then uses the last entry, which Caddy sets; buckets expire after 10 minutes idle.
 
@@ -639,7 +640,7 @@ Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-sta
 - **Staff accounts:** Users → open a user → set the role (`admin`, `data_entry`). Deactivating a user takes effect immediately.
 - **Review queue** (admins): Content → Review. Approve or send back questions, mark staff edits as checked. The badge shows the count.
 - **Publish content:** Content → Releases → publish. Required for any content change to reach the app.
-- **Payments:** Billing → Payments: approve or reject transfers that Veritas could not confirm. Billing → Payment methods: switch channels on/off and maintain the **receiving accounts** (the bank/Telebirr accounts learners pay into; replace any placeholder accounts before launch). Billing → Packages: prices (placeholder prices were seeded) and lengths: months, years, lifetime or days (*Period* → 1 day, 7 days, or *Custom…* `N_DAY`, for example `14_DAY`). An active package is shown to every learner: for a private test keep it inactive, or switch it off right after. Billing → Revenue: totals and CSV.
+- **Payments:** Billing → Payments: approve or reject transfers that Veritas could not confirm. Billing → Payment methods: switch channels on/off and maintain the **receiving accounts** (the bank/Telebirr accounts learners pay into; replace any placeholder accounts before launch). Billing → Packages: prices (placeholder prices were seeded) and lengths: months, years, lifetime or days (*Period* → 1 day, 7 days, or *Custom…* `N_DAY`, for example `14_DAY`). An active package is shown to every learner: for a private test keep it inactive, or switch it off right after. Billing → Revenue: totals and CSV. Settings → Payments: *Transfer valid for (hours)* (`payment.max_transfer_age_hours`, 48): how old a transfer may be when its receipt is checked, and how long a started payment stays open. **One receipt gives access once:** approving a payment whose receipt another payment already used (or is still waiting with) is refused with that payment's reference; reject one of them first. Rejecting a payment frees its receipt for the person who really paid.
 - **Grant access manually:** Users → user → Entitlements (no payment row is created).
 - **Support:** Support inbox for learner messages (replies go out by email).
 - **Settings:** lease and device settings (`system_config`).
