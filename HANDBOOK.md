@@ -341,8 +341,9 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V7 | received amount on payments |
 | V8 | `email_otps` |
 | V9 | `content_changes` (audit log and review queue) |
+| V10 | `device_reclaims` and `system_config` `device.reclaims_per_30_days` = 3 |
 
-Rules: **never edit an applied migration** (production has run them all); add a new `V10__...sql`. Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
+Rules: **never edit an applied migration** (production has run them all); add a new `V11__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
 ### 6.6 Configuration
 

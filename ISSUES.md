@@ -114,12 +114,12 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [ ] **Store identity left from the old app (2026-12-21).** `zey-drive-mobile/eas.json`: `submit.production.ios.ascAppId` (6770119178) and `appleTeamId` belong to the old Ethio Drive app, and the Google Android and iOS client IDs (all four profiles) are the old project's. `app.json` still has the old Google `iosUrlScheme`. Create the Android and iOS Google clients for `com.zeydrive.app`, create the App Store Connect app, and replace them.
 - [ ] **App review accounts and the iPhone payment rule (2026-12-21).** A store reviewer cannot receive an Ethiopian SMS, so phone sign-in cannot be reviewed: make a Google review account with paid access granted and fill in `zey-drive-mobile/review_information.md` (two `[FILL IN]` lines; remove the internal box before pasting). Apple may reject paid access sold through ArifPay and bank transfer instead of In-App Purchase (3.1.1), and may want Sign in with Apple next to Google (4.8). Launch on Android first.
 - [ ] **Dev data (2026-12-15):** test learner 0911224401 and the closed conversation "TEST support message".
-- [ ] **Code review 2026-12-23, backend, not fixed yet** (the serious ones were fixed the same night, see WORKLOG):
-  - Two accounts submitting the same receipt at the same moment: the database still stops a double credit, but the second learner gets a 500 instead of an admin review (the receipt claim is only written at commit). The duplicate-receipt `catch` in `PaymentFinalizationService` never fires for the same reason.
-  - Two online payments by one user that succeed at the same moment can extend from the same expiry (the entitlement row is read without a lock): paid twice, credited once. Lock it (`PESSIMISTIC_WRITE`).
-  - Device limit: a revoked device keeps its signed lease offline (14 or 60 days), reclaims are unlimited, and two new devices leasing at once can both get in. Limit reclaims and lock the user row in `DeviceService.enforceLimit`.
-  - Sync accepts mock tests sized by the phone: a 1-question "mock test" is stored as passed, and synced mock tests skip the free-tier allowance. Require the configured question count. Matters once mock results feed a leaderboard or statistics.
-  - The legacy Chapa webhook (`BillingWebhookService`) is not idempotent. Only matters if Chapa is ever switched on.
+- [x] **Code review 2026-12-23, backend.** Fixed 2026-12-23 (second pass, see WORKLOG); deploying it needs a database backup first (migration V10):
+  - Same receipt from two accounts at once: the receipt is now locked (`pg_advisory_xact_lock`) before the duplicate check, so the second submit waits and goes to admin review (`duplicate_receipt_consumed`) instead of a 500. The dead `catch` was removed.
+  - Two payments by one user at once: the user's entitlement for that jurisdiction is locked before it is read, so the second extends from the first's new expiry.
+  - Device limit: device changes per user are locked (two new phones at once can no longer both get in); reclaims are capped at `device.reclaims_per_30_days` (3) in 30 days (`RECLAIM_LIMIT`); a revoked app now drops its lease at once. A lease already on a phone that never comes online can't be taken back (that is how offline works).
+  - Sync mock tests: fewer questions than min(configured count, live bank) are rejected (`MOCK_TOO_SHORT`); a learner who was not Premium at the time and has no free mock left is rejected (`FREE_USAGE_EXCEEDED`).
+  - Not done: the legacy Chapa webhook (`BillingWebhookService`) is not idempotent. Only matters if Chapa is ever switched on.
 
 ## Mobile
 
@@ -147,12 +147,12 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [ ] **Ethiopian calendar dates are not built.** The plan has them for expiry and history dates in Amharic, Tigrinya and Oromo.
 - [x] **Unused code.** Removed 2026-12-23: the 62 unreachable files, three `*OLD.png` images and the RevenueCat variables.
 - [ ] **iPhone and ArifPay.** Apple normally requires its own in-app purchase for digital content, so an app that sells access through ArifPay may be rejected. Check the rules for Ethiopia before submitting.
-- [ ] **Code review 2026-12-23, app, not fixed yet** (the serious ones were fixed the same night, see WORKLOG):
-  - A changed media file downloads straight over the old one; a failed download can leave a broken picture. Download to a temp file, check sha256, then move.
-  - SQLite transactions share one connection (`userRepo`, `importPack`): a mock submit overlapping a sync merge can fail. Use `withExclusiveTransactionAsync`, and write the `MOCK_TEST_COMPLETED` outbox row in the same transaction as the result.
-  - Sync ignores the server's `failed` and `deviceRevoked` answers: failed events are retried forever.
-  - Content search shows about 120-character snippets of premium sections and questions to free users.
-  - A practice session started while premium can be resumed after premium ends.
+- [x] **Code review 2026-12-23, app.** Fixed 2026-12-23 (second pass, see WORKLOG); reaches phones with store build 1.0.2, not tried on a device yet:
+  - Media files download to a `.part` file, are checked by sha256, then moved into place.
+  - Local transactions go through one queue per database (`inTransaction`; expo-sqlite's `withExclusiveTransactionAsync` would open a second connection that fails with "database is locked"). The mock result and its `MOCK_TEST_COMPLETED` event are written together.
+  - Sync counts the server's `failed` answers, sends those events last and drops them after 50; `deviceRevoked` drops the lease but still uploads.
+  - Search shows "Found in Premium content" instead of a snippet for locked sections, signs and questions.
+  - A practice session leaves out questions that are locked now (and offers Premium if none are left).
 
 ## Web and backoffice
 
@@ -163,6 +163,6 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
   - ~~Oromo and Tigrinya show English for the new strings the app has not translated either~~ Translated 2026-12-21 on the website (`checkout.*`) and in the app (`paywall.option.*`, `paywall.verify.*`, `paywall.onlineSecureNote`, `subscriptions.verifyReasons.*`). Written by Claude: have a native speaker check them with the legal wording.
   - Tested in a real browser against the dev backend: both methods, field validation, a failed receipt (reason shown), success/review/pending routing with stubbed answers, and the choice screen with stubbed channels. A real successful receipt needs a live Veritas key.
 - [ ] **Offline use on the website is not built** (plan phase 7, optional).
-- [ ] **Code review 2026-12-23, website, not fixed yet:**
-  - Token expiry is judged by the computer's clock: with the clock far ahead, every request refreshes first.
-  - Content staff landing on `/backoffice` briefly get the admin dashboard (its admin-only calls answer 403) before the redirect to Questions.
+- [x] **Code review 2026-12-23, website.** Fixed 2026-12-23 (second pass, see WORKLOG):
+  - Token expiry is judged on server time: the offset from the token's `iat` is remembered at sign-in (ignored under 60 s).
+  - Content staff no longer see a page they may not open: the back office renders nothing while it redirects them to Questions.
