@@ -55,6 +55,48 @@ public class ContentReviewService {
         return changeRepository.save(c);
     }
 
+    /** Item types a content import writes, as the change log names them. */
+    public static final List<String> IMPORTED_TYPES = List.of(ContentChange.QUESTION, ContentChange.SECTION,
+            ContentChange.TOPIC, ContentChange.BOOK, ContentChange.SIGN_CATEGORY, ContentChange.SIGN, ContentChange.MEDIA);
+
+    /**
+     * Items whose current version was made in the back office, not by the files: per type, keyed by code (section
+     * number, media key; the log's label), the item's newest change when that is a back-office write and not an
+     * import that replaced it. An item stays here until an import replaces it, also after an import that kept it.
+     */
+    @Transactional(readOnly = true)
+    public Map<String, Map<String, ContentChangeView>> backofficeVersions() {
+        Map<String, Map<String, ContentChange>> newest = new HashMap<>();
+        for (ContentChange c : changeRepository.findByEntityTypeInOrderByChangedAtDescIdDesc(IMPORTED_TYPES)) {
+            if (c.getEntityLabel() != null) {
+                newest.computeIfAbsent(c.getEntityType(), k -> new HashMap<>()).putIfAbsent(c.getEntityLabel(), c);
+            }
+        }
+        List<ContentChange> open = newest.values().stream().flatMap(m -> m.values().stream())
+                .filter(c -> !ContentChange.ACTION_IMPORT_REPLACE.equals(c.getAction()))
+                .toList();
+        Map<UUID, String> names = names(open);
+        Map<String, Map<String, ContentChangeView>> out = new HashMap<>();
+        for (ContentChange c : open) {
+            out.computeIfAbsent(c.getEntityType(), k -> new HashMap<>()).put(c.getEntityLabel(), view(c, names));
+        }
+        return out;
+    }
+
+    /**
+     * Logs a content import, or one item it overwrote ({@link ContentChange#ACTION_IMPORT_REPLACE}). Never flagged
+     * for review: imports are run by an admin or on the server.
+     */
+    @Transactional
+    public void recordImport(String entityType, Long entityId, String label, String action, String summary) {
+        changeRepository.save(ContentChange.builder()
+                .entityType(entityType).entityId(entityId).entityLabel(cut(label, 200)).action(action)
+                .summary(cut(summary, 1000)).changedBy(CurrentUser.idOrNull()).changedByRole(CurrentUser.roleOrNull())
+                .changedAt(Instant.now())
+                .needsReview(false)
+                .build());
+    }
+
     @Transactional(readOnly = true)
     public ReviewSummary summary() {
         long questions = questionRepository.countByStatusAndActiveTrueAndDeletedAtIsNull(Question.STATUS_IN_REVIEW);

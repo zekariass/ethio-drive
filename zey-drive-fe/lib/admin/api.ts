@@ -1,6 +1,6 @@
 import api from '@/lib/api/client';
 import type {
-  BillingSummary, BookAdmin, BookDraft, ContentChange, ContentSettings, CoverageReport, DeviceAdmin, EntitlementAdmin, ImportReport,
+  BackofficeEditsChoice, BillingSummary, BookAdmin, BookDraft, ContentChange, ContentSettings, CoverageReport, DeviceAdmin, EntitlementAdmin, ImportReport,
   LanguageAdmin, LicenceCategory, MarkdownCheck, MediaAdmin, MockTestAdmin, MockTestConfigAdmin, PackageAdmin,
   PackageWrite, Paged, PaymentAdmin, PaymentChannel, PaymentMethodAdmin, PaymentMethodWrite, PaymentSettingsAdmin,
   QuestionAdmin, ReceivingAccountAdmin, RevenueGroup, ReceivingAccountWrite, QuestionDraft, QuestionListItem, QuestionStatus, ReleaseAdmin,
@@ -102,10 +102,11 @@ export const adminApi = {
   coverage: (bookId?: number) => get<CoverageReport>(`${C}/coverage`, clean({ bookId })),
   releases: () => get<ReleaseAdmin[]>(`${C}/releases`),
   publishRelease: (notes?: string) => post<ReleaseAdmin[]>(`${C}/releases`, { notes }),
-  importZip: async (file: File, dryRun: boolean) => {
+  importZip: async (file: File, dryRun: boolean, backofficeEdits?: BackofficeEditsChoice) => {
     const fd = new FormData();
     fd.append('file', file);
-    return unwrap<ImportReport>((await api.post(`${C}/import`, fd, { params: { dryRun } })).data);
+    const params = backofficeEdits ? { dryRun, backofficeEdits } : { dryRun };
+    return unwrap<ImportReport>((await api.post(`${C}/import`, fd, { params })).data);
   },
 
   // ---------------------------------------------------------------- translations (ADMIN)

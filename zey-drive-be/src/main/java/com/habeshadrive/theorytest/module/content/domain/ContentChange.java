@@ -23,6 +23,13 @@ public class ContentChange {
     public static final String BOOK = "book";
     public static final String SIGN_CATEGORY = "sign_category";
     public static final String MEDIA = "media";
+    /** A content import as a whole (label: the zip or folder name). */
+    public static final String IMPORT = "import";
+    /**
+     * Action written for an item whose back-office edit a content import overwrote with the file version: from then
+     * on the item matches the files again, so the next import does not warn about it.
+     */
+    public static final String ACTION_IMPORT_REPLACE = "import-replace";
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -37,7 +44,7 @@ public class ContentChange {
     @Column(name = "entity_label", length = 200)
     private String entityLabel;
 
-    /** create, update, deactivate, submit, approve, return, unpublish, upload, replace. */
+    /** create, update, deactivate, submit, approve, return, unpublish, upload, replace, import, import-replace. */
     @Column(name = "action", nullable = false, length = 30)
     private String action;
 

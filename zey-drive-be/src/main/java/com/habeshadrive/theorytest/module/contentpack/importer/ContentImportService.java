@@ -1,13 +1,18 @@
 package com.habeshadrive.theorytest.module.contentpack.importer;
 
 import com.habeshadrive.theorytest.common.exception.BadRequestException;
+import com.habeshadrive.theorytest.module.admin.dto.AdminContentDtos.ContentChangeView;
+import com.habeshadrive.theorytest.module.admin.service.ContentReviewService;
 import com.habeshadrive.theorytest.module.content.domain.Category;
+import com.habeshadrive.theorytest.module.content.domain.ContentChange;
 import com.habeshadrive.theorytest.module.content.repository.*;
 import com.habeshadrive.theorytest.module.content.service.*;
 import com.habeshadrive.theorytest.module.content.service.ContentDrafts.*;
 import com.habeshadrive.theorytest.module.content.service.ContentValidationException.Issue;
 import com.habeshadrive.theorytest.module.contentpack.importer.ContentFolderParser.Located;
 import com.habeshadrive.theorytest.module.contentpack.importer.ContentFolderParser.Parsed;
+import com.habeshadrive.theorytest.module.contentpack.importer.ImportReport.BackofficeEdit;
+import com.habeshadrive.theorytest.module.contentpack.importer.ImportReport.EditsMode;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
@@ -20,6 +25,7 @@ import java.io.UncheckedIOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.*;
+import java.util.function.Function;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 import java.util.zip.ZipEntry;
@@ -29,6 +35,11 @@ import java.util.zip.ZipInputStream;
  * Imports a zey-drive-content folder (CONTRACT §2): parse → validate everything against the folder and the database
  * → (unless dry run) upsert everything in one transaction, by code / number. Never deletes; use {@code active: false}.
  * On any validation error nothing is written and the report lists file + code + reason.
+ *
+ * <p>Back-office edits: an item whose current version was made in the back office (see
+ * {@link ContentReviewService#backofficeVersions()}) would be overwritten by the file. The report lists such items;
+ * a real import then needs a choice ({@link EditsMode}): keep them (skipped) or replace them. Without one it writes
+ * nothing. Each import, and each edit it replaced, is written to the content change log.
  */
 @Slf4j
 @Service
@@ -47,8 +58,14 @@ public class ContentImportService {
     private final LicenceCategoryRepository licenceCategoryRepository;
     private final MediaAssetRepository mediaAssetRepository;
     private final PlatformTransactionManager transactionManager;
+    private final ContentReviewService review;
 
     public ImportReport importFolder(Path root, boolean dryRun) {
+        return importFolder(root, dryRun, EditsMode.ASK, String.valueOf(root.getFileName()));
+    }
+
+    /** {@code source}: the folder or zip name, for the change log. */
+    public ImportReport importFolder(Path root, boolean dryRun, EditsMode edits, String source) {
         Parsed p = ContentFolderParser.parse(root);
         ImportReport report = new ImportReport(dryRun);
         report.getErrors().addAll(p.errors);
@@ -62,12 +79,25 @@ public class ContentImportService {
         report.count("signCategories", p.signCategories.size());
         report.count("signs", p.signs.size());
         report.count("media", p.media.size());
+        Set<String> edited = findBackofficeEdits(p, report);
         if (!report.getErrors().isEmpty() || dryRun) {
             report.setOk(report.getErrors().isEmpty());
             return report;
         }
+        if (!edited.isEmpty() && edits == EditsMode.ASK) {
+            report.error(null, "backoffice-edits", edited.size() + " item(s) were changed in the back office and "
+                    + "would be overwritten (see backofficeEdits). Nothing was written. Import again and choose: keep "
+                    + "the back-office version (skip those items) or replace it with the files.");
+            report.setOk(false);
+            return report;
+        }
+        Set<String> skip = edits == EditsMode.KEEP ? edited : Set.of();
+        Set<String> overwrite = edits == EditsMode.REPLACE ? edited : Set.of();
         try {
-            new TransactionTemplate(transactionManager).executeWithoutResult(status -> write(p, report));
+            new TransactionTemplate(transactionManager).executeWithoutResult(status -> {
+                write(p, report, skip, overwrite);
+                review.recordImport(ContentChange.IMPORT, null, source, "import", importSummary(report, edits, edited));
+            });
             report.setOk(true);
         } catch (ContentValidationException e) {
             e.getIssues().forEach(i -> report.getErrors().add(new Issue(report.currentFile, i.code(), i.reason())));
@@ -82,6 +112,11 @@ public class ContentImportService {
 
     /** Admin upload: a zip of the content folder (the folder itself or its contents at the zip root). */
     public ImportReport importZip(InputStream zip, boolean dryRun) {
+        return importZip(zip, dryRun, EditsMode.ASK, "upload.zip");
+    }
+
+    /** {@code source}: the uploaded file name, for the change log. */
+    public ImportReport importZip(InputStream zip, boolean dryRun, EditsMode edits, String source) {
         Path tmp = null;
         try {
             tmp = Files.createTempDirectory("content-import-");
@@ -104,7 +139,7 @@ public class ContentImportService {
                     }
                 }
             }
-            return importFolder(findRoot(tmp), dryRun);
+            return importFolder(findRoot(tmp), dryRun, edits, source);
         } catch (IOException e) {
             throw new BadRequestException("Could not read the zip: " + e.getMessage());
         } finally {
@@ -394,7 +429,9 @@ public class ContentImportService {
 
     // ------------------------------------------------------------------ write
 
-    private void write(Parsed p, ImportReport r) {
+    /** {@code skip}: back-office edits to keep; {@code overwrite}: back-office edits to replace (keys of {@link #key}). */
+    void write(Parsed p, ImportReport r, Set<String> skip, Set<String> overwrite) {
+        List<Object[]> replacedItems = new ArrayList<>();
         r.currentFile = "settings.yaml";
         Map<String, String> keys = Map.of("maxOptions", ContentSettingsService.MAX_OPTIONS,
                 "freeMockTests", ContentSettingsService.FREE_MOCK_TESTS);
@@ -417,6 +454,15 @@ public class ContentImportService {
 
         for (Map.Entry<String, Path> m : p.media.entrySet()) {
             r.currentFile = "media/" + m.getKey();
+            String k = key(ContentChange.MEDIA, m.getKey());
+            if (skip.contains(k)) {
+                r.kept(ContentChange.MEDIA);
+                continue;
+            }
+            if (overwrite.contains(k)) {
+                replacedItems.add(new Object[]{ContentChange.MEDIA,
+                        mediaAssetRepository.findByKey(m.getKey()).map(a -> a.getId()).orElse(null), m.getKey()});
+            }
             try {
                 mediaService.store(m.getKey(), Files.readAllBytes(m.getValue()));
             } catch (IOException e) {
@@ -429,8 +475,13 @@ public class ContentImportService {
         }
         for (Located<BookDraft> l : p.books) {
             r.currentFile = l.file();
-            r.created("books", bookRepository.findByCode(l.draft().getCode()).isEmpty());
-            writer.upsertBook(l.draft(), bookRepository.findByCode(l.draft().getCode()).orElse(null), true);
+            var existing = bookRepository.findByCode(l.draft().getCode()).orElse(null);
+            if (!take(r, skip, overwrite, replacedItems, ContentChange.BOOK, l.draft().getCode(),
+                    existing == null ? null : existing.getId())) {
+                continue;
+            }
+            r.created("books", existing == null);
+            writer.upsertBook(l.draft(), existing, true);
         }
         writer.flush();
         List<Located<SectionDraft>> sections = new ArrayList<>(p.sections);
@@ -440,6 +491,10 @@ public class ContentImportService {
             r.currentFile = l.file();
             SectionDraft d = l.draft();
             var existing = sectionRepository.findByNumber(d.getNumber()).orElse(null);
+            if (!take(r, skip, overwrite, replacedItems, ContentChange.SECTION, d.getNumber(),
+                    existing == null ? null : existing.getId())) {
+                continue;
+            }
             r.created("sections", existing == null);
             writer.upsertSection(d, existing, true);
             writer.flush();
@@ -451,6 +506,10 @@ public class ContentImportService {
             r.currentFile = l.file();
             TopicDraft d = l.draft();
             Category existing = categoryRepository.findByCode(d.getCode()).orElse(null);
+            if (!take(r, skip, overwrite, replacedItems, ContentChange.TOPIC, d.getCode(),
+                    existing == null ? null : existing.getId())) {
+                continue;
+            }
             r.created("topics", existing == null);
             List<String> warnings = new ArrayList<>();
             if (d.getParentCode() == null && existing != null && existing.getParentCategory() != null) {
@@ -466,6 +525,10 @@ public class ContentImportService {
             r.currentFile = l.file();
             SignCategoryDraft d = l.draft();
             var existing = signCategoryRepository.findByCode(d.getCode()).orElse(null);
+            if (!take(r, skip, overwrite, replacedItems, ContentChange.SIGN_CATEGORY, d.getCode(),
+                    existing == null ? null : existing.getId())) {
+                continue;
+            }
             if (d.getMedia() == null && existing != null) {
                 d.setMedia("");
             }
@@ -476,6 +539,10 @@ public class ContentImportService {
             r.currentFile = l.file();
             SignDraft d = l.draft();
             var existing = signRepository.findByCode(d.getCode()).orElse(null);
+            if (!take(r, skip, overwrite, replacedItems, ContentChange.SIGN, d.getCode(),
+                    existing == null ? null : existing.getId())) {
+                continue;
+            }
             r.created("signs", existing == null);
             writer.upsertSign(d, existing, true);
         }
@@ -484,6 +551,10 @@ public class ContentImportService {
             r.currentFile = l.file();
             QuestionDraft d = l.draft();
             var existing = questionRepository.findByCode(d.getCode()).orElse(null);
+            if (!take(r, skip, overwrite, replacedItems, ContentChange.QUESTION, d.getCode(),
+                    existing == null ? null : existing.getId())) {
+                continue;
+            }
             r.created("questions", existing == null);
             if (d.getMedia() == null) {
                 d.setMedia("");
@@ -495,7 +566,86 @@ public class ContentImportService {
             writer.flush();
         }
         r.currentFile = null;
-        log.info("Content import wrote {}", r.getCounts());
+        for (Object[] item : replacedItems) {
+            review.recordImport((String) item[0], (Long) item[1], (String) item[2], ContentChange.ACTION_IMPORT_REPLACE,
+                    "back-office version replaced by the file in a content import");
+            r.replaced((String) item[0]);
+        }
+        log.info("Content import wrote {}; kept back-office edits {}; replaced {}", r.getCounts(), r.getKept(),
+                r.getReplaced());
+    }
+
+    // ------------------------------------------------------------------ back-office edits
+
+    private static String key(String type, String code) {
+        return type + ":" + code;
+    }
+
+    /**
+     * Whether to write an item: false for a back-office edit to keep (counted as kept). A back-office edit to
+     * replace is remembered so that the change log can record it.
+     */
+    private static boolean take(ImportReport r, Set<String> skip, Set<String> overwrite, List<Object[]> replacedItems,
+                                String type, String code, Long id) {
+        String k = key(type, code);
+        if (skip.contains(k)) {
+            r.kept(type);
+            return false;
+        }
+        if (overwrite.contains(k)) {
+            replacedItems.add(new Object[]{type, id, code});
+        }
+        return true;
+    }
+
+    /** Lists the folder's items whose current version was made in the back office; returns their keys. */
+    Set<String> findBackofficeEdits(Parsed p, ImportReport r) {
+        Map<String, Map<String, ContentChangeView>> versions = review.backofficeVersions();
+        Set<String> keys = new LinkedHashSet<>();
+        if (versions.isEmpty()) {
+            return keys;
+        }
+        check(versions, keys, r, ContentChange.BOOK, p.books, BookDraft::getCode);
+        check(versions, keys, r, ContentChange.SECTION, p.sections, SectionDraft::getNumber);
+        check(versions, keys, r, ContentChange.TOPIC, p.topics, TopicDraft::getCode);
+        check(versions, keys, r, ContentChange.SIGN_CATEGORY, p.signCategories, SignCategoryDraft::getCode);
+        check(versions, keys, r, ContentChange.SIGN, p.signs, SignDraft::getCode);
+        check(versions, keys, r, ContentChange.QUESTION, p.questions, QuestionDraft::getCode);
+        Map<String, ContentChangeView> media = versions.getOrDefault(ContentChange.MEDIA, Map.of());
+        for (String mediaKey : p.media.keySet()) {
+            ContentChangeView c = media.get(mediaKey);
+            if (c != null && keys.add(key(ContentChange.MEDIA, mediaKey))) {
+                r.backofficeEdit(edit(ContentChange.MEDIA, mediaKey, "media/" + mediaKey, c));
+            }
+        }
+        return keys;
+    }
+
+    private static <T> void check(Map<String, Map<String, ContentChangeView>> versions, Set<String> keys, ImportReport r,
+                                  String type, List<Located<T>> items, Function<T, String> code) {
+        Map<String, ContentChangeView> ofType = versions.get(type);
+        if (ofType == null) {
+            return;
+        }
+        for (Located<T> l : items) {
+            String c = code.apply(l.draft());
+            ContentChangeView v = c == null ? null : ofType.get(c);
+            if (v != null && keys.add(key(type, c))) {
+                r.backofficeEdit(edit(type, c, l.file(), v));
+            }
+        }
+    }
+
+    private static BackofficeEdit edit(String type, String code, String file, ContentChangeView c) {
+        return new BackofficeEdit(type, code, file, c.action(), c.changedAt(), c.changedBy(), c.changedByRole());
+    }
+
+    private static String importSummary(ImportReport r, EditsMode edits, Set<String> edited) {
+        StringBuilder sb = new StringBuilder("found ").append(r.getCounts());
+        if (!edited.isEmpty()) {
+            sb.append("; back-office edits ").append(edits == EditsMode.KEEP ? "kept " + r.getKept() : "replaced " + r.getReplaced());
+        }
+        return sb.toString();
     }
 
     private static void deleteQuietly(Path dir) {

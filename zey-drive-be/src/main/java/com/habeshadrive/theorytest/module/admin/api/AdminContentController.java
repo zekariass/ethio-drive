@@ -300,17 +300,23 @@ public class AdminContentController {
 
     @PostMapping(value = "/import", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     @PreAuthorize("hasRole('ADMIN')")
-    @Operation(summary = "Import a zipped content folder (§2). 200 with ok=false and errors when invalid; nothing written")
+    @Operation(summary = "Import a zipped content folder (§2). 200 with ok=false and errors when invalid; nothing written. "
+            + "Items changed in the back office are listed in backofficeEdits; a real import then needs "
+            + "backofficeEdits=keep (skip them) or replace (overwrite them), else nothing is written")
     public ApiResponse<ImportReport> importZip(@RequestParam("file") MultipartFile file,
-                                               @RequestParam(defaultValue = "false") boolean dryRun) {
+                                               @RequestParam(defaultValue = "false") boolean dryRun,
+                                               @RequestParam(defaultValue = "ask") String backofficeEdits) {
         if (file == null || file.isEmpty()) {
             throw new BadRequestException("file (zip) is required");
         }
+        ImportReport.EditsMode mode;
+        try {
+            mode = ImportReport.EditsMode.parse(backofficeEdits);
+        } catch (IllegalArgumentException e) {
+            throw new BadRequestException(e.getMessage());
+        }
         try (InputStream in = file.getInputStream()) {
-            ImportReport report = importService.importZip(in, dryRun);
-            if (!dryRun && report.isOk()) {
-                review.record("import", null, file.getOriginalFilename(), "import", null);
-            }
+            ImportReport report = importService.importZip(in, dryRun, mode, file.getOriginalFilename());
             return ApiResponse.success(report, report.isOk() ? (dryRun ? "Valid (dry run)" : "Imported") : "Invalid content");
         } catch (IOException e) {
             throw new BadRequestException("Could not read the zip: " + e.getMessage());

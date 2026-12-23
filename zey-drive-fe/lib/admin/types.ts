@@ -303,6 +303,20 @@ export interface ImportIssue {
   reason: string;
 }
 
+/** An item in the zip whose current version was made in the back office (its newest change). */
+export interface BackofficeEdit {
+  type: string;
+  code: string;
+  file: string;
+  action: string;
+  changedAt: string;
+  changedBy: string | null;
+  changedByRole: string | null;
+}
+
+/** What a real import does with back-office edits: keep them (skip those items) or replace them with the files. */
+export type BackofficeEditsChoice = 'keep' | 'replace';
+
 export interface ImportReport {
   dryRun: boolean;
   ok: boolean;
@@ -310,6 +324,9 @@ export interface ImportReport {
   warnings: ImportIssue[];
   counts: Record<string, number>;
   created: Record<string, number>;
+  backofficeEdits?: BackofficeEdit[];
+  kept?: Record<string, number>;
+  replaced?: Record<string, number>;
 }
 
 // ------------------------------------------------------------------ review queue and change log

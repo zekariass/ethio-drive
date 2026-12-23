@@ -255,7 +255,9 @@ Set `DB_URL`, `DB_USERNAME`, `DB_PASSWORD` and every variable listed in `.env.ex
 java -jar target/theorytest-0.0.1-SNAPSHOT.jar --spring.profiles.active=import \
      --content.import.path=../zey-drive-content --content.import.dry-run=true
 
-# 2. Import (one transaction: everything or nothing)
+# 2. Import (one transaction: everything or nothing). If the dry run listed EDITED items (changed in the
+#    backoffice since the files last wrote them), the import refuses until you add
+#    --content.import.backoffice-edits=keep (skip those items) or =replace (overwrite them with the files).
 java -jar target/theorytest-0.0.1-SNAPSHOT.jar --spring.profiles.active=import \
      --content.import.path=../zey-drive-content
 

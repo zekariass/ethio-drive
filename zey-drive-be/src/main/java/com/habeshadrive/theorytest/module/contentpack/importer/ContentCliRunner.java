@@ -15,7 +15,9 @@ import java.nio.file.Path;
  * Command-line entry points (run with {@code --spring.profiles.active=import}, which disables the web server):
  * <ul>
  *   <li>{@code --content.import.path=<dir> [--content.import.dry-run=true]}: validate (and import) a content folder.
- *       Exit code 1 on validation errors, printed as {@code file :: code :: reason}.</li>
+ *       Exit code 1 on validation errors, printed as {@code file :: code :: reason}. Items changed in the back office
+ *       are listed as EDITED; to import anyway add {@code --content.import.backoffice-edits=keep} (skip them) or
+ *       {@code =replace} (overwrite them).</li>
  *   <li>{@code --content.export-pack=<dir> [--content.export-lang=am]}: write {@code pack-am.json} + {@code media/}
  *       for bundling into the mobile app. Runs after the import when both are given.</li>
  * </ul>
@@ -35,6 +37,10 @@ public class ContentCliRunner implements ApplicationRunner {
     @Value("${content.import.dry-run:false}")
     private boolean dryRun;
 
+    /** ask (default: refuse when items were changed in the back office), keep or replace. */
+    @Value("${content.import.backoffice-edits:ask}")
+    private String backofficeEdits;
+
     @Value("${content.export-pack:}")
     private String exportDir;
 
@@ -49,7 +55,8 @@ public class ContentCliRunner implements ApplicationRunner {
         int code = 0;
         try {
             if (!importPath.isBlank()) {
-                ImportReport report = importService.importFolder(Path.of(importPath), dryRun);
+                ImportReport report = importService.importFolder(Path.of(importPath), dryRun,
+                        ImportReport.EditsMode.parse(backofficeEdits), Path.of(importPath).toAbsolutePath().normalize().toString());
                 System.out.println();
                 System.out.println(report.format());
                 if (!report.isOk()) {

@@ -5,6 +5,7 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
 
+import java.util.Collection;
 import java.util.List;
 
 public interface ContentChangeRepository extends JpaRepository<ContentChange, Long> {
@@ -20,4 +21,7 @@ public interface ContentChangeRepository extends JpaRepository<ContentChange, Lo
     List<ContentChange> findTop20ByEntityTypeAndEntityIdOrderByChangedAtDesc(String entityType, Long entityId);
 
     List<ContentChange> findByEntityTypeAndEntityIdAndNeedsReviewTrueAndReviewedAtIsNull(String entityType, Long entityId);
+
+    /** Every change of the given item types, newest first (ties by id), for the import's back-office check. */
+    List<ContentChange> findByEntityTypeInOrderByChangedAtDescIdDesc(Collection<String> entityTypes);
 }

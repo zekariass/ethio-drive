@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/button';
 import { toast } from '@/components/ui/toaster';
 import { adminApi, errorText } from '@/lib/admin/api';
 import { invalidateRef } from '@/lib/admin/ref-data';
-import type { ImportIssue, ImportReport } from '@/lib/admin/types';
+import type { BackofficeEdit, BackofficeEditsChoice, ImportIssue, ImportReport } from '@/lib/admin/types';
 import { useAuthStore } from '@/lib/store';
 import { AInput, ConfirmDialog, Empty, PageHeader, Panel, Spinner, Stat, fmtBytes } from '@/components/backoffice/kit';
 import { Chip } from '@/components/backoffice/pickers';
@@ -24,6 +24,7 @@ export default function ImportPage() {
   const [result, setResult] = React.useState<ImportReport | null>(null);
   const [requestError, setRequestError] = React.useState<string | null>(null);
   const [confirm, setConfirm] = React.useState(false);
+  const [choice, setChoice] = React.useState<BackofficeEditsChoice | null>(null);
   const inputRef = React.useRef<HTMLInputElement>(null);
 
   const pick = (f: File | undefined) => {
@@ -36,6 +37,7 @@ export default function ImportPage() {
     setDry(null);
     setResult(null);
     setRequestError(null);
+    setChoice(null);
   };
 
   const runDry = async () => {
@@ -43,10 +45,13 @@ export default function ImportPage() {
     setBusy('dry');
     setRequestError(null);
     setResult(null);
+    setChoice(null);
     try {
       const report = await adminApi.importZip(file, true);
       setDry({ id: fileId(file), report });
-      if (report.ok) toast.success('Dry run passed', `${report.warnings.length} warning(s). You can import now.`);
+      const edited = report.backofficeEdits?.length ?? 0;
+      if (report.ok && edited > 0) toast.info('Dry run passed', `${edited} item(s) were changed in the backoffice. Choose keep or replace before importing.`);
+      else if (report.ok) toast.success('Dry run passed', `${report.warnings.length} warning(s). You can import now.`);
       else toast.error('Dry run found errors', `${report.errors.length} error(s); nothing was written.`);
     } catch (e) {
       setRequestError(errorText(e));
@@ -60,7 +65,7 @@ export default function ImportPage() {
     setBusy('import');
     setRequestError(null);
     try {
-      const report = await adminApi.importZip(file, false);
+      const report = await adminApi.importZip(file, false, edits.length > 0 && choice ? choice : undefined);
       setResult(report);
       if (report.ok) {
         toast.success('Imported', 'Publish a release so the apps receive it.');
@@ -79,7 +84,9 @@ export default function ImportPage() {
     return <Empty title="Admins only" description="Ask an admin to run imports." />;
   }
 
-  const canImport = !!file && !!dry && dry.id === fileId(file) && dry.report.ok && !busy;
+  const dryOfFile = !!file && !!dry && dry.id === fileId(file);
+  const edits: BackofficeEdit[] = dryOfFile ? dry.report.backofficeEdits ?? [] : [];
+  const canImport = dryOfFile && dry.report.ok && (edits.length === 0 || !!choice) && !busy;
   const shown = result ?? dry?.report ?? null;
 
   return (
@@ -134,7 +141,11 @@ export default function ImportPage() {
             </div>
             {file && !canImport && !busy && (
               <p className="text-xs text-subtle-foreground">
-                {dry && dry.id === fileId(file) && !dry.report.ok ? 'Fix the errors below, re-zip and run the dry run again.' : 'Import unlocks after a successful dry run of this file.'}
+                {dryOfFile && !dry.report.ok
+                  ? 'Fix the errors below, re-zip and run the dry run again.'
+                  : dryOfFile && edits.length > 0 && !choice
+                    ? 'Choose below what to do with the items changed in the backoffice.'
+                    : 'Import unlocks after a successful dry run of this file.'}
               </p>
             )}
           </div>
@@ -148,6 +159,8 @@ export default function ImportPage() {
               </div>
             </div>
           )}
+
+          {edits.length > 0 && !result?.ok && <BackofficeEditsPanel edits={edits} choice={choice} onChoose={setChoice} disabled={!!busy} />}
 
           {shown && <ReportView report={shown} />}
 
@@ -192,11 +205,110 @@ export default function ImportPage() {
         open={confirm}
         onOpenChange={setConfirm}
         title="Import this content?"
-        description={`${file?.name ?? ''}: rows are created or updated by code/number in one transaction. Nothing is deleted. Learners see the change after the next release.`}
+        description={`${file?.name ?? ''}: rows are created or updated by code/number in one transaction. Nothing is deleted. ${
+          edits.length === 0
+            ? ''
+            : choice === 'keep'
+              ? `The ${edits.length} item(s) changed in the backoffice keep their backoffice version (skipped). `
+              : `The ${edits.length} item(s) changed in the backoffice are replaced with the file version; those backoffice changes are lost. `
+        }Learners see the change after the next release.`}
         confirmLabel="Import"
         onConfirm={runImport}
       />
     </div>
+  );
+}
+
+const CHANGE_TYPE: Record<string, string> = {
+  question: 'Question',
+  section: 'Book section',
+  topic: 'Topic',
+  book: 'Book',
+  sign: 'Sign',
+  sign_category: 'Sign category',
+  media: 'Picture',
+};
+
+function BackofficeEditsPanel({
+  edits,
+  choice,
+  onChoose,
+  disabled,
+}: {
+  edits: BackofficeEdit[];
+  choice: BackofficeEditsChoice | null;
+  onChoose: (c: BackofficeEditsChoice) => void;
+  disabled: boolean;
+}) {
+  const options: { value: BackofficeEditsChoice; title: string; text: string }[] = [
+    {
+      value: 'keep',
+      title: 'Keep the backoffice version',
+      text: 'These items are skipped; everything else is imported. Copy the backoffice changes into the content files later, so the files catch up.',
+    },
+    {
+      value: 'replace',
+      title: 'Replace with the file version',
+      text: 'The files win. The backoffice changes to these items are lost (the change log still shows what they were).',
+    },
+  ];
+  return (
+    <Panel
+      title={
+        <span className="flex items-center gap-2">
+          <AlertTriangle className="size-4 text-warning" />
+          {edits.length} item(s) were changed in the backoffice
+        </span>
+      }
+      description="Their current version was made in the backoffice, not by the content files. Importing the files would overwrite those changes, so choose what to do."
+    >
+      <div className="mb-4 max-h-[320px] overflow-auto rounded-xl border border-border">
+        <table className="w-full text-sm">
+          <thead className="sticky top-0 bg-muted text-left text-xs text-muted-foreground">
+            <tr>
+              <th className="px-3 py-2 font-semibold">Item</th>
+              <th className="px-3 py-2 font-semibold">File</th>
+              <th className="px-3 py-2 font-semibold">Backoffice change</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-border">
+            {edits.map((e) => (
+              <tr key={`${e.type}:${e.code}`} className="align-top">
+                <td className="px-3 py-1.5">
+                  <span className="text-xs text-muted-foreground">{CHANGE_TYPE[e.type] ?? e.type}</span>{' '}
+                  <span className="font-mono text-xs">{e.code}</span>
+                </td>
+                <td className="whitespace-nowrap px-3 py-1.5 font-mono text-xs">{e.file}</td>
+                <td className="px-3 py-1.5 text-xs">
+                  {e.action}
+                  {e.changedBy ? ` by ${e.changedBy}` : ''}
+                  {e.changedByRole ? ` (${e.changedByRole.replace('_', ' ')})` : ''} · {new Date(e.changedAt).toLocaleString('en-GB')}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div role="radiogroup" aria-label="What to do with the backoffice changes" className="grid gap-2 sm:grid-cols-2">
+        {options.map((o) => (
+          <button
+            key={o.value}
+            type="button"
+            role="radio"
+            aria-checked={choice === o.value}
+            disabled={disabled}
+            onClick={() => onChoose(o.value)}
+            className={cn(
+              'rounded-xl border-2 p-3 text-left transition-colors disabled:opacity-60',
+              choice === o.value ? 'border-primary bg-primary-soft/40' : 'border-border hover:border-primary/50',
+            )}
+          >
+            <p className="text-sm font-semibold">{o.title}</p>
+            <p className="mt-1 text-xs text-muted-foreground">{o.text}</p>
+          </button>
+        ))}
+      </div>
+    </Panel>
   );
 }
 
@@ -220,6 +332,12 @@ function ReportView({ report }: { report: ImportReport }) {
       }
       description={report.ok ? (report.dryRun ? 'Nothing was written.' : 'Changes were saved.') : 'Nothing was written.'}
     >
+      {!report.dryRun && report.ok && (sum(report.kept) > 0 || sum(report.replaced) > 0) && (
+        <p className="mb-4 rounded-xl bg-muted/50 p-3 text-sm">
+          {sum(report.kept) > 0 && `${sum(report.kept)} item(s) changed in the backoffice were kept (skipped). `}
+          {sum(report.replaced) > 0 && `${sum(report.replaced)} backoffice change(s) were replaced with the file version.`}
+        </p>
+      )}
       {types.length > 0 && (
         <div className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
           {types.map((t) => (
@@ -270,4 +388,8 @@ function ReportView({ report }: { report: ImportReport }) {
       )}
     </Panel>
   );
+}
+
+function sum(m?: Record<string, number>) {
+  return Object.values(m ?? {}).reduce((a, b) => a + b, 0);
 }
