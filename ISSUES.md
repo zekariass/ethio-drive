@@ -65,6 +65,8 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 
 ## Backend
 
+- [x] **Refunds** (2026-12-23): Back office → Payments → Refund records a refund made by hand: the payment becomes refunded, only its own access time is taken back and an owed commission is cancelled (`HANDBOOK.md` §19.22). A commission already paid out must still be recovered from the partner by hand.
+- [ ] **Referral code guessing.** The public code check (`GET /referrals/codes/{code}`) has only the general rate limit, so codes can be guessed slowly; they give a discount, not money, so this is low risk.
 - [ ] **Local test database is a manual process.** `.devdb/` (PostgreSQL on port 5433) is not a Windows service: run `.devdb/start.bat` after a reboot before starting the backend. It is test-only; data in it can be reset at will. Pack ids differ between databases, so after switching databases (or resetting this one) clear the phone app's data (`adb shell pm clear com.ethiodrive.app`) and re-bundle the pack. `.devdb/credentials.txt` and `.env` hold plain-text test passwords: don't commit them or copy them to production.
 - [x] **Production database.** Done 2026-12-21: the VPS is live, the content is imported and release v2 is published. The app's bundled pack was re-bundled from it (`node scripts/sync-content-pack.js --api https://api.zeydrive.com/api --lang am`). **Re-run that command after every new release, before a store build.**
 - [ ] **`BACKEND_BASE_URL` defaults to `http://localhost:8085`.** The content manifest builds `packUrl` and `mediaBaseUrl` from it, so phones can't download packs unless it is set. Set it in every environment; for local phone testing use the PC's Wi-Fi IP. Consider failing at start-up, or warning, when it is localhost and the profile isn't local.
@@ -123,6 +125,7 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 
 ## Mobile
 
+- [ ] **Referral code in the app** reaches users with store build 1.0.2. The app has the code field only for *Pay and verify* (transfer); online (ArifPay) payment in the app has no code field yet (the website has both).
 - [x] ~~**Chapter 1 is labelled "Premium" although its sign sections are free**~~ Fixed 2026-12-22 (ships with the next store build): a paid chapter with free sections now shows a green "Partly free" badge on its library card and chapter page instead of "Premium" (`learnOffline.partlyFree`, 4 languages). Still true: the app treats every section of a chapter in `freeBookIds` as free (`isSectionLocked`), so a section can be made paid inside a free chapter only after that is changed; until then partial chapters must be done as "chapter paid, chosen sections `isFree: true`".
 - [ ] **Metro misses newly added asset folders.** When `scripts/sync-content-pack.js` adds new media folders, a running Metro fails with `UnableToResolveError`. The dev client then quietly keeps the last good bundle, so the app looks unchanged. After syncing a pack, restart Metro with `--clear`. Fix: have the script print that reminder, or make the bundled media index not depend on new folders.
 - [ ] **Metro serves a stale bundle after edits.** On this Windows machine Metro's file watcher stopped noticing changes (a bundle built after an edit had the same byte size as before). Symptom: the phone keeps showing the old UI. Check by fetching `/index.ts.bundle?platform=android&dev=true` and grepping for the new code; fix by restarting Metro with `--clear`.
@@ -156,6 +159,7 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 
 ## Web and backoffice
 
+- [ ] **Referral texts in am/om/ti** (website `checkout.referral`, `referralLanding`, `partnerPage`; app `paywall.referral`) were written by Claude: have a native speaker check them.
 - [x] **Lint.** 0 errors since 2026-12-23 (6 warnings for unused variables); CI runs it.
 - [x] **Direct transfer on the website** (built 2026-12-21). The checkout dialog (`components/billing/checkout-dialog.tsx`) offers "Pay online" and/or "Pay and verify", whichever the server says is available (`GET /billing/channels`); one option opens directly, two show a choice. "Pay and verify" (`components/billing/manual-transfer.tsx`) lists the active methods with their accounts and instructions, then asks for the receipt fields and calls `POST /billing/payments/verify`, the same call as the app. Success, pending and review go to `/payment/return`; a failed check stays in the dialog with a reason.
   - ~~Website copy still says ArifPay only~~ Fixed 2026-12-21 in all four languages: pricing subtitle and trust cards, landing FAQ "How do I pay?", home upgrade card, Terms 6 (direct transfer: receipt details in the app or on the website, automatic check or by hand, exact amount to our account), Privacy (what we keep from a direct transfer, Veritas added as a receipt-verification provider), legal "last updated" date 21 December 2026.

@@ -139,6 +139,8 @@ The app records practice answers, finished mock tests, reading progress, flags a
 - **Direct transfer:** the learner pays one of our receiving accounts (Telebirr or bank), then submits the receipt details. **Veritas** checks amount, receiver, date and duplicates. Anything uncertain lands in Backoffice → Billing → Payments for an admin to approve or reject. Receipts usually mask the receiving number (`2519****1234`), which proves little more than the last 4 digits, so a masked match is approved automatically only if the receiver **name** on the receipt also matches the account holder name of that receiving account; otherwise it goes to review. Set each receiving account's holder name exactly as it appears on Telebirr and bank receipts.
 - A successful payment creates an **entitlement** (premium until a date, or lifetime). Premium-only API calls return 403 `SUBSCRIPTION_REQUIRED` or `FREE_USAGE_EXCEEDED`.
 - A channel is offered only if both its environment switch (`BILLING_ONLINE_ENABLED`, `BILLING_MANUAL_ENABLED`) and its database setting (Backoffice → Billing → Payment methods) are on.
+- **Referral codes** (since V13): approved partners (instructors, schools, influencers, anyone) share a code or a link `zeydrive.com/r/CODE`. The learner gets the partner's discount on their **first** paid purchase (rounded down to whole birr, never stacked with a sale); the partner earns a commission % of what we received. Partners apply on the website page `/partner` or an admin adds them; nothing works until an admin approves. Rules and endpoints: `CONTRACT.md` §8.1. Commissions are paid by hand (§19.21).
+- **Refunds** (since V13): send the money back by hand, then record it on the payment (§19.22). That marks it refunded, takes back only the access it paid for and cancels an owed commission. Code: `module/referral` (backend), `components/billing/referral-code.tsx`, `app/[locale]/partner`, `app/[locale]/r/[code]` (website), `components/paywall/ReferralField.tsx` (app, from 1.0.2).
 
 ### 3.7 Mock tests
 
@@ -344,8 +346,9 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V10 | `device_reclaims` and `system_config` `device.reclaims_per_30_days` = 3 |
 | V11 | day packages: `subscription_packages.duration_days`, `payments.duration_days_snapshot` |
 | V12 | `system_config` `payment.max_transfer_age_hours` = 48 |
+| V13 | referrals: `referral_partners`, `referral_commissions`, referral columns on `payments`; refund columns on `payments` (`refunded_by`, `refund_reason`, `refund_reference`) |
 
-Rules: **never edit an applied migration** (production has run them all); add a new `V13__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
+Rules: **never edit an applied migration** (production has run them all); add a new `V14__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
 ### 6.6 Configuration
 
@@ -635,13 +638,14 @@ Values never go in git or in chat. Keep all of these in a password manager the o
 
 ## 13. Running the business: backoffice tasks
 
-Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-staff account. Step-by-step versions of these tasks are in [§19](#19-step-by-step-procedures-runbooks) (§19.8–19.12, 19.15, 19.16, 19.18).
+Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-staff account. Step-by-step versions of these tasks are in [§19](#19-step-by-step-procedures-runbooks) (§19.8–19.12, 19.15, 19.16, 19.18, 19.21, 19.22).
 
 - **Staff accounts:** Users → open a user → set the role (`admin`, `data_entry`). Deactivating a user takes effect immediately.
 - **Review queue** (admins): Content → Review. Approve or send back questions, mark staff edits as checked. The badge shows the count.
 - **Publish content:** Content → Releases → publish. Required for any content change to reach the app.
-- **Payments:** Billing → Payments: approve or reject transfers that Veritas could not confirm. Billing → Payment methods: switch channels on/off and maintain the **receiving accounts** (the bank/Telebirr accounts learners pay into; replace any placeholder accounts before launch). Billing → Packages: prices (placeholder prices were seeded) and lengths: months, years, lifetime or days (*Period* → 1 day, 7 days, or *Custom…* `N_DAY`, for example `14_DAY`). An active package is shown to every learner: for a private test keep it inactive, or switch it off right after. Billing → Revenue: totals and CSV. Settings → Payments: *Transfer valid for (hours)* (`payment.max_transfer_age_hours`, 48): how old a transfer may be when its receipt is checked, and how long a started payment stays open. **One receipt gives access once:** approving a payment whose receipt another payment already used (or is still waiting with) is refused with that payment's reference; reject one of them first. Rejecting a payment frees its receipt for the person who really paid.
+- **Payments:** Billing → Payments: approve or reject transfers that Veritas could not confirm; record refunds (§19.22). Billing → Payment methods: switch channels on/off and maintain the **receiving accounts** (the bank/Telebirr accounts learners pay into; replace any placeholder accounts before launch). Billing → Packages: prices (placeholder prices were seeded) and lengths: months, years, lifetime or days (*Period* → 1 day, 7 days, or *Custom…* `N_DAY`, for example `14_DAY`). An active package is shown to every learner: for a private test keep it inactive, or switch it off right after. Billing → Revenue: totals and CSV. Settings → Payments: *Transfer valid for (hours)* (`payment.max_transfer_age_hours`, 48): how old a transfer may be when its receipt is checked, and how long a started payment stays open. **One receipt gives access once:** approving a payment whose receipt another payment already used (or is still waiting with) is refused with that payment's reference; reject one of them first. Rejecting a payment frees its receipt for the person who really paid.
 - **Grant access manually:** Users → user → Entitlements (no payment row is created).
+- **Referrals:** Billing → Referrals: approve, suspend or reject partners, set their discount and commission %, and mark commissions paid (§19.21).
 - **Support:** Support inbox for learner messages (replies go out by email).
 - **Settings:** lease and device settings (`system_config`).
 
@@ -979,3 +983,20 @@ When: a deploy fails with `Permission denied`, `Host key verification failed` or
 2. Server: they send their **public** SSH key; *on the server* append it as one new line to `~/.ssh/authorized_keys` (no `restrict` prefix for a person). Never share the owner's private key.
 3. Backoffice: create a personal admin account for them (§19.12).
 4. Point them to this handbook, `WORKLOG.md` (last entries) and `ISSUES.md`.
+
+### 19.21 Referral partners and commissions
+
+1. **New applications:** Backoffice → Billing → **Referrals** → Partners → filter *Pending*. Open one, check who they are (phone, social link, note). Set the **discount %** (what learners save, up to 90) and the **commission %** (what the partner earns), then **Approve**. Their code works at once; until then it is refused everywhere. **Reject** if not suitable (they may apply again).
+2. **Add a partner yourself:** **Add partner** → name, type, percentages, contact and payout details. Leave the code empty to generate one from the name, or type one. To let them see their dashboard on `/partner`, enter the email of their Zey Drive account in *Linked account (email)*.
+3. **Stop a partner:** open them → **Suspend**. Their code stops working for new payments; payments already started keep their price, and no commission is recorded for payments that succeed while suspended. Approve again to resume.
+4. **Pay commissions:** Referrals → **Commissions** → filter *Owed* (optionally one partner). Pay the partner outside the system (Telebirr or bank, using their payout details), then tick the rows → **Mark paid** → enter the transfer reference. The partner sees it as paid.
+5. **Cancel a commission** (for example the payment was refunded or was fraud): the row → **Cancel** → a reason → **Cancel commission**. Only owed ones can be cancelled. Recording a refund on the payment (§19.22) cancels it automatically.
+6. The code of a partner cannot be changed once a payment used it (the old links would break).
+
+### 19.22 Refund a payment
+
+1. Send the money back first: Telebirr or bank transfer to the learner, or a refund in the ArifPay dashboard for an online payment. Note the transaction number.
+2. Backoffice → Billing → **Payments** → filter *Succeeded* (or find the learner under Users → Payments) → open the payment → **Refund…**.
+3. Enter the **reason** and the **refund transfer reference** → **Record refund**. It cannot be undone.
+4. The box that appears says what changed: access ended, or shortened (only this payment's time is removed when other payments extended the same access), or unchanged (for example a month bought while the learner already had lifetime); and whether the partner's commission was cancelled. If the commission was **already paid**, recover it from the partner by hand.
+5. The learner's app may keep premium offline until its current offline pass ends (at most the package's offline days); it is not renewed. Refunded payments are listed under the filter *Refunded* and are not counted as revenue.

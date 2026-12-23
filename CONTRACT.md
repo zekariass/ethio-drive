@@ -349,6 +349,32 @@ Grading: score = number of correct answers; `passed = score >= passMark`; an una
 - *(2026-12-23)* **Pay by transfer, receipt rules.** A receipt is approved automatically only when Veritas confirms it, the amount is exactly the price in ETB, the money went to one of the method's active receiving accounts (a masked number also needs the holder's name to agree), the bank matches, and the transfer is at most `payment.max_transfer_age_hours` old (system_config, default 48, Back office → Settings → Payments; falls back to `BILLING_MAX_TRANSFER_AGE_HOURS`, values outside 1–720 are ignored). The same number is also how long a started payment stays open.
 - **One receipt, one access.** A payment records its receipt (`provider_transaction_id`, unique per payment method) when it succeeds **or goes to admin review**, so the same receipt cannot pass for another payment meanwhile (that one goes to review: `receipt_already_processing` or `duplicate_receipt_consumed`). An admin approval is refused (409) when another payment already gave access with the receipt or still holds it; otherwise it records the receipt. A rejection gives the receipt back. Payments an admin approved before 2026-12-23 did not record the receipt; they are matched on the number the learner typed.
 
+### 8.1 Referrals *(2026-12-23, V13)*
+
+A **referral partner** is anyone we approve to share a code: a driving instructor, a school, a social media influencer or someone else (`partner_type` ∈ `instructor|school|influencer|other`). Status ∈ `pending|approved|suspended|rejected`; only an `approved` partner's code works. Each partner has a discount % for learners (0–90, default 10) and a commission % for the partner (0–100, default 10). Codes are 3–20 capitals and digits; input is trimmed and upper-cased.
+
+- **Discount rule.** It applies only to the learner's **first paid purchase** (no earlier succeeded payment) and never to the partner's own code. Price with a code = list price less the discount, rounded **down to whole birr**. It does not stack with a sale: the learner pays the lower of the sale price and the code price. The price, the code, the list price, the discount and the commission % are fixed on the payment when it is created.
+- **Commission rule.** Recorded when a payment with a code succeeds, by any route (automatic receipt, admin approval, ArifPay), only if the partner is still `approved` then. Base = the amount received (else the payment amount); commission = base × % rounded down to the santim. At most one per payment and one per learner (a cancelled one does not count). Status `owed → paid` (with a payout reference) or `owed → cancelled` (with a reason). Payouts are made by hand outside the system. Refunding the payment cancels an owed commission (a paid one stays paid; the admin settles it with the partner).
+- **Public:** `GET /api/v1/referrals/codes/{code}` → `{ code, valid, displayName?, discountPercent? }` (no sign-in; used by the `/r/CODE` share page).
+- **Signed in:**
+  - `GET /api/v1/referrals/quote?code=&packageId=` → `{ code, valid, reason?, partnerName?, discountPercent?, listMinor, payableMinor, discountMinor, currency }`. `reason` ∈ `NOT_FOUND|NOT_APPROVED|OWN_CODE|NOT_FIRST_PURCHASE`; with `valid: false` the payable amount is the normal price.
+  - `POST /api/v1/referrals/apply` `{ displayName, partnerType, phone?, email?, socialLink?, note?, preferredCode?, payoutDetails? }` → the partner (status `pending`). 409 if the account already applied (unless the last application was rejected); 409 if the preferred code is taken.
+  - `GET /api/v1/referrals/me` → `{ partner, stats { students, owedMinor, paidMinor, owedCount, paidCount }, commissions[] }` (no learner names). `partner` is null when the account has not applied.
+  - `PUT /api/v1/referrals/me` `{ phone, email, socialLink, payoutDetails }`.
+- **Payments.** `referralCode?` is accepted by `POST /billing/payments`, `POST /billing/payments/manual` and `POST /billing/payments/verify`. A code that cannot be used refuses the payment: **400** `error.code` = `REFERRAL_CODE_INVALID`, `error.details` = the reason above. No code (or blank) means the normal price. Payment details (learner and admin) add `referralCode`, `listAmountMinor`, `referralDiscountMinor`.
+- **Admin** (`/api/v1/admin/referrals`, admin only): `GET|POST /partners` (`?status=`), `GET|PUT /partners/{id}` (the code can change only while no payment used it, else 409; `userEmail` links an account, blank unlinks), `PUT /partners/{id}/status` `{ status }`, `GET /commissions?partnerId=&status=`, `POST /commissions/mark-paid` `{ ids, payoutReference }` (all must be `owed`, else 409), `POST /commissions/{id}/cancel` `{ reason }` (`owed` only).
+
+### 8.2 Refunds *(2026-12-23, V13)*
+
+The money is sent back by hand (Telebirr, bank or the ArifPay dashboard); the system only records it.
+
+- `POST /api/v1/admin/billing/payments/{id}/refund` (admin only) `{ reason (required, ≤ 1000), refundReference? (≤ 100) }`. Only a `succeeded` payment; anything else is 400 (so a second refund is refused).
+- The payment becomes `refunded` with `refundedAt`, `refundedBy`, `refundReason`, `refundReference` (new columns in V13; also in the admin payment list). Its receipt stays recorded on it, so the receipt can never give access again (an admin approval of another payment with it is 409).
+- **Access:** only this payment's time is taken back. The time-limited payments of the same entitlement are replayed in payment order (as renewals are applied) without this one; when that matches the current end date the new dates are exact, otherwise (dates edited by hand) the package length is taken off the end date. With nothing left the entitlement becomes `canceled`. A lifetime is ended only if this payment bought it; the subscription that lifetime had closed is made active again. A payment linked to a lifetime it did not buy changes nothing.
+- **Commission:** an owed one is cancelled (reason "Payment refunded: …"); a paid one is left as paid and reported. The learner then counts as a first-time buyer again for codes.
+- Response `{ payment, accessAction: shortened|ended|unchanged|already_ended|none, accessUntil?, restoredEntitlementId?, restoredUntil?, commissionAction: none|cancelled|already_paid|already_cancelled, commissionMinor?, partnerCode?, notes[] }`.
+- The app keeps premium offline until its current lease ends; the lease is not renewed past the new end.
+
 ## 9. Design system (mobile and web)
 
 The look is modern, calm and confident, and it must be **fully legible in Amharic**.
