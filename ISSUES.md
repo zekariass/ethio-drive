@@ -27,7 +27,7 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [ ] **Junction distances in 1.1.3 (p.21).** The 50 m and 30 m figures don't agree. Check them before writing questions.
 - [x] **Police hand signals in 1.1.4.2.** Confirmed correct by the owner on 2026-12-17; facts F02–F10 confirmed and q-1.1.4.2-004..010 published (release v22).
 - [ ] **Pictures 20 and 23 (motorcycle riders, `media/figures/1.1.4/20.jpg`, `23.jpg`) show a motorcycle that looks like a skull.** The rider and arm are clear. Regenerate them (source: `materials/1.1.4-images/`).
-- [ ] **Sign image `zey-drive-content/media/signs/1.1.2/25.png`.** It has meaningless Ethiopic text on it. Regenerate it.
+- [ ] **Sign image `zey-drive-content/media/signs/1.1.2/25.png` (r-25, customs checkpoint): replaced, not live yet.** On 2026-12-23 the owner's new picture ("Toll / Customs" in English, no Ethiopic text) replaced it in both copies (`zey-drive-content/media/` and the app's `assets/content/media/`). Still to do: import it on the server and publish a content release (phones and the website then show it); `scripts/sync-content-pack.js` before the next store build updates its checksum in the app.
 - [ ] **Missing figures in chapter 1:**
   - (1.1.3 is done: 20 pictures in the book and 21 picture questions, 2026-12-17.)
   - (1.1.4 is done: 23 pictures in the book and 23 picture questions, 2026-12-17.)
@@ -56,7 +56,7 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [ ] **New doubtful book rules found while writing questions:** 10.2.3 "switch on the RIGHT indicator to move off" (in right-hand traffic you pull out left); 6.1.1 diesel "ignites below 23 °C" (diesel's flash point is above 52 °C).
 - [ ] **Practice-question maintenance:** check every change with `node tools/validate-questions.js`, `python -I tools/question-coverage.py --list` and `node tools/option-length-report.js` (the correct answer must not be given away by length). Several question files were first produced by generator scripts in a temporary folder and were then hand-balanced. **Edit the YAML directly**; never regenerate them.
 - [ ] **Licence category ደ3 (DRY3) missing:** the book's 1.4.1 table has ደ3 (dry cargo with trailer, or low-bed), but `licence-categories.yaml` has no DRY3.
-- [ ] **Sign images to fix:** `signs/1.1.2/25.png` (meaningless Ethiopic text); 1.1.2.3 sign 8 (red-bordered disc, but the book says minimum speed); 1.1.2.4 images 4 and 7 (check against the print).
+- [ ] **Sign images to fix:** 1.1.2.3 sign 8 (red-bordered disc, but the book says minimum speed); 1.1.2.4 images 4 and 7 (check against the print).
 - [ ] **Licence-specific chapters:** ch6–ch10 carry `licenceCategories` in `_chapter.yaml` (ch6 DRY1/DRY2, ch7 LIQUID, ch8 TAXI/PUBLIC, ch9 MOTO, ch10 DRY+LIQUID), so the app hides them unless the learner's selected licence matches. Confirm this is wanted (for example, should car learners see them as optional?).
 - [ ] **Chapter 2 points to confirm:** see `_handoff/content-ch02-review.md` (alcohol wording, the p.57 table row, the older WHO statistics).
 - [ ] **Question bank.** There are only 12 sample questions. Write questions for each section, using the backoffice Coverage report.
