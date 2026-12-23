@@ -213,6 +213,11 @@ export function PaywallScreen() {
             errors={flow.fieldErrors}
             onChange={flow.setVerificationValue}
             onReceiptHelp={() => setReceiptHelp(true)}
+            referral={flow.referral}
+            referralChecking={flow.referralChecking}
+            referralError={flow.referralError}
+            onApplyReferral={flow.applyReferral}
+            onRemoveReferral={flow.removeReferral}
           />
         </View>
       </KeyboardAwareScrollView>

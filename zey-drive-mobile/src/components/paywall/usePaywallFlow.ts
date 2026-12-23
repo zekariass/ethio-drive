@@ -13,6 +13,13 @@ import {
   getCurrentUserId,
 } from "@/services/subscriptionService";
 import { createOnlinePayment, fetchAvailablePackages, getPaymentStatus } from "@/api/billing";
+import {
+  fetchReferralQuote,
+  normaliseReferralCode,
+  referralRefusalReason,
+  type ReferralQuote,
+  type ReferralReason,
+} from "@/api/referrals";
 import { queryClient } from "@/config/queryClient";
 import { fetchLease, runSync, useEntitlement } from "@/offline";
 import { resetToHome } from "@/navigation/helpers";
@@ -123,6 +130,10 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
   const [selectedMethod, setSelectedMethod] = useState<PaymentMethod | null>(null);
   const [verificationData, setVerificationData] = useState<Record<string, string>>({});
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
+  // A referral code the server accepted, for one package (another package needs a new quote).
+  const [referral, setReferral] = useState<{ packageId: number; quote: ReferralQuote } | null>(null);
+  const [referralChecking, setReferralChecking] = useState(false);
+  const [referralError, setReferralError] = useState<ReferralReason | "ERROR" | null>(null);
 
   /** Payment reference (or numeric id) being polled. */
   const [pollRef, setPollRef] = useState<string | null>(null);
@@ -355,6 +366,39 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
     });
   }, []);
 
+  const activeReferral = referral && selectedPackage && referral.packageId === selectedPackage.id ? referral.quote : null;
+
+  /** Checks a code for the chosen package; the amount to send becomes the server's quote. */
+  const applyReferral = useCallback(
+    async (raw: string) => {
+      const code = normaliseReferralCode(raw);
+      if (!selectedPackage || !code) return;
+      setReferralChecking(true);
+      setReferralError(null);
+      try {
+        const quote = await fetchReferralQuote(code, selectedPackage.id);
+        if (quote.valid) {
+          setReferral({ packageId: selectedPackage.id, quote });
+          haptics.success();
+        } else {
+          setReferral(null);
+          setReferralError(quote.reason ?? "NOT_FOUND");
+          haptics.error();
+        }
+      } catch {
+        setReferralError("ERROR");
+      } finally {
+        setReferralChecking(false);
+      }
+    },
+    [selectedPackage],
+  );
+
+  const removeReferral = useCallback(() => {
+    setReferral(null);
+    setReferralError(null);
+  }, []);
+
   const executeManualSubmit = useCallback(async () => {
     if (!selectedMethod || !selectedPackage) return;
     const params = selectedMethod.verificationParams ?? [];
@@ -378,6 +422,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
         selectedMethod.id,
         primaryValue,
         Object.keys(extraData).length > 0 ? extraData : undefined,
+        activeReferral?.code ?? undefined,
       );
       setReviewSummary({
         amountMinor: result.amountMinor ?? null,
@@ -408,9 +453,18 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
         setFlowState("polling");
       }
     } catch (err) {
+      const refusal = referralRefusalReason(err);
+      if (refusal) {
+        // Nothing was created: the code stopped working. Show the full price before they send again.
+        setReferral(null);
+        setReferralError(refusal);
+        setFlowState("manualVerification");
+        Alert.alert(t("paywall.referral.refusedTitle"), t("paywall.referral.refusedAtPayment"));
+        return;
+      }
       fail(errCode(err, BILLING_ERROR.VERIFICATION_FAILED), errMessage(err, "Verification failed"));
     }
-  }, [selectedMethod, selectedPackage, verificationData, submitManualVerification, completePurchase, fail]);
+  }, [selectedMethod, selectedPackage, verificationData, submitManualVerification, completePurchase, fail, activeReferral, t]);
 
   const submitManual = useCallback(async () => {
     if (!selectedMethod || !selectedPackage) return;
@@ -626,6 +680,9 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
     selectedMethod,
     verificationData,
     fieldErrors,
+    referral: activeReferral,
+    referralChecking,
+    referralError,
     reviewMessage,
     reviewSummary,
     errorView,
@@ -638,6 +695,8 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
     continueToPayment,
     selectMethod,
     setVerificationValue,
+    applyReferral,
+    removeReferral,
     submitManual,
     guestContinue,
     guestCreateAccount,

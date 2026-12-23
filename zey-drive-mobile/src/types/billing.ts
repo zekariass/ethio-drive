@@ -173,6 +173,8 @@ export interface SubmitVerificationRequest {
   paymentMethodId: number;
   referenceNumber: string;
   verificationData?: Record<string, string>;
+  /** A partner's referral code (the server re-checks it and fixes the discounted price). */
+  referralCode?: string;
 }
 
 export interface VerificationSubmissionResponse {

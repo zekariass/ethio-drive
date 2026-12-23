@@ -1131,6 +1131,25 @@
       "submitted": "Submitted",
       "continue": "Continue learning",
       "help": "Get help"
+    },
+    "referral": {
+      "toggle": "Have a referral code?",
+      "label": "Referral code",
+      "placeholder": "e.g. SELAM",
+      "apply": "Apply",
+      "remove": "Remove the code",
+      "applied": "{{name}}'s code: {{percent}}% off your first purchase",
+      "saving": "You save {{amount}}.",
+      "noExtra": "Your price is already lower than this code's discount.",
+      "error": "Could not check the code. Try again.",
+      "refusedAtPayment": "The referral code no longer works, so nothing was charged. The amount above is now without it; check it and send again.",
+      "reasons": {
+        "NOT_FOUND": "This code does not exist. Check the spelling.",
+        "NOT_APPROVED": "This code is not active.",
+        "OWN_CODE": "You cannot use your own code.",
+        "NOT_FIRST_PURCHASE": "Referral codes work only on your first purchase."
+      },
+      "refusedTitle": "Referral code not applied"
     }
   },
   "offline": {

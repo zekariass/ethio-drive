@@ -1134,6 +1134,25 @@
       "submitted": "Yeroo ergame",
       "continue": "Barnoota itti fufaa",
       "help": "Gargaarsa argadhaa"
+    },
+    "referral": {
+      "toggle": "Koodii riferaalii qabdaa?",
+      "label": "Koodii riferaalii",
+      "placeholder": "fkn. SELAM",
+      "apply": "Fayyadami",
+      "remove": "Koodii haqi",
+      "applied": "Koodii {{name}}: bittaa kee jalqabaa irratti hir'ina {{percent}}%",
+      "saving": "{{amount}} qusatta.",
+      "noExtra": "Gatiin kee duraanuu hir'ina koodii kanaa gadi.",
+      "error": "Koodii mirkaneessuu hin dandeenye. Irra deebi'ii yaali.",
+      "refusedAtPayment": "Koodiin riferaalii kun amma hin hojjetu; homtuu hin kaffalamne. Hanga olii amma koodii malee ti; mirkaneessiitii irra deebi'ii ergi.",
+      "reasons": {
+        "NOT_FOUND": "Koodiin kun hin jiru. Barreeffama isaa mirkaneessi.",
+        "NOT_APPROVED": "Koodiin kun hojii irra hin jiru.",
+        "OWN_CODE": "Koodii mataa keetii fayyadamuu hin dandeessu.",
+        "NOT_FIRST_PURCHASE": "Koodiin riferaalii bittaa jalqabaa qofa irratti hojjeta."
+      },
+      "refusedTitle": "Koodiin riferaalii hin hojjenne"
     }
   },
   "offline": {

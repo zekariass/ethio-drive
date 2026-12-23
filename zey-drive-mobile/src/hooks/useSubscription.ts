@@ -87,6 +87,7 @@ interface UseSubscriptionReturn {
     paymentMethodId: number,
     referenceNumber: string,
     verificationData?: Record<string, string>,
+    referralCode?: string,
   ) => Promise<VerificationSubmissionResponse>;
 
   /** Poll payment status until terminal */
@@ -262,6 +263,7 @@ export function useSubscription(): UseSubscriptionReturn {
       paymentMethodId: number,
       referenceNumber: string,
       verificationData?: Record<string, string>,
+      referralCode?: string,
     ): Promise<VerificationSubmissionResponse> => {
       const userId = getCurrentUserId();
       if (!userId) {
@@ -281,6 +283,7 @@ export function useSubscription(): UseSubscriptionReturn {
           paymentMethodId,
           referenceNumber,
           verificationData,
+          ...(referralCode ? { referralCode } : {}),
         });
 
         // If succeeded immediately (automatic verification), update store

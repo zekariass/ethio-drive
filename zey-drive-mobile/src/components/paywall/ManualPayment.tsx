@@ -10,6 +10,8 @@ import { PaymentInstructions } from "./PaymentInstructions";
 import { ReceivingAccountDetails } from "./ReceivingAccountDetails";
 import { CopyButton } from "./CopyButton";
 import { plainAmount } from "./copyValues";
+import { ReferralField } from "./ReferralField";
+import type { ReferralQuote, ReferralReason } from "@/api/referrals";
 import { formatPrice, getPricing, lengthHint, sortMethods, type PaywallPackage } from "./paywallUtils";
 
 export interface ManualPaymentProps {
@@ -23,6 +25,12 @@ export interface ManualPaymentProps {
   onChange: (name: string, value: string) => void;
   /** "Where is the transaction number?" */
   onReceiptHelp: () => void;
+  /** A referral code the server accepted for this package: its price is the amount to send. */
+  referral?: ReferralQuote | null;
+  referralChecking?: boolean;
+  referralError?: ReferralReason | "ERROR" | null;
+  onApplyReferral?: (code: string) => void;
+  onRemoveReferral?: () => void;
 }
 
 function keyboardTypeFor(param: VerificationParam) {
@@ -63,11 +71,16 @@ export function ManualPayment({
   errors,
   onChange,
   onReceiptHelp,
+  referral = null,
+  referralChecking = false,
+  referralError = null,
+  onApplyReferral,
+  onRemoveReferral,
 }: ManualPaymentProps) {
   const { t } = useTranslation();
   const { colors } = useResolvedTheme();
   const sorted = useMemo(() => sortMethods(methods), [methods]);
-  const payMinor = selectedPackage ? getPricing(selectedPackage).payMinor : null;
+  const payMinor = selectedPackage ? (referral?.valid ? referral.payableMinor : getPricing(selectedPackage).payMinor) : null;
   const amount = selectedPackage && payMinor != null ? formatPrice(payMinor, selectedPackage.currency, t) : null;
   const params = selectedMethod?.verificationParams ?? [];
 
@@ -85,6 +98,16 @@ export function ManualPayment({
   return (
     <View className="gap-4 pt-2">
       {selectedPackage ? <PackageSummary pkg={selectedPackage} /> : null}
+      {selectedPackage && onApplyReferral && onRemoveReferral ? (
+        <ReferralField
+          referral={referral}
+          checking={referralChecking}
+          error={referralError}
+          currency={selectedPackage.currency}
+          onApply={onApplyReferral}
+          onRemove={onRemoveReferral}
+        />
+      ) : null}
 
       <Step n={1} title={t("paywall.manual.step1")}>
         {amount && payMinor != null ? (
