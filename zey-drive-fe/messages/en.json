@@ -684,11 +684,8 @@
     "verify": {
       "optionTitle": "Pay and verify",
       "optionBody": "Pay our account directly, then verify with your receipt",
-      "intro": "Send exactly {amount} to one of these accounts. Then click Verify and enter the details from your receipt.",
       "none": "No account is available for direct payment right now. Please pay online.",
-      "button": "Verify",
       "submit": "Verify payment",
-      "paidTo": "You paid to",
       "formHint": "Enter the details exactly as they appear on your receipt or confirmation SMS.",
       "noParams": "This payment method has no verification fields. Please choose another one.",
       "back": "Back",
@@ -696,7 +693,15 @@
       "accountNumber": "Account number",
       "phone": "Phone number",
       "accountName": "Account name",
-      "copy": "Copy"
+      "copy": "Copy",
+      "copied": "Copied",
+      "copyWhat": "Copy {what}",
+      "amountLabel": "Amount to send",
+      "step1": "Send this amount",
+      "step2": "To this account",
+      "step3": "Enter the details from your receipt",
+      "methodLabel": "Payment method",
+      "examplePlaceholder": "e.g. {example}"
     },
     "validation": {
       "required": "{field} is required",
@@ -720,6 +725,17 @@
       "transfer_too_old": "This receipt is too old to use.",
       "duplicate_receipt_consumed": "This receipt was already used for another payment.",
       "verifier_unavailable": "We could not check your receipt right now. Our team will review it."
+    },
+    "receiptHelp": {
+      "link": "Where is the transaction number?",
+      "title": "Where is the transaction number?",
+      "intro": "After you pay, you get an SMS or a receipt. Enter the marked number exactly as it is written.",
+      "telebirr": "Telebirr SMS",
+      "bank": "Bank receipt",
+      "example": "Example",
+      "note": "The wording differs by bank. Look for “transaction number”, “Transaction ID” or “Reference”. The numbers here are examples.",
+      "marked": "The number to enter: {number}",
+      "ok": "Got it"
     }
   },
   "paymentReturn": {
@@ -748,7 +764,9 @@
     "checkAgain": "Check again",
     "signInToCheck": "Sign in to check status",
     "openApp": "Open the Zey Drive app",
-    "needHelp": "Need help?"
+    "needHelp": "Need help?",
+    "transaction": "Transaction number",
+    "submitted": "Submitted"
   },
   "landing": {
     "eyebrow": "Made for Ethiopian learner drivers",

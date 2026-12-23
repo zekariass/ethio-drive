@@ -1,11 +1,11 @@
 "use client"
 
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import DOMPurify from 'dompurify'
-import { ArrowLeft, Check, CheckCircle2, Copy, Info, Loader2 } from 'lucide-react'
+import { ArrowLeft, Check, CheckCircle2, CircleHelp, Copy, Loader2, MessageSquareText, ReceiptText } from 'lucide-react'
 import type { BillingPackage, ManualPaymentMethod, ReceivingAccount, VerificationParam } from '@/lib/billing/types'
-import { formatBirr } from '@/lib/billing/money'
+import { copyableNumber, formatBirr, plainAmount } from '@/lib/billing/money'
 import { billingErrorCode, fetchManualMethods, submitManualVerification } from '@/lib/api/billing'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -41,21 +41,35 @@ function Instructions({ html }: { html: string }) {
   )
 }
 
-function CopyButton({ value, label }: { value: string; label: string }) {
+/** What the buyer typed, kept for the status page summary (this tab only). */
+export const LAST_MANUAL_SUBMIT_KEY = 'zd:lastManualSubmit'
+export interface ManualSubmission { ref: string; transaction: string; submittedAt: string }
+
+const noSubscribe = () => () => {}
+const clipboardAvailable = () => !!navigator.clipboard?.writeText
+
+/** Copies one value (account number, phone, amount). Hidden where the browser has no clipboard (plain http). */
+function CopyButton({ value, what }: { value: string; what: string }) {
+  const t = useTranslations('checkout')
   const [copied, setCopied] = useState(false)
+  const supported = useSyncExternalStore(noSubscribe, clipboardAvailable, () => false)
+  useEffect(() => {
+    if (!copied) return
+    const timer = setTimeout(() => setCopied(false), 2000)
+    return () => clearTimeout(timer)
+  }, [copied])
+  if (!supported) return null
   return (
     <button
       type="button"
-      aria-label={label}
-      className="inline-flex size-7 shrink-0 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+      aria-label={t('verify.copyWhat', { what })}
+      className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg border border-border bg-background px-2.5 text-xs font-semibold text-foreground transition-colors hover:bg-accent"
       onClick={() => {
-        navigator.clipboard?.writeText(value).then(() => {
-          setCopied(true)
-          setTimeout(() => setCopied(false), 1500)
-        }).catch(() => {})
+        navigator.clipboard.writeText(value).then(() => setCopied(true)).catch(() => {})
       }}
     >
-      {copied ? <Check className="size-4 text-success" /> : <Copy className="size-4" />}
+      {copied ? <Check className="size-3.5 text-success" /> : <Copy className="size-3.5" />}
+      <span aria-live="polite">{copied ? t('verify.copied') : t('verify.copy')}</span>
     </button>
   )
 }
@@ -77,7 +91,7 @@ function AccountDetails({ account }: { account: ReceivingAccount }) {
           <span className="text-muted-foreground">{r.label}</span>
           <span className={cn('flex min-w-0 items-center gap-1 text-right', r.copy && 'font-semibold')}>
             <span className="select-all break-all">{r.value}</span>
-            {r.copy && <CopyButton value={r.value} label={t('verify.copy')} />}
+            {r.copy && <CopyButton value={copyableNumber(r.value)} what={r.label} />}
           </span>
         </div>
       ))}
@@ -97,7 +111,7 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
   const locale = useLocale()
   const [methods, setMethods] = useState<ManualPaymentMethod[] | null>(null)
   const [loadFailed, setLoadFailed] = useState(false)
-  const [method, setMethod] = useState<ManualPaymentMethod | null>(null)
+  const [methodId, setMethodId] = useState<number | null>(null)
   const [values, setValues] = useState<Record<string, string>>({})
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({})
   const [error, setError] = useState<string | null>(null)
@@ -114,6 +128,8 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
   }, [])
 
   const amount = formatBirr(price, locale)
+  // The list comes in display order; the first method is shown until the buyer picks another.
+  const method = methods?.find((m) => m.id === methodId) ?? methods?.[0] ?? null
 
   const validate = (params: VerificationParam[]) => {
     const errors: Record<string, string> = {}
@@ -182,6 +198,9 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
         return
       }
       // Paid, waiting for the bank, or sent to a person to review: the status page shows which.
+      // It cannot read the transaction number back from the server, so it is handed over here.
+      const submitted: ManualSubmission = { ref: result.paymentReference, transaction: referenceNumber, submittedAt: new Date().toISOString() }
+      try { sessionStorage.setItem(LAST_MANUAL_SUBMIT_KEY, JSON.stringify(submitted)) } catch { /* private mode: the summary just has fewer rows */ }
       onSubmitted(result.paymentReference)
     } catch (e) {
       const code = billingErrorCode(e)
@@ -203,24 +222,69 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
     return <div className="flex justify-center py-10"><Loader2 className="size-6 animate-spin text-primary" /></div>
   }
 
-  // ── Step 2: receipt details for the chosen method ──
-  if (method) {
-    const params = method.verificationParams
+  const backButton = onBack && (
+    <Button variant="ghost" className="w-full" disabled={submitting} onClick={onBack}><ArrowLeft />{t('verify.back')}</Button>
+  )
+
+  if (!method) {
     return (
-      <div className="space-y-5">
-        <div className="rounded-2xl border border-border p-4">
-          <p className="text-xs text-muted-foreground">{t('verify.paidTo')}</p>
-          <p className="mb-2 font-bold">{method.displayName}</p>
-          <div className="space-y-2">
-            {method.receivingAccounts.map((a) => <AccountDetails key={a.id} account={a} />)}
+      <div className="space-y-4">
+        <Alert><AlertDescription>{t('verify.none')}</AlertDescription></Alert>
+        {backButton}
+      </div>
+    )
+  }
+
+  const params = method.verificationParams
+  const choose = (m: ManualPaymentMethod) => {
+    if (m.id === method.id || submitting) return
+    setMethodId(m.id); setValues({}); setFieldErrors({}); setError(null)
+  }
+
+  // ── One screen, three steps: the amount, where to send it, what the receipt says ──
+  return (
+    <div className="space-y-3">
+      <Step n={1} title={t('verify.step1')}>
+        <div className="flex items-center justify-between gap-3 rounded-xl border border-primary/30 bg-primary-soft/60 p-3">
+          <p className="select-all text-2xl font-bold text-foreground">{amount}</p>
+          <CopyButton value={plainAmount(price)} what={t('verify.amountLabel')} />
+        </div>
+      </Step>
+
+      <Step n={2} title={t('verify.step2')}>
+        {methods.length > 1 ? (
+          <div role="radiogroup" aria-label={t('verify.methodLabel')} className="mb-3 flex flex-wrap gap-2">
+            {methods.map((m) => {
+              const active = m.id === method.id
+              return (
+                <button
+                  key={m.id}
+                  type="button"
+                  role="radio"
+                  aria-checked={active}
+                  disabled={submitting}
+                  onClick={() => choose(m)}
+                  className={cn(
+                    'rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                    active ? 'border-primary bg-primary text-primary-foreground' : 'border-border bg-background hover:border-primary hover:bg-primary-soft/40',
+                  )}
+                >
+                  {m.displayName}
+                </button>
+              )
+            })}
           </div>
+        ) : (
+          <p className="mb-2 font-bold">{method.displayName}</p>
+        )}
+        {method.paymentInstructions && <div className="mb-2"><Instructions html={method.paymentInstructions} /></div>}
+        <div className="space-y-2">
+          {method.receivingAccounts.map((a) => <AccountDetails key={a.id} account={a} />)}
         </div>
+      </Step>
 
-        <div className="flex gap-2.5 rounded-2xl bg-primary-soft/60 p-4 text-sm text-primary">
-          <Info className="mt-0.5 size-4 shrink-0" />
-          <p>{t('verify.formHint')}</p>
-        </div>
-
+      <Step n={3} title={t('verify.step3')}>
+        <p className="mb-3 text-sm text-muted-foreground">{t('verify.formHint')}</p>
         {params.length === 0 ? (
           <p className="text-sm text-muted-foreground">{t('verify.noParams')}</p>
         ) : (
@@ -229,7 +293,7 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
             onSubmit={(e) => { e.preventDefault(); void submit() }}
             noValidate
           >
-            {params.map((p, i) => {
+            {params.map((p) => {
               const fieldError = fieldErrors[p.name]
               const fieldHint = hint(p)
               return (
@@ -241,14 +305,13 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
                     id={`zd-verify-${p.name}`}
                     value={values[p.name] ?? ''}
                     onChange={(e) => setValues((v) => ({ ...v, [p.name]: e.target.value }))}
-                    placeholder={p.example ?? ''}
+                    placeholder={p.example ? t('verify.examplePlaceholder', { example: p.example }) : ''}
                     maxLength={p.maxLength}
                     inputMode={p.type === 'number' ? 'numeric' : p.type === 'phone' ? 'tel' : undefined}
                     autoComplete="off"
                     autoCapitalize="none"
                     autoCorrect="off"
                     spellCheck={false}
-                    autoFocus={i === 0}
                     aria-invalid={!!fieldError}
                     disabled={submitting}
                   />
@@ -259,6 +322,8 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
               )
             })}
 
+            <ReceiptHelp amountText={(price / 100).toFixed(2)} />
+
             {error && <Alert variant="destructive" aria-live="polite"><AlertDescription>{error}</AlertDescription></Alert>}
 
             <Button type="submit" size="lg" className="w-full" disabled={submitting}>
@@ -267,55 +332,77 @@ export function ManualTransfer({ pkg, price, onBack, onSubmitted, onBusyChange }
             </Button>
           </form>
         )}
+      </Step>
 
-        {params.length === 0 && error && (
-          <Alert variant="destructive"><AlertDescription>{error}</AlertDescription></Alert>
-        )}
+      {backButton}
+    </div>
+  )
+}
 
-        <Button
-          variant="ghost"
-          className="w-full"
-          disabled={submitting}
-          onClick={() => { setMethod(null); setError(null); setFieldErrors({}) }}
-        >
-          <ArrowLeft />{t('verify.back')}
-        </Button>
-      </div>
-    )
-  }
-
-  // ── Step 1: where to send the money ──
+/** A numbered step: a circle with the number, a heading, then its content. */
+function Step({ n, title, children }: { n: number; title: string; children: ReactNode }) {
   return (
-    <div className="space-y-4">
-      <p className="text-sm text-muted-foreground">{t('verify.intro', { amount })}</p>
+    <section className="rounded-2xl border border-border p-4" aria-label={`${n}. ${title}`}>
+      <h3 className="mb-3 flex items-center gap-2.5 font-bold">
+        <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm text-primary-foreground" aria-hidden>{n}</span>
+        {title}
+      </h3>
+      {children}
+    </section>
+  )
+}
 
-      {methods.length === 0 ? (
-        <Alert><AlertDescription>{t('verify.none')}</AlertDescription></Alert>
-      ) : (
-        <div className="space-y-3">
-          {methods.map((m) => (
-            <div key={m.id} className="rounded-2xl border border-border p-4">
-              <p className="mb-2 font-bold">{m.displayName}</p>
-              {m.paymentInstructions && <div className="mb-2"><Instructions html={m.paymentInstructions} /></div>}
-              <div className="space-y-2">
-                {m.receivingAccounts.map((a) => <AccountDetails key={a.id} account={a} />)}
-              </div>
-              <Button
-                variant="secondary"
-                className="mt-3 w-full"
-                onClick={() => { setMethod(m); setValues({}); setFieldErrors({}); setError(null) }}
-                aria-label={`${t('verify.button')} ${m.displayName}`}
-              >
-                <CheckCircle2 />{t('verify.button')}
-              </Button>
-            </div>
-          ))}
+/**
+ * "Where is the transaction number?": one Telebirr SMS and one bank receipt with the number to type marked.
+ * The samples are illustrations (made-up numbers, shortened wording); the note says real messages differ.
+ */
+function ReceiptHelp({ amountText }: { amountText: string }) {
+  const t = useTranslations('checkout')
+  const [open, setOpen] = useState(false)
+  return (
+    <div>
+      <button
+        type="button"
+        aria-expanded={open}
+        aria-controls="zd-receipt-help"
+        onClick={() => setOpen((o) => !o)}
+        className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      >
+        <CircleHelp className="size-4" />{t('receiptHelp.link')}
+      </button>
+      {open && (
+        <div id="zd-receipt-help" className="mt-3 space-y-3 rounded-xl border border-border p-3">
+          <p className="text-sm text-muted-foreground">{t('receiptHelp.intro')}</p>
+          <Sample
+            icon={<MessageSquareText className="size-4" />}
+            title={t('receiptHelp.telebirr')}
+            before={`… you have transferred ETB ${amountText} to ZEY DRIVE on 23/12/2026. Your transaction number is`}
+            number="DLN4XK2Q7P"
+          />
+          <Sample
+            icon={<ReceiptText className="size-4" />}
+            title={t('receiptHelp.bank')}
+            before={`Amount: ${amountText} ETB · Transaction Reference:`}
+            number="FT25357ABC12"
+          />
+          <p className="text-xs text-muted-foreground">{t('receiptHelp.note')}</p>
+          <Button type="button" variant="outline" size="sm" className="w-full" onClick={() => setOpen(false)}>{t('receiptHelp.ok')}</Button>
         </div>
       )}
+    </div>
+  )
+}
 
-      {onBack && (
-        <Button variant="ghost" className="w-full" onClick={onBack}><ArrowLeft />{t('verify.back')}</Button>
-      )}
+function Sample({ icon, title, before, number }: { icon: ReactNode; title: string; before: string; number: string }) {
+  const t = useTranslations('checkout')
+  return (
+    <div className="space-y-2 rounded-xl bg-muted/60 p-3">
+      <p className="flex items-center gap-1.5 text-xs font-semibold text-muted-foreground">{icon}{title} · {t('receiptHelp.example')}</p>
+      <p className="text-sm" lang="en">{before}</p>
+      <p className="inline-block rounded-md border-2 border-highlight bg-highlight-soft px-2 py-0.5 font-mono text-sm font-bold text-foreground">
+        <span className="sr-only">{t('receiptHelp.marked', { number })}</span>
+        <span aria-hidden>{number}</span>
+      </p>
     </div>
   )
 }

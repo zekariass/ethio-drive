@@ -684,11 +684,8 @@
     "verify": {
       "optionTitle": "ክፈሉ እሞ ኣረጋግጹ",
       "optionBody": "ብቐጥታ ናብ ሕሳብና ክፈሉ፣ ድሕሪኡ ብቅብሊትኩም ኣረጋግጹ",
-      "intro": "ልክዕ {amount} ናብ ሓደ ካብዞም ሕሳባት ስደዱ። ድሕሪኡ «ኣረጋግጽ» ጠውቑ እሞ ኣብ ቅብሊትኩም ዘሎ ሓበሬታ ኣእትዉ።",
       "none": "ሕጂ ብቐጥታ ንምኽፋል ዝኸውን ሕሳብ የለን። በጃኹም ብኦንላይን ክፈሉ።",
-      "button": "ኣረጋግጽ",
       "submit": "ክፍሊት ኣረጋግጽ",
-      "paidTo": "ዝኸፈልኩምሉ",
       "formHint": "ሓበሬታ ከምቲ ኣብ ቅብሊትኩም ወይ ኣብ ናይ ምርግጋጽ SMS ዘሎ ብልክዕ ኣእትዉ።",
       "noParams": "እዚ ኣገባብ ክፍሊት መረጋገጺ ሜዳታት የብሉን። በጃኹም ካልእ ምረጹ።",
       "back": "ንድሕሪት",
@@ -696,7 +693,15 @@
       "accountNumber": "ቁጽሪ ሕሳብ",
       "phone": "ቁጽሪ ስልኪ",
       "accountName": "ዋና ሕሳብ",
-      "copy": "ቅዳሕ"
+      "copy": "ቅዳሕ",
+      "copied": "ተቐዲሑ",
+      "copyWhat": "{what} ቅዳሕ",
+      "amountLabel": "ዝስደድ መጠን",
+      "step1": "ነዚ መጠን ስደዱ",
+      "step2": "ናብዚ ሕሳብ",
+      "step3": "ኣብ ደረሰኝ ዘሎ ሓበሬታ ኣእትዉ",
+      "methodLabel": "መገዲ ክፍሊት",
+      "examplePlaceholder": "ንኣብነት {example}"
     },
     "validation": {
       "required": "{field} የድሊ",
@@ -720,6 +725,17 @@
       "transfer_too_old": "እዚ ቅብሊት ኣዝዩ ስለ ዝበለየ ክጥቀመሉ ኣይከኣልን።",
       "duplicate_receipt_consumed": "እዚ ቅብሊት ድሮ ንኻልእ ክፍሊት ተጠቒምሉ እዩ።",
       "verifier_unavailable": "ሕጂ ቅብሊትኩም ከነረጋግጽ ኣይከኣልናን። ጉጅለና ክርእዮ እዩ።"
+    },
+    "receiptHelp": {
+      "link": "ቁጽሪ ልውውጥ ኣበይ ኣሎ?",
+      "title": "ቁጽሪ ልውውጥ ኣበይ ኣሎ?",
+      "intro": "ድሕሪ ምኽፋልኩም ኤስኤምኤስ ወይ ደረሰኝ ይበጽሓኩም። ምልክት ዝተገብረሉ ቁጽሪ ከም ዝተጻሕፈ ብልክዕ ኣእትዉ።",
+      "telebirr": "ኤስኤምኤስ ቴሌብር",
+      "bank": "ደረሰኝ ባንኪ",
+      "example": "ኣብነት",
+      "note": "ኣጸሓሕፋ ከከም ባንኩ ይፈላለ። «transaction number»፣ «Transaction ID» ወይ «Reference» ድለዩ። ኣብዚ ዘለዉ ቁጽርታት ኣብነት ጥራይ እዮም።",
+      "marked": "እተእትውዎ ቁጽሪ፦ {number}",
+      "ok": "ተረዲኡኒ"
     }
   },
   "paymentReturn": {
@@ -748,7 +764,9 @@
     "checkAgain": "እንደገና ኣረጋግጽ",
     "signInToCheck": "ኩነታት ንምርኣይ እተዉ",
     "openApp": "ኣፕ ዜይ ድራይቭ ክፈት",
-    "needHelp": "ሓገዝ ትደልዩ ዶ?"
+    "needHelp": "ሓገዝ ትደልዩ ዶ?",
+    "transaction": "ቁጽሪ ልውውጥ",
+    "submitted": "ዝተሰደደሉ ግዜ"
   },
   "landing": {
     "eyebrow": "ንተማሃሮ መዘውርቲ ኢትዮጵያ ዝተዳለወ",

@@ -9,6 +9,19 @@ export function formatBirr(amountMinor: number | null | undefined, locale = 'am'
   return `Br ${number}`;
 }
 
+/** The amount as a payer types it into a bank or Telebirr app: "1250" or "1250.50", no "Br", no commas. */
+export function plainAmount(amountMinor: number | null | undefined): string {
+  const minor = Number.isFinite(amountMinor) ? Math.max(0, Math.round(amountMinor as number)) : 0;
+  const whole = Math.floor(minor / 100);
+  const cents = minor % 100;
+  return cents === 0 ? String(whole) : `${whole}.${String(cents).padStart(2, '0')}`;
+}
+
+/** An account or phone number as it should be pasted: spaces and dashes removed. */
+export function copyableNumber(value: string): string {
+  return value.replace(/[\s-]+/g, '');
+}
+
 /** Normalises an Ethiopian mobile number to 2519XXXXXXXX / 2517XXXXXXXX, or null if invalid. */
 export function normalizeEthiopianPhone(input: string): string | null {
   const digits = input.replace(/[^\d]/g, '');

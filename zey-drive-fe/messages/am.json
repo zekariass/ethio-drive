@@ -684,11 +684,8 @@
     "verify": {
       "optionTitle": "ይክፈሉና ያረጋግጡ",
       "optionBody": "ገንዘቡን ወደ ሂሳባችን ይላኩ፤ በደረሰኝዎ እዚህ ያረጋግጡ",
-      "intro": "በትክክል {amount} ከሚከተሉት ሂሳቦች ወደ አንዱ ይላኩ። ከዚያ «አረጋግጥ»ን ተጭነው የደረሰኝዎን መረጃ ያስገቡ።",
       "none": "አሁን በቀጥታ ለመክፈል የሚያገለግል ሂሳብ የለም። እባክዎ በኦንላይን ይክፈሉ።",
-      "button": "አረጋግጥ",
       "submit": "ክፍያውን አረጋግጥ",
-      "paidTo": "የከፈሉበት",
       "formHint": "መረጃውን በደረሰኝዎ ወይም በማረጋገጫ መልዕክቱ ላይ እንዳለ በትክክል ያስገቡ።",
       "noParams": "ይህ የክፍያ ዘዴ የማረጋገጫ መስኮች የሉትም። እባክዎ ሌላ ዘዴ ይምረጡ።",
       "back": "ተመለስ",
@@ -696,7 +693,15 @@
       "accountNumber": "የሂሳብ ቁጥር",
       "phone": "ስልክ ቁጥር",
       "accountName": "የሂሳቡ ባለቤት",
-      "copy": "ቅዳ"
+      "copy": "ቅዳ",
+      "copied": "ተቀድቷል",
+      "copyWhat": "{what} ቅዳ",
+      "amountLabel": "የሚላከው መጠን",
+      "step1": "ይህን መጠን ይላኩ",
+      "step2": "ወደዚህ ሂሳብ",
+      "step3": "ከደረሰኙ ላይ ያለውን መረጃ ያስገቡ",
+      "methodLabel": "የክፍያ መንገድ",
+      "examplePlaceholder": "ለምሳሌ {example}"
     },
     "validation": {
       "required": "{field} ያስፈልጋል",
@@ -720,6 +725,17 @@
       "transfer_too_old": "ይህ ደረሰኝ በጣም የቆየ ነው።",
       "duplicate_receipt_consumed": "ይህ ደረሰኝ ለሌላ ክፍያ ጥቅም ላይ ውሏል።",
       "verifier_unavailable": "ደረሰኝዎን አሁን ማረጋገጥ አልቻልንም። ቡድናችን ይመለከተዋል።"
+    },
+    "receiptHelp": {
+      "link": "የግብይት ቁጥሩ የት ነው ያለው?",
+      "title": "የግብይት ቁጥሩ የት ነው?",
+      "intro": "ከከፈሉ በኋላ ኤስኤምኤስ ወይም ደረሰኝ ይደርስዎታል። ምልክት የተደረገበትን ቁጥር እንደተጻፈው በትክክል ያስገቡ።",
+      "telebirr": "የቴሌብር ኤስኤምኤስ",
+      "bank": "የባንክ ደረሰኝ",
+      "example": "ምሳሌ",
+      "note": "አጻጻፉ እንደ ባንኩ ይለያያል። «transaction number»፣ «Transaction ID» ወይም «Reference» የሚለውን ይፈልጉ። እዚህ ያሉት ቁጥሮች ምሳሌ ናቸው።",
+      "marked": "የሚያስገቡት ቁጥር፦ {number}",
+      "ok": "ገባኝ"
     }
   },
   "paymentReturn": {
@@ -748,7 +764,9 @@
     "checkAgain": "እንደገና አረጋግጥ",
     "signInToCheck": "ሁኔታውን ለማየት ይግቡ",
     "openApp": "የዜይ ድራይቭ መተግበሪያን ክፈት",
-    "needHelp": "እገዛ ይፈልጋሉ?"
+    "needHelp": "እገዛ ይፈልጋሉ?",
+    "transaction": "የግብይት ቁጥር",
+    "submitted": "የተላከበት"
   },
   "landing": {
     "eyebrow": "ለኢትዮጵያ ተማሪ አሽከርካሪዎች የተዘጋጀ",

@@ -10,6 +10,7 @@ import { fetchPaymentStatus } from '@/lib/api/billing'
 import { formatBirr } from '@/lib/billing/money'
 import type { PaymentStatusResult } from '@/lib/billing/types'
 import { LAST_PAYMENT_KEY } from '@/components/billing/checkout-dialog'
+import { LAST_MANUAL_SUBMIT_KEY, type ManualSubmission } from '@/components/billing/manual-transfer'
 import { Button } from '@/components/ui/button'
 import { Progress } from '@/components/ui/progress'
 import { cn } from '@/lib/utils'
@@ -30,14 +31,32 @@ interface InitialState {
   reference: string | null
   startedHere: boolean
   isMobile: boolean
+  /** The receipt this tab just sent for this payment (pay by transfer), if any. */
+  submission: ManualSubmission | null
+}
+
+function readSubmission(reference: string | null): ManualSubmission | null {
+  if (!reference) return null
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(LAST_MANUAL_SUBMIT_KEY) ?? 'null') as ManualSubmission | null
+    return saved?.ref === reference ? saved : null
+  } catch { return null }
+}
+
+/** dd/MM/yyyy HH:mm, as on Ethiopian receipts. */
+function formatWhen(iso: string) {
+  const d = new Date(iso)
+  if (Number.isNaN(d.getTime())) return null
+  const two = (n: number) => String(n).padStart(2, '0')
+  return `${two(d.getDate())}/${two(d.getMonth() + 1)}/${d.getFullYear()} ${two(d.getHours())}:${two(d.getMinutes())}`
 }
 
 function readInitialState(searchParams: URLSearchParams): InitialState {
-  if (typeof window === 'undefined') return { reference: null, startedHere: false, isMobile: false }
+  if (typeof window === 'undefined') return { reference: null, startedHere: false, isMobile: false, submission: null }
   const stored = sessionStorage.getItem(LAST_PAYMENT_KEY)
   // ArifPay may append ?nonce= instead of our ?ref=; fall back to the payment this browser started.
   const reference = searchParams.get('ref') || searchParams.get('reference') || searchParams.get('nonce') || stored
-  return { reference, startedHere: !!reference && reference === stored, isMobile: isMobileBrowser() }
+  return { reference, startedHere: !!reference && reference === stored, isMobile: isMobileBrowser(), submission: readSubmission(reference) }
 }
 
 function PaymentReturnBody() {
@@ -48,7 +67,7 @@ function PaymentReturnBody() {
   const refreshUser = useAuthStore((s) => s.refreshUser)
   const isTelebirr = searchParams.get('method') === 'telebirr'
 
-  const [{ reference, startedHere, isMobile }] = useState(() => readInitialState(new URLSearchParams(searchParams.toString())))
+  const [{ reference, startedHere, isMobile, submission }] = useState(() => readInitialState(new URLSearchParams(searchParams.toString())))
   const [phase, setPhase] = useState<PollPhase>('pending')
   const [payment, setPayment] = useState<PaymentStatusResult | null>(null)
   const [elapsed, setElapsed] = useState(0)
@@ -78,6 +97,7 @@ function PaymentReturnBody() {
         if (result.phase === 'succeeded') {
           setPhase('succeeded')
           sessionStorage.removeItem(LAST_PAYMENT_KEY)
+          sessionStorage.removeItem(LAST_MANUAL_SUBMIT_KEY)
           // Web has no offline lease; refreshing /users/me picks up the new entitlement.
           refreshUser().catch((e) => console.error('Failed to refresh user after payment', e))
           return
@@ -147,6 +167,12 @@ function PaymentReturnBody() {
           )}
           {payment.paymentMethodDisplayName && (
             <div className="flex justify-between gap-4 py-1"><dt className="text-muted-foreground">{t('method')}</dt><dd className="font-semibold">{payment.paymentMethodDisplayName}</dd></div>
+          )}
+          {submission && (
+            <div className="flex justify-between gap-4 py-1"><dt className="text-muted-foreground">{t('transaction')}</dt><dd className="break-all font-mono text-xs font-semibold">{submission.transaction}</dd></div>
+          )}
+          {submission && formatWhen(submission.submittedAt) && (
+            <div className="flex justify-between gap-4 py-1"><dt className="text-muted-foreground">{t('submitted')}</dt><dd className="font-semibold">{formatWhen(submission.submittedAt)}</dd></div>
           )}
         </dl>
       )}

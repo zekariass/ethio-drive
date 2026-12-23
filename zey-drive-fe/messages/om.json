@@ -261,11 +261,8 @@
     "verify": {
       "optionTitle": "Kaffaliitii mirkaneessi",
       "optionBody": "Kallattiin herrega keenyaatti kaffaliitii nagahee keetiin mirkaneessi",
-      "intro": "Herrega kana keessaa tokkotti sirriitti {amount} ergi. Sana booda «Mirkaneessi» cuqaasitii odeeffannoo nagahee kee irra jiru galchi.",
       "none": "Amma herregni kallattiin itti kaffaltan hin jiru. Maaloo toora interneetiin kaffali.",
-      "button": "Mirkaneessi",
       "submit": "Kaffaltii mirkaneessi",
-      "paidTo": "Kan itti kaffalte",
       "formHint": "Odeeffannoo akkuma nagahee kee ykn SMS mirkaneessaa irratti mul'atutti sirriitti galchi.",
       "noParams": "Malli kaffaltii kun dirreewwan mirkaneessaa hin qabu. Maaloo kan biraa filadhu.",
       "back": "Duubatti",
@@ -273,7 +270,15 @@
       "accountNumber": "Lakkoofsa herregaa",
       "phone": "Lakkoofsa bilbilaa",
       "accountName": "Maqaa abbaa herregaa",
-      "copy": "Garagalchi"
+      "copy": "Garagalchi",
+      "copied": "Garagalfameera",
+      "copyWhat": "{what} garagalchi",
+      "amountLabel": "Hanga ergitu",
+      "step1": "Hanga kana ergaa",
+      "step2": "Gara herrega kanaatti",
+      "step3": "Odeeffannoo nagahee irra jiru galchaa",
+      "methodLabel": "Mala kaffaltii",
+      "examplePlaceholder": "Fkn. {example}"
     },
     "validation": {
       "required": "{field} barbaachisaadha",
@@ -297,6 +302,17 @@
       "transfer_too_old": "Nagaheen kun baay'ee turaa waan ta'eef itti fayyadamuun hin danda'amu.",
       "duplicate_receipt_consumed": "Nagaheen kun duraan kaffaltii biraatiif itti fayyadamameera.",
       "verifier_unavailable": "Amma nagahee kee mirkaneessuu hin dandeenye. Gareen keenya ni ilaala."
+    },
+    "receiptHelp": {
+      "link": "Lakkoofsi daldalaa eessa jira?",
+      "title": "Lakkoofsi daldalaa eessa jira?",
+      "intro": "Erga kaffaltanii booda SMS ykn nagahee ni argattu. Lakkoofsa mallatteeffame akkuma barreeffametti galchaa.",
+      "telebirr": "SMS Telebirr",
+      "bank": "Nagahee baankii",
+      "example": "Fakkeenya",
+      "note": "Barreeffamni akka baankiitti adda adda. «transaction number», «Transaction ID» ykn «Reference» barbaadaa. Lakkoofsonni asii fakkeenya qofa.",
+      "marked": "Lakkoofsa galchitan: {number}",
+      "ok": "Hubadheera"
     }
   },
   "paymentReturn": {
@@ -325,7 +341,9 @@
     "checkAgain": "Irra deebi'ii mirkaneessi",
     "signInToCheck": "Haala ilaaluuf seeni",
     "openApp": "Appii Zey Drive bani",
-    "needHelp": "Gargaarsa barbaaddaa?"
+    "needHelp": "Gargaarsa barbaaddaa?",
+    "transaction": "Lakkoofsa daldalaa",
+    "submitted": "Yeroo ergame"
   },
   "landing": {
     "eyebrow": "Barattoota konkolaachisummaa Itoophiyaaf kan qophaa'e",
