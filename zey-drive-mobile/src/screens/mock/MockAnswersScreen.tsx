@@ -214,7 +214,7 @@ export function MockAnswersScreen() {
 
         {q.primarySection ? (
           <Button
-            title={t("mockOffline.answers.readInBook", { section: q.primarySection.number })}
+            title={t("mockOffline.answers.readInBook", { chapter: q.primarySection.bookNumber, lesson: q.primarySection.lesson })}
             icon={BookOpen}
             variant="secondary"
             fullWidth

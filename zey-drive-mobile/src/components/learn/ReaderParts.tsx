@@ -78,9 +78,9 @@ export function PracticeSectionCard({
   );
 }
 
-/** Anything the pager can show: a section (with its number) or a sign. */
+/** Anything the pager can show: a section (with its lesson number) or a sign. */
 export interface PagerItem {
-  number?: string | null;
+  lesson?: number;
   title: string;
 }
 
@@ -98,7 +98,7 @@ export function SectionPager({
 }) {
   const { t } = useTranslation();
   const { colors } = useResolvedTheme();
-  const label = (s: PagerItem) => (s.number ? `§${s.number} ${s.title}` : s.title);
+  const label = (s: PagerItem) => (s.lesson ? `${s.lesson}. ${s.title}` : s.title);
   const cell = (s: PagerItem | null, dir: "prev" | "next") => {
     const Glyph = dir === "prev" ? ChevronLeft : ChevronRight;
     return (

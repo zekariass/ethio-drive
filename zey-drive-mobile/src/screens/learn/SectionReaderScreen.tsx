@@ -142,7 +142,7 @@ export function SectionReaderScreen() {
         mode: "section",
         sectionId: section.id,
         lcId,
-        title: `§${section.number} ${section.title}`,
+        title: section.title,
         limit: 0,
         allowedTopicIds: ent.premium ? null : ent.freeTopicIds,
       });
@@ -154,7 +154,7 @@ export function SectionReaderScreen() {
 
   const header = (
     <Header
-      title={section ? `§${section.number}` : ""}
+      title={section ? t("learnOffline.lessonN", { number: section.lesson }) : ""}
       subtitle={section ? `${t("learnOffline.chapterN", { number: section.bookNumber })} · ${section.bookTitle}` : undefined}
       onBack={() => {
         flush();
@@ -231,7 +231,7 @@ export function SectionReaderScreen() {
           <>
             <View className="gap-2">
               <View className="flex-row flex-wrap items-center gap-2">
-                <Badge label={`§${section.number}`} tone="primary" />
+                <Badge label={t("learnOffline.lessonRef", { chapter: section.bookNumber, lesson: section.lesson })} tone="primary" />
                 {section.isFree ? <Badge label={t("common.free")} tone="success" /> : null}
               </View>
               <Text weight="bold" style={{ fontSize: titleSize, lineHeight: lineHeightFor(titleSize) }} accessibilityRole="header">

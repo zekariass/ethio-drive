@@ -40,7 +40,10 @@ export function assertPack(pack: unknown): asserts pack is ContentPack {
   }
 }
 
-/** Depth-first reading order: books by sort, then each section tree by sort. */
+/**
+ * Depth-first reading order: books by sort, then each section tree by sort. Lesson numbers count this order
+ * (CONTRACT §3.3), so keep it in step with the server's LessonNumbers.
+ */
 export function computeSectionOrder(pack: Pick<ContentPack, "books" | "sections">): Map<number, number> {
   const byParent = new Map<string, PackSection[]>();
   for (const s of pack.sections) {
@@ -224,7 +227,7 @@ async function rebuildSearchIndex(db: DB): Promise<void> {
   await db.execAsync(`
     DELETE FROM search_fts;
     INSERT INTO search_fts (kind, ref_id, title, body)
-      SELECT 'section', id, number || ' ' || title, body_md FROM sections;
+      SELECT 'section', id, title, body_md FROM sections;
     INSERT INTO search_fts (kind, ref_id, title, body)
       SELECT 'question', id, '', text || ' ' || explanation FROM questions;
     INSERT INTO search_fts (kind, ref_id, title, body)

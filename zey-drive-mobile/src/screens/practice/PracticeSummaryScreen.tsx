@@ -217,12 +217,12 @@ export function PracticeSummaryScreen() {
                     <Pressable
                       onPress={() => navigation.navigate("SectionReader", { sectionId: q.primarySection!.id })}
                       accessibilityRole="link"
-                      accessibilityLabel={t("practiceOffline.session.readInBook", { number: q.primarySection.number })}
+                      accessibilityLabel={t("practiceOffline.session.readInBook", { chapter: q.primarySection.bookNumber, lesson: q.primarySection.lesson })}
                       className="min-h-[48px] flex-row items-center gap-2 self-start rounded-control px-1 active:opacity-70"
                     >
                       <BookOpen size={18} color={colors.primary} />
                       <Text variant="label" tone="primary">
-                        {t("practiceOffline.session.readInBook", { number: q.primarySection.number })}
+                        {t("practiceOffline.session.readInBook", { chapter: q.primarySection.bookNumber, lesson: q.primarySection.lesson })}
                       </Text>
                     </Pressable>
                   ) : null}

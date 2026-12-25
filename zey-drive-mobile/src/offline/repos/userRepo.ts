@@ -291,7 +291,8 @@ function mapPractice(r: any): PracticeSession {
     id: r.id,
     mode: r.mode,
     topicId: r.topic_id ?? null,
-    title: r.title ?? null,
+    // Sessions saved by older versions start with the internal section number ("§1.1.2 Title").
+    title: r.title?.replace(/^§[\d.]+ /, "") ?? null,
     questionIds: parseJson<number[]>(r.question_ids, []),
     optionOrder: parseJson<Record<string, number[]>>(r.option_order, {}),
     answers: parseJson<Record<string, number>>(r.answers, {}),

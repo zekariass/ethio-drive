@@ -8,11 +8,11 @@ import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 export interface AnswerFeedbackProps {
   isCorrect: boolean;
   explanation: string;
-  section: { id: number; number: string; title: string } | null;
+  section: { id: number; bookNumber: string; lesson: number; title: string } | null;
   onReadInBook: (sectionId: number) => void;
 }
 
-/** Immediate result after answering: verdict, explanation (dialect Markdown) and "Read in book §x". */
+/** Immediate result after answering: verdict, explanation (dialect Markdown) and "Read in the handbook". */
 export function AnswerFeedback({ isCorrect, explanation, section, onReadInBook }: AnswerFeedbackProps) {
   const { t } = useTranslation();
   const { colors } = useResolvedTheme();
@@ -48,13 +48,13 @@ export function AnswerFeedback({ isCorrect, explanation, section, onReadInBook }
         <Pressable
           onPress={() => onReadInBook(section.id)}
           accessibilityRole="link"
-          accessibilityLabel={t("practiceOffline.session.readInBook", { number: section.number })}
+          accessibilityLabel={t("practiceOffline.session.readInBook", { chapter: section.bookNumber, lesson: section.lesson })}
           className="min-h-[48px] flex-row items-center gap-3 rounded-control bg-surface px-3 py-2 dark:bg-surface-dark active:opacity-80"
         >
           <BookOpen size={20} color={colors.primary} strokeWidth={2.2} />
           <View className="flex-1">
             <Text variant="label" tone="primary">
-              {t("practiceOffline.session.readInBook", { number: section.number })}
+              {t("practiceOffline.session.readInBook", { chapter: section.bookNumber, lesson: section.lesson })}
             </Text>
             <Text variant="caption" tone="muted" numberOfLines={1}>
               {section.title}

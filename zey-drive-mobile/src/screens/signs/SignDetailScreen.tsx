@@ -110,7 +110,7 @@ export function SignDetailScreen() {
 
       {!locked && sign.sectionId ? (
         <Button
-          title={sign.sectionNumber ? t("signsOffline.readInBook", { number: sign.sectionNumber }) : t("signsOffline.readInBookPlain")}
+          title={sign.section ? t("signsOffline.readInBook", { chapter: sign.section.bookNumber, lesson: sign.section.lesson }) : t("signsOffline.readInBookPlain")}
           variant="secondary"
           icon={BookOpen}
           onPress={() => navigation.navigate("SectionReader", { sectionId: sign.sectionId! })}

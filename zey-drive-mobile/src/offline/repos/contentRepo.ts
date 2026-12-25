@@ -37,8 +37,29 @@ export interface SectionRow {
   sort: number;
   isFree: boolean;
   ord: number;
+  /** Lesson number inside the chapter (1, 2, 3 …), shown to learners. */
+  lesson: number;
   /** 0 for top-level sections of a book. */
   depth: number;
+}
+
+/**
+ * A section's lesson number: its place in its chapter's reading order (CONTRACT §3.3; the server's LessonNumbers
+ * counts the same way). Learners see this; `number` ("1.1.2.3") is an internal key.
+ */
+function lessonSql(alias: string): string {
+  return `(SELECT COUNT(*) FROM sections x WHERE x.book_id = ${alias}.book_id AND x.ord <= ${alias}.ord) AS lesson`;
+}
+
+/** Packs made before December 2026 end each explanation with the internal section number ("(📖 1.1.1)"). */
+function withoutSourceNote(text: string): string {
+  return text.replace(/\s*\(📖[^)]*\)\s*$/, "");
+}
+
+/** "Chapter {bookNumber} · Lesson {lesson}" */
+export interface LessonRef {
+  bookNumber: string;
+  lesson: number;
 }
 
 export interface SectionDetail extends SectionRow {
@@ -86,8 +107,8 @@ export interface QuestionRow {
   isFree: boolean;
   options: OptionRow[];
   sectionIds: number[];
-  /** Primary book section (first of sectionIds), for "Read in book §x". */
-  primarySection: { id: number; number: string; title: string } | null;
+  /** Primary book section (first of sectionIds), for "Read in the handbook". */
+  primarySection: (LessonRef & { id: number; title: string }) | null;
 }
 
 export interface BankQuestion {
@@ -119,7 +140,8 @@ export interface SignRow {
   description: string;
   mediaKey: string | null;
   sectionId: number | null;
-  sectionNumber: string | null;
+  /** Where the sign is taught; null when it has no handbook section. */
+  section: LessonRef | null;
   /** Free when its handbook section is free (a sign without a section is free). */
   isFree: boolean;
   sort: number;
@@ -227,6 +249,7 @@ function withDepth(rows: any[]): SectionRow[] {
     sort: r.sort,
     isFree: bool(r.is_free),
     ord: r.ord,
+    lesson: r.lesson,
     depth: depthOf(r.id),
   }));
 }
@@ -236,7 +259,7 @@ export async function listSections(bookId: number, lcId: number | null = null): 
   const db = await getContentDb();
   const f = lcFilter("s", "section_licences", "section_id", lcId);
   const rows = await db.getAllAsync<any>(
-    `SELECT s.id, s.book_id, s.parent_id, s.number, s.title, s.sort, s.is_free, s.ord
+    `SELECT s.id, s.book_id, s.parent_id, s.number, s.title, s.sort, s.is_free, s.ord, ${lessonSql("s")}
        FROM sections s WHERE s.book_id = ? AND ${f.sql} ORDER BY s.ord`,
     bookId,
     ...f.params,
@@ -248,7 +271,7 @@ export async function listSections(bookId: number, lcId: number | null = null): 
 export async function listAllSections(): Promise<SectionRow[]> {
   const db = await getContentDb();
   const rows = await db.getAllAsync<any>(
-    "SELECT id, book_id, parent_id, number, title, sort, is_free, ord FROM sections ORDER BY ord",
+    `SELECT s.id, s.book_id, s.parent_id, s.number, s.title, s.sort, s.is_free, s.ord, ${lessonSql("s")} FROM sections s ORDER BY s.ord`,
   );
   return withDepth(rows);
 }
@@ -256,7 +279,7 @@ export async function listAllSections(): Promise<SectionRow[]> {
 export async function getSection(sectionId: number): Promise<SectionDetail | null> {
   const db = await getContentDb();
   const r = await db.getFirstAsync<any>(
-    `SELECT s.*, b.title AS book_title, b.number AS book_number FROM sections s
+    `SELECT s.*, b.title AS book_title, b.number AS book_number, ${lessonSql("s")} FROM sections s
        JOIN books b ON b.id = s.book_id WHERE s.id = ?`,
     sectionId,
   );
@@ -272,6 +295,7 @@ export async function getSection(sectionId: number): Promise<SectionDetail | nul
     sort: r.sort,
     isFree: bool(r.is_free),
     ord: r.ord,
+    lesson: r.lesson,
     depth,
     bodyMd: r.body_md ?? "",
     bookTitle: r.book_title,
@@ -292,9 +316,9 @@ export async function getAdjacentSections(
   const db = await getContentDb();
   const cur = await db.getFirstAsync<{ ord: number }>("SELECT ord FROM sections WHERE id = ?", sectionId);
   if (!cur) return { prev: null, next: null };
-  const cols = "id, book_id, parent_id, number, title, sort, is_free, ord";
-  const prev = await db.getFirstAsync<any>(`SELECT ${cols} FROM sections WHERE ord < ? ORDER BY ord DESC LIMIT 1`, cur.ord);
-  const next = await db.getFirstAsync<any>(`SELECT ${cols} FROM sections WHERE ord > ? ORDER BY ord ASC LIMIT 1`, cur.ord);
+  const cols = `s.id, s.book_id, s.parent_id, s.number, s.title, s.sort, s.is_free, s.ord, ${lessonSql("s")}`;
+  const prev = await db.getFirstAsync<any>(`SELECT ${cols} FROM sections s WHERE s.ord < ? ORDER BY s.ord DESC LIMIT 1`, cur.ord);
+  const next = await db.getFirstAsync<any>(`SELECT ${cols} FROM sections s WHERE s.ord > ? ORDER BY s.ord ASC LIMIT 1`, cur.ord);
   const map = (r: any) => (r ? { ...withDepth([r])[0], depth: 0 } : null);
   return { prev: map(prev), next: map(next) };
 }
@@ -398,13 +422,14 @@ export async function getQuestions(ids: number[]): Promise<QuestionRow[]> {
       ...chunk,
     );
     const secs = await db.getAllAsync<any>(
-      `SELECT qs.question_id, qs.section_id, qs.ord, s.number, s.title FROM question_sections qs
-         LEFT JOIN sections s ON s.id = qs.section_id WHERE qs.question_id IN (${ph}) ORDER BY qs.question_id, qs.ord`,
+      `SELECT qs.question_id, qs.section_id, qs.ord, s.title, b.number AS book_number, ${lessonSql("s")}
+         FROM question_sections qs
+         LEFT JOIN sections s ON s.id = qs.section_id LEFT JOIN books b ON b.id = s.book_id WHERE qs.question_id IN (${ph}) ORDER BY qs.question_id, qs.ord`,
       ...chunk,
     );
     for (const q of qs) {
       const qSecs = secs.filter((s) => s.question_id === q.id);
-      const first = qSecs.find((s) => s.number != null);
+      const first = qSecs.find((s) => s.book_number != null);
       out.set(q.id, {
         id: q.id,
         code: q.code,
@@ -415,7 +440,7 @@ export async function getQuestions(ids: number[]): Promise<QuestionRow[]> {
         shuffleOptions: bool(q.shuffle_options),
         mediaKey: q.media_key ?? null,
         text: q.text,
-        explanation: q.explanation ?? "",
+        explanation: withoutSourceNote(q.explanation ?? ""),
         isFree: bool(q.is_free),
         options: opts
           .filter((o) => o.question_id === q.id)
@@ -428,7 +453,7 @@ export async function getQuestions(ids: number[]): Promise<QuestionRow[]> {
             mediaKey: o.media_key ?? null,
           })),
         sectionIds: qSecs.map((s) => s.section_id),
-        primarySection: first ? { id: first.section_id, number: first.number, title: first.title } : null,
+        primarySection: first ? { id: first.section_id, bookNumber: first.book_number, lesson: first.lesson, title: first.title } : null,
       });
     }
   }
@@ -549,16 +574,19 @@ function mapSign(r: any): SignRow {
     description: r.description ?? "",
     mediaKey: r.media_key ?? null,
     sectionId: r.section_id ?? null,
-    sectionNumber: r.section_number ?? null,
+    section: r.book_number != null ? { bookNumber: r.book_number, lesson: r.lesson } : null,
     isFree: r.section_id == null ? true : bool(r.section_is_free),
     sort: r.sort,
   };
 }
 
+const SIGN_SELECT = `SELECT s.*, sec.is_free AS section_is_free, b.number AS book_number, ${lessonSql("sec")}
+  FROM signs s LEFT JOIN sections sec ON sec.id = s.section_id LEFT JOIN books b ON b.id = sec.book_id`;
+
 export async function listSigns(categoryId: number | null = null): Promise<SignRow[]> {
   const db = await getContentDb();
   const rows = await db.getAllAsync<any>(
-    `SELECT s.*, sec.number AS section_number, sec.is_free AS section_is_free FROM signs s LEFT JOIN sections sec ON sec.id = s.section_id
+    `${SIGN_SELECT}
       ${categoryId != null ? "WHERE s.category_id = ?" : ""} ORDER BY s.category_id, s.sort, s.id`,
     ...(categoryId != null ? [categoryId] : []),
   );
@@ -568,7 +596,7 @@ export async function listSigns(categoryId: number | null = null): Promise<SignR
 export async function getSign(signId: number): Promise<SignRow | null> {
   const db = await getContentDb();
   const r = await db.getFirstAsync<any>(
-    "SELECT s.*, sec.number AS section_number, sec.is_free AS section_is_free FROM signs s LEFT JOIN sections sec ON sec.id = s.section_id WHERE s.id = ?",
+    `${SIGN_SELECT} WHERE s.id = ?`,
     signId,
   );
   return r ? mapSign(r) : null;
@@ -613,7 +641,7 @@ export async function search(query: string, limit = 40): Promise<SearchHit[]> {
   if (rows.length === 0) {
     const like = `%${firstTerm.replace(/[%_]/g, "")}%`;
     const secs = await db.getAllAsync<any>(
-      "SELECT 'section' AS kind, id AS ref_id, number || ' ' || title AS title, body_md AS body FROM sections WHERE title LIKE ? OR body_md LIKE ? ORDER BY ord LIMIT ?",
+      "SELECT 'section' AS kind, id AS ref_id, title AS title, body_md AS body FROM sections WHERE title LIKE ? OR body_md LIKE ? ORDER BY ord LIMIT ?",
       like,
       like,
       limit,
@@ -639,8 +667,9 @@ export async function search(query: string, limit = 40): Promise<SearchHit[]> {
   return picked.map((r) => ({
     kind: r.kind as SearchHit["kind"],
     refId: Number(r.ref_id),
-    title: r.title || "",
-    snippet: snippetOf(r.body || "", firstTerm),
+    // The search index of installed packs holds "1.1.2 Title"; learners see the plain title.
+    title: (r.title || "").replace(/^\d+(\.\d+)+ /, ""),
+    snippet: snippetOf(withoutSourceNote(r.body || ""), firstTerm),
     // Unknown rows count as Premium: better a hidden snippet than a leaked one.
     access: access.get(`${r.kind}:${Number(r.ref_id)}`) ?? { isFree: false },
   }));

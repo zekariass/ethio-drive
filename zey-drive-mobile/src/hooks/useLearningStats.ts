@@ -20,7 +20,6 @@ import {
  */
 export interface ReadingResume {
   sectionId: number;
-  number: string;
   title: string;
   bookTitle: string;
   progress: number;
@@ -60,7 +59,6 @@ async function loadStats(lcId: number | null): Promise<LocalStats> {
     if (section) {
       readingResume = {
         sectionId: section.id,
-        number: section.number,
         title: section.title,
         bookTitle: section.bookTitle,
         progress: last.progress,

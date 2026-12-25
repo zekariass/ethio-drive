@@ -14,7 +14,7 @@ export interface LibraryBook extends content.BookRow {
 
 export interface ContinueReading {
   sectionId: number;
-  number: string;
+  lesson: number;
   title: string;
   bookTitle: string;
   bookNumber: string;
@@ -45,7 +45,7 @@ export async function loadLibrary(lcId: number | null): Promise<LibraryData> {
     if (s) {
       continueReading = {
         sectionId: s.id,
-        number: s.number,
+        lesson: s.lesson,
         title: s.title,
         bookTitle: s.bookTitle,
         bookNumber: s.bookNumber,
@@ -118,9 +118,10 @@ export async function loadFontScale(): Promise<number> {
 
 export interface BookmarkEntry {
   sectionId: number;
-  number: string;
+  lesson: number;
   title: string;
   bookTitle: string;
+  bookNumber: string;
   bookId: number;
   isFree: boolean;
 }
@@ -130,7 +131,17 @@ export async function loadBookmarks(): Promise<BookmarkEntry[]> {
   const out: BookmarkEntry[] = [];
   for (const id of ids) {
     const s = await content.getSection(id);
-    if (s) out.push({ sectionId: s.id, number: s.number, title: s.title, bookTitle: s.bookTitle, bookId: s.bookId, isFree: s.isFree });
+    if (s) {
+      out.push({
+        sectionId: s.id,
+        lesson: s.lesson,
+        title: s.title,
+        bookTitle: s.bookTitle,
+        bookNumber: s.bookNumber,
+        bookId: s.bookId,
+        isFree: s.isFree,
+      });
+    }
   }
   return out;
 }

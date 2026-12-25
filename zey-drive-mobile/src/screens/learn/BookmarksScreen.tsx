@@ -35,10 +35,10 @@ export function BookmarksScreen() {
                 <IconTile icon={Bookmark} tone="primary" size={40} />
                 <View className="flex-1">
                   <Text variant="label" numberOfLines={2}>
-                    {`§${b.number} · ${b.title}`}
+                    {b.title}
                   </Text>
                   <Text variant="caption" tone="muted" numberOfLines={1}>
-                    {b.bookTitle}
+                    {t("learnOffline.lessonRef", { chapter: b.bookNumber, lesson: b.lesson })} · {b.bookTitle}
                   </Text>
                 </View>
               </Pressable>

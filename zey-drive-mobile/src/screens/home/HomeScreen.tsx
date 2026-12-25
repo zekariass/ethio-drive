@@ -189,9 +189,12 @@ export function HomeScreen() {
         </Text>
       ) : null}
 
-      {/* Context row: licence category + connection */}
-      <View className="mt-3 flex-row flex-wrap items-center gap-2">
+      <View className="mt-3">
         <LicenceCategorySwitcher />
+      </View>
+
+      {/* Context row: connection + premium */}
+      <View className="mt-3 flex-row flex-wrap items-center gap-2">
         <OfflineChip
           compact
           isOnline={isOnline}

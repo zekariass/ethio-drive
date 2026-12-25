@@ -19,10 +19,10 @@ export function ContinueReadingCard({ item, onPress }: { item: ContinueReading; 
             {t("learnOffline.continueReading")}
           </Text>
           <Text variant="bodyStrong" className="text-white" numberOfLines={2}>
-            {`§${item.number} · ${item.title}`}
+            {item.title}
           </Text>
           <Text variant="caption" className="text-white/70" numberOfLines={1}>
-            {t("learnOffline.chapterN", { number: item.bookNumber })} · {item.bookTitle}
+            {t("learnOffline.lessonRef", { chapter: item.bookNumber, lesson: item.lesson })} · {item.bookTitle}
           </Text>
         </View>
         <ChevronRight size={22} color="#FFFFFF" />

@@ -64,7 +64,7 @@ export function ContinueCard({ readingResume }: { readingResume: ReadingResume |
     target = {
       icon: BookOpen,
       tone: "primary",
-      title: `${readingResume.number} ${readingResume.title}`,
+      title: readingResume.title,
       meta: `${readingResume.bookTitle} · ${Math.round(readingResume.progress * 100)}%`,
       progress: readingResume.progress,
       onPress: () => navigation.navigate("SectionReader", { sectionId: readingResume.sectionId }),

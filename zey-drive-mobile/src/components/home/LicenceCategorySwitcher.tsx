@@ -15,7 +15,7 @@ import {
   Truck,
   type LucideIcon,
 } from "lucide-react-native";
-import { Sheet, Skeleton, Text, cn } from "@/components/ui";
+import { Card, Sheet, Skeleton, Text, cn } from "@/components/ui";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { useActiveLicenceCategory, type LicenceCategoryRow } from "@/offline";
 import { haptics } from "@/utils/haptics";
@@ -41,7 +41,8 @@ function iconOf(cat: LicenceCategoryRow): LucideIcon {
 }
 
 /**
- * Pill showing the selected licence category; opens a sheet to switch.
+ * Full-width card with the selected licence category in large text; opens a sheet to switch.
+ * Everything the learner sees depends on this choice, so it stands out in the brand colour.
  * Categories come from the offline content pack (no network); the default
  * category is selected on first launch by useActiveLicenceCategory.
  */
@@ -51,24 +52,34 @@ export function LicenceCategorySwitcher() {
   const [open, setOpen] = useState(false);
   const { category: current, categories, select, loading } = useActiveLicenceCategory();
 
-  if (loading && !current) return <Skeleton width={160} height={40} radius={20} />;
+  if (loading && !current) return <Skeleton height={72} radius={16} />;
   if (!categories.length) return null;
+  const CurrentIcon = current ? iconOf(current) : Layers;
 
   return (
     <>
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={t("home.licenceCategory")}
+      <Card
+        variant="primary"
+        // The brand green in dark mode too: the dark "primary" surface is muted.
+        style={{ backgroundColor: "#047857" }}
         onPress={() => setOpen(true)}
-        hitSlop={4}
-        className="min-h-[40px] flex-row items-center gap-2 self-start rounded-full border border-line bg-surface px-3 dark:border-line-dark dark:bg-surface-dark active:opacity-80"
+        accessibilityLabel={current ? `${t("home.licenceCategory")}: ${current.name}` : t("home.licenceCategory")}
       >
-        <Car size={16} color={colors.primary} strokeWidth={2.2} />
-        <Text variant="captionStrong" numberOfLines={1} className="max-w-[200px]">
-          {current ? current.name : t("home.licenceCategory")}
-        </Text>
-        <ChevronDown size={16} color={colors.textTertiary} />
-      </Pressable>
+        <View className="flex-row items-center gap-3">
+          <View className="h-12 w-12 items-center justify-center rounded-control bg-white/15">
+            <CurrentIcon size={28} color="#FFFFFF" strokeWidth={2.2} />
+          </View>
+          <View className="flex-1">
+            <Text variant="caption" className="text-white/80">
+              {t("home.licenceCategory")}
+            </Text>
+            <Text variant="h2" className="text-white" numberOfLines={2}>
+              {current ? current.name : "–"}
+            </Text>
+          </View>
+          <ChevronDown size={26} color="#FFFFFF" strokeWidth={2.4} />
+        </View>
+      </Card>
 
       <Sheet
         visible={open}

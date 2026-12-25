@@ -101,15 +101,15 @@ export function BookTocScreen() {
                     key={s.id}
                     onPress={() => navigation.navigate("SectionReader", { sectionId: s.id })}
                     accessibilityRole="button"
-                    accessibilityLabel={`${s.number} ${s.title}${locked ? `. ${t("learnOffline.premium")}` : ""}`}
+                    accessibilityLabel={`${t("learnOffline.lessonN", { number: s.lesson })}. ${s.title}${locked ? `. ${t("learnOffline.premium")}` : ""}`}
                     className={cn(
                       "min-h-touch flex-row items-center gap-3 py-3 pr-4 active:bg-surface-muted dark:active:bg-surface-muted-dark",
                       i < sections.length - 1 && "border-b border-line dark:border-line-dark",
                     )}
                     style={{ paddingLeft: 16 + Math.min(s.depth, 4) * 16 }}
                   >
-                    <Text variant={s.depth === 0 ? "label" : "callout"} tone="primary" style={{ minWidth: 44 }}>
-                      {s.number}
+                    <Text variant={s.depth === 0 ? "label" : "callout"} tone="primary" style={{ minWidth: 28 }}>
+                      {s.lesson}
                     </Text>
                     <View className="flex-1">
                       <Text variant={s.depth === 0 ? "bodyStrong" : "body"} numberOfLines={3}>
