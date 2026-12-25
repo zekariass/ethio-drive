@@ -173,6 +173,8 @@ signs:
   explanation: { am: "… (📖 1.1.1)" }
 ```
 
+The `(📖 1.1.1)` note is for editors: learners do not see it (they get a link to the lesson). Do not write section or table numbers anywhere else in the texts.
+
 **Rules (the importer and the server both enforce them):**
 
 1. **Exactly one** option has `correct: true`.
