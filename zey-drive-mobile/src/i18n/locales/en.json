@@ -101,7 +101,7 @@
   },
   "readingMaterial": {
     "title": "Reading Material",
-    "intro": "Read the official Ethiopian driving theory material, section by section. Track your progress and jump to any chapter from the contents.",
+    "intro": "Read the driving handbook, section by section. Track your progress and jump to any chapter from the contents.",
     "startReading": "Start Reading",
     "sectionsCount": "{{count}} sections",
     "readingTime": "~{{minutes}} min read",
@@ -594,14 +594,14 @@
       "q2": "How do I start practising?",
       "a2": "Open the Practice tab, choose a topic and answer questions at your own pace. You see the correct answer and an explanation straight away.",
       "q3": "What is a mock test?",
-      "a3": "A mock test is a timed test with randomly drawn questions and a pass mark, like the official exam. Every mock test draws a new set of questions.",
+      "a3": "A mock test is a timed test with randomly drawn questions and a pass mark, like the theory exam. Every mock test draws a new set of questions.",
       "q4": "Can I use the app offline?",
       "a4": "Yes. After the first download, the book, questions and mock tests work without internet. Your progress syncs when you are back online.",
       "q5": "How do I contact support?",
       "a5": "Email us at support@zeydrive.com or use the contact form under Profile → Help & contact."
     },
     "companyTagline": "Learn. Practise. Pass.",
-    "about": "Zey Drive helps you prepare for the Ethiopian driving licence theory exam with the driver-training handbook, practice questions, traffic signs and timed mock tests, in Amharic, Afaan Oromoo, Tigrinya and English.",
+    "about": "Zey Drive helps you prepare for the Ethiopian driving licence theory exam with the driver-training handbook, practice questions, traffic signs and timed mock tests. The study content is in Amharic; the menus are in Amharic, Afaan Oromoo, Tigrinya and English.",
     "contact": "Contact",
     "contactEmail": "Email us",
     "website": "Website",
@@ -909,7 +909,7 @@
       "sections": [
         {
           "title": "The service",
-          "body": "Zey Drive is a study aid for the Ethiopian driving licence theory exam. It includes reading material based on the Ethiopian driver-training manual, practice questions, traffic signs and mock tests. It is not the official exam, and passing a mock test does not guarantee that you will pass the official exam."
+          "body": "Zey Drive is a study aid for the Ethiopian driving licence theory exam. It includes reading material based on the Ethiopian driver-training manual, practice questions, traffic signs and mock tests. It is not the licence exam, and passing a mock test does not guarantee that you will pass the licence exam."
         },
         {
           "title": "Your account",
@@ -946,11 +946,11 @@
         },
         {
           "title": "Accuracy of content",
-          "body": "We work to keep the content correct and in line with the Ethiopian driver-training manual and traffic rules. If you find a mistake, please tell us. Official rules from the transport authority always take precedence."
+          "body": "We work to keep the content correct and in line with the Ethiopian driver-training manual and traffic rules. If you find a mistake, please tell us. If something differs from the law or the transport authority's rules, the law and those rules apply."
         },
         {
           "title": "Liability",
-          "body": "Zey Drive is provided as it is. As far as the law allows, we are not responsible for indirect losses or for the result of your official exam."
+          "body": "Zey Drive is provided as it is. As far as the law allows, we are not responsible for indirect losses or for the result of your exam."
         },
         {
           "title": "Changes and applicable law",
@@ -1528,5 +1528,14 @@
       "practiseAgain": "Practise again",
       "backToPractice": "Back to practice"
     }
+  },
+  "sources": {
+    "title": "Sources and disclaimer",
+    "disclaimer": "Zey Drive is an independent, private study aid. It is not a government app or website, and it does not represent any government entity.",
+    "intro": "The lessons are based on the Ethiopian driver-training manual. The laws on traffic and driving licences are published by the Ministry of Justice. You can check them here. If something differs, the law applies.",
+    "traffic": "Traffic control: Regulation No. 557/2024",
+    "transport": "Road transport: Proclamation No. 1274/2022",
+    "licence": "Driver's licence: Proclamation No. 1074/2018",
+    "publisher": "Ministry of Justice · justice.gov.et"
   }
 }

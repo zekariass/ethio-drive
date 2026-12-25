@@ -104,7 +104,7 @@
   },
   "readingMaterial": {
     "title": "Barruu Dubbisaa",
-    "intro": "Barruu tiyoorii konkolaachisummaa Itoophiyaa isa seeraa kutaa kutaan dubbisi. Guddina kee hordofi, qabiyyee keessaa boqonnaa kamittuu darbi.",
+    "intro": "Barruu tiyoorii konkolaachisummaa Itoophiyaa kutaa kutaan dubbisi. Guddina kee hordofi, qabiyyee keessaa boqonnaa kamittuu darbi.",
     "startReading": "Dubbisuu Jalqabi",
     "sectionsCount": "Kutaalee {{count}}",
     "readingTime": "~Daqiiqaa {{minutes}} dubbisa",
@@ -597,14 +597,14 @@
       "q2": "Shaakaluu akkamitti jalqaba?",
       "a2": "Fuula Shaakalaa bani, mata-duree filadhuu saffisa keetiin gaaffiiwwan deebisi. Deebii sirrii fi ibsa isaa battaluma argita.",
       "q3": "Qormaanni fakkeenyaa maali?",
-      "a3": "Qormaanni fakkeenyaa qormaata yeroon daangeffame, gaaffiiwwan carraan filatamanii fi qabxii darbiinsaa qabu, akkuma qormaata seeraa ti. Qormaanni fakkeenyaa hundi gaaffiiwwan haaraa fida.",
+      "a3": "Qormaanni fakkeenyaa qormaata yeroon daangeffame, gaaffiiwwan carraan filatamanii fi qabxii darbiinsaa qabu, akkuma qormaata tiyoorii ti. Qormaanni fakkeenyaa hundi gaaffiiwwan haaraa fida.",
       "q4": "Appicha interneetii malee fayyadamuu nan danda'aa?",
       "a4": "Eeyyee. Erga yeroo jalqabaaf buufattee booda, kitaabni, gaaffiiwwanii fi qormaanni fakkeenyaa interneetii malee hojjetu. Yeroo interneetiin deebi'u guddinni kee ni walsimsiifama.",
       "q5": "Deeggarsa akkamitti argachuu danda'a?",
       "a5": "Imeelii support@zeydrive.com irratti nuuf barreessi ykn Piroofaayilii → Gargaarsa & quunnamtii jala jiru unka quunnamtii fayyadami."
     },
     "companyTagline": "Baradhu. Shaakali. Darbi.",
-    "about": "Zey Drive kitaaba leenjii konkolaachiftootaa, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaa yeroon daangeffameen, Afaan Amaaraa, Afaan Oromoo, Afaan Tigiraay fi Afaan Ingilizii'n, qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaatiif akka qophoofttu si gargaara.",
+    "about": "Zey Drive kitaaba leenjii konkolaachiftootaa, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaa yeroon daangeffameen qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaatiif akka qophoofttu si gargaara. Qabiyyeen barnootaa Afaan Amaaraatiin. Baafanni (menu) Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaan.",
     "contact": "Quunnamtii",
     "contactEmail": "Imeeliidhaan nu quunnami",
     "website": "Marsariitii",
@@ -912,7 +912,7 @@
       "sections": [
         {
           "title": "Tajaajila",
-          "body": "Zey Drive gargaarsa qo'annoo qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaati. Barruu dubbisaa maanuwaala leenjii konkolaachiftootaa Itoophiyaa irratti hundaa'e, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaa of keessaa qaba. Qormaata seeraa miti; qormaata fakkeenyaa darbuun qormaata seeraa akka darbitu wabii hin ta'u."
+          "body": "Zey Drive gargaarsa qo'annoo qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaati. Barruu dubbisaa maanuwaala leenjii konkolaachiftootaa Itoophiyaa irratti hundaa'e, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaa of keessaa qaba. Qormaata hayyamaa miti; qormaata fakkeenyaa darbuun qormaata hayyamaa akka darbitu wabii hin ta'u."
         },
         {
           "title": "Herrega kee",
@@ -949,11 +949,11 @@
         },
         {
           "title": "Sirrummaa qabiyyee",
-          "body": "Qabiyyeen sirrii akka ta'uu fi maanuwaala leenjii konkolaachiftootaa fi seera tiraafikaa Itoophiyaa waliin akka walsimu ni hojjenna. Yoo dogoggora argatte, maaloo nutti himi. Seerri seeraa abbaa taayitaa geejjibaa yeroo hunda dursa qaba."
+          "body": "Qabiyyeen sirrii akka ta'uu fi maanuwaala leenjii konkolaachiftootaa fi seera tiraafikaa Itoophiyaa waliin akka walsimu ni hojjenna. Yoo dogoggora argatte, maaloo nutti himi. Seera ykn dambii abbaa taayitaa geejjibaa irraa garaagarummaan yoo jiraate, seeraa fi dambiitu hojii irra oola."
         },
         {
           "title": "Itti gaafatamummaa",
-          "body": "Zey Drive akkuma jirutti dhiyaata. Hanga seerri hayyamutti, kasaaraa kallattii hin taaneef ykn bu'aa qormaata seeraa keetiif itti gaafatamoo miti."
+          "body": "Zey Drive akkuma jirutti dhiyaata. Hanga seerri hayyamutti, kasaaraa kallattii hin taaneef ykn bu'aa qormaata keetiif itti gaafatamoo miti."
         },
         {
           "title": "Jijjiirama fi seera hojii irra oolu",
@@ -1531,5 +1531,14 @@
       "practiseAgain": "Irra deebi'ii shaakali",
       "backToPractice": "Gara shaakalaatti deebi'i"
     }
+  },
+  "sources": {
+    "title": "Maddaa fi beeksisa",
+    "disclaimer": "Zey Drive gargaarsa qo'annoo dhuunfaa walabaa ti. Appii ykn weebsaayitii mootummaa miti; qaama mootummaa kamiyyuu bakka hin bu'u.",
+    "intro": "Barnoonni isaa kitaaba leenjii konkolaachiftootaa Itoophiyaa irratti hundaa'a. Seerri tiraafikaa fi hayyama konkolaachisummaa weebsaayitii Ministeera Haqaa irratti maxxanfama; asitti mirkaneeffachuu dandeessa. Garaagarummaan yoo jiraate, seerichatu hojii irra oola.",
+    "traffic": "To'annoo tiraafikaa: Dambii Lakk. 557/2024",
+    "transport": "Geejjiba daandii: Labsii Lakk. 1274/2022",
+    "licence": "Hayyama konkolaachisaa: Labsii Lakk. 1074/2018",
+    "publisher": "Ministeera Haqaa · justice.gov.et"
   }
 }

@@ -3,6 +3,7 @@ import { useNavigation, useRoute, type RouteProp } from "@react-navigation/nativ
 import { useTranslation } from "react-i18next";
 import { BookDashed, CircleCheck, Circle, Lock, Sparkles } from "lucide-react-native";
 import { Badge, Button, Card, EmptyState, ErrorState, Header, ProgressBar, Screen, SkeletonList, Text, cn } from "@/components/ui";
+import { SourcesNote } from "@/components/common/SourcesCard";
 import { loadToc } from "@/components/learn/queries";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { isBookLocked, isSectionLocked, useActiveLicenceCategory, useEntitlement, useLocalQuery } from "@/offline";
@@ -125,6 +126,7 @@ export function BookTocScreen() {
               })}
             </Card>
           )}
+          <SourcesNote />
         </>
       )}
     </Screen>

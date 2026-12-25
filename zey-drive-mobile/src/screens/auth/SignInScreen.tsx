@@ -14,6 +14,7 @@ import {
   SocialAuthButton,
   authErrorText,
 } from "@/components/auth";
+import { SourcesNote } from "@/components/common/SourcesCard";
 import { resetToHomeAction } from "@/navigation/helpers";
 import type { RootStackParamList } from "@/navigation/types";
 import { useSignIn } from "@/hooks/useSignIn";
@@ -304,6 +305,7 @@ export function SignInScreen({
       ) : null}
 
       <LegalAgreementText />
+      {navigation ? <SourcesNote className="mt-3" /> : null}
     </Screen>
   );
 }

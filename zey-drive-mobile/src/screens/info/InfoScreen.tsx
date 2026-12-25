@@ -14,6 +14,7 @@ import {
   UserX,
 } from "lucide-react-native";
 import { Card, Divider, Header, ListItem, Screen, SectionHeader, Text } from "@/components/ui";
+import { SourcesCard } from "@/components/common/SourcesCard";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { useReduceMotion } from "@/hooks/useReduceMotion";
 import { APP_VERSION, SUPPORT_EMAIL, WEBSITE_URL } from "@/constants";
@@ -56,6 +57,8 @@ export function InfoScreen() {
           {t("info.about")}
         </Text>
       </Card>
+
+      <SourcesCard />
 
       {/* FAQ */}
       <SectionHeader title={t("info.faqTitle")} />
