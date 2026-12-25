@@ -144,7 +144,7 @@ The app records practice answers, finished mock tests, reading progress, flags a
 
 ### 3.7 Mock tests
 
-Mock tests draw questions with a weighted random algorithm defined in `CONTRACT.md` §5. It is implemented twice and must stay identical: `zey-drive-mobile/src/offline/mockDraw.ts` and the backend `MockDrawService` (a parity test exists). Exam rules are set per licence category in Backoffice → Mock tests (`mock_test_configs`: number of questions, minutes, pass mark). 50 questions and 60 minutes are confirmed by the owner; the pass mark (seeded as 37) still has to be confirmed and can be changed there at any time.
+Mock tests draw questions with a weighted random algorithm defined in `CONTRACT.md` §5. It is implemented twice and must stay identical: `zey-drive-mobile/src/offline/mockDraw.ts` and the backend `MockDrawService` (a parity test exists). Exam rules are set per licence category in Backoffice → Mock tests (`mock_test_configs`: number of questions, minutes, pass mark, and topic weights = questions per topic out of the total). Migration V14 set balanced weights for every category that had none; without weights a test follows the size of the bank, which is almost half vehicle technology. The "All" category draws from the whole bank, vehicle-specific topics included. 50 questions and 60 minutes are confirmed by the owner; the pass mark (seeded as 37) still has to be confirmed and can be changed there at any time.
 
 ---
 
@@ -470,6 +470,7 @@ This folder is the source of truth for what learners read and practise. The bind
 - Markdown dialect: `##`–`####` headings (no `#`), paragraphs, bold/italic, lists, GFM tables, `> **ማስታወሻ:**` notes, `---`, images `![caption](media:key)`. **No** raw HTML, links, code blocks or footnotes. The first paragraph of a section is the free teaser and must stand alone.
 - Questions: exactly one correct option; 2 to max options; true/false uses exactly እውነት/ሀሰት; unique option texts; published questions need an explanation; every media key must exist; set `shuffleOptions: false` when an option refers to other options.
 - The import is all-or-nothing and upserts by `code` (sections by `number`). It never deletes: set `active: false` instead.
+- Do not write section or table numbers in handbook texts. Learners see "Chapter 1 · Lesson 5", counted automatically (CONTRACT §3.3); the file number (`1.1.2`) is an internal key. The `(📖 1.1.1)` note at the end of explanations is for editors and is hidden from learners.
 - Voice: gender-neutral Amharic, our own wording, normalised spelling (no ሠ ሣ ሥ ጐ ዉ ፀ variants).
 
 ### 9.3 Two ways content changes

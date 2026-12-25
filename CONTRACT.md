@@ -179,12 +179,21 @@ Nothing else is allowed: no raw HTML except `<br>` inside table cells. *(BE-2)* 
 - **Licence scope:**
   - A topic is available for licence L when (its own list is empty or contains L) **and** (it has no parent, or the parent's list is empty or contains L). A question follows its topic.
   - A section is available when its own list **and** its book's list allow L.
+- **"All" (code `ALL`):** turns the licence filter off everywhere: topics, handbook, question counts, practice and mock tests cover the whole bank, vehicle-specific topics included *(2026-12-25)*. Server: `LicenceCategoryRepository.contentFilter` and `QuestionRepository.AVAILABLE_TOPICS_SQL`; app: `useActiveLicenceCategory` (`lcId` null).
 - **Locked reading:** `locked` = section not free **and** the caller is neither premium nor staff (ADMIN/DATA_ENTRY). A locked `bodyMd` is the teaser only.
 - **Coverage target:** `targetQuestions` override, else 0 when there is no body and no signs, else `max(3, ceil(proseLength/400)) + max(tableRows, linkedSigns)`. `proseLength` is the length of the Amharic body without table lines. Status: green ≥ target, amber ≥ 50 %, red below.
 - **Response wrapping:** every JSON endpoint (public, admin, manifest) is wrapped as `{success, data, message, error}`. Pages are `{content, page:{number,size,totalElements,totalPages}}`.
 - **Admin content API:** base `/api/v1/admin/content/**` (topics, books, sections, questions, traffic signs, media, settings, markdown/validate, coverage, releases, import). Texts are language maps; DELETE deactivates.
 - **Public content API:** base `/api/v1/content/**` (topics, books, books/{idOrCode}, sections/{idOrNumber}, traffic-signs, licence-categories, settings). The legacy `/api/v1/categories`, tips and revision endpoints are gone.
 - **Storage:** `STORAGE_PROVIDER=local|r2` (default local). Local files are served at `/media/**`. Pack key: `packs/{lang}/{version}.json.gz`. Media key: `media/{key}`.
+
+### 3.3 Lesson numbers *(2026-12-25)*
+
+- `number` of a section ("1.1.2.3") is an **internal key** (file names, media folders, import, `sourceRef`, back office). It follows the official book, so learners never see it.
+- Learners see **"Chapter {book number} · Lesson {n}"**. `n` is the section's place in its chapter's reading order: depth first, siblings by `sort` then `number`, sections whose parent is not live last. It counts every live section, whatever the licence category, so a lesson has the same number for everyone.
+- Computed, not stored, in two places that must agree: server `LessonNumbers` (test `LessonNumbersTest`), app `computeSectionOrder` + `lessonSql` (test `lessonNumbers.test.ts`, same example). Packs do not carry it. Adding or moving a section renumbers the later lessons of that chapter.
+- API: `lesson` on section nodes, sections and previous/next; `section` on signs and `sections` on practice answers and mock results are `{id, bookNumber, lesson}`. `sectionNumber(s)` stay for older clients.
+- The source note at the end of an explanation ("(📖 1.1.1)") stays in the content files for editors; the API and the packs leave it out. Handbook texts must not quote section or table numbers.
 
 ## 4. Content pack (offline)
 
@@ -247,7 +256,7 @@ Grading: score = number of correct answers; `passed = score >= passMark`; an una
 - **Remainder:** after flooring, hand out one extra question per topic, by largest fractional part (`exact − floor`), ties by topic order.
 - **Shortfall:** after capping, hand it out **one question at a time, round-robin**, first over weighted topics in remainder order (fraction desc, then topic order), then over weight-0 topics in topic order.
 - **Small bank:** if the bank has fewer questions than `totalQuestions`, the test is shorter, and the pass mark scales to `ceil(passMark × drawn / totalQuestions)`. The session stores the scaled value. `MOCK_TEST_COMPLETED.questionIds` carries the drawn list, so the server re-grades against `ceil(passMark × questionIds.length / totalQuestions)`.
-- **Config choice:** a licence category without its own `mock_test_configs` row uses the default licence category's config.
+- **Config choice:** a licence category without its own `mock_test_configs` row uses the default licence category's config; if that has none either, the first active one by category order. Since V14 every category has its own, with weights that add up to 50.
 - **Bank:** a question is available to a licence category when its topic **and** that topic's parent are both available (an empty licence list means all categories).
 - **Free mock count:** on mobile, a free test counts as used when it is **started**, not when it is finished.
 - The reference implementation and its tests are `zey-drive-mobile/src/offline/mockDraw.ts` and `src/__tests__/mockDraw.test.ts`.
