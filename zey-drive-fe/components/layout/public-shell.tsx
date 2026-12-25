@@ -8,6 +8,7 @@ import { LanguageSwitcher } from '@/components/language-switcher'
 import { ThemeToggle } from './theme-toggle'
 import { Button } from '@/components/ui/button'
 import { StoreButtons } from '@/components/common/store-buttons'
+import { SourcesNote } from '@/components/common/sources-note'
 
 export function PublicHeader() {
   const t = useTranslations('publicNav')
@@ -79,6 +80,9 @@ export function PublicFooter() {
             <li><Link className="hover:text-foreground" href="/account-deletion">{t('accountDeletion')}</Link></li>
           </ul>
         </div>
+      </div>
+      <div className="border-t border-border">
+        <SourcesNote className="mx-auto max-w-6xl px-5 py-8 sm:px-6" />
       </div>
       <div className="border-t border-border">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-6">

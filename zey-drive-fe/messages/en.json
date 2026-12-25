@@ -546,7 +546,7 @@
   "meta": {
     "appName": "Zey Drive",
     "title": "Zey Drive: pass your Ethiopian driving theory exam",
-    "description": "Learn the Ethiopian driver-training manual, practise with real exam-style questions and take timed mock tests. In Amharic, Afaan Oromoo, Tigrinya and English."
+    "description": "Learn the Ethiopian driver-training manual, practise with real exam-style questions and take timed mock tests. Study content in Amharic."
   },
   "nav": {
     "main": "Main navigation",
@@ -583,7 +583,7 @@
     "signIn": "Sign in",
     "startFree": "Start free",
     "openApp": "Open app",
-    "footerTagline": "Ethiopia's modern driving theory coach. Learn the official manual, practise, and pass your exam the first time.",
+    "footerTagline": "Ethiopia's modern driving theory coach. Study the lessons, practise the questions and get ready for your exam.",
     "product": "Product",
     "legal": "Legal",
     "contact": "Contact",
@@ -612,7 +612,7 @@
     "featureAllTopics": "Every topic and every chapter of the manual",
     "featureQuestionBank": "The full exam-style question bank with explanations",
     "featureMockTests": "Unlimited timed mock tests",
-    "featureLanguages": "Amharic, Afaan Oromoo, Tigrinya and English",
+    "featureLanguages": "Study content in Amharic, menus in four languages",
     "featureDevices": "{count, plural, =1 {Offline on 1 device} other {Offline on # devices}} in the mobile app",
     "featureOffline": "Study offline in the mobile app",
     "choose": "Choose plan",
@@ -648,7 +648,7 @@
       },
       "languages": {
         "q": "Do I pay extra for other languages?",
-        "a": "No. Every plan includes every available language: Amharic, Afaan Oromoo, Tigrinya and English."
+        "a": "No. The study content is in Amharic. The menus are in Amharic, Afaan Oromoo, Tigrinya and English, and you can switch them at no extra cost."
       },
       "refund": {
         "q": "What if my payment fails or I'm charged twice?",
@@ -791,7 +791,7 @@
   "landing": {
     "eyebrow": "Made for Ethiopian learner drivers",
     "heroTitle": "Pass your driving theory exam on the first try",
-    "heroSubtitle": "Learn the official Ethiopian driver-training manual, practise with exam-style questions and clear explanations, then prove you're ready with timed mock tests.",
+    "heroSubtitle": "Study the Ethiopian driver-training manual, practise with exam-style questions and clear explanations, then prove you're ready with timed mock tests.",
     "ctaPrimary": "Start free",
     "ctaSecondary": "I have an account",
     "trust1": "Free to start",
@@ -830,8 +830,8 @@
     "featureOfflineBody": "Download once and study on the bus or in the countryside. Progress syncs when you're back online.",
     "featureSignsTitle": "Every traffic sign",
     "featureSignsBody": "Warning, regulatory and information signs with their meanings, grouped and searchable.",
-    "featureLanguagesTitle": "Four languages",
-    "featureLanguagesBody": "Amharic, Afaan Oromoo, Tigrinya and English. Switch at any time at no extra cost.",
+    "featureLanguagesTitle": "Menus in four languages",
+    "featureLanguagesBody": "Study content in Amharic. Menus in Amharic, Afaan Oromoo, Tigrinya and English.",
     "pricingEyebrow": "Simple pricing",
     "pricingTitle": "Start free. Upgrade when you're ready.",
     "pricingSubtitle": "Warning signs (reading, sign library and questions) and one mock test are free. Plans are a single payment with no auto-renewal.",
@@ -844,12 +844,12 @@
         "a": "You can read the section on warning signs, browse the warning signs and practise their questions, read the first paragraph of every other section, and take one complete mock test."
       },
       "manual": {
-        "q": "Is the content based on the official material?",
-        "a": "Yes. Lessons and questions follow the Ethiopian driver-training manual used to prepare for the theory exam. Always check the latest rules with your driving school and the transport authority."
+        "q": "Where does the content come from?",
+        "a": "Lessons and questions are based on the Ethiopian driver-training manual used to prepare for the theory exam. Zey Drive is an independent, private study aid, not a government service. You can read the laws themselves on the Ministry of Justice website; the links are at the bottom of this page. Always check the latest rules with your driving school and the transport authority."
       },
       "languages": {
         "q": "Which languages are available?",
-        "a": "Amharic, Afaan Oromoo, Tigrinya and English. You can switch the language at any time."
+        "a": "Study content in Amharic. Menus in Amharic, Afaan Oromoo, Tigrinya and English. You can switch the menu language at any time."
       },
       "offline": {
         "q": "Does it work without internet?",
@@ -892,7 +892,7 @@
     "appBody": "Lessons and questions keep working without mobile data.",
     "help": "Need help? Contact us",
     "bookTitle": "Driving handbook",
-    "bookBody": "Read the official study material chapter by chapter."
+    "bookBody": "Read the driving handbook chapter by chapter."
   },
   "planCard": {
     "label": "Your plan",
@@ -1146,9 +1146,9 @@
         "id": "independence",
         "title": "Content sources and independence",
         "paragraphs": [
-          "Our lessons and practice questions are based on the Ethiopian driver-training manual and follow the official question format used by the regional transport bureaus.",
+          "Our lessons and practice questions are based on the Ethiopian driver-training manual and are written in the style of the theory exam. They are our own practice questions, not questions from the exam itself.",
           "Zey Drive is an independent, private service. It is not affiliated with, endorsed by or acting on behalf of any federal or regional government authority, transport bureau, licensing office or driving school.",
-          "We work hard to keep the content accurate and up to date, but laws, the manual and examination formats may change. Zey Drive is a study aid only. It does not replace the official manual, formal driver training or the official examination, and using it does not guarantee that you will pass any test or obtain a licence."
+          "We work hard to keep the content accurate and up to date, but laws, the manual and examination formats may change. Zey Drive is a study aid only. It does not replace the driver-training manual, formal driver training or the examination, and using it does not guarantee that you will pass any test or obtain a licence."
         ]
       },
       {
@@ -1179,7 +1179,7 @@
         "id": "languages",
         "title": "Languages",
         "paragraphs": [
-          "The Service and these Terms are available in Amharic, Afaan Oromoo, Tigrinya and English. You can change the language at any time. If there is any inconsistency between the language versions of these Terms, the Amharic version prevails."
+          "The study content is in Amharic. The menus of the Service and these Terms are available in Amharic, Afaan Oromoo, Tigrinya and English. You can change the language at any time. If there is any inconsistency between the language versions of these Terms, the Amharic version prevails."
         ]
       },
       {
@@ -1235,7 +1235,7 @@
         "title": "Intellectual property",
         "paragraphs": [
           "The Service, including its software, design, question wording, explanations, illustrations and the Zey Drive name and logo, belongs to Zey Drive or its licensors and is protected by law.",
-          "We grant you a personal, limited, non-exclusive and non-transferable licence to use the Service for your own learning while these Terms remain in force. Official publications of government authorities remain the property of their respective owners."
+          "We grant you a personal, limited, non-exclusive and non-transferable licence to use the Service for your own learning while these Terms remain in force. Publications of government authorities remain the property of their respective owners."
         ]
       },
       {
@@ -1507,7 +1507,7 @@
   },
   "book": {
     "title": "Driving handbook",
-    "subtitle": "Read the official study material chapter by chapter.",
+    "subtitle": "Read the driving handbook chapter by chapter.",
     "freeNotice": "Free users can read the opening of each section. Unlock Premium to read everything.",
     "emptyTitle": "No chapters yet",
     "emptyBody": "The handbook for this licence category is not available yet.",
@@ -1654,5 +1654,14 @@
     "details": "Your details",
     "save": "Save",
     "saved": "Saved"
+  },
+  "sources": {
+    "title": "Sources and disclaimer",
+    "disclaimer": "Zey Drive is an independent, private study aid. It is not a government app or website, and it does not represent any government entity.",
+    "intro": "The lessons are based on the Ethiopian driver-training manual. The laws on traffic and driving licences are published by the Ministry of Justice. You can check them here. If something differs, the law applies.",
+    "traffic": "Traffic control: Regulation No. 557/2024",
+    "transport": "Road transport: Proclamation No. 1274/2022",
+    "licence": "Driver's licence: Proclamation No. 1074/2018",
+    "publisher": "Ministry of Justice · justice.gov.et"
   }
 }

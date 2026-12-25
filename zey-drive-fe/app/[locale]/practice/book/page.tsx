@@ -9,6 +9,7 @@ import { usePremium } from '@/lib/hooks/use-premium'
 import { learnApi, apiErrorText, type Book } from '@/lib/api/learn'
 import { LanguageSwitcher as ContentLanguageChips } from '@/components/flags/language-switcher'
 import { EmptyState, ErrorState } from '@/components/common/state-views'
+import { SourcesNote } from '@/components/common/sources-note'
 import { Badge } from '@/components/ui/badge'
 import { Skeleton } from '@/components/ui/skeleton'
 import { cn } from '@/lib/utils'
@@ -90,6 +91,8 @@ export default function BookPage() {
           })}
         </ol>
       )}
+
+      <SourcesNote className="border-t border-border pt-6" />
     </div>
   )
 }

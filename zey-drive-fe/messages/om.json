@@ -123,7 +123,7 @@
   "meta": {
     "appName": "Zey Drive",
     "title": "Zey Drive: qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaa darbi",
-    "description": "Kitaaba leenjii konkolaachiftootaa Itoophiyaa baradhu, gaaffilee akkaataa qormaataatiin shaakali, akkasumas qormaata fakkeenyaa yeroon daangeffame fudhadhu. Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaan."
+    "description": "Kitaaba leenjii konkolaachiftootaa Itoophiyaa baradhu, gaaffilee akkaataa qormaataatiin shaakali, akkasumas qormaata fakkeenyaa yeroon daangeffame fudhadhu. Qabiyyeen barnootaa Afaan Amaaraatiin."
   },
   "nav": {
     "main": "Baafata ijoo",
@@ -160,7 +160,7 @@
     "signIn": "Seeni",
     "startFree": "Bilisaan jalqabi",
     "openApp": "Appii bani",
-    "footerTagline": "Leenjisaa tiyoorii konkolaachisummaa ammayyaa Itoophiyaa. Kitaaba leenjii ofiisiyaalaa baradhu, shaakali, qormaata kee yaalii jalqabaatiin darbi.",
+    "footerTagline": "Leenjisaa tiyoorii konkolaachisummaa ammayyaa Itoophiyaa. Barnoota dubbisi, gaaffilee shaakali, qormaata keetiif qophaa'i.",
     "product": "Oomisha",
     "legal": "Seeraa",
     "contact": "Nu quunnami",
@@ -189,7 +189,7 @@
     "featureAllTopics": "Mata-duree fi boqonnaa kitaabichaa hunda",
     "featureQuestionBank": "Kuusaa gaaffilee akkaataa qormaataa guutuu ibsa waliin",
     "featureMockTests": "Qormaata fakkeenyaa yeroon daangeffame, daangaa malee",
-    "featureLanguages": "Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaa",
+    "featureLanguages": "Qabiyyee Afaan Amaaraatiin, baafata afaanota afuriin",
     "featureDevices": "Appii mobaayilaa keessatti {count, plural, =1 {meeshaa 1 irratti interneetii malee} other {meeshaalee # irratti interneetii malee}}",
     "featureOffline": "Appii mobaayilaa keessatti interneetii malee qo'adhu",
     "choose": "Karoora filadhu",
@@ -225,7 +225,7 @@
       },
       "languages": {
         "q": "Afaanota biroof dabalataan nan kaffalaa?",
-        "a": "Lakki. Karoorri hundi afaanota jiran hunda of keessaa qaba: Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaa."
+        "a": "Lakki. Qabiyyeen barnootaa Afaan Amaaraatiin. Baafanni (menu) Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaan jira; kaffaltii dabalataa malee jijjiiruu dandeessa."
       },
       "refund": {
         "q": "Kaffaltiin koo yoo hin milkoofne ykn yeroo lama yoo narraa muramellee hoo?",
@@ -368,7 +368,7 @@
   "landing": {
     "eyebrow": "Barattoota konkolaachisummaa Itoophiyaaf kan qophaa'e",
     "heroTitle": "Qormaata tiyoorii hayyama konkolaachisummaa kee yaalii jalqabaatiin darbi",
-    "heroSubtitle": "Kitaaba leenjii konkolaachiftootaa ofiisiyaalaa Itoophiyaa baradhu, gaaffilee akkaataa qormaataa fi ibsa ifaa ta'een shaakali, achiis qormaata fakkeenyaa yeroon daangeffameen qophaa'ummaa kee mirkaneessi.",
+    "heroSubtitle": "Kitaaba leenjii konkolaachiftootaa Itoophiyaa baradhu, gaaffilee akkaataa qormaataa fi ibsa ifaa ta'een shaakali, achiis qormaata fakkeenyaa yeroon daangeffameen qophaa'ummaa kee mirkaneessi.",
     "ctaPrimary": "Bilisaan jalqabi",
     "ctaSecondary": "Herrega qaba",
     "trust1": "Jalqabuuf bilisa",
@@ -407,8 +407,8 @@
     "featureOfflineBody": "Takkaa buufadhuutii awutoobisii keessatti ykn baadiyyaatti qo'adhu. Yeroo interneetiitti deebitu guddinni kee walsimata.",
     "featureSignsTitle": "Mallattoolee daandii hunda",
     "featureSignsBody": "Mallattoolee akeekkachiisaa, to'annoo fi odeeffannoo hiika isaanii waliin, gareedhaan qindaa'anii fi barbaadamuu kan danda'an.",
-    "featureLanguagesTitle": "Afaanota afur",
-    "featureLanguagesBody": "Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaa. Yeroo kamiyyuu kaffaltii dabalataa malee jijjiiri.",
+    "featureLanguagesTitle": "Baafata afaanota afuriin",
+    "featureLanguagesBody": "Qabiyyeen barnootaa Afaan Amaaraatiin. Baafanni (menu) Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaan.",
     "pricingEyebrow": "Gatii salphaa",
     "pricingTitle": "Bilisaan jalqabi. Yeroo qophoofte fooyyessi.",
     "pricingSubtitle": "Mallattooleen akeekkachiisaa (dubbisaa, kuusaa mallattoolee fi gaaffilee) akkasumas qormaata fakkeenyaa tokko bilisa. Karoorri kaffaltii takkaa haaromsa ofumaan hin qabneedha.",
@@ -421,12 +421,12 @@
         "a": "Kutaa mallattoolee akeekkachiisaa ibsu dubbisuu, mallattoolee akeekkachiisaa ilaaluu fi gaaffilee isaanii shaakaluu, keeyyata jalqabaa kutaalee biroo hundaa dubbisuu, akkasumas qormaata fakkeenyaa guutuu tokko fudhachuu dandeessa."
       },
       "manual": {
-        "q": "Qabiyyeen isaa barreeffama ofiisiyaalaa irratti hundaa'aa?",
-        "a": "Eeyyee. Barnoonni fi gaaffileen kitaaba leenjii konkolaachiftootaa Itoophiyaa kan qormaata tiyooriitiif qophaa'uuf tajaajilu hordofu. Seerota haaraa yeroo hunda mana barumsaa konkolaachisummaa kee fi abbaa taayitaa geejjibaa irraa mirkaneeffadhu."
+        "q": "Qabiyyeen isaa eessaa dhufe?",
+        "a": "Barnoonni fi gaaffileen kitaaba leenjii konkolaachiftootaa Itoophiyaa kan qormaata tiyooriitiif qophaa'uuf tajaajilu irratti hundaa'u. Zey Drive gargaarsa qo'annoo dhuunfaa walabaa ti malee tajaajila mootummaa miti. Seerota isaanii weebsaayitii Ministeera Haqaa irratti dubbisuu dandeessa; geessituuwwan isaanii gara jala fuula kanaa jiru. Seerota haaraa yeroo hunda mana barumsaa konkolaachisummaa kee fi abbaa taayitaa geejjibaa irraa mirkaneeffadhu."
       },
       "languages": {
         "q": "Afaanonni kamtu jiru?",
-        "a": "Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaa. Yeroo kamiyyuu afaan jijjiiruu dandeessa."
+        "a": "Qabiyyeen barnootaa Afaan Amaaraatiin. Baafanni (menu) Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaan. Afaan baafataa yeroo kamiyyuu jijjiiruu dandeessa."
       },
       "offline": {
         "q": "Interneetii malee ni hojjetaa?",
@@ -469,7 +469,7 @@
     "appBody": "Barnoonni fi gaaffileen daataa mobaayilaa malee hojjechuu itti fufu.",
     "help": "Gargaarsa barbaaddaa? Nu quunnami",
     "bookTitle": "Kitaaba barnoota konkolaachisuu",
-    "bookBody": "Meeshaa barnootaa seera qabeessa boqonnaa boqonnaadhaan dubbisaa."
+    "bookBody": "Kitaaba leenjii konkolaachisummaa boqonnaa boqonnaadhaan dubbisi."
   },
   "planCard": {
     "label": "Karoora kee",
@@ -1146,9 +1146,9 @@
         "id": "independence",
         "title": "Madda qabiyyee fi walabummaa",
         "paragraphs": [
-          "Barnoonni fi gaaffileen shaakalaa keenya kitaaba leenjii konkolaachiftootaa Itoophiyaa irratti kan hundaa'an yoo ta'u, akkaataa gaaffii ofiisiyaalaa biiroolee geejjibaa naannolee fayyadaman ni hordofu.",
+          "Barnoonni fi gaaffileen shaakalaa keenya kitaaba leenjii konkolaachiftootaa Itoophiyaa irratti kan hundaa'an yoo ta'u, akkaataa qormaata tiyooriitiin kan qophaa'ani dha. Gaaffilee shaakalaa keenya malee gaaffilee qormaatichaa miti.",
           "Zey Drive tajaajila dhuunfaa walaba ta'eedha. Abbaa taayitaa mootummaa federaalaa ykn naannoo kamiinuu, biiroo geejjibaa, waajjira hayyama kennu ykn mana barumsaa konkolaachisummaa kamiinuu waliin walitti hidhamiinsa hin qabu; isaaniin hin raggaafamne; bakka isaanii bu'ees hin hojjetu.",
-          "Qabiyyeen sirrii fi kan yeroo isaa eege akka ta'u cimnee hojjenna; haa ta'u malee seeronni, kitaabni leenjii fi akkaataan qormaataa jijjiiramuu danda'u. Zey Drive meeshaa gargaarsa qo'annoo qofa. Kitaaba ofiisiyaalaa, leenjii konkolaachisummaa idilee ykn qormaata ofiisiyaalaa hin bakka bu'u; isa fayyadamuun qormaata kamiyyuu akka darbitan ykn hayyama akka argattan wabii hin kennu."
+          "Qabiyyeen sirrii fi kan yeroo isaa eege akka ta'u cimnee hojjenna; haa ta'u malee seeronni, kitaabni leenjii fi akkaataan qormaataa jijjiiramuu danda'u. Zey Drive meeshaa gargaarsa qo'annoo qofa. Kitaaba leenjii, leenjii konkolaachisummaa idilee ykn qormaaticha hin bakka bu'u; isa fayyadamuun qormaata kamiyyuu akka darbitan ykn hayyama akka argattan wabii hin kennu."
         ]
       },
       {
@@ -1179,7 +1179,7 @@
         "id": "languages",
         "title": "Afaanota",
         "paragraphs": [
-          "Tajaajilli fi Haalawwan kun Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaan ni argamu. Afaan yeroo kamiyyuu jijjiiruu dandeessu. Barreeffamoota afaanota garaa garaa Haalawwan kanaa gidduutti garaagarummaan yoo jiraate, barreeffamni Amaariffaa dursa argatee hojiirra oola."
+          "Qabiyyeen barnootaa Afaan Amaaraatiin. Baafanni (menu) Tajaajilaa fi Haalawwan kun Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaan ni argamu. Afaan yeroo kamiyyuu jijjiiruu dandeessu. Barreeffamoota afaanota garaa garaa Haalawwan kanaa gidduutti garaagarummaan yoo jiraate, barreeffamni Amaariffaa dursa argatee hojiirra oola."
         ]
       },
       {
@@ -1235,7 +1235,7 @@
         "title": "Qabeenya sammuu",
         "paragraphs": [
           "Tajaajilli, sooftiweerii, dizaayinii, jechoota gaaffileen itti barreeffaman, ibsawwan, fakkiiwwan, akkasumas maqaa fi asxaa Zey Drive dabalatee, kan Zey Drive ykn kan hayyama kennitoota isaa ti; seeraanis eegamaadha.",
-          "Yeroo Haalawwan kun hojiirra jiranitti, barumsa mataa keessaniif Tajaajila akka fayyadamtaniif hayyama dhuunfaa, daangeffamaa, kan qofaa hin taane fi kan nama biraatti hin dabarfamne isiniif kennina. Maxxansaaleen ofiisiyaalaa abbootii taayitaa mootummaa qabeenya abbootii isaanii ta'anii itti fufu."
+          "Yeroo Haalawwan kun hojiirra jiranitti, barumsa mataa keessaniif Tajaajila akka fayyadamtaniif hayyama dhuunfaa, daangeffamaa, kan qofaa hin taane fi kan nama biraatti hin dabarfamne isiniif kennina. Maxxansaaleen abbootii taayitaa mootummaa qabeenya abbootii isaanii ta'anii itti fufu."
         ]
       },
       {
@@ -1507,7 +1507,7 @@
   },
   "book": {
     "title": "Kitaaba barnoota konkolaachisuu",
-    "subtitle": "Meeshaa barnootaa seera qabeessa boqonnaa boqonnaadhaan dubbisaa.",
+    "subtitle": "Kitaaba leenjii konkolaachisummaa boqonnaa boqonnaadhaan dubbisi.",
     "freeNotice": "Bilisaan jalqaba kutaa hundaa dubbisuu dandeessu. Hunda dubbisuuf Premium banaa.",
     "emptyTitle": "Ammaaf boqonnaan hin jiru",
     "emptyBody": "Kitaabni gosa hayyama konkolaachisuu kanaaf ammaaf hin dhiyaanne.",
@@ -1654,5 +1654,14 @@
     "details": "Odeeffannoo kee",
     "save": "Olkaa'i",
     "saved": "Olkaa'ameera"
+  },
+  "sources": {
+    "title": "Maddaa fi beeksisa",
+    "disclaimer": "Zey Drive gargaarsa qo'annoo dhuunfaa walabaa ti. Appii ykn weebsaayitii mootummaa miti; qaama mootummaa kamiyyuu bakka hin bu'u.",
+    "intro": "Barnoonni isaa kitaaba leenjii konkolaachiftootaa Itoophiyaa irratti hundaa'a. Seerri tiraafikaa fi hayyama konkolaachisummaa weebsaayitii Ministeera Haqaa irratti maxxanfama; asitti mirkaneeffachuu dandeessa. Garaagarummaan yoo jiraate, seerichatu hojii irra oola.",
+    "traffic": "To'annoo tiraafikaa: Dambii Lakk. 557/2024",
+    "transport": "Geejjiba daandii: Labsii Lakk. 1274/2022",
+    "licence": "Hayyama konkolaachisaa: Labsii Lakk. 1074/2018",
+    "publisher": "Ministeera Haqaa · justice.gov.et"
   }
 }
