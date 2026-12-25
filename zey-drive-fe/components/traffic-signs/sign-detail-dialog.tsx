@@ -87,12 +87,12 @@ export function SignDetailDialog({ open, onOpenChange, sign, index, total, onPre
             ) : (
               <p className="text-sm opacity-80">{t('noMeaning')}</p>
             )}
-            {sign.sectionNumber && (
+            {sign.section && (
               <Link
-                href={`/practice/book/section/${encodeURIComponent(sign.sectionNumber)}`}
+                href={`/practice/book/section/${sign.section.id}`}
                 className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold underline-offset-4 hover:underline"
               >
-                <BookOpen className="size-4" /> {tl('readSection', { number: sign.sectionNumber })}
+                <BookOpen className="size-4" /> {tl('readInBook')} {tl('lessonRef', { chapter: sign.section.bookNumber, lesson: sign.section.lesson })}
               </Link>
             )}
           </section>

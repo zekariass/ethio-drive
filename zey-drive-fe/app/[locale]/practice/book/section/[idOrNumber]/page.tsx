@@ -21,6 +21,7 @@ export default function SectionReaderPage() {
   const idOrNumber = decodeURIComponent(String(params.idOrNumber))
   const t = useTranslations('book')
   const tc = useTranslations('common')
+  const tl = useTranslations('learn')
   const language = useContentLanguageStore((s) => s.language)
   const [section, setSection] = useState<Section | null>(null)
   const [error, setError] = useState<string | null>(null)
@@ -66,7 +67,7 @@ export default function SectionReaderPage() {
           <ContentLanguageChips />
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <Badge variant="soft" className="tabular-nums">{section.number}</Badge>
+          <Badge variant="soft" className="tabular-nums">{tl('lessonRef', { chapter: section.bookNumber, lesson: section.lesson })}</Badge>
           {section.locked && <Badge variant="highlight-soft"><Lock />{t('previewOnly')}</Badge>}
           {section.fallback && <Badge variant="outline">{t('shownInAmharic')}</Badge>}
         </div>
@@ -112,7 +113,7 @@ export default function SectionReaderPage() {
           <Link href={`/practice/book/section/${section.previous.id}`} className="group flex items-center gap-3 rounded-2xl border border-border bg-card p-4 shadow-card hover:border-primary/30">
             <ArrowLeft className="size-5 shrink-0 text-subtle-foreground group-hover:text-primary" />
             <span className="min-w-0">
-              <span className="block text-xs font-semibold text-muted-foreground">{tc('previous')} · {section.previous.number}</span>
+              <span className="block text-xs font-semibold text-muted-foreground">{tc('previous')} · {tl('lessonN', { number: section.previous.lesson })}</span>
               <span className="line-clamp-1 font-semibold">{section.previous.title}</span>
             </span>
           </Link>
@@ -120,7 +121,7 @@ export default function SectionReaderPage() {
         {section.next && (
           <Link href={`/practice/book/section/${section.next.id}`} className="group flex items-center justify-end gap-3 rounded-2xl border border-border bg-card p-4 text-right shadow-card hover:border-primary/30">
             <span className="min-w-0">
-              <span className="block text-xs font-semibold text-muted-foreground">{tc('next')} · {section.next.number}</span>
+              <span className="block text-xs font-semibold text-muted-foreground">{tc('next')} · {tl('lessonN', { number: section.next.lesson })}</span>
               <span className="line-clamp-1 font-semibold">{section.next.title}</span>
             </span>
             <ArrowRight className="size-5 shrink-0 text-subtle-foreground group-hover:text-primary" />

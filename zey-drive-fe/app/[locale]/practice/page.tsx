@@ -5,7 +5,7 @@ import { ArrowRight, BookOpen, ClipboardList, Crown, Flag, Library, OctagonAlert
 import { Link } from '@/i18n/routing'
 import { useAuthStore } from '@/lib/store'
 import { usePremium } from '@/lib/hooks/use-premium'
-import { useLicenceCategories } from '@/lib/hooks/use-licence-categories'
+import { LicenceSwitcher } from '@/components/layout/licence-switcher'
 import { StoreButtons } from '@/components/common/store-buttons'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
@@ -19,7 +19,6 @@ export default function HomePage() {
   const t = useTranslations('home')
   const user = useAuthStore((s) => s.user)
   const { isPremium, expiresAt } = usePremium()
-  const { selected } = useLicenceCategories()
   const firstName = user?.fullName?.split(' ')[0]
 
   const cards = [
@@ -37,11 +36,8 @@ export default function HomePage() {
         <h1 className="mt-1 text-2xl font-bold sm:text-3xl">
           {firstName ? t('welcomeName', { name: firstName }) : t('welcome')}
         </h1>
-        {selected && (
-          <p className="mt-2 text-sm text-muted-foreground">
-            {t('studyingFor')} <span className="font-semibold text-foreground">{selected.name}</span>
-          </p>
-        )}
+        {/* The sidebar shows it on large screens; on a phone it would be hidden in the menu. */}
+        <LicenceSwitcher className="mt-4 lg:hidden" />
       </header>
 
       {!isPremium ? (

@@ -60,11 +60,18 @@ export interface TopicQuestions {
   questions: LearnQuestion[];
 }
 
+/** Where a question or sign is taught: "Chapter {bookNumber} · Lesson {lesson}". */
+export interface LessonRef {
+  id: number;
+  bookNumber: string;
+  lesson: number;
+}
+
 export interface AnswerResult {
   isCorrect: boolean;
   correctOptionId: number | null;
   explanation?: string | null;
-  sectionNumbers?: string[];
+  sections?: LessonRef[];
 }
 
 export interface FlagView {
@@ -85,7 +92,8 @@ export interface SectionNode {
   id: number;
   bookId: number;
   parentId?: number | null;
-  number: string;
+  /** Place in the chapter's reading order (1, 2, 3 …). */
+  lesson: number;
   title: string;
   sort?: number;
   isFree?: boolean;
@@ -111,7 +119,7 @@ export interface Book {
 
 export interface SectionRef {
   id: number;
-  number: string;
+  lesson: number;
   title: string;
 }
 
@@ -119,8 +127,9 @@ export interface Section {
   id: number;
   bookId: number;
   bookCode?: string;
+  bookNumber: string;
   parentId?: number | null;
-  number: string;
+  lesson: number;
   title: string;
   isFree?: boolean;
   locked?: boolean;
@@ -142,7 +151,7 @@ export interface Sign {
   mediaKey?: string | null;
   mediaUrl?: string | null;
   sectionId?: number | null;
-  sectionNumber?: string | null;
+  section?: LessonRef | null;
   sort?: number;
   fallback?: boolean;
   /** Free when its handbook section is free. */
@@ -206,7 +215,7 @@ export interface MockResultItem {
   correctOptionId?: number | null;
   isCorrect: boolean;
   explanation?: string | null;
-  sectionNumbers?: string[];
+  sections?: LessonRef[];
 }
 
 export interface MockResult {

@@ -15,7 +15,7 @@ import { resolveMedia, useMediaBaseUrl } from '@/lib/content/media';
  * The question exactly as a learner sees it in practice (same QuestionBody + ExplanationCard components),
  * built from the unsaved form. Click an option to see the answer feedback.
  */
-export function QuestionPreview({ form, sectionNumbers }: { form: QuestionForm; sectionNumbers: string[] }) {
+export function QuestionPreview({ form, sections }: { form: QuestionForm; sections: { id: number; number: string }[] }) {
   const [lang, setLang] = React.useState('am');
   const [chosen, setChosen] = React.useState<number | null>(null);
   const base = useMediaBaseUrl();
@@ -75,7 +75,7 @@ export function QuestionPreview({ form, sectionNumbers }: { form: QuestionForm; 
           )}
         </article>
         {chosen !== null && (
-          <ExplanationCard className="mt-3" explanation={explanation || null} sectionNumbers={sectionNumbers} />
+          <ExplanationCard className="mt-3" explanation={explanation || null} sections={sections} />
         )}
       </div>
       {form.shuffleOptions && form.type !== 'TRUE_FALSE' ? (

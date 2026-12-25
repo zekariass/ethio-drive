@@ -3,15 +3,15 @@
 import { useState } from 'react'
 import { useTranslations } from 'next-intl'
 import {
-  BookOpen, ChevronDown, ClipboardList, Crown, Flag, Home, Library, LogIn, LogOut, Menu,
+  BookOpen, ClipboardList, Crown, Flag, Home, Library, LogIn, LogOut, Menu,
   MessageSquare, OctagonAlert, Settings, Sparkles, UserRound,
 } from 'lucide-react'
 import { Link, usePathname, useRouter } from '@/i18n/routing'
 import { useAuthStore } from '@/lib/store'
 import { usePremium } from '@/lib/hooks/use-premium'
-import { useLicenceCategories } from '@/lib/hooks/use-licence-categories'
 import { cn } from '@/lib/utils'
 import { Logo } from '@/components/brand/logo'
+import { LicenceSwitcher } from './licence-switcher'
 import { ThemeToggle } from './theme-toggle'
 import { LanguageSwitcher } from '@/components/language-switcher'
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet'
@@ -20,8 +20,6 @@ import {
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuLabel,
-  DropdownMenuRadioGroup,
-  DropdownMenuRadioItem,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu'
@@ -263,49 +261,6 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
           })}
         </div>
       </nav>
-    </div>
-  )
-}
-
-/** Licence category picker (e.g. Automobile, Motorcycle) stored per user. */
-function LicenceSwitcher({ onChanged }: { onChanged?: () => void }) {
-  const t = useTranslations('nav')
-  const router = useRouter()
-  const { categories, selected, selectedId, setSelectedId, isLoading } = useLicenceCategories()
-
-  return (
-    <div>
-      <p className="mb-2 px-3 text-xs font-semibold text-subtle-foreground">{t('licenceCategory')}</p>
-      <DropdownMenu>
-        <DropdownMenuTrigger asChild>
-          <button
-            type="button"
-            disabled={isLoading || categories.length === 0}
-            className="flex h-12 w-full items-center justify-between gap-2 rounded-xl border border-border bg-background px-3 text-left text-sm font-semibold transition-colors hover:bg-accent disabled:opacity-60"
-          >
-            <span className="truncate">{isLoading ? t('loading') : selected?.name ?? t('noLicenceCategories')}</span>
-            <ChevronDown className="size-4 shrink-0 text-muted-foreground" />
-          </button>
-        </DropdownMenuTrigger>
-        {categories.length > 0 && (
-          <DropdownMenuContent align="start" className="w-[var(--radix-dropdown-menu-trigger-width)]">
-            <DropdownMenuRadioGroup
-              value={selectedId ? String(selectedId) : ''}
-              onValueChange={(value) => {
-                const id = Number(value)
-                if (!Number.isFinite(id) || id === selectedId) return
-                setSelectedId(id)
-                onChanged?.()
-                router.push('/practice')
-              }}
-            >
-              {categories.map((c) => (
-                <DropdownMenuRadioItem key={c.id} value={String(c.id)}>{c.name}</DropdownMenuRadioItem>
-              ))}
-            </DropdownMenuRadioGroup>
-          </DropdownMenuContent>
-        )}
-      </DropdownMenu>
     </div>
   )
 }

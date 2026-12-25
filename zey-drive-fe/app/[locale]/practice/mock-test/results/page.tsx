@@ -231,8 +231,8 @@ function MockTestResultsContent() {
                     headingLevel="h3"
                   />
                 </article>
-                {(item.explanation || (item.sectionNumbers?.length ?? 0) > 0) && (
-                  <ExplanationCard explanation={item.explanation} sectionNumbers={item.sectionNumbers} />
+                {(item.explanation || (item.sections?.length ?? 0) > 0) && (
+                  <ExplanationCard explanation={item.explanation} sections={item.sections} />
                 )}
               </div>
             ))}

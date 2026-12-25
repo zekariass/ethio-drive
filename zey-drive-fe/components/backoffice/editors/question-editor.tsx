@@ -297,7 +297,7 @@ export function QuestionEditor({ initial }: Props) {
 
   const firstSection = sectionNumbers.get(form.sectionIds[0] ?? -1);
   const mediaPrefix = firstSection ? `questions/${firstSection}/` : 'questions/';
-  const linkedNumbers = form.sectionIds.map((id) => sectionNumbers.get(id)).filter((x): x is string => !!x);
+  const linkedSections = sections.filter((s) => form.sectionIds.includes(s.id)).map((s) => ({ id: s.id, number: s.number }));
   const editingSource = lang === 'am';
   const trStatus = (l: string) => translations?.find((t) => t.lang === l);
 
@@ -651,7 +651,7 @@ export function QuestionEditor({ initial }: Props) {
           </Panel>
           {showPreview && (
             <Panel title="Preview">
-              <QuestionPreview form={form} sectionNumbers={linkedNumbers} />
+              <QuestionPreview form={form} sections={linkedSections} />
             </Panel>
           )}
           {!isNew && history && (

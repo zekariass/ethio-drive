@@ -241,7 +241,7 @@ function PracticeRunner() {
 
       {answerError && <ErrorState title={answerError} />}
 
-      {answered && <ExplanationCard explanation={answered.result.explanation} sectionNumbers={answered.result.sectionNumbers} />}
+      {answered && <ExplanationCard explanation={answered.result.explanation} sections={answered.result.sections} />}
 
       <div className="flex items-center justify-between gap-3">
         <Button variant="outline" size="lg" onClick={() => setIndex(index - 1)} disabled={index === 0}>

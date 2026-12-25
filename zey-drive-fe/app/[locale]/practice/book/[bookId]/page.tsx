@@ -12,20 +12,16 @@ import { EmptyState, ErrorState } from '@/components/common/state-views'
 import { Skeleton } from '@/components/ui/skeleton'
 import { cn } from '@/lib/utils'
 
-function bySort(a: SectionNode, b: SectionNode) {
-  return (a.sort ?? 0) - (b.sort ?? 0) || a.number.localeCompare(b.number, undefined, { numeric: true })
-}
-
 function SectionTree({ nodes, depth = 0 }: { nodes: SectionNode[]; depth?: number }) {
   return (
     <ul className={cn(depth === 0 ? 'divide-y divide-border' : 'border-l border-border ms-5')}>
-      {[...nodes].sort(bySort).map((node) => (
+      {nodes.map((node) => (
         <li key={node.id}>
           <Link
             href={`/practice/book/section/${node.id}`}
             className="group flex items-start gap-3 px-4 py-3 hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
-            <span className="mt-0.5 w-14 shrink-0 text-sm font-bold tabular-nums text-muted-foreground">{node.number}</span>
+            <span className="mt-0.5 w-8 shrink-0 text-sm font-bold tabular-nums text-muted-foreground">{node.lesson}</span>
             <span className={cn('flex-1 leading-relaxed', depth === 0 ? 'font-bold' : 'font-medium', node.locked && 'text-muted-foreground')}>
               {node.title}
             </span>
