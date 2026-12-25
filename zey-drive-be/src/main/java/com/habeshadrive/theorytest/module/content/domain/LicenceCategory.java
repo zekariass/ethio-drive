@@ -23,6 +23,9 @@ import java.util.Set;
 @Builder
 public class LicenceCategory implements Translatable<LicenceCategoryTranslation> {
 
+    /** The "All" category: it turns the licence filter off, so it covers the whole question bank and book. */
+    public static final String ALL_CODE = "ALL";
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;

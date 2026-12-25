@@ -7,6 +7,7 @@ import com.habeshadrive.theorytest.module.assessment.dto.MockTestDtos.QuestionVi
 import com.habeshadrive.theorytest.module.content.domain.*;
 import com.habeshadrive.theorytest.module.content.repository.ExplanationRepository;
 import com.habeshadrive.theorytest.module.content.repository.OptionRepository;
+import com.habeshadrive.theorytest.module.content.service.LessonNumbers;
 import com.habeshadrive.theorytest.module.content.service.MediaService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
@@ -73,7 +74,7 @@ public class QuestionPresenter {
     }
 
     public String explanation(Explanation e) {
-        return e == null ? null : text.pick(e).get(ExplanationTranslation::getBody);
+        return e == null ? null : LessonNumbers.withoutSourceNote(text.pick(e).get(ExplanationTranslation::getBody));
     }
 
     private static String key(MediaAsset a) {

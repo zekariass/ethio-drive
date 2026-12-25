@@ -8,6 +8,7 @@ import com.habeshadrive.theorytest.module.content.domain.*;
 import com.habeshadrive.theorytest.module.content.repository.*;
 import com.habeshadrive.theorytest.module.content.service.ContentAccess;
 import com.habeshadrive.theorytest.module.content.service.ContentSettingsService;
+import com.habeshadrive.theorytest.module.content.service.LessonNumbers;
 import com.habeshadrive.theorytest.module.content.service.MarkdownDialect;
 import com.habeshadrive.theorytest.module.content.service.PublicContentService;
 import lombok.RequiredArgsConstructor;
@@ -122,7 +123,8 @@ public class PackBuilder {
         for (Question q : questions) {
             Localized<QuestionTranslation> t = pick(q, lang);
             Explanation e = explanations.get(q.getId());
-            String explanation = e == null ? null : pick(e, lang).get(ExplanationTranslation::getBody);
+            String explanation = e == null ? null
+                    : LessonNumbers.withoutSourceNote(pick(e, lang).get(ExplanationTranslation::getBody));
             media.addAll(MarkdownDialect.mediaKeys(explanation));
             String qMedia = key(q.getMediaAsset());
             if (qMedia != null) {

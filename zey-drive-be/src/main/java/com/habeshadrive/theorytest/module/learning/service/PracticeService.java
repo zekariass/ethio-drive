@@ -10,8 +10,10 @@ import com.habeshadrive.theorytest.module.assessment.service.MockDrawService;
 import com.habeshadrive.theorytest.module.assessment.service.QuestionPresenter;
 import com.habeshadrive.theorytest.module.content.domain.*;
 import com.habeshadrive.theorytest.module.content.repository.CategoryRepository;
+import com.habeshadrive.theorytest.module.content.repository.LicenceCategoryRepository;
 import com.habeshadrive.theorytest.module.content.repository.QuestionRepository;
 import com.habeshadrive.theorytest.module.content.service.ContentAccess;
+import com.habeshadrive.theorytest.module.content.service.LessonNumbers;
 import com.habeshadrive.theorytest.module.learning.domain.QuestionFlag;
 import com.habeshadrive.theorytest.module.learning.domain.RevisionAttempt;
 import com.habeshadrive.theorytest.module.learning.domain.RevisionSession;
@@ -42,6 +44,8 @@ public class PracticeService {
 
     private final QuestionRepository questionRepository;
     private final CategoryRepository categoryRepository;
+    private final LicenceCategoryRepository licenceCategoryRepository;
+    private final LessonNumbers lessonNumbers;
     private final RevisionAttemptRepository attemptRepository;
     private final RevisionSessionRepository sessionRepository;
     private final QuestionFlagRepository flagRepository;
@@ -54,6 +58,7 @@ public class PracticeService {
     /** Published questions of a topic (a level-1 topic includes its children), options shuffled per question rules. */
     @Transactional(readOnly = true)
     public TopicQuestions topicQuestions(UUID userId, Long topicId, Long licenceCategoryId, boolean shuffle) {
+        Long filter = licenceCategoryRepository.contentFilter(licenceCategoryId);
         Category topic = categoryRepository.findByIdAndDeletedAtIsNull(topicId)
                 .filter(ContentAccess::topicLive)
                 .orElseThrow(() -> new ResourceNotFoundException("Topic " + topicId + " not found"));
@@ -64,7 +69,7 @@ public class PracticeService {
         ids.add(topic.getId());
         if (topic.getParentCategory() == null) {
             categoryRepository.findByParentCategoryIdAndActiveTrueAndDeletedAtIsNull(topic.getId()).stream()
-                    .filter(c -> ContentAccess.topicAvailable(c, licenceCategoryId))
+                    .filter(c -> ContentAccess.topicAvailable(c, filter))
                     .forEach(c -> ids.add(c.getId()));
         }
         List<Question> questions = new ArrayList<>(questionRepository.findPublishedByTopicIds(ids));
@@ -139,7 +144,8 @@ public class PracticeService {
         }
         Explanation e = presenter.explanations(List.of(q.getId())).get(q.getId());
         return AnswerResult.builder().isCorrect(correct).correctOptionId(correctId).explanation(presenter.explanation(e))
-                .sectionNumbers(q.getSections().stream().map(BookSection::getNumber).sorted().toList()).build();
+                .sectionNumbers(q.getSections().stream().map(BookSection::getNumber).sorted().toList())
+                .sections(LessonNumbers.refs(q.getSections(), lessonNumbers.all())).build();
     }
 
     /** Per-topic progress: distinct questions answered, answered correctly, and published total. */

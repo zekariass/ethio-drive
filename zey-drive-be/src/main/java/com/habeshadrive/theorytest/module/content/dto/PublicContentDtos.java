@@ -27,21 +27,26 @@ public final class PublicContentDtos {
 
     @Builder
     @JsonInclude(JsonInclude.Include.NON_NULL)
-    public record SectionNode(Long id, Long bookId, Long parentId, String number, String title, Integer sort,
-                              Boolean isFree, Boolean locked, List<Long> licenceCategoryIds, Boolean fallback,
+    public record SectionNode(Long id, Long bookId, Long parentId, String number, Integer lesson, String title,
+                              Integer sort, Boolean isFree, Boolean locked, List<Long> licenceCategoryIds, Boolean fallback,
                               List<SectionNode> children) {
     }
 
     @Builder
     @JsonInclude(JsonInclude.Include.NON_NULL)
-    public record SectionView(Long id, Long bookId, String bookCode, Long parentId, String number, String title,
+    public record SectionView(Long id, Long bookId, String bookCode, String bookNumber, Long parentId,
+                              String number, Integer lesson, String title,
                               Integer sort, Boolean isFree, Boolean locked, String bodyMd, String mediaBaseUrl,
                               Long questionCount, List<Long> topicIds, SectionRef previous, SectionRef next,
                               Boolean fallback) {
     }
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
-    public record SectionRef(Long id, String number, String title) {
+    public record SectionRef(Long id, String number, Integer lesson, String title) {
+    }
+
+    /** Where a question or sign is taught: "Chapter {bookNumber} · Lesson {lesson}". */
+    public record LessonRef(Long id, String bookNumber, Integer lesson) {
     }
 
     @Builder
@@ -53,7 +58,8 @@ public final class PublicContentDtos {
     @Builder
     @JsonInclude(JsonInclude.Include.NON_NULL)
     public record SignView(Long id, Long categoryId, String code, String name, String description, String mediaKey,
-                           String mediaUrl, Long sectionId, String sectionNumber, Integer sort, Boolean fallback,
+                           String mediaUrl, Long sectionId, String sectionNumber, LessonRef section,
+                           Integer sort, Boolean fallback,
                            Boolean isFree, Boolean locked) {
     }
 

@@ -2,6 +2,7 @@ package com.habeshadrive.theorytest.module.learning.dto;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.habeshadrive.theorytest.module.assessment.dto.MockTestDtos.QuestionView;
+import com.habeshadrive.theorytest.module.content.dto.PublicContentDtos.LessonRef;
 import lombok.Builder;
 
 import java.time.Instant;
@@ -19,7 +20,8 @@ public final class PracticeDtos {
 
     @Builder
     @JsonInclude(JsonInclude.Include.NON_NULL)
-    public record AnswerResult(boolean isCorrect, Long correctOptionId, String explanation, List<String> sectionNumbers) {
+    public record AnswerResult(boolean isCorrect, Long correctOptionId, String explanation, List<String> sectionNumbers,
+                               List<LessonRef> sections) {
     }
 
     @Builder

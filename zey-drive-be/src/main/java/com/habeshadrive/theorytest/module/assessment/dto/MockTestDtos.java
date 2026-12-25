@@ -1,6 +1,7 @@
 package com.habeshadrive.theorytest.module.assessment.dto;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
+import com.habeshadrive.theorytest.module.content.dto.PublicContentDtos.LessonRef;
 import lombok.Builder;
 
 import java.time.Instant;
@@ -45,7 +46,8 @@ public final class MockTestDtos {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     public record ResultItem(int order, Long questionId, String text, String mediaKey, String mediaUrl, String type,
                              Long topicId, List<OptionView> options, Long selectedOptionId, Long correctOptionId,
-                             boolean isCorrect, String explanation, List<String> sectionNumbers) {
+                             boolean isCorrect, String explanation, List<String> sectionNumbers,
+                             List<LessonRef> sections) {
     }
 
     @Builder

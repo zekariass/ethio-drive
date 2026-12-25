@@ -31,4 +31,9 @@ public interface LicenceCategoryRepository extends JpaRepository<LicenceCategory
     Optional<LicenceCategory> findByJurisdictionIdAndIsDefaultTrue(Long jurisdictionId);
     
     boolean existsByJurisdictionIdAndIsDefaultTrueAndIdNot(Long jurisdictionId, Long id);
+
+    /** The id to filter content by: null (no filter) for "All" and for no category, else the category itself. */
+    default Long contentFilter(Long id) {
+        return id == null || findById(id).filter(lc -> LicenceCategory.ALL_CODE.equals(lc.getCode())).isPresent() ? null : id;
+    }
 }

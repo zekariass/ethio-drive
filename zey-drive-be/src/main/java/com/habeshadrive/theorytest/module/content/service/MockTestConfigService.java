@@ -9,6 +9,7 @@ import com.habeshadrive.theorytest.module.subscription.service.FreeUsageService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
+import java.util.Optional;
 import java.util.UUID;
 
 @Slf4j
@@ -24,12 +25,21 @@ public class MockTestConfigService {
      */
     @org.springframework.transaction.annotation.Transactional
     public MockTestConfigResponse getConfigByJurisdictionAndLicenceCategory(UUID userId, Long jurisdictionId, Long licenceCategoryId) {
-        MockTestConfig config = mockTestConfigRepository.findByJurisdictionIdAndLicenceCategoryIdAndActiveTrue(jurisdictionId, licenceCategoryId)
+        MockTestConfig config = resolve(jurisdictionId, licenceCategoryId)
                 .orElseThrow(() -> new ResourceNotFoundException("MockTestConfig", "jurisdictionId and licenceCategoryId", 
                         jurisdictionId + ", " + licenceCategoryId));
 
         UserFreeUsage userFreeUsage = freeUsageService.getOrCreateUserFreeUsage(userId, jurisdictionId);
         return toPublicResponse(config, userFreeUsage);
+    }
+
+    /**
+     * The rules a mock test of this licence category uses (CONTRACT §5): its own active configuration, else the default
+     * category's, else the first active one by category order. The app picks the same way (contentRepo getMockConfig).
+     */
+    public Optional<MockTestConfig> resolve(Long jurisdictionId, Long licenceCategoryId) {
+        return mockTestConfigRepository.findByJurisdictionIdAndLicenceCategoryIdAndActiveTrue(jurisdictionId, licenceCategoryId)
+                .or(() -> mockTestConfigRepository.findActiveDefaultFirst(jurisdictionId).stream().findFirst());
     }
 
     /**

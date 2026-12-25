@@ -18,6 +18,8 @@ import com.habeshadrive.theorytest.module.content.domain.*;
 import com.habeshadrive.theorytest.module.content.repository.*;
 import com.habeshadrive.theorytest.module.content.service.ContentAccess;
 import com.habeshadrive.theorytest.module.content.service.ContentSettingsService;
+import com.habeshadrive.theorytest.module.content.service.LessonNumbers;
+import com.habeshadrive.theorytest.module.content.service.MockTestConfigService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.data.domain.Page;
@@ -47,6 +49,8 @@ public class MockTestService {
     private final MockTestRepository mockTestRepository;
     private final MockTestItemRepository itemRepository;
     private final MockTestConfigRepository configRepository;
+    private final MockTestConfigService configService;
+    private final LessonNumbers lessonNumbers;
     private final LicenceCategoryRepository licenceCategoryRepository;
     private final QuestionRepository questionRepository;
     private final CategoryRepository categoryRepository;
@@ -257,6 +261,7 @@ public class MockTestService {
         Map<Long, List<Option>> options = presenter.options(qids);
         Map<Long, Explanation> explanations = presenter.explanations(qids);
         Map<Long, Long> correct = gradingService.correctOptions(qids);
+        Map<Long, LessonNumbers.Lesson> lessons = lessonNumbers.all();
         List<ResultItem> out = new ArrayList<>();
         for (MockTestItem i : items) {
             Question q = i.getQuestion();
@@ -268,6 +273,7 @@ public class MockTestService {
                     .correctOptionId(correct.get(q.getId())).isCorrect(Boolean.TRUE.equals(i.getIsCorrect()))
                     .explanation(presenter.explanation(explanations.get(q.getId())))
                     .sectionNumbers(q.getSections().stream().map(BookSection::getNumber).sorted().toList())
+                    .sections(LessonNumbers.refs(q.getSections(), lessons))
                     .build());
         }
         return ResultView.builder().sessionId(t.getId()).licenceCategoryId(t.getLicenceCategory().getId())
@@ -315,12 +321,10 @@ public class MockTestService {
                 .orElseThrow(() -> new ResourceNotFoundException("Mock test " + id + " not found"));
     }
 
-    /** The licence category's active config, else the default licence category's (CONTRACT §5). */
+    /** The licence category's active config, else the fallback of {@link MockTestConfigService#resolve} (CONTRACT §5). */
     private MockTestConfig config(LicenceCategory lc) {
         Long jurisdictionId = settings.defaultJurisdiction().getId();
-        return configRepository.findByJurisdictionIdAndLicenceCategoryIdAndActiveTrue(jurisdictionId, lc.getId())
-                .or(() -> licenceCategoryRepository.findByJurisdictionIdAndIsDefaultTrue(jurisdictionId)
-                        .flatMap(d -> configRepository.findByJurisdictionIdAndLicenceCategoryIdAndActiveTrue(jurisdictionId, d.getId())))
+        return configService.resolve(jurisdictionId, lc.getId())
                 .orElseThrow(() -> new ResourceNotFoundException("No active mock test configuration for " + lc.getCode()));
     }
 
