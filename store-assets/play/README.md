@@ -1,4 +1,8 @@
-# Google Play screenshots
+# Google Play listing
+
+The description text, with the disclaimer and source links that Google requires, is in [`listing.md`](listing.md). The rest of this file is about the screenshots.
+
+## Screenshots
 
 `screenshots/` holds the finished set: 8 screens for each slot, all 24-bit PNG without transparency, under 8 MB each.
 

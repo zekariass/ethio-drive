@@ -604,7 +604,9 @@ Follow `deploy/README.md` sections 0–5 (DNS, `server-setup.sh`, `.env` and `ba
 6. Install from the Play internal-testing link and check sign-in (phone, Google, email code), a practice session, a mock test, the paywall and an offline restart.
 7. Commit the version bump and the bundled pack, and add a `WORKLOG.md` entry.
 
-Store listing material: screenshots in `store-assets/play/screenshots/` (see `store-assets/play/README.md`), current review notes in `zey-drive-mobile/review_information.md`.
+Store listing material: the description text in `store-assets/play/listing.md` (English and Amharic), screenshots in `store-assets/play/screenshots/` (see `store-assets/play/README.md`), current review notes in `zey-drive-mobile/review_information.md`.
+
+**Google's rule for government information.** On 2026-12-25 Google Play rejected the app (*Misleading Claims, Missing Source Link for Government Information*) because the full description had no links to the sources. The description, the app (Profile → About, Acknowledgements, sign-in, chapter pages) and the website footer now say that Zey Drive is not a government app and link to the laws on `justice.gov.et`. Keep both, open the links before each submission, and never call our app, book or questions "official" in any language; `lawSources.test.ts` checks the texts and that the link lists match. `mot.gov.et` is the Ministry of Tourism, not transport.
 
 If you change `CONTENT_MIN_APP_VERSION` on the backend, older apps stop receiving new content packs: only raise it when a pack truly needs a newer app.
 
