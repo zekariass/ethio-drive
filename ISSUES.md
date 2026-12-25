@@ -32,7 +32,7 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [ ] **Junction distances in 1.1.3 (p.21).** The 50 m and 30 m figures don't agree. Check them before writing questions.
 - [x] **Police hand signals in 1.1.4.2.** Confirmed correct by the owner on 2026-12-17; facts F02–F10 confirmed and q-1.1.4.2-004..010 published (release v22).
 - [ ] **Pictures 20 and 23 (motorcycle riders, `media/figures/1.1.4/20.jpg`, `23.jpg`) show a motorcycle that looks like a skull.** The rider and arm are clear. Regenerate them (source: `materials/1.1.4-images/`).
-- [ ] **Sign image `zey-drive-content/media/signs/1.1.2/25.png` (r-25, customs checkpoint): replaced, not live yet.** On 2026-12-23 the owner's new picture ("Toll / Customs" in English, no Ethiopic text) replaced it in both copies (`zey-drive-content/media/` and the app's `assets/content/media/`). Still to do: import it on the server and publish a content release (phones and the website then show it); `scripts/sync-content-pack.js` before the next store build updates its checksum in the app.
+- [x] **Sign image `zey-drive-content/media/signs/1.1.2/25.png` (r-25, customs checkpoint): replaced and live (2026-12-25).** The owner's new picture ("Toll / Customs" in English, no Ethiopic text) was imported on the server and published with content release v8. App 1.0.2 already has the same picture.
 - [ ] **Missing figures in chapter 1:**
   - (1.1.3 is done: 20 pictures in the book and 21 picture questions, 2026-12-17.)
   - (1.1.4 is done: 23 pictures in the book and 23 picture questions, 2026-12-17.)
