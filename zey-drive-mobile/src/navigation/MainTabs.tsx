@@ -10,6 +10,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { useAuthStore } from "@/store/auth";
 import { fonts } from "@/config/theme";
+import { licenceTabRoute, signInRoute, type LicenceTabName } from "./tabGates";
 import type { MainTabParamList } from "./types";
 
 const Tab = createBottomTabNavigator<MainTabParamList>();
@@ -24,11 +25,28 @@ function tabIcon(Glyph: LucideIcon) {
 function authGate({ navigation }: { navigation: { navigate: (name: string) => void } }) {
   return {
     tabPress: (e: { preventDefault: () => void }) => {
-      const { isAuthenticated, userType } = useAuthStore.getState();
-      if (!isAuthenticated) {
+      const auth = useAuthStore.getState();
+      if (!auth.isAuthenticated) {
         e.preventDefault();
-        navigation.navigate(userType === "guest" ? "SignUpScreen" : "SignInScreen");
+        navigation.navigate(signInRoute(auth).name);
       }
+    },
+  };
+}
+
+/** Shows the licence grid (or sign-in, when the tab needs it) before a tab that follows the licence. */
+function licenceGate({
+  navigation,
+  route,
+}: {
+  navigation: { navigate: (name: string, params?: object) => void };
+  route: { name: string };
+}) {
+  return {
+    tabPress: (e: { preventDefault: () => void }) => {
+      e.preventDefault();
+      const target = licenceTabRoute(route.name as LicenceTabName, useAuthStore.getState());
+      navigation.navigate(target.name, "params" in target ? target.params : undefined);
     },
   };
 }
@@ -68,18 +86,19 @@ export function MainTabs() {
         name="Learn"
         component={LibraryScreen}
         options={{ title: t("tabs.learn"), tabBarIcon: tabIcon(BookOpen) }}
+        listeners={licenceGate}
       />
       <Tab.Screen
         name="Practice"
         component={PracticeHomeScreen}
         options={{ title: t("tabs.practice"), tabBarIcon: tabIcon(ListChecks) }}
-        listeners={authGate}
+        listeners={licenceGate}
       />
       <Tab.Screen
         name="Mock"
         component={MockStartScreen}
         options={{ title: t("tabs.mock"), tabBarIcon: tabIcon(ClipboardCheck) }}
-        listeners={authGate}
+        listeners={licenceGate}
       />
       <Tab.Screen
         name="Profile"

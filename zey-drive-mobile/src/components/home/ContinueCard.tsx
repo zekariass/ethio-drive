@@ -6,7 +6,7 @@ import { Card, IconTile, ProgressBar, Skeleton, Text } from "@/components/ui";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import type { ReadingResume } from "@/hooks/useLearningStats";
 import { useLocalQuery, userRepo } from "@/offline";
-import { goToTab } from "@/navigation/helpers";
+import { chooseLicenceThen } from "@/navigation/helpers";
 import type { AppNavigation } from "@/navigation/types";
 
 interface ResumeTarget {
@@ -76,7 +76,7 @@ export function ContinueCard({ readingResume }: { readingResume: ReadingResume |
       title: t("home.continueReading"),
       meta: t("home.continueReadingMeta"),
       progress: null,
-      onPress: () => goToTab(navigation, "Learn"),
+      onPress: () => chooseLicenceThen(navigation, "Learn"),
     };
   }
 

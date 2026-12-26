@@ -1,4 +1,5 @@
 import { CommonActions } from "@react-navigation/native";
+import type { LicenceTabName } from "./tabGates";
 import type { MainTabName } from "./types";
 
 type Navigator = {
@@ -9,6 +10,11 @@ type Navigator = {
 /** Switch to a bottom tab from anywhere. */
 export function goToTab(navigation: unknown, tab: MainTabName): void {
   (navigation as { navigate: (name: string, params?: object) => void }).navigate("Tabs", { screen: tab });
+}
+
+/** Open a tab whose content follows the licence category: the licence grid comes first. */
+export function chooseLicenceThen(navigation: unknown, next: LicenceTabName): void {
+  (navigation as { navigate: (name: string, params?: object) => void }).navigate("ChooseLicence", { next });
 }
 
 /** Action that clears the stack and lands on the Home tab (e.g. after sign-in). */

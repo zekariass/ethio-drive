@@ -12,6 +12,7 @@ import {
   EmailInputScreen,
   OtpVerificationScreen,
 } from "@/screens/auth";
+import { ChooseLicenceScreen } from "@/screens/licence";
 import { MissingLicenceCategoryScreen } from "@/screens/question-bank";
 import { LibraryScreen, BookTocScreen, SectionReaderScreen, ContentSearchScreen, BookmarksScreen } from "@/screens/learn";
 import { SignCategoriesScreen, SignListScreen, SignDetailScreen } from "@/screens/signs";
@@ -61,6 +62,7 @@ export function RootStack({ signInRequired = false }: RootStackProps = {}) {
       }}
     >
       <Stack.Screen name="Tabs" component={MainTabs} />
+      <Stack.Screen name="ChooseLicence" component={ChooseLicenceScreen} />
 
       {/* Learn (offline) */}
       <Stack.Screen name="Library" component={LibraryScreen} />

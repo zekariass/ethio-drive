@@ -2,6 +2,7 @@ import type { NavigatorScreenParams } from "@react-navigation/native";
 import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import type { SubmitMockTestAnswersResponse } from "@/types/mock-test";
 import type { TrafficSignDetailParams } from "@/types/traffic-signs";
+import type { LicenceTabName } from "./tabGates";
 
 /*
  * Navigation map (M-1):
@@ -17,6 +18,8 @@ import type { TrafficSignDetailParams } from "@/types/traffic-signs";
  *
  * `navigation.navigate("<RootRoute>")` works from any screen because
  * navigate bubbles up to the root stack.
+ * Opening Learn, Practice or Mock from the tab bar or a Home tile goes through ChooseLicence
+ * (see `./tabGates`); links that continue something already chosen go straight to the tab.
  * To switch tab use `navigation.navigate("Tabs", { screen: "Practice" })`
  * or the helpers in `./helpers`.
  */
@@ -54,6 +57,8 @@ export type MainTabName = keyof MainTabParamList;
 
 export type RootStackParamList = {
   Tabs: NavigatorScreenParams<MainTabParamList> | undefined;
+  /** Licence category grid; `next` is the tab it opens after the choice (none: just go back). */
+  ChooseLicence: { next?: LicenceTabName } | undefined;
 
   // ── Learn (offline, content.db) ─────────────────────────────────────
   /** Book library (also the Learn tab). */

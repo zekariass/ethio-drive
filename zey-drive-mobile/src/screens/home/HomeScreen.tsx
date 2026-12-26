@@ -26,7 +26,7 @@ import { useHomeLanguages } from "@/hooks/useHomeLanguages";
 import { useAuthStore } from "@/store/auth";
 import { isTopicLocked, runSync, startPractice, useActiveLicenceCategory, useEntitlement, useLocalQuery } from "@/offline";
 import { useLanguageStore } from "@/store/language";
-import { goToTab } from "@/navigation/helpers";
+import { chooseLicenceThen, goToTab } from "@/navigation/helpers";
 import type { AppNavigation } from "@/navigation/types";
 
 function greetingKey(hour: number): string {
@@ -126,13 +126,13 @@ export function HomeScreen() {
     (key: QuickActionKey) => {
       switch (key) {
         case "read":
-          goToTab(navigation, "Learn");
+          chooseLicenceThen(navigation, "Learn");
           return;
         case "practice":
-          if (requireAuth()) goToTab(navigation, "Practice");
+          if (requireAuth()) chooseLicenceThen(navigation, "Practice");
           return;
         case "mock":
-          if (requireAuth()) goToTab(navigation, "Mock");
+          if (requireAuth()) chooseLicenceThen(navigation, "Mock");
           return;
         case "signs":
           navigation.navigate("SignCategories");

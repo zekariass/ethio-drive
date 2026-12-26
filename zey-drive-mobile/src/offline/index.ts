@@ -64,5 +64,5 @@ export {
   MockUnavailableError,
   PRACTICE_SESSION_SIZE,
 } from "./services";
-export { useActiveLicenceCategory } from "./useLicence";
+export { ALL_LICENCES_CODE, useActiveLicenceCategory } from "./useLicence";
 export type { ActiveLicence } from "./useLicence";
