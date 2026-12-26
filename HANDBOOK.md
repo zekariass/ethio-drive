@@ -50,7 +50,7 @@ Written 2026-12-23. Facts that change often (release numbers, counts, open items
 **Status at the time of writing (2026-12-23):**
 
 - Backend and website are **live** on one VPS since 2026-12-21.
-- Android app 1.0.0 (versionCode 3) is on the Google Play **internal testing** track (submitted 2026-12-22). Version 1.0.2 (versionCode 5) was submitted to the same track on 2026-12-25.
+- Android app 1.0.0 (versionCode 3) is on the Google Play **internal testing** track (submitted 2026-12-22). Version 1.0.2 (versionCode 5) followed on 2026-12-25 and 1.0.3 (versionCode 6) on 2026-12-26.
 - Production content release is **v8** (2026-12-25).
 - Online payment (ArifPay) is off; manual transfer with Veritas is on.
 
@@ -414,7 +414,7 @@ Expo SDK 54, React Native 0.81.5 (New Architecture on), React 19.1, TypeScript, 
 ### 8.2 Identity and versions
 
 - Name **Zey Drive**, slug `zey-drive`, Android package and iOS bundle id `com.zeydrive.app`, link schemes `zeydrive://` and `ethiodrive://` (kept for old builds).
-- `app.json` `version` is the user-visible version (**1.0.1** at the time of writing). The rule agreed with the owner: raise it by 0.01 for each new store build (1.0.1 → 1.0.2 …).
+- `app.json` `version` is the user-visible version (**1.0.3** at the time of writing). The rule agreed with the owner: raise it by 0.01 for each new store build (1.0.1 → 1.0.2 …).
 - `versionCode` / `buildNumber` are **not** in `app.json`: `eas.json` uses `appVersionSource: remote` and `autoIncrement`, so EAS assigns them (versionCode 3 was the first successful build).
 
 ### 8.3 Code layout (`src/`)
@@ -672,7 +672,7 @@ At the time of writing. The full backlog is `ISSUES.md`; the latest state is at 
 
 ### App and store
 
-- App 1.0.1 (email sign-in, mistake-review pictures, Google error code) is not yet built or submitted.
+- App 1.0.3 is on the internal testing track (2026-12-26) and still has to be tried on a phone from the Play install.
 - Google sign-in on Android works from the store build. If Play ever adds a new signing key, its SHA-1 needs an Android OAuth client in Google Cloud, or Google sign-in breaks for that build.
 - iOS: no iOS Google client, no App Store Connect app; `eas.json` still has the old Apple ids. Apple's in-app purchase rules are a risk for selling access outside the App Store: Android first.
 - Phones that ever installed a developer build with a higher pack version (v15) won't accept production packs: reinstall them.
@@ -909,11 +909,11 @@ When: you work from the repository and the server, or the browser upload fails (
 
 ### 19.12 Make someone content staff or admin
 
-Not yet tried end to end in production (at the time of writing). Staff sign in with email and password; the email-code sign-in refuses staff accounts.
+Not yet tried end to end in production (at the time of writing). There is no separate admin registration: a person creates a normal account and an existing admin changes its role. Staff can sign in with Google, phone, or email and password; the email-code sign-in refuses staff accounts. Locked out of the admin account: §19.23.
 
-1. The person signs in once at `https://www.zeydrive.com/en/login` with **their email** and the 6-digit code they receive. This creates a normal account.
-2. An admin opens Backoffice → **Users**, searches for that email, opens the user, **Role** → `data_entry` (content staff) or `admin` → **Change role**.
-3. The person signs out, goes to the login page, enters the email: it now asks for a password. They choose **Forgot password**, open the email, set a password, and sign in. The backoffice is at `/en/backoffice`.
+1. The person signs in once at `https://www.zeydrive.com/en/login` with Google, their phone number, or their email and the 6-digit code they receive. This creates a normal account.
+2. An admin opens Backoffice → **Users**, finds the account, opens it, **Role** → `data_entry` (content staff) or `admin` → **Change role**.
+3. The person signs out and signs in again. With Google or phone they sign in as before. With email, the login page now asks for a password: they choose **Forgot password**, open the email, set a password, and sign in. The backoffice is at `/en/backoffice`.
 4. Check: content staff see only the Content menu; they cannot publish releases or open billing.
 5. To remove access: set the role back to `student`, or **Deactivate** the account (takes effect immediately).
 
@@ -1005,3 +1005,24 @@ When: a deploy fails with `Permission denied`, `Host key verification failed` or
 3. Enter the **reason** and the **refund transfer reference** → **Record refund**. It cannot be undone.
 4. The box that appears says what changed: access ended, or shortened (only this payment's time is removed when other payments extended the same access), or unchanged (for example a month bought while the learner already had lifetime); and whether the partner's commission was cancelled. If the commission was **already paid**, recover it from the partner by hand.
 5. The learner's app may keep premium offline until its current offline pass ends (at most the package's offline days); it is not renewed. Refunded payments are listed under the filter *Refunded* and are not counted as revenue.
+
+### 19.23 Get back into the backoffice (forgotten admin password)
+
+Use when nobody can sign in as admin. Try in this order.
+
+1. **Look it up.** *On the server:* `cat /opt/zeydrive/admin-password.txt` (the bootstrap admin, `admin@zeydrive.com`). It is out of date if the password was changed later without updating the file. Do not copy the password into the repository, a ticket or a chat.
+2. **Forgot password.** On the login page choose **Staff sign-in with email** → **Forgot password** and enter the admin's email. The reset link goes to that address, so this works only if it receives mail (not checked for `admin@zeydrive.com`).
+3. **Another admin account**, if there is one, can do everything the bootstrap admin can.
+4. **Last resort: give your own account the admin role in the database.** Sign in to the website once as a normal user. Then, *on the server:*
+   ```bash
+   cd /opt/zeydrive/app/deploy
+   docker compose exec db psql -U zeydrive zeydrive
+   ```
+   At the `psql` prompt, with your own email (for a phone account match on `phone_number`, written `251…`):
+   ```sql
+   UPDATE users SET role = 'admin'
+   WHERE lower(email) = lower('you@example.com') AND deleted_at IS NULL;
+   ```
+   It must report `UPDATE 1`. Type `\q`, sign out of the website and sign in again. Add a WORKLOG entry.
+
+To avoid needing step 4, keep a second admin account that signs in with your own Google account or phone.
