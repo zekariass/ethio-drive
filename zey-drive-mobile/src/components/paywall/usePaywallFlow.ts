@@ -12,7 +12,7 @@ import {
   checkBackendSubscription,
   getCurrentUserId,
 } from "@/services/subscriptionService";
-import { createOnlinePayment, fetchAvailablePackages, getPaymentStatus } from "@/api/billing";
+import { createOnlinePayment, fetchAvailablePackages, getPaymentStatus, requestPaymentReview } from "@/api/billing";
 import {
   fetchReferralQuote,
   normaliseReferralCode,
@@ -32,11 +32,14 @@ import {
   sortMethods,
   classifyPaymentStatus,
   defaultPackage,
+  receiptError,
   sortPackages,
   validateVerification,
+  visibleParams,
   type PayOption,
   type PaywallPackage,
 } from "./paywallUtils";
+import { receiptRefusal } from "./receiptReference";
 
 type PaywallNav = NativeStackNavigationProp<RootStackParamList>;
 
@@ -135,6 +138,10 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
   const [referralChecking, setReferralChecking] = useState(false);
   const [referralError, setReferralError] = useState<ReferralReason | "ERROR" | null>(null);
 
+  /** A refused transfer the learner may send for a manual check ("Ask us to check"). */
+  const [reviewableRef, setReviewableRef] = useState<string | null>(null);
+  const [requestingReview, setRequestingReview] = useState(false);
+
   /** Payment reference (or numeric id) being polled. */
   const [pollRef, setPollRef] = useState<string | null>(null);
   /** Bumped by "check again" to restart a finished poll. */
@@ -149,7 +156,8 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
   flowStateRef.current = flowState;
   const handledRefRef = useRef<string | null>(null);
 
-  const fail = useCallback((code: string, message: string | null) => {
+  const fail = useCallback((code: string, message: string | null, reviewable: string | null = null) => {
+    setReviewableRef(reviewable);
     setErrorCode(code);
     setErrorMessage(message);
     setFlowState("error");
@@ -401,7 +409,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
 
   const executeManualSubmit = useCallback(async () => {
     if (!selectedMethod || !selectedPackage) return;
-    const params = selectedMethod.verificationParams ?? [];
+    const params = visibleParams(selectedMethod, verificationData);
     if (params.length === 0) return;
 
     // First param is always the primary reference number sent to the API; the rest go in verificationData.
@@ -433,19 +441,20 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
         submittedAt: result.submittedAt ?? new Date().toISOString(),
       });
 
+      const reviewable = result.canRequestReview ? result.paymentReference : null;
       if (classifyPaymentStatus(result.status) === "success") {
         await completePurchase();
       } else if (result.status === "review_required") {
         setReviewMessage(result.message);
         setFlowState("reviewRequired");
       } else if (result.status === "failed") {
-        fail(BILLING_ERROR.VERIFICATION_FAILED, result.failureReason ?? result.message ?? null);
+        fail(BILLING_ERROR.VERIFICATION_FAILED, result.failureReason ?? result.message ?? null, reviewable);
       } else if (result.status === "verification_pending" && result.failureReason?.startsWith("verifier_")) {
         // The verifier is down or out of credit: the payment waits for an admin, like review_required.
         setReviewMessage(result.message);
         setFlowState("reviewRequired");
       } else if (result.status === "expired") {
-        fail(BILLING_ERROR.PAYMENT_EXPIRED, result.message ?? null);
+        fail(BILLING_ERROR.PAYMENT_EXPIRED, result.message ?? null, reviewable);
       } else {
         // initiated / pending / verification_pending → poll
         pollKindRef.current = "manual";
@@ -453,6 +462,14 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
         setFlowState("polling");
       }
     } catch (err) {
+      const receipt = receiptRefusal(err);
+      if (receipt) {
+        // Nothing was created: back to the form, with the message under the field.
+        setFieldErrors(receiptError(receipt, params, t));
+        setFlowState("manualVerification");
+        haptics.error();
+        return;
+      }
       const refusal = referralRefusalReason(err);
       if (refusal) {
         // Nothing was created: the code stopped working. Show the full price before they send again.
@@ -468,12 +485,12 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
 
   const submitManual = useCallback(async () => {
     if (!selectedMethod || !selectedPackage) return;
-    const params = selectedMethod.verificationParams ?? [];
+    const params = visibleParams(selectedMethod, verificationData);
     if (params.length === 0) {
       Alert.alert(t("subscriptions.error"), t("paywall.validation.noParams"));
       return;
     }
-    const errors = validateVerification(params, verificationData, t);
+    const errors = validateVerification(params, verificationData, t, selectedMethod.verificationRail);
     setFieldErrors(errors);
     if (Object.keys(errors).length > 0) {
       haptics.error();
@@ -488,6 +505,31 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
     await executeManualSubmit();
   }, [selectedMethod, selectedPackage, verificationData, isGuest, t, executeManualSubmit]);
 
+  /** "Ask us to check": an admin looks for the money; the payment then waits like any other review. */
+  const requestReview = useCallback(
+    async (note: string) => {
+      if (!reviewableRef) return;
+      setRequestingReview(true);
+      try {
+        await requestPaymentReview(reviewableRef, note);
+        setReviewableRef(null);
+        setReviewMessage(null);
+        setFlowState("reviewRequired");
+        haptics.success();
+        queryClient.invalidateQueries({ queryKey: ["payments"] }).catch(() => {});
+      } catch (err) {
+        haptics.error();
+        Alert.alert(
+          t("subscriptions.error"),
+          t(httpStatus(err) === 429 ? "paywall.askReview.limit" : "paywall.askReview.failed"),
+        );
+      } finally {
+        setRequestingReview(false);
+      }
+    },
+    [reviewableRef, t],
+  );
+
   // ── Poll a payment (GET /v1/billing/payments/{reference}, every 3 s for up to 3 min) ──
   const pollActive = flowState === "polling";
   useEffect(() => {
@@ -500,10 +542,12 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
         if (cancelled) return;
         let status: string;
         let failureReason: string | null = null;
+        let reviewable: string | null = null;
         try {
           const detail = await getPaymentStatus(pollRef);
           status = detail.status;
           failureReason = detail.failureReason ?? null;
+          reviewable = detail.canRequestReview ? detail.paymentReference : null;
           // Opened from the Home banner: no submission on this screen, so describe it from the server.
           setReviewSummary(
             (prev) =>
@@ -532,11 +576,12 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
           setReviewMessage(null);
           setFlowState("reviewRequired");
         } else if (outcome === "expired") {
-          fail(BILLING_ERROR.PAYMENT_EXPIRED, null);
+          fail(BILLING_ERROR.PAYMENT_EXPIRED, null, reviewable);
         } else {
           fail(
             pollKindRef.current === "manual" ? BILLING_ERROR.VERIFICATION_FAILED : BILLING_ERROR.PAYMENT_FAILED,
             failureReason,
+            reviewable,
           );
         }
         return;
@@ -688,6 +733,8 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
     errorView,
     showGuestDialog,
     canCheckAgain: pollRef != null,
+    canRequestReview: reviewableRef != null,
+    requestingReview,
     // actions
     loadInitialData,
     selectPackage,
@@ -707,6 +754,7 @@ export function usePaywallFlow({ verifyOnly, fromCategories, paymentRef, manualR
     close,
     finish,
     checkAgain,
+    requestReview,
     openHelp,
     openTerms,
     openPrivacy,

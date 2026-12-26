@@ -1,3 +1,4 @@
+import { ACCOUNT_DIGITS_FIELD, needsAccountDigits, receiptProblem, type ReceiptProblem } from "./receiptReference";
 import type { TFunction } from "i18next";
 import { CreditCard, ReceiptText, type LucideIcon } from "lucide-react-native";
 import type {
@@ -207,13 +208,38 @@ function compilePattern(pattern: string): RegExp | null {
   }
 }
 
-/** Same rules as before (required, min/max length, pattern); returns one message per bad field. */
+/** The fields to show: the CBE account digits appear only while an FT number is typed (then they are required). */
+export function visibleParams(method: PaymentMethod | null, values: Record<string, string>): VerificationParam[] {
+  const params = method?.verificationParams ?? [];
+  if (params.length === 0 || method?.verificationRail !== "CBE") return params;
+  return needsAccountDigits("CBE", values[params[0].name])
+    ? params.map((p) => (p.name === ACCOUNT_DIGITS_FIELD ? { ...p, required: true } : p))
+    : params.filter((p) => p.name !== ACCOUNT_DIGITS_FIELD);
+}
+
+/** The field a receipt problem belongs to, with its message. */
+export function receiptError(problem: ReceiptProblem, params: VerificationParam[], t: TFunction): Record<string, string> {
+  const name = problem === "account_digits_required" && params.some((p) => p.name === ACCOUNT_DIGITS_FIELD)
+    ? ACCOUNT_DIGITS_FIELD
+    : params[0].name;
+  return { [name]: t(`paywall.receiptCheck.${problem}`) };
+}
+
+/**
+ * Required, min/max length and pattern; returns one message per bad field. A receipt number of the wrong kind
+ * (known methods only) gets its own message instead of a length rule.
+ */
 export function validateVerification(
   params: VerificationParam[],
   values: Record<string, string>,
   t: TFunction,
+  rail?: string | null,
 ): Record<string, string> {
   const errors: Record<string, string> = {};
+  if (params.length > 0 && (values[params[0].name] ?? "").trim()) {
+    const problem = receiptProblem(rail, values[params[0].name], values[ACCOUNT_DIGITS_FIELD]);
+    if (problem) return receiptError(problem, params, t);
+  }
   for (const param of params) {
     const value = (values[param.name] ?? "").trim();
     const field = param.label;

@@ -1009,6 +1009,23 @@
     }
   },
   "paywall": {
+    "receiptCheck": {
+      "not_a_receipt_number": "Kun lakkoofsa daldalaa miti. Nagahee kee irraa garagalchi.",
+      "receipt_is_cbe": "Kun nagahee CBE ti. Mala kaffaltii CBE filadhu, yookaan lakkoofsa Telebirr kee galchi.",
+      "receipt_is_telebirr": "Kun lakkoofsa Telebirr fakkaata. Mala kaffaltii Telebirr filadhu, yookaan lakkoofsa CBE kee galchi.",
+      "account_digits_required": "Lakkoofsa 8 dhumaa herrega irraa kaffaltee galchi.",
+      "cbeHint": "Lakkoofsa FT yookaan lakkoofsa wabii haaraa galchi, yookaan liinkii nagahee maxxansi.",
+      "digitsHint": "Lakkoofsa FT osoo hin taane, lakkoofsa herrega keetii fayyadami. Herregni 1000123456789 yoo ta'e, 23456789 galchi."
+    },
+    "askReview": {
+      "hint": "Maallaqa dhuguma ergiteettaa? Nuti harkaan mirkaneessuu dandeenya.",
+      "button": "Akka mirkaneessinu nu gaafadhu",
+      "noteLabel": "Ergaa nuuf (dirqama miti)",
+      "notePlaceholder": "Fakkeenyaaf: Herrega obboleessa kootii irraan kaffale.",
+      "send": "Ergi",
+      "failed": "Gaaffiin kee ergamuu hin dandeenye. Interneetii kee mirkaneeffadhuutii irra deebi'ii yaali.",
+      "limit": "Kaffaltii mirkaneessa eegan 3 qabda. Maaloo deebii keenya eegi."
+    },
     "currency": "Birrii",
     "hero": {
       "title": "Koorsii guutuu banadhu",

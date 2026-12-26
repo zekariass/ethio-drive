@@ -1,8 +1,8 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { ActivityIndicator, ScrollView, View } from "react-native";
 import { useTranslation } from "react-i18next";
-import { Check, Clock, Hourglass, RefreshCw, TriangleAlert, type LucideIcon } from "lucide-react-native";
-import { Button, ProgressRing, Text, cn } from "@/components/ui";
+import { Check, Clock, Hourglass, RefreshCw, SearchCheck, TriangleAlert, type LucideIcon } from "lucide-react-native";
+import { Button, ProgressRing, Text, TextInput, cn } from "@/components/ui";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { formatPrice, type PayOption } from "./paywallUtils";
 import type { ReviewSummary } from "./usePaywallFlow";
@@ -37,6 +37,9 @@ export interface PaymentStatusViewProps {
   onBack?: () => void;
   /** delayed: poll again (only when a payment id is known). */
   onCheckAgain?: () => void;
+  /** failed: ask an admin to look for the money, with an optional note (refused transfers only). */
+  onRequestReview?: (note: string) => void;
+  requestingReview?: boolean;
 }
 
 function Shell({
@@ -134,6 +137,40 @@ function Spinner() {
   );
 }
 
+/** "Ask us to check": one button, then an optional note before sending. */
+function AskReview({ onSend, sending }: { onSend: (note: string) => void; sending: boolean }) {
+  const { t } = useTranslation();
+  const [open, setOpen] = useState(false);
+  const [note, setNote] = useState("");
+  if (!open) {
+    return (
+      <View className="gap-2">
+        <Text variant="callout" tone="muted" align="center">
+          {t("paywall.askReview.hint")}
+        </Text>
+        <Button title={t("paywall.askReview.button")} icon={SearchCheck} variant="secondary" onPress={() => setOpen(true)} />
+      </View>
+    );
+  }
+  return (
+    <View className="gap-2 rounded-card border border-line bg-surface p-4 dark:border-line-dark dark:bg-surface-dark">
+      <Text variant="label">{t("paywall.askReview.noteLabel")}</Text>
+      <TextInput
+        value={note}
+        onChangeText={setNote}
+        placeholder={t("paywall.askReview.notePlaceholder")}
+        accessibilityLabel={t("paywall.askReview.noteLabel")}
+        multiline
+        maxLength={500}
+        textAlignVertical="top"
+        editable={!sending}
+        className="min-h-[88px] rounded-control border border-line bg-surface px-4 py-3 dark:border-line-dark dark:bg-surface-dark"
+      />
+      <Button title={t("paywall.askReview.send")} loading={sending} disabled={sending} onPress={() => onSend(note)} />
+    </View>
+  );
+}
+
 /** Every non-form state of the payment flow: in progress, delayed, success, review and failure. */
 export function PaymentStatusView({
   status,
@@ -148,6 +185,8 @@ export function PaymentStatusView({
   onRetry,
   onBack,
   onCheckAgain,
+  onRequestReview,
+  requestingReview = false,
 }: PaymentStatusViewProps) {
   const { t } = useTranslation();
   const { colors } = useResolvedTheme();
@@ -238,6 +277,7 @@ export function PaymentStatusView({
               {errorDetail}
             </Text>
           ) : null}
+          {onRequestReview ? <AskReview onSend={onRequestReview} sending={requestingReview} /> : null}
           {onRetry ? <Button title={t("common.retry")} icon={RefreshCw} onPress={onRetry} /> : null}
           {onBack ? <Button title={t("paywall.backToPlans")} variant="ghost" onPress={onBack} /> : null}
         </Shell>

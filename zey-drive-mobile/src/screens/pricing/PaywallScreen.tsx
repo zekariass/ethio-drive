@@ -160,6 +160,8 @@ export function PaywallScreen() {
             : flow.backToPlans
         }
         onCheckAgain={flow.canCheckAgain ? flow.checkAgain : undefined}
+        onRequestReview={flow.canRequestReview ? flow.requestReview : undefined}
+        requestingReview={flow.requestingReview}
       />
     );
   } else if (flowState === "packages") {

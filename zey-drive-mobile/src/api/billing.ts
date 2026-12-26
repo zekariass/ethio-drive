@@ -229,6 +229,15 @@ export async function submitManualTransferVerification(
   return unwrap(response)!;
 }
 
+/** "Ask us to check": sends the learner's own refused transfer to the admin review list. */
+export async function requestPaymentReview(reference: string, note?: string): Promise<VerificationSubmissionResponse> {
+  const response = await apiClient.post<ApiResponse<VerificationSubmissionResponse>>(
+    `/v1/billing/payments/${encodeURIComponent(reference)}/review-request`,
+    { note: note?.trim() || undefined },
+  );
+  return unwrap(response)!;
+}
+
 // ── 6. Get Payment by ID ──────────────────────────────────────────────
 
 export async function getPaymentById(id: number): Promise<PaymentDetail> {

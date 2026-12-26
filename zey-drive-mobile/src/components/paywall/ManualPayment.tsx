@@ -11,8 +11,9 @@ import { ReceivingAccountDetails } from "./ReceivingAccountDetails";
 import { CopyButton } from "./CopyButton";
 import { plainAmount } from "./copyValues";
 import { ReferralField } from "./ReferralField";
+import { ACCOUNT_DIGITS_FIELD, receiptInputLimit } from "./receiptReference";
 import type { ReferralQuote, ReferralReason } from "@/api/referrals";
-import { formatPrice, getPricing, lengthHint, sortMethods, type PaywallPackage } from "./paywallUtils";
+import { formatPrice, getPricing, lengthHint, sortMethods, visibleParams, type PaywallPackage } from "./paywallUtils";
 
 export interface ManualPaymentProps {
   methods: PaymentMethod[];
@@ -82,7 +83,8 @@ export function ManualPayment({
   const sorted = useMemo(() => sortMethods(methods), [methods]);
   const payMinor = selectedPackage ? (referral?.valid ? referral.payableMinor : getPricing(selectedPackage).payMinor) : null;
   const amount = selectedPackage && payMinor != null ? formatPrice(payMinor, selectedPackage.currency, t) : null;
-  const params = selectedMethod?.verificationParams ?? [];
+  const params = visibleParams(selectedMethod, values);
+  const isCbe = selectedMethod?.verificationRail === "CBE";
 
   if (sorted.length === 0) {
     return (
@@ -160,7 +162,11 @@ export function ManualPayment({
         ) : (
           params.map((param) => {
             const error = errors[param.name];
-            const hint = lengthHint(param, t);
+            const hint = !isCbe
+              ? lengthHint(param, t)
+              : param.name === ACCOUNT_DIGITS_FIELD
+                ? t("paywall.receiptCheck.digitsHint")
+                : t("paywall.receiptCheck.cbeHint");
             return (
               <View key={`${selectedMethod?.id}-${param.name}`}>
                 <Text variant="label" className="mb-1.5">
@@ -175,7 +181,7 @@ export function ManualPayment({
                   autoCapitalize="none"
                   autoCorrect={false}
                   keyboardType={keyboardTypeFor(param)}
-                  maxLength={param.maxLength}
+                  maxLength={param === params[0] ? receiptInputLimit(selectedMethod?.verificationRail, param.maxLength) : param.maxLength}
                   className={cn(
                     "min-h-[48px] rounded-control border bg-surface px-4 py-3 dark:bg-surface-dark",
                     error ? "border-danger dark:border-danger-dark" : "border-line dark:border-line-dark",

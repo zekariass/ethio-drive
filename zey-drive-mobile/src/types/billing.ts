@@ -76,6 +76,8 @@ export interface PaymentMethod {
   displayOrder: number;
   paymentInstructions: string;
   verificationParams: VerificationParam[] | null;
+  /** TELEBIRR | CBE | …: which receipt formats to expect (absent on older servers). */
+  verificationRail?: string | null;
   /** Where to send the money (absent on older servers). */
   receivingAccounts?: ReceivingAccount[];
   supportsOnlineVerification: boolean;
@@ -190,6 +192,8 @@ export interface VerificationSubmissionResponse {
   submittedAt: string;
   message: string;
   failureReason?: string | null;
+  /** The learner may ask for a manual check of this refused transfer. */
+  canRequestReview?: boolean | null;
 }
 
 // ── Payment Detail (GET /payments/{id}) ───────────────────────────────
@@ -218,6 +222,7 @@ export interface PaymentDetail {
   updatedAt: string;
   verificationParams: VerificationParam[] | null;
   failureReason: string | null;
+  canRequestReview?: boolean | null;
   entitlementId: number | null;
   entitlementStatus: string | null;
   entitlementStartsAt: string | null;
