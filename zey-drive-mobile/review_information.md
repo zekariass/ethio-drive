@@ -11,7 +11,7 @@
 
 **App name:** Zey Drive
 **Bundle ID / package name:** com.zeydrive.app
-**Version:** 1.0.2
+**Version:** 1.0.3
 
 ---
 
@@ -21,7 +21,7 @@ Zey Drive helps people in Ethiopia prepare for the driving **theory** test. It c
 
 - A reading course in 10 chapters (traffic rules, signs, vehicle care, safe driving, and more).
 - About 3,600 practice questions, with explanations.
-- Timed mock tests that follow the real test format.
+- Timed mock tests.
 - A traffic-sign library with pictures (in the Learn tab).
 - Flagged questions and a "my mistakes" list for revision.
 
