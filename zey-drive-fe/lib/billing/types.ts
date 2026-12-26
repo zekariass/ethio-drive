@@ -55,6 +55,7 @@ export interface PaymentStatusResult {
   currency?: string;
   entitlementExpiresAt?: string | null;
   paymentMethodDisplayName?: string | null;
+  canRequestReview?: boolean;
 }
 
 // ── Pay and verify (direct transfer + receipt check) ──────────────────
@@ -96,6 +97,8 @@ export interface ManualPaymentMethod {
   /** Admin-written HTML. Always sanitise before rendering. */
   paymentInstructions: string | null;
   verificationParams: VerificationParam[];
+  /** TELEBIRR | CBE | …: which receipt formats to expect (null on older servers). */
+  verificationRail: string | null;
   receivingAccounts: ReceivingAccount[];
 }
 
@@ -117,4 +120,6 @@ export interface ManualVerificationResult {
   message?: string | null;
   /** Machine code such as amount_mismatch or receipt_not_found. */
   failureReason?: string | null;
+  /** The buyer may ask for a manual check of this refused transfer. */
+  canRequestReview?: boolean | null;
 }

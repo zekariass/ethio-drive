@@ -23,7 +23,23 @@ const FLAG_REASONS: Record<string, string> = {
   receipt_already_processing: 'This receipt is being checked for another payment.',
   settlement_needs_review: 'The receiver matched only by name, not by account number.',
   queued_timeout: 'The verification service did not answer in time.',
+  receiver_masked_name_unconfirmed: 'The visible digits of the receiving number match, but the receiver name on the receipt is different from ours.',
+  receiver_name_only: 'The receipt shows no receiving account; only the name matches.',
+  receiver_not_on_receipt: 'The receipt does not show who received the money.',
+  wrong_receiver_account: 'The receipt shows a receiving account that is not ours.',
+  receipt_not_found: 'The verification service did not find this receipt.',
+  receipt_not_verified: 'The verification service could not confirm this receipt.',
+  invalid_reference: 'The verification service refused the receipt number.',
+  transaction_not_completed: 'The transaction was not completed.',
+  transfer_too_old: 'The transfer is older than the time limit.',
+  missing_provider_transaction_timestamp: 'The receipt shows no payment time.',
   payment_under_review: 'The payment gateway reported a result while the payment was under review.',
+};
+
+/** Labels of the other fields the learner filled in. */
+const SUBMITTED_FIELDS: Record<string, string> = {
+  account_suffix: 'Last digits of the payer account',
+  phone_number: 'Phone paid from',
 };
 
 /** Birr text → santim, or null when it is not a positive amount with at most 2 decimals. */
@@ -92,7 +108,7 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
     }
   };
   // Prefill what was received: the amount the gateway or receipt reported for a mismatch, else the price.
-  const reported = p?.verificationFailureDetails?.['reportedMinor'];
+  const reported = p?.verificationFailureDetails?.['reportedMinor'] ?? p?.receiptAmountMinor;
   const initialReceived = p ? (typeof reported === 'number' ? reported : p.amountMinor) : 0;
   // The admin's edit belongs to one payment; another payment starts from its own prefill.
   const [edited, setEdited] = React.useState<{ id: number; text: string } | null>(null);
@@ -158,6 +174,9 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
                 ['Package', `${p.subscriptionPackageCode ?? '—'}${p.durationDaysSnapshot ? ` · ${p.durationDaysSnapshot} day${p.durationDaysSnapshot === 1 ? '' : 's'}` : p.durationMonthsSnapshot ? ` · ${p.durationMonthsSnapshot} months` : p.subscriptionPeriodSnapshot === 'LIFETIME' ? ' · lifetime' : ''}`],
                 ['Channel', p.paymentChannel],
                 ['Method', p.paymentMethodDisplayName || p.paymentMethodCode],
+                ...(p.submittedReference ? [['Receipt number typed', <span key="s" className="break-all font-mono text-xs">{p.submittedReference}</span>] as [string, React.ReactNode]] : []),
+                ...Object.entries(p.submittedFields ?? {}).filter(([, v]) => v != null && v !== '').map(([k, v]) =>
+                  [SUBMITTED_FIELDS[k] ?? k, <span key={k} className="font-mono text-xs">{String(v)}</span>] as [string, React.ReactNode]),
                 ['Provider transaction', p.providerTransactionId ? <span className="font-mono text-xs">{p.providerTransactionId}</span> : '—'],
                 ['Gateway reference', p.gatewayReference ? <span className="font-mono text-xs">{p.gatewayReference}</span> : '—'],
                 ['Verification', p.verificationMode],
@@ -177,8 +196,22 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
             {reviewable ? (
               <div className="space-y-3 rounded-xl border border-highlight/30 bg-highlight-soft/40 p-3">
                 <p className="text-sm font-semibold">
-                  {p.status === 'review_required' ? 'Flagged by an automatic check' : 'Waiting for a manual check'}
+                  {p.reviewRequestedAt ? 'The learner asked us to check this payment' : p.status === 'review_required' ? 'Flagged by an automatic check' : 'Waiting for a manual check'}
                 </p>
+                {p.reviewRequestedAt && (
+                  <p className="text-sm">
+                    <span className="text-muted-foreground">{fmtDate(p.reviewRequestedAt)}: </span>
+                    {p.reviewRequestNote ? <span className="whitespace-pre-wrap break-words">“{p.reviewRequestNote}”</span> : 'no note.'}
+                  </p>
+                )}
+                {(p.receiptPayerName || p.receiptReceiverName || p.receiptAmountMinor != null) && (
+                  <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-sm">
+                    <dt className="text-muted-foreground">Sender on the receipt</dt><dd className="font-semibold">{p.receiptPayerName ?? '—'}</dd>
+                    <dt className="text-muted-foreground">Receiver on the receipt</dt><dd className="font-semibold">{p.receiptReceiverName ?? '—'}</dd>
+                    <dt className="text-muted-foreground">Amount on the receipt</dt><dd className="font-semibold">{p.receiptAmountMinor != null ? formatBirr(p.receiptAmountMinor, 'en') : '—'}</dd>
+                    <dt className="text-muted-foreground">Paid on</dt><dd className="font-semibold">{fmtDate(p.receiptPaidAt)}</dd>
+                  </dl>
+                )}
                 <p className="text-xs text-muted-foreground">
                   {p.status === 'review_required' && p.verificationFailureCode ? `${FLAG_REASONS[p.verificationFailureCode] ?? p.verificationFailureCode} ` : ''}
                   Check the money in the {p.paymentChannel === 'ONLINE_PAYMENT' ? 'ArifPay dashboard' : 'bank or wallet statement'}. Approving grants the package immediately and counts the amount received as revenue.

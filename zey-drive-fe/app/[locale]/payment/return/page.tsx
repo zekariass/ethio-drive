@@ -11,6 +11,7 @@ import { formatBirr } from '@/lib/billing/money'
 import type { PaymentStatusResult } from '@/lib/billing/types'
 import { LAST_PAYMENT_KEY } from '@/components/billing/checkout-dialog'
 import { LAST_MANUAL_SUBMIT_KEY, type ManualSubmission } from '@/components/billing/manual-transfer'
+import { AskReview } from '@/components/billing/ask-review'
 import { Button } from '@/components/ui/button'
 import { Progress } from '@/components/ui/progress'
 import { cn } from '@/lib/utils'
@@ -175,6 +176,12 @@ function PaymentReturnBody() {
             <div className="flex justify-between gap-4 py-1"><dt className="text-muted-foreground">{t('submitted')}</dt><dd className="font-semibold">{formatWhen(submission.submittedAt)}</dd></div>
           )}
         </dl>
+      )}
+
+      {view === 'failed' && payment?.canRequestReview && (
+        <div className="mt-6 w-full">
+          <AskReview reference={payment.paymentReference} onRequested={() => setPhase('review')} />
+        </div>
       )}
 
       <div className="mt-8 flex w-full flex-col gap-2 sm:flex-row sm:justify-center">

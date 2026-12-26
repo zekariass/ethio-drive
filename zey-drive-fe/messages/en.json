@@ -660,6 +660,23 @@
     "featureLifetime": "Pay once — access never expires"
   },
   "checkout": {
+    "receiptCheck": {
+      "not_a_receipt_number": "This is not a transaction number. Copy it from your receipt.",
+      "receipt_is_cbe": "This is a CBE receipt. Choose CBE as the payment method, or enter your Telebirr number.",
+      "receipt_is_telebirr": "This looks like a Telebirr number. Choose Telebirr as the payment method, or enter your CBE number.",
+      "account_digits_required": "Enter the last 8 digits of the account you paid from.",
+      "cbeHint": "Enter the FT number, the new reference number, or paste the receipt link.",
+      "digitsHint": "Use your own account number, not the FT number. For account 1000123456789, enter 23456789."
+    },
+    "askReview": {
+      "hint": "Did you really send the money? We can check it by hand.",
+      "button": "Ask us to check",
+      "noteLabel": "Message to us (optional)",
+      "notePlaceholder": "For example: I paid from my brother's account.",
+      "send": "Send",
+      "failed": "Your request could not be sent. Check your connection and try again.",
+      "limit": "You already have 3 payments waiting for a check. Please wait for our answer."
+    },
     "title": "Complete your payment",
     "summary": "{plan} · {price}",
     "methodLabel": "How would you like to pay?",

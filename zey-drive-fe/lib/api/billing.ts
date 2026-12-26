@@ -117,6 +117,7 @@ export async function fetchManualMethods(): Promise<ManualPaymentMethod[]> {
       displayOrder: Number(m.displayOrder ?? 0),
       paymentInstructions: unwrapJsonbString(m.paymentInstructions),
       verificationParams: parseVerificationParams(m.verificationParams),
+      verificationRail: typeof m.verificationRail === 'string' ? m.verificationRail : null,
       receivingAccounts: Array.isArray(m.receivingAccounts) ? (m.receivingAccounts as ManualPaymentMethod['receivingAccounts']) : [],
     }))
     .sort((a, b) => a.displayOrder - b.displayOrder);
@@ -125,6 +126,12 @@ export async function fetchManualMethods(): Promise<ManualPaymentMethod[]> {
 /** Send the receipt details for checking. Creates the payment and asks Veritas in one call. */
 export async function submitManualVerification(body: ManualVerificationBody): Promise<ManualVerificationResult> {
   const res = await api.post('/api/v1/billing/payments/verify', body);
+  return unwrap<ManualVerificationResult>(res.data);
+}
+
+/** "Ask us to check": sends the buyer's own refused transfer to the admin review list. */
+export async function requestPaymentReview(reference: string, note?: string): Promise<ManualVerificationResult> {
+  const res = await api.post(`/api/v1/billing/payments/${encodeURIComponent(reference)}/review-request`, { note: note?.trim() || undefined });
   return unwrap<ManualVerificationResult>(res.data);
 }
 
@@ -243,6 +250,7 @@ type RawPaymentDetail = {
   currency?: string;
   entitlementExpiresAt?: string | null;
   paymentMethodDisplayName?: string | null;
+  canRequestReview?: boolean | null;
 };
 
 /**
@@ -269,5 +277,6 @@ export async function fetchPaymentStatus(reference: string): Promise<PaymentStat
     currency: detail.currency,
     entitlementExpiresAt: detail.entitlementExpiresAt ?? null,
     paymentMethodDisplayName: detail.paymentMethodDisplayName ?? null,
+    canRequestReview: !!detail.canRequestReview,
   };
 }

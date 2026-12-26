@@ -542,6 +542,17 @@ export interface PaymentAdmin {
   referralCode?: string | null;
   listAmountMinor?: number | null;
   referralDiscountMinor?: number | null;
+  /** What the learner typed: the receipt number and the other fields (account digits, phone). */
+  submittedReference?: string | null;
+  submittedFields?: Record<string, unknown> | null;
+  /** Set when the learner asked for this check themselves. */
+  reviewRequestedAt?: string | null;
+  reviewRequestNote?: string | null;
+  /** Read from the receipt by the verifier (only while a decision is needed; null when it found no receipt). */
+  receiptPayerName?: string | null;
+  receiptReceiverName?: string | null;
+  receiptAmountMinor?: number | null;
+  receiptPaidAt?: string | null;
   /** Why the payment was flagged (review_required), e.g. amount_mismatch. */
   verificationFailureCode?: string | null;
   verificationFailureDetails?: Record<string, unknown> | null;

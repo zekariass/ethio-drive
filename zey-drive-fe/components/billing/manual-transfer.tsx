@@ -7,6 +7,8 @@ import { ArrowLeft, Check, CheckCircle2, CircleHelp, Copy, Loader2, MessageSquar
 import type { BillingPackage, ManualPaymentMethod, ReceivingAccount, VerificationParam } from '@/lib/billing/types'
 import { copyableNumber, formatBirr, plainAmount } from '@/lib/billing/money'
 import { billingErrorCode, fetchManualMethods, submitManualVerification } from '@/lib/api/billing'
+import { ACCOUNT_DIGITS_FIELD, needsAccountDigits, receiptInputLimit, receiptProblem, receiptRefusal, type ReceiptProblem } from '@/lib/billing/receipt-reference'
+import { AskReview } from '@/components/billing/ask-review'
 import { referralRefusalReason, type ReferralReason } from '@/lib/api/referrals'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -122,6 +124,8 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
   const [values, setValues] = useState<Record<string, string>>({})
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({})
   const [error, setError] = useState<string | null>(null)
+  /** The refused transfer the buyer may send for a manual check. */
+  const [reviewable, setReviewable] = useState<ManualSubmission | null>(null)
   const [submitting, setSubmitting] = useState(false)
 
   useEffect(() => { onBusyChange?.(submitting) }, [submitting, onBusyChange])
@@ -138,8 +142,26 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
   // The list comes in display order; the first method is shown until the buyer picks another.
   const method = methods?.find((m) => m.id === methodId) ?? methods?.[0] ?? null
 
-  const validate = (params: VerificationParam[]) => {
+  // CBE: the account digits appear only while an FT number is typed, and are then required.
+  const isCbe = method?.verificationRail === 'CBE'
+  const allParams = method?.verificationParams ?? []
+  const params = !isCbe || allParams.length === 0
+    ? allParams
+    : needsAccountDigits('CBE', values[allParams[0].name])
+      ? allParams.map((p) => (p.name === ACCOUNT_DIGITS_FIELD ? { ...p, required: true } : p))
+      : allParams.filter((p) => p.name !== ACCOUNT_DIGITS_FIELD)
+
+  /** The field a receipt problem belongs to, with its message. */
+  const receiptError = (problem: ReceiptProblem): Record<string, string> => {
+    const onDigits = problem === 'account_digits_required' && params.some((p) => p.name === ACCOUNT_DIGITS_FIELD)
+    return { [onDigits ? ACCOUNT_DIGITS_FIELD : params[0].name]: t(`receiptCheck.${problem}`) }
+  }
+
+  const validate = () => {
     const errors: Record<string, string> = {}
+    const typed = (values[params[0].name] ?? '').trim()
+    const problem = typed ? receiptProblem(method?.verificationRail, typed, values[ACCOUNT_DIGITS_FIELD]) : null
+    if (problem) return receiptError(problem)
     for (const p of params) {
       const value = (values[p.name] ?? '').trim()
       const field = p.label
@@ -156,6 +178,7 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
   }
 
   const hint = (p: VerificationParam) => {
+    if (isCbe) return t(p.name === ACCOUNT_DIGITS_FIELD ? 'receiptCheck.digitsHint' : 'receiptCheck.cbeHint')
     if (p.minLength && p.maxLength) return t('fieldHint.range', { min: p.minLength, max: p.maxLength })
     if (p.minLength) return t('fieldHint.min', { min: p.minLength })
     if (p.maxLength) return t('fieldHint.max', { max: p.maxLength })
@@ -169,11 +192,16 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
     return reason
   }
 
+  /** The status page cannot read the transaction number back from the server, so it is handed over here. */
+  const showStatus = (submitted: ManualSubmission) => {
+    try { sessionStorage.setItem(LAST_MANUAL_SUBMIT_KEY, JSON.stringify(submitted)) } catch { /* private mode: the summary just has fewer rows */ }
+    onSubmitted(submitted.ref)
+  }
+
   const submit = async () => {
     if (!method) return
-    const params = method.verificationParams
     if (params.length === 0) { setError(t('validation.noParams')); return }
-    const errors = validate(params)
+    const errors = validate()
     setFieldErrors(errors)
     if (Object.keys(errors).length > 0) return
 
@@ -187,6 +215,7 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
 
     setSubmitting(true)
     setError(null)
+    setReviewable(null)
     try {
       const result = await submitManualVerification({
         subscriptionPackageId: pkg.id,
@@ -196,21 +225,27 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
         ...(referralCode ? { referralCode } : {}),
       })
       const status = (result.status ?? '').toLowerCase()
+      const submitted: ManualSubmission = { ref: result.paymentReference, transaction: referenceNumber, submittedAt: new Date().toISOString() }
       if (status === 'failed' || status === 'expired' || status === 'rejected') {
         setError(
           status === 'expired'
             ? t('errorExpired')
             : reasonText(result.failureReason) ?? reasonText(result.message) ?? t('verificationFailed'),
         )
+        if (result.canRequestReview) setReviewable(submitted)
         setSubmitting(false)
         return
       }
       // Paid, waiting for the bank, or sent to a person to review: the status page shows which.
-      // It cannot read the transaction number back from the server, so it is handed over here.
-      const submitted: ManualSubmission = { ref: result.paymentReference, transaction: referenceNumber, submittedAt: new Date().toISOString() }
-      try { sessionStorage.setItem(LAST_MANUAL_SUBMIT_KEY, JSON.stringify(submitted)) } catch { /* private mode: the summary just has fewer rows */ }
-      onSubmitted(result.paymentReference)
+      showStatus(submitted)
     } catch (e) {
+      const receipt = receiptRefusal(e)
+      if (receipt) {
+        // Nothing was created: the message goes under the field.
+        setFieldErrors(receiptError(receipt))
+        setSubmitting(false)
+        return
+      }
       const refusal = referralRefusalReason(e)
       if (refusal) {
         // Nothing was created: the code stopped working. Show the full price before they transfer again.
@@ -251,10 +286,9 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
     )
   }
 
-  const params = method.verificationParams
   const choose = (m: ManualPaymentMethod) => {
     if (m.id === method.id || submitting) return
-    setMethodId(m.id); setValues({}); setFieldErrors({}); setError(null)
+    setMethodId(m.id); setValues({}); setFieldErrors({}); setError(null); setReviewable(null)
   }
 
   // ── One screen, three steps: the amount, where to send it, what the receipt says ──
@@ -323,7 +357,7 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
                     value={values[p.name] ?? ''}
                     onChange={(e) => setValues((v) => ({ ...v, [p.name]: e.target.value }))}
                     placeholder={p.example ? t('verify.examplePlaceholder', { example: p.example }) : ''}
-                    maxLength={p.maxLength}
+                    maxLength={p === params[0] ? receiptInputLimit(method.verificationRail, p.maxLength) : p.maxLength}
                     inputMode={p.type === 'number' ? 'numeric' : p.type === 'phone' ? 'tel' : undefined}
                     autoComplete="off"
                     autoCapitalize="none"
@@ -342,6 +376,8 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
             <ReceiptHelp amountText={(price / 100).toFixed(2)} />
 
             {error && <Alert variant="destructive" aria-live="polite"><AlertDescription>{error}</AlertDescription></Alert>}
+
+            {reviewable && <AskReview key={reviewable.ref} reference={reviewable.ref} onRequested={() => showStatus(reviewable)} />}
 
             <Button type="submit" size="lg" className="w-full" disabled={submitting}>
               {submitting ? <Loader2 className="animate-spin" /> : <CheckCircle2 />}
