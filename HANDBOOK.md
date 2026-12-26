@@ -136,7 +136,7 @@ The app records practice answers, finished mock tests, reading progress, flags a
 ### 3.6 Payments
 
 - **Online (ArifPay):** `POST /api/v1/billing/payments` returns a hosted checkout URL; the app/website opens it; success is confirmed only by asking ArifPay's status API (the webhook just triggers a re-check). A scheduler re-checks pending payments. Off at the time of writing: `ARIFPAY_API_KEY` is not set.
-- **Direct transfer:** the learner pays one of our receiving accounts (Telebirr or bank), then submits the receipt details. **Veritas** checks amount, receiver, date and duplicates. Anything uncertain lands in Backoffice → Billing → Payments for an admin to approve or reject. Receipts usually mask the receiving number (`2519****1234`), which proves little more than the last 4 digits, so a masked match is approved automatically only if the receiver **name** on the receipt also matches the account holder name of that receiving account; otherwise it goes to review. Set each receiving account's holder name exactly as it appears on Telebirr and bank receipts.
+- **Direct transfer:** the learner pays one of our receiving accounts (Telebirr or bank), then submits the receipt details. **Veritas** checks amount, receiver, date and duplicates. Anything uncertain lands in Backoffice → Billing → Payments for an admin to approve or reject. Receipts usually mask the receiving number (`2519****1234`), which proves little more than the last 4 digits, so a masked match is approved automatically only if the receiver **name** on the receipt also matches the account holder name of that receiving account; otherwise it goes to review. Set each receiving account's holder name exactly as it appears on Telebirr and bank receipts. Small spelling differences (Estifanos/Estiphanos) are accepted. Details that cannot be right (a CBE number under Telebirr, an FT number without the 8 account digits) are refused in the form. A learner whose receipt is refused can press **Ask us to check**, which sends the payment to the same review list with their message.
 - A successful payment creates an **entitlement** (premium until a date, or lifetime). Premium-only API calls return 403 `SUBSCRIPTION_REQUIRED` or `FREE_USAGE_EXCEEDED`.
 - A channel is offered only if both its environment switch (`BILLING_ONLINE_ENABLED`, `BILLING_MANUAL_ENABLED`) and its database setting (Backoffice → Billing → Payment methods) are on.
 - **Referral codes** (since V13): approved partners (instructors, schools, influencers, anyone) share a code or a link `zeydrive.com/r/CODE`. The learner gets the partner's discount on their **first** paid purchase (rounded down to whole birr, never stacked with a sale); the partner earns a commission % of what we received. Partners apply on the website page `/partner` or an admin adds them; nothing works until an admin approves. Rules and endpoints: `CONTRACT.md` §8.1. Commissions are paid by hand (§19.21).
@@ -347,8 +347,10 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V11 | day packages: `subscription_packages.duration_days`, `payments.duration_days_snapshot` |
 | V12 | `system_config` `payment.max_transfer_age_hours` = 48 |
 | V13 | referrals: `referral_partners`, `referral_commissions`, referral columns on `payments`; refund columns on `payments` (`refunded_by`, `refund_reason`, `refund_reference`) |
+| V14 | mock-test rules for "All" and topic weights for every licence category |
+| V15 | `payments.review_requested_at`, `payments.review_request_note`; new labels and a longer reference field for CBE transfers |
 
-Rules: **never edit an applied migration** (production has run them all); add a new `V14__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
+Rules: **never edit an applied migration** (production has run them all); add a new `V16__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
 ### 6.6 Configuration
 
@@ -943,7 +945,7 @@ Pictures and published packs live in the `media` volume, not in the dump; they a
 ### 19.15 Payments that need an admin
 
 1. Backoffice → Billing → **Payments**. Search by reference, phone, email or transaction id.
-2. Open a payment waiting for review. Compare the receipt (amount, receiver name and number, date) with the receiving account and the package price.
+2. Open a payment waiting for review. Compare the receipt (amount, receiver name and number, date) with the receiving account and the package price. The window shows why it was flagged, what the learner typed, their message if they asked for a check, and the sender, receiver, amount and date on the receipt when Veritas could read it. If Veritas could not read it, look for the money in the bank or Telebirr statement and approve only if it arrived.
 3. **Approve** gives the learner premium at once; **Reject** asks for a reason (write it so the learner understands it).
 4. Billing → **Payment methods**: keep each receiving account's holder name exactly as it appears on Telebirr and bank receipts; otherwise masked receipts always end up here for review (§3.6). Replace any account marked *placeholder*.
 
