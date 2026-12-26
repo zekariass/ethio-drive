@@ -2,14 +2,14 @@ import { View } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { useTranslation } from "react-i18next";
 import { ChevronRight, Layers } from "lucide-react-native";
-import { licenceIcon } from "@/components/licence";
+import { licenceColor, licenceIcon } from "@/components/licence";
 import { Card, Skeleton, Text } from "@/components/ui";
 import type { AppNavigation } from "@/navigation/types";
 import { useActiveLicenceCategory } from "@/offline";
 
 /**
  * Full-width card with the selected licence category in large text; opens the licence grid to change it.
- * Everything the learner sees depends on this choice, so it stands out in the brand colour.
+ * Everything the learner sees depends on this choice, so it stands out in the colour of its tile.
  * Categories come from the offline content pack (no network); the default
  * category is selected on first launch by useActiveLicenceCategory.
  */
@@ -25,8 +25,8 @@ export function LicenceCategorySwitcher() {
   return (
     <Card
       variant="primary"
-      // The brand green in dark mode too: the dark "primary" surface is muted.
-      style={{ backgroundColor: "#047857" }}
+      // Same solid colour as the grid tile, in both themes.
+      style={{ backgroundColor: licenceColor(current?.code ?? "ALL") }}
       onPress={() => navigation.navigate("ChooseLicence")}
       accessibilityLabel={current ? `${t("home.licenceCategory")}: ${current.name}` : t("home.licenceCategory")}
     >
