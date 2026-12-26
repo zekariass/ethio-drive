@@ -180,6 +180,18 @@ public class GlobalExceptionHandler {
                 .body(ApiResponse.error(error));
     }
 
+    @ExceptionHandler(com.habeshadrive.theorytest.module.payment.service.ReceiptDetailsException.class)
+    public ResponseEntity<ApiResponse<Void>> handleReceiptDetails(com.habeshadrive.theorytest.module.payment.service.ReceiptDetailsException ex) {
+        log.info("Receipt details refused: {}", ex.getReason());
+        ErrorResponse error = ErrorResponse.builder()
+                .code("RECEIPT_DETAILS_INVALID")
+                .message(ex.getMessage())
+                .details(ex.getReason())
+                .build();
+        return ResponseEntity.status(HttpStatus.BAD_REQUEST)
+                .body(ApiResponse.error(error));
+    }
+
     @ExceptionHandler(SubscriptionRequiredException.class)
     public ResponseEntity<ApiResponse<Void>> handleSubscriptionRequired(SubscriptionRequiredException ex) {
         log.error("Subscription required: {}", ex.getMessage());

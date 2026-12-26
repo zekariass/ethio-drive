@@ -4,6 +4,7 @@ import com.habeshadrive.theorytest.common.dto.ApiResponse;
 import com.habeshadrive.theorytest.common.util.SecurityUtils;
 import com.habeshadrive.theorytest.module.payment.dto.request.CreateManualPaymentRequest;
 import com.habeshadrive.theorytest.module.payment.dto.request.CreatePaymentRequest;
+import com.habeshadrive.theorytest.module.payment.dto.request.ReviewRequest;
 import com.habeshadrive.theorytest.module.payment.dto.request.SubmitManualVerificationRequest;
 import com.habeshadrive.theorytest.module.payment.dto.request.SubmitVerificationRequest;
 import com.habeshadrive.theorytest.module.payment.dto.response.CreatePaymentResponse;
@@ -103,6 +104,20 @@ public class BillingController {
             @Valid @RequestBody SubmitManualVerificationRequest request) {
         UUID userId = securityUtils.getUserIdFromUserDetails(userDetails);
         VerificationSubmissionResponse response = billingService.submitPaymentVerification(userId, paymentReference, request);
+        return ResponseEntity.ok(ApiResponse.success(response));
+    }
+
+    @PostMapping("/payments/{paymentReference}/review-request")
+    @Operation(summary = "Ask for a manual check of a refused transfer",
+               description = "For the learner's own failed or expired transfer (canRequestReview = true). It goes to the admin review "
+                       + "list with an optional note {note}. Asking again while it waits changes nothing.")
+    public ResponseEntity<ApiResponse<VerificationSubmissionResponse>> requestReview(
+            @AuthenticationPrincipal UserDetails userDetails,
+            @PathVariable String paymentReference,
+            @Valid @RequestBody(required = false) ReviewRequest request) {
+        UUID userId = securityUtils.getUserIdFromUserDetails(userDetails);
+        VerificationSubmissionResponse response = billingService.requestReview(
+                userId, paymentReference, request != null ? request.getNote() : null);
         return ResponseEntity.ok(ApiResponse.success(response));
     }
 

@@ -24,4 +24,6 @@ public class VerificationSubmissionResponse {
     private Instant submittedAt;
     private String message;
     private String failureReason;
+    /** True when the learner may ask for a manual check (POST /payments/{reference}/review-request). */
+    private Boolean canRequestReview;
 }

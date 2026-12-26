@@ -29,6 +29,17 @@ public class AdminPaymentListResponse {
     /** Why the payment was flagged (review_required), e.g. amount_mismatch, duplicate_receipt_consumed. */
     private String verificationFailureCode;
     private java.util.Map<String, Object> verificationFailureDetails;
+    /** What the learner typed: the receipt number, and the other fields (account digits, phone). */
+    private String submittedReference;
+    private java.util.Map<String, Object> submittedFields;
+    /** The learner asked for this check themselves, and what they wrote. */
+    private Instant reviewRequestedAt;
+    private String reviewRequestNote;
+    /** From the verifier's last answer, for payments that wait for a decision (null when it found no receipt). */
+    private String receiptPayerName;
+    private String receiptReceiverName;
+    private Long receiptAmountMinor;
+    private Instant receiptPaidAt;
     private String currency;
     private UUID userId;
     private String userEmail;

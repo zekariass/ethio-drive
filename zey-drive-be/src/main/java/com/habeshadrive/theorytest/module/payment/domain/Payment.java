@@ -140,6 +140,13 @@ public class Payment {
     @Column(name = "review_note", columnDefinition = "TEXT")
     private String reviewNote;
 
+    /** When the learner asked for a manual check of a refused transfer, and what they wrote. */
+    @Column(name = "review_requested_at")
+    private Instant reviewRequestedAt;
+
+    @Column(name = "review_request_note", length = 500)
+    private String reviewRequestNote;
+
     @Column(name = "verification_failure_code", length = 80)
     private String verificationFailureCode;
 

@@ -29,6 +29,7 @@ class AdminPaymentVerificationServiceTest {
 
     @Mock PaymentRepository paymentRepository;
     @Mock UserRepository userRepository;
+    @Mock com.habeshadrive.theorytest.module.payment.repository.PaymentVerificationRepository verificationRepository;
     @Mock PaymentFinalizationService finalization;
     @Mock ReceiptGuard receiptGuard;
     @InjectMocks AdminPaymentVerificationService service;

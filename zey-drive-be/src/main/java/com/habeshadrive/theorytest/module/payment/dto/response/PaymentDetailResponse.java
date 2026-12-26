@@ -34,6 +34,8 @@ public class PaymentDetailResponse {
     /** ARIFPAY_CHECKOUT | ARIFPAY_TELEBIRR | CHAPA; null for manual transfers. */
     private String method;
     private String failureReason;
+    /** True when the learner may ask for a manual check (POST /payments/{reference}/review-request). */
+    private Boolean canRequestReview;
     private String gatewayReference;
     private String providerTransactionId;
     private String verificationMode;

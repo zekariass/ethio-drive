@@ -25,6 +25,18 @@ class VeritasAdapterTest {
     }
 
     @Test
+    void accountDigitsGoOnlyWithAnFtNumber() {
+        String oldLink = "https://apps.cbe.com.et:100/?id=FT24123ABCDE12345678";
+        for (String ref : new String[] {oldLink, "https://mbreciept.cbe.com.et/aB3dEf9Gh2", "aB3dEf9Gh2Jk4Lm"}) {
+            var call = adapter.buildCall(new VeritasAdapter.Submission("CBE", ref, "87654321", null));
+            assertThat(call.body()).as(ref).containsOnlyKeys("reference");
+        }
+        // A link copied without https:// is completed: Veritas refuses it otherwise.
+        assertThat(adapter.buildCall(new VeritasAdapter.Submission("CBE", "mbreciept.cbe.com.et/aB3dEf9Gh2", null, null)).body())
+                .containsEntry("reference", "https://mbreciept.cbe.com.et/aB3dEf9Gh2");
+    }
+
+    @Test
     void buildsTheRouteAndBodyPerRail() {
         var cbe = adapter.buildCall(new VeritasAdapter.Submission("CBE", " ft24123abc ", "1234-5678", null));
         assertThat(cbe.path()).isEqualTo("/verify-cbe");

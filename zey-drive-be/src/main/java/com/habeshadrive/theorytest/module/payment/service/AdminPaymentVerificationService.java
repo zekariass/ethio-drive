@@ -27,6 +27,7 @@ import java.util.UUID;
 public class AdminPaymentVerificationService {
 
     private final PaymentRepository paymentRepository;
+    private final com.habeshadrive.theorytest.module.payment.repository.PaymentVerificationRepository paymentVerificationRepository;
     private final UserRepository userRepository;
     private final PaymentFinalizationService paymentFinalizationService;
     private final ReceiptGuard receiptGuard;
@@ -144,6 +145,29 @@ public class AdminPaymentVerificationService {
         return toAdminPaymentListResponse(payment);
     }
 
+    /** Who paid, who received, how much and when, as the verifier read them from the receipt. */
+    private void addReceipt(AdminPaymentListResponse.AdminPaymentListResponseBuilder builder, Long paymentId) {
+        paymentVerificationRepository.findByPaymentIdOrderByCreatedAtDesc(paymentId).stream()
+                .filter(v -> Boolean.TRUE.equals(v.getProviderVerified()) && v.getLatestResultPayload() != null)
+                .findFirst()
+                .ifPresent(v -> {
+                    java.util.Map<String, Object> raw = v.getLatestResultPayload();
+                    java.util.Map<?, ?> data = raw.get("data") instanceof java.util.Map<?, ?> d ? d : raw;
+                    builder.receiptPayerName(firstText(data, "payerName", "payer", "customerName", "senderName"))
+                            .receiptReceiverName(firstText(data, "creditedPartyName", "receiver", "receiverName"))
+                            .receiptAmountMinor(v.getVerifiedAmountMinor())
+                            .receiptPaidAt(v.getProviderTransactionAt());
+                });
+    }
+
+    private static String firstText(java.util.Map<?, ?> data, String... names) {
+        for (String n : names) {
+            Object v = data.get(n);
+            if (v != null && !v.toString().isBlank()) return v.toString().trim();
+        }
+        return null;
+    }
+
     /** Also used by {@link PaymentRefundService}. */
     public AdminPaymentListResponse toAdminPaymentListResponse(Payment payment) {
         AdminPaymentListResponse.AdminPaymentListResponseBuilder builder = AdminPaymentListResponse.builder()
@@ -188,6 +212,18 @@ public class AdminPaymentVerificationService {
             builder.paymentMethodCode(payment.getPaymentMethodRef().getCode())
                     .paymentMethodDisplayName(payment.getPaymentMethodRef().getDisplayName());
         }
+
+        java.util.Map<String, Object> typed = payment.getVerificationSubmissionSnapshot();
+        if (typed != null) {
+            if (typed.get("reference") != null) builder.submittedReference(typed.get("reference").toString());
+            if (typed.get("additional_fields") instanceof java.util.Map<?, ?> fields) {
+                java.util.Map<String, Object> copy = new java.util.LinkedHashMap<>();
+                fields.forEach((k, v) -> copy.put(String.valueOf(k), v));
+                builder.submittedFields(copy);
+            }
+        }
+        builder.reviewRequestedAt(payment.getReviewRequestedAt()).reviewRequestNote(payment.getReviewRequestNote());
+        if (REVIEWABLE.contains(payment.getStatus())) addReceipt(builder, payment.getId());
 
         // Fetch user email
         if (payment.getUserId() != null) {

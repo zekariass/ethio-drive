@@ -107,7 +107,44 @@ public final class ReceivingAccountMatcher {
         String x = normaliseName(a);
         String y = normaliseName(b);
         if (x.isEmpty() || y.isEmpty()) return false;
-        return x.equals(y) || (x.length() >= 6 && y.contains(x)) || (y.length() >= 6 && x.contains(y));
+        return x.equals(y) || (x.length() >= 6 && y.contains(x)) || (y.length() >= 6 && x.contains(y))
+                || sameNameSpelledDifferently(x.split(" "), y.split(" "));
+    }
+
+    /**
+     * Ethiopian names have several Latin spellings (Estifanos / Estiphanos, Tessema / Tesema). Two names are the same
+     * person's when at least two words are compared in order, each word is the same or one letter apart, and at
+     * least one word is the same. A name left with a different word ("Abel" for "Dawit") does not match.
+     */
+    private static boolean sameNameSpelledDifferently(String[] a, String[] b) {
+        int n = Math.min(a.length, b.length);
+        if (n < 2) return false;
+        int same = 0;
+        int different = 0;
+        for (int i = 0; i < n; i++) {
+            String p = foldSpelling(a[i]);
+            String q = foldSpelling(b[i]);
+            if (p.equals(q)) same++;
+            else if (Math.min(p.length(), q.length()) >= 5 && oneLetterApart(p, q)) different++;
+            else return false;
+        }
+        return same >= 1 && different <= 1;
+    }
+
+    /** ph = f, q and ck = k, and doubled letters count once. */
+    private static String foldSpelling(String word) {
+        return word.replace("ph", "f").replace("ck", "k").replace('q', 'k').replaceAll("(.)\\1+", "$1");
+    }
+
+    /** One letter added, left out or changed. */
+    private static boolean oneLetterApart(String a, String b) {
+        if (Math.abs(a.length() - b.length()) > 1) return false;
+        int i = 0;
+        while (i < Math.min(a.length(), b.length()) && a.charAt(i) == b.charAt(i)) i++;
+        String restA = a.substring(i);
+        String restB = b.substring(i);
+        if (a.length() == b.length()) return restA.substring(1).equals(restB.substring(1));
+        return a.length() > b.length() ? restA.substring(1).equals(restB) : restB.substring(1).equals(restA);
     }
 
     private static String normaliseName(String s) {

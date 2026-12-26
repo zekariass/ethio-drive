@@ -69,6 +69,7 @@ public class BillingService {
     private final SubscriptionPackagePublicService subscriptionPackagePublicService;
     private final PaymentSettingsService paymentSettingsService;
     private final com.habeshadrive.theorytest.module.payment.gateway.VeritasAdapter veritasAdapter;
+    private final com.habeshadrive.theorytest.common.util.TransactionLocks transactionLocks;
     @Value("${app.backend-base-url:}")
     private String backendBaseUrl;
 
@@ -150,6 +151,7 @@ public class BillingService {
                 .displayOrder(method.getDisplayOrder())
                 .paymentInstructions(method.getPaymentInstructions())
                 .verificationParams(method.getVerificationParams())
+                .verificationRail(method.getVerificationRail())
                 .receivingAccounts(paymentSettingsService.publicViewsFor(method.getId()))
                 .supportsOnlineVerification(method.getSupportsOnlineVerification())
                 .supportsManualReview(method.getSupportsManualReview())
@@ -384,6 +386,8 @@ public class BillingService {
             throw new BadRequestException("Payment has no associated method");
         }
 
+        checkReceiptDetails(method, request.getReference(), request.getAccountSuffix(), request.getAdditionalFields());
+
         Map<String, Object> submissionSnapshot = new HashMap<>();
         submissionSnapshot.put("reference", request.getReference());
         submissionSnapshot.put("submitted_at", Instant.now().toString());
@@ -558,6 +562,67 @@ public class BillingService {
         return toVerificationSubmissionResponse(payment, message, failureReason);
     }
 
+    /** Open review requests one learner can have: enough for honest mistakes, too few to flood the review list. */
+    static final int MAX_OPEN_REVIEW_REQUESTS = 3;
+    /** A refused transfer can be sent for a manual check this long after it was submitted. */
+    static final Duration REVIEW_REQUEST_WINDOW = Duration.ofDays(30);
+
+    /**
+     * Whether the learner may ask an admin to check this payment: a transfer with a receipt number that the
+     * automatic check refused. Once an admin has decided, the answer stands.
+     */
+    static boolean canRequestReview(Payment p, Instant now) {
+        return "MANUAL_TRANSFER".equals(p.getPaymentChannel())
+                && ("failed".equals(p.getStatus()) || "expired".equals(p.getStatus()))
+                && p.getReviewedAt() == null
+                && p.getVerificationSubmissionSnapshot() != null
+                && p.getVerificationSubmissionSnapshot().get("reference") != null
+                && (p.getPaymentMethodRef() == null || !Boolean.FALSE.equals(p.getPaymentMethodRef().getSupportsManualReview()))
+                && (p.getCreatedAt() == null || p.getCreatedAt().plus(REVIEW_REQUEST_WINDOW).isAfter(now));
+    }
+
+    /**
+     * Sends a refused transfer to the admin review list. The receipt is not recorded on the payment (nothing
+     * confirmed it), so a request cannot stop the real payer from using the receipt; approval checks reuse.
+     */
+    @Transactional
+    public VerificationSubmissionResponse requestReview(UUID userId, String paymentReference, String note) {
+        // One at a time per learner, so the limit below holds for requests sent at the same moment.
+        transactionLocks.lock("review-request:" + userId);
+        Payment payment = paymentRepository.findIdByPaymentReference(paymentReference)
+                .flatMap(paymentRepository::lockById)
+                .orElseThrow(() -> new ResourceNotFoundException("Payment", "reference", paymentReference));
+        if (!payment.getUserId().equals(userId)) {
+            throw new BadRequestException("You do not own this payment");
+        }
+        if ("review_required".equals(payment.getStatus()) || "verification_pending".equals(payment.getStatus())) {
+            return toVerificationSubmissionResponse(payment, "Payment is under review");
+        }
+        if (!canRequestReview(payment, Instant.now())) {
+            throw new BadRequestException("This payment cannot be sent for a manual check");
+        }
+        if (paymentRepository.countByUserIdAndStatusAndReviewRequestedAtIsNotNull(userId, "review_required")
+                >= MAX_OPEN_REVIEW_REQUESTS) {
+            throw new com.habeshadrive.theorytest.common.exception.TooManyRequestsException(
+                    "You already have " + MAX_OPEN_REVIEW_REQUESTS + " payments waiting for a manual check");
+        }
+        payment.setStatus("review_required");
+        payment.setReviewRequestedAt(Instant.now());
+        payment.setReviewRequestNote(note == null || note.isBlank() ? null : note.trim());
+        payment = paymentRepository.save(payment);
+        log.info("Learner asked for a manual check of payment {} (refused: {})", payment.getId(), payment.getVerificationFailureCode());
+        return toVerificationSubmissionResponse(payment, "Payment is under review");
+    }
+
+    /** Refuses details that cannot be right before anything is created or a Veritas credit is spent. */
+    private void checkReceiptDetails(PaymentMethod method, String reference, String accountSuffix, Map<String, Object> fields) {
+        if (!"VERITAS".equals(verifierProvider())) return;
+        String problem = com.habeshadrive.theorytest.module.payment.gateway.ReceiptReference.problem(
+                method.getVerificationRail(), reference,
+                firstNonBlank(accountSuffix, field(fields, "account_suffix", "accountSuffix", "suffix")));
+        if (problem != null) throw new ReceiptDetailsException(problem);
+    }
+
     private String verifierProvider() {
         String p = billingProperties.getVerifier() != null ? billingProperties.getVerifier().getProvider() : null;
         return p == null || p.isBlank() ? "VERITAS" : p.trim().toUpperCase();
@@ -586,6 +651,8 @@ public class BillingService {
 
     @Transactional
     public VerificationSubmissionResponse submitVerification(UUID userId, SubmitVerificationRequest request) {
+        checkReceiptDetails(validateManualPaymentMethod(request.getPaymentMethodId()),
+                request.getReferenceNumber(), null, request.getVerificationData());
         CreateManualPaymentRequest createRequest = CreateManualPaymentRequest.builder()
                 .subscriptionPackageId(request.getSubscriptionPackageId())
                 .paymentMethodId(request.getPaymentMethodId())
@@ -675,6 +742,7 @@ public class BillingService {
                 .submittedAt(Instant.now())
                 .message(message)
                 .failureReason(failureReason)
+                .canRequestReview(canRequestReview(payment, Instant.now()))
                 .build();
     }
 
@@ -789,6 +857,7 @@ public class BillingService {
                 .method(payment.getCheckoutMethod())
                 .checkoutUrl(checkoutUrlOf(payment))
                 .failureReason(payment.getVerificationFailureCode())
+                .canRequestReview(canRequestReview(payment, Instant.now()))
                 .paymentExpiresAt(payment.getPaymentExpiresAt())
                 .paidAt(payment.getPaidAt())
                 .failedAt(payment.getFailedAt())

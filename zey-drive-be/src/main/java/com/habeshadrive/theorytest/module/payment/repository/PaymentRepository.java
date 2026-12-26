@@ -32,7 +32,14 @@ public interface PaymentRepository extends JpaRepository<Payment, Long> {
 
     Optional<Payment> findByPaymentReference(String paymentReference);
 
+    /** Only the id, so that {@link #lockById} then reads the row fresh. */
+    @Query("SELECT p.id FROM Payment p WHERE p.paymentReference = :reference")
+    Optional<Long> findIdByPaymentReference(@Param("reference") String reference);
+
     boolean existsByUserIdAndStatus(UUID userId, String status);
+
+    /** The learner's own review requests that still wait for an admin. */
+    long countByUserIdAndStatusAndReviewRequestedAtIsNotNull(UUID userId, String status);
 
     long countByReferralPartnerId(Long referralPartnerId);
 

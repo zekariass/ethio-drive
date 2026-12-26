@@ -38,6 +38,29 @@ class ReceivingAccountMatcherTest {
     }
 
     @Test
+    void otherSpellingsOfOurNameAreOurName() {
+        for (String receipt : new String[] {
+                "Estifanos Dawit Tessema", "ESTIPHANOS DAWIT TESEMA", "Estifanos Dawit", "Estiphanos Dawid Tessema"}) {
+            assertThat(ReceivingAccountMatcher.namesMatch(receipt, "Estiphanos Dawit Tessema")).as(receipt).isTrue();
+        }
+        SettlementAccountMatch m = ReceivingAccountMatcher.match("2519****5678", "Estifanos Dawit Tessema",
+                List.of(acc("Estiphanos Dawit Tessema", null, "0922225678")));
+        assertThat(m.isStrictlyMatched()).isTrue();
+        assertThat(m.getRequiresReview()).isFalse();
+    }
+
+    @Test
+    void differentPeopleAreNotOurName() {
+        for (String receipt : new String[] {
+                "Estifanos Samuel Tessema", "Dawit Estifanos Tessema", "Abel Dawit Tessema", "Estifanos", "Meron Dawit",
+                "Estifanosa Dawita Tessema", "Eyob Taye Abebe", "", "እስጢፋኖስ ዳዊት ተሰማ"}) {
+            assertThat(ReceivingAccountMatcher.namesMatch(receipt, "Estiphanos Dawit Tessema")).as(receipt).isFalse();
+        }
+        // Short words must be the same: one letter makes another name.
+        assertThat(ReceivingAccountMatcher.namesMatch("Adel Kebede", "Abel Kebede")).isFalse();
+    }
+
+    @Test
     void someoneElsesAccountDoesNotMatch() {
         SettlementAccountMatch m = ReceivingAccountMatcher.match("1****9999", "Zey Drive PLC", ours);
         assertThat(m.getMatched()).isFalse();
