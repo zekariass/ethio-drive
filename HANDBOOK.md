@@ -51,7 +51,7 @@ Written 2026-12-23. Facts that change often (release numbers, counts, open items
 
 - Backend and website are **live** on one VPS since 2026-12-21.
 - Android app 1.0.0 (versionCode 3) is on the Google Play **internal testing** track (submitted 2026-12-22). Version 1.0.2 (versionCode 5) followed on 2026-12-25 and 1.0.3 (versionCode 6) on 2026-12-26.
-- Production content release is **v8** (2026-12-25).
+- Production content release is **v9** (2026-12-27).
 - Online payment (ArifPay) is off; manual transfer with Veritas is on.
 
 **History you will see in the code:** the project was forked from a UK driving-theory product, then renamed Habesha Drive, then Ethio Drive, then Zey Drive. That is why the Java package is `com.habeshadrive.theorytest`, the Sentry organisation is `habesha-drive`, the app still accepts the `ethiodrive://` link scheme, and the GitHub repo is called `ethio-drive`. Do not rename these casually (see [§14](#14-known-issues-risks-and-open-decisions)).
