@@ -315,7 +315,7 @@ Everything is under `/api/v1`. Responses are wrapped as `{success, data, message
 
 ### 6.4 Roles
 
-Database roles: `student`, `data_entry`, `co_owner`, `admin` (authorities `ROLE_STUDENT`, `ROLE_DATA_ENTRY`, `ROLE_ADMIN`; a co-owner carries `ROLE_CO_OWNER` and `ROLE_DATA_ENTRY`). **Co-owner** = everything in the Data entry column, plus the revenue totals (`GET /admin/billing/summary`, the Revenue page); no payment rows, CSV of payments or anything else. Enforced three ways: URL rules in `SecurityConfig`, `@PreAuthorize` on every admin controller (checked by `AdminRoleRulesTest`), and guards inside the content services (checked by `ContentStaffRulesTest`).
+Database roles: `student`, `data_entry`, `co_owner`, `admin` (authorities `ROLE_STUDENT`, `ROLE_DATA_ENTRY`, `ROLE_ADMIN`; a co-owner carries `ROLE_CO_OWNER` and `ROLE_DATA_ENTRY`). **Co-owner** = everything in the Data entry column, plus what the co-owner table below lists. Enforced three ways: URL rules in `SecurityConfig`, `@PreAuthorize` on every admin controller (checked by `AdminRoleRulesTest`), and guards inside the content services (checked by `ContentStaffRulesTest`).
 
 | | Admin | Data entry (content staff) |
 |---|---|---|
@@ -325,6 +325,16 @@ Database roles: `student`, `data_entry`, `co_owner`, `admin` (authorities `ROLE_
 | Topics, books, sign categories | everything | read only |
 | Releases, import, translations, settings, review queue | yes | no |
 | Billing, packages, payment methods, users, entitlements, system config | yes | no |
+
+| Co-owner also gets | Limits |
+|---|---|
+| Revenue totals (Revenue page) | read only, no CSV of payments |
+| Payments: list, approve, reject | only waiting ones. Cannot change the amount; cannot approve a payment that shows less than the price, another receiver's account, the wrong currency or an unfinished transfer; cannot approve or reject their own payment. No refunds. |
+| Payment methods and receiving accounts | read only |
+| Support messages and issue reports | read, reply, change status. No screen or app button for issue reports yet. |
+| Referrals | everything, including rates (discount up to 90 %) and marking commissions paid |
+
+A co-owner has no access to users, entitlements (free access), packages and prices, mock tests, system settings or releases.
 
 Every content write is recorded in the `content_changes` table. Admins see a **Review** page with a count badge (questions waiting for approval plus staff edits to check).
 
