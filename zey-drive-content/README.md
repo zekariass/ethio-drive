@@ -51,7 +51,7 @@ devices: { defaultMax: 2 }
   isDefault: true
 ```
 
-The codes are fixed: `MOTO, AUTO, TAXI1, TAXI2, PUBLIC1, PUBLIC2, DRY1, DRY2, LIQUID1, LIQUID2`.
+The codes are fixed: `MOTO, AUTO, TAXI1, TAXI2, PUBLIC1, PUBLIC2, DRY1, DRY2, LIQUID1, LIQUID2`. Learners see `MOTO, AUTO, TAXI1, PUBLIC2, DRY2, LIQUID2` and `ALL`; `TAXI2, PUBLIC1, DRY1, LIQUID1` are merged into the others and have `active: false`. Keep listing the whole group in `licenceCategories` (for example `[DRY1, DRY2]`).
 
 ## `topics.yaml` (two levels)
 
