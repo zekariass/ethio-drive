@@ -36,4 +36,18 @@ class BillingSettingsTest {
         assertThat(hoursFor("721")).isEqualTo(48);
         assertThat(hoursFor("two days")).isEqualTo(48);
     }
+
+    private String videoFor(String stored) {
+        JdbcTemplate jdbc = mock(JdbcTemplate.class);
+        when(jdbc.query(anyString(), any(ResultSetExtractor.class), eq(BillingSettings.HELP_VIDEO_URL))).thenReturn(stored);
+        return new BillingSettings(jdbc, new BillingProperties()).helpVideoId();
+    }
+
+    @Test
+    void helpVideoIsNullUnlessTheSettingIsAYouTubeLink() {
+        assertThat(videoFor("https://youtu.be/M7lc1UVf-VE")).isEqualTo("M7lc1UVf-VE");
+        assertThat(videoFor("")).isNull();
+        assertThat(videoFor(null)).isNull();
+        assertThat(videoFor("https://example.com/video")).isNull();
+    }
 }

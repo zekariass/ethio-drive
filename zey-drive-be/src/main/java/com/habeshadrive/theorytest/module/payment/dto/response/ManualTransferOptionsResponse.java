@@ -14,4 +14,6 @@ import java.util.List;
 public class ManualTransferOptionsResponse {
     private List<PaymentMethodResponse> paymentMethods;
     private List<SubscriptionPackageResponse> subscriptionPackages;
+    /** YouTube video id of the "how to pay and verify" video; null when none is set. */
+    private String helpVideoId;
 }

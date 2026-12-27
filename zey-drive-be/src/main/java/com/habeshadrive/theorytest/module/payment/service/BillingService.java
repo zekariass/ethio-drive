@@ -122,6 +122,7 @@ public class BillingService {
                 .subscriptionPackages(packages.stream()
                         .map(this::toSubscriptionPackageResponse)
                         .collect(Collectors.toList()))
+                .helpVideoId(billingSettings.helpVideoId())
                 .build();
     }
 
