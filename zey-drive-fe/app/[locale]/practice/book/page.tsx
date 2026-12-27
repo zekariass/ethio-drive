@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import { useTranslations } from 'next-intl'
-import { ChevronRight, Library, Lock } from 'lucide-react'
+import { ChevronRight, Library, Lock, Signpost } from 'lucide-react'
 import { Link } from '@/i18n/routing'
 import { useAuthStore, useContentLanguageStore } from '@/lib/store'
 import { usePremium } from '@/lib/hooks/use-premium'
@@ -18,6 +18,7 @@ import { cn } from '@/lib/utils'
 export default function BookPage() {
   const t = useTranslations('book')
   const tc = useTranslations('common')
+  const th = useTranslations('home')
   const { selectedLicenceCategoryId } = useAuthStore()
   const language = useContentLanguageStore((s) => s.language)
   const { isPremium } = usePremium()
@@ -44,12 +45,25 @@ export default function BookPage() {
       </header>
 
       {!isPremium && (
-        <div className="flex flex-col gap-3 rounded-2xl border border-tip-border bg-highlight-soft p-4 text-highlight-soft-foreground sm:flex-row sm:items-center animate-fade-up delay-1">
+        <div className="flex items-center gap-3 rounded-2xl border border-tip-border bg-highlight-soft p-4 text-highlight-soft-foreground animate-fade-up delay-1">
           <Lock className="size-5 shrink-0" />
           <p className="flex-1 text-sm font-semibold">{t('freeNotice')}</p>
           <Link href="/pricing?reason=subscription_required" className="text-sm font-bold underline-offset-4 hover:underline">{tc('unlock')}</Link>
         </div>
       )}
+
+      {/* The app opens the signs from Learn; the bottom tabs have no entry for them here either. */}
+      <Link
+        href="/practice/traffic-signs"
+        className="flex items-center gap-4 rounded-2xl bg-[#6D28D9] p-4 text-white shadow-card active:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:hidden"
+      >
+        <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-white/20"><Signpost className="size-6" /></span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-bold">{th('signsTitle')}</span>
+          <span className="block text-sm opacity-90">{th('signsBody')}</span>
+        </span>
+        <ChevronRight className="size-5 shrink-0" />
+      </Link>
 
       {error !== null ? (
         <ErrorState title={tc('somethingWrong')} description={error || undefined} onRetry={retry} retryLabel={tc('retry')} />
@@ -58,7 +72,7 @@ export default function BookPage() {
       ) : books.length === 0 ? (
         <EmptyState icon={Library} title={t('emptyTitle')} description={t('emptyBody')} />
       ) : (
-        <ol className="space-y-3">
+        <ol className="space-y-3 max-lg:grid max-lg:gap-3 max-lg:space-y-0 md:max-lg:grid-cols-2">
           {books.map((book, i) => {
             const locked = !book.isFree && !isPremium
             // A paid chapter with free sections opens normally; its locked sections show their own lock.
@@ -67,7 +81,7 @@ export default function BookPage() {
               <li key={book.id} className={cn('animate-fade-up', `delay-${Math.min(i + 1, 5)}`)}>
                 <Link
                   href={`/practice/book/${book.id}`}
-                  className="group flex items-center gap-4 rounded-2xl border border-border bg-card p-4 shadow-card transition-[box-shadow,border-color] hover:border-primary/30 hover:shadow-raised focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:p-5"
+                  className="group flex h-full items-center gap-4 rounded-2xl border border-border bg-card p-4 shadow-card transition-[box-shadow,border-color] hover:border-primary/30 hover:shadow-raised focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:p-5"
                 >
                   <span className={cn(
                     'flex size-12 shrink-0 items-center justify-center rounded-2xl text-lg font-bold tabular-nums',
@@ -76,6 +90,7 @@ export default function BookPage() {
                     {book.number}
                   </span>
                   <span className="min-w-0 flex-1">
+                    <span className="block text-xs text-muted-foreground lg:hidden">{t('chapter', { number: book.number })}</span>
                     <span className="block font-bold leading-snug group-hover:text-primary">{book.title}</span>
                     <span className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
                       {typeof book.sectionCount === 'number' && <span>{t('sectionsCount', { count: book.sectionCount })}</span>}

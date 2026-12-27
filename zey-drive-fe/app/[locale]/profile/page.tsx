@@ -19,8 +19,9 @@ import { Button } from '@/components/ui/button'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 
-function getInitials(name: string | undefined, email: string): string {
-  const source = name?.trim() || email
+/** A learner who signed up by phone may have neither a name nor an email. */
+function getInitials(name?: string | null, email?: string | null): string {
+  const source = name?.trim() || email || '?'
   return source.split(/\s+/).map((part) => part[0]).join('').slice(0, 2).toUpperCase() || '?'
 }
 
@@ -107,9 +108,9 @@ export default function ProfilePage() {
           <span className="text-base font-extrabold">{overallProgress}%</span>
         </ProgressRing>
         <div className="min-w-0">
-          <p className="text-2xl font-bold tabular-nums">{t('questionsProgress', { completed: completedQuestions, total: totalQuestions })}</p>
+          <p className="text-2xl font-bold tabular-nums max-sm:text-lg">{t('questionsProgress', { completed: completedQuestions, total: totalQuestions })}</p>
           <p className="text-sm text-muted-foreground">{t('progressHint')}</p>
-          <Button asChild variant="link" className="mt-1">
+          <Button asChild variant="link" className="mt-1 max-sm:px-0">
             <Link href="/practice">{t('continuePracticing')}<ChevronRight /></Link>
           </Button>
         </div>
@@ -118,7 +119,7 @@ export default function ProfilePage() {
   }
 
   return (
-    <div className="mx-auto max-w-4xl space-y-5 pb-10">
+    <div className="mx-auto max-w-4xl space-y-5 pb-10 max-lg:flex max-lg:flex-col max-lg:gap-5 max-lg:space-y-0">
       <h1 className="sr-only">{t('title')}</h1>
 
       <section className="rounded-3xl border border-border bg-card p-5 shadow-card animate-fade-up sm:p-7">
@@ -131,13 +132,15 @@ export default function ProfilePage() {
           </span>
           <div className="min-w-0 flex-1">
             <h2 className="truncate text-xl font-bold sm:text-2xl">{user.fullName || t('defaultName')}</h2>
-            <p className="mt-1 flex items-center gap-1.5 text-sm text-muted-foreground">
-              <Mail className="size-4 shrink-0" />
-              <span className="truncate">{user.email}</span>
-            </p>
+            {user.email && (
+              <p className="mt-1 flex items-center gap-1.5 text-sm text-muted-foreground">
+                <Mail className="size-4 shrink-0" />
+                <span className="truncate">{user.email}</span>
+              </p>
+            )}
             <div className="mt-3 flex flex-wrap gap-2">
               {user.emailVerified && <Badge variant="success"><ShieldCheck />{t('emailVerified')}</Badge>}
-              {memberSince && <Badge variant="outline"><CalendarDays />{t('memberSince', { date: memberSince })}</Badge>}
+              {memberSince && <Badge variant="outline" className="max-lg:whitespace-normal"><CalendarDays />{t('memberSince', { date: memberSince })}</Badge>}
             </div>
           </div>
         </div>
@@ -160,7 +163,7 @@ export default function ProfilePage() {
         </dl>
       </section>
 
-      <div className="grid gap-5 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
         <div className="animate-fade-up delay-1">
           <SubscriptionManagement />
         </div>
@@ -171,7 +174,7 @@ export default function ProfilePage() {
         </section>
       </div>
 
-      <section className="rounded-2xl border border-border bg-card p-5 shadow-card animate-fade-up delay-2 sm:p-6">
+      <section className="rounded-2xl border border-border bg-card p-5 shadow-card animate-fade-up delay-2 sm:p-6 max-lg:order-3">
         <div className="mb-4 flex items-center justify-between gap-3">
           <h2 className="font-bold">{t('yourJurisdictions')}</h2>
           {!jurisdictionsLoading && jurisdictions.length > 0 && (
@@ -208,11 +211,11 @@ export default function ProfilePage() {
         </Button>
       </section>
 
-      <div className="animate-fade-up delay-3">
+      <div className="animate-fade-up delay-3 max-lg:order-2">
         <StudyLanguagesCard />
       </div>
 
-      <nav className="overflow-hidden rounded-2xl border border-border bg-card shadow-card animate-fade-up delay-4" aria-label={t('quickLinks')}>
+      <nav className="overflow-hidden rounded-2xl border border-border bg-card shadow-card animate-fade-up delay-4 max-lg:order-1" aria-label={t('quickLinks')}>
         <ul className="divide-y divide-border">
           {links.map(({ href, icon: Icon, label, hint }) => (
             <li key={href}>
@@ -238,7 +241,7 @@ export default function ProfilePage() {
         variant="outline"
         size="lg"
         onClick={() => setLogoutOpen(true)}
-        className="w-full text-destructive hover:bg-destructive-soft hover:text-destructive sm:w-auto"
+        className="w-full text-destructive hover:bg-destructive-soft hover:text-destructive max-lg:order-4 lg:w-auto"
       >
         <LogOut />
         {t('logout')}

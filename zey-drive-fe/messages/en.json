@@ -571,7 +571,9 @@
     "licenceCategory": "Licence category",
     "loading": "Loading…",
     "noLicenceCategories": "No licence categories",
-    "book": "Handbook"
+    "book": "Handbook",
+    "licenceSheetTitle": "Choose your licence category",
+    "licenceSheetSubtitle": "The book, questions and mock tests follow this category."
   },
   "publicNav": {
     "howItWorks": "How it works",
@@ -923,7 +925,13 @@
     "appBody": "Lessons and questions keep working without mobile data.",
     "help": "Need help? Contact us",
     "bookTitle": "Driving handbook",
-    "bookBody": "Read the driving handbook chapter by chapter."
+    "bookBody": "Read the driving handbook chapter by chapter.",
+    "quickStart": "Quick start",
+    "more": "More",
+    "actionRead": "Read the book",
+    "actionPractice": "Practise questions",
+    "actionMock": "Take a mock test",
+    "actionSigns": "Traffic signs"
   },
   "planCard": {
     "label": "Your plan",
@@ -1606,7 +1614,8 @@
     "reviewTitle": "Review your answers",
     "reviewAndSubmit": "Review & submit",
     "reviewBody": "Check unanswered and flagged questions before you submit.",
-    "mockKeyboardHint": "Keys 1–5 to answer · F to flag · ← → to move"
+    "mockKeyboardHint": "Keys 1–5 to answer · F to flag · ← → to move",
+    "subtopics": "Subtopics: {count}"
   },
   "referralLanding": {
     "checking": "Checking the code",

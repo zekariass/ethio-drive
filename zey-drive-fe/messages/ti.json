@@ -571,7 +571,9 @@
     "licenceCategory": "ደረጃ መንጃ ፍቓድ",
     "loading": "ይጽዕን ኣሎ…",
     "noLicenceCategories": "ዝኾነ ደረጃ ፍቓድ የለን",
-    "book": "መጽሓፍ"
+    "book": "መጽሓፍ",
+    "licenceSheetTitle": "ደረጃ መንጃ ፍቓድኩም ምረጹ",
+    "licenceSheetSubtitle": "መጽሓፍ፣ ሕቶታትን ሞዴል ፈተናታትን ነዚ ደረጃ ይስዕቡ።"
   },
   "publicNav": {
     "howItWorks": "ከመይ ይሰርሕ",
@@ -923,7 +925,13 @@
     "appBody": "ትምህርትታትን ሕቶታትን ብዘይ ሞባይል ዳታ ምስራሕ ይቕጽሉ።",
     "help": "ሓገዝ ትደልዩ ዶ? ርኸቡና",
     "bookTitle": "መምሃሪ መጽሓፍ ምዝዋር",
-    "bookBody": "መጽሓፍ ስልጠና መዘውርቲ ብምዕራፍ ብምዕራፍ ኣንብቡ።"
+    "bookBody": "መጽሓፍ ስልጠና መዘውርቲ ብምዕራፍ ብምዕራፍ ኣንብቡ።",
+    "quickStart": "ቅልጡፍ ምጅማር",
+    "more": "ተወሳኺ",
+    "actionRead": "መጽሓፍ ኣንብቡ",
+    "actionPractice": "ሕቶታት ተለማመዱ",
+    "actionMock": "ሞዴል ፈተና ውሰዱ",
+    "actionSigns": "ምልክታት ትራፊክ"
   },
   "planCard": {
     "label": "መደብኩም",
@@ -1606,7 +1614,8 @@
     "reviewTitle": "መልስታትኩም ከልሱ",
     "reviewAndSubmit": "ከልስን ኣእቱን",
     "reviewBody": "ቅድሚ ምእታውኩም ዘይተመልሱን ምልክት ዝተገብረሎምን ሕቶታት ርኣዩ።",
-    "mockKeyboardHint": "ንምምላስ 1–5 · ምልክት ንምግባር F · ንምንቅስቓስ ← →"
+    "mockKeyboardHint": "ንምምላስ 1–5 · ምልክት ንምግባር F · ንምንቅስቓስ ← →",
+    "subtopics": "ንኡሳን ኣርእስትታት፦ {count}"
   },
   "referralLanding": {
     "checking": "ኮድ ይረጋገጽ ኣሎ",

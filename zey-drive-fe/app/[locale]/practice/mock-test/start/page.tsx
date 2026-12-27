@@ -112,7 +112,7 @@ export default function MockTestStartPage() {
   ]
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="mx-auto max-w-3xl space-y-6 max-lg:flex max-lg:flex-col max-lg:gap-5 max-lg:space-y-0">
       {resumeId && (
         <div className="flex flex-col gap-3 rounded-2xl border border-primary/30 bg-primary-soft p-4 text-primary-soft-foreground animate-fade-up sm:flex-row sm:items-center">
           <PlayCircle className="size-6 shrink-0 text-primary" />
@@ -128,7 +128,29 @@ export default function MockTestStartPage() {
         <Alert variant="destructive"><AlertTriangle /><div className="flex-1"><AlertTitle>{tl('startFailed')}</AlertTitle><AlertDescription>{error}</AlertDescription></div></Alert>
       )}
 
-      <section className="rounded-3xl border border-border bg-card p-6 shadow-card animate-fade-up sm:p-8">
+      {/* Phones and tablets: the app's green card with the three facts side by side. */}
+      <section className="rounded-3xl bg-primary p-5 text-primary-foreground shadow-card animate-fade-up sm:p-6 lg:hidden">
+        <div className="flex items-center gap-3">
+          <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-primary-foreground/15"><ClipboardList className="size-6" /></span>
+          <div className="min-w-0">
+            <h1 className="text-xl font-bold">{t('mockTest')}</h1>
+            <p className="text-sm opacity-90">{t('subtitle')}</p>
+          </div>
+        </div>
+        {facts.length > 0 && (
+          <dl className="mt-5 grid grid-cols-3 gap-2">
+            {facts.map(({ icon: Icon, label, value }) => (
+              <div key={label} className="flex min-w-0 flex-col rounded-2xl bg-primary-foreground/10 p-2.5 sm:p-3">
+                <Icon className="size-[18px]" aria-hidden />
+                <dd className="mt-1 text-lg font-bold tabular-nums max-[399px]:text-[15px] sm:text-2xl">{value}</dd>
+                <dt className="text-xs opacity-90">{label}</dt>
+              </div>
+            ))}
+          </dl>
+        )}
+      </section>
+
+      <section className="rounded-3xl border border-border bg-card p-6 shadow-card animate-fade-up sm:p-8 max-lg:hidden">
         <div className="flex items-start justify-between gap-4">
           <div className="space-y-2">
             <Badge variant="soft"><ShieldCheck /> {t('practiceExam')}</Badge>
@@ -188,7 +210,7 @@ export default function MockTestStartPage() {
         </div>
       )}
 
-      <section className="rounded-2xl border border-border bg-card p-5 shadow-card animate-fade-up delay-2 sm:p-6">
+      <section className="rounded-2xl border border-border bg-card p-5 shadow-card animate-fade-up delay-2 sm:p-6 max-lg:order-2">
         <h2 className="text-lg font-bold">{t('beforeYouBegin')}</h2>
         <ul className="mt-4 space-y-3">
           {instructions.map((item) => (
@@ -198,9 +220,14 @@ export default function MockTestStartPage() {
             </li>
           ))}
         </ul>
+        <ul className="mt-5 flex flex-wrap gap-2 border-t border-border pt-4 lg:hidden" aria-label={tm('rules')}>
+          {rules.map((rule) => (
+            <li key={rule}><Badge variant="outline" className="whitespace-normal py-1 text-[13px] text-foreground">{rule}</Badge></li>
+          ))}
+        </ul>
       </section>
 
-      <div className="flex flex-col gap-3 animate-fade-up delay-3 sm:flex-row">
+      <div className="flex flex-col gap-3 animate-fade-up delay-3 sm:flex-row max-lg:order-1">
         {canStart ? (
           <Button size="xl" onClick={() => void start()} disabled={starting} className="w-full sm:flex-1">
             {starting ? <Loader2 className="animate-spin" /> : null}

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useTranslations } from 'next-intl'
-import { BookOpen, CheckCircle2, ChevronRight, FolderOpen, Layers, Lock } from 'lucide-react'
+import { BookOpen, CheckCircle2, ChevronDown, ChevronRight, Flag, FolderOpen, Layers, Lock } from 'lucide-react'
 import { Link, useRouter } from '@/i18n/routing'
 import { useAuthStore } from '@/lib/store/auth-store'
 import { useContentLanguageStore } from '@/lib/store/content-language-store'
@@ -31,6 +31,7 @@ export default function TopicsPage() {
   const t = useTranslations('learn')
   const tc = useTranslations('common')
   const tb = useTranslations('book')
+  const th = useTranslations('home')
   const router = useRouter()
   const { isAuthenticated, selectedLicenceCategoryId } = useAuthStore()
   const language = useContentLanguageStore((s) => s.language)
@@ -39,6 +40,8 @@ export default function TopicsPage() {
   const [topics, setTopics] = useState<Topic[] | null>(null)
   const [progress, setProgress] = useState<TopicProgress[]>([])
   const [error, setError] = useState<string | null>(null)
+  /** Phones and tablets: topics whose sub-topic list is open. */
+  const [expanded, setExpanded] = useState<number[]>([])
 
   const load = useCallback(() => {
     Promise.all([learnApi.topics(selectedLicenceCategoryId), learnApi.progress().catch(() => [] as TopicProgress[])])
@@ -133,7 +136,7 @@ export default function TopicsPage() {
                     <Icon className="size-6" />
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className="flex items-start justify-between gap-2">
+                    <span className="flex items-start justify-between gap-2 max-lg:flex-col max-lg:gap-1.5">
                       <span className={cn('font-bold leading-snug', locked && !partlyFree ? 'text-muted-foreground' : 'group-hover:text-primary')}>{topic.name}</span>
                       {partlyFree ? (
                         <Badge variant="soft" className="shrink-0">{tb('partlyFree')}</Badge>
@@ -155,7 +158,18 @@ export default function TopicsPage() {
                 </button>
 
                 {children.length > 0 && (
-                  <ul className="mx-4 mb-4 divide-y divide-border rounded-xl border border-border bg-muted/30 sm:mx-5">
+                  <button
+                    type="button"
+                    aria-expanded={expanded.includes(topic.id)}
+                    onClick={() => setExpanded((x) => (x.includes(topic.id) ? x.filter((i) => i !== topic.id) : [...x, topic.id]))}
+                    className="mt-auto flex min-h-11 items-center justify-between gap-2 border-t border-border px-4 text-sm font-semibold text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring sm:px-5 lg:hidden"
+                  >
+                    {t('subtopics', { count: children.length })}
+                    <ChevronDown className={cn('size-4 shrink-0 transition-transform', expanded.includes(topic.id) && 'rotate-180')} />
+                  </button>
+                )}
+                {children.length > 0 && (
+                  <ul className={cn('mx-4 mb-4 divide-y divide-border rounded-xl border border-border bg-muted/30 sm:mx-5', !expanded.includes(topic.id) && 'max-lg:hidden')}>
                     {children.map((child) => {
                       const childFree = free || child.isFree === true
                       const childLocked = !childFree && !isPremium
@@ -182,7 +196,19 @@ export default function TopicsPage() {
         </div>
       )}
 
-      <p className="text-sm text-muted-foreground">
+      <Link
+        href="/practice/flags"
+        className="flex min-h-16 items-center gap-3 rounded-2xl border border-border bg-card px-4 py-3 shadow-card active:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:hidden"
+      >
+        <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-highlight-soft text-highlight-soft-foreground"><Flag className="size-5" /></span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold">{th('savedTitle')}</span>
+          <span className="block text-sm text-muted-foreground">{th('savedBody')}</span>
+        </span>
+        <ChevronRight className="size-5 shrink-0 text-subtle-foreground" />
+      </Link>
+
+      <p className="text-sm text-muted-foreground max-lg:hidden">
         {t('savedHint')}{' '}
         <Link href="/practice/flags" className="font-semibold text-primary hover:underline">{t('savedLink')}</Link>
       </p>

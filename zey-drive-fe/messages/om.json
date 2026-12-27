@@ -150,7 +150,9 @@
     "licenceCategory": "Gosa hayyamaa",
     "loading": "Fe'aa jira…",
     "noLicenceCategories": "Gosti hayyamaa hin jiru",
-    "book": "Kitaaba"
+    "book": "Kitaaba",
+    "licenceSheetTitle": "Gosa hayyama konkolaachisummaa kee filadhu",
+    "licenceSheetSubtitle": "Kitaabni, gaaffiiwwanii fi qormaanni fakkeenyaa gosa kana hordofu."
   },
   "publicNav": {
     "howItWorks": "Akkamitti hojjeta",
@@ -502,7 +504,13 @@
     "appBody": "Barnoonni fi gaaffileen daataa mobaayilaa malee hojjechuu itti fufu.",
     "help": "Gargaarsa barbaaddaa? Nu quunnami",
     "bookTitle": "Kitaaba barnoota konkolaachisuu",
-    "bookBody": "Kitaaba leenjii konkolaachisummaa boqonnaa boqonnaadhaan dubbisi."
+    "bookBody": "Kitaaba leenjii konkolaachisummaa boqonnaa boqonnaadhaan dubbisi.",
+    "quickStart": "Jalqaba saffisaa",
+    "more": "Dabalata",
+    "actionRead": "Kitaaba dubbisi",
+    "actionPractice": "Gaaffiiwwan shaakali",
+    "actionMock": "Qormaata fakkeenyaa fudhadhu",
+    "actionSigns": "Mallattoolee tiraafikaa"
   },
   "planCard": {
     "label": "Karoora kee",
@@ -1606,7 +1614,8 @@
     "reviewTitle": "Deebii keessan irra deebi'aa ilaalaa",
     "reviewAndSubmit": "Ilaali fi galchi",
     "reviewBody": "Osoo hin galchin dura gaaffilee hin deebi'amne fi mallattoo qaban ilaalaa.",
-    "mockKeyboardHint": "Deebisuuf 1–5 · Mallattoo gochuuf F · Socho'uuf ← →"
+    "mockKeyboardHint": "Deebisuuf 1–5 · Mallattoo gochuuf F · Socho'uuf ← →",
+    "subtopics": "Mata duree xixiqqoo: {count}"
   },
   "referralLanding": {
     "checking": "Koodiin mirkanaa'aa jira",

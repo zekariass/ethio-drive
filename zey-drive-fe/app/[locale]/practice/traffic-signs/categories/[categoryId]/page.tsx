@@ -61,13 +61,13 @@ export default function TrafficSignCategoryPage() {
       {error !== null ? (
         <ErrorState title={t('loadError')} description={error || undefined} onRetry={retry} retryLabel={tc('retry')} />
       ) : category === undefined ? (
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4" aria-busy="true" aria-label={tc('loading')}>
+        <div className="grid grid-cols-2 gap-3 min-[380px]:grid-cols-3 sm:grid-cols-4 lg:gap-4" aria-busy="true" aria-label={tc('loading')}>
           {Array.from({ length: 8 }, (_, i) => <Skeleton key={i} className="aspect-[4/5] rounded-2xl" />)}
         </div>
       ) : signs.length === 0 ? (
         <EmptyState icon={OctagonAlert} title={t('emptyTitle')} />
       ) : (
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 min-[380px]:grid-cols-3 sm:grid-cols-4 lg:gap-4">
           {signs.map((sign, index) => <SignCard key={sign.id} sign={sign} index={index} onOpen={setOpenIndex} />)}
         </div>
       )}

@@ -1,7 +1,7 @@
 "use client"
 
 import { useTranslations } from 'next-intl'
-import { ArrowRight, BookOpen, ClipboardList, Crown, Flag, Library, OctagonAlert, Smartphone } from 'lucide-react'
+import { ArrowRight, BookOpen, ChevronRight, ClipboardCheck, ClipboardList, Crown, Flag, LifeBuoy, Library, ListChecks, OctagonAlert, Signpost, Smartphone } from 'lucide-react'
 import { Link } from '@/i18n/routing'
 import { useAuthStore } from '@/lib/store'
 import { usePremium } from '@/lib/hooks/use-premium'
@@ -29,21 +29,50 @@ export default function HomePage() {
     { href: '/practice/flags', icon: Flag, title: t('savedTitle'), body: t('savedBody'), tone: 'bg-secondary text-foreground' },
   ]
 
+  // Phones and tablets: the app's home (its QuickActions tiles, colours and order).
+  const tiles = [
+    { href: '/practice/book', icon: BookOpen, label: t('actionRead'), color: '#047857' },
+    { href: '/practice/revision', icon: ListChecks, label: t('actionPractice'), color: '#1D4ED8' },
+    { href: '/practice/mock-test/start', icon: ClipboardCheck, label: t('actionMock'), color: '#C2410C' },
+    { href: '/practice/traffic-signs', icon: Signpost, label: t('actionSigns'), color: '#6D28D9' },
+  ]
+  const more = [
+    { href: '/practice/flags', icon: Flag, label: t('savedTitle'), hint: t('savedBody') },
+    { href: '/contact', icon: LifeBuoy, label: t('help'), hint: null },
+  ]
+
   return (
-    <div className="space-y-8">
+    <div className="space-y-8 max-lg:flex max-lg:flex-col max-lg:gap-6 max-lg:space-y-0">
       <header className="animate-fade-up">
         <p className="text-sm font-semibold text-muted-foreground">{t(greetingKey())}</p>
         <h1 className="mt-1 text-2xl font-bold sm:text-3xl">
           {firstName ? t('welcomeName', { name: firstName }) : t('welcome')}
         </h1>
         {/* The sidebar shows it on large screens; on a phone it would be hidden in the menu. */}
-        <LicenceSwitcher className="mt-4 lg:hidden" />
+        <LicenceSwitcher grid className="mt-4 lg:hidden" />
       </header>
+
+      <section className="lg:hidden">
+        <h2 className="mb-3 text-lg font-bold">{t('quickStart')}</h2>
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+          {tiles.map(({ href, icon: Icon, label, color }) => (
+            <Link
+              key={href}
+              href={href}
+              style={{ backgroundColor: color }}
+              className="flex min-h-[76px] items-center gap-2.5 rounded-2xl p-2.5 text-white max-[374px]:flex-col max-[374px]:items-start shadow-card transition-opacity active:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background md:flex-col md:items-start md:gap-3 md:p-4"
+            >
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-white/20 md:size-11"><Icon className="size-6" /></span>
+              <span className="min-w-0 text-sm font-bold leading-snug md:text-[15px]">{label}</span>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       {!isPremium ? (
         <Link
           href="/pricing"
-          className="group flex flex-col gap-4 rounded-2xl border border-tip-border bg-highlight-soft p-5 transition-shadow hover:shadow-card sm:flex-row sm:items-center animate-fade-up delay-1"
+          className="group flex gap-4 rounded-2xl border border-tip-border bg-highlight-soft p-5 transition-shadow hover:shadow-card items-center max-lg:p-4 animate-fade-up delay-1"
         >
           <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-highlight text-highlight-foreground">
             <Crown className="size-6" />
@@ -52,8 +81,8 @@ export default function HomePage() {
             <span className="block font-bold text-highlight-soft-foreground">{t('upgradeTitle')}</span>
             <span className="mt-0.5 block text-sm text-highlight-soft-foreground/85">{t('upgradeBody')}</span>
           </span>
-          <span className="inline-flex items-center gap-1 text-sm font-bold text-highlight-soft-foreground">
-            {t('upgradeCta')} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+          <span className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-highlight-soft-foreground">
+            <span className="max-sm:sr-only">{t('upgradeCta')}</span> <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
           </span>
         </Link>
       ) : (
@@ -65,7 +94,25 @@ export default function HomePage() {
         </div>
       )}
 
-      <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+      <section className="lg:hidden">
+        <h2 className="mb-3 text-lg font-bold">{t('more')}</h2>
+        <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card shadow-card">
+          {more.map(({ href, icon: Icon, label, hint }) => (
+            <li key={href}>
+              <Link href={href} className="flex min-h-16 items-center gap-3 px-4 py-3 active:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring">
+                <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary-soft text-primary"><Icon className="size-5" /></span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-semibold">{label}</span>
+                  {hint && <span className="block text-sm text-muted-foreground">{hint}</span>}
+                </span>
+                <ChevronRight className="size-5 shrink-0 text-subtle-foreground" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="hidden gap-4 sm:grid-cols-2 lg:grid xl:grid-cols-3">
         {cards.map(({ href, icon: Icon, title, body, tone, primary }, i) => (
           <Link
             key={href}
@@ -97,7 +144,7 @@ export default function HomePage() {
         <StoreButtons size="sm" />
       </section>
 
-      <div className="flex justify-center pt-2">
+      <div className="flex justify-center pt-2 max-lg:hidden">
         <Button asChild variant="link"><Link href="/contact">{t('help')}</Link></Button>
       </div>
     </div>

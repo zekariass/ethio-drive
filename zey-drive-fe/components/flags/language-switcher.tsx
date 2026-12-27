@@ -16,7 +16,7 @@ export function LanguageSwitcher() {
   }
 
   return (
-    <div className="flex flex-wrap gap-1.5" role="radiogroup">
+    <div className="flex flex-wrap gap-1.5 max-sm:-mx-5 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:px-5 max-sm:[scrollbar-width:none]" role="radiogroup">
       {languages.map((info: UserLanguageInfo) => {
         const code = info.language.code;
         const isActive = language === code;
@@ -33,7 +33,7 @@ export function LanguageSwitcher() {
               setLanguage(code);
             }}
             className={cn(
-              'inline-flex h-9 items-center rounded-full border px-3.5 text-sm font-semibold transition-colors',
+              'inline-flex h-9 shrink-0 items-center rounded-full border px-3.5 text-sm font-semibold transition-colors',
               isActive
                 ? 'border-primary bg-primary-soft text-primary-soft-foreground'
                 : 'border-border bg-card text-muted-foreground hover:bg-accent hover:text-foreground'

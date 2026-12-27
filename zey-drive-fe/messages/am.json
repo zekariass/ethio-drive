@@ -571,7 +571,9 @@
     "licenceCategory": "የመንጃ ፈቃድ ደረጃ",
     "loading": "በመጫን ላይ…",
     "noLicenceCategories": "ምንም የፈቃድ ደረጃ የለም",
-    "book": "መጽሐፍ"
+    "book": "መጽሐፍ",
+    "licenceSheetTitle": "የመንጃ ፈቃድ ደረጃዎን ይምረጡ",
+    "licenceSheetSubtitle": "መጽሐፉ፣ ጥያቄዎችና ሞዴል ፈተናዎች በዚህ ደረጃ መሠረት ይቀርባሉ።"
   },
   "publicNav": {
     "howItWorks": "እንዴት ይሠራል",
@@ -923,7 +925,13 @@
     "appBody": "ትምህርቶችና ጥያቄዎች ያለ ሞባይል ዳታ መሥራታቸውን ይቀጥላሉ።",
     "help": "እገዛ ይፈልጋሉ? ያግኙን",
     "bookTitle": "የመንጃ መማሪያ መጽሐፍ",
-    "bookBody": "የአሽከርካሪ ማሰልጠኛ መጽሐፉን በምዕራፍ በምዕራፍ ያንብቡ።"
+    "bookBody": "የአሽከርካሪ ማሰልጠኛ መጽሐፉን በምዕራፍ በምዕራፍ ያንብቡ።",
+    "quickStart": "ፈጣን ጅማሮ",
+    "more": "ተጨማሪ",
+    "actionRead": "መጽሐፉን ያንብቡ",
+    "actionPractice": "ጥያቄዎችን ይለማመዱ",
+    "actionMock": "ሞዴል ፈተና ይውሰዱ",
+    "actionSigns": "የትራፊክ ምልክቶች"
   },
   "planCard": {
     "label": "የእርስዎ ዕቅድ",
@@ -1606,7 +1614,8 @@
     "reviewTitle": "መልሶችዎን ይከልሱ",
     "reviewAndSubmit": "ከልስ እና አስገባ",
     "reviewBody": "ከማስገባትዎ በፊት ያልተመለሱና ምልክት የተደረገባቸውን ጥያቄዎች ይመልከቱ።",
-    "mockKeyboardHint": "ለመመለስ 1–5 · ምልክት ለማድረግ F · ለመንቀሳቀስ ← →"
+    "mockKeyboardHint": "ለመመለስ 1–5 · ምልክት ለማድረግ F · ለመንቀሳቀስ ← →",
+    "subtopics": "ንዑስ ርዕሶች፦ {count}"
   },
   "referralLanding": {
     "checking": "ኮዱ እየተረጋገጠ ነው",

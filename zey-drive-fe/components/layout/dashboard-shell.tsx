@@ -3,8 +3,8 @@
 import { useState } from 'react'
 import { useTranslations } from 'next-intl'
 import {
-  BookOpen, ClipboardList, Crown, Flag, Home, Library, LogIn, LogOut, Menu,
-  MessageSquare, OctagonAlert, Settings, Sparkles, UserRound,
+  BookOpen, CircleUserRound, ClipboardCheck, ClipboardList, Crown, Flag, Home, Library, ListChecks, LogIn, LogOut, Menu,
+  MessageSquare, OctagonAlert, Settings, Signpost, Sparkles, UserRound,
 } from 'lucide-react'
 import { Link, usePathname, useRouter } from '@/i18n/routing'
 import { useAuthStore } from '@/lib/store'
@@ -57,13 +57,13 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
     { href: '/practice/flags', match: '/practice/flags', label: t('flags'), icon: Flag },
   ]
 
+  // Phones and tablets: the same entries with the app's icons, in the drawer and the bottom tabs.
+  const mobileNav = [Home, BookOpen, ListChecks, ClipboardCheck, Signpost, Flag].map((icon, i) => ({ ...primaryNav[i], icon }))
+
   // CONTRACT §9: Home · Learn (book) · Practice · Mock test · Profile
   const bottomTabs: NavEntry[] = [
-    primaryNav[0],
-    primaryNav[1],
-    primaryNav[2],
-    primaryNav[3],
-    { href: '/profile', match: '/profile', label: t('profile'), icon: UserRound },
+    ...mobileNav.slice(0, 4),
+    { href: '/profile', match: '/profile', label: t('profile'), icon: CircleUserRound },
   ]
 
   const secondaryNav: NavEntry[] = [
@@ -96,10 +96,10 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
 
   const renderSidebarBody = (onNavigate?: () => void) => (
     <div className="flex min-h-full flex-col gap-6">
-      {isAuthenticated && <LicenceSwitcher onChanged={onNavigate} />}
+      {isAuthenticated && <LicenceSwitcher onChanged={onNavigate} grid={!!onNavigate} />}
 
       <nav className="space-y-1" aria-label={t('main')}>
-        {primaryNav.map((item) => renderNavLink(item, onNavigate))}
+        {(onNavigate ? mobileNav : primaryNav).map((item) => renderNavLink(item, onNavigate))}
       </nav>
 
       {!isPremium && isAuthenticated && (
