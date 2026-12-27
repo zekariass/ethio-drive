@@ -6,6 +6,31 @@ import { useLocalQuery } from "./useLocalQuery";
 /** Code of the virtual "All" category: selecting it turns the licence filter off. */
 export const ALL_LICENCES_CODE = "ALL";
 
+/** Merged categories: code of a switched-off category -> code of the one that replaced it. */
+const RETIRED_LICENCES: Record<string, string> = {
+  TAXI2: "PUBLIC2",
+  PUBLIC1: "PUBLIC2",
+  DRY1: "DRY2",
+  LIQUID1: "LIQUID2",
+};
+
+/** The saved choice in this pack: same code, else the category it was merged into, else same id, else the default. */
+export function resolveLicence(
+  categories: LicenceCategoryRow[],
+  storedCode: string | null,
+  storedId: number | null,
+): LicenceCategoryRow | null {
+  const byCode = (code: string | null | undefined) => (code ? categories.find((c) => c.code === code) : undefined);
+  return (
+    byCode(storedCode) ??
+    byCode(storedCode ? RETIRED_LICENCES[storedCode] : null) ??
+    (storedId != null ? categories.find((c) => c.id === storedId) : undefined) ??
+    categories.find((c) => c.isDefault) ??
+    categories[0] ??
+    null
+  );
+}
+
 export interface ActiveLicence {
   /**
    * Licence filter for content queries: the pack id of the selected category,
@@ -38,15 +63,7 @@ export function useActiveLicenceCategory(): ActiveLicence {
     load();
   }, [load]);
 
-  const category = useMemo(() => {
-    if (!categories.length) return null;
-    return (
-      (storedCode ? categories.find((c) => c.code === storedCode) : undefined) ??
-      (storedId != null ? categories.find((c) => c.id === storedId) : undefined) ??
-      categories.find((c) => c.isDefault) ??
-      categories[0]
-    );
-  }, [categories, storedCode, storedId]);
+  const category = useMemo(() => resolveLicence(categories, storedCode, storedId), [categories, storedCode, storedId]);
 
   // Persist the resolved choice so other parts of the app agree on it.
   useEffect(() => {
