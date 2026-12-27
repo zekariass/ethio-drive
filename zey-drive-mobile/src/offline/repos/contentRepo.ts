@@ -550,7 +550,9 @@ export async function listSignCategories(): Promise<SignCategoryRow[]> {
   const rows = await db.getAllAsync<any>(
     `SELECT c.*, (SELECT COUNT(*) FROM signs s WHERE s.category_id = c.id) AS sign_count,
             (SELECT COUNT(*) FROM signs s LEFT JOIN sections x ON x.id = s.section_id
-              WHERE s.category_id = c.id AND (s.section_id IS NULL OR x.is_free = 1)) AS free_sign_count
+              WHERE s.category_id = c.id AND (s.section_id IS NULL OR x.is_free = 1)) AS free_sign_count,
+            (SELECT s.media_key FROM signs s WHERE s.category_id = c.id AND s.media_key IS NOT NULL
+              ORDER BY s.sort, s.id LIMIT 1) AS first_sign_media_key
        FROM sign_categories c ORDER BY c.sort, c.id`,
   );
   return rows.map((r) => ({
@@ -559,7 +561,8 @@ export async function listSignCategories(): Promise<SignCategoryRow[]> {
     name: r.name,
     description: r.description ?? "",
     sort: r.sort,
-    mediaKey: r.media_key ?? null,
+    // No cover set in the back office: show the category's first sign, like the website.
+    mediaKey: r.media_key ?? r.first_sign_media_key ?? null,
     signCount: r.sign_count ?? 0,
     freeSignCount: r.free_sign_count ?? 0,
   }));
