@@ -10,6 +10,8 @@ import { PaymentInstructions } from "./PaymentInstructions";
 import { ReceivingAccountDetails } from "./ReceivingAccountDetails";
 import { CopyButton } from "./CopyButton";
 import { plainAmount } from "./copyValues";
+import { HelpVideo } from "./HelpVideo";
+import { Callout, ReceiptGuide } from "./ReceiptGuide";
 import { ReferralField } from "./ReferralField";
 import { ACCOUNT_DIGITS_FIELD, receiptInputLimit } from "./receiptReference";
 import type { ReferralQuote, ReferralReason } from "@/api/referrals";
@@ -26,6 +28,8 @@ export interface ManualPaymentProps {
   onChange: (name: string, value: string) => void;
   /** "Where is the transaction number?" */
   onReceiptHelp: () => void;
+  /** YouTube id of the "how to pay and verify" video, when the back office has set one. */
+  helpVideoId?: string | null;
   /** A referral code the server accepted for this package: its price is the amount to send. */
   referral?: ReferralQuote | null;
   referralChecking?: boolean;
@@ -72,6 +76,7 @@ export function ManualPayment({
   errors,
   onChange,
   onReceiptHelp,
+  helpVideoId,
   referral = null,
   referralChecking = false,
   referralError = null,
@@ -110,6 +115,7 @@ export function ManualPayment({
           onRemove={onRemoveReferral}
         />
       ) : null}
+      <HelpVideo videoId={helpVideoId} />
 
       <Step n={1} title={t("paywall.manual.step1")}>
         {amount && payMinor != null ? (
@@ -142,7 +148,9 @@ export function ManualPayment({
           <Text variant="bodyStrong">{sorted[0].displayName}</Text>
         )}
         {selectedMethod?.paymentInstructions ? (
-          <PaymentInstructions html={selectedMethod.paymentInstructions} horizontalInset={96} />
+          <Callout>
+            <PaymentInstructions html={selectedMethod.paymentInstructions} horizontalInset={124} />
+          </Callout>
         ) : null}
         <View className="gap-2">
           {(selectedMethod?.receivingAccounts ?? []).map((a) => (
@@ -152,9 +160,7 @@ export function ManualPayment({
       </Step>
 
       <Step n={3} title={t("paywall.manual.step3")}>
-        <Text variant="callout" tone="muted">
-          {t("paywall.verify.formHint")}
-        </Text>
+        <ReceiptGuide key={selectedMethod?.id} rail={selectedMethod?.verificationRail} />
         {params.length === 0 ? (
           <Text variant="callout" tone="muted">
             {t("subscriptions.noVerificationParams")}
@@ -166,7 +172,7 @@ export function ManualPayment({
               ? lengthHint(param, t)
               : param.name === ACCOUNT_DIGITS_FIELD
                 ? t("paywall.receiptCheck.digitsHint")
-                : t("paywall.receiptCheck.cbeHint");
+                : null;
             return (
               <View key={`${selectedMethod?.id}-${param.name}`}>
                 <Text variant="label" className="mb-1.5">

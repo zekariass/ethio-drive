@@ -25,9 +25,9 @@ export const PaymentInstructions = memo(function PaymentInstructions({
     () => ({
       h2: { fontFamily: fonts.bold, fontSize: 18, marginTop: 0, marginBottom: 12, color: colors.text },
       h3: { fontFamily: fonts.bold, fontSize: 16, marginTop: 14, marginBottom: 8, color: colors.text },
-      p: { fontSize: 14, lineHeight: 22, marginTop: 0, marginBottom: 10, color: colors.textSecondary },
-      div: { marginBottom: 14, color: colors.textSecondary },
-      li: { fontSize: 14, lineHeight: 22, color: colors.textSecondary },
+      p: { fontFamily: fonts.bold, fontSize: 15, lineHeight: 24, marginTop: 0, marginBottom: 4, color: colors.text },
+      div: { marginBottom: 14, color: colors.text },
+      li: { fontSize: 15, lineHeight: 24, color: colors.text },
       a: { color: colors.primary },
       strong: { fontFamily: fonts.bold, color: colors.text },
       b: { fontFamily: fonts.bold, color: colors.text },
@@ -36,7 +36,7 @@ export const PaymentInstructions = memo(function PaymentInstructions({
   );
 
   const baseStyle = useMemo(
-    () => ({ fontFamily: fonts.regular, fontSize: 14, lineHeight: 22, color: colors.textSecondary }),
+    () => ({ fontFamily: fonts.regular, fontSize: 15, lineHeight: 24, color: colors.text }),
     [colors],
   );
   const source = useMemo(() => ({ html }), [html]);

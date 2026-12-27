@@ -215,6 +215,7 @@ export function PaywallScreen() {
             errors={flow.fieldErrors}
             onChange={flow.setVerificationValue}
             onReceiptHelp={() => setReceiptHelp(true)}
+            helpVideoId={flow.manualOptions?.helpVideoId}
             referral={flow.referral}
             referralChecking={flow.referralChecking}
             referralError={flow.referralError}

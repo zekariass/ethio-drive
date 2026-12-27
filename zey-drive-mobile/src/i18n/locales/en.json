@@ -1011,7 +1011,6 @@
       "receipt_is_cbe": "This is a CBE receipt. Choose CBE as the payment method, or enter your Telebirr number.",
       "receipt_is_telebirr": "This looks like a Telebirr number. Choose Telebirr as the payment method, or enter your CBE number.",
       "account_digits_required": "Enter the last 8 digits of the account you paid from.",
-      "cbeHint": "Enter the FT number, the new reference number, or paste the receipt link.",
       "digitsHint": "Use your own account number, not the FT number. For account 1000123456789, enter 23456789."
     },
     "askReview": {
@@ -1128,6 +1127,24 @@
       "none": "No account is available for direct payment right now. Please pay online."
     },
     "onlineSecureNote": "Online payments are processed securely by ArifPay.",
+    "helpVideo": {
+      "title": "Watch how to pay and verify",
+      "play": "Play the video: how to pay and verify",
+      "openYoutube": "Open in YouTube",
+      "failed": "The video could not be played. Check your internet connection, or open it in YouTube."
+    },
+    "receiptGuide": {
+      "title": "What to enter",
+      "cbeTitle": "What to enter: which receipt do you have?",
+      "newTitle": "New receipt or SMS (with a link)",
+      "newLink": "Copy the link from the receipt or SMS and paste it below, like this:",
+      "newCode": "Or enter only the last part of the link:",
+      "oldTitle": "Old receipt or SMS (number starts with FT)",
+      "oldFt": "Enter the FT number, like this:",
+      "oldDigits": "Then enter the last 8 digits of the CBE account you paid from:",
+      "oldNote": "The box for the 8 digits opens when you type the FT number.",
+      "telebirr": "Enter the reference or transaction number from your Telebirr receipt or SMS, like this:"
+    },
     "receiptHelp": {
       "link": "Where is the transaction number?",
       "title": "Where is the transaction number?",

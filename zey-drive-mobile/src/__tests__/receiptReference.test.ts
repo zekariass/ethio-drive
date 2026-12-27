@@ -1,4 +1,4 @@
-import { needsAccountDigits, receiptProblem, receiptRefusal } from "@/components/paywall/receiptReference";
+import { RECEIPT_EXAMPLES, needsAccountDigits, receiptProblem, receiptRefusal } from "@/components/paywall/receiptReference";
 
 /** The same cases are in ReceiptReferenceTest.java of the server: keep them equal. */
 const CASES: [rail: string | null, reference: string, digits: string, expected: string | null][] = [
@@ -52,5 +52,16 @@ describe("receiptRefusal", () => {
     expect(receiptRefusal(err("RECEIPT_DETAILS_INVALID"))).toBe("not_a_receipt_number");
     expect(receiptRefusal(err("BAD_REQUEST"))).toBeNull();
     expect(receiptRefusal(new Error("offline"))).toBeNull();
+  });
+});
+
+describe("examples in the guide", () => {
+  it("would be accepted by the form", () => {
+    const { cbeLink, cbeCode, cbeFt, account, telebirr } = RECEIPT_EXAMPLES;
+    expect(receiptProblem("CBE", cbeLink)).toBeNull();
+    expect(receiptProblem("CBE", cbeCode)).toBeNull();
+    expect(cbeLink.endsWith(cbeCode)).toBe(true);
+    expect(receiptProblem("CBE", cbeFt, account.slice(-8))).toBeNull();
+    expect(receiptProblem("TELEBIRR", telebirr)).toBeNull();
   });
 });

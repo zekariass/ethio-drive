@@ -130,6 +130,8 @@ export interface SubscriptionPackage {
 export interface ManualTransferOptions {
   paymentMethods: PaymentMethod[];
   subscriptionPackages: SubscriptionPackage[];
+  /** YouTube id of the "how to pay and verify" video (null: none set; absent on older servers). */
+  helpVideoId?: string | null;
 }
 
 // ── Create Online Payment ─────────────────────────────────────────────

@@ -8,6 +8,8 @@ export { PaymentMethodPicker } from "./PaymentMethodPicker";
 export type { PaymentMethodPickerProps } from "./PaymentMethodPicker";
 export { ManualPayment } from "./ManualPayment";
 export type { ManualPaymentProps } from "./ManualPayment";
+export { HelpVideo } from "./HelpVideo";
+export type { HelpVideoProps } from "./HelpVideo";
 export { ReceiptHelpSheet } from "./ReceiptHelpSheet";
 export type { ReceiptHelpSheetProps } from "./ReceiptHelpSheet";
 export { PaymentInstructions } from "./PaymentInstructions";
