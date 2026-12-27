@@ -18,7 +18,7 @@ import java.util.Map;
 
 /**
  * Admin revenue/usage summary (IMPLEMENTATION_PLAN §3.4): succeeded payments by period (day, week,
- * month or year, in Africa/Addis_Ababa), package and method; active entitled users; devices seen in the
+ * month or year, in Africa/Addis_Ababa), package and method; active premium users (paid and given free); devices seen in the
  * last 7/30 days; and a CSV of the paid payments.
  * <p>
  * Revenue counts payments by paid_at. The amount is what was received: {@code received_amount_minor}
@@ -108,10 +108,17 @@ public class BillingReportService {
         jdbc.query("SELECT status, count(*) FROM payments WHERE created_at >= ? AND created_at < ? GROUP BY status ORDER BY status",
                 rs -> { statuses.put(rs.getString(1), rs.getLong(2)); }, start, end);
         out.put("paymentsCreatedByStatus", statuses);
-        out.put("activeEntitledUsers", jdbc.queryForObject("""
-                SELECT count(DISTINCT user_id) FROM entitlements
-                WHERE status = 'active' AND deleted_at IS NULL AND starts_at <= NOW()
-                  AND (expires_at IS NULL OR expires_at > NOW())""", Long.class));
+        // Paid = a succeeded payment is linked to access the user has now; everyone else was given it by an admin.
+        out.putAll(jdbc.queryForMap("""
+                SELECT count(*) AS "activeEntitledUsers",
+                       count(*) FILTER (WHERE paid) AS "activePaidUsers",
+                       count(*) FILTER (WHERE NOT paid) AS "activeFreeUsers"
+                FROM (SELECT e.user_id, bool_or(EXISTS (SELECT 1 FROM payments p
+                                                        WHERE p.entitlement_id = e.id AND p.status = 'succeeded')) AS paid
+                      FROM entitlements e
+                      WHERE e.status = 'active' AND e.deleted_at IS NULL AND e.starts_at <= NOW()
+                        AND (e.expires_at IS NULL OR e.expires_at > NOW())
+                      GROUP BY e.user_id) u"""));
         out.put("devicesSeen", jdbc.queryForMap("""
                 SELECT count(*) FILTER (WHERE last_seen > NOW() - INTERVAL '7 days')  AS "last7Days",
                        count(*) FILTER (WHERE last_seen > NOW() - INTERVAL '30 days') AS "last30Days",

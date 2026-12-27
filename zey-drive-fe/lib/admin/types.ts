@@ -611,7 +611,10 @@ export interface BillingSummary {
   groupBy?: RevenueGroup;
   byPeriod?: { date: string; payments: number; revenueMinor: number }[];
   paymentsCreatedByStatus: Record<string, number>;
+  /** Users with premium now = paid (a succeeded payment is linked to it) + given free by an admin. */
   activeEntitledUsers: number;
+  activePaidUsers: number;
+  activeFreeUsers: number;
   devicesSeen: { last7Days: number; last30Days: number; users7Days: number; users30Days: number };
 }
 

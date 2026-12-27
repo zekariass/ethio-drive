@@ -68,14 +68,15 @@ export default function BackofficeDashboard() {
       {summary.error ? (
         <ErrorBox error={summary.error} onRetry={summary.reload} title="Could not load billing summary" />
       ) : !s ? (
-        <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
-          {Array.from({ length: 5 }).map((_, i) => <div key={i} className="h-[92px] animate-pulse rounded-2xl bg-muted" />)}
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-3 xl:grid-cols-6">
+          {Array.from({ length: 6 }).map((_, i) => <div key={i} className="h-[92px] animate-pulse rounded-2xl bg-muted" />)}
         </div>
       ) : (
-        <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-3 xl:grid-cols-6">
           <Stat label="Revenue (30 days)" value={formatBirr(s.totals.revenueMinor, 'en')} tone="primary" hint={`${s.totals.payments} paid payments`} />
           <Stat label="Paying users" value={s.totals.payers.toLocaleString()} hint="distinct payers" />
-          <Stat label="Active premium users" value={s.activeEntitledUsers.toLocaleString()} tone="success" hint="active entitlement now" />
+          <Stat label="Paid premium" value={s.activePaidUsers.toLocaleString()} tone="success" hint={`of ${s.activeEntitledUsers} with premium now`} />
+          <Stat label="Given free" value={s.activeFreeUsers.toLocaleString()} hint="premium now, no payment" />
           <Stat label="Devices seen (7 d)" value={s.devicesSeen.last7Days.toLocaleString()} hint={`${s.devicesSeen.users7Days} users`} />
           <Stat label="Devices seen (30 d)" value={s.devicesSeen.last30Days.toLocaleString()} hint={`${s.devicesSeen.users30Days} users`} />
         </div>

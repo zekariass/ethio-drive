@@ -132,7 +132,12 @@ export default function RevenuePage() {
             <Stat label="Revenue" value={formatBirr(s.totals.revenueMinor, 'en')} tone="primary" />
             <Stat label="Paid payments" value={s.totals.payments.toLocaleString()} hint={s.totals.payments ? `avg ${formatBirr(Math.round(s.totals.revenueMinor / s.totals.payments), 'en')}` : undefined} />
             <Stat label="Paying users" value={s.totals.payers.toLocaleString()} />
-            <Stat label="Active premium users (now)" value={s.activeEntitledUsers.toLocaleString()} tone="success" />
+            <Stat
+              label="Paid premium (now)"
+              value={s.activePaidUsers.toLocaleString()}
+              tone="success"
+              hint={`plus ${s.activeFreeUsers} given free`}
+            />
           </div>
 
           <Panel title={`Revenue per ${PERIOD_NAME[s.groupBy ?? 'day'].toLowerCase()}`} description={`${s.from} → ${s.to} · ${s.timeZone}`}>
