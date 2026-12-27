@@ -469,7 +469,7 @@ This folder is the source of truth for what learners read and practise. The bind
 | Path | Content |
 |---|---|
 | `settings.yaml` | max answer options (4, cap 5), free mock tests (1), lease days (14 / 60 lifetime), devices (2) |
-| `licence-categories.yaml` | 11 codes: `ALL` (default), MOTO, AUTO, TAXI1/2, PUBLIC1/2, DRY1/2, LIQUID1/2 |
+| `licence-categories.yaml` | 11 codes, 7 shown: `ALL` (default), MOTO, AUTO, TAXI1, PUBLIC2 (ህዝብ 1–2), DRY2 (ደረቅ 1–3), LIQUID2 (ፈሳሽ 1–2); TAXI2, PUBLIC1, DRY1 and LIQUID1 are merged into them and switched off |
 | `topics.yaml` | the practice topic tree (52 codes): free flag, icon, licence categories, linked sections |
 | `traffic-signs.yaml` | 6 categories, 116 signs |
 | `book/ch01..ch10/` | `_chapter.yaml` plus one Markdown file per section (`1.1.2.md` …) with YAML front matter (`number`, `title`, `sort`, `isFree`/`inheritFree`, `licenceCategories`, `targetQuestions`) |
