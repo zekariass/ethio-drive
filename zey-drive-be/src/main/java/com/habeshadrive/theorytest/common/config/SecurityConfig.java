@@ -92,9 +92,11 @@ public class SecurityConfig {
                         // pages read; everything else (users, billing, payment methods, packages, entitlements,
                         // support, settings…) is ADMIN only. The controllers repeat these rules in @PreAuthorize
                         // (AdminRoleRulesTest checks them), and the content API narrows DATA_ENTRY further.
+                        // A co-owner is content staff (ROLE_DATA_ENTRY too) who may also read the revenue totals.
                         .requestMatchers("/api/v1/admin/content/**").hasAnyRole("ADMIN", "DATA_ENTRY")
                         .requestMatchers(HttpMethod.GET, "/api/v1/admin/languages/**",
                                 "/api/v1/admin/licence-categories/**").hasAnyRole("ADMIN", "DATA_ENTRY")
+                        .requestMatchers(HttpMethod.GET, "/api/v1/admin/billing/summary").hasAnyRole("ADMIN", "CO_OWNER")
                         .requestMatchers("/api/v1/admin/**").hasRole("ADMIN")
                         
                         // All other endpoints require authentication

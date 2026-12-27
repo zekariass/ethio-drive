@@ -21,6 +21,10 @@ class AdminRoleRulesTest {
 
     private static final String ADMIN = "hasRole('ADMIN')";
     private static final String BOTH = "hasAnyRole('ADMIN','DATA_ENTRY')";
+    private static final String CO_OWNER = "hasAnyRole('ADMIN','CO_OWNER')";
+
+    /** The one thing a co-owner gets beyond content staff: the revenue totals. */
+    private static final String REVENUE_TOTALS = "AdminBillingReportController.summary";
 
     /** Only these controllers let DATA_ENTRY in, and only where listed below. */
     private static final Set<String> CONTENT_STAFF_CONTROLLERS = Set.of(
@@ -72,6 +76,11 @@ class AdminRoleRulesTest {
                 String rule = rule(m, c);
                 String where = c.getSimpleName() + "." + m.getName();
                 assertThat(rule).as(where + " has no @PreAuthorize").isNotNull();
+                if (REVENUE_TOTALS.equals(where)) {
+                    assertThat(rule).as(where).isEqualTo(CO_OWNER);
+                    assertThat(m.isAnnotationPresent(GetMapping.class)).as(where).isTrue();
+                    continue;
+                }
                 assertThat(rule).as(where).isIn(ADMIN, BOTH);
                 if (BOTH.equals(rule)) {
                     assertThat(CONTENT_STAFF_CONTROLLERS).as(where + " admits DATA_ENTRY").contains(c.getSimpleName());
@@ -87,7 +96,9 @@ class AdminRoleRulesTest {
             if (n.contains("Billing") || n.contains("Payment") || n.contains("Package") || n.contains("Entitlement")
                     || n.contains("User") || n.contains("SystemConfig")) {
                 for (Method m : endpoints(c)) {
-                    assertThat(rule(m, c)).as(n + "." + m.getName()).isEqualTo(ADMIN);
+                    if (!REVENUE_TOTALS.equals(n + "." + m.getName())) {
+                        assertThat(rule(m, c)).as(n + "." + m.getName()).isEqualTo(ADMIN);
+                    }
                 }
             }
         }

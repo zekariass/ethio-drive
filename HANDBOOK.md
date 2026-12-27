@@ -315,7 +315,7 @@ Everything is under `/api/v1`. Responses are wrapped as `{success, data, message
 
 ### 6.4 Roles
 
-Database roles: `student`, `data_entry`, `admin` (authorities `ROLE_STUDENT`, `ROLE_DATA_ENTRY`, `ROLE_ADMIN`). Enforced three ways: URL rules in `SecurityConfig`, `@PreAuthorize` on every admin controller (checked by `AdminRoleRulesTest`), and guards inside the content services (checked by `ContentStaffRulesTest`).
+Database roles: `student`, `data_entry`, `co_owner`, `admin` (authorities `ROLE_STUDENT`, `ROLE_DATA_ENTRY`, `ROLE_ADMIN`; a co-owner carries `ROLE_CO_OWNER` and `ROLE_DATA_ENTRY`). **Co-owner** = everything in the Data entry column, plus the revenue totals (`GET /admin/billing/summary`, the Revenue page); no payment rows, CSV of payments or anything else. Enforced three ways: URL rules in `SecurityConfig`, `@PreAuthorize` on every admin controller (checked by `AdminRoleRulesTest`), and guards inside the content services (checked by `ContentStaffRulesTest`).
 
 | | Admin | Data entry (content staff) |
 |---|---|---|
@@ -350,8 +350,9 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V14 | mock-test rules for "All" and topic weights for every licence category |
 | V15 | `payments.review_requested_at`, `payments.review_request_note`; new labels and a longer reference field for CBE transfers |
 | V16 | the account in `OWNER_ADMIN_EMAIL` as an admin on a new database (no password; skipped when unset or it exists) |
+| V17 | role `co_owner` |
 
-Rules: **never edit an applied migration** (production has run them all); add a new `V17__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
+Rules: **never edit an applied migration** (production has run them all); add a new `V18__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
 ### 6.6 Configuration
 
@@ -913,7 +914,7 @@ When: you work from the repository and the server, or the browser upload fails (
 Not yet tried end to end in production (at the time of writing). There is no separate admin registration: a person creates a normal account and an existing admin changes its role. Staff sign in like everyone else: Google, phone, or email and a 6-digit code. Locked out of the admin account: §19.23.
 
 1. The person signs in once at `https://www.zeydrive.com/en/login`. This creates a normal account.
-2. An admin opens Backoffice → **Users**, finds the account, opens it, **Role** → `data_entry` (content staff) or `admin` → **Change role**.
+2. An admin opens Backoffice → **Users**, finds the account, opens it, **Role** → `data_entry` (content staff), `co_owner` (content staff who also see revenue totals) or `admin` → **Change role**.
 3. The person signs out and signs in again the same way. The backoffice is at `/en/backoffice`.
 4. Check: content staff see only the Content menu; they cannot publish releases or open billing.
 5. To remove access: set the role back to `student`, or **Deactivate** the account (takes effect immediately).

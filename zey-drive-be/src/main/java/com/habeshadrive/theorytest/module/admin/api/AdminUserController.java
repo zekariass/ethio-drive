@@ -68,7 +68,7 @@ public class AdminUserController {
     
     @PatchMapping("/{id}/role")
     @Operation(summary = "Update user role",
-               description = "Change a user's role (student, admin, data_entry)")
+               description = "Change a user's role (student, admin, data_entry, co_owner)")
     public ResponseEntity<ApiResponse<AdminUserDetailResponse>> updateUserRole(
             @AuthenticationPrincipal UserDetails admin,
             @Parameter(description = "User ID")

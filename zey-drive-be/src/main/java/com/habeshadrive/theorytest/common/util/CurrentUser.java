@@ -4,6 +4,7 @@ import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.core.userdetails.UserDetails;
 
+import java.util.List;
 import java.util.UUID;
 
 /** The authenticated user's id, or null on anonymous (permitAll) requests. */
@@ -38,13 +39,17 @@ public final class CurrentUser {
                 .anyMatch(a -> "ROLE_ADMIN".equals(a.getAuthority()));
     }
 
-    /** "admin", "data_entry" or null, for the content change log. */
+    /** "admin", "data_entry" or null, for the content change log. A co-owner's edits are content staff edits. */
     public static String roleOrNull() {
         Authentication auth = SecurityContextHolder.getContext().getAuthentication();
         if (auth == null || !auth.isAuthenticated()) {
             return null;
         }
-        return auth.getAuthorities().stream().map(a -> a.getAuthority())
-                .filter(a -> a.startsWith("ROLE_")).map(a -> a.substring(5).toLowerCase()).findFirst().orElse(null);
+        List<String> roles = auth.getAuthorities().stream().map(a -> a.getAuthority())
+                .filter(a -> a.startsWith("ROLE_")).map(a -> a.substring(5).toLowerCase()).toList();
+        if (roles.contains("data_entry")) {
+            return "data_entry";
+        }
+        return roles.stream().findFirst().orElse(null);
     }
 }

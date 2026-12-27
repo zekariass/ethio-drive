@@ -7,7 +7,7 @@ import { formatPhone, searchUsers } from '@/lib/admin/ops'
 import { AInput, ASelect, Empty, ErrorBox, LoadingBlock, PageHeader, Pager, StatusPill, fmtDate, useDebounced, useLoad } from '@/components/backoffice/kit'
 import { DHead, DTable, Td, Th, Tr } from '@/components/backoffice/ops/table'
 
-const ROLE_LABEL: Record<string, string> = { admin: 'Admin', data_entry: 'Data entry', student: 'Learner', user: 'Learner', moderator: 'Moderator', guest: 'Guest' }
+const ROLE_LABEL: Record<string, string> = { admin: 'Admin', data_entry: 'Data entry', co_owner: 'Co-owner', student: 'Learner', user: 'Learner', moderator: 'Moderator', guest: 'Guest' }
 
 export default function UsersPage() {
   const router = useRouter()
@@ -37,6 +37,7 @@ export default function UsersPage() {
           <option value="student">Learners</option>
           <option value="admin">Admins</option>
           <option value="data_entry">Data entry</option>
+          <option value="co_owner">Co-owners</option>
         </ASelect>
         <ASelect value={status} onChange={(e) => reset(setStatus)(e.target.value)} className="w-36" aria-label="Status">
           <option value="">Any status</option>

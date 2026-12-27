@@ -49,7 +49,7 @@ class AdminUserServiceTest {
 
     /** The database only accepts lowercase values; the back office used to send ADMIN and USER. */
     @ParameterizedTest
-    @CsvSource({"ADMIN,admin", "admin,admin", "DATA_ENTRY,data_entry", "USER,student", "student,student"})
+    @CsvSource({"co_owner,co_owner", "ADMIN,admin", "admin,admin", "DATA_ENTRY,data_entry", "USER,student", "student,student"})
     void storesRolesInTheFormTheDatabaseAccepts(String requested, String stored) {
         assertThat(service.updateUserRole(admin, user.getId(), new UpdateUserRoleRequest(requested)).getRole()).isEqualTo(stored);
         assertThat(user.getRole()).isEqualTo(stored);

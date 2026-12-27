@@ -11,7 +11,8 @@ import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import java.util.Collections;
+import java.util.List;
+import java.util.Locale;
 import java.util.UUID;
 
 @Service
@@ -41,11 +42,22 @@ public class CustomUserDetailsService implements UserDetailsService {
         return buildUserDetails(user);
     }
 
+    /**
+     * A co-owner is content staff who may also read the revenue totals, so they carry ROLE_DATA_ENTRY too:
+     * every content rule and limit applies to them without naming the role.
+     */
+    static List<SimpleGrantedAuthority> authorities(String role) {
+        SimpleGrantedAuthority own = new SimpleGrantedAuthority("ROLE_" + role.toUpperCase(Locale.ROOT));
+        return "co_owner".equalsIgnoreCase(role)
+                ? List.of(own, new SimpleGrantedAuthority("ROLE_DATA_ENTRY"))
+                : List.of(own);
+    }
+
     private UserDetails buildUserDetails(User user) {
         return org.springframework.security.core.userdetails.User.builder()
                 .username(user.getId().toString())
                 .password(user.getPassword() != null ? user.getPassword() : "")
-                .authorities(Collections.singletonList(new SimpleGrantedAuthority("ROLE_" + user.getRole().toUpperCase())))
+                .authorities(authorities(user.getRole()))
                 .accountExpired(false)
                 .accountLocked(false)
                 .credentialsExpired(false)

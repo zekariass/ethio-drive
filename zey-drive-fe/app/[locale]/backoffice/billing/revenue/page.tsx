@@ -3,6 +3,7 @@
 import * as React from 'react'
 import { Download } from 'lucide-react'
 import { adminApi, errorText } from '@/lib/admin/api'
+import { useStaffRole } from '@/lib/admin/staff'
 import { isoDay } from '@/lib/admin/ops'
 import { formatBirr } from '@/lib/billing/money'
 import type { BillingSummary, RevenueGroup } from '@/lib/admin/types'
@@ -61,6 +62,8 @@ function periodRows(s: BillingSummary) {
 }
 
 export default function RevenuePage() {
+  // The payments CSV names learners, so only admins get it; co-owners see totals.
+  const { isAdmin } = useStaffRole()
   const [preset, setPreset] = React.useState<string>('30')
   const [from, setFrom] = React.useState(isoDay(29))
   const [to, setTo] = React.useState(isoDay(0))
@@ -110,7 +113,7 @@ export default function RevenuePage() {
         actions={
           <div className="flex flex-wrap gap-2">
             <Button size="sm" variant="outline" onClick={exportTotals} disabled={!s}><Download /> Totals (CSV)</Button>
-            <Button size="sm" variant="outline" onClick={exportPayments} disabled={exporting}>{exporting ? <Spinner /> : <Download />} Payments (CSV)</Button>
+            {isAdmin && <Button size="sm" variant="outline" onClick={exportPayments} disabled={exporting}>{exporting ? <Spinner /> : <Download />} Payments (CSV)</Button>}
           </div>
         }
       />

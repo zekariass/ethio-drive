@@ -13,5 +13,5 @@ import lombok.NoArgsConstructor;
 public class UpdateUserRoleRequest {
     
     @NotBlank(message = "Role is required")
-    private String role; // student (or USER), admin, data_entry
+    private String role; // student (or USER), admin, data_entry, co_owner
 }

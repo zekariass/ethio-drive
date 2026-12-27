@@ -27,6 +27,7 @@ interface ActivityExtra {
 const ROLE_OPTIONS = [
   { value: 'student', label: 'Learner', effect: 'The user loses back office access.' },
   { value: 'data_entry', label: 'Data entry', effect: 'Writes questions (an admin approves them before learners see them), edits the wording and pictures of book sections and signs, and uploads new pictures. No access to payments, users, settings, free access or releases.' },
+  { value: 'co_owner', label: 'Co-owner', effect: 'Everything Data entry can do, and sees the revenue totals. No access to individual payments, users, prices, payment methods, settings or releases.' },
   { value: 'admin', label: 'Admin', effect: 'Can do everything: approves content, publishes releases and manages free access, packages, payments, users and settings.' },
 ]
 
@@ -130,7 +131,7 @@ export default function UserDetailPage() {
                 ? 'This is your own account, so you cannot change its role or deactivate it.'
                 : u.isGuest
                   ? 'Guests cannot be staff. The person has to sign in first.'
-                  : 'Data entry staff see only the Content pages; an admin approves their questions and checks their edits.'}
+                  : 'Data entry staff see only the Content pages (co-owners also Revenue); an admin approves their questions and checks their edits.'}
             </p>
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-24 text-sm text-muted-foreground">Account</span>

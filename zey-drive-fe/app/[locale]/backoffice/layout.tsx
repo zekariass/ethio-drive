@@ -15,10 +15,10 @@ import { LogoMark } from '@/components/brand/logo'
 import { ThemeToggle } from '@/components/layout/theme-toggle'
 import { Toaster } from '@/components/ui/toaster'
 
-interface NavItem { label: string; href: string; icon: LucideIcon; adminOnly?: boolean; exact?: boolean; badge?: 'review' }
+interface NavItem { label: string; href: string; icon: LucideIcon; adminOnly?: boolean; coOwner?: boolean; exact?: boolean; badge?: 'review' }
 interface NavGroup { label: string; items: NavItem[]; adminOnly?: boolean }
 
-/** Information architecture (W-2). DATA_ENTRY sees the Content group only, minus admin-only tools. */
+/** Information architecture (W-2). DATA_ENTRY sees the Content group only, minus admin-only tools; CO_OWNER also sees Revenue. */
 const NAV: NavGroup[] = [
   { label: 'Overview', adminOnly: true, items: [{ label: 'Dashboard', href: '/backoffice', icon: LayoutDashboard, exact: true }] },
   {
@@ -45,7 +45,7 @@ const NAV: NavGroup[] = [
       { label: 'Payments', href: '/backoffice/billing/payments', icon: Receipt },
       { label: 'Payment methods', href: '/backoffice/billing/payment-methods', icon: Landmark },
       { label: 'Referrals', href: '/backoffice/billing/referrals', icon: BadgePercent },
-      { label: 'Revenue', href: '/backoffice/billing/revenue', icon: TrendingUp },
+      { label: 'Revenue', href: '/backoffice/billing/revenue', icon: TrendingUp, coOwner: true },
     ],
   },
   {
@@ -59,9 +59,9 @@ const NAV: NavGroup[] = [
   },
 ]
 
-function navFor(isAdmin: boolean): NavGroup[] {
-  return NAV.filter((g) => isAdmin || !g.adminOnly)
-    .map((g) => ({ ...g, items: g.items.filter((i) => isAdmin || !i.adminOnly) }))
+function navFor(isAdmin: boolean, isCoOwner: boolean): NavGroup[] {
+  return NAV
+    .map((g) => ({ ...g, items: g.items.filter((i) => isAdmin || (isCoOwner && i.coOwner) || (!g.adminOnly && !i.adminOnly)) }))
     .filter((g) => g.items.length > 0)
 }
 
@@ -77,12 +77,13 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
   const role = user?.role?.toLowerCase()
   const isAdmin = role === 'admin'
   const isDataEntry = role === 'data_entry'
-  const allowed = isAdmin || isDataEntry
-  const groups = navFor(isAdmin)
+  const isCoOwner = role === 'co_owner'
+  const allowed = isAdmin || isDataEntry || isCoOwner
+  const groups = navFor(isAdmin, isCoOwner)
   const allowedHrefs = groups.flatMap((g) => g.items.map((i) => i.href))
-  // Content staff may open only the pages in their menu. Anything else (the admin dashboard at /backoffice)
+  // Content staff and co-owners may open only the pages in their menu. Anything else (the admin dashboard at /backoffice)
   // is not rendered at all, so its admin-only calls never run before the redirect below.
-  const pageAllowed = !isDataEntry || allowedHrefs.some((h) => pathname === h || pathname.startsWith(h + '/'))
+  const pageAllowed = isAdmin || allowedHrefs.some((h) => pathname === h || pathname.startsWith(h + '/'))
   // Pending review indicator (admins): questions waiting for approval + live staff edits to check.
   const review = useReviewSummary(isMounted && isAuthenticated && isAdmin)
   const pendingReview = review?.total ?? 0
@@ -143,7 +144,7 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
       <LogoMark className="size-9 shrink-0" />
       <div className="min-w-0 leading-tight">
         <p className="text-sm font-bold">Zey Drive</p>
-        <p className="text-xs text-muted-foreground">Back office{isDataEntry ? ' · Content' : ''}</p>
+        <p className="text-xs text-muted-foreground">Back office{isDataEntry ? ' · Content' : isCoOwner ? ' · Co-owner' : ''}</p>
       </div>
     </div>
   )

@@ -38,7 +38,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
   const [drawerOpen, setDrawerOpen] = useState(false)
   const { user, isAuthenticated, logout } = useAuthStore()
   const { isPremium } = usePremium()
-  const isStaff = user?.role === 'admin' || user?.role === 'data_entry'
+  const isStaff = user?.role === 'admin' || user?.role === 'data_entry' || user?.role === 'co_owner'
 
   const handleLogout = async () => {
     await logout()

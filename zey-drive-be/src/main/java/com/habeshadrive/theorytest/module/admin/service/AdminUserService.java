@@ -76,7 +76,7 @@ public class AdminUserService {
     }
     
     /**
-     * Change a user's role. Stored values are student, admin and data_entry; USER / LEARNER are accepted for student.
+     * Change a user's role. Stored values are student, admin, data_entry and co_owner; USER / LEARNER are accepted for student.
      */
     @Transactional
     public AdminUserDetailResponse updateUserRole(UUID actingAdminId, UUID userId, UpdateUserRoleRequest request) {
@@ -112,7 +112,8 @@ public class AdminUserService {
             case "student", "user", "learner" -> ROLE_STUDENT;
             case "admin" -> "admin";
             case "data_entry" -> "data_entry";
-            default -> throw new BadRequestException("Invalid role. Must be student, admin or data_entry");
+            case "co_owner" -> "co_owner";
+            default -> throw new BadRequestException("Invalid role. Must be student, admin, data_entry or co_owner");
         };
     }
 

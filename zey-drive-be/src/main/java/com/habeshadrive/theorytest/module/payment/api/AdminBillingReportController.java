@@ -26,6 +26,7 @@ public class AdminBillingReportController {
     private final BillingReportService reportService;
 
     @GetMapping("/summary")
+    @PreAuthorize("hasAnyRole('ADMIN','CO_OWNER')") // totals and counts only; the CSV below names learners
     @Operation(summary = "Revenue and usage summary",
                description = "from/to = yyyy-MM-dd (inclusive, Addis Ababa days; default the last 30 days; at most about "
                        + "10 years). groupBy = day (default), week (starting Monday), month or year, for byPeriod. "

@@ -6,6 +6,7 @@
  * - ADMIN does everything.
  * - DATA_ENTRY writes questions (draft → in review; an admin approves), edits the wording and pictures of existing
  *   book sections and signs (live at once, an admin checks them afterwards) and uploads new pictures.
+ * - CO_OWNER is DATA_ENTRY plus the revenue totals (read only).
  * The backend enforces these rules (403 with a readable message); the UI only hides what would be refused.
  */
 import * as React from 'react';
@@ -15,7 +16,9 @@ import type { ContentChange, ReviewSummary } from './types';
 
 export function useStaffRole() {
   const role = useAuthStore((s) => s.user?.role?.toLowerCase());
-  return { role, isAdmin: role === 'admin', isDataEntry: role === 'data_entry' };
+  const isCoOwner = role === 'co_owner';
+  // isDataEntry = content staff limits apply, which includes co-owners.
+  return { role, isAdmin: role === 'admin', isDataEntry: role === 'data_entry' || isCoOwner, isCoOwner };
 }
 
 /** Fired on `window` after an approve / send back / mark checked, so the nav badge refreshes at once. */
