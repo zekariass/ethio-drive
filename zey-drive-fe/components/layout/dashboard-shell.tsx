@@ -11,6 +11,7 @@ import { useAuthStore } from '@/lib/store'
 import { usePremium } from '@/lib/hooks/use-premium'
 import { cn } from '@/lib/utils'
 import { Logo } from '@/components/brand/logo'
+import { licenceFirst } from '@/lib/licence-first'
 import { LicenceSwitcher } from './licence-switcher'
 import { ThemeToggle } from './theme-toggle'
 import { LanguageSwitcher } from '@/components/language-switcher'
@@ -57,8 +58,9 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
     { href: '/practice/flags', match: '/practice/flags', label: t('flags'), icon: Flag },
   ]
 
-  // Phones and tablets: the same entries with the app's icons, in the drawer and the bottom tabs.
-  const mobileNav = [Home, BookOpen, ListChecks, ClipboardCheck, Signpost, Flag].map((icon, i) => ({ ...primaryNav[i], icon }))
+  // Phones and tablets, in the drawer and the bottom tabs: the same entries with the app's icons, and the licence
+  // grid before the pages that follow the licence.
+  const mobileNav = [Home, BookOpen, ListChecks, ClipboardCheck, Signpost, Flag].map((icon, i) => ({ ...primaryNav[i], href: licenceFirst(primaryNav[i].href), icon }))
 
   // CONTRACT §9: Home · Learn (book) · Practice · Mock test · Profile
   const bottomTabs: NavEntry[] = [
@@ -73,7 +75,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
   ]
 
   const renderNavLink = (item: NavEntry, onNavigate?: () => void) => {
-    const active = isActive(item.match)
+    const active = isActive(item.match) || pathname === item.href
     const Icon = item.icon
     return (
       <Link
@@ -96,7 +98,8 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
 
   const renderSidebarBody = (onNavigate?: () => void) => (
     <div className="flex min-h-full flex-col gap-6">
-      {isAuthenticated && <LicenceSwitcher onChanged={onNavigate} grid={!!onNavigate} />}
+      {/* Desktop only: phones and tablets choose the licence on Home and before each page, as in the app. */}
+      {isAuthenticated && !onNavigate && <LicenceSwitcher />}
 
       <nav className="space-y-1" aria-label={t('main')}>
         {(onNavigate ? mobileNav : primaryNav).map((item) => renderNavLink(item, onNavigate))}
@@ -240,7 +243,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
       >
         <div className="mx-auto grid h-16 max-w-lg grid-cols-5">
           {bottomTabs.map((item) => {
-            const active = isActive(item.match)
+            const active = isActive(item.match) || pathname === item.href
             const Icon = item.icon
             return (
               <Link

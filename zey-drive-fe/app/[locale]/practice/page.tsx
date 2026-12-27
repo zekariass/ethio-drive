@@ -6,6 +6,7 @@ import { Link } from '@/i18n/routing'
 import { useAuthStore } from '@/lib/store'
 import { usePremium } from '@/lib/hooks/use-premium'
 import { LicenceSwitcher } from '@/components/layout/licence-switcher'
+import { licenceFirst } from '@/lib/licence-first'
 import { StoreButtons } from '@/components/common/store-buttons'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
@@ -58,7 +59,7 @@ export default function HomePage() {
           {tiles.map(({ href, icon: Icon, label, color }) => (
             <Link
               key={href}
-              href={href}
+              href={licenceFirst(href)}
               style={{ backgroundColor: color }}
               className="flex min-h-[76px] items-center gap-2.5 rounded-2xl p-2.5 text-white max-[374px]:flex-col max-[374px]:items-start shadow-card transition-opacity active:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background md:flex-col md:items-start md:gap-3 md:p-4"
             >
