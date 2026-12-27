@@ -18,7 +18,7 @@ import { Toaster } from '@/components/ui/toaster'
 interface NavItem { label: string; href: string; icon: LucideIcon; adminOnly?: boolean; coOwner?: boolean; exact?: boolean; badge?: 'review' }
 interface NavGroup { label: string; items: NavItem[]; adminOnly?: boolean }
 
-/** Information architecture (W-2). DATA_ENTRY sees the Content group only, minus admin-only tools; CO_OWNER also sees Revenue. */
+/** Information architecture (W-2). DATA_ENTRY sees the Content group only, minus admin-only tools; CO_OWNER also sees the items marked coOwner. */
 const NAV: NavGroup[] = [
   { label: 'Overview', adminOnly: true, items: [{ label: 'Dashboard', href: '/backoffice', icon: LayoutDashboard, exact: true }] },
   {
@@ -42,9 +42,9 @@ const NAV: NavGroup[] = [
     adminOnly: true,
     items: [
       { label: 'Packages', href: '/backoffice/billing/packages', icon: CreditCard },
-      { label: 'Payments', href: '/backoffice/billing/payments', icon: Receipt },
-      { label: 'Payment methods', href: '/backoffice/billing/payment-methods', icon: Landmark },
-      { label: 'Referrals', href: '/backoffice/billing/referrals', icon: BadgePercent },
+      { label: 'Payments', href: '/backoffice/billing/payments', icon: Receipt, coOwner: true },
+      { label: 'Payment methods', href: '/backoffice/billing/payment-methods', icon: Landmark, coOwner: true },
+      { label: 'Referrals', href: '/backoffice/billing/referrals', icon: BadgePercent, coOwner: true },
       { label: 'Revenue', href: '/backoffice/billing/revenue', icon: TrendingUp, coOwner: true },
     ],
   },
@@ -53,7 +53,7 @@ const NAV: NavGroup[] = [
     adminOnly: true,
     items: [
       { label: 'Users', href: '/backoffice/users', icon: Users },
-      { label: 'Support', href: '/backoffice/support', icon: MessageSquare },
+      { label: 'Support', href: '/backoffice/support', icon: MessageSquare, coOwner: true },
       { label: 'Settings', href: '/backoffice/settings', icon: Settings },
     ],
   },

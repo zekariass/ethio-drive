@@ -6,6 +6,7 @@ import { Link } from '@/i18n/routing'
 import { adminApi, errorText } from '@/lib/admin/api'
 import { formatPhone } from '@/lib/admin/ops'
 import type { SupportStatus, SupportThread } from '@/lib/admin/types'
+import { useStaffRole } from '@/lib/admin/staff'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
 import { toast } from '@/components/ui/toaster'
@@ -109,6 +110,7 @@ export default function SupportPage() {
 function Conversation({ thread, onChanged, onBack }: { thread: SupportThread; onChanged: (t: SupportThread) => void; onBack: () => void }) {
   const [reply, setReply] = React.useState('')
   const [busy, setBusy] = React.useState(false)
+  const { isAdmin } = useStaffRole()
   const closed = thread.status === 'CLOSED'
   const email = thread.userEmail || thread.guestEmail
 
@@ -137,9 +139,9 @@ function Conversation({ thread, onChanged, onBack }: { thread: SupportThread; on
           <button type="button" onClick={onBack} className="mb-2 inline-flex items-center gap-1 text-sm text-muted-foreground lg:hidden"><ArrowLeft className="size-4" /> All messages</button>
           <h2 className="break-words font-bold">{thread.subject}</h2>
           <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
-            {thread.userId
+            {thread.userId && isAdmin
               ? <Link href={`/backoffice/users/${thread.userId}`} className="font-semibold text-primary hover:underline">{senderName(thread)}</Link>
-              : <span className="font-semibold">{senderName(thread)} (not signed in)</span>}
+              : <span className="font-semibold">{senderName(thread)}{thread.userId ? '' : ' (not signed in)'}</span>}
             {thread.userPhone && formatPhone(thread.userPhone) !== senderName(thread) && <span>{formatPhone(thread.userPhone)}</span>}
             {email && email !== senderName(thread) && <span>{email}</span>}
             <span>Ref {thread.reference}</span>

@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button'
 import { toast } from '@/components/ui/toaster'
 import { ConfirmDialog, ErrorBox, LoadingBlock, PageHeader, Panel, Toggle, useLoad } from '@/components/backoffice/kit'
 import { PaymentMethodEditor, RAIL_LABELS, ReceivingAccountEditor } from '@/components/backoffice/ops/payment-method-editors'
+import { useStaffRole } from '@/lib/admin/staff'
 import { cn } from '@/lib/utils'
 
 const CHANNEL_TEXT: Record<PaymentChannel, { title: string; description: string }> = {
@@ -36,7 +37,7 @@ function Pill({ tone, children }: { tone: 'ok' | 'off' | 'warn'; children: React
   )
 }
 
-function AccountRow({ a, onEdit, onDelete }: { a: ReceivingAccountAdmin; onEdit: () => void; onDelete: () => void }) {
+function AccountRow({ a, readOnly, onEdit, onDelete }: { a: ReceivingAccountAdmin; readOnly: boolean; onEdit: () => void; onDelete: () => void }) {
   const items: Array<[string, string | null, boolean]> = [
     ['Bank', a.bankName, a.showBankName],
     ['Name', a.accountHolderName, a.showAccountHolderName],
@@ -68,16 +69,19 @@ function AccountRow({ a, onEdit, onDelete }: { a: ReceivingAccountAdmin; onEdit:
           ))}
         </dl>
       </div>
-      <div className="flex items-center gap-1">
-        <Button size="icon-sm" variant="ghost" onClick={onEdit} aria-label="Edit account"><Pencil /></Button>
-        <Button size="icon-sm" variant="ghost" className="text-destructive" onClick={onDelete} aria-label="Delete account"><Trash2 /></Button>
-      </div>
+      {!readOnly && (
+        <div className="flex items-center gap-1">
+          <Button size="icon-sm" variant="ghost" onClick={onEdit} aria-label="Edit account"><Pencil /></Button>
+          <Button size="icon-sm" variant="ghost" className="text-destructive" onClick={onDelete} aria-label="Delete account"><Trash2 /></Button>
+        </div>
+      )}
     </li>
   )
 }
 
 export default function PaymentMethodsPage() {
   const load = useLoad(() => adminApi.paymentSettings(), [])
+  const readOnly = !useStaffRole().isAdmin
   const [busy, setBusy] = React.useState<string | null>(null)
   const [editingMethod, setEditingMethod] = React.useState<PaymentMethodAdmin | null>(null)
   const [editingAccount, setEditingAccount] = React.useState<{ method: PaymentMethodAdmin; account: ReceivingAccountAdmin | null } | null>(null)
@@ -135,7 +139,7 @@ export default function PaymentMethodsPage() {
         actions={
           <div className="flex flex-wrap items-center gap-2">
             {ch.effective ? <Pill tone="ok">offered to learners</Pill> : <Pill tone="off">not offered</Pill>}
-            <Toggle checked={ch.enabled} disabled={busy === channel} onChange={(v) => void setChannel(channel, v)} label={<span className="sr-only">Enabled</span>} />
+            <Toggle checked={ch.enabled} disabled={readOnly || busy === channel} onChange={(v) => void setChannel(channel, v)} label={<span className="sr-only">Enabled</span>} />
           </div>
         }
       >
@@ -191,8 +195,8 @@ export default function PaymentMethodsPage() {
                   </div>
                 </div>
                 <div className="flex items-center gap-2">
-                  <Toggle checked={m.isActive} disabled={busy === `m${m.id}`} onChange={(v) => void setMethodActive(m, v)} label={<span className="sr-only">Active</span>} />
-                  <Button size="icon-sm" variant="ghost" onClick={() => setEditingMethod(m)} aria-label={`Edit ${m.code}`}><Pencil /></Button>
+                  <Toggle checked={m.isActive} disabled={readOnly || busy === `m${m.id}`} onChange={(v) => void setMethodActive(m, v)} label={<span className="sr-only">Active</span>} />
+                  {!readOnly && <Button size="icon-sm" variant="ghost" onClick={() => setEditingMethod(m)} aria-label={`Edit ${m.code}`}><Pencil /></Button>}
                 </div>
               </div>
 
@@ -203,11 +207,11 @@ export default function PaymentMethodsPage() {
                   ) : (
                     <ul className="space-y-2">
                       {m.receivingAccounts.map((a) => (
-                        <AccountRow key={a.id} a={a} onEdit={() => setEditingAccount({ method: m, account: a })} onDelete={() => setDeleting(a)} />
+                        <AccountRow key={a.id} a={a} readOnly={readOnly} onEdit={() => setEditingAccount({ method: m, account: a })} onDelete={() => setDeleting(a)} />
                       ))}
                     </ul>
                   )}
-                  <Button size="sm" variant="outline" onClick={() => setEditingAccount({ method: m, account: null })}><Plus /> Add account</Button>
+                  {!readOnly && <Button size="sm" variant="outline" onClick={() => setEditingAccount({ method: m, account: null })}><Plus /> Add account</Button>}
                 </div>
               )}
             </li>
@@ -221,7 +225,9 @@ export default function PaymentMethodsPage() {
     <div>
       <PageHeader
         title="Payment methods"
-        description="Turn each way of paying on or off, and set the accounts learners pay into. A mode is offered only when it is on here, on in the backend config, and has an active method."
+        description={readOnly
+          ? "The ways learners can pay and the accounts they pay into. Only an admin can change them."
+          : "Turn each way of paying on or off, and set the accounts learners pay into. A mode is offered only when it is on here, on in the backend config, and has an active method."}
       />
 
       {load.error ? (

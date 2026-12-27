@@ -12,6 +12,7 @@ import { formatBirr } from '@/lib/billing/money';
 import type { PaymentAdmin, RefundResult } from '@/lib/admin/types';
 import { AInput, ATextarea, Field, Spinner, StatusPill, fmtDate } from '@/components/backoffice/kit';
 import { CopyButton } from '@/components/backoffice/pickers';
+import { useStaffRole } from '@/lib/admin/staff';
 import { KV } from './table';
 
 /** Why an automatic check flagged a payment (verification_failure_code), in plain words. */
@@ -80,13 +81,15 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
   const [note, setNote] = React.useState('');
   const [busy, setBusy] = React.useState<'approve' | 'reject' | 'refund' | null>(null);
   const p = payment;
+  // A co-owner approves or rejects only: no other amount, no refund, no account pages.
+  const { isAdmin } = useStaffRole();
   const reviewable = p?.status === 'verification_pending' || p?.status === 'review_required';
   // The refund form and its result belong to one payment.
   const [refund, setRefund] = React.useState<{ id: number; reason: string; reference: string } | null>(null);
   const [refunded, setRefunded] = React.useState<{ id: number; result: RefundResult } | null>(null);
   const refundForm = p && refund?.id === p.id ? refund : null;
   const refundResult = p && refunded?.id === p.id ? refunded.result : null;
-  const canRefund = p?.status === 'succeeded';
+  const canRefund = isAdmin && p?.status === 'succeeded';
 
   const doRefund = async () => {
     if (!p || !refundForm) return;
@@ -115,7 +118,7 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
   const received = p && edited?.id === p.id ? edited.text : String(initialReceived / 100);
   const setReceived = (text: string) => p && setEdited({ id: p.id, text });
   const receivedMinor = toMinor(received);
-  const differs = !!p && receivedMinor != null && receivedMinor !== p.amountMinor;
+  const differs = isAdmin && !!p && receivedMinor != null && receivedMinor !== p.amountMinor;
 
   const act = async (kind: 'approve' | 'reject') => {
     if (!p) return;
@@ -123,7 +126,7 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
       toast.error('Add a note', 'Tell the learner why the payment was rejected.');
       return;
     }
-    if (kind === 'approve' && receivedMinor == null) {
+    if (kind === 'approve' && isAdmin && receivedMinor == null) {
       toast.error('Check the amount received', 'Enter the amount in birr, for example 150 or 149.50.');
       return;
     }
@@ -166,7 +169,9 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
 
             <KV
               items={[
-                ['User', <Link key="u" href={`/backoffice/users/${p.userId}`} className="text-primary hover:underline">{formatPhone(p.userPhone) || p.userEmail || p.userId}</Link>],
+                ['User', isAdmin
+                  ? <Link key="u" href={`/backoffice/users/${p.userId}`} className="text-primary hover:underline">{formatPhone(p.userPhone) || p.userEmail || p.userId}</Link>
+                  : <span key="u">{formatPhone(p.userPhone) || p.userEmail || p.userId}</span>],
                 ['Amount', `${formatBirr(p.amountMinor, 'en')} (${p.currency})`],
                 ...(p.receivedAmountMinor != null ? [['Received', formatBirr(p.receivedAmountMinor, 'en')] as [string, React.ReactNode]] : []),
                 ...(p.referralCode ? [['Referral code', `${p.referralCode}${p.referralDiscountMinor ? ` · ${formatBirr(p.referralDiscountMinor, 'en')} off ${formatBirr(p.listAmountMinor ?? p.amountMinor + p.referralDiscountMinor, 'en')}` : ''}`] as [string, React.ReactNode]] : []),
@@ -216,10 +221,14 @@ export function PaymentDetailDialog({ payment, onOpenChange, onChanged }: { paym
                   {p.status === 'review_required' && p.verificationFailureCode ? `${FLAG_REASONS[p.verificationFailureCode] ?? p.verificationFailureCode} ` : ''}
                   Check the money in the {p.paymentChannel === 'ONLINE_PAYMENT' ? 'ArifPay dashboard' : 'bank or wallet statement'}. Approving grants the package immediately and counts the amount received as revenue.
                 </p>
-                <Field label="Amount received (Br)" hint={differs ? `Different from the price (${formatBirr(p.amountMinor, 'en')}): add a note.` : 'Change it only if a different amount reached you.'}>
-                  <AInput inputMode="decimal" value={received} onChange={(e) => setReceived(e.target.value)} className="w-40" aria-invalid={receivedMinor == null} />
-                </Field>
-                <Field label="Review note" hint="Required to reject, or to accept a different amount; shown in the learner's payment history.">
+                {isAdmin ? (
+                  <Field label="Amount received (Br)" hint={differs ? `Different from the price (${formatBirr(p.amountMinor, 'en')}): add a note.` : 'Change it only if a different amount reached you.'}>
+                    <AInput inputMode="decimal" value={received} onChange={(e) => setReceived(e.target.value)} className="w-40" aria-invalid={receivedMinor == null} />
+                  </Field>
+                ) : (
+                  <p className="text-xs text-muted-foreground">Approve only if the full price of {formatBirr(p.amountMinor, 'en')} arrived. Otherwise reject it, or ask an admin.</p>
+                )}
+                <Field label="Review note" hint={isAdmin ? "Required to reject, or to accept a different amount; shown in the learner's payment history." : "Required to reject; shown in the learner's payment history."}>
                   <ATextarea rows={2} value={note} onChange={(e) => setNote(e.target.value)} placeholder="e.g. Transfer found, CBE ref FT2534…" />
                 </Field>
               </div>

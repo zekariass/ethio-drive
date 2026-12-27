@@ -6,7 +6,8 @@
  * - ADMIN does everything.
  * - DATA_ENTRY writes questions (draft → in review; an admin approves), edits the wording and pictures of existing
  *   book sections and signs (live at once, an admin checks them afterwards) and uploads new pictures.
- * - CO_OWNER is DATA_ENTRY plus the revenue totals (read only).
+ * - CO_OWNER is DATA_ENTRY plus: revenue totals, approve or reject waiting payments (not their own, never another
+ *   amount), payment methods (read only), support messages and referrals.
  * The backend enforces these rules (403 with a readable message); the UI only hides what would be refused.
  */
 import * as React from 'react';
