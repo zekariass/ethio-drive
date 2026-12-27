@@ -115,7 +115,7 @@ Release numbers are per database: production is at v6, the developer database wa
 
 ### 3.3 Sign-in
 
-- Methods: **phone + SMS code** (main), **Google**, **email + 6-digit code**. Apple sign-in exists but is off. Guest mode exists but is off. Email + password is off for learners but always available for staff.
+- Methods: **phone + SMS code** (main), **Google**, **email + 6-digit code**. Apple sign-in exists but is off. Guest mode exists but is off. Email + password is off for learners. Staff sign in the same way as learners and their role decides what they can open; the website has no separate staff form, but the API still accepts email + password from staff (used in §10.5).
 - The server decides which methods are on (`GET /api/v1/auth/methods`, driven by `AUTH_*` variables).
 - Tokens: a 15-minute JWT access token and a 30-day refresh token (both HS256 with `JWT_SECRET`, marked by a `typ` claim of `access` or `refresh`). The API accepts only access tokens as `Bearer`; `/auth/refresh` accepts only refresh tokens. Tokens issued before the `typ` claim are classified by their `role` claim (only access tokens had one). The app keeps tokens in the secure store; the website keeps them in `localStorage`.
 - **Sessions:** every registered sign-in starts a session, a row in `refresh_tokens` whose `token` column holds a random session id (not the token itself). Both tokens carry it as the `sid` claim. `/auth/refresh` works only while that session is active, and each refresh extends it by 30 days (one conditional SQL update, so a logout at the same moment is never undone). Logout revokes the session. A password change revokes all of the user's other sessions; a password reset and an admin deactivating a user revoke all of them. A daily job (03:30) deletes long-expired rows. Refresh tokens from before sessions existed (no `sid`) start a session on their first refresh, unless the user's tokens were revoked after the token was issued: every "revoke all" also writes a marker row (already revoked, `token` starting with `all:`) that such tokens are checked against. The fallback can be removed 30 days after the deploy, when the last of those tokens has expired. Guest tokens use `guest_sessions` instead.
@@ -909,11 +909,11 @@ When: you work from the repository and the server, or the browser upload fails (
 
 ### 19.12 Make someone content staff or admin
 
-Not yet tried end to end in production (at the time of writing). There is no separate admin registration: a person creates a normal account and an existing admin changes its role. Staff can sign in with Google, phone, or email and password; the email-code sign-in refuses staff accounts. Locked out of the admin account: §19.23.
+Not yet tried end to end in production (at the time of writing). There is no separate admin registration: a person creates a normal account and an existing admin changes its role. Staff sign in like everyone else: Google, phone, or email and a 6-digit code. Locked out of the admin account: §19.23.
 
-1. The person signs in once at `https://www.zeydrive.com/en/login` with Google, their phone number, or their email and the 6-digit code they receive. This creates a normal account.
+1. The person signs in once at `https://www.zeydrive.com/en/login`. This creates a normal account.
 2. An admin opens Backoffice → **Users**, finds the account, opens it, **Role** → `data_entry` (content staff) or `admin` → **Change role**.
-3. The person signs out and signs in again. With Google or phone they sign in as before. With email, the login page now asks for a password: they choose **Forgot password**, open the email, set a password, and sign in. The backoffice is at `/en/backoffice`.
+3. The person signs out and signs in again the same way. The backoffice is at `/en/backoffice`.
 4. Check: content staff see only the Content menu; they cannot publish releases or open billing.
 5. To remove access: set the role back to `student`, or **Deactivate** the account (takes effect immediately).
 
@@ -1006,14 +1006,13 @@ When: a deploy fails with `Permission denied`, `Host key verification failed` or
 4. The box that appears says what changed: access ended, or shortened (only this payment's time is removed when other payments extended the same access), or unchanged (for example a month bought while the learner already had lifetime); and whether the partner's commission was cancelled. If the commission was **already paid**, recover it from the partner by hand.
 5. The learner's app may keep premium offline until its current offline pass ends (at most the package's offline days); it is not renewed. Refunded payments are listed under the filter *Refunded* and are not counted as revenue.
 
-### 19.23 Get back into the backoffice (forgotten admin password)
+### 19.23 Get back into the backoffice
 
-Use when nobody can sign in as admin. Try in this order.
+Use when nobody can sign in as admin. The website asks staff for no password, so this means the admin's Google account, phone or mailbox is out of reach. Try in this order.
 
-1. **Look it up.** *On the server:* `cat /opt/zeydrive/admin-password.txt` (the bootstrap admin, `admin@zeydrive.com`). It is out of date if the password was changed later without updating the file. Do not copy the password into the repository, a ticket or a chat.
-2. **Forgot password.** On the login page choose **Staff sign-in with email** → **Forgot password** and enter the admin's email. The reset link goes to that address, so this works only if it receives mail (not checked for `admin@zeydrive.com`).
-3. **Another admin account**, if there is one, can do everything the bootstrap admin can.
-4. **Last resort: give your own account the admin role in the database.** Sign in to the website once as a normal user. Then, *on the server:*
+1. **Email code.** If the admin account's email receives mail, sign in with it and the 6-digit code (not checked for `admin@zeydrive.com`).
+2. **Another admin account**, if there is one, can do everything.
+3. **Last resort: give your own account the admin role in the database.** Sign in to the website once as a normal user. Then, *on the server:*
    ```bash
    cd /opt/zeydrive/app/deploy
    docker compose exec db psql -U zeydrive zeydrive
@@ -1025,4 +1024,6 @@ Use when nobody can sign in as admin. Try in this order.
    ```
    It must report `UPDATE 1`. Type `\q`, sign out of the website and sign in again. Add a WORKLOG entry.
 
-To avoid needing step 4, keep a second admin account that signs in with your own Google account or phone.
+To avoid needing step 3, keep a second admin account that signs in with your own Google account or phone.
+
+The password of the bootstrap admin (`admin@zeydrive.com`, in `/opt/zeydrive/admin-password.txt`) is now only for API access (§10.5). Keep that account active while you use it that way.

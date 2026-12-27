@@ -275,7 +275,7 @@ public class AuthService {
         authenticationManager.authenticate(
                 new UsernamePasswordAuthenticationToken(normalizedEmail, request.getPassword())
         );
-        // Learner email sign-in can be switched off; staff keep email + password for the backoffice.
+        // Learner email sign-in can be switched off; staff keep email + password (used for API access).
         authMethodsService.requireEmailFor(user.getRole(), user.getEmail());
         requireActiveAccount(user);
 
@@ -755,7 +755,7 @@ public class AuthService {
     /**
      * Email-code sign-in (the code was checked by EmailOtpService): the account with this email,
      * else the calling guest upgraded, else a new student account. The code proves the learner owns
-     * the address, so the email is marked verified. Staff accounts keep their password sign-in.
+     * the address, so the email is marked verified. Staff sign in the same way; their role decides access.
      */
     @Transactional
     public AuthResponse completeEmailSignIn(String email, Long jurisdictionId, List<Long> languageIds,
@@ -772,9 +772,6 @@ public class AuthService {
         String message;
         if (existing.isPresent()) {
             user = existing.get();
-            if (user.getRole() != null && AuthMethodsService.STAFF_ROLES.contains(user.getRole().toLowerCase())) {
-                throw new BadRequestException("This account signs in with its password.");
-            }
             requireActiveAccount(user);
             if (!Boolean.TRUE.equals(user.getEmailVerified())) {
                 user.setEmailVerified(true);

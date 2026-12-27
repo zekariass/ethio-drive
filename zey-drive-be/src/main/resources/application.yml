@@ -143,7 +143,7 @@ app:
   
   auth:
     password-reset-token-expiry-minutes: ${PASSWORD_RESET_TOKEN_EXPIRY_MINUTES:30}
-    # Sign-in methods for learners. Staff (admin, data_entry) can always use email + password.
+    # Sign-in methods for learners. The API always accepts email + password from staff (admin, data_entry).
     methods:
       phone: ${AUTH_PHONE_ENABLED:true}       # phone number + SMS code (SMS Ethiopia)
       google: ${AUTH_GOOGLE_ENABLED:true}

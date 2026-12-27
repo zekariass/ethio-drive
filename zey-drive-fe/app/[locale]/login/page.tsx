@@ -152,7 +152,7 @@ function PhoneSignIn({ onDone, onStepChange }: { onDone: () => void; onStepChang
 
 /**
  * Email → 6-digit code sent by email. The account is created on first sign-in.
- * Store-review accounts (server answers "password") and staff get a password step instead.
+ * Store-review accounts (server answers "password") get a password step instead.
  */
 function EmailSignIn({ onDone, onStepChange }: { onDone: () => void; onStepChange?: CodeStepChange }) {
   const t = useTranslations('loginPage')
@@ -224,8 +224,6 @@ function EmailSignIn({ onDone, onStepChange }: { onDone: () => void; onStepChang
       const status = (err as { response?: { status?: number } })?.response?.status
       const errorCode = apiErrorCode(err)
       if (errorCode === 'ACCOUNT_DEACTIVATED') setError(t('accountDeactivated'))
-      // 400 here means "This account signs in with its password." (staff): ask for the password.
-      else if (status === 400 && errorCode !== 'VALIDATION_ERROR') goToStep('password')
       else setError(status === 401 ? t('codeInvalid') : apiErrorMessage(err, t('codeInvalid')))
     }
   }
@@ -372,11 +370,9 @@ function LoginForm() {
 
   const [formData, setFormData] = useState({ email: '', password: '' })
   const [errors, setErrors] = useState<Record<string, string>>({})
-  // Learner email + password sign-in is off; staff still sign in to the backoffice with email + password.
-  const staffOnly = !methods.email
-  const [showEmail, setShowEmail] = useState(false)
-  const emailVisible = !staffOnly || showEmail || next?.startsWith('/backoffice')
-  // Learners: email + 6-digit code, shown unless the staff password form is open.
+  // The email + password form only exists while that method is switched on (it is off in production).
+  // Everyone, staff included, signs in with the same methods; the role decides what they can open.
+  const emailVisible = methods.email
   const emailCodeVisible = methods.emailCode && !emailVisible
   // While one method is on its code/password step, the other methods are hidden.
   const [activeFlow, setActiveFlow] = useState<'phone' | 'email' | null>(null)
@@ -460,17 +456,8 @@ function LoginForm() {
         </>
       )}
 
-      {staffOnly && !emailVisible && !activeFlow && (
-        <p className={`text-center text-xs text-muted-foreground${emailCodeVisible ? ' mt-6' : ''}`}>
-          <button type="button" className="underline-offset-4 hover:underline" onClick={() => setShowEmail(true)}>
-            {t('staffSignIn')}
-          </button>
-        </p>
-      )}
-
       {emailVisible && (
       <form onSubmit={handleSubmit} noValidate className="space-y-5">
-        {staffOnly && <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{t('staffSignInTitle')}</p>}
         <FormField id="email" label={t('emailLabel')} error={errors.email}>
           <Input
             {...fieldA11y('email', errors.email)}

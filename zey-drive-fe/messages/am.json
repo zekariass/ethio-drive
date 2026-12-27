@@ -235,8 +235,6 @@
     "changeNumber": "ቁጥር ቀይር",
     "resendCode": "ኮዱን እንደገና ላክ",
     "resendIn": "በ{seconds} ሰከንድ እንደገና ላክ",
-    "staffSignIn": "የሰራተኞች መግቢያ በኢሜይል",
-    "staffSignInTitle": "የሰራተኞች መግቢያ",
     "accountDeactivated": "ይህ መለያ ታግዷል። እባክዎ support@zeydrive.com ላይ ያግኙን።",
     "subtitlePhoneOrEmail": "በስልክ ቁጥርዎ ወይም በኢሜይልዎ ይግቡ። ባለ 6 አሃዝ ኮድ እንልክልዎታለን።",
     "subtitleEmail": "በኢሜይልዎ ይግቡ። ባለ 6 አሃዝ ኮድ በኢሜይል እንልክልዎታለን።",

@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * Which sign-in methods learners may use (env AUTH_*_ENABLED). Clients read them from
  * GET /api/v1/auth/methods and show only the enabled ones; the API enforces them too.
- * Staff (admin, data_entry) can always sign in to the backoffice with email + password.
+ * Staff (admin, data_entry) sign in like everyone else; the API also always accepts their email + password.
  */
 @Configuration
 @ConfigurationProperties(prefix = "app.auth.methods")

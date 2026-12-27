@@ -14,7 +14,7 @@ import java.util.Set;
 @RequiredArgsConstructor
 public class AuthMethodsService {
 
-    /** Roles that may always use email + password (backoffice staff). */
+    /** Roles the API always accepts email + password from (backoffice staff). */
     public static final Set<String> STAFF_ROLES = Set.of("admin", "data_entry");
 
     private final AuthMethodsProperties props;

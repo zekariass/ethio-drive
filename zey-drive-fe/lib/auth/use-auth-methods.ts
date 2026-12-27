@@ -8,7 +8,7 @@ export interface AuthMethods {
   phone: boolean
   google: boolean
   apple: boolean
-  /** Old learner email + password sign-up; stays off. Staff still sign in with email + password. */
+  /** Old email + password sign-up and sign-in; stays off. */
   email: boolean
   /** Email + 6-digit code (store-review accounts get a password step instead). */
   emailCode: boolean
