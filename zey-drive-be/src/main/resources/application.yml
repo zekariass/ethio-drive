@@ -34,6 +34,9 @@ spring:
     baseline-on-migrate: false
     locations: classpath:db/migration
     validate-on-migrate: true
+    placeholders:
+      # V16: the account created as admin on a new database. Empty = none.
+      ownerAdminEmail: ${OWNER_ADMIN_EMAIL:}
   
   servlet:
     multipart:

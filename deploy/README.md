@@ -47,7 +47,11 @@ docker compose exec backend curl -s http://localhost:8085/actuator/health
 Flyway creates the schema on first start.
 
 ## 4. First things to do after the first start
-1. **Change the seeded admin** (`admin@zeydrive.com` / `Admin@123`, from migration V2) in the backoffice, or create your own admin and deactivate this one. Do it before anyone else can reach the site.
+1. **Admin accounts.** The migrations create two (nobody registers):
+   - your own account (V16), if `OWNER_ADMIN_EMAIL` was set in `backend.env` **before the first start**: sign in to the website with Google, or with its email and the 6-digit code, then open `/en/backoffice`;
+   - `admin@zeydrive.com` / `Admin@123` (V2). The password is public and the API accepts it. **Sign in as the owner and deactivate this account** (Backoffice → Users) before anyone else can reach the site. The website asks staff for no password, so its password cannot be changed there.
+
+   On your own computer, `AUTH_EMAIL_ENABLED=true` shows the email + password form, so `admin@zeydrive.com` works without mail or Google. Never set that on a live server: it also opens password sign-up to learners.
 2. **Load the content** (questions, chapters, signs) into the production database and publish a release:
    ```bash
    # copy the content folder to the server first (from your PC):  scp -r zey-drive-content root@<VPS-IP>:/opt/zeydrive/content

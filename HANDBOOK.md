@@ -222,7 +222,7 @@ cp .env.example .env          # fill in DB_URL, DB_USERNAME, DB_PASSWORD, JWT_SE
 
 - `.env` is loaded automatically (spring-dotenv). It is git-ignored.
 - Without `LICENSE_SIGNING_PRIVATE_KEY`, a development licence key is generated into `zey-drive-be/.dev-license-key` (git-ignored). Its public key is in `_handoff/dev-license-public-key.txt`.
-- A fresh database has a **seeded admin** (`admin@zeydrive.com`, created by migration V2 with a well-known default password). Fine locally; it was changed in production.
+- A fresh database has two **seeded admins**: `admin@zeydrive.com` (migration V2, well-known default password) and the account named in `OWNER_ADMIN_EMAIL` (V16, no password: Google or email code; read only when V16 first runs). The default password is fine locally; it was changed in production. On a new live server deactivate that account (`deploy/README.md` §4). Locally, `AUTH_EMAIL_ENABLED=true` shows the website's password form for it.
 - Swagger UI locally: `http://localhost:8085/swagger-ui.html`.
 - Tests: `./mvnw test` (on Windows with a space in the JDK path: `JAVA_HOME="/c/Program Files/Java/jdk-21" ./mvnw -q -o test`). About 315 tests at the time of writing. If a `-q` run fails to compile, run again without `-q`. The full-context test only runs when `DB_URL` is set.
 
@@ -349,8 +349,9 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V13 | referrals: `referral_partners`, `referral_commissions`, referral columns on `payments`; refund columns on `payments` (`refunded_by`, `refund_reason`, `refund_reference`) |
 | V14 | mock-test rules for "All" and topic weights for every licence category |
 | V15 | `payments.review_requested_at`, `payments.review_request_note`; new labels and a longer reference field for CBE transfers |
+| V16 | the account in `OWNER_ADMIN_EMAIL` as an admin on a new database (no password; skipped when unset or it exists) |
 
-Rules: **never edit an applied migration** (production has run them all); add a new `V16__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
+Rules: **never edit an applied migration** (production has run them all); add a new `V17__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
 ### 6.6 Configuration
 
@@ -358,7 +359,7 @@ All configuration is in `src/main/resources/application.yml`, read from environm
 
 - Database: `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`
 - Tokens and URLs: `JWT_SECRET`, `BACKEND_BASE_URL`, `FRONTEND_BASE_URL`, `PUBLIC_WEB_URL`, `CORS_ALLOWED_ORIGINS`, `PAYMENT_ALLOWED_REDIRECT_HOSTS`
-- Sign-in: `AUTH_PHONE_ENABLED`, `AUTH_GOOGLE_ENABLED`, `AUTH_APPLE_ENABLED`, `AUTH_EMAIL_ENABLED`, `AUTH_EMAIL_CODE_ENABLED`, `AUTH_GUEST_ENABLED`, `AUTH_REVIEW_EMAILS`, `GOOGLE_CLIENT_ID`, `APPLE_CLIENT_ID`
+- Sign-in: `AUTH_PHONE_ENABLED`, `AUTH_GOOGLE_ENABLED`, `AUTH_APPLE_ENABLED`, `AUTH_EMAIL_ENABLED`, `AUTH_EMAIL_CODE_ENABLED`, `AUTH_GUEST_ENABLED`, `AUTH_REVIEW_EMAILS`, `OWNER_ADMIN_EMAIL`, `GOOGLE_CLIENT_ID`, `APPLE_CLIENT_ID`
 - SMS: `SMS_PROVIDER` (`SMS_ETHIOPIA` | `AFROMESSAGE` | `dummy`), `SMS_ETHIOPIA_*`, `AFROMESSAGE_*`, `SMS_OTP_*` limits
 - Email: `ZEPTOMAIL_*`
 - Storage and content: `STORAGE_PROVIDER` (`local` | `r2`), `STORAGE_LOCAL_DIR`, `STORAGE_PUBLIC_BASE_URL`, `R2_*`, `CONTENT_MIN_APP_VERSION`
@@ -588,7 +589,7 @@ Step by step: check and test §19.13, emergency restore §19.14.
 
 ### 10.6 First-time setup of a new server
 
-Follow `deploy/README.md` sections 0–5 (DNS, `server-setup.sh`, `.env` and `backend.env` from the examples, `docker compose up -d --build`, change the seeded admin, import content, publish a release, set up backups). The server copy is pushed with `push-to-server.sh`, not cloned. **Do not** run `gen-license-key.sh` for an existing installation: reuse the existing production licence key from the password manager.
+Follow `deploy/README.md` sections 0–5 (DNS, `server-setup.sh`, `.env` and `backend.env` from the examples, `docker compose up -d --build`, deactivate the default admin, import content, publish a release, set up backups). The server copy is pushed with `push-to-server.sh`, not cloned. **Do not** run `gen-license-key.sh` for an existing installation: reuse the existing production licence key from the password manager.
 
 ---
 
