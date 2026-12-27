@@ -10,14 +10,27 @@ import type { LicenceCategory } from '@/lib/types'
 const cache = new Map<string, LicenceCategory[]>()
 const EMPTY: LicenceCategory[] = []
 
+/**
+ * Merged categories: id of a switched-off category -> code of the one that replaced it. Only the id is saved
+ * for a user, and a switched-off category is not in the list; the ids come from the database seed (V2).
+ */
+const RETIRED_LICENCES: Record<number, string> = {
+  4: 'PUBLIC2', // TAXI2
+  5: 'PUBLIC2', // PUBLIC1
+  7: 'DRY2', // DRY1
+  9: 'LIQUID2', // LIQUID1
+}
+
 function pickFallback(list: LicenceCategory[], currentId: number | null | undefined): number | null | undefined {
   if (list.some((c) => c.id === currentId)) return undefined
-  return (list.find((c) => c.isDefault) ?? list[0])?.id ?? null
+  const replacement = currentId != null ? RETIRED_LICENCES[currentId] : undefined
+  const merged = replacement ? list.find((c) => c.code === replacement) : undefined
+  return (merged ?? list.find((c) => c.isDefault) ?? list[0])?.id ?? null
 }
 
 /**
  * Active licence categories (`GET /api/v1/content/licence-categories`), plus the selected one
- * (persisted in the auth store). Picks the default category when nothing valid is selected.
+ * (persisted in the auth store). When the saved one is gone, picks the category it was merged into, else the default.
  */
 export function useLicenceCategories() {
   const locale = useLocale()

@@ -46,6 +46,9 @@ export function LicenceSwitcher({ onChanged, className }: { onChanged?: () => vo
             <span className="line-clamp-2 text-xl font-bold leading-snug">
               {isLoading ? t('loading') : selected?.name ?? t('noLicenceCategories')}
             </span>
+            {!isLoading && selected?.description && (
+              <span className="line-clamp-1 text-xs font-medium opacity-85">{selected.description}</span>
+            )}
           </span>
           <ChevronDown className="size-5 shrink-0" />
         </button>
@@ -67,7 +70,12 @@ export function LicenceSwitcher({ onChanged, className }: { onChanged?: () => vo
               return (
                 <DropdownMenuRadioItem key={c.id} value={String(c.id)} className="min-h-11 text-base font-semibold">
                   <ItemIcon className="me-2.5 size-5 shrink-0 text-primary" />
-                  {c.name}
+                  <span className="min-w-0">
+                    <span className="block">{c.name}</span>
+                    {c.description && (
+                      <span className="line-clamp-2 text-xs font-normal text-muted-foreground">{c.description}</span>
+                    )}
+                  </span>
                 </DropdownMenuRadioItem>
               )
             })}
