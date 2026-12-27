@@ -44,14 +44,14 @@ Written 2026-12-23. Facts that change often (release numbers, counts, open items
 - **Offline first.** Most learners use low-end Android phones on poor connections. The app ships with the whole content pack inside it, works without internet, records activity locally and syncs later. Paid access works offline through a signed, time-limited **lease**.
 - **Business model:** a free tier plus paid packages (1 month, 6 months, 1 year, lifetime), priced in Ethiopian birr. Payment is either online through **ArifPay** (not switched on yet: no keys) or a **direct bank / Telebirr transfer** whose receipt is checked automatically by **Veritas** or reviewed by an admin. Google Play billing is not used (Play billing is not available in Ethiopia).
 - **Free tier (at the time of writing):** book sections 1.1 and 1.1.x, the warning-signs practice topic, the 53 warning signs, and one mock test. Everything else needs a paid package.
-- **Content size (at the time of writing):** 10 chapters, 213 book sections, about 3,594 published questions, 116 traffic signs, 52 practice topics, 11 licence categories.
+- **Content size (at the time of writing):** 10 chapters, 213 book sections, about 3,594 published questions, 116 traffic signs, 52 practice topics, 7 licence categories (4 more switched off).
 - **Content rule:** the official book is the **only** source. Questions and text are written in our own words from the book; no outside regulations are added.
 
 **Status at the time of writing (2026-12-23):**
 
 - Backend and website are **live** on one VPS since 2026-12-21.
 - Android app 1.0.0 (versionCode 3) is on the Google Play **internal testing** track (submitted 2026-12-22). Version 1.0.2 (versionCode 5) followed on 2026-12-25 and 1.0.3 (versionCode 6) on 2026-12-26.
-- Production content release is **v9** (2026-12-27).
+- Production content release is **v10** (2026-12-27).
 - Online payment (ArifPay) is off; manual transfer with Veritas is on.
 
 **History you will see in the code:** the project was forked from a UK driving-theory product, then renamed Habesha Drive, then Ethio Drive, then Zey Drive. That is why the Java package is `com.habeshadrive.theorytest`, the Sentry organisation is `habesha-drive`, the app still accepts the `ethiodrive://` link scheme, and the GitHub repo is called `ethio-drive`. Do not rename these casually (see [§14](#14-known-issues-risks-and-open-decisions)).
