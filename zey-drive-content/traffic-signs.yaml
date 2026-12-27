@@ -10,22 +10,22 @@ categories:
     name: { am: "የሚከለክሉ ምልክቶች" }
     description: { am: "አንድን ተግባር የሚከለክሉ ወይም የሚገድቡ ምልክቶች" }
     sort: 20
-    media: null
+    media: signs/1.1.2/2.png
   - code: mandatory
     name: { am: "የሚያስገድዱ ምልክቶች" }
     description: { am: "አሽከርካሪው ሊፈጽመው የሚገባውን ተግባር የሚያዝዙ ምልክቶች" }
     sort: 30
-    media: null
+    media: signs/1.1.2.2/3.png
   - code: priority
     name: { am: "ቅድሚያ የሚያሰጡ ምልክቶች" }
     description: { am: "በመገናኛ እና በጠባብ መንገድ ላይ ቅድሚያ ማን እንዳለው የሚያሳዩ ምልክቶች" }
     sort: 40
-    media: null
+    media: signs/1.1.2.3/1.png
   - code: informational
     name: { am: "መረጃ ሰጪ ምልክቶች" }
     description: { am: "አገልግሎቶችን እና አቅጣጫዎችን የሚጠቁሙ ምልክቶች" }
     sort: 50
-    media: null
+    media: signs/1.1.2.4/1.png
 signs:
   - code: w-01
     category: warning
