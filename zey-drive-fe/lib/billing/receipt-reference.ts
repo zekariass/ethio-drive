@@ -19,6 +19,16 @@ const TELEBIRR_USUAL = /^(?!FT)[A-Z0-9]{10}$/i
 /** The form field that holds the last digits of the payer's account. */
 export const ACCOUNT_DIGITS_FIELD = 'account_suffix'
 
+/** Shown in the "what to enter" guide. Each one has a shape that the rules below accept. */
+export const RECEIPT_EXAMPLES = {
+  cbeLink: 'https://mbreciept.cbe.com.et/v2-hfHCxOZd0QH5buv1k84C',
+  cbeCode: 'v2-hfHCxOZd0QH5buv1k84C',
+  cbeFt: 'FT25357ABC12',
+  /** A CBE account; the last 8 digits are the part to type. */
+  account: '1000123456789',
+  telebirr: 'DLQ666J37U',
+} as const;
+
 /** Room for a pasted receipt link, so that a CBE link under Telebirr is recognised instead of being cut off. */
 export function receiptInputLimit(rail: string | null | undefined, configured?: number): number | undefined {
   return rail === 'TELEBIRR' || rail === 'CBE' ? 150 : configured

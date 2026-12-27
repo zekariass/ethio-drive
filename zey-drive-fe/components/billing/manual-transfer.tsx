@@ -6,8 +6,10 @@ import DOMPurify from 'dompurify'
 import { ArrowLeft, Check, CheckCircle2, CircleHelp, Copy, Loader2, MessageSquareText, ReceiptText } from 'lucide-react'
 import type { BillingPackage, ManualPaymentMethod, ReceivingAccount, VerificationParam } from '@/lib/billing/types'
 import { copyableNumber, formatBirr, plainAmount } from '@/lib/billing/money'
-import { billingErrorCode, fetchManualMethods, submitManualVerification } from '@/lib/api/billing'
+import { billingErrorCode, fetchManualOptions, submitManualVerification } from '@/lib/api/billing'
 import { ACCOUNT_DIGITS_FIELD, needsAccountDigits, receiptInputLimit, receiptProblem, receiptRefusal, type ReceiptProblem } from '@/lib/billing/receipt-reference'
+import { HelpVideo } from '@/components/billing/help-video'
+import { Callout, ReceiptGuide } from '@/components/billing/receipt-guide'
 import { AskReview } from '@/components/billing/ask-review'
 import { referralRefusalReason, type ReferralReason } from '@/lib/api/referrals'
 import { Button } from '@/components/ui/button'
@@ -44,7 +46,7 @@ function Instructions({ html }: { html: string }) {
   )
   return (
     <div
-      className="text-sm text-muted-foreground [&_a]:text-primary [&_a]:underline [&_h2]:mb-2 [&_h2]:font-bold [&_h2]:text-foreground [&_h3]:mb-1 [&_h3]:font-bold [&_h3]:text-foreground [&_li]:mb-1 [&_ol]:list-decimal [&_ol]:pl-5 [&_p]:mb-2 [&_strong]:text-foreground [&_ul]:list-disc [&_ul]:pl-5"
+      className="font-semibold text-foreground [&_a]:text-primary [&_a]:underline [&_h2]:mb-2 [&_h2]:font-bold [&_h2]:text-foreground [&_h3]:mb-1 [&_h3]:font-bold [&_h3]:text-foreground [&_li]:mb-1 [&_ol]:list-decimal [&_ol]:pl-5 [&_p]:mb-2 [&_p:last-child]:mb-0 [&_strong]:text-foreground [&_ul]:list-disc [&_ul]:pl-5"
       dangerouslySetInnerHTML={{ __html: clean }}
     />
   )
@@ -119,6 +121,7 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
   const t = useTranslations('checkout')
   const locale = useLocale()
   const [methods, setMethods] = useState<ManualPaymentMethod[] | null>(null)
+  const [helpVideoId, setHelpVideoId] = useState<string | null>(null)
   const [loadFailed, setLoadFailed] = useState(false)
   const [methodId, setMethodId] = useState<number | null>(null)
   const [values, setValues] = useState<Record<string, string>>({})
@@ -132,8 +135,12 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
 
   useEffect(() => {
     let cancelled = false
-    fetchManualMethods()
-      .then((list) => !cancelled && setMethods(list))
+    fetchManualOptions()
+      .then((options) => {
+        if (cancelled) return
+        setMethods(options.methods)
+        setHelpVideoId(options.helpVideoId)
+      })
       .catch(() => !cancelled && setLoadFailed(true))
     return () => { cancelled = true }
   }, [])
@@ -178,7 +185,7 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
   }
 
   const hint = (p: VerificationParam) => {
-    if (isCbe) return t(p.name === ACCOUNT_DIGITS_FIELD ? 'receiptCheck.digitsHint' : 'receiptCheck.cbeHint')
+    if (isCbe) return p.name === ACCOUNT_DIGITS_FIELD ? t('receiptCheck.digitsHint') : null
     if (p.minLength && p.maxLength) return t('fieldHint.range', { min: p.minLength, max: p.maxLength })
     if (p.minLength) return t('fieldHint.min', { min: p.minLength })
     if (p.maxLength) return t('fieldHint.max', { max: p.maxLength })
@@ -295,6 +302,7 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
   return (
     <div className="space-y-3">
       {header}
+      {helpVideoId && <HelpVideo videoId={helpVideoId} />}
       <Step n={1} title={t('verify.step1')}>
         <div className="flex items-center justify-between gap-3 rounded-xl border border-primary/30 bg-primary-soft/60 p-3">
           <p className="select-all text-2xl font-bold text-foreground">{amount}</p>
@@ -328,14 +336,14 @@ export function ManualTransfer({ pkg, price, referralCode, onReferralRefused, he
         ) : (
           <p className="mb-2 font-bold">{method.displayName}</p>
         )}
-        {method.paymentInstructions && <div className="mb-2"><Instructions html={method.paymentInstructions} /></div>}
+        {method.paymentInstructions && <div className="mb-3"><Callout><Instructions html={method.paymentInstructions} /></Callout></div>}
         <div className="space-y-2">
           {method.receivingAccounts.map((a) => <AccountDetails key={a.id} account={a} />)}
         </div>
       </Step>
 
       <Step n={3} title={t('verify.step3')}>
-        <p className="mb-3 text-sm text-muted-foreground">{t('verify.formHint')}</p>
+        <div className="mb-4"><ReceiptGuide key={method.id} rail={method.verificationRail} /></div>
         {params.length === 0 ? (
           <p className="text-sm text-muted-foreground">{t('verify.noParams')}</p>
         ) : (

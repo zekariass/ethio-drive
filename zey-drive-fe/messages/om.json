@@ -242,7 +242,6 @@
       "receipt_is_cbe": "Kun nagahee CBE ti. Mala kaffaltii CBE filadhu, yookaan lakkoofsa Telebirr kee galchi.",
       "receipt_is_telebirr": "Kun lakkoofsa Telebirr fakkaata. Mala kaffaltii Telebirr filadhu, yookaan lakkoofsa CBE kee galchi.",
       "account_digits_required": "Lakkoofsa 8 dhumaa herrega irraa kaffaltee galchi.",
-      "cbeHint": "Lakkoofsa FT yookaan lakkoofsa wabii haaraa galchi, yookaan liinkii nagahee maxxansi.",
       "digitsHint": "Lakkoofsa FT osoo hin taane, lakkoofsa herrega keetii fayyadami. Herregni 1000123456789 yoo ta'e, 23456789 galchi."
     },
     "askReview": {
@@ -321,6 +320,23 @@
       "transfer_too_old": "Nagaheen kun baay'ee turaa waan ta'eef itti fayyadamuun hin danda'amu.",
       "duplicate_receipt_consumed": "Nagaheen kun duraan kaffaltii biraatiif itti fayyadamameera.",
       "verifier_unavailable": "Amma nagahee kee mirkaneessuu hin dandeenye. Gareen keenya ni ilaala."
+    },
+    "helpVideo": {
+      "title": "Akkaataa itti kaffaltaniifi mirkaneessitan ilaalaa",
+      "play": "Viidiyoo taphachiisaa: akkaataa itti kaffaltaniifi mirkaneessitan",
+      "openYoutube": "YouTube irratti banaa"
+    },
+    "receiptGuide": {
+      "title": "Maal galchitu?",
+      "cbeTitle": "Maal galchitu? Nagahee isa kam qabdu?",
+      "newTitle": "Nagahee ykn SMS haaraa (liinkii qabu)",
+      "newLink": "Liinkii nagahee ykn SMS irraa garagalchaatii gaditti maxxansaa, fakkeenyaaf:",
+      "newCode": "Yookaan kutaa liinkii isa dhumaa qofa galchaa:",
+      "oldTitle": "Nagahee ykn SMS moofaa (lakkoofsa FT'n jalqabu)",
+      "oldFt": "Lakkoofsa FT galchaa, fakkeenyaaf:",
+      "oldDigits": "Itti aansuun lakkoofsa 8 dhumaa herrega CBE irraa kaffaltanii galchaa:",
+      "oldNote": "Lakkoofsa FT yeroo galchitan sanduuqni lakkoofsa 8 ni banama.",
+      "telebirr": "Lakkoofsa wabii ykn daldalaa nagahee ykn SMS Telebirr keessan irra jiru galchaa, fakkeenyaaf:"
     },
     "receiptHelp": {
       "link": "Lakkoofsi daldalaa eessa jira?",

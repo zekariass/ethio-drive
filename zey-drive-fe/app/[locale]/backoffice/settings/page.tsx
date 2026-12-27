@@ -27,6 +27,8 @@ const PAYMENT_KEYS: { key: string; label: string; hint: string; def: number }[] 
     def: 48,
   },
 ]
+/** The "how to pay and verify" video (V18). Empty: no video. The server checks the link. */
+const HELP_VIDEO_KEY = 'payment.help_video_url'
 const CONTENT_KEYS = ['question.max_options', 'free.mock_tests']
 
 export default function SettingsPage() {
@@ -116,7 +118,7 @@ function LeasePanel() {
   const cfg = useLoad(() => adminApi.systemConfig(), [])
   const byName = new Map((cfg.data ?? []).map((c) => [c.name, c]))
   const others = (cfg.data ?? []).filter(
-    (c) => !CONTENT_KEYS.includes(c.name) && !LEASE_KEYS.some((k) => k.key === c.name) && !PAYMENT_KEYS.some((k) => k.key === c.name),
+    (c) => !CONTENT_KEYS.includes(c.name) && !LEASE_KEYS.some((k) => k.key === c.name) && !PAYMENT_KEYS.some((k) => k.key === c.name) && c.name !== HELP_VIDEO_KEY,
   )
 
   const update = (saved: SystemConfigItem) => cfg.setData((xs) => (xs ?? []).map((x) => (x.name === saved.name ? saved : x)))
@@ -170,7 +172,7 @@ function PaymentPanel() {
   const update = (saved: SystemConfigItem) => cfg.setData((xs) => (xs ?? []).map((x) => (x.name === saved.name ? saved : x)))
 
   return (
-    <Panel title="Payments" description="Rules for pay by transfer. A change applies to the next receipt that is checked.">
+    <Panel title="Payments" description="Pay by transfer. A new rule applies to the next receipt that is checked.">
       {cfg.error ? (
         <ErrorBox error={cfg.error} onRetry={cfg.reload} />
       ) : !cfg.data ? (
@@ -189,6 +191,17 @@ function PaymentPanel() {
               onSaved={update}
             />
           ))}
+          <ConfigRow
+            name={HELP_VIDEO_KEY}
+            label="How-to-pay video (YouTube link)"
+            hint="Shown above the payment steps in the app and on the website. Learners see a change the next time they open that screen. Leave it empty for no video. The video must be public or unlisted, and allow embedding."
+            item={byName.get(HELP_VIDEO_KEY)}
+            fallback="no video"
+            validate={() => undefined}
+            onSaved={update}
+            placeholder="https://youtu.be/…"
+            inputClassName="w-72 max-w-full"
+          />
         </div>
       )}
     </Panel>
@@ -204,15 +217,19 @@ function ConfigRow({
   validate,
   onSaved,
   mono,
+  placeholder,
+  inputClassName,
 }: {
   name: string
   label: string
   hint?: string
   item?: SystemConfigItem
-  fallback?: number
+  fallback?: number | string
   validate: (v: string) => string | undefined
   onSaved: (c: SystemConfigItem) => void
   mono?: boolean
+  placeholder?: string
+  inputClassName?: string
 }) {
   const [value, setValue] = React.useState<string | null>(null)
   const [saving, setSaving] = React.useState(false)
@@ -227,7 +244,7 @@ function ConfigRow({
       const saved = await adminApi.updateSystemConfig(name, current.trim())
       onSaved(saved)
       setValue(null)
-      toast.success('Saved', `${name} = ${saved.value}`)
+      toast.success('Saved', `${name} = ${saved.value || '(empty)'}`)
     } catch (e) {
       toast.error(`Could not save ${name}`, errorText(e))
     } finally {
@@ -251,7 +268,7 @@ function ConfigRow({
           }}
         >
           <div>
-            <AInput value={current} onChange={(e) => setValue(e.target.value)} aria-invalid={!!error} className={mono ? 'w-56' : 'w-28'} aria-label={name} />
+            <AInput value={current} onChange={(e) => setValue(e.target.value)} aria-invalid={!!error} className={inputClassName ?? (mono ? 'w-56' : 'w-28')} placeholder={placeholder} aria-label={name} />
             {error && <p className="mt-1 text-xs text-destructive">{error}</p>}
           </div>
           <Button type="submit" size="sm" variant={dirty ? 'default' : 'outline'} className="h-9" disabled={!dirty || !!error || saving}>

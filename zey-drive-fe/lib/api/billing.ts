@@ -105,11 +105,14 @@ function unwrapJsonbString(value: unknown): string | null {
   return null;
 }
 
-/** Active direct-transfer methods (CBE, Telebirr…), with their accounts and receipt fields, in display order. */
-export async function fetchManualMethods(): Promise<ManualPaymentMethod[]> {
+/**
+ * Active direct-transfer methods (CBE, Telebirr…), with their accounts and receipt fields, in display order,
+ * and the YouTube id of the "how to pay and verify" video (null when the back office has set none).
+ */
+export async function fetchManualOptions(): Promise<{ methods: ManualPaymentMethod[]; helpVideoId: string | null }> {
   const res = await api.get('/api/v1/billing/manual-transfer/options', { params: { jurisdictionId: DEFAULT_JURISDICTION_ID } });
-  const data = unwrap<{ paymentMethods?: Record<string, unknown>[] }>(res.data);
-  return (data?.paymentMethods ?? [])
+  const data = unwrap<{ paymentMethods?: Record<string, unknown>[]; helpVideoId?: string | null }>(res.data);
+  const methods = (data?.paymentMethods ?? [])
     .map((m) => ({
       id: Number(m.id),
       code: String(m.code ?? ''),
@@ -121,6 +124,8 @@ export async function fetchManualMethods(): Promise<ManualPaymentMethod[]> {
       receivingAccounts: Array.isArray(m.receivingAccounts) ? (m.receivingAccounts as ManualPaymentMethod['receivingAccounts']) : [],
     }))
     .sort((a, b) => a.displayOrder - b.displayOrder);
+  const videoId = data?.helpVideoId ?? '';
+  return { methods, helpVideoId: /^[A-Za-z0-9_-]{11}$/.test(videoId) ? videoId : null };
 }
 
 /** Send the receipt details for checking. Creates the payment and asks Veritas in one call. */
