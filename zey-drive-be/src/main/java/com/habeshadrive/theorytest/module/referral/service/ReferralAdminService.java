@@ -54,7 +54,8 @@ public class ReferralAdminService {
         }
         Map<UUID, User> users = usersById(partners.stream().map(ReferralPartner::getUserId).toList());
         return partners.stream().map(p -> toAdmin(p, totals.getOrDefault(p.getId(), List.of()),
-                payments.getOrDefault(p.getId(), 0L), users.get(p.getUserId()))).toList();
+                payments.getOrDefault(p.getId(), 0L),
+                p.getUserId() == null ? null : users.get(p.getUserId()))).toList();
     }
 
     @Transactional(readOnly = true)

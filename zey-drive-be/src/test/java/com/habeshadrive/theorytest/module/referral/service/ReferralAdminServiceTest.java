@@ -67,6 +67,13 @@ class ReferralAdminServiceTest {
                 .commissionPercent(new BigDecimal("15")).discountPercent(new BigDecimal("5")).build();
     }
 
+    @Test
+    void theListWorksWhenNoPartnerHasALinkedAccount() {
+        when(partners.findAllByOrderByCreatedAtDesc()).thenReturn(List.of(partner));
+        assertThat(svc.listPartners(null)).singleElement()
+                .satisfies(p -> assertThat(p.getUserEmail()).isNull());
+    }
+
     // ---------- partners ----------
 
     @Test
