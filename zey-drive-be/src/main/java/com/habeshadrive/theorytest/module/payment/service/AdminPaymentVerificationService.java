@@ -2,7 +2,9 @@ package com.habeshadrive.theorytest.module.payment.service;
 
 import com.habeshadrive.theorytest.common.exception.BadRequestException;
 import com.habeshadrive.theorytest.common.exception.ConflictException;
+import com.habeshadrive.theorytest.common.exception.ForbiddenException;
 import com.habeshadrive.theorytest.common.exception.ResourceNotFoundException;
+import com.habeshadrive.theorytest.common.util.CurrentUser;
 import com.habeshadrive.theorytest.module.payment.domain.Payment;
 import com.habeshadrive.theorytest.module.payment.dto.response.AdminPaymentListResponse;
 import com.habeshadrive.theorytest.module.payment.repository.PaymentRepository;
@@ -19,6 +21,7 @@ import java.time.Instant;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 import java.util.UUID;
 
 @Service
@@ -67,6 +70,10 @@ public class AdminPaymentVerificationService {
         if (!REVIEWABLE.contains(payment.getStatus())) {
             throw new BadRequestException("Only a payment that needs review or is flagged can be approved (current: " +
                     payment.getStatus() + ")");
+        }
+        if (CurrentUser.isCoOwner()) {
+            checkCoOwnerMayReview(adminUserId, payment);
+            checkCoOwnerMayApprove(payment, receivedAmountMinor);
         }
         if (receivedAmountMinor != null && receivedAmountMinor <= 0) {
             throw new BadRequestException("receivedAmountMinor must be positive");
@@ -127,6 +134,9 @@ public class AdminPaymentVerificationService {
             throw new BadRequestException("Only a payment that needs review or is flagged can be rejected (current: " +
                     payment.getStatus() + ")");
         }
+        if (CurrentUser.isCoOwner()) {
+            checkCoOwnerMayReview(adminUserId, payment);
+        }
 
         payment.setStatus("failed");
         // A rejected transfer gives its receipt back, so the person who really paid can still use it.
@@ -143,6 +153,46 @@ public class AdminPaymentVerificationService {
         log.info("Admin {} rejected payment {}", adminUserId, paymentId);
 
         return toAdminPaymentListResponse(payment);
+    }
+
+    /** Automatic check results that say the money did not reach us as it should: only an admin may still approve. */
+    private static final Set<String> ADMIN_ONLY_FLAGS =
+            Set.of("wrong_receiver_account", "wrong_currency", "transaction_not_completed");
+
+    private static void checkCoOwnerMayReview(UUID reviewerId, Payment payment) {
+        if (reviewerId.equals(payment.getUserId())) {
+            throw new ForbiddenException("You cannot review your own payment. Ask an admin.");
+        }
+    }
+
+    /** A co-owner only confirms money that was paid in full: no other amount, nothing short, nothing paid elsewhere. */
+    private void checkCoOwnerMayApprove(Payment payment, Long receivedAmountMinor) {
+        if (receivedAmountMinor != null && !receivedAmountMinor.equals(payment.getAmountMinor())) {
+            throw new ForbiddenException("Only an admin can accept a different amount.");
+        }
+        String flag = payment.getVerificationFailureCode();
+        if (flag != null && ADMIN_ONLY_FLAGS.contains(flag)) {
+            throw new ForbiddenException("The automatic check found this was not paid to us correctly (" + flag
+                    + "). Reject it, or ask an admin.");
+        }
+        Long reported = reportedAmountMinor(payment);
+        boolean tooLittle = reported != null ? reported < payment.getAmountMinor() : "amount_mismatch".equals(flag);
+        if (tooLittle) {
+            throw new ForbiddenException("Less than the price was paid. Reject it, or ask an admin.");
+        }
+    }
+
+    /** What the gateway or the receipt says was paid, or null when neither says. */
+    private Long reportedAmountMinor(Payment payment) {
+        java.util.Map<String, Object> details = payment.getVerificationFailureDetails();
+        if (details != null && details.get("reportedMinor") instanceof Number n) {
+            return n.longValue();
+        }
+        return paymentVerificationRepository.findByPaymentIdOrderByCreatedAtDesc(payment.getId()).stream()
+                .filter(v -> Boolean.TRUE.equals(v.getProviderVerified()) && v.getVerifiedAmountMinor() != null)
+                .map(v -> v.getVerifiedAmountMinor())
+                .findFirst()
+                .orElse(null);
     }
 
     /** Who paid, who received, how much and when, as the verifier read them from the receipt. */

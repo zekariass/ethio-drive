@@ -27,6 +27,7 @@ public class AdminPaymentSettingsController {
     private final AdminPaymentSettingsService service;
 
     @GetMapping("/payment-settings")
+    @PreAuthorize("hasAnyRole('ADMIN','CO_OWNER')")
     @Operation(summary = "Payment modes, methods, receiving accounts and verifier status")
     public ResponseEntity<ApiResponse<Settings>> get(@RequestParam(required = false) Long jurisdictionId) {
         return ResponseEntity.ok(ApiResponse.success(service.get(jurisdictionId)));

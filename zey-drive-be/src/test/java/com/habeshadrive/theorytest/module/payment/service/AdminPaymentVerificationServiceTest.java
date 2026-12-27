@@ -215,4 +215,104 @@ class AdminPaymentVerificationServiceTest {
         var r = BillingReportService.range("2026-01-01", "2026-12-31");
         assertThat(r.start().toInstant().toString()).isEqualTo("2025-12-31T21:00:00Z");
     }
+
+    // ---------- what a co-owner may not do ----------
+
+    @org.junit.jupiter.api.AfterEach
+    void signOut() {
+        org.springframework.security.core.context.SecurityContextHolder.clearContext();
+    }
+
+    private void signInAsCoOwner() {
+        org.springframework.security.core.context.SecurityContextHolder.getContext().setAuthentication(
+                new org.springframework.security.authentication.UsernamePasswordAuthenticationToken("co", null,
+                        List.of(new org.springframework.security.core.authority.SimpleGrantedAuthority("ROLE_CO_OWNER"))));
+    }
+
+    private void assertRefused(Payment p, org.assertj.core.api.ThrowableAssert.ThrowingCallable call, String says) {
+        String before = p.getStatus();
+        assertThatThrownBy(call)
+                .isInstanceOf(com.habeshadrive.theorytest.common.exception.ForbiddenException.class)
+                .hasMessageContaining(says);
+        assertThat(p.getStatus()).isEqualTo(before);
+        verify(finalization, never()).finalizePayment(any(), any(), any());
+    }
+
+    @Test
+    void coOwnerApprovesAWaitingPaymentAtItsPrice() {
+        Payment p = payment("verification_pending");
+        signInAsCoOwner();
+
+        service.approvePayment(admin, 7L, null, 15000L);
+
+        assertThat(p.getStatus()).isEqualTo("succeeded");
+        assertThat(p.getReceivedAmountMinor()).isNull();
+        assertThat(p.getReviewedBy()).isEqualTo(admin);
+        verify(finalization).finalizePayment(eq(p), any(), any());
+    }
+
+    @Test
+    void coOwnerCannotChangeTheAmount() {
+        Payment p = payment("review_required");
+        signInAsCoOwner();
+        assertRefused(p, () -> service.approvePayment(admin, 7L, "less", 100L), "different amount");
+    }
+
+    @Test
+    void coOwnerCannotApproveAShortPayment() {
+        Payment p = payment("review_required");
+        p.setVerificationFailureCode("amount_mismatch");
+        p.setVerificationFailureDetails(java.util.Map.of("expectedMinor", 15000L, "reportedMinor", 100));
+        signInAsCoOwner();
+        assertRefused(p, () -> service.approvePayment(admin, 7L, "ok", null), "Less than the price");
+    }
+
+    @Test
+    void coOwnerCannotApproveAMismatchOfUnknownAmount() {
+        Payment p = payment("review_required");
+        p.setVerificationFailureCode("amount_mismatch");
+        signInAsCoOwner();
+        assertRefused(p, () -> service.approvePayment(admin, 7L, "ok", null), "Less than the price");
+    }
+
+    @Test
+    void coOwnerMayApproveAnOverpayment() {
+        Payment p = payment("review_required");
+        p.setVerificationFailureCode("amount_mismatch");
+        p.setVerificationFailureDetails(java.util.Map.of("reportedMinor", 20000L));
+        signInAsCoOwner();
+
+        service.approvePayment(admin, 7L, null, null);
+
+        assertThat(p.getStatus()).isEqualTo("succeeded");
+        assertThat(p.getReceivedAmountMinor()).isNull();
+    }
+
+    @Test
+    void coOwnerCannotApproveMoneyPaidToAnotherAccount() {
+        Payment p = payment("review_required");
+        p.setVerificationFailureCode("wrong_receiver_account");
+        signInAsCoOwner();
+        assertRefused(p, () -> service.approvePayment(admin, 7L, "ok", null), "not paid to us");
+    }
+
+    @Test
+    void coOwnerCannotApproveOrRejectTheirOwnPayment() {
+        Payment p = payment("verification_pending");
+        p.setUserId(admin);
+        signInAsCoOwner();
+        assertRefused(p, () -> service.approvePayment(admin, 7L, "ok", null), "your own payment");
+        assertRefused(p, () -> service.rejectPayment(admin, 7L, "no"), "your own payment");
+    }
+
+    @Test
+    void coOwnerRejectsAWaitingPayment() {
+        Payment p = payment("review_required");
+        p.setVerificationFailureCode("wrong_receiver_account");
+        signInAsCoOwner();
+
+        service.rejectPayment(admin, 7L, "Money did not arrive");
+
+        assertThat(p.getStatus()).isEqualTo("failed");
+    }
 }

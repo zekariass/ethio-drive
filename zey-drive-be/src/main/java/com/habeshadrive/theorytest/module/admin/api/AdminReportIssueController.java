@@ -29,7 +29,7 @@ import java.util.UUID;
 @RequiredArgsConstructor
 @SecurityRequirement(name = "Bearer Authentication")
 @Tag(name = "Admin - Report Issues", description = "Administrative report issue management endpoints")
-@PreAuthorize("hasRole('ADMIN')")
+@PreAuthorize("hasAnyRole('ADMIN','CO_OWNER')")
 public class AdminReportIssueController {
 
     private final AdminReportIssueService adminReportIssueService;

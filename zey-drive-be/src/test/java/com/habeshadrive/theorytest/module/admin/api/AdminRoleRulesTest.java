@@ -23,8 +23,19 @@ class AdminRoleRulesTest {
     private static final String BOTH = "hasAnyRole('ADMIN','DATA_ENTRY')";
     private static final String CO_OWNER = "hasAnyRole('ADMIN','CO_OWNER')";
 
-    /** The one thing a co-owner gets beyond content staff: the revenue totals. */
-    private static final String REVENUE_TOTALS = "AdminBillingReportController.summary";
+    /** Everything a co-owner gets beyond content staff. Adding to this list is a decision, not a side effect. */
+    private static final Set<String> CO_OWNER_ENDPOINTS = Set.of(
+            "AdminBillingReportController.summary",
+            "AdminBillingController.listPaymentsForReview", "AdminBillingController.approvePayment",
+            "AdminBillingController.rejectPayment",
+            "AdminPaymentSettingsController.get",
+            "AdminContactThreadController.getThreadById", "AdminContactThreadController.getAllThreads",
+            "AdminContactThreadController.replyToThread", "AdminContactThreadController.updateStatus",
+            "AdminReportIssueController.getReportById", "AdminReportIssueController.getAllReports",
+            "AdminReportIssueController.replyToReport", "AdminReportIssueController.updateStatus",
+            "AdminReferralController.partners", "AdminReferralController.partner", "AdminReferralController.create",
+            "AdminReferralController.update", "AdminReferralController.status", "AdminReferralController.commissions",
+            "AdminReferralController.markPaid", "AdminReferralController.cancel");
 
     /** Only these controllers let DATA_ENTRY in, and only where listed below. */
     private static final Set<String> CONTENT_STAFF_CONTROLLERS = Set.of(
@@ -71,14 +82,14 @@ class AdminRoleRulesTest {
     void everyAdminEndpointHasARoleRuleAndOnlyContentControllersAdmitDataEntry() throws Exception {
         List<Class<?>> controllers = adminControllers();
         assertThat(controllers).hasSizeGreaterThan(15);
+        Set<String> coOwner = new HashSet<>();
         for (Class<?> c : controllers) {
             for (Method m : endpoints(c)) {
                 String rule = rule(m, c);
                 String where = c.getSimpleName() + "." + m.getName();
                 assertThat(rule).as(where + " has no @PreAuthorize").isNotNull();
-                if (REVENUE_TOTALS.equals(where)) {
-                    assertThat(rule).as(where).isEqualTo(CO_OWNER);
-                    assertThat(m.isAnnotationPresent(GetMapping.class)).as(where).isTrue();
+                if (CO_OWNER.equals(rule)) {
+                    coOwner.add(where);
                     continue;
                 }
                 assertThat(rule).as(where).isIn(ADMIN, BOTH);
@@ -87,6 +98,7 @@ class AdminRoleRulesTest {
                 }
             }
         }
+        assertThat(coOwner).containsExactlyInAnyOrderElementsOf(CO_OWNER_ENDPOINTS);
     }
 
     @Test
@@ -96,7 +108,7 @@ class AdminRoleRulesTest {
             if (n.contains("Billing") || n.contains("Payment") || n.contains("Package") || n.contains("Entitlement")
                     || n.contains("User") || n.contains("SystemConfig")) {
                 for (Method m : endpoints(c)) {
-                    if (!REVENUE_TOTALS.equals(n + "." + m.getName())) {
+                    if (!CO_OWNER_ENDPOINTS.contains(n + "." + m.getName())) {
                         assertThat(rule(m, c)).as(n + "." + m.getName()).isEqualTo(ADMIN);
                     }
                 }

@@ -41,6 +41,7 @@ public class AdminBillingController {
     private final SecurityUtils securityUtils;
 
     @GetMapping("/payments")
+    @PreAuthorize("hasAnyRole('ADMIN','CO_OWNER')")
     @Operation(summary = "List payments for review",
                description = "List payments filtered by status (comma-separated allowed), user and payment method. "
                        + "Defaults to the reviewable statuses: verification_pending and review_required.")
@@ -61,6 +62,7 @@ public class AdminBillingController {
     }
 
     @PostMapping("/payments/{id}/approve")
+    @PreAuthorize("hasAnyRole('ADMIN','CO_OWNER')")
     @Operation(summary = "Approve a payment that needs review or was flagged",
                description = "For verification_pending or review_required. Grants the package. Optional receivedAmountMinor "
                        + "records what was actually received when it differs from the price (needs a review note).")
@@ -78,6 +80,7 @@ public class AdminBillingController {
     }
 
     @PostMapping("/payments/{id}/reject")
+    @PreAuthorize("hasAnyRole('ADMIN','CO_OWNER')")
     @Operation(summary = "Reject a payment that needs review or was flagged",
                description = "For verification_pending or review_required. Marks it failed; no access is granted.")
     public ResponseEntity<ApiResponse<AdminPaymentListResponse>> rejectPayment(

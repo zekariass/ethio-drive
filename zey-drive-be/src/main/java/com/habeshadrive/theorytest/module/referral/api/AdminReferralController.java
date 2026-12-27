@@ -23,7 +23,7 @@ import java.util.List;
 @RequiredArgsConstructor
 @SecurityRequirement(name = "Bearer Authentication")
 @Tag(name = "Admin - Referrals", description = "Partners, approval, rates and commission payouts")
-@PreAuthorize("hasRole('ADMIN')")
+@PreAuthorize("hasAnyRole('ADMIN','CO_OWNER')")
 public class AdminReferralController {
 
     private final ReferralAdminService service;

@@ -39,6 +39,13 @@ public final class CurrentUser {
                 .anyMatch(a -> "ROLE_ADMIN".equals(a.getAuthority()));
     }
 
+    /** True for a co-owner, who approves payments under tighter rules than an admin. */
+    public static boolean isCoOwner() {
+        Authentication auth = SecurityContextHolder.getContext().getAuthentication();
+        return auth != null && auth.isAuthenticated() && auth.getAuthorities().stream()
+                .anyMatch(a -> "ROLE_CO_OWNER".equals(a.getAuthority()));
+    }
+
     /** "admin", "data_entry" or null, for the content change log. A co-owner's edits are content staff edits. */
     public static String roleOrNull() {
         Authentication auth = SecurityContextHolder.getContext().getAuthentication();
