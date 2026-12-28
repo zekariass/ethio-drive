@@ -23,6 +23,9 @@ MARK, MONO = (re.sub(r"^<svg[^>]*>|</svg>\s*$", "", (HERE / f).read_text(encodin
 TEXT = {
     "en": ("ZEY Drive", 78, "ዜይ ድራይቭ", ("Ethiopian driving theory", "learning app"), 31),
     "am": ("ዜይ ድራይቭ", 72, "ZEY Drive", ("የኢትዮጵያ የመንጃ ፈቃድ", "የንድፈ ሐሳብ መማሪያ መተግበሪያ"), 29),
+    # second choice: "Ethiopian driving licence exam preparation" in Amharic under either name (owner's wording)
+    "en-2": ("ZEY Drive", 78, "ዜይ ድራይቭ", ("የኢትዮጵያ መንጃ ፈቃድ", "ፈተና ዝግጅት"), 34),
+    "am-2": ("ዜይ ድራይቭ", 72, "ZEY Drive", ("የኢትዮጵያ መንጃ ፈቃድ", "ፈተና ዝግጅት"), 34),
 }
 
 
@@ -55,6 +58,8 @@ FILES = {  # name: (svg, width, height, pixel scale, image mode)
     "play/icon-512.png": (ICON, 1024, 1024, .5, "RGBA"),
     "play/feature-graphic-en.png": (feature("en"), 1024, 500, 1, "RGB"),
     "play/feature-graphic-am.png": (feature("am"), 1024, 500, 1, "RGB"),
+    "play/feature-graphic-en-2.png": (feature("en-2"), 1024, 500, 1, "RGB"),
+    "play/feature-graphic-am-2.png": (feature("am-2"), 1024, 500, 1, "RGB"),
     "web/icon.png": (ICON, 1024, 1024, 1, "RGB"),  # in-app logo and website home-screen icons
     # Only the dark iOS icon may be transparent (iOS puts its own dark background behind it).
     "ios/icon-light.png": (layer(placed(MARK, IOS), NAVY), 1024, 1024, 1, "RGB"),
