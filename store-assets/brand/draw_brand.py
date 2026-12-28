@@ -45,20 +45,25 @@ def feature(lang):
       <text x="74" y="350" font-weight="600" font-size="{ls}">{lines[1]}</text></g>''', NAVY)
 
 
+# The wheel is 800 of 1024 wide at scale 1. Store and website pictures fill more of the square than the
+# phones' launcher icons, which need room around the wheel.
 ICON = svg(1024, 1024, placed(MARK, .97), NAVY)
+IOS = .82  # wheel 64% of the square; iOS cuts the corners itself
+ANDROID = .59  # wheel 50 of 108 dp: 69% of the 72 dp that launchers show
 layer = lambda body, bg=None: svg(1024, 1024, body, bg)
 FILES = {  # name: (svg, width, height, pixel scale, image mode)
     "play/icon-512.png": (ICON, 1024, 1024, .5, "RGBA"),
     "play/feature-graphic-en.png": (feature("en"), 1024, 500, 1, "RGB"),
     "play/feature-graphic-am.png": (feature("am"), 1024, 500, 1, "RGB"),
-    # iOS cuts the corners itself. Only the dark icon may be transparent (iOS puts its own dark background behind it).
-    "ios/icon-light.png": (ICON, 1024, 1024, 1, "RGB"),
-    "ios/icon-dark.png": (layer(placed(MARK, .97)), 1024, 1024, 1, "RGBA"),
-    "ios/icon-tinted.png": (layer(placed(MARK, .97, style="filter:grayscale(1) brightness(1.65)"), ("#242424", "#0C0C0C")), 1024, 1024, 1, "RGB"),
-    # Android shows the middle 72 of 108 dp and guarantees a 66 dp circle; the mark is 62 dp wide.
-    "android/adaptive-foreground.png": (layer(placed(MARK, .74)), 1024, 1024, 1, "RGBA"),
+    "web/icon.png": (ICON, 1024, 1024, 1, "RGB"),  # in-app logo and website home-screen icons
+    # Only the dark iOS icon may be transparent (iOS puts its own dark background behind it).
+    "ios/icon-light.png": (layer(placed(MARK, IOS), NAVY), 1024, 1024, 1, "RGB"),
+    "ios/icon-dark.png": (layer(placed(MARK, IOS)), 1024, 1024, 1, "RGBA"),
+    "ios/icon-tinted.png": (layer(placed(MARK, IOS, style="filter:grayscale(1) brightness(1.65)"), ("#242424", "#0C0C0C")), 1024, 1024, 1, "RGB"),
+    # Android shows the middle 72 of the 108 dp layer, then cuts it to the phone's shape.
+    "android/adaptive-foreground.png": (layer(placed(MARK, ANDROID)), 1024, 1024, 1, "RGBA"),
     "android/adaptive-background.png": (layer("", NAVY), 1024, 1024, 1, "RGB"),
-    "android/adaptive-monochrome.png": (layer(placed(MONO, .7)), 1024, 1024, 1, "RGBA"),
+    "android/adaptive-monochrome.png": (layer(placed(MONO, ANDROID)), 1024, 1024, 1, "RGBA"),
     # Used with expo-splash-screen imageWidth 200, so the mark is 172 dp wide (Android's limit is a 192 dp circle).
     "launch/splash-icon.png": (layer(placed(MARK, 1.1)), 1024, 1024, 1, "RGBA"),
 }
@@ -89,7 +94,7 @@ def install():
                       ("android/adaptive-foreground", "adaptive-icon"), ("android/adaptive-background", "adaptive-background"),
                       ("android/adaptive-monochrome", "adaptive-monochrome"), ("launch/splash-icon", "splash-icon")):
         shutil.copyfile(HERE / f"{src}.png", MOBILE / f"{name}.png")
-    icon = Image.open(HERE / "ios/icon-light.png")
+    icon = Image.open(HERE / "web/icon.png")
     size = lambda px, mode="RGB": icon.convert(mode).resize((px, px), Image.LANCZOS)
     size(256).save(MOBILE / "logo-tile.png", optimize=True)
     size(64).save(MOBILE / "favicon.png", optimize=True)
