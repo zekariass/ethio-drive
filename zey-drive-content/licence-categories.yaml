@@ -29,7 +29,7 @@
 # category is switched off to the merged one (RETIRED_LICENCES in both).
 - code: PUBLIC2
   name: { am: "ህዝብ", en: "Public transport" }
-  description: { am: "ህዝብ 1 እና 2", en: "Public transport 1 and 2" }
+  description: { am: "ህዝብ 1፣ 2 እና 3", en: "Public transport 1, 2 and 3" }
   sort: 50
   isDefault: false
 - code: DRY2
