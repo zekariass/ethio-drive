@@ -75,6 +75,7 @@ ZEY DRIVE/
 ├── zey-drive-content/     the learning content as files (YAML + Markdown + images): source of truth
 ├── deploy/                production stack: docker-compose, Caddy, scripts (setup, backup, push)
 ├── store-assets/play/     Google Play screenshots and the scripts that make them
+├── store-assets/brand/    The logo, and draw_brand.py that makes every icon and banner from it
 ├── _handoff/              reports from the build phase, content review lists, the content-work handover
 ├── materials/             (git-ignored except 20 transcriptions) scans of the printed book
 ├── .devdb/                (git-ignored) local PostgreSQL data folder and start/stop scripts
