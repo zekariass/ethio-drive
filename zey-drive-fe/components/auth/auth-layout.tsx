@@ -51,7 +51,7 @@ function AuthBrandPanel() {
     <aside className="hidden h-full flex-col justify-between rounded-3xl bg-primary p-10 text-primary-foreground shadow-raised lg:flex animate-fade-in">
       <div>
         <span className="inline-flex items-center gap-3">
-          <LogoMark className="size-11 rounded-[14px] ring-2 ring-primary-foreground/25" />
+          <LogoMark className="size-11 rounded-full bg-white p-0.5" />
           <span className="flex flex-col leading-none">
             <span className="text-lg font-bold">{t('brandName')}</span>
             <span className="mt-1 text-xs font-semibold text-primary-foreground/75">{t('brandNameAlt')}</span>

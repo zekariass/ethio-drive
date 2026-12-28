@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils';
 export function LogoMark({ className }: { className?: string }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element -- a small static SVG, nothing to optimise
-    <img src="/logo.svg" alt="" width={48} height={48} className={cn('size-9 shrink-0', className)} />
+    <img src="/logo.svg?v=2" alt="" width={48} height={48} className={cn('size-9 shrink-0', className)} />
   );
 }
 

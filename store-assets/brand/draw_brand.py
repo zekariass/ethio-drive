@@ -95,17 +95,21 @@ def install():
     size(64).save(MOBILE / "favicon.png", optimize=True)
     for px, name in ((180, "apple-touch-icon"), (192, "icon-192"), (512, "icon-512"), (512, "icon-maskable-512")):
         size(px).save(WEB / f"public/{name}.png", optimize=True)
-    # Next.js only reads RGBA pictures inside an .ico file.
-    size(48, "RGBA").save(WEB / "app/favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)], append_images=[size(16, "RGBA"), size(32, "RGBA")])
     wheel = Image.open(HERE / "launch/splash-icon.png")
+    # Browser tab and website logo: only the wheel, transparent around it. Browsers keep a tab icon by its
+    # address for a long time, so give tab-icon.* a new name (app/[locale]/layout.tsx) when the logo changes.
+    edge = 512 - 440 - 8  # the wheel is a circle of radius 440 in this picture
+    bare = wheel.crop((edge, edge, 1024 - edge, 1024 - edge))
+    tab = lambda px: bare.resize((px, px), Image.LANCZOS)
+    tab(96).save(WEB / "public/tab-icon.png", optimize=True)
+    tab(48).save(WEB / "public/favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)], append_images=[tab(16), tab(32)])
     for w, h, name in ((1170, 2532, "splash-ios"), (1080, 1920, "splash-android")):
         page, m = Image.new("RGB", (w, h), LAUNCH), wheel.resize((w // 2, w // 2), Image.LANCZOS)
         page.paste(m, ((w - m.width) // 2, (h - m.height) // 2), m)
         page.save(WEB / f"public/{name}.png", optimize=True)
-    tile = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">'
-            f'<stop offset="0" stop-color="{NAVY[0]}"/><stop offset="1" stop-color="{NAVY[1]}"/></linearGradient></defs>'
-            f'<rect width="1024" height="1024" rx="250" fill="url(#bg)"/>{placed(MARK, 1.12)}</svg>\n')
-    (WEB / "public/logo.svg").write_text(tile, encoding="utf8", newline="\n")
+    logo = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="104 104 816 816">{MARK}</svg>\n'
+    for name in ("logo", "tab-icon"):
+        (WEB / f"public/{name}.svg").write_text(logo, encoding="utf8", newline="\n")
 
 
 if __name__ == "__main__":

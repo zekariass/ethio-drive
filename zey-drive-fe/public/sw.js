@@ -1,7 +1,7 @@
 /* Zey Drive service worker: network-first pages with an offline fallback, cache-first static assets. */
-const CACHE_NAME = "zeydrive-v4";
+const CACHE_NAME = "zeydrive-v5";
 const OFFLINE_FALLBACK_PAGE = "/offline.html";
-const PRECACHE = [OFFLINE_FALLBACK_PAGE, "/icon-192.png", "/icon-512.png", "/apple-touch-icon.png", "/logo.svg"];
+const PRECACHE = [OFFLINE_FALLBACK_PAGE, "/icon-192.png", "/icon-512.png", "/apple-touch-icon.png", "/logo.svg?v=2"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE)));

@@ -34,7 +34,13 @@ export async function generateMetadata({
     description: t('description'),
     applicationName: t('appName'),
     manifest: '/manifest.json',
-    icons: { icon: '/favicon.ico', apple: '/apple-touch-icon.png' },
+    icons: {
+      icon: [
+        { url: '/tab-icon.svg', type: 'image/svg+xml', sizes: 'any' },
+        { url: '/tab-icon.png', type: 'image/png', sizes: '96x96' },
+      ],
+      apple: '/apple-touch-icon.png',
+    },
     appleWebApp: { capable: true, statusBarStyle: 'default', title: t('appName') },
   };
 }
