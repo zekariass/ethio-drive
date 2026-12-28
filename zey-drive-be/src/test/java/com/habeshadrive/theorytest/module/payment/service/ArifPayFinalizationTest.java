@@ -133,7 +133,14 @@ class ArifPayFinalizationTest {
     }
 
     @Test
-    void amountMismatchGoesToReview() {
+    void moreThanThePriceIsAcceptedAndRecorded() {
+        assertThat(svc.applyOnlineGatewayResult(50L, st("succeeded", 61000L), PaymentProvider.ARIFPAY).isSucceeded()).isTrue();
+        assertThat(payment.getReceivedAmountMinor()).isEqualTo(61000L);
+        verify(entitlementRepo).save(any());
+    }
+
+    @Test
+    void lessThanThePriceGoesToReview() {
         FinalizationResult r = svc.applyOnlineGatewayResult(50L, st("succeeded", 100L), PaymentProvider.ARIFPAY);
         assertThat(r.getOutcome()).isEqualTo(FinalizationResult.Outcome.REVIEW_REQUIRED);
         assertThat(payment.getStatus()).isEqualTo("review_required");

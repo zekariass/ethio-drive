@@ -164,8 +164,77 @@ class BillingServiceTest {
             verify(referral).onPaymentSucceeded(basePayment);
         }
 
+        /** Runs a receipt of {@code paid} birr through all the checks, for a payment that costs {@code priceMinor}. */
+        private FinalizationResult pay(long priceMinor, String paid, boolean ourAccount) {
+            basePayment.setAmountMinor(priceMinor);
+            when(verificationRepo.lockById(10L)).thenReturn(Optional.of(baseVerification));
+            when(paymentRepo.lockById(100L)).thenReturn(Optional.of(basePayment));
+            lenient().when(entitlementRepo.save(any())).thenAnswer(inv -> {
+                var e = inv.getArgument(0, com.habeshadrive.theorytest.module.payment.domain.Entitlement.class);
+                e.setId(1L);
+                return e;
+            });
+            return svc.applyTerminalVerification(10L, successResult(true, new BigDecimal(paid), ourAccount),
+                    PaymentFinalizationService.ResultSource.DIRECT_RESPONSE);
+        }
+
         @Test
-        @DisplayName("amount mismatch → review_required")
+        @DisplayName("more than the price → succeeded, and the received amount is recorded before the commission")
+        void overpaymentSucceedsAndIsRecorded() {
+            Long[] seenByReferral = new Long[1];
+            doAnswer(inv -> {
+                seenByReferral[0] = inv.getArgument(0, Payment.class).getReceivedAmountMinor();
+                return null;
+            }).when(referral).onPaymentSucceeded(any());
+
+            assertThat(pay(50000L, "510.00", true).getOutcome()).isEqualTo(FinalizationResult.Outcome.SUCCEEDED);
+            assertThat(basePayment.getStatus()).isEqualTo("succeeded");
+            assertThat(basePayment.getAmountMinor()).isEqualTo(50000L);
+            assertThat(basePayment.getReceivedAmountMinor()).isEqualTo(51000L);
+            assertThat(basePayment.getEntitlement()).isNotNull();
+            assertThat(seenByReferral[0]).isEqualTo(51000L);
+        }
+
+        @Test
+        @DisplayName("exactly the price → no separate received amount")
+        void exactPaymentRecordsNoReceivedAmount() {
+            assertThat(pay(50000L, "500.00", true).getOutcome()).isEqualTo(FinalizationResult.Outcome.SUCCEEDED);
+            assertThat(basePayment.getReceivedAmountMinor()).isNull();
+        }
+
+        @Test
+        @DisplayName("with a discount the discounted price is what counts, not the list price")
+        void discountedPriceIsTheMinimum() {
+            basePayment.setListAmountMinor(50000L);
+            basePayment.setReferralDiscountMinor(5000L);
+
+            assertThat(pay(45000L, "460.00", true).getOutcome()).isEqualTo(FinalizationResult.Outcome.SUCCEEDED);
+            assertThat(basePayment.getReceivedAmountMinor()).isEqualTo(46000L);
+        }
+
+        @Test
+        @DisplayName("less than the discounted price → failed")
+        void lessThanTheDiscountedPriceFails() {
+            basePayment.setListAmountMinor(50000L);
+            basePayment.setReferralDiscountMinor(5000L);
+
+            FinalizationResult fr = pay(45000L, "449.99", true);
+            assertThat(fr.getOutcome()).isEqualTo(FinalizationResult.Outcome.FAILED);
+            assertThat(fr.getReason()).isEqualTo("amount_mismatch");
+            assertThat(basePayment.getReceivedAmountMinor()).isNull();
+        }
+
+        @Test
+        @DisplayName("more than the price but to another account → failed")
+        void overpaymentToAnotherAccountFails() {
+            FinalizationResult fr = pay(50000L, "510.00", false);
+            assertThat(fr.getOutcome()).isEqualTo(FinalizationResult.Outcome.FAILED);
+            assertThat(fr.getReason()).isEqualTo("wrong_receiver_account");
+            assertThat(basePayment.getEntitlement()).isNull();
+        }
+
+        @Test
+        @DisplayName("less than the price → failed, receipt unclaimed")
         void amountMismatchFailsPaymentReceiptUnclaimed() {
             when(verificationRepo.lockById(10L)).thenReturn(Optional.of(baseVerification));
             when(paymentRepo.lockById(100L)).thenReturn(Optional.of(basePayment));

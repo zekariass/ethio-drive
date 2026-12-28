@@ -183,6 +183,7 @@ public class PaymentFinalizationService {
         // ux_payments_method_reference remains the last line of defence.
         payment.setProviderTransactionId(canonicalTxId);
         payment.setGatewayReference(result.getRequestId());
+        recordReceived(payment, toMinorExact(result.effectiveSettledAmount())); // checked in checkFailedPolicy
         payment.setStatus("succeeded");
         payment.setPaidAt(dbNow);
         payment.setVerificationCompletedAt(dbNow);
@@ -210,7 +211,7 @@ public class PaymentFinalizationService {
      * a payment that already succeeded is left alone.
      * <ul>
      *   <li>succeeded: payment succeeded + entitlement created/extended (also from expired/failed,
-     *       because the money was taken), unless the reported amount differs → review_required;</li>
+     *       because the money was taken), unless the reported amount is less than the price → review_required;</li>
      *   <li>failed / expired: only an open (initiated/pending) payment changes;</li>
      *   <li>anything else: stays pending; only last_gateway_check_at is updated.</li>
      * </ul>
@@ -236,14 +237,14 @@ public class PaymentFinalizationService {
                     paymentRepository.save(payment);
                     return FinalizationResult.reviewRequired("payment_under_review");
                 }
-                if (status.getAmountMinor() != null && !status.getAmountMinor().equals(payment.getAmountMinor())) {
+                if (status.getAmountMinor() != null && status.getAmountMinor() < payment.getAmountMinor()) {
                     payment.setStatus("review_required");
                     payment.setVerificationFailureCode("amount_mismatch");
                     payment.setVerificationFailureDetails(Map.of(
                             "expectedMinor", payment.getAmountMinor(), "reportedMinor", status.getAmountMinor()));
                     payment.setVerificationCompletedAt(now);
                     paymentRepository.save(payment);
-                    log.warn("Payment {} gateway amount {} != expected {} — review required",
+                    log.warn("Payment {} gateway amount {} < expected {} — review required",
                             payment.getId(), status.getAmountMinor(), payment.getAmountMinor());
                     return FinalizationResult.reviewRequired("amount_mismatch");
                 }
@@ -260,6 +261,7 @@ public class PaymentFinalizationService {
                 if (txId != null && !txId.isBlank()) {
                     payment.setProviderTransactionId(txId.length() > 255 ? txId.substring(0, 255) : txId);
                 }
+                if (status.getAmountMinor() != null) recordReceived(payment, status.getAmountMinor());
                 payment.setStatus("succeeded");
                 payment.setPaidAt(now);
                 payment.setVerificationCompletedAt(now);
@@ -340,6 +342,20 @@ public class PaymentFinalizationService {
         return entitlement;
     }
 
+    /** Birr to santim; throws ArithmeticException for a fraction of a santim. */
+    private static long toMinorExact(BigDecimal birr) {
+        return birr.setScale(2, RoundingMode.UNNECESSARY).movePointRight(2).longValueExact();
+    }
+
+    /** Records what was received when it is more than the price (null = exactly the price); reports count it. */
+    private static void recordReceived(Payment payment, long receivedMinor) {
+        boolean more = receivedMinor > payment.getAmountMinor();
+        payment.setReceivedAmountMinor(more ? receivedMinor : null);
+        if (more) {
+            log.info("Payment {} overpaid: price={} received={}", payment.getId(), payment.getAmountMinor(), receivedMinor);
+        }
+    }
+
     private String checkFailedPolicy(Payment payment, NormalizedVerifyEtResult result) {
         // Step 8: Currency — only ETB accepted
         String currency = result.getCurrency();
@@ -348,20 +364,20 @@ public class PaymentFinalizationService {
             return "wrong_currency";
         }
 
-        // Step 8: Exact amount in minor units
+        // Step 8: At least the price this learner owes (amount_minor: after any sale or referral discount).
+        // More than the price is accepted; the amount received is recorded when the payment succeeds.
         BigDecimal settledAmount = result.effectiveSettledAmount();
         if (settledAmount == null) {
             return "missing_settled_amount";
         }
         long settledMinor;
         try {
-            settledMinor = settledAmount.setScale(2, RoundingMode.UNNECESSARY)
-                    .movePointRight(2).longValueExact();
+            settledMinor = toMinorExact(settledAmount);
         } catch (ArithmeticException ex) {
             return "amount_imprecise";
         }
-        if (settledMinor != payment.getAmountMinor()) {
-            log.warn("Amount mismatch: payment={} settled={} for payment {}",
+        if (settledMinor < payment.getAmountMinor()) {
+            log.warn("Amount too low: price={} settled={} for payment {}",
                     payment.getAmountMinor(), settledMinor, payment.getId());
             return "amount_mismatch";
         }
