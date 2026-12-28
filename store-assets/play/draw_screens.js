@@ -361,7 +361,7 @@ function readerScreen() {
     <div class="footer" style="display:flex;gap:8px;padding:4px 8px 0">${pager(prev, "previous")}${pager(next, "next")}</div>${gestureOnSurface}`);
 }
 
-// ---------- 06. Home: greeting, licence, continue, quick actions, readiness, daily goal ----------
+// ---------- 00. Home: greeting, licence, continue, quick actions, readiness, daily goal ----------
 function homeScreen() {
   const topic = pack.topics.find((x) => x.name === "ቅድሚያ የሚያሰጡ ምልክቶች") || pack.topics.find((x) => x.parentId);
   const lc = pack.licenceCategories.find((l) => l.code === "AUTO");
@@ -446,7 +446,7 @@ function reviewScreen() {
       <div class="btn grow" style="font-size:14px;color:${C.primary}">${t("practiceOffline.summary.backToPractice")}</div></div></div>${gestureOnSurface}`);
 }
 
-// ---------- 08. Licence categories: the grid of vehicle tiles ----------
+// ---------- 00. Licence categories: the grid of vehicle tiles ----------
 function licenceScreen() {
   const categories = [...pack.licenceCategories].sort((a, b) => a.sort - b.sort);
   const tiles = categories.map((c) => {
@@ -469,7 +469,7 @@ function licenceScreen() {
 
 const SCREENS = [
   ["01-learn", learnScreen], ["02-practice", practiceScreen], ["03-mock-test", mockScreen], ["04-signs", signsScreen],
-  ["05-reader", readerScreen], ["06-home", homeScreen], ["07-review", reviewScreen], ["08-licence", licenceScreen],
+  ["05-reader", readerScreen], ["00-home", homeScreen], ["07-review", reviewScreen], ["00-licence", licenceScreen],
 ];
 
 (async () => {

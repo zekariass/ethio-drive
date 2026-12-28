@@ -1,4 +1,12 @@
 {
+  "00-home": {
+    "am": { "headline": "ካቆሙበት ይቀጥሉ", "sub": "ፈጣን ጅማሮ እና ለፈተና ያለዎት ዝግጁነት" },
+    "en": { "headline": "Pick up where you left off", "sub": "Quick start and your exam readiness" }
+  },
+  "00-licence": {
+    "am": { "headline": "የመንጃ ፈቃድ ደረጃዎን ይምረጡ", "sub": "ሞተር ሳይክል፣ አውቶሞቢል፣ ታክሲ፣ ህዝብ እና ጭነት" },
+    "en": { "headline": "Choose your licence category", "sub": "Motorcycle, automobile, taxi, public transport and cargo" }
+  },
   "01-learn": {
     "am": { "headline": "ሙሉ የንድፈ ሐሳብ ትምህርት በአማርኛ", "sub": "10 ምዕራፎች · ያለ ኢንተርኔትም ይሠራል" },
     "en": { "headline": "The full driving theory course in Amharic", "sub": "10 chapters · works offline" }
@@ -19,16 +27,8 @@
     "am": { "headline": "መጽሐፉን ትምህርት በትምህርት ያንብቡ", "sub": "213 ትምህርቶች ከሥዕሎችና ሰንጠረዦች ጋር" },
     "en": { "headline": "Read the book lesson by lesson", "sub": "213 lessons with pictures and tables" }
   },
-  "06-home": {
-    "am": { "headline": "ካቆሙበት ይቀጥሉ", "sub": "ፈጣን ጅማሮ እና ለፈተና ያለዎት ዝግጁነት" },
-    "en": { "headline": "Pick up where you left off", "sub": "Quick start and your exam readiness" }
-  },
   "07-review": {
     "am": { "headline": "ከስህተቶችዎ ይማሩ", "sub": "ትክክለኛውን መልስ ይዩ፣ ደንቡን በመጽሐፉ ያንብቡ" },
     "en": { "headline": "Learn from your mistakes", "sub": "See the right answer and read the rule" }
-  },
-  "08-licence": {
-    "am": { "headline": "የመንጃ ፈቃድ ደረጃዎን ይምረጡ", "sub": "ሞተር ሳይክል፣ አውቶሞቢል፣ ታክሲ፣ ህዝብ እና ጭነት" },
-    "en": { "headline": "Choose your licence category", "sub": "Motorcycle, automobile, taxi, public transport and cargo" }
   }
 }

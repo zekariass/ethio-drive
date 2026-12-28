@@ -13,7 +13,7 @@ The description text, with the disclaimer and source links that Google requires,
 | `screenshots/tablet-7/` | 1440 × 2560 | none | 7-inch tablet screenshots |
 | `screenshots/tablet-10/` | 1800 × 3200 | none | 10-inch tablet screenshots |
 
-The screens, in the order Play shows them: `01-learn`, `02-practice`, `03-mock-test`, `04-signs`, `05-reader`, `06-home`, `07-review`, `08-licence`. Phone listings take 2 to 8 screenshots, and at least 4 make the app eligible for Google's larger placements. Each tablet size needs at least 4. Google advises against extra text on large screens, so the tablet images have none.
+The screens, in the order Play shows them: `00-home`, `00-licence`, `01-learn`, `02-practice`, `03-mock-test`, `04-signs`, `05-reader`, `07-review`. Phone listings take 2 to 8 screenshots, and at least 4 make the app eligible for Google's larger placements. Each tablet size needs at least 4. Google advises against extra text on large screens, so the tablet images have none.
 
 The Amharic captions in `captions.json` were written by Claude. Have a native speaker read them before you upload.
 
@@ -39,7 +39,7 @@ Needs Google Chrome, `npm install` done in `zey-drive-mobile` (for the font and 
 PUPPETEER_CORE=<path to node_modules/puppeteer-core> node store-assets/play/draw_screens.js store-assets/play/captures
 ```
 
-This writes `captures/phone/`, `captures/tablet-7/` and `captures/tablet-10/`. Set `ONLY=05-reader,06-home` to redraw only some screens, and `CHROME=<path>` if Chrome is somewhere else.
+This writes `captures/phone/`, `captures/tablet-7/` and `captures/tablet-10/`. Set `ONLY=05-reader,00-home` to redraw only some screens, and `CHROME=<path>` if Chrome is somewhere else.
 
 ### 2. Build the store images
 
