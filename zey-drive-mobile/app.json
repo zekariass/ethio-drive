@@ -12,11 +12,16 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
-      "image": "./icon-1024.png",
+      "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#FFFFFF"
+      "backgroundColor": "#0F1930"
     },
     "ios": {
+      "icon": {
+        "light": "./assets/icon.png",
+        "dark": "./assets/icon-dark.png",
+        "tinted": "./assets/icon-tinted.png"
+      },
       "bundleIdentifier": "com.zeydrive.app",
       "supportsTablet": true,
       "infoPlist": {
@@ -27,7 +32,9 @@
       "package": "com.zeydrive.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#FFFFFF"
+        "backgroundImage": "./assets/adaptive-background.png",
+        "monochromeImage": "./assets/adaptive-monochrome.png",
+        "backgroundColor": "#0F1930"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
@@ -81,13 +88,13 @@
       [
         "expo-splash-screen",
         {
-          "image": "./icon-1024.png",
+          "image": "./assets/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#FFFFFF",
+          "backgroundColor": "#0F1930",
           "dark": {
-            "image": "./icon-1024.png",
-            "backgroundColor": "#0B1220"
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#0F1930"
           }
         }
       ],

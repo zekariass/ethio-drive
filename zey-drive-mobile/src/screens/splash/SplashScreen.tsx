@@ -1,11 +1,18 @@
-import { useEffect, useRef } from "react";
-import { AccessibilityInfo, Animated, Easing, View } from "react-native";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { AccessibilityInfo, Animated, Easing, Image, View } from "react-native";
 import { StatusBar } from "expo-status-bar";
-import { Car } from "lucide-react-native";
+import * as ExpoSplashScreen from "expo-splash-screen";
 import { useTranslation } from "react-i18next";
 import { Text } from "@/components/ui";
 import { APP_VERSION } from "@/constants";
-import { useResolvedTheme } from "@/hooks/useResolvedTheme";
+
+/**
+ * Same colour, picture and size as the native launch screen (app.json, expo-splash-screen),
+ * so the wheel stays in place when this screen takes over.
+ */
+const LAUNCH_BG = "#0F1930";
+const LOGO = require("../../../assets/splash-icon.png");
+const LOGO_SIZE = 200;
 
 /** Brand wordmark: fixed in every UI language. */
 const WORDMARK_AM = "ዜይ ድራይቭ";
@@ -17,6 +24,8 @@ const PROGRESS_MS = 1000;
 /** With reduce-motion on: no animation, short hold. */
 const REDUCED_HOLD_MS = 300;
 const TRACK_WIDTH = 160;
+/** Start anyway if the logo has not reported that it is loaded by then. */
+const LOGO_WAIT_MS = 1000;
 
 interface SplashScreenProps {
   onReady: () => void;
@@ -24,18 +33,29 @@ interface SplashScreenProps {
 
 /**
  * JS splash shown briefly after fonts load (outside NavigationContainer, so no
- * navigation hooks). Emerald background, white brand tile, wordmark, tagline
- * and a thin progress bar. Calls `onReady` exactly once.
+ * navigation hooks). Navy background, the wheel, wordmark, tagline and a thin
+ * progress bar. The native launch screen stays up until the wheel is loaded here,
+ * so the wheel never blinks. Calls `onReady` exactly once.
  */
 export function SplashScreen({ onReady }: SplashScreenProps) {
   const { t } = useTranslation();
-  const { colors } = useResolvedTheme();
   const fade = useRef(new Animated.Value(0)).current;
   const progress = useRef(new Animated.Value(0)).current;
   const onReadyRef = useRef(onReady);
   onReadyRef.current = onReady;
 
+  const [logoReady, setLogoReady] = useState(false);
+  const handleLogoReady = useCallback(() => setLogoReady(true), []);
+
   useEffect(() => {
+    const timer = setTimeout(handleLogoReady, LOGO_WAIT_MS);
+    return () => clearTimeout(timer);
+  }, [handleLogoReady]);
+
+  useEffect(() => {
+    if (!logoReady) return;
+    ExpoSplashScreen.hideAsync().catch(() => {});
+
     let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | null = null;
     let anim: Animated.CompositeAnimation | null = null;
@@ -77,21 +97,27 @@ export function SplashScreen({ onReady }: SplashScreenProps) {
       if (timer) clearTimeout(timer);
       anim?.stop();
     };
-  }, [fade, progress]);
+  }, [logoReady, fade, progress]);
 
-  const scale = fade.interpolate({ inputRange: [0, 1], outputRange: [0.94, 1] });
+  const rise = fade.interpolate({ inputRange: [0, 1], outputRange: [8, 0] });
   const fillTranslate = progress.interpolate({ inputRange: [0, 1], outputRange: [-TRACK_WIDTH, 0] });
 
   return (
-    <View className="flex-1 items-center justify-center bg-primary px-screen dark:bg-canvas-dark">
+    <View className="flex-1 items-center justify-center px-screen" style={{ backgroundColor: LAUNCH_BG }}>
       <StatusBar style="light" />
 
-      <Animated.View style={{ opacity: fade, transform: [{ scale }] }} className="items-center">
-        <View className="h-24 w-24 items-center justify-center rounded-sheet bg-white">
-          <Car size={52} color={colors.primary} strokeWidth={2} />
-        </View>
+      <Image
+        source={LOGO}
+        style={{ width: LOGO_SIZE, height: LOGO_SIZE }}
+        fadeDuration={0}
+        onLoadEnd={handleLogoReady}
+      />
 
-        <Text variant="display" align="center" className="mt-6 text-white">
+      <Animated.View
+        style={{ position: "absolute", top: "50%", left: 0, right: 0, marginTop: LOGO_SIZE / 2, opacity: fade, transform: [{ translateY: rise }] }}
+        className="items-center px-screen"
+      >
+        <Text variant="display" align="center" className="text-white">
           {WORDMARK_AM}
         </Text>
         <Text variant="h3" align="center" weight="medium" className="mt-1 text-white/70">
@@ -109,7 +135,7 @@ export function SplashScreen({ onReady }: SplashScreenProps) {
           accessibilityRole="progressbar"
         >
           <Animated.View
-            className="h-full rounded-full bg-white"
+            className="h-full rounded-full bg-accent-dark"
             style={{ width: TRACK_WIDTH, transform: [{ translateX: fillTranslate }] }}
           />
         </View>

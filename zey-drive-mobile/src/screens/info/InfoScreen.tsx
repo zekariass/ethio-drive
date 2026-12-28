@@ -3,7 +3,6 @@ import { LayoutAnimation, Linking, Pressable, View } from "react-native";
 import { useTranslation } from "react-i18next";
 import { useNavigation } from "@react-navigation/native";
 import {
-  Car,
   ChevronDown,
   ChevronUp,
   FileText,
@@ -14,6 +13,7 @@ import {
   UserX,
 } from "lucide-react-native";
 import { Card, Divider, Header, ListItem, Screen, SectionHeader, Text } from "@/components/ui";
+import { BrandLogo } from "@/components/common/BrandLogo";
 import { SourcesCard } from "@/components/common/SourcesCard";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { useReduceMotion } from "@/hooks/useReduceMotion";
@@ -42,9 +42,7 @@ export function InfoScreen() {
     <Screen scroll edges={["top", "bottom"]} header={<Header title={t("info.title")} onBack={navigation.goBack} />}>
       {/* Brand */}
       <View className="items-center pb-2 pt-4">
-        <View className="h-16 w-16 items-center justify-center rounded-card bg-primary dark:bg-primary-dark">
-          <Car size={32} color={colors.onPrimary} strokeWidth={2.2} />
-        </View>
+        <BrandLogo size={80} />
         <Text variant="h2" className="mt-3">
           {t("common.appName")}
         </Text>

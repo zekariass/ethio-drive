@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, useCallback, useRef } from "react";
-import { View } from "react-native";
+import { Animated, StyleSheet, View } from "react-native";
 import { useTranslation } from "react-i18next";
 import {
   CommonActions,
@@ -33,8 +33,13 @@ const linking: LinkingOptions<RootStackParamList> = {
   },
 };
 
+const SPLASH_FADE_MS = 200;
+
 export function RootNavigator() {
   const [splashDone, setSplashDone] = useState(false);
+  const [splashGone, setSplashGone] = useState(false);
+  const splashOpacity = useRef(new Animated.Value(1)).current;
+  const splashFadeStartedRef = useRef(false);
   const { t } = useTranslation();
   const { colors, isDark } = useResolvedTheme();
 
@@ -84,6 +89,16 @@ export function RootNavigator() {
 
   const handleSplashReady = useCallback(() => setSplashDone(true), []);
 
+  // The splash stays on top until the first screen is laid out behind it. Removing it earlier
+  // shows the empty (white) window while that screen is being built.
+  const handleContentLayout = useCallback(() => {
+    if (splashFadeStartedRef.current) return;
+    splashFadeStartedRef.current = true;
+    Animated.timing(splashOpacity, { toValue: 0, duration: SPLASH_FADE_MS, useNativeDriver: true }).start(() =>
+      setSplashGone(true),
+    );
+  }, [splashOpacity]);
+
   // M-2: open the local databases (and import the bundled pack on first launch)
   // while the splash animates. OfflineGate shows progress if it is not done yet.
   useEffect(() => {
@@ -110,11 +125,6 @@ export function RootNavigator() {
     }),
     [isDark, colors],
   );
-
-  // Branded splash (outside NavigationContainer — no nav hooks used)
-  if (!splashDone) {
-    return <SplashScreen onReady={handleSplashReady} />;
-  }
 
   const renderContent = () => {
     if (isError) {
@@ -157,12 +167,25 @@ export function RootNavigator() {
   };
 
   return (
-    <OfflineGate>
-      <NavigationContainer ref={navigationRef} theme={navigationTheme} linking={linking}>
-        <View style={{ flex: 1 }} className="font-scale">
-          {renderContent()}
+    <View style={{ flex: 1, backgroundColor: colors.background }}>
+      {splashDone && (
+        <View style={{ flex: 1 }} onLayout={handleContentLayout}>
+          <OfflineGate>
+            <NavigationContainer ref={navigationRef} theme={navigationTheme} linking={linking}>
+              <View style={{ flex: 1 }} className="font-scale">
+                {renderContent()}
+              </View>
+            </NavigationContainer>
+          </OfflineGate>
         </View>
-      </NavigationContainer>
-    </OfflineGate>
+      )}
+
+      {/* Branded splash (outside NavigationContainer — no nav hooks used) */}
+      {!splashGone && (
+        <Animated.View style={[StyleSheet.absoluteFill, { opacity: splashOpacity }]}>
+          <SplashScreen onReady={handleSplashReady} />
+        </Animated.View>
+      )}
+    </View>
   );
 }

@@ -18,6 +18,8 @@ initSentry();
 // flashes in the fallback font.
 ExpoSplashScreen.preventAutoHideAsync().catch(() => {});
 
+const LAUNCH_SCREEN_MAX_MS = 3000;
+
 function App() {
   const [fontsLoaded, fontError] = useFonts({
     NotoSansEthiopic_400Regular,
@@ -27,8 +29,14 @@ function App() {
   });
   const ready = fontsLoaded || !!fontError;
 
+  // SplashScreen hides the native launch screen once its logo is drawn. This is only the safety
+  // net, so the launch screen can never stay up if that screen is not reached.
   useEffect(() => {
-    if (ready) ExpoSplashScreen.hideAsync().catch(() => {});
+    if (!ready) return;
+    const timer = setTimeout(() => {
+      ExpoSplashScreen.hideAsync().catch(() => {});
+    }, LAUNCH_SCREEN_MAX_MS);
+    return () => clearTimeout(timer);
   }, [ready]);
 
   if (!ready) return null;
