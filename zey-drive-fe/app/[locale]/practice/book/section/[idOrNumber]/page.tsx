@@ -7,6 +7,7 @@ import { ArrowLeft, ArrowRight, Crown, Lock, Play } from 'lucide-react'
 import { Link } from '@/i18n/routing'
 import { useContentLanguageStore } from '@/lib/store'
 import { learnApi, apiErrorText, type Section } from '@/lib/api/learn'
+import { rememberLesson } from '@/lib/last-lesson'
 import { MarkdownView } from '@/components/content/markdown-view'
 import { ImageLightbox } from '@/components/mock-test/image-lightbox'
 import { LanguageSwitcher as ContentLanguageChips } from '@/components/flags/language-switcher'
@@ -29,7 +30,7 @@ export default function SectionReaderPage() {
 
   const load = useCallback(() => {
     learnApi.section(idOrNumber)
-      .then((s) => { setError(null); setSection(s); window.scrollTo({ top: 0 }) })
+      .then((s) => { setError(null); setSection(s); rememberLesson(s.bookId, s.id); window.scrollTo({ top: 0 }) })
       .catch((e) => setError(apiErrorText(e) ?? ''))
   }, [idOrNumber])
   const retry = () => { setError(null); setSection(null); load() }
