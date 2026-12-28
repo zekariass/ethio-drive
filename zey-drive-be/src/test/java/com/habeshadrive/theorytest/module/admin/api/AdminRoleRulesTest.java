@@ -22,6 +22,7 @@ class AdminRoleRulesTest {
     private static final String ADMIN = "hasRole('ADMIN')";
     private static final String BOTH = "hasAnyRole('ADMIN','DATA_ENTRY')";
     private static final String CO_OWNER = "hasAnyRole('ADMIN','CO_OWNER')";
+    private static final String ALL_STAFF = "hasAnyRole('ADMIN','CO_OWNER','DATA_ENTRY')";
 
     /** Everything a co-owner gets beyond content staff. Adding to this list is a decision, not a side effect. */
     private static final Set<String> CO_OWNER_ENDPOINTS = Set.of(
@@ -31,8 +32,6 @@ class AdminRoleRulesTest {
             "AdminPaymentSettingsController.get",
             "AdminContactThreadController.getThreadById", "AdminContactThreadController.getAllThreads",
             "AdminContactThreadController.replyToThread", "AdminContactThreadController.updateStatus",
-            "AdminReportIssueController.getReportById", "AdminReportIssueController.getAllReports",
-            "AdminReportIssueController.replyToReport", "AdminReportIssueController.updateStatus",
             "AdminReferralController.partners", "AdminReferralController.partner", "AdminReferralController.create",
             "AdminReferralController.update", "AdminReferralController.status", "AdminReferralController.commissions",
             "AdminReferralController.markPaid", "AdminReferralController.cancel");
@@ -88,6 +87,11 @@ class AdminRoleRulesTest {
                 String rule = rule(m, c);
                 String where = c.getSimpleName() + "." + m.getName();
                 assertThat(rule).as(where + " has no @PreAuthorize").isNotNull();
+                if (ALL_STAFF.equals(rule)) {
+                    // the issue list only; what each role may change is checked in IssueService
+                    assertThat(c.getSimpleName()).as(where).isEqualTo("AdminIssueController");
+                    continue;
+                }
                 if (CO_OWNER.equals(rule)) {
                     coOwner.add(where);
                     continue;

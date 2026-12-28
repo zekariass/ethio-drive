@@ -17,6 +17,7 @@ import {
   Text,
   type OptionState,
 } from "@/components/ui";
+import { ReportQuestionLink } from "@/components/report/ReportQuestionLink";
 import { QuestionImage } from "@/components/media/QuestionImage";
 import { AnswerFeedback } from "@/components/practice/AnswerFeedback";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
@@ -312,6 +313,8 @@ export function PracticeSessionScreen() {
             onReadInBook={(sectionId) => navigation.navigate("SectionReader", { sectionId })}
           />
         ) : null}
+
+        <ReportQuestionLink questionId={question.id} page="PracticeSession" />
       </ScrollView>
     </Screen>
   );

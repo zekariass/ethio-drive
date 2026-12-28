@@ -1572,5 +1572,36 @@
     "transport": "የመንገድ ትራንስፖርት፦ አዋጅ ቁጥር 1274/2014",
     "licence": "የአሽከርካሪ ፈቃድ፦ አዋጅ ቁጥር 1074/2010",
     "publisher": "የፍትሕ ሚኒስቴር · justice.gov.et"
+  },
+  "report": {
+    "title": "ችግር ያሳውቁ",
+    "subtitle": "ስህተት ወይም የማይሰራ ነገር አይተዋል? ይንገሩን፤ እንመለከተዋለን።",
+    "link": "ችግር ያሳውቁ",
+    "categoryLabel": "ስለ ምንድን ነው?",
+    "categories": {
+      "INCORRECT_ANSWER": "የተሳሳተ መልስ",
+      "UNCLEAR_QUESTION": "ግልጽ ያልሆነ ጥያቄ",
+      "TRANSLATION_ERROR": "የትርጉም ስህተት",
+      "CONTENT_ERROR": "በመጽሐፍ ወይም በምልክት ላይ ስህተት",
+      "TECHNICAL_ERROR": "መተግበሪያው አይሰራም",
+      "PAYMENT": "ክፍያ",
+      "ACCOUNT": "መለያዬ",
+      "SUGGESTION": "አስተያየት",
+      "OTHER": "ሌላ"
+    },
+    "aboutQuestion": "ስለ ጥያቄ ቁጥር {{id}}",
+    "descriptionLabel": "ምን ተፈጠረ?",
+    "descriptionPlaceholder": "ችግሩን እና የት እንዳዩት ይጻፉ",
+    "contactLabel": "ስልክ ወይም ኢሜይል (ከፈለጉ)",
+    "contactHint": "ተጨማሪ መረጃ ካስፈለገን እንድንጠይቅዎ።",
+    "submit": "ላክ",
+    "sending": "በመላክ ላይ…",
+    "categoryRequired": "እባክዎ ይምረጡ።",
+    "descriptionRequired": "እባክዎ ችግሩን ይጻፉ።",
+    "failed": "ሪፖርትዎ አልተላከም። እባክዎ እንደገና ይሞክሩ።",
+    "tooMany": "ብዙ ሪፖርቶች ልከዋል። እባክዎ ቆይተው ይሞክሩ።",
+    "successTitle": "እናመሰግናለን",
+    "successBody": "ሪፖርትዎ ደርሶናል። ቁጥሩ #{{id}} ነው።",
+    "done": "ተመለስ"
   }
 }

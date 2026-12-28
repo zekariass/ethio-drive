@@ -2,7 +2,10 @@ package com.habeshadrive.theorytest.security.filter;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.springframework.mock.web.MockFilterChain;
 import org.springframework.mock.web.MockHttpServletRequest;
+import org.springframework.mock.web.MockHttpServletResponse;
+import org.springframework.test.util.ReflectionTestUtils;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -35,5 +38,28 @@ class RateLimitFilterTest {
     void noHeader() {
         assertThat(RateLimitFilter.getClientIP(request("172.18.0.5", null))).isEqualTo("172.18.0.5");
         assertThat(RateLimitFilter.getClientIP(request("127.0.0.1", " "))).isEqualTo("127.0.0.1");
+    }
+
+    @Test
+    @DisplayName("Reporting a problem has its own hourly limit; other calls are not touched by it")
+    void issueReportsAreLimitedPerHour() throws Exception {
+        RateLimitFilter filter = new RateLimitFilter();
+        ReflectionTestUtils.setField(filter, "apiRequestsPerMinute", 100);
+        ReflectionTestUtils.setField(filter, "authRequestsPerMinute", 100);
+        ReflectionTestUtils.setField(filter, "issueReportsPerHour", 2);
+
+        assertThat(call(filter, "POST", "/api/v1/issues")).isEqualTo(200);
+        assertThat(call(filter, "POST", "/api/v1/issues")).isEqualTo(200);
+        assertThat(call(filter, "POST", "/api/v1/issues")).isEqualTo(429);
+        assertThat(call(filter, "POST", "/api/v1/contact")).isEqualTo(200);
+    }
+
+    private static int call(RateLimitFilter filter, String method, String path) throws Exception {
+        MockHttpServletRequest request = request("196.188.1.10", null);
+        request.setMethod(method);
+        request.setRequestURI(path);
+        MockHttpServletResponse response = new MockHttpServletResponse();
+        filter.doFilter(request, response, new MockFilterChain());
+        return response.getStatus();
     }
 }

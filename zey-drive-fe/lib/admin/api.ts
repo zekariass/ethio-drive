@@ -6,7 +6,7 @@ import type {
   QuestionAdmin, ReceivingAccountAdmin, RevenueGroup, ReceivingAccountWrite, QuestionDraft, QuestionListItem, QuestionStatus, ReleaseAdmin,
   ReviewSummary, SectionAdmin, SectionDraft, SupportStatus, SupportThread, SignAdmin, SignCategoryAdmin, SignCategoryDraft, SignDraft, SystemConfigItem,
   TopicAdmin, TopicDraft, TranslationCoverage, TranslationEntity, TranslationView, UserActivity, UserDetail,
-  UserListItem,
+  UserListItem, IssueChange, IssueDetail, IssueDraft, IssueFilter, IssuePerson, IssueRow, IssueStats,
 } from './types';
 
 /** Unwraps `{success, data}`; some legacy admin endpoints (languages) answer the raw body. */
@@ -181,6 +181,15 @@ export const adminApi = {
   user: (id: string) => get<UserDetail>(`/api/v1/admin/users/${id}`),
   setUserRole: (id: string, role: string) => patch<UserDetail>(`/api/v1/admin/users/${id}/role`, { role }),
   setUserActive: (id: string, active: boolean) => patch<UserDetail>(`/api/v1/admin/users/${id}/status`, { active }),
+
+  // ---------------------------------------------------------------- issues
+  issues: async (f: IssueFilter) => paged<IssueRow>(await get('/api/v1/admin/issues', clean({ ...f }))),
+  issue: (id: number) => get<IssueDetail>(`/api/v1/admin/issues/${id}`),
+  issueStats: (from?: string) => get<IssueStats>('/api/v1/admin/issues/stats', clean({ from })),
+  issueStaff: () => get<IssuePerson[]>('/api/v1/admin/issues/staff'),
+  createIssue: (d: IssueDraft) => post<IssueDetail>('/api/v1/admin/issues', d),
+  updateIssue: (id: number, d: IssueChange) => patch<IssueDetail>(`/api/v1/admin/issues/${id}`, d),
+  addIssueNote: (id: number, body: string) => post<IssueDetail>(`/api/v1/admin/issues/${id}/notes`, { body }),
 
   // ---------------------------------------------------------------- support inbox
   supportThreads: async (f: { status?: SupportStatus; page?: number; size?: number }) =>

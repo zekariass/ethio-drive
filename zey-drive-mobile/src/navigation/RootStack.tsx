@@ -29,6 +29,7 @@ import { PaywallScreen } from "@/screens/pricing";
 import { SettingsScreen } from "@/screens/settings";
 import { HelpScreen } from "@/screens/help/HelpScreen";
 import { SupportMessagesScreen } from "@/screens/help/SupportMessagesScreen";
+import { ReportProblemScreen } from "@/screens/help/ReportProblemScreen";
 import {
   InfoScreen,
   AccountDeletionScreen,
@@ -102,6 +103,7 @@ export function RootStack({ signInRequired = false }: RootStackProps = {}) {
       <Stack.Screen name="Settings" component={SettingsScreen} />
       <Stack.Screen name="HelpScreen" component={HelpScreen} />
       <Stack.Screen name="SupportMessages" component={SupportMessagesScreen} />
+      <Stack.Screen name="ReportProblem" component={ReportProblemScreen} />
       <Stack.Screen name="InfoScreen" component={InfoScreen} />
       <Stack.Screen name="PrivacyPolicy" component={PrivacyPolicyScreen} />
       <Stack.Screen name="TermsAndConditions" component={TermsAndConditionsScreen} />

@@ -1572,5 +1572,36 @@
     "transport": "መጓዓዝያ ጽርግያ፡ ኣዋጅ ቁጽሪ 1274/2014",
     "licence": "ፍቓድ መዘውር፡ ኣዋጅ ቁጽሪ 1074/2010",
     "publisher": "ሚኒስቴር ፍትሒ · justice.gov.et"
+  },
+  "report": {
+    "title": "ጸገም ሓብሩ",
+    "subtitle": "ጌጋ ወይ ዘይሰርሕ ነገር ርኢኹም ዶ? ንገሩና፤ ክንርእዮ ኢና።",
+    "link": "ጸገም ሓብሩ",
+    "categoryLabel": "ብዛዕባ ምንታይ እዩ?",
+    "categories": {
+      "INCORRECT_ANSWER": "ጌጋ መልሲ",
+      "UNCLEAR_QUESTION": "ንጹር ዘይኮነ ሕቶ",
+      "TRANSLATION_ERROR": "ጌጋ ትርጉም",
+      "CONTENT_ERROR": "ኣብ መጽሓፍ ወይ ምልክት ዘሎ ጌጋ",
+      "TECHNICAL_ERROR": "እቲ መተግበሪ ኣይሰርሕን",
+      "PAYMENT": "ክፍሊት",
+      "ACCOUNT": "ኣካውንተይ",
+      "SUGGESTION": "ርእይቶ",
+      "OTHER": "ካልእ"
+    },
+    "aboutQuestion": "ብዛዕባ ሕቶ ቁጽሪ {{id}}",
+    "descriptionLabel": "እንታይ ኣጋጢሙ?",
+    "descriptionPlaceholder": "እቲ ጸገምን ኣበይ ከም ዝረኣኹምዎን ጽሓፉ",
+    "contactLabel": "ስልኪ ወይ ኢመይል (እንተ ደሊኹም)",
+    "contactHint": "ተወሳኺ ሓበሬታ እንተ ኣድልዩና ክንሓተኩም።",
+    "submit": "ስደድ",
+    "sending": "ይስደድ ኣሎ…",
+    "categoryRequired": "በጃኹም ምረጹ።",
+    "descriptionRequired": "በጃኹም ነቲ ጸገም ጽሓፉ።",
+    "failed": "ጸብጻብኩም ኣይተላእኸን። በጃኹም ደጊምኩም ፈትኑ።",
+    "tooMany": "ብዙሕ ጸብጻባት ሰዲድኩም። በጃኹም ጸኒሕኩም ፈትኑ።",
+    "successTitle": "የቐንየልና",
+    "successBody": "ጸብጻብኩም በጺሑና። ቁጽሩ #{{id}} እዩ።",
+    "done": "ተመለስ"
   }
 }

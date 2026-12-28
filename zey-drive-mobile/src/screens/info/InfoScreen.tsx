@@ -22,7 +22,7 @@ import type { AppNavigation } from "@/navigation/types";
 
 const FAQ = [1, 2, 3, 4, 5] as const;
 
-/** About Zey Drive: what it is, FAQ, contact and legal links. */
+/** About ZEY Drive: what it is, FAQ, contact and legal links. */
 export function InfoScreen() {
   const { t } = useTranslation();
   const navigation = useNavigation<AppNavigation>();

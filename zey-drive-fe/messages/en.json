@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Zey Drive",
+    "appName": "ZEY Drive",
     "tagline": "Pass your driving theory exam with confidence",
     "getStarted": "Get Started",
     "signIn": "Sign In",
@@ -215,7 +215,7 @@
     "forgotPassword": "Forgot password?",
     "signingIn": "Signing you in…",
     "signIn": "Sign in",
-    "noAccount": "New to Zey Drive?",
+    "noAccount": "New to ZEY Drive?",
     "createOne": "Create a free account",
     "emailRequired": "Please enter your email.",
     "invalidEmail": "That email doesn't look right. Please check it.",
@@ -469,6 +469,8 @@
     "leaderboardLinkHint": "See how you rank against other learners",
     "contactLink": "Help & contact",
     "contactLinkHint": "Questions about your account or payment",
+    "reportLink": "Report a problem",
+    "reportLinkHint": "Tell us about a mistake or something broken",
     "logoutTitle": "Sign out?",
     "logoutBody": "Your progress is saved. You can sign back in at any time."
   },
@@ -527,8 +529,8 @@
     "premiumBadge": "Premium"
   },
   "pwa": {
-    "installTitle": "Install Zey Drive",
-    "installDescription": "Add Zey Drive to your home screen for one-tap access and an app-like experience.",
+    "installTitle": "Install ZEY Drive",
+    "installDescription": "Add ZEY Drive to your home screen for one-tap access and an app-like experience.",
     "benefit1": "Instant access from your phone",
     "benefit2": "Opens fast, even on slow connections",
     "benefit3": "Light on data and storage",
@@ -538,12 +540,12 @@
     "iosStep1Suffix": "Share button in Safari",
     "iosStep2": "Then tap \"Add to Home Screen\"",
     "androidManual": "Open your browser menu (⋮) and tap \"Add to Home Screen\" or \"Install App\".",
-    "alreadyInstalled": "Zey Drive is already installed on your device. Open it from your home screen!",
+    "alreadyInstalled": "ZEY Drive is already installed on your device. Open it from your home screen!",
     "dismiss": "Not now"
   },
   "meta": {
-    "appName": "Zey Drive",
-    "title": "Zey Drive: pass your Ethiopian driving theory exam",
+    "appName": "ZEY Drive",
+    "title": "ZEY Drive: pass your Ethiopian driving theory exam",
     "description": "Learn the Ethiopian driver-training manual, practise with real exam-style questions and take timed mock tests. Study content in Amharic."
   },
   "nav": {
@@ -593,7 +595,8 @@
     "accountDeletion": "Delete account",
     "rights": "All rights reserved.",
     "madeIn": "Made in Addis Ababa, Ethiopia",
-    "partners": "Become a partner"
+    "partners": "Become a partner",
+    "reportProblem": "Report a problem"
   },
   "store": {
     "getItOn": "Get it on",
@@ -806,7 +809,7 @@
     "timeoutTitle": "Still waiting for confirmation",
     "timeoutBody": "We'll confirm as soon as the payment arrives and unlock your access automatically. You can close this page.",
     "signedOutTitle": "Payment received by ArifPay",
-    "signedOutBody": "Return to the Zey Drive app to finish. Your access activates automatically once the payment is confirmed.",
+    "signedOutBody": "Return to the ZEY Drive app to finish. Your access activates automatically once the payment is confirmed.",
     "missingTitle": "No payment to show",
     "missingBody": "We couldn't find a payment reference. If you paid, your access will activate automatically.",
     "reference": "Reference",
@@ -816,7 +819,7 @@
     "tryAgain": "Try again",
     "checkAgain": "Check again",
     "signInToCheck": "Sign in to check status",
-    "openApp": "Open the Zey Drive app",
+    "openApp": "Open the ZEY Drive app",
     "needHelp": "Need help?",
     "transaction": "Transaction number",
     "submitted": "Submitted"
@@ -878,7 +881,7 @@
       },
       "manual": {
         "q": "Where does the content come from?",
-        "a": "Lessons and questions are based on the Ethiopian driver-training manual used to prepare for the theory exam. Zey Drive is an independent, private study aid, not a government service. You can read the laws themselves on the Ministry of Justice website; the links are at the bottom of this page. Always check the latest rules with your driving school and the transport authority."
+        "a": "Lessons and questions are based on the Ethiopian driver-training manual used to prepare for the theory exam. ZEY Drive is an independent, private study aid, not a government service. You can read the laws themselves on the Ministry of Justice website; the links are at the bottom of this page. Always check the latest rules with your driving school and the transport authority."
       },
       "languages": {
         "q": "Which languages are available?",
@@ -898,7 +901,7 @@
       }
     },
     "appEyebrow": "Mobile app",
-    "appTitle": "Take Zey Drive with you, even offline",
+    "appTitle": "Take ZEY Drive with you, even offline",
     "appBody": "Study on the go with the Android app. Lessons, questions and mock tests keep working without mobile data."
   },
   "home": {
@@ -947,7 +950,7 @@
     "noRenew": "Your plan does not renew automatically. Buying again adds time."
   },
   "authCommon": {
-    "brandName": "Zey Drive",
+    "brandName": "ZEY Drive",
     "brandNameAlt": "ዜይ ድራይቭ",
     "panelTitle": "Pass your driving theory test with confidence",
     "panelSubtitle": "Study in your language, practise with exam-style questions and watch your progress grow.",
@@ -1011,11 +1014,11 @@
     "redirecting": "Taking you to sign in in a few seconds…"
   },
   "accountDeletionPage": {
-    "title": "Delete your Zey Drive account",
-    "intro": "How to delete your Zey Drive account and the data linked to it.",
+    "title": "Delete your ZEY Drive account",
+    "intro": "How to delete your ZEY Drive account and the data linked to it.",
     "registeredTitle": "Registered users",
-    "registeredBody": "You can delete your account yourself from the Profile screen in the Zey Drive app or the Profile page on the website.",
-    "step1": "Open the Zey Drive app or website and sign in.",
+    "registeredBody": "You can delete your account yourself from the Profile screen in the ZEY Drive app or the Profile page on the website.",
+    "step1": "Open the ZEY Drive app or website and sign in.",
     "step2": "Go to your Profile.",
     "step3": "Select the account deletion option.",
     "step4": "Confirm that you want to delete your account.",
@@ -1150,7 +1153,7 @@
     },
     "conversation": "Conversation",
     "you": "You",
-    "support": "Zey Drive support",
+    "support": "ZEY Drive support",
     "replyLabel": "Add a reply",
     "replyPlaceholder": "Type your reply…",
     "sendReply": "Send reply",
@@ -1170,15 +1173,15 @@
   },
   "termsPage": {
     "title": "Terms of Service",
-    "metaDescription": "The terms that apply when you use Zey Drive, the driving-licence theory practice app for Ethiopia.",
-    "intro": "These Terms of Service explain the rules for using Zey Drive, including accounts, premium access passes, payments, refunds and offline use of the mobile app. Please read them carefully before you create an account or make a payment.",
+    "metaDescription": "The terms that apply when you use ZEY Drive, the driving-licence theory practice app for Ethiopia.",
+    "intro": "These Terms of Service explain the rules for using ZEY Drive, including accounts, premium access passes, payments, refunds and offline use of the mobile app. Please read them carefully before you create an account or make a payment.",
     "sections": [
       {
         "id": "about",
-        "title": "About Zey Drive and these Terms",
+        "title": "About ZEY Drive and these Terms",
         "paragraphs": [
-          "Zey Drive (“Zey Drive”, “we”, “our” or “us”) is a driving-licence theory practice service for learner drivers in Ethiopia. It is available as a web app and as mobile apps for Android and iOS (together, the “Service”).",
-          "These Terms of Service (“Terms”) form a binding agreement between you and Zey Drive. By creating an account, buying an access pass or otherwise using the Service, you confirm that you have read, understood and accepted these Terms. If you do not agree, please do not use the Service."
+          "ZEY Drive (“ZEY Drive”, “we”, “our” or “us”) is a driving-licence theory practice service for learner drivers in Ethiopia. It is available as a web app and as mobile apps for Android and iOS (together, the “Service”).",
+          "These Terms of Service (“Terms”) form a binding agreement between you and ZEY Drive. By creating an account, buying an access pass or otherwise using the Service, you confirm that you have read, understood and accepted these Terms. If you do not agree, please do not use the Service."
         ]
       },
       {
@@ -1186,8 +1189,8 @@
         "title": "Content sources and independence",
         "paragraphs": [
           "Our lessons and practice questions are based on the Ethiopian driver-training manual and are written in the style of the theory exam. They are our own practice questions, not questions from the exam itself.",
-          "Zey Drive is an independent, private service. It is not affiliated with, endorsed by or acting on behalf of any federal or regional government authority, transport bureau, licensing office or driving school.",
-          "We work hard to keep the content accurate and up to date, but laws, the manual and examination formats may change. Zey Drive is a study aid only. It does not replace the driver-training manual, formal driver training or the examination, and using it does not guarantee that you will pass any test or obtain a licence."
+          "ZEY Drive is an independent, private service. It is not affiliated with, endorsed by or acting on behalf of any federal or regional government authority, transport bureau, licensing office or driving school.",
+          "We work hard to keep the content accurate and up to date, but laws, the manual and examination formats may change. ZEY Drive is a study aid only. It does not replace the driver-training manual, formal driver training or the examination, and using it does not guarantee that you will pass any test or obtain a licence."
         ]
       },
       {
@@ -1230,7 +1233,7 @@
         "items": [
           "Online payments are processed by our payment partner ArifPay, which supports Telebirr, CBE Birr, bank cards and other payment methods. Your payment is also subject to the terms of ArifPay and of the payment method you choose.",
           "You can also pay directly into one of our Telebirr or bank accounts and then enter the details from your receipt, such as the transaction number, in the app or on the website. We check the receipt through our receipt-verification provider or, where it cannot be checked automatically, by hand. Your pass is activated once the payment is confirmed; a check by hand may take some time. You must send the exact price of the pass to an account we show you: a receipt for a payment to another account, for a different amount, or that was already used for another payment cannot be accepted.",
-          "Zey Drive never receives or stores your full card number, your mobile-wallet PIN or your banking password.",
+          "ZEY Drive never receives or stores your full card number, your mobile-wallet PIN or your banking password.",
           "Passes do not renew automatically and you will never be charged without your action. When a pass expires, your account returns to the free plan and your progress is kept. You are charged again only if you choose to buy a new pass."
         ]
       },
@@ -1273,7 +1276,7 @@
         "id": "intellectual-property",
         "title": "Intellectual property",
         "paragraphs": [
-          "The Service, including its software, design, question wording, explanations, illustrations and the Zey Drive name and logo, belongs to Zey Drive or its licensors and is protected by law.",
+          "The Service, including its software, design, question wording, explanations, illustrations and the ZEY Drive name and logo, belongs to ZEY Drive or its licensors and is protected by law.",
           "We grant you a personal, limited, non-exclusive and non-transferable licence to use the Service for your own learning while these Terms remain in force. Publications of government authorities remain the property of their respective owners."
         ]
       },
@@ -1296,7 +1299,7 @@
         "id": "liability",
         "title": "Disclaimers and limitation of liability",
         "paragraphs": [
-          "The Service is provided “as is” and “as available”. To the extent permitted by Ethiopian law, Zey Drive is not liable for any indirect or consequential loss, including failing an examination, delays in obtaining a licence or loss of data caused by events beyond our reasonable control.",
+          "The Service is provided “as is” and “as available”. To the extent permitted by Ethiopian law, ZEY Drive is not liable for any indirect or consequential loss, including failing an examination, delays in obtaining a licence or loss of data caused by events beyond our reasonable control.",
           "To the extent permitted by law, our total liability to you for any claim relating to the Service is limited to the amount you paid us in the 12 months before the claim arose. Nothing in these Terms excludes or limits any liability that cannot be excluded or limited under applicable law."
         ]
       },
@@ -1332,15 +1335,15 @@
   },
   "privacyPage": {
     "title": "Privacy Policy",
-    "metaDescription": "How Zey Drive collects, uses, stores and protects your personal data.",
-    "intro": "Your privacy matters to us. This Privacy Policy explains what personal data Zey Drive collects when you use our web app and our Android and iOS apps, why we collect it, how long we keep it and the choices and rights you have.",
+    "metaDescription": "How ZEY Drive collects, uses, stores and protects your personal data.",
+    "intro": "Your privacy matters to us. This Privacy Policy explains what personal data ZEY Drive collects when you use our web app and our Android and iOS apps, why we collect it, how long we keep it and the choices and rights you have.",
     "sections": [
       {
         "id": "who-we-are",
         "title": "Who we are",
         "paragraphs": [
-          "Zey Drive (“we”, “our” or “us”) provides a driving-licence theory practice service for learner drivers in Ethiopia. We are responsible for the personal data described in this policy.",
-          "We process personal data in accordance with applicable Ethiopian data-protection law. Zey Drive is an independent service and is not affiliated with any government authority."
+          "ZEY Drive (“we”, “our” or “us”) provides a driving-licence theory practice service for learner drivers in Ethiopia. We are responsible for the personal data described in this policy.",
+          "We process personal data in accordance with applicable Ethiopian data-protection law. ZEY Drive is an independent service and is not affiliated with any government authority."
         ]
       },
       {
@@ -1391,7 +1394,7 @@
           "Veritas, our receipt-verification provider, which receives the receipt details you enter for a direct transfer and checks them with your bank or mobile-money provider;",
           "analytics and error-monitoring services, including Sentry, which receive crash diagnostics and technical data;",
           "notification services provided by mobile platforms, such as Google and Apple, to deliver push notifications; and",
-          "public authorities, where we are required to do so by law or need to protect the rights and safety of our users or of Zey Drive."
+          "public authorities, where we are required to do so by law or need to protect the rights and safety of our users or of ZEY Drive."
         ],
         "closing": [
           "Our service providers may use your data only to provide services to us and must keep it confidential and secure."
@@ -1478,8 +1481,8 @@
   },
   "cookiesPage": {
     "title": "Cookie Policy",
-    "metaDescription": "How Zey Drive uses cookies, local storage and offline caching.",
-    "intro": "This Cookie Policy explains how Zey Drive uses cookies and similar technologies, such as local storage and a service-worker cache, in our web app, and how you can control them. We use them only to run the Service, never for advertising.",
+    "metaDescription": "How ZEY Drive uses cookies, local storage and offline caching.",
+    "intro": "This Cookie Policy explains how ZEY Drive uses cookies and similar technologies, such as local storage and a service-worker cache, in our web app, and how you can control them. We use them only to run the Service, never for advertising.",
     "sections": [
       {
         "id": "what-are-cookies",
@@ -1506,7 +1509,7 @@
         "id": "no-advertising",
         "title": "No advertising cookies",
         "paragraphs": [
-          "We do not use advertising cookies or cross-site tracking, and we do not allow advertising networks to track you through Zey Drive. We do not sell your personal data."
+          "We do not use advertising cookies or cross-site tracking, and we do not allow advertising networks to track you through ZEY Drive. We do not sell your personal data."
         ]
       },
       {
@@ -1620,7 +1623,7 @@
   },
   "referralLanding": {
     "checking": "Checking the code",
-    "title": "You are invited to Zey Drive",
+    "title": "You are invited to ZEY Drive",
     "body": "{name} invited you. With the code {code} you get {percent}% off your first Premium plan.",
     "saved": "The code is saved on this device and filled in when you pay.",
     "invalidTitle": "This code is not active",
@@ -1629,8 +1632,8 @@
     "cta": "See the plans"
   },
   "partnerPage": {
-    "title": "Zey Drive partners",
-    "intro": "Driving instructors, driving schools and social media creators can share a Zey Drive code. Learners get a discount on their first purchase, and you earn a commission on each one.",
+    "title": "ZEY Drive partners",
+    "intro": "Driving instructors, driving schools and social media creators can share a ZEY Drive code. Learners get a discount on their first purchase, and you earn a commission on each one.",
     "signIn": "Sign in to apply",
     "loadError": "Could not load your partner page. Try again.",
     "benefits": {
@@ -1698,11 +1701,45 @@
   },
   "sources": {
     "title": "Sources and disclaimer",
-    "disclaimer": "Zey Drive is an independent, private study aid. It is not a government app or website, and it does not represent any government entity.",
+    "disclaimer": "ZEY Drive is an independent, private study aid. It is not a government app or website, and it does not represent any government entity.",
     "intro": "The lessons are based on the Ethiopian driver-training manual. The laws on traffic and driving licences are published by the Ministry of Justice. You can check them here. If something differs, the law applies.",
     "traffic": "Traffic control: Regulation No. 557/2024",
     "transport": "Road transport: Proclamation No. 1274/2022",
     "licence": "Driver's licence: Proclamation No. 1074/2018",
     "publisher": "Ministry of Justice · justice.gov.et"
+  },
+  "reportProblem": {
+    "title": "Report a problem",
+    "subtitle": "Seen a mistake or something that does not work? Tell us and we will look into it.",
+    "link": "Report a problem",
+    "categoryLabel": "What is it about?",
+    "categoryPlaceholder": "Choose one",
+    "categories": {
+      "INCORRECT_ANSWER": "Wrong answer",
+      "UNCLEAR_QUESTION": "Unclear question",
+      "TRANSLATION_ERROR": "Translation mistake",
+      "CONTENT_ERROR": "Mistake in the book or a sign",
+      "TECHNICAL_ERROR": "The website or app is not working",
+      "PAYMENT": "Payment",
+      "ACCOUNT": "My account",
+      "SUGGESTION": "Suggestion",
+      "OTHER": "Something else"
+    },
+    "aboutQuestion": "About question #{id}",
+    "descriptionLabel": "What happened?",
+    "descriptionPlaceholder": "Describe the problem and where you saw it",
+    "contactLabel": "Phone or email (optional)",
+    "contactHint": "So that we can ask you for more details.",
+    "submit": "Send report",
+    "sending": "Sending…",
+    "categoryRequired": "Please choose one.",
+    "descriptionRequired": "Please describe the problem.",
+    "failed": "Your report was not sent. Please try again.",
+    "tooMany": "You have sent many reports. Please try again later.",
+    "successTitle": "Thank you",
+    "successBody": "We have received your report. Its number is #{id}.",
+    "another": "Report another problem",
+    "needReply": "Need an answer?",
+    "needReplyLink": "Write to Help and support"
   }
 }

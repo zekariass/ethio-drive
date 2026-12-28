@@ -875,3 +875,96 @@ export interface ReferralCommissionAdmin {
   cancelReason?: string | null;
   createdAt: string;
 }
+
+// ------------------------------------------------------------------ issues
+
+export type IssueStatus = 'NEW' | 'IN_PROGRESS' | 'RESOLVED' | 'CLOSED';
+export type IssueSeverity = 'LOW' | 'MEDIUM' | 'HIGH' | 'CRITICAL';
+export type IssueSource = 'BACKOFFICE' | 'WEB' | 'APP';
+export type IssueCategory =
+  | 'TECHNICAL_ERROR' | 'INCORRECT_ANSWER' | 'UNCLEAR_QUESTION' | 'TRANSLATION_ERROR' | 'CONTENT_ERROR'
+  | 'PAYMENT' | 'ACCOUNT' | 'SUGGESTION' | 'OTHER';
+
+/** Someone on an issue. Phone and email come to admins and co-owners only. */
+export interface IssuePerson {
+  id: string;
+  name: string;
+  role: string | null;
+  phone: string | null;
+  email: string | null;
+}
+
+export interface IssueRow {
+  id: number;
+  title: string;
+  category: IssueCategory;
+  severity: IssueSeverity;
+  status: IssueStatus;
+  source: IssueSource;
+  reporter: IssuePerson | null;
+  assignee: IssuePerson | null;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface IssueDetail {
+  issue: IssueRow;
+  description: string;
+  contact: string | null;
+  questionId: number | null;
+  questionText: string | null;
+  page: string | null;
+  appVersion: string | null;
+  platform: string | null;
+  language: string | null;
+  resolvedBy: string | null;
+  resolvedAt: string | null;
+  notes: { id: number; change: boolean; body: string; author: string; createdAt: string }[];
+  canTriage: boolean;
+  canEdit: boolean;
+  canChangeStatus: boolean;
+}
+
+type IssueCounts = Partial<Record<IssueStatus, number>>;
+
+export interface IssueStats {
+  total: number;
+  byStatus: IssueCounts;
+  bySeverity: Partial<Record<IssueSeverity, IssueCounts>>;
+  byCategory: Partial<Record<IssueCategory, IssueCounts>>;
+  bySource: Partial<Record<IssueSource, IssueCounts>>;
+  staff: { id: string; name: string; role: string | null; logged: number; loggedOpen: number; assignedOpen: number; resolved: number }[];
+}
+
+export interface IssueFilter {
+  /** Comma-separated statuses. */
+  status?: string;
+  severity?: string;
+  category?: string;
+  source?: string;
+  reporterId?: string;
+  assigneeId?: string;
+  q?: string;
+  from?: string;
+  page?: number;
+  size?: number;
+}
+
+export interface IssueDraft {
+  title: string;
+  description: string;
+  category: IssueCategory;
+  severity: IssueSeverity;
+  questionId?: number | null;
+  assigneeId?: string | null;
+}
+
+/** Only the fields present change; `assigneeId: ''` takes the assignee off. */
+export interface IssueChange {
+  title?: string;
+  description?: string;
+  category?: IssueCategory;
+  severity?: IssueSeverity;
+  status?: IssueStatus;
+  assigneeId?: string;
+}

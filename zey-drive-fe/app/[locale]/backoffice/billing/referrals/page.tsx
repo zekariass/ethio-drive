@@ -343,7 +343,7 @@ function PartnerDialog({
           <Field label="Payout details" htmlFor="rp-payout" hint="Telebirr number, or bank, account name and number." className="sm:col-span-2">
             <AInput id="rp-payout" value={form.payoutDetails ?? ''} onChange={(e) => set('payoutDetails', e.target.value)} maxLength={1000} />
           </Field>
-          <Field label="Linked account (email)" htmlFor="rp-user" hint="The partner's Zey Drive account, for their partner page. Empty = none." className="sm:col-span-2">
+          <Field label="Linked account (email)" htmlFor="rp-user" hint="The partner's ZEY Drive account, for their partner page. Empty = none." className="sm:col-span-2">
             <AInput id="rp-user" value={form.userEmail ?? ''} onChange={(e) => set('userEmail', e.target.value)} maxLength={255} />
           </Field>
           <Field label="Admin note" htmlFor="rp-note" hint="Only admins see this." className="sm:col-span-2">

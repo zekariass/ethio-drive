@@ -3,7 +3,7 @@
     "note": "Afaan Oromoo translation produced by an AI translator during the M-1 build (2026-12-11). Needs review by a native speaker before release."
   },
   "common": {
-    "appName": "Zey Drive",
+    "appName": "ZEY Drive",
     "loading": "Fe'amaa jira...",
     "error": "Rakkoon uumameera",
     "retry": "Irra deebi'i",
@@ -44,7 +44,7 @@
     "tagline": "Baradhu. Shaakali. Darbi."
   },
   "jurisdiction": {
-    "empty": "Zey Drive yeroo ammaa hin argamu. Maaloo booda irra deebi'ii yaali.",
+    "empty": "ZEY Drive yeroo ammaa hin argamu. Maaloo booda irra deebi'ii yaali.",
     "fetchError": "Fe'uun hin milkoofne. Maaloo irra deebi'ii yaali.",
     "unavailableTitle": "Tajaajilli hin jiru"
   },
@@ -592,8 +592,8 @@
     "acknowledgements": "Galateeffannaa",
     "faqTitle": "Gaaffiiwwan Yeroo Baay'ee Gaafataman",
     "faq": {
-      "q1": "Zey Drive maali?",
-      "a1": "Zey Drive kitaaba qajeelfamaa, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaatiin qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaatiif akka qophoofttu kan si gargaaru appii dha.",
+      "q1": "ZEY Drive maali?",
+      "a1": "ZEY Drive kitaaba qajeelfamaa, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaatiin qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaatiif akka qophoofttu kan si gargaaru appii dha.",
       "q2": "Shaakaluu akkamitti jalqaba?",
       "a2": "Fuula Shaakalaa bani, mata-duree filadhuu saffisa keetiin gaaffiiwwan deebisi. Deebii sirrii fi ibsa isaa battaluma argita.",
       "q3": "Qormaanni fakkeenyaa maali?",
@@ -604,7 +604,7 @@
       "a5": "Imeelii support@zeydrive.com irratti nuuf barreessi ykn Piroofaayilii → Gargaarsa & quunnamtii jala jiru unka quunnamtii fayyadami."
     },
     "companyTagline": "Baradhu. Shaakali. Darbi.",
-    "about": "Zey Drive kitaaba leenjii konkolaachiftootaa, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaa yeroon daangeffameen qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaatiif akka qophoofttu si gargaara. Qabiyyeen barnootaa Afaan Amaaraatiin. Baafanni (menu) Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaan.",
+    "about": "ZEY Drive kitaaba leenjii konkolaachiftootaa, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaa yeroon daangeffameen qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaatiif akka qophoofttu si gargaara. Qabiyyeen barnootaa Afaan Amaaraatiin. Baafanni (menu) Amaariffaa, Afaan Oromoo, Tigrinyaa fi Ingiliffaan.",
     "contact": "Quunnamtii",
     "contactEmail": "Imeeliidhaan nu quunnami",
     "website": "Marsariitii",
@@ -689,8 +689,8 @@
     "language": "Afaan",
     "appearance": "Bifa",
     "help": "Gargaarsa & quunnamtii",
-    "share": "Zey Drive Qoodi",
-    "about": "Waa'ee Zey Drive"
+    "share": "ZEY Drive Qoodi",
+    "about": "Waa'ee ZEY Drive"
   },
   "share": {
     "message": "{{appName}} ilaali — appii qormaata tiyoorii konkolaachisummaaf qophaa'uuf caalu!",
@@ -741,7 +741,7 @@
       "empty": "Hanga ammaatti ergaa hin ergine.",
       "loadFailed": "Ergaawwan kee fe'uun hin danda'amne.",
       "you": "Ati",
-      "support": "Deeggarsa Zey Drive",
+      "support": "Deeggarsa ZEY Drive",
       "replyPlaceholder": "Deebii kee barreessi…",
       "sendReply": "Deebii ergi",
       "replyFailed": "Deebiin kee hin ergamne. Maaloo irra deebi'ii yaali.",
@@ -851,7 +851,7 @@
     "updated": "Yeroo dhumaaf kan haaromfame: Muddee 2026",
     "privacy": {
       "title": "Imaammata Dhuunfaa",
-      "intro": "Imaammanni kun odeeffannoo Zey Drive walitti qabu, maaliif akka walitti qabnuu fi filannoowwan qabdu ibsa. Zey Drive Itoophiyaa keessatti hojjeta.",
+      "intro": "Imaammanni kun odeeffannoo ZEY Drive walitti qabu, maaliif akka walitti qabnuu fi filannoowwan qabdu ibsa. ZEY Drive Itoophiyaa keessatti hojjeta.",
       "sections": [
         {
           "title": "Odeeffannoo walitti qabnu",
@@ -878,7 +878,7 @@
         },
         {
           "title": "Qooduu",
-          "body": "Odeeffannoo kee hin gurgurru. Dhiyeessitoota tajaajilaa Zey Drive hojjechiisuuf nu gargaaran qofaaf (dhiyeessitoota SMS koodii mirkaneessaaf, ArifPay kaffaltiif, kuusaa duumessaa fi gabaasa kufaatii) hanga tajaajilli tokko tokkoon barbaachisu qofa, ykn yeroo seerri Itoophiyaa dirqisiisu qoodna."
+          "body": "Odeeffannoo kee hin gurgurru. Dhiyeessitoota tajaajilaa ZEY Drive hojjechiisuuf nu gargaaran qofaaf (dhiyeessitoota SMS koodii mirkaneessaaf, ArifPay kaffaltiif, kuusaa duumessaa fi gabaasa kufaatii) hanga tajaajilli tokko tokkoon barbaachisu qofa, ykn yeroo seerri Itoophiyaa dirqisiisu qoodna."
         },
         {
           "title": "Fayyadama interneetii malee fi kuusaa",
@@ -898,7 +898,7 @@
         },
         {
           "title": "Barattoota umuriin xiqqaa",
-          "body": "Zey Drive namoota hayyama konkolaachisummaaf qophaa'aniif kan qophaa'eedha. Yoo umuriin kee 18 gadi ta'e, maaloo hayyama maatii ykn guddisaa keetiin fayyadami."
+          "body": "ZEY Drive namoota hayyama konkolaachisummaaf qophaa'aniif kan qophaa'eedha. Yoo umuriin kee 18 gadi ta'e, maaloo hayyama maatii ykn guddisaa keetiin fayyadami."
         },
         {
           "title": "Jijjiirama fi quunnamtii",
@@ -908,11 +908,11 @@
     },
     "terms": {
       "title": "Haalawwanii fi Dambii",
-      "intro": "Zey Drive fayyadamuudhaan haalawwan kanaaf ni walii galta. Maaloo of eeggannoon dubbisi.",
+      "intro": "ZEY Drive fayyadamuudhaan haalawwan kanaaf ni walii galta. Maaloo of eeggannoon dubbisi.",
       "sections": [
         {
           "title": "Tajaajila",
-          "body": "Zey Drive gargaarsa qo'annoo qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaati. Barruu dubbisaa maanuwaala leenjii konkolaachiftootaa Itoophiyaa irratti hundaa'e, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaa of keessaa qaba. Qormaata hayyamaa miti; qormaata fakkeenyaa darbuun qormaata hayyamaa akka darbitu wabii hin ta'u."
+          "body": "ZEY Drive gargaarsa qo'annoo qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaati. Barruu dubbisaa maanuwaala leenjii konkolaachiftootaa Itoophiyaa irratti hundaa'e, gaaffiiwwan shaakalaa, mallattoolee tiraafikaa fi qormaata fakkeenyaa of keessaa qaba. Qormaata hayyamaa miti; qormaata fakkeenyaa darbuun qormaata hayyamaa akka darbitu wabii hin ta'u."
         },
         {
           "title": "Herrega kee",
@@ -953,7 +953,7 @@
         },
         {
           "title": "Itti gaafatamummaa",
-          "body": "Zey Drive akkuma jirutti dhiyaata. Hanga seerri hayyamutti, kasaaraa kallattii hin taaneef ykn bu'aa qormaata keetiif itti gaafatamoo miti."
+          "body": "ZEY Drive akkuma jirutti dhiyaata. Hanga seerri hayyamutti, kasaaraa kallattii hin taaneef ykn bu'aa qormaata keetiif itti gaafatamoo miti."
         },
         {
           "title": "Jijjiirama fi seera hojii irra oolu",
@@ -967,11 +967,11 @@
     },
     "acknowledgements": {
       "title": "Galateeffannaa",
-      "intro": "Zey Drive madda fi sooftiweerota madda-banaa armaan gadii gargaaruudhaan ijaarame.",
+      "intro": "ZEY Drive madda fi sooftiweerota madda-banaa armaan gadii gargaaruudhaan ijaarame.",
       "sections": [
         {
           "title": "Qabiyyee barnootaa",
-          "body": "Barruun dubbisaa, gaaffiiwwanii fi ibsi mallattoolee tiraafikaa kitaaba barnoota konkolaachiftootaa Abbaan Taayitaa Geejjibaa Federaalaa bara 2008 A.L.I. qopheessee fi seeraa fi mallattoolee tiraafikaa Itoophiyaa keessatti fayyadaman irratti hundaa'u; jechoota keenyaanis barreeffaman. Abbaa Taayitichaa hojii isaatiif ni galateeffanna. Zey Drive gargaarsa qo'annoo walabaa ti; Abbaa Taayitichaa ykn qaama mootummaa biraa kamiinuu wal hin qabatu, deeggarsa isaaniis hin qabu."
+          "body": "Barruun dubbisaa, gaaffiiwwanii fi ibsi mallattoolee tiraafikaa kitaaba barnoota konkolaachiftootaa Abbaan Taayitaa Geejjibaa Federaalaa bara 2008 A.L.I. qopheessee fi seeraa fi mallattoolee tiraafikaa Itoophiyaa keessatti fayyadaman irratti hundaa'u; jechoota keenyaanis barreeffaman. Abbaa Taayitichaa hojii isaatiif ni galateeffanna. ZEY Drive gargaarsa qo'annoo walabaa ti; Abbaa Taayitichaa ykn qaama mootummaa biraa kamiinuu wal hin qabatu, deeggarsa isaaniis hin qabu."
         },
         {
           "title": "Bocquubee",
@@ -989,7 +989,7 @@
     },
     "deletion": {
       "title": "Herrega haquu",
-      "intro": "Herrega Zey Drive kee yeroo kamiyyuu haquu dandeessa.",
+      "intro": "Herrega ZEY Drive kee yeroo kamiyyuu haquu dandeessa.",
       "sections": [
         {
           "title": "Fayyadamtoota galmaa'an",
@@ -1569,11 +1569,42 @@
   },
   "sources": {
     "title": "Maddaa fi beeksisa",
-    "disclaimer": "Zey Drive gargaarsa qo'annoo dhuunfaa walabaa ti. Appii ykn weebsaayitii mootummaa miti; qaama mootummaa kamiyyuu bakka hin bu'u.",
+    "disclaimer": "ZEY Drive gargaarsa qo'annoo dhuunfaa walabaa ti. Appii ykn weebsaayitii mootummaa miti; qaama mootummaa kamiyyuu bakka hin bu'u.",
     "intro": "Barnoonni isaa kitaaba barnoota konkolaachiftootaa Abbaan Taayitaa Geejjibaa Federaalaa bara 2008 A.L.I. qopheesse irratti hundaa'a; jechoota keenyaan barreeffame. Seerri tiraafikaa fi hayyama konkolaachisummaa weebsaayitii Ministeera Haqaa irratti maxxanfama; asitti mirkaneeffachuu dandeessa. Garaagarummaan yoo jiraate, seerichatu hojii irra oola.",
     "traffic": "To'annoo tiraafikaa: Dambii Lakk. 557/2024",
     "transport": "Geejjiba daandii: Labsii Lakk. 1274/2022",
     "licence": "Hayyama konkolaachisaa: Labsii Lakk. 1074/2018",
     "publisher": "Ministeera Haqaa · justice.gov.et"
+  },
+  "report": {
+    "title": "Rakkoo gabaasaa",
+    "subtitle": "Dogoggora ykn waan hin hojjenne argitaniirtuu? Nutti himaa, ni ilaalla.",
+    "link": "Rakkoo gabaasaa",
+    "categoryLabel": "Waa'ee maaliiti?",
+    "categories": {
+      "INCORRECT_ANSWER": "Deebii dogoggoraa",
+      "UNCLEAR_QUESTION": "Gaaffii ifa hin taane",
+      "TRANSLATION_ERROR": "Dogoggora hiikkaa",
+      "CONTENT_ERROR": "Dogoggora kitaabaa ykn mallattoo irraa",
+      "TECHNICAL_ERROR": "Appiin hin hojjetu",
+      "PAYMENT": "Kaffaltii",
+      "ACCOUNT": "Herrega koo",
+      "SUGGESTION": "Yaada",
+      "OTHER": "Kan biraa"
+    },
+    "aboutQuestion": "Waa'ee gaaffii lakk. {{id}}",
+    "descriptionLabel": "Maaltu ta’e?",
+    "descriptionPlaceholder": "Rakkoo sana fi eessatti akka argitan barreessaa",
+    "contactLabel": "Bilbila ykn imeelii (yoo barbaaddan)",
+    "contactHint": "Odeeffannoo dabalataa yoo barbaanne akka isin gaafannuuf.",
+    "submit": "Ergi",
+    "sending": "Ergaa jira…",
+    "categoryRequired": "Maaloo tokko filadhaa.",
+    "descriptionRequired": "Maaloo rakkicha barreessaa.",
+    "failed": "Gabaasni keessan hin ergamne. Maaloo irra deebi’aa yaalaa.",
+    "tooMany": "Gabaasa baay’ee ergitaniirtu. Maaloo booda yaalaa.",
+    "successTitle": "Galatoomaa",
+    "successBody": "Gabaasni keessan nu gaheera. Lakkoofsi isaa #{{id}}.",
+    "done": "Deebi’i"
   }
 }

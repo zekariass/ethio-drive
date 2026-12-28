@@ -469,6 +469,8 @@
     "leaderboardLinkHint": "ከሌሎች ተማሪዎች ጋር ያለዎትን ደረጃ ይመልከቱ",
     "contactLink": "እገዛ እና ግንኙነት",
     "contactLinkHint": "ስለ አካውንትዎ ወይም ክፍያ ጥያቄዎች",
+    "reportLink": "ችግር ያሳውቁ",
+    "reportLinkHint": "ስህተት ወይም የማይሰራ ነገር ይንገሩን",
     "logoutTitle": "መውጣት ይፈልጋሉ?",
     "logoutBody": "እድገትዎ ተቀምጧል። በማንኛውም ጊዜ ተመልሰው መግባት ይችላሉ።"
   },
@@ -593,7 +595,8 @@
     "accountDeletion": "መለያ ሰርዝ",
     "rights": "መብቱ በሕግ የተጠበቀ ነው።",
     "madeIn": "በአዲስ አበባ፣ ኢትዮጵያ የተሠራ",
-    "partners": "አጋር ይሁኑ"
+    "partners": "አጋር ይሁኑ",
+    "reportProblem": "ችግር ያሳውቁ"
   },
   "store": {
     "getItOn": "ያውርዱ ከ",
@@ -948,7 +951,7 @@
   },
   "authCommon": {
     "brandName": "ዜይ ድራይቭ",
-    "brandNameAlt": "Zey Drive",
+    "brandNameAlt": "ZEY Drive",
     "panelTitle": "የመንጃ ፈቃድ ፈተናዎን በልበ ሙሉነት ይለፉ",
     "panelSubtitle": "በቋንቋዎ ያጥኑ፣ እንደ ፈተናው በተዘጋጁ ጥያቄዎች ይለማመዱ፣ እድገትዎንም ይከታተሉ።",
     "panelPoint1": "እንደ እውነተኛው ፈተና የተዘጋጁ የልምምድ ጥያቄዎች",
@@ -1704,5 +1707,39 @@
     "transport": "የመንገድ ትራንስፖርት፦ አዋጅ ቁጥር 1274/2014",
     "licence": "የአሽከርካሪ ፈቃድ፦ አዋጅ ቁጥር 1074/2010",
     "publisher": "የፍትሕ ሚኒስቴር · justice.gov.et"
+  },
+  "reportProblem": {
+    "title": "ችግር ያሳውቁ",
+    "subtitle": "ስህተት ወይም የማይሰራ ነገር አይተዋል? ይንገሩን፤ እንመለከተዋለን።",
+    "link": "ችግር ያሳውቁ",
+    "categoryLabel": "ስለ ምንድን ነው?",
+    "categoryPlaceholder": "ይምረጡ",
+    "categories": {
+      "INCORRECT_ANSWER": "የተሳሳተ መልስ",
+      "UNCLEAR_QUESTION": "ግልጽ ያልሆነ ጥያቄ",
+      "TRANSLATION_ERROR": "የትርጉም ስህተት",
+      "CONTENT_ERROR": "በመጽሐፍ ወይም በምልክት ላይ ስህተት",
+      "TECHNICAL_ERROR": "ድረ-ገጹ ወይም መተግበሪያው አይሰራም",
+      "PAYMENT": "ክፍያ",
+      "ACCOUNT": "መለያዬ",
+      "SUGGESTION": "አስተያየት",
+      "OTHER": "ሌላ"
+    },
+    "aboutQuestion": "ስለ ጥያቄ ቁጥር {id}",
+    "descriptionLabel": "ምን ተፈጠረ?",
+    "descriptionPlaceholder": "ችግሩን እና የት እንዳዩት ይጻፉ",
+    "contactLabel": "ስልክ ወይም ኢሜይል (ከፈለጉ)",
+    "contactHint": "ተጨማሪ መረጃ ካስፈለገን እንድንጠይቅዎ።",
+    "submit": "ላክ",
+    "sending": "በመላክ ላይ…",
+    "categoryRequired": "እባክዎ ይምረጡ።",
+    "descriptionRequired": "እባክዎ ችግሩን ይጻፉ።",
+    "failed": "ሪፖርትዎ አልተላከም። እባክዎ እንደገና ይሞክሩ።",
+    "tooMany": "ብዙ ሪፖርቶች ልከዋል። እባክዎ ቆይተው ይሞክሩ።",
+    "successTitle": "እናመሰግናለን",
+    "successBody": "ሪፖርትዎ ደርሶናል። ቁጥሩ #{id} ነው።",
+    "another": "ሌላ ችግር ያሳውቁ",
+    "needReply": "መልስ ይፈልጋሉ?",
+    "needReplyLink": "ወደ እገዛ እና ድጋፍ ይጻፉ"
   }
 }

@@ -18,6 +18,7 @@ import {
   Text,
   type OptionState,
 } from "@/components/ui";
+import { ReportQuestionLink } from "@/components/report/ReportQuestionLink";
 import { QuestionImage } from "@/components/media/QuestionImage";
 import { MarkdownView } from "@/components/markdown/MarkdownView";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
@@ -221,6 +222,8 @@ export function MockAnswersScreen() {
             onPress={() => navigation.navigate("SectionReader", { sectionId: q.primarySection!.id })}
           />
         ) : null}
+
+        <ReportQuestionLink questionId={q.id} page="MockAnswers" />
       </ScrollView>
     </Screen>
   );

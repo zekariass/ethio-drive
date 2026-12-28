@@ -1,6 +1,6 @@
 import { cn } from '@/lib/utils';
 
-/** Zey Drive mark: a steering wheel in the flag's colours with a road through it (store-assets/brand). */
+/** ZEY Drive mark: a steering wheel in the flag's colours with a road through it (store-assets/brand). */
 export function LogoMark({ className }: { className?: string }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element -- a small static SVG, nothing to optimise
@@ -20,7 +20,7 @@ export function Logo({ className, markClassName, showAmharic = true }: LogoProps
     <span className={cn('inline-flex items-center gap-2.5', className)}>
       <LogoMark className={markClassName} />
       <span className="flex flex-col leading-none">
-        <span className="text-base font-bold tracking-tight text-foreground">Zey Drive</span>
+        <span className="text-base font-bold tracking-tight text-foreground">ZEY Drive</span>
         {showAmharic && <span className="mt-1 text-[11px] font-semibold text-muted-foreground">ዜይ ድራይቭ</span>}
       </span>
     </span>

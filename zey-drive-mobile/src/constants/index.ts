@@ -24,7 +24,7 @@ const appJson = require("../../app.json");
 export const APP_VERSION: string = appJson?.expo?.version ?? "1.0.0";
 
 // ── Brand & links ───────────────────────────────────────────────────────
-export const APP_NAME = "Zey Drive";
+export const APP_NAME = "ZEY Drive";
 export const APP_NAME_AM = "ዜይ ድራይቭ";
 export const SUPPORT_EMAIL = "support@zeydrive.com";
 export const WEBSITE_URL = "https://www.zeydrive.com";

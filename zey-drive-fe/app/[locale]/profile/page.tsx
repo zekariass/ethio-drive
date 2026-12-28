@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import {
-  CalendarDays, Car, ChevronRight, Flag, LogOut, Mail, MapPin, MessageSquare, Settings, ShieldCheck, Trophy,
+  CalendarDays, Car, ChevronRight, Flag, LogOut, Mail, MapPin, MessageSquare, MessageSquareWarning, Settings, ShieldCheck, Trophy,
   type LucideIcon,
 } from 'lucide-react'
 import { Link, useRouter } from '@/i18n/routing'
@@ -78,6 +78,7 @@ export default function ProfilePage() {
     { href: '/practice/flags', icon: Flag, label: t('flaggedLink'), hint: t('flaggedLinkHint') },
     { href: '/leaderboard', icon: Trophy, label: t('leaderboardLink'), hint: t('leaderboardLinkHint') },
     { href: '/contact', icon: MessageSquare, label: t('contactLink'), hint: t('contactLinkHint') },
+    { href: '/report', icon: MessageSquareWarning, label: t('reportLink'), hint: t('reportLinkHint') },
   ]
 
   const renderStats = () => {

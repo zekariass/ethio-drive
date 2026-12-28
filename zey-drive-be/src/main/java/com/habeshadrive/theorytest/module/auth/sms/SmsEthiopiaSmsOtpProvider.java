@@ -45,7 +45,7 @@ public class SmsEthiopiaSmsOtpProvider implements SmsOtpProvider {
     @Value("${app.sms.sms-ethiopia.api-key:}")
     private String apiKey;
 
-    @Value("${app.sms.otp-message-template:Your Zey Drive code is {otp}. It expires in 10 minutes. Do not share it.}")
+    @Value("${app.sms.otp-message-template:Your ZEY Drive code is {otp}. It expires in 10 minutes. Do not share it.}")
     private String messageTemplate;
 
     @Override

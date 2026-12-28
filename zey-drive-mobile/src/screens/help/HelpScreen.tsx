@@ -2,7 +2,7 @@ import { forwardRef, useRef, type ReactNode } from "react";
 import { Linking, View, type TextInput as RNTextInput } from "react-native";
 import { useTranslation } from "react-i18next";
 import { useNavigation } from "@react-navigation/native";
-import { CircleCheck, CircleX, Headset, Info, Mail, MessagesSquare, Send, UserCheck } from "lucide-react-native";
+import { CircleCheck, CircleX, Headset, Info, Mail, MessageSquareWarning, MessagesSquare, Send, UserCheck } from "lucide-react-native";
 import {
   Button,
   Card,
@@ -124,6 +124,12 @@ export function HelpScreen() {
             />
           ) : null}
           <ListItem
+            icon={MessageSquareWarning}
+            title={t("report.link")}
+            onPress={() => navigation.navigate("ReportProblem", { page: "Help" })}
+            divider
+          />
+          <ListItem
             icon={Mail}
             title={t("help.emailUs")}
             subtitle={SUPPORT_EMAIL}
@@ -233,7 +239,7 @@ interface ContactFieldProps extends TextInputProps {
   hint?: ReactNode;
 }
 
-const ContactField = forwardRef<RNTextInput, ContactFieldProps>(function ContactField(
+export const ContactField = forwardRef<RNTextInput, ContactFieldProps>(function ContactField(
   { label, error, hint, multiline, className, ...rest },
   ref,
 ) {

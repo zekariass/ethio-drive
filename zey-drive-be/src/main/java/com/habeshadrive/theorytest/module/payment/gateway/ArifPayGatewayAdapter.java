@@ -167,11 +167,11 @@ public class ArifPayGatewayAdapter implements OnlinePaymentGatewayAdapter {
         body.put(F.EXPIRE_DATE, formatExpireDate(expires));
 
         Map<String, Object> item = new LinkedHashMap<>();
-        item.put(F.ITEM_NAME, request.getPackageName() != null ? request.getPackageName() : "Zey Drive");
+        item.put(F.ITEM_NAME, request.getPackageName() != null ? request.getPackageName() : "ZEY Drive");
         item.put(F.ITEM_QUANTITY, 1);
         item.put(F.ITEM_PRICE, price);
         item.put(F.ITEM_DESCRIPTION, request.getPackageDescription() != null && !request.getPackageDescription().isBlank()
-                ? request.getPackageDescription() : (request.getPackageName() != null ? request.getPackageName() : "Zey Drive"));
+                ? request.getPackageDescription() : (request.getPackageName() != null ? request.getPackageName() : "ZEY Drive"));
         body.put(F.ITEMS, List.of(item));
         body.put(F.LANG, props.getLang());
         if (props.getPaymentMethods() != null && !props.getPaymentMethods().isEmpty()) {

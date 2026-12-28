@@ -153,7 +153,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
     <div className="min-h-dvh bg-background text-foreground">
       {/* Desktop sidebar */}
       <aside className="fixed inset-y-0 left-0 z-30 hidden w-[272px] flex-col border-r border-border bg-card px-4 py-5 lg:flex">
-        <Link href="/practice" className="mb-6 px-2" aria-label="Zey Drive">
+        <Link href="/practice" className="mb-6 px-2" aria-label="ZEY Drive">
           <Logo />
         </Link>
         <div className="min-h-0 flex-1 overflow-y-auto">
@@ -172,7 +172,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
           >
             <Menu className="size-5" />
           </button>
-          <Link href="/practice" className="lg:hidden" aria-label="Zey Drive">
+          <Link href="/practice" className="lg:hidden" aria-label="ZEY Drive">
             <Logo showAmharic={false} markClassName="size-8" />
           </Link>
 

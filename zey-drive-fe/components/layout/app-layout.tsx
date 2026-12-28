@@ -13,7 +13,7 @@ import { PublicShell } from './public-shell';
 /** Pages anyone can open, rendered without the app shell. */
 const publicRoutes = [
   '/', '/login', '/register', '/password/forgot-password', '/password/reset-password',
-  '/privacy', '/terms', '/cookies', '/contact', '/contact/track', '/account-deletion',
+  '/privacy', '/terms', '/cookies', '/contact', '/contact/track', '/report', '/account-deletion',
 ];
 /** Pages anyone can open; signed-in users see them inside the app shell. */
 /** Public pages without their own chrome: wrapped in the public header and footer here. */

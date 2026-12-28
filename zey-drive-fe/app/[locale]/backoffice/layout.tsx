@@ -5,22 +5,23 @@ import { Link, usePathname, useRouter } from '@/i18n/routing'
 import {
   LayoutDashboard, FolderTree, BookOpen, FileQuestion, OctagonAlert, Images, Gauge, PackageOpen, Rocket, Languages,
   Timer, CreditCard, Receipt, TrendingUp, Users, Settings, ArrowLeft, Menu, X, type LucideIcon, Landmark, MessageSquare,
-  ClipboardCheck, BadgePercent } from 'lucide-react'
+  ClipboardCheck, BadgePercent, Bug } from 'lucide-react'
 
 import { useAuthStore } from '@/lib/store'
-import { useReviewSummary } from '@/lib/admin/staff'
+import { useNewIssueCount, useReviewSummary } from '@/lib/admin/staff'
 import { useMounted } from '@/lib/hooks/use-mounted'
 import { cn } from '@/lib/utils'
 import { LogoMark } from '@/components/brand/logo'
 import { ThemeToggle } from '@/components/layout/theme-toggle'
 import { Toaster } from '@/components/ui/toaster'
 
-interface NavItem { label: string; href: string; icon: LucideIcon; adminOnly?: boolean; coOwner?: boolean; exact?: boolean; badge?: 'review' }
+interface NavItem { label: string; href: string; icon: LucideIcon; adminOnly?: boolean; coOwner?: boolean; exact?: boolean; badge?: 'review' | 'issues' }
 interface NavGroup { label: string; items: NavItem[]; adminOnly?: boolean }
 
-/** Information architecture (W-2). DATA_ENTRY sees the Content group only, minus admin-only tools; CO_OWNER also sees the items marked coOwner. */
+/** Information architecture (W-2). DATA_ENTRY sees Issues and Content, minus admin-only tools; CO_OWNER also sees the items marked coOwner. */
 const NAV: NavGroup[] = [
   { label: 'Overview', adminOnly: true, items: [{ label: 'Dashboard', href: '/backoffice', icon: LayoutDashboard, exact: true }] },
+  { label: 'Tracking', items: [{ label: 'Issues', href: '/backoffice/issues', icon: Bug, badge: 'issues' }] },
   {
     label: 'Content',
     items: [
@@ -87,6 +88,7 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
   // Pending review indicator (admins): questions waiting for approval + live staff edits to check.
   const review = useReviewSummary(isMounted && isAuthenticated && isAdmin)
   const pendingReview = review?.total ?? 0
+  const newIssues = useNewIssueCount(isMounted && isAuthenticated && (isAdmin || isCoOwner))
 
   useEffect(() => {
     if (!isMounted) return
@@ -130,6 +132,15 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
                       {pendingReview > 99 ? '99+' : pendingReview}
                     </span>
                   )}
+                  {i.badge === 'issues' && newIssues > 0 && (
+                    <span
+                      className="ms-auto inline-flex min-w-5 items-center justify-center rounded-full bg-highlight px-1.5 text-[11px] font-bold tabular-nums text-highlight-foreground"
+                      title={`${newIssues} new`}
+                      aria-label={`${newIssues} new issues`}
+                    >
+                      {newIssues > 99 ? '99+' : newIssues}
+                    </span>
+                  )}
                 </Link>
               )
             })}
@@ -143,7 +154,7 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
     <div className="flex items-center gap-3 border-b border-border px-5 py-4">
       <LogoMark className="size-9 shrink-0" />
       <div className="min-w-0 leading-tight">
-        <p className="text-sm font-bold">Zey Drive</p>
+        <p className="text-sm font-bold">ZEY Drive</p>
         <p className="text-xs text-muted-foreground">Back office{isDataEntry ? ' · Content' : isCoOwner ? ' · Co-owner' : ''}</p>
       </div>
     </div>

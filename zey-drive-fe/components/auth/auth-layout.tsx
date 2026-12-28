@@ -42,7 +42,7 @@ export function AuthLayout({ title, subtitle, icon, footer, showBrandPanel = fal
   )
 }
 
-/** Brand panel for large screens: what learners get from Zey Drive. */
+/** Brand panel for large screens: what learners get from ZEY Drive. */
 function AuthBrandPanel() {
   const t = useTranslations('authCommon')
   const points = [t('panelPoint1'), t('panelPoint2'), t('panelPoint3')]

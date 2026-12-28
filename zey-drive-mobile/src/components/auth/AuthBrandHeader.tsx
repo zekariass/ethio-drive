@@ -8,9 +8,9 @@ import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 export interface AuthBrandHeaderProps {
   title: string;
   subtitle?: string;
-  /** Icon in the emerald tile. Left out: the Zey Drive logo. */
+  /** Icon in the emerald tile. Left out: the ZEY Drive logo. */
   icon?: LucideIcon;
-  /** Show the "ዜይ ድራይቭ / Zey Drive" wordmark under the tile (default true). */
+  /** Show the "ዜይ ድራይቭ / ZEY Drive" wordmark under the tile (default true). */
   showWordmark?: boolean;
   className?: string;
 }

@@ -32,7 +32,7 @@ public class AfromessageSmsOtpProvider implements SmsOtpProvider {
     @Value("${app.sms.afromessage.sender-id:}")
     private String senderId;
 
-    @Value("${app.sms.otp-message-template:Your Zey Drive verification code is: {otp}}")
+    @Value("${app.sms.otp-message-template:Your ZEY Drive verification code is: {otp}}")
     private String messageTemplate;
 
     @Override

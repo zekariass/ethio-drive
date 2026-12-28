@@ -30,7 +30,7 @@ public class ChapaGatewayAdapter implements OnlinePaymentGatewayAdapter {
     @Value("${app.billing.chapa.webhook-secret:}")
     private String webhookSecret;
 
-    @Value("${app.billing.chapa.title:Zey Drive}")
+    @Value("${app.billing.chapa.title:ZEY Drive}")
     private String defaultTitle;
 
     @Override

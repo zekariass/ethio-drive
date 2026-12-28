@@ -11,6 +11,7 @@ import type { AnswerState } from '@/components/learning/answer-option'
 import { QuestionBody } from '@/components/learning/question-body'
 import { ExplanationCard } from '@/components/learning/explanation-card'
 import { ImageLightbox } from '@/components/mock-test/image-lightbox'
+import { ReportQuestionButton } from '@/components/report/report-question-button'
 import { ProgressRing } from '@/components/common/progress-ring'
 import { EmptyState, ErrorState } from '@/components/common/state-views'
 import { Button } from '@/components/ui/button'
@@ -120,6 +121,7 @@ function PracticeRunner() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (!question || finished || e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return
+      if ((e.target as HTMLElement | null)?.closest?.('[role="dialog"], [role="listbox"]')) return // the report form
       const n = Number(e.key)
       if (n >= 1 && n <= question.options.length && !answered) { void choose(question.options[n - 1]); return }
       if ((e.key === 'Enter' || e.key === 'ArrowRight') && answered) { e.preventDefault(); next() }
@@ -229,6 +231,7 @@ function PracticeRunner() {
             <Flag className={cn('size-4', isFlagged && 'fill-current')} />
             {isFlagged ? t('unflag') : t('flag')}
           </button>
+          <ReportQuestionButton key={question.id} questionId={question.id} />
           {answered && (
             <span className={cn('ml-auto inline-flex items-center gap-1.5 text-sm font-bold', answered.result.isCorrect ? 'text-success' : 'text-destructive')}>
               {answered.result.isCorrect ? <CheckCircle2 className="size-4" /> : <XCircle className="size-4" />}

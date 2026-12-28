@@ -1,7 +1,7 @@
 "use client"
 
 import { useTranslations } from 'next-intl'
-import { ArrowRight, CircleHelp, Mail, Search } from 'lucide-react'
+import { ArrowRight, CircleHelp, Mail, MessageSquareWarning, Search } from 'lucide-react'
 import { Link } from '@/i18n/routing'
 import { APP_LINKS } from '@/lib/config/app-links'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
@@ -10,6 +10,7 @@ import { Separator } from '@/components/ui/separator'
 /** Other ways to get help: email, FAQ and (optionally) ticket tracking. */
 export function SupportSideCard({ showTrack = true }: { showTrack?: boolean }) {
   const t = useTranslations('contactPage.side')
+  const tr = useTranslations('reportProblem')
 
   const itemClass = 'flex gap-3'
   const iconClass = 'flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary-soft text-primary-soft-foreground'
@@ -40,6 +41,18 @@ export function SupportSideCard({ showTrack = true }: { showTrack?: boolean }) {
             <p className="text-sm text-muted-foreground">{t('faqBody')}</p>
             <Link href="/#faq" className={linkClass}>
               {t('faqCta')}
+              <ArrowRight className="size-4" />
+            </Link>
+          </div>
+        </div>
+        <Separator />
+        <div className={itemClass}>
+          <span className={iconClass}><MessageSquareWarning className="size-5" /></span>
+          <div className="min-w-0">
+            <p className="font-semibold">{tr('link')}</p>
+            <p className="text-sm text-muted-foreground">{tr('subtitle')}</p>
+            <Link href="/report" className={linkClass}>
+              {tr('link')}
               <ArrowRight className="size-4" />
             </Link>
           </div>

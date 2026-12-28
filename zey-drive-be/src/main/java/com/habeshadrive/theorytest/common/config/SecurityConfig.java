@@ -88,13 +88,16 @@ public class SecurityConfig {
                         // Guest contact endpoints (no authentication required)
                         .requestMatchers("/api/v1/guest/contact/**").permitAll()
                         
+                        // "Report a problem" (website and app); signing in is optional and it is rate limited
+                        .requestMatchers(HttpMethod.POST, "/api/v1/issues").permitAll()
+
                         // Admin endpoints. Content staff (DATA_ENTRY) reach the content API and the lists its
                         // pages read; everything else (users, billing, payment methods, packages, entitlements,
                         // support, settings…) is ADMIN only. The controllers repeat these rules in @PreAuthorize
                         // (AdminRoleRulesTest checks them), and the content API narrows DATA_ENTRY further.
                         // A co-owner is content staff (ROLE_DATA_ENTRY too) who may also: read the revenue totals,
                         // read payments and approve or reject waiting ones, read the payment methods, answer support
-                        // messages and issue reports, and manage referrals. Nothing else under /admin.
+                        // messages, and manage referrals. All staff work with the issue list. Nothing else under /admin.
                         .requestMatchers("/api/v1/admin/content/**").hasAnyRole("ADMIN", "DATA_ENTRY")
                         .requestMatchers(HttpMethod.GET, "/api/v1/admin/languages/**",
                                 "/api/v1/admin/licence-categories/**").hasAnyRole("ADMIN", "DATA_ENTRY")
@@ -103,8 +106,9 @@ public class SecurityConfig {
                                 "/api/v1/admin/billing/payment-settings").hasAnyRole("ADMIN", "CO_OWNER")
                         .requestMatchers(HttpMethod.POST, "/api/v1/admin/billing/payments/*/approve",
                                 "/api/v1/admin/billing/payments/*/reject").hasAnyRole("ADMIN", "CO_OWNER")
-                        .requestMatchers("/api/v1/admin/contact/**", "/api/v1/admin/report-issues/**",
+                        .requestMatchers("/api/v1/admin/contact/**",
                                 "/api/v1/admin/referrals/**").hasAnyRole("ADMIN", "CO_OWNER")
+                        .requestMatchers("/api/v1/admin/issues", "/api/v1/admin/issues/**").hasAnyRole("ADMIN", "CO_OWNER", "DATA_ENTRY")
                         .requestMatchers("/api/v1/admin/**").hasRole("ADMIN")
                         
                         // All other endpoints require authentication

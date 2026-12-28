@@ -1,4 +1,4 @@
-"""Makes the Zey Drive icons and Play feature graphics from mark.svg and mark-mono.svg (1024 x 1024, the
+"""Makes the ZEY Drive icons and Play feature graphics from mark.svg and mark-mono.svg (1024 x 1024, the
 wheel is a circle of radius 400 around the centre).
 
 Run from the repo root (needs Google Chrome, `pip install playwright pillow`,
@@ -21,8 +21,8 @@ NAVY, YELLOW = ("#16244A", "#0A1124"), "#FFC81F"
 LAUNCH = (0x0F, 0x19, 0x30)  # #0F1930: launch screens, also in app.json, SplashScreen.tsx and manifest.json
 MARK, MONO = (re.sub(r"^<svg[^>]*>|</svg>\s*$", "", (HERE / f).read_text(encoding="utf8")) for f in ("mark.svg", "mark-mono.svg"))
 TEXT = {
-    "en": ("Zey Drive", 78, "ዜይ ድራይቭ", ("Ethiopian driving theory", "learning app"), 31),
-    "am": ("ዜይ ድራይቭ", 72, "Zey Drive", ("የኢትዮጵያ የመንጃ ፈቃድ", "የንድፈ ሐሳብ መማሪያ መተግበሪያ"), 29),
+    "en": ("ZEY Drive", 78, "ዜይ ድራይቭ", ("Ethiopian driving theory", "learning app"), 31),
+    "am": ("ዜይ ድራይቭ", 72, "ZEY Drive", ("የኢትዮጵያ የመንጃ ፈቃድ", "የንድፈ ሐሳብ መማሪያ መተግበሪያ"), 29),
 }
 
 

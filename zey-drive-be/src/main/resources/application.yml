@@ -73,6 +73,8 @@ app:
     # have their own per-phone / per-IP limits (app.sms.otp-rate-limit-*).
     auth-requests-per-minute: ${APP_RATELIMIT_AUTHREQUESTSPERMINUTE:20}
     api-requests-per-minute: ${APP_RATELIMIT_APIREQUESTSPERMINUTE:100}
+    # "Report a problem" needs no account
+    issue-reports-per-hour: ${APP_RATELIMIT_ISSUEREPORTSPERHOUR:30}
   
   cloudflare:
     r2:
@@ -89,7 +91,7 @@ app:
       base-url: ${CHAPA_BASE_URL:https://api.chapa.co/v1}
       secret-key: ${CHAPA_SECRET_KEY}
       webhook-secret: ${CHAPA_WEBHOOK_SECRET}
-      title: ${CHAPA_TITLE:Zey Drive}
+      title: ${CHAPA_TITLE:ZEY Drive}
     # Payment modes can be switched off here (backend level) as well as in the database
     # (payment_channel_settings / backoffice Billing -> Payment methods). Both must be on.
     channels:
@@ -129,7 +131,7 @@ app:
     api-url: ${ZEPTOMAIL_API_URL:https://api.zeptomail.eu/v1.1/email}
     api-key: ${ZEPTOMAIL_API_KEY}
     from-email: ${ZEPTOMAIL_FROM_EMAIL:support@zeydrive.com}
-    from-name: ${ZEPTOMAIL_FROM_NAME:Zey Drive}
+    from-name: ${ZEPTOMAIL_FROM_NAME:ZEY Drive}
     support-to-email: ${ZEPTOMAIL_SUPPORT_TO_EMAIL:${ZEPTOMAIL_FROM_EMAIL:support@zeydrive.com}}
     domain: ${ZEPTOMAIL_DOMAIN:zeydrive.com}
     agent-alias: ${ZEPTOMAIL_AGENT_ALIAS}
@@ -168,7 +170,7 @@ app:
     otp-max-attempts: ${SMS_OTP_MAX_ATTEMPTS:5}
     otp-rate-limit-per-phone-per-hour: ${SMS_OTP_RATE_LIMIT_PER_PHONE:5}
     otp-rate-limit-per-ip-per-hour: ${SMS_OTP_RATE_LIMIT_PER_IP:20}
-    otp-message-template: "${SMS_OTP_MESSAGE_TEMPLATE:Your Zey Drive code is {otp}. It expires in 10 minutes. Do not share it.}"
+    otp-message-template: "${SMS_OTP_MESSAGE_TEMPLATE:Your ZEY Drive code is {otp}. It expires in 10 minutes. Do not share it.}"
     afromessage:
       base-url: ${AFROMESSAGE_BASE_URL:https://api.afromessage.com/api/send}
       token: ${AFROMESSAGE_TOKEN}

@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Zey Drive",
+    "appName": "ZEY Drive",
     "loading": "Loading...",
     "error": "Something went wrong",
     "retry": "Retry",
@@ -41,7 +41,7 @@
     "tagline": "Learn. Practise. Pass."
   },
   "jurisdiction": {
-    "empty": "Zey Drive is not available right now. Please try again later.",
+    "empty": "ZEY Drive is not available right now. Please try again later.",
     "fetchError": "Failed to load. Please try again.",
     "unavailableTitle": "Service unavailable"
   },
@@ -589,8 +589,8 @@
     "acknowledgements": "Acknowledgements",
     "faqTitle": "Frequently Asked Questions",
     "faq": {
-      "q1": "What is Zey Drive?",
-      "a1": "Zey Drive is an app that helps you prepare for the Ethiopian driving licence theory exam with the handbook, practice questions, traffic signs and mock tests.",
+      "q1": "What is ZEY Drive?",
+      "a1": "ZEY Drive is an app that helps you prepare for the Ethiopian driving licence theory exam with the handbook, practice questions, traffic signs and mock tests.",
       "q2": "How do I start practising?",
       "a2": "Open the Practice tab, choose a topic and answer questions at your own pace. You see the correct answer and an explanation straight away.",
       "q3": "What is a mock test?",
@@ -601,7 +601,7 @@
       "a5": "Email us at support@zeydrive.com or use the contact form under Profile → Help & contact."
     },
     "companyTagline": "Learn. Practise. Pass.",
-    "about": "Zey Drive helps you prepare for the Ethiopian driving licence theory exam with the driver-training handbook, practice questions, traffic signs and timed mock tests. The study content is in Amharic; the menus are in Amharic, Afaan Oromoo, Tigrinya and English.",
+    "about": "ZEY Drive helps you prepare for the Ethiopian driving licence theory exam with the driver-training handbook, practice questions, traffic signs and timed mock tests. The study content is in Amharic; the menus are in Amharic, Afaan Oromoo, Tigrinya and English.",
     "contact": "Contact",
     "contactEmail": "Email us",
     "website": "Website",
@@ -686,8 +686,8 @@
     "language": "Language",
     "appearance": "Appearance",
     "help": "Help & contact",
-    "share": "Share Zey Drive",
-    "about": "About Zey Drive"
+    "share": "Share ZEY Drive",
+    "about": "About ZEY Drive"
   },
   "share": {
     "message": "Check out {{appName}} — the best app to prepare for your driving theory exam!",
@@ -738,7 +738,7 @@
       "empty": "You have not sent any messages yet.",
       "loadFailed": "Could not load your messages.",
       "you": "You",
-      "support": "Zey Drive support",
+      "support": "ZEY Drive support",
       "replyPlaceholder": "Type your reply…",
       "sendReply": "Send reply",
       "replyFailed": "Your reply wasn't sent. Please try again.",
@@ -848,7 +848,7 @@
     "updated": "Last updated: December 2026",
     "privacy": {
       "title": "Privacy Policy",
-      "intro": "This policy explains what information Zey Drive collects, why we collect it, and the choices you have. Zey Drive is operated in Ethiopia.",
+      "intro": "This policy explains what information ZEY Drive collects, why we collect it, and the choices you have. ZEY Drive is operated in Ethiopia.",
       "sections": [
         {
           "title": "Information we collect",
@@ -875,7 +875,7 @@
         },
         {
           "title": "Sharing",
-          "body": "We do not sell your data. We share it only with service providers that help us run Zey Drive (SMS providers for verification codes, ArifPay for payments, cloud hosting, and crash reporting) and only as much as each service needs, or when Ethiopian law requires it."
+          "body": "We do not sell your data. We share it only with service providers that help us run ZEY Drive (SMS providers for verification codes, ArifPay for payments, cloud hosting, and crash reporting) and only as much as each service needs, or when Ethiopian law requires it."
         },
         {
           "title": "Offline use and storage",
@@ -895,7 +895,7 @@
         },
         {
           "title": "Young learners",
-          "body": "Zey Drive is meant for people preparing for a driving licence. If you are under 18, please use it with the permission of a parent or guardian."
+          "body": "ZEY Drive is meant for people preparing for a driving licence. If you are under 18, please use it with the permission of a parent or guardian."
         },
         {
           "title": "Changes and contact",
@@ -905,11 +905,11 @@
     },
     "terms": {
       "title": "Terms and Conditions",
-      "intro": "By using Zey Drive you agree to these terms. Please read them carefully.",
+      "intro": "By using ZEY Drive you agree to these terms. Please read them carefully.",
       "sections": [
         {
           "title": "The service",
-          "body": "Zey Drive is a study aid for the Ethiopian driving licence theory exam. It includes reading material based on the Ethiopian driver-training manual, practice questions, traffic signs and mock tests. It is not the licence exam, and passing a mock test does not guarantee that you will pass the licence exam."
+          "body": "ZEY Drive is a study aid for the Ethiopian driving licence theory exam. It includes reading material based on the Ethiopian driver-training manual, practice questions, traffic signs and mock tests. It is not the licence exam, and passing a mock test does not guarantee that you will pass the licence exam."
         },
         {
           "title": "Your account",
@@ -950,7 +950,7 @@
         },
         {
           "title": "Liability",
-          "body": "Zey Drive is provided as it is. As far as the law allows, we are not responsible for indirect losses or for the result of your exam."
+          "body": "ZEY Drive is provided as it is. As far as the law allows, we are not responsible for indirect losses or for the result of your exam."
         },
         {
           "title": "Changes and applicable law",
@@ -964,11 +964,11 @@
     },
     "acknowledgements": {
       "title": "Acknowledgements",
-      "intro": "Zey Drive is built with the help of the sources and open-source software below.",
+      "intro": "ZEY Drive is built with the help of the sources and open-source software below.",
       "sections": [
         {
           "title": "Course content",
-          "body": "The reading material, questions and traffic sign explanations are based on the drivers' training book prepared by Ethiopia's Federal Transport Authority (2008 E.C.) and the traffic rules and signs used in Ethiopia, rewritten in our own words. We thank the Authority for its work. Zey Drive is an independent study aid. It is not affiliated with or endorsed by the Authority or any other government body."
+          "body": "The reading material, questions and traffic sign explanations are based on the drivers' training book prepared by Ethiopia's Federal Transport Authority (2008 E.C.) and the traffic rules and signs used in Ethiopia, rewritten in our own words. We thank the Authority for its work. ZEY Drive is an independent study aid. It is not affiliated with or endorsed by the Authority or any other government body."
         },
         {
           "title": "Fonts",
@@ -986,7 +986,7 @@
     },
     "deletion": {
       "title": "Account deletion",
-      "intro": "You can delete your Zey Drive account at any time.",
+      "intro": "You can delete your ZEY Drive account at any time.",
       "sections": [
         {
           "title": "Registered users",
@@ -1566,11 +1566,42 @@
   },
   "sources": {
     "title": "Sources and disclaimer",
-    "disclaimer": "Zey Drive is an independent, private study aid. It is not a government app or website, and it does not represent any government entity.",
+    "disclaimer": "ZEY Drive is an independent, private study aid. It is not a government app or website, and it does not represent any government entity.",
     "intro": "The lessons are based on the drivers' training book prepared by Ethiopia's Federal Transport Authority (2008 E.C.), rewritten in our own words. The laws on traffic and driving licences are published by the Ministry of Justice. You can check them here. If something differs, the law applies.",
     "traffic": "Traffic control: Regulation No. 557/2024",
     "transport": "Road transport: Proclamation No. 1274/2022",
     "licence": "Driver's licence: Proclamation No. 1074/2018",
     "publisher": "Ministry of Justice · justice.gov.et"
+  },
+  "report": {
+    "title": "Report a problem",
+    "subtitle": "Seen a mistake or something that does not work? Tell us and we will look into it.",
+    "link": "Report a problem",
+    "categoryLabel": "What is it about?",
+    "categories": {
+      "INCORRECT_ANSWER": "Wrong answer",
+      "UNCLEAR_QUESTION": "Unclear question",
+      "TRANSLATION_ERROR": "Translation mistake",
+      "CONTENT_ERROR": "Mistake in the book or a sign",
+      "TECHNICAL_ERROR": "The app is not working",
+      "PAYMENT": "Payment",
+      "ACCOUNT": "My account",
+      "SUGGESTION": "Suggestion",
+      "OTHER": "Something else"
+    },
+    "aboutQuestion": "About question #{{id}}",
+    "descriptionLabel": "What happened?",
+    "descriptionPlaceholder": "Describe the problem and where you saw it",
+    "contactLabel": "Phone or email (optional)",
+    "contactHint": "So that we can ask you for more details.",
+    "submit": "Send report",
+    "sending": "Sending…",
+    "categoryRequired": "Please choose one.",
+    "descriptionRequired": "Please describe the problem.",
+    "failed": "Your report was not sent. Please try again.",
+    "tooMany": "You have sent many reports. Please try again later.",
+    "successTitle": "Thank you",
+    "successBody": "We have received your report. Its number is #{{id}}.",
+    "done": "Done"
   }
 }

@@ -17,7 +17,7 @@ export function PublicHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-5 sm:px-6">
-        <Link href="/" aria-label="Zey Drive">
+        <Link href="/" aria-label="ZEY Drive">
           <Logo />
         </Link>
         <nav className="ml-8 hidden items-center gap-1 md:flex">
@@ -68,6 +68,7 @@ export function PublicFooter() {
             <li><Link className="hover:text-foreground" href="/pricing">{t('pricing')}</Link></li>
             <li><Link className="hover:text-foreground" href="/#faq">{t('faq')}</Link></li>
             <li><Link className="hover:text-foreground" href="/contact">{t('contact')}</Link></li>
+            <li><Link className="hover:text-foreground" href="/report">{t('reportProblem')}</Link></li>
             <li><Link className="hover:text-foreground" href="/partner">{t('partners')}</Link></li>
           </ul>
         </div>
@@ -86,7 +87,7 @@ export function PublicFooter() {
       </div>
       <div className="border-t border-border">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <p>© {year} Zey Drive · {t('rights')}</p>
+          <p>© {year} ZEY Drive · {t('rights')}</p>
           <p>{t('madeIn')}</p>
         </div>
       </div>

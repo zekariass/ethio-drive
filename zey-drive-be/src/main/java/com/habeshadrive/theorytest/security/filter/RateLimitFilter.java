@@ -33,6 +33,13 @@ public class RateLimitFilter extends OncePerRequestFilter {
     private final Cache<String, Bucket> authBuckets = newBucketCache();
     private final Cache<String, Bucket> apiBuckets = newBucketCache();
 
+    // "Report a problem" needs no account, so it has its own hourly limit. Generous, because many phones
+    // share one carrier address.
+    @Value("${app.rate-limit.issue-reports-per-hour:30}")
+    private int issueReportsPerHour = 30;
+    private final Cache<String, Bucket> issueBuckets = Caffeine.newBuilder()
+            .expireAfterAccess(Duration.ofHours(1)).maximumSize(100_000).build();
+
     private static Cache<String, Bucket> newBucketCache() {
         return Caffeine.newBuilder().expireAfterAccess(Duration.ofMinutes(10)).maximumSize(200_000).build();
     }
@@ -54,7 +61,9 @@ public class RateLimitFilter extends OncePerRequestFilter {
             bucket = apiBuckets.get(clientIp, k -> createBucket(apiRequestsPerMinute));
         }
         
-        if (bucket.tryConsume(1)) {
+        boolean reportsIssue = "POST".equals(request.getMethod()) && path.equals("/api/v1/issues");
+        if (bucket.tryConsume(1)
+                && (!reportsIssue || issueBuckets.get(clientIp, k -> createIssueBucket()).tryConsume(1))) {
             filterChain.doFilter(request, response);
         } else {
             response.setStatus(429);
@@ -62,6 +71,11 @@ public class RateLimitFilter extends OncePerRequestFilter {
         }
     }
     
+    private Bucket createIssueBucket() {
+        Bandwidth limit = Bandwidth.classic(issueReportsPerHour, Refill.intervally(issueReportsPerHour, Duration.ofHours(1)));
+        return Bucket.builder().addLimit(limit).build();
+    }
+
     private Bucket createBucket(int requestsPerMinute) {
         Bandwidth limit = Bandwidth.classic(requestsPerMinute, Refill.intervally(requestsPerMinute, Duration.ofMinutes(1)));
         return Bucket.builder().addLimit(limit).build();

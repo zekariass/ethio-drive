@@ -4,6 +4,7 @@
  * Who does what in the back office, and the admin review queue.
  *
  * - ADMIN does everything.
+ * - All three log issues; ADMIN and CO_OWNER triage them.
  * - DATA_ENTRY writes questions (draft → in review; an admin approves), edits the wording and pictures of existing
  *   book sections and signs (live at once, an admin checks them afterwards) and uploads new pictures.
  * - CO_OWNER is DATA_ENTRY plus: revenue totals, approve or reject waiting payments (not their own, never another
@@ -56,6 +57,39 @@ export function useReviewSummary(enabled: boolean): ReviewSummary | null {
     };
   }, [enabled]);
   return enabled ? summary : null;
+}
+
+/** Issues nobody has picked up yet, for the menu badge. Refreshes like the review summary. */
+export function useNewIssueCount(enabled: boolean): number {
+  const [count, setCount] = React.useState(0);
+  React.useEffect(() => {
+    if (!enabled) return;
+    let cancelled = false;
+    const load = () => {
+      adminApi
+        .issues({ status: 'NEW', size: 1 })
+        .then((p) => !cancelled && setCount(p.totalElements))
+        .catch(() => undefined);
+    };
+    load();
+    const timer = window.setInterval(load, 60_000);
+    window.addEventListener('focus', load);
+    window.addEventListener(ISSUES_CHANGED_EVENT, load);
+    return () => {
+      cancelled = true;
+      window.clearInterval(timer);
+      window.removeEventListener('focus', load);
+      window.removeEventListener(ISSUES_CHANGED_EVENT, load);
+    };
+  }, [enabled]);
+  return enabled ? count : 0;
+}
+
+/** Fired on `window` after an issue is logged or changed. */
+export const ISSUES_CHANGED_EVENT = 'zd:issues-changed';
+
+export function notifyIssuesChanged() {
+  if (typeof window !== 'undefined') window.dispatchEvent(new Event(ISSUES_CHANGED_EVENT));
 }
 
 export const CHANGE_ENTITY_LABEL: Record<string, string> = {

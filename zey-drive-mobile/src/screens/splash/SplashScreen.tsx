@@ -16,7 +16,7 @@ const LOGO_SIZE = 200;
 
 /** Brand wordmark: fixed in every UI language. */
 const WORDMARK_AM = "ዜይ ድራይቭ";
-const WORDMARK_LATIN = "Zey Drive";
+const WORDMARK_LATIN = "ZEY Drive";
 
 const FADE_MS = 250;
 /** Progress fill duration; onReady fires when it completes (≈1 s total). */

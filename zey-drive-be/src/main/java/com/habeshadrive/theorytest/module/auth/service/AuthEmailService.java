@@ -21,7 +21,7 @@ public class AuthEmailService {
     @Value("${app.frontend.password-reset-path:/password/reset-password}")
     private String passwordResetPath;
     
-    @Value("${app.name:Zey Drive}")
+    @Value("${app.name:ZEY Drive}")
     private String appName;
     
     /**
@@ -84,7 +84,7 @@ public class AuthEmailService {
         try {
             emailService.sendTemplateEmail(
                 email,
-                "Reset your Zey Drive password",
+                "Reset your ZEY Drive password",
                 "password-reset",
                 variables
             );

@@ -139,6 +139,8 @@ export type RootStackParamList = {
   Settings: undefined;
   HelpScreen: undefined;
   SupportMessages: undefined;
+  /** "Report a problem", optionally about one question; `page` says where it was opened. */
+  ReportProblem: { questionId?: number; page?: string } | undefined;
   InfoScreen: undefined;
   PrivacyPolicy: undefined;
   TermsAndConditions: undefined;

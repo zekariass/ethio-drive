@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Zey Drive",
+    "appName": "ZEY Drive",
     "tagline": "Qormaata hayyama konkolaachisummaa kee ofitti amanamummaan darbi",
     "getStarted": "Amma jalqabi",
     "signIn": "Seeni",
@@ -106,8 +106,8 @@
     "startAgain": "Ammas jalqabi"
   },
   "pwa": {
-    "installTitle": "Zey Drive fe'i",
-    "installDescription": "Tuqaa tokkoon banuu fi akka appii fayyadamuuf, Zey Drive iskiriinii jalqabaa kee irratti dabali.",
+    "installTitle": "ZEY Drive fe'i",
+    "installDescription": "Tuqaa tokkoon banuu fi akka appii fayyadamuuf, ZEY Drive iskiriinii jalqabaa kee irratti dabali.",
     "benefit1": "Bilbila kee irraa battalumatti argadhu",
     "benefit2": "Interneetiin suuta yoo ta'ellee dafee bana",
     "benefit3": "Daataa fi kuusaa xiqqaa fayyadama",
@@ -117,12 +117,12 @@
     "iosStep1Suffix": "Qoodi (Share) tuqi",
     "iosStep2": "Itti aansuun \"Add to Home Screen\" (Iskiriinii jalqabaatti dabali) tuqi",
     "androidManual": "Baafata browser kee (⋮) banii \"Add to Home Screen\" ykn \"Install App\" tuqi.",
-    "alreadyInstalled": "Zey Drive meeshaa kee irratti dursee fe'ameera. Iskiriinii jalqabaa kee irraa bani!",
+    "alreadyInstalled": "ZEY Drive meeshaa kee irratti dursee fe'ameera. Iskiriinii jalqabaa kee irraa bani!",
     "dismiss": "Amma miti"
   },
   "meta": {
-    "appName": "Zey Drive",
-    "title": "Zey Drive: qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaa darbi",
+    "appName": "ZEY Drive",
+    "title": "ZEY Drive: qormaata tiyoorii hayyama konkolaachisummaa Itoophiyaa darbi",
     "description": "Kitaaba leenjii konkolaachiftootaa Itoophiyaa baradhu, gaaffilee akkaataa qormaataatiin shaakali, akkasumas qormaata fakkeenyaa yeroon daangeffame fudhadhu. Qabiyyeen barnootaa Afaan Amaaraatiin."
   },
   "nav": {
@@ -172,7 +172,8 @@
     "accountDeletion": "Herrega haqi",
     "rights": "Mirgi hundi seeraan eegamaadha.",
     "madeIn": "Finfinnee, Itoophiyaatti kan hojjetame",
-    "partners": "Michuu ta'i"
+    "partners": "Michuu ta'i",
+    "reportProblem": "Rakkoo gabaasaa"
   },
   "store": {
     "getItOn": "Irraa argadhu",
@@ -385,7 +386,7 @@
     "timeoutTitle": "Ammallee mirkaneessa eegaa jirra",
     "timeoutBody": "Akkuma kaffaltiin nu ga'een mirkaneessinee fayyadama kee ofumaan ni banna. Fuula kana cufuu dandeessa.",
     "signedOutTitle": "ArifPay kaffaltii fudhateera",
-    "signedOutBody": "Xumuruuf gara appii Zey Drive deebi'i. Akkuma kaffaltiin mirkanaa'een fayyadamni kee ofumaan ni banama.",
+    "signedOutBody": "Xumuruuf gara appii ZEY Drive deebi'i. Akkuma kaffaltiin mirkanaa'een fayyadamni kee ofumaan ni banama.",
     "missingTitle": "Kaffaltiin agarsiifamu hin jiru",
     "missingBody": "Lakkoofsa wabii kaffaltii hin arganne. Yoo kaffalte, fayyadamni kee ofumaan ni banama.",
     "reference": "Wabii",
@@ -395,7 +396,7 @@
     "tryAgain": "Irra deebi'ii yaali",
     "checkAgain": "Irra deebi'ii mirkaneessi",
     "signInToCheck": "Haala ilaaluuf seeni",
-    "openApp": "Appii Zey Drive bani",
+    "openApp": "Appii ZEY Drive bani",
     "needHelp": "Gargaarsa barbaaddaa?",
     "transaction": "Lakkoofsa daldalaa",
     "submitted": "Yeroo ergame"
@@ -457,7 +458,7 @@
       },
       "manual": {
         "q": "Qabiyyeen isaa eessaa dhufe?",
-        "a": "Barnoonni fi gaaffileen kitaaba leenjii konkolaachiftootaa Itoophiyaa kan qormaata tiyooriitiif qophaa'uuf tajaajilu irratti hundaa'u. Zey Drive gargaarsa qo'annoo dhuunfaa walabaa ti malee tajaajila mootummaa miti. Seerota isaanii weebsaayitii Ministeera Haqaa irratti dubbisuu dandeessa; geessituuwwan isaanii gara jala fuula kanaa jiru. Seerota haaraa yeroo hunda mana barumsaa konkolaachisummaa kee fi abbaa taayitaa geejjibaa irraa mirkaneeffadhu."
+        "a": "Barnoonni fi gaaffileen kitaaba leenjii konkolaachiftootaa Itoophiyaa kan qormaata tiyooriitiif qophaa'uuf tajaajilu irratti hundaa'u. ZEY Drive gargaarsa qo'annoo dhuunfaa walabaa ti malee tajaajila mootummaa miti. Seerota isaanii weebsaayitii Ministeera Haqaa irratti dubbisuu dandeessa; geessituuwwan isaanii gara jala fuula kanaa jiru. Seerota haaraa yeroo hunda mana barumsaa konkolaachisummaa kee fi abbaa taayitaa geejjibaa irraa mirkaneeffadhu."
       },
       "languages": {
         "q": "Afaanonni kamtu jiru?",
@@ -477,7 +478,7 @@
       }
     },
     "appEyebrow": "Appii mobaayilaa",
-    "appTitle": "Zey Drive of waliin qabadhu, interneetii malees",
+    "appTitle": "ZEY Drive of waliin qabadhu, interneetii malees",
     "appBody": "Appii Android fayyadamuun karaa irratti qo'adhu. Barnoonni, gaaffileen fi qormaanni fakkeenyaa daataa mobaayilaa malee hojjechuu itti fufu."
   },
   "home": {
@@ -635,7 +636,7 @@
     "forgotPassword": "Jecha icciitii irraanfattee?",
     "signingIn": "Seenaa jirta…",
     "signIn": "Seeni",
-    "noAccount": "Ammaaf Zey Drive hin fayyadamne?",
+    "noAccount": "Ammaaf ZEY Drive hin fayyadamne?",
     "createOne": "Herrega bilisaa uumi",
     "emailRequired": "Maaloo imeelii kee galchi.",
     "invalidEmail": "Imeeliin kun sirrii hin fakkaatu. Maaloo mirkaneeffadhu.",
@@ -889,6 +890,8 @@
     "leaderboardLinkHint": "Barattoota biroo waliin sadarkaa kee ilaali",
     "contactLink": "Gargaarsa fi quunnamtii",
     "contactLinkHint": "Gaaffilee herrega ykn kaffaltii kee ilaallatan",
+    "reportLink": "Rakkoo gabaasaa",
+    "reportLinkHint": "Dogoggora ykn waan hin hojjenne nutti himaa",
     "logoutTitle": "Ba'uu barbaaddaa?",
     "logoutBody": "Guddinni kee olkaa'ameera. Yeroo kamiyyuu irra deebitee seenuu dandeessa."
   },
@@ -947,7 +950,7 @@
     "premiumBadge": "Pireemiyeemii"
   },
   "authCommon": {
-    "brandName": "Zey Drive",
+    "brandName": "ZEY Drive",
     "brandNameAlt": "ዜይ ድራይቭ",
     "panelTitle": "Qormaata hayyama konkolaachisummaa kee ofitti amanamummaan darbi",
     "panelSubtitle": "Afaan keetiin qo'adhu, gaaffilee akkaataa qormaataatiin shaakali, guddina kees hordofi.",
@@ -1011,11 +1014,11 @@
     "redirecting": "Sekondii muraasa keessatti gara fuula seensaatti geeffamta…"
   },
   "accountDeletionPage": {
-    "title": "Herrega Zey Drive kee haquu",
-    "intro": "Herrega Zey Drive kee fi odeeffannoo isaa waliin walqabate akkamitti haquu akka dandeessu.",
+    "title": "Herrega ZEY Drive kee haquu",
+    "intro": "Herrega ZEY Drive kee fi odeeffannoo isaa waliin walqabate akkamitti haquu akka dandeessu.",
     "registeredTitle": "Fayyadamtoota galmaa'an",
-    "registeredBody": "Herrega kee appii Zey Drive keessatti iskiriinii Piroofaayilii irraa, ykn weebsaayitii irratti fuula Piroofaayilii irraa ofuma keetiin haquu dandeessa.",
-    "step1": "Appii ykn weebsaayitii Zey Drive banii seeni.",
+    "registeredBody": "Herrega kee appii ZEY Drive keessatti iskiriinii Piroofaayilii irraa, ykn weebsaayitii irratti fuula Piroofaayilii irraa ofuma keetiin haquu dandeessa.",
+    "step1": "Appii ykn weebsaayitii ZEY Drive banii seeni.",
     "step2": "Gara Piroofaayilii keetti deemi.",
     "step3": "Filannoo herrega haquu filadhu.",
     "step4": "Herrega kee haquu akka barbaaddu mirkaneessi.",
@@ -1150,7 +1153,7 @@
     },
     "conversation": "Haasaa",
     "you": "Ati",
-    "support": "Deeggarsa Zey Drive",
+    "support": "Deeggarsa ZEY Drive",
     "replyLabel": "Deebii dabali",
     "replyPlaceholder": "Deebii kee barreessi…",
     "sendReply": "Deebii ergi",
@@ -1170,15 +1173,15 @@
   },
   "termsPage": {
     "title": "Haalawwan Tajaajilaa",
-    "metaDescription": "Haalawwan yeroo Zey Drive, appii shaakala tiyoorii hayyama konkolaachisummaa Itoophiyaaf qophaa'e, fayyadamtan hojiirra oolan.",
-    "intro": "Haalawwan Tajaajilaa kun seerota Zey Drive fayyadamuuf barbaachisan ibsu; kunis herrega, karoorota fayyadamaa Premium, kaffaltii, maallaqa deebisuu fi appii mobaayilaa interneetii malee fayyadamuu ni dabalata. Herrega uumuu keessan ykn kaffaltii raawwachuu keessan dura, maaloo of eeggannoon dubbisaa.",
+    "metaDescription": "Haalawwan yeroo ZEY Drive, appii shaakala tiyoorii hayyama konkolaachisummaa Itoophiyaaf qophaa'e, fayyadamtan hojiirra oolan.",
+    "intro": "Haalawwan Tajaajilaa kun seerota ZEY Drive fayyadamuuf barbaachisan ibsu; kunis herrega, karoorota fayyadamaa Premium, kaffaltii, maallaqa deebisuu fi appii mobaayilaa interneetii malee fayyadamuu ni dabalata. Herrega uumuu keessan ykn kaffaltii raawwachuu keessan dura, maaloo of eeggannoon dubbisaa.",
     "sections": [
       {
         "id": "about",
-        "title": "Waa'ee Zey Drive fi Haalawwan kanaa",
+        "title": "Waa'ee ZEY Drive fi Haalawwan kanaa",
         "paragraphs": [
-          "Zey Drive (“Zey Drive”, “nuyi”, “keenya” ykn “nu”) tajaajila shaakala tiyoorii hayyama konkolaachisummaa barattoota konkolaachisummaa Itoophiyaa keessa jiraniif qophaa'eedha. Tajaajilli kun akka appii weebii fi akka appiiwwan mobaayilaa Android fi iOS'tti ni argama (walumaagalatti “Tajaajila” jedhamu).",
-          "Haalawwan Tajaajilaa kun (“Haalawwan”) isinii fi Zey Drive gidduutti walii galtee dirqisiisaa ta'e uumu. Herrega uumuun, karoora fayyadamaa bituun ykn karaa kamiinuu Tajaajila fayyadamuun, Haalawwan kana dubbistanii, hubattanii fi fudhachuu keessan ni mirkaneessitu. Yoo hin walii galle, maaloo Tajaajila hin fayyadaminaa."
+          "ZEY Drive (“ZEY Drive”, “nuyi”, “keenya” ykn “nu”) tajaajila shaakala tiyoorii hayyama konkolaachisummaa barattoota konkolaachisummaa Itoophiyaa keessa jiraniif qophaa'eedha. Tajaajilli kun akka appii weebii fi akka appiiwwan mobaayilaa Android fi iOS'tti ni argama (walumaagalatti “Tajaajila” jedhamu).",
+          "Haalawwan Tajaajilaa kun (“Haalawwan”) isinii fi ZEY Drive gidduutti walii galtee dirqisiisaa ta'e uumu. Herrega uumuun, karoora fayyadamaa bituun ykn karaa kamiinuu Tajaajila fayyadamuun, Haalawwan kana dubbistanii, hubattanii fi fudhachuu keessan ni mirkaneessitu. Yoo hin walii galle, maaloo Tajaajila hin fayyadaminaa."
         ]
       },
       {
@@ -1186,8 +1189,8 @@
         "title": "Madda qabiyyee fi walabummaa",
         "paragraphs": [
           "Barnoonni fi gaaffileen shaakalaa keenya kitaaba leenjii konkolaachiftootaa Itoophiyaa irratti kan hundaa'an yoo ta'u, akkaataa qormaata tiyooriitiin kan qophaa'ani dha. Gaaffilee shaakalaa keenya malee gaaffilee qormaatichaa miti.",
-          "Zey Drive tajaajila dhuunfaa walaba ta'eedha. Abbaa taayitaa mootummaa federaalaa ykn naannoo kamiinuu, biiroo geejjibaa, waajjira hayyama kennu ykn mana barumsaa konkolaachisummaa kamiinuu waliin walitti hidhamiinsa hin qabu; isaaniin hin raggaafamne; bakka isaanii bu'ees hin hojjetu.",
-          "Qabiyyeen sirrii fi kan yeroo isaa eege akka ta'u cimnee hojjenna; haa ta'u malee seeronni, kitaabni leenjii fi akkaataan qormaataa jijjiiramuu danda'u. Zey Drive meeshaa gargaarsa qo'annoo qofa. Kitaaba leenjii, leenjii konkolaachisummaa idilee ykn qormaaticha hin bakka bu'u; isa fayyadamuun qormaata kamiyyuu akka darbitan ykn hayyama akka argattan wabii hin kennu."
+          "ZEY Drive tajaajila dhuunfaa walaba ta'eedha. Abbaa taayitaa mootummaa federaalaa ykn naannoo kamiinuu, biiroo geejjibaa, waajjira hayyama kennu ykn mana barumsaa konkolaachisummaa kamiinuu waliin walitti hidhamiinsa hin qabu; isaaniin hin raggaafamne; bakka isaanii bu'ees hin hojjetu.",
+          "Qabiyyeen sirrii fi kan yeroo isaa eege akka ta'u cimnee hojjenna; haa ta'u malee seeronni, kitaabni leenjii fi akkaataan qormaataa jijjiiramuu danda'u. ZEY Drive meeshaa gargaarsa qo'annoo qofa. Kitaaba leenjii, leenjii konkolaachisummaa idilee ykn qormaaticha hin bakka bu'u; isa fayyadamuun qormaata kamiyyuu akka darbitan ykn hayyama akka argattan wabii hin kennu."
         ]
       },
       {
@@ -1230,7 +1233,7 @@
         "items": [
           "Kaffaltiiwwan toora interneetii michuu kaffaltii keenya ArifPay, kan Telebirr, CBE Birr, kaardii baankii fi malawwan kaffaltii biroo deeggaruun raawwatamu. Kaffaltiin keessan haalawwan ArifPay fi kan mala kaffaltii filattanii jalas ni kufa.",
           "Akkasumas maallaqa kallattiin gara herrega Telebirr ykn baankii keenyaatti ergitanii, odeeffannoo nagahee keessanii (fakkeenyaaf lakkoofsa daldalaa) appii ykn weebsaayitii irratti galchuu dandeessu. Nagahee kana karaa dhiyeessaa mirkaneessaa nagahee keenyaatiin, yoo ofumaan mirkaneessuun hin danda'amne immoo hojjettoota keenyaan ni mirkaneessina. Karoorri keessan kan hojii jalqabu erga kaffaltiin mirkanaa'ee booda; mirkaneessi hojjettootaan godhamu yeroo muraasa fudhachuu danda'a. Gatii karoorichaa sirrii ta'e gara herrega nuti isinitti agarsiifnuutti erguu qabdu; nagaheen gara herrega biraatti ergame, hanga adda ta'e qabu ykn kaffaltii biraaf duraan itti fayyadamame fudhatama hin qabu.",
-          "Zey Drive lakkoofsa kaardii keessan guutuu, PIN waalleetii mobaayilaa keessan ykn jecha icciitii baankii keessan gonkumaa hin fudhatu, hin kuusus.",
+          "ZEY Drive lakkoofsa kaardii keessan guutuu, PIN waalleetii mobaayilaa keessan ykn jecha icciitii baankii keessan gonkumaa hin fudhatu, hin kuusus.",
           "Karoorri ofumaan hin haaromfamu; tarkaanfii isin fudhattan malee kaffaltiin isin irraa gonkumaa hin muramu. Yeroon karoora tokkoo yeroo xumuramu, herregni keessan gara karoora bilisaatti deebi'a; guddinni keessanis ni eegama. Kan irra deebiin kaffaltan yoo karoora haaraa bituu filattan qofa."
         ]
       },
@@ -1273,7 +1276,7 @@
         "id": "intellectual-property",
         "title": "Qabeenya sammuu",
         "paragraphs": [
-          "Tajaajilli, sooftiweerii, dizaayinii, jechoota gaaffileen itti barreeffaman, ibsawwan, fakkiiwwan, akkasumas maqaa fi asxaa Zey Drive dabalatee, kan Zey Drive ykn kan hayyama kennitoota isaa ti; seeraanis eegamaadha.",
+          "Tajaajilli, sooftiweerii, dizaayinii, jechoota gaaffileen itti barreeffaman, ibsawwan, fakkiiwwan, akkasumas maqaa fi asxaa ZEY Drive dabalatee, kan ZEY Drive ykn kan hayyama kennitoota isaa ti; seeraanis eegamaadha.",
           "Yeroo Haalawwan kun hojiirra jiranitti, barumsa mataa keessaniif Tajaajila akka fayyadamtaniif hayyama dhuunfaa, daangeffamaa, kan qofaa hin taane fi kan nama biraatti hin dabarfamne isiniif kennina. Maxxansaaleen abbootii taayitaa mootummaa qabeenya abbootii isaanii ta'anii itti fufu."
         ]
       },
@@ -1296,7 +1299,7 @@
         "id": "liability",
         "title": "Wabii dhabuu fi daangaa itti gaafatamummaa",
         "paragraphs": [
-          "Tajaajilli “akkuma jirutti” fi “akkuma argamutti” dhiyaata. Hamma seerri Itoophiyaa hayyamutti, Zey Drive miidhaa kallattii hin taane ykn miidhaa bu'aa isaatiin dhufu kamiifuu itti gaafatamummaa hin qabu; kunis qormaata kufuu, hayyama argachuu irratti turuu ykn sababoota to'annoo keenya madaalawaa ala ta'aniin daataa dhabuu ni dabalata.",
+          "Tajaajilli “akkuma jirutti” fi “akkuma argamutti” dhiyaata. Hamma seerri Itoophiyaa hayyamutti, ZEY Drive miidhaa kallattii hin taane ykn miidhaa bu'aa isaatiin dhufu kamiifuu itti gaafatamummaa hin qabu; kunis qormaata kufuu, hayyama argachuu irratti turuu ykn sababoota to'annoo keenya madaalawaa ala ta'aniin daataa dhabuu ni dabalata.",
           "Hamma seerri hayyamutti, gaaffii mirgaa Tajaajila waliin walqabatu kamiifuu itti gaafatamummaan keenya waliigalaa isiniif qabnu, ji'oota 12 gaaffiin mirgaa sun ka'uun dura turan keessatti hamma maallaqaa isin nuuf kaffaltaniin daangeffama. Haalawwan kana keessaa wanti tokkollee itti gaafatamummaa seera hojiirra jiru jalatti hambisuu ykn daangessuun hin danda'amne kamiyyuu hin hambisu, hin daangessus."
         ]
       },
@@ -1332,15 +1335,15 @@
   },
   "privacyPage": {
     "title": "Imaammata Dhuunfaa",
-    "metaDescription": "Zey Drive akkamitti daataa dhuunfaa keessan akka sassaabu, itti fayyadamu, kuusu fi eegu.",
-    "intro": "Dhuunfaan keessan nuuf iddoo guddaa qaba. Imaammanni Dhuunfaa kun, yeroo appii weebii keenya fi appiiwwan keenya Android fi iOS fayyadamtan, Zey Drive daataa dhuunfaa akkamii akka sassaabu, maaliif akka sassaabu, hammam akka kuusu, akkasumas filannoo fi mirgoota isin qabdan ibsa.",
+    "metaDescription": "ZEY Drive akkamitti daataa dhuunfaa keessan akka sassaabu, itti fayyadamu, kuusu fi eegu.",
+    "intro": "Dhuunfaan keessan nuuf iddoo guddaa qaba. Imaammanni Dhuunfaa kun, yeroo appii weebii keenya fi appiiwwan keenya Android fi iOS fayyadamtan, ZEY Drive daataa dhuunfaa akkamii akka sassaabu, maaliif akka sassaabu, hammam akka kuusu, akkasumas filannoo fi mirgoota isin qabdan ibsa.",
     "sections": [
       {
         "id": "who-we-are",
         "title": "Nuyi eenyu",
         "paragraphs": [
-          "Zey Drive (“nuyi”, “keenya” ykn “nu”) barattoota konkolaachisummaa Itoophiyaa keessa jiraniif tajaajila shaakala tiyoorii hayyama konkolaachisummaa kenna. Daataa dhuunfaa imaammata kana keessatti ibsameef itti gaafatamaan nuyi.",
-          "Daataa dhuunfaa seera eegumsa daataa dhuunfaa Itoophiyaa hojiirra jiru hordofuun adeemsisna. Zey Drive tajaajila walaba ta'ee fi abbaa taayitaa mootummaa kamiinuu waliin walitti hidhamiinsa hin qabneedha."
+          "ZEY Drive (“nuyi”, “keenya” ykn “nu”) barattoota konkolaachisummaa Itoophiyaa keessa jiraniif tajaajila shaakala tiyoorii hayyama konkolaachisummaa kenna. Daataa dhuunfaa imaammata kana keessatti ibsameef itti gaafatamaan nuyi.",
+          "Daataa dhuunfaa seera eegumsa daataa dhuunfaa Itoophiyaa hojiirra jiru hordofuun adeemsisna. ZEY Drive tajaajila walaba ta'ee fi abbaa taayitaa mootummaa kamiinuu waliin walitti hidhamiinsa hin qabneedha."
         ]
       },
       {
@@ -1391,7 +1394,7 @@
           "Veritas, dhiyeessaa mirkaneessaa nagahee keenya, kan odeeffannoo nagahee kaffaltii kallattiin ergamaniif isin galchitan fudhatee baankii ykn dhiyeessaa maallaqa mobaayilaa keessan waliin mirkaneessu;",
           "tajaajiloota xiinxalaa fi hordoffii dogoggoraa, Sentry dabalatee, kanneen odeeffannoo qorannoo kufaatii appii fi daataa teeknikaa fudhatan;",
           "beeksisa appii geessisuuf, tajaajiloota beeksisaa waltajjiiwwan mobaayilaa kanneen akka Google fi Apple'n kennaman; akkasumas",
-          "qaamolee mootummaa, yeroo seeraan dirqamnu ykn mirgaa fi nageenya fayyadamtoota keenyaa ykn Zey Drive eeguun yeroo nu barbaachisu."
+          "qaamolee mootummaa, yeroo seeraan dirqamnu ykn mirgaa fi nageenya fayyadamtoota keenyaa ykn ZEY Drive eeguun yeroo nu barbaachisu."
         ],
         "closing": [
           "Dhiyeessitoonni tajaajilaa keenya daataa keessan tajaajila nuuf kennuuf qofa fayyadamuu danda'u; icciitii fi nageenya isaas eeguu qabu."
@@ -1478,8 +1481,8 @@
   },
   "cookiesPage": {
     "title": "Imaammata Kuukii",
-    "metaDescription": "Zey Drive akkamitti kuukii, kuusaa naannoo (local storage) fi kuusaa fayyadama interneetii malee itti fayyadamu.",
-    "intro": "Imaammanni Kuukii kun akkaataa Zey Drive appii weebii keenya keessatti kuukii fi teknooloojiiwwan wal fakkaatan, kanneen akka kuusaa naannoo (local storage) fi kuusaa service-worker (service-worker cache), itti fayyadamu, akkasumas akkamitti to'achuu akka dandeessan ibsa. Isaan kan itti fayyadamnu Tajaajila hojjechiisuuf qofa; beeksisa daldalaatiif gonkumaa itti hin fayyadamnu.",
+    "metaDescription": "ZEY Drive akkamitti kuukii, kuusaa naannoo (local storage) fi kuusaa fayyadama interneetii malee itti fayyadamu.",
+    "intro": "Imaammanni Kuukii kun akkaataa ZEY Drive appii weebii keenya keessatti kuukii fi teknooloojiiwwan wal fakkaatan, kanneen akka kuusaa naannoo (local storage) fi kuusaa service-worker (service-worker cache), itti fayyadamu, akkasumas akkamitti to'achuu akka dandeessan ibsa. Isaan kan itti fayyadamnu Tajaajila hojjechiisuuf qofa; beeksisa daldalaatiif gonkumaa itti hin fayyadamnu.",
     "sections": [
       {
         "id": "what-are-cookies",
@@ -1506,7 +1509,7 @@
         "id": "no-advertising",
         "title": "Kuukii beeksisa daldalaa hin fayyadamnu",
         "paragraphs": [
-          "Kuukii beeksisa daldalaa ykn hordoffii weebsaayitii qaxxaamuraa (cross-site tracking) hin fayyadamnu; networkiiwwan beeksisa daldalaa karaa Zey Drive akka isin hordofan hin hayyamnu. Daataa dhuunfaa keessan hin gurgurru."
+          "Kuukii beeksisa daldalaa ykn hordoffii weebsaayitii qaxxaamuraa (cross-site tracking) hin fayyadamnu; networkiiwwan beeksisa daldalaa karaa ZEY Drive akka isin hordofan hin hayyamnu. Daataa dhuunfaa keessan hin gurgurru."
         ]
       },
       {
@@ -1620,7 +1623,7 @@
   },
   "referralLanding": {
     "checking": "Koodiin mirkanaa'aa jira",
-    "title": "Gara Zey Drive afeeramteetta",
+    "title": "Gara ZEY Drive afeeramteetta",
     "body": "{name} si afeereera. Koodii {code}n karoora Premium kee jalqabaa irratti hir'ina {percent}% argatta.",
     "saved": "Koodiin meeshaa kana irratti kuufameera; yeroo kaffaltu ofumaan guutama.",
     "invalidTitle": "Koodiin kun hojii irra hin jiru",
@@ -1629,8 +1632,8 @@
     "cta": "Karoorota ilaali"
   },
   "partnerPage": {
-    "title": "Michoota Zey Drive",
-    "intro": "Barsiisonni konkolaachisuu, manneen barnoota konkolaachisuu fi uumtoonni miidiyaa hawaasaa koodii Zey Drive qooduu danda'u. Barattoonni bittaa isaanii jalqabaa irratti hir'ina argatu; ati immoo bittaa tokkoon tokkoo irraa komishinii argatta.",
+    "title": "Michoota ZEY Drive",
+    "intro": "Barsiisonni konkolaachisuu, manneen barnoota konkolaachisuu fi uumtoonni miidiyaa hawaasaa koodii ZEY Drive qooduu danda'u. Barattoonni bittaa isaanii jalqabaa irratti hir'ina argatu; ati immoo bittaa tokkoon tokkoo irraa komishinii argatta.",
     "signIn": "Iyyachuuf seeni",
     "loadError": "Fuula michummaa kee fe'uu hin dandeenye. Irra deebi'ii yaali.",
     "benefits": {
@@ -1698,11 +1701,45 @@
   },
   "sources": {
     "title": "Maddaa fi beeksisa",
-    "disclaimer": "Zey Drive gargaarsa qo'annoo dhuunfaa walabaa ti. Appii ykn weebsaayitii mootummaa miti; qaama mootummaa kamiyyuu bakka hin bu'u.",
+    "disclaimer": "ZEY Drive gargaarsa qo'annoo dhuunfaa walabaa ti. Appii ykn weebsaayitii mootummaa miti; qaama mootummaa kamiyyuu bakka hin bu'u.",
     "intro": "Barnoonni isaa kitaaba leenjii konkolaachiftootaa Itoophiyaa irratti hundaa'a. Seerri tiraafikaa fi hayyama konkolaachisummaa weebsaayitii Ministeera Haqaa irratti maxxanfama; asitti mirkaneeffachuu dandeessa. Garaagarummaan yoo jiraate, seerichatu hojii irra oola.",
     "traffic": "To'annoo tiraafikaa: Dambii Lakk. 557/2024",
     "transport": "Geejjiba daandii: Labsii Lakk. 1274/2022",
     "licence": "Hayyama konkolaachisaa: Labsii Lakk. 1074/2018",
     "publisher": "Ministeera Haqaa · justice.gov.et"
+  },
+  "reportProblem": {
+    "title": "Rakkoo gabaasaa",
+    "subtitle": "Dogoggora ykn waan hin hojjenne argitaniirtuu? Nutti himaa, ni ilaalla.",
+    "link": "Rakkoo gabaasaa",
+    "categoryLabel": "Waa'ee maaliiti?",
+    "categoryPlaceholder": "Filadhaa",
+    "categories": {
+      "INCORRECT_ANSWER": "Deebii dogoggoraa",
+      "UNCLEAR_QUESTION": "Gaaffii ifa hin taane",
+      "TRANSLATION_ERROR": "Dogoggora hiikkaa",
+      "CONTENT_ERROR": "Dogoggora kitaabaa ykn mallattoo irraa",
+      "TECHNICAL_ERROR": "Marsariitiin ykn appiin hin hojjetu",
+      "PAYMENT": "Kaffaltii",
+      "ACCOUNT": "Herrega koo",
+      "SUGGESTION": "Yaada",
+      "OTHER": "Kan biraa"
+    },
+    "aboutQuestion": "Waa'ee gaaffii lakk. {id}",
+    "descriptionLabel": "Maaltu ta’e?",
+    "descriptionPlaceholder": "Rakkoo sana fi eessatti akka argitan barreessaa",
+    "contactLabel": "Bilbila ykn imeelii (yoo barbaaddan)",
+    "contactHint": "Odeeffannoo dabalataa yoo barbaanne akka isin gaafannuuf.",
+    "submit": "Ergi",
+    "sending": "Ergaa jira…",
+    "categoryRequired": "Maaloo tokko filadhaa.",
+    "descriptionRequired": "Maaloo rakkicha barreessaa.",
+    "failed": "Gabaasni keessan hin ergamne. Maaloo irra deebi’aa yaalaa.",
+    "tooMany": "Gabaasa baay’ee ergitaniirtu. Maaloo booda yaalaa.",
+    "successTitle": "Galatoomaa",
+    "successBody": "Gabaasni keessan nu gaheera. Lakkoofsi isaa #{id}.",
+    "another": "Rakkoo biraa gabaasaa",
+    "needReply": "Deebii barbaadduu?",
+    "needReplyLink": "Gargaarsa fi deggersatti barreessaa"
   }
 }

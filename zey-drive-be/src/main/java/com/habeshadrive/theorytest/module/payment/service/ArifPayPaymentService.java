@@ -142,7 +142,7 @@ public class ArifPayPaymentService {
                 .callbackUrl(notifyUrl(reference))
                 .expiresAt(expiresAt)
                 .packageName(packageName != null && !packageName.isBlank() ? packageName : pkg.getCode())
-                .packageDescription("Zey Drive " + pkg.getCode())
+                .packageDescription("ZEY Drive " + pkg.getCode())
                 .build();
 
         GatewayInitResponse resp = telebirr ? adapter.initializeTelebirrUssd(req) : adapter.initializeCheckout(req);

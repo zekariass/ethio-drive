@@ -12,7 +12,7 @@ import com.habeshadrive.theorytest.module.payment.repository.EntitlementReposito
 import com.habeshadrive.theorytest.module.payment.repository.PaymentRepository;
 import com.habeshadrive.theorytest.module.support.repository.ContactMessageRepository;
 import com.habeshadrive.theorytest.module.support.repository.ContactThreadRepository;
-import com.habeshadrive.theorytest.module.support.repository.ReportIssueRepository;
+import com.habeshadrive.theorytest.module.support.repository.IssueRepository;
 import com.habeshadrive.theorytest.module.user.domain.User;
 import com.habeshadrive.theorytest.module.user.dto.response.GuestMigrateHistoryResponse;
 import com.habeshadrive.theorytest.module.user.dto.response.GuestMigrateHistoryResponse.MigratedCounts;
@@ -42,7 +42,7 @@ public class GuestMigrationService {
     private final MockTestRepository mockTestRepository;
     private final PaymentRepository paymentRepository;
     private final QuestionFlagRepository questionFlagRepository;
-    private final ReportIssueRepository reportIssueRepository;
+    private final IssueRepository issueRepository;
     private final RevisionAttemptRepository revisionAttemptRepository;
     private final RevisionSessionRepository revisionSessionRepository;
     private final UserSettingsRepository userSettingsRepository;
@@ -116,7 +116,7 @@ public class GuestMigrationService {
         int questionReports = 0; // question_reports table removed (report_issues replaces it)
 
         // --- Report Issues ---
-        int reportIssues = reportIssueRepository.updateUserIdByUserId(oldUserId, currentUserId);
+        int reportIssues = issueRepository.updateReporterId(oldUserId, currentUserId);
         log.debug("Migrated report_issues.user_id: {} rows", reportIssues);
 
         // --- Revision Attempts (unique constraint: user_id + question_id + session_id) ---

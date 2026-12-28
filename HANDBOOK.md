@@ -301,7 +301,7 @@ Spring Boot 3.4.5, Java 21, Spring Security with a custom JWT filter (jjwt 0.12)
 | `module/license` | Ed25519 lease signing |
 | `module/payment` | billing, ArifPay / Veritas / verify.et / Chapa adapters, finalisation, reconciliation schedulers, revenue reports |
 | `module/subscription` | entitlements, free usage |
-| `module/support` | support tickets (users and guests), issue reports |
+| `module/support` | support tickets (users and guests), the issue list (§6.4) |
 | `module/sync` | push/pull, gzip request filter |
 | `module/system` | `system_config` key-value settings |
 | `module/user` | profile, settings, languages |
@@ -310,8 +310,8 @@ Spring Boot 3.4.5, Java 21, Spring Security with a custom JWT filter (jjwt 0.12)
 
 Everything is under `/api/v1`. Responses are wrapped as `{success, data, message, error}`. The live OpenAPI document is the most precise reference (Swagger UI locally; blocked in production). Main groups:
 
-- **Public:** `/auth/*`, `/content/*` (topics, books, sections, signs, licence categories, settings, `manifest`, `packs/{lang}/{version}`), `/license/public-keys`, `/jurisdictions/**`, `/countries/**`, `/subscription-packages/**`, `/media/**`, `/guest/contact/**`, payment webhooks `/webhooks/billing/*`.
-- **Signed-in learner:** `/users/me`, `/practice/*`, `/flags/*`, `/mock-tests/*`, `/leaderboard`, `/billing/*`, `/license/lease`, `/sync/push|pull`, `/contact`, `/report-issues`.
+- **Public:** `/auth/*`, `/content/*` (topics, books, sections, signs, licence categories, settings, `manifest`, `packs/{lang}/{version}`), `/license/public-keys`, `/jurisdictions/**`, `/countries/**`, `/subscription-packages/**`, `/media/**`, `/guest/contact/**`, `POST /issues` (report a problem; 30 per hour per address), payment webhooks `/webhooks/billing/*`.
+- **Signed-in learner:** `/users/me`, `/practice/*`, `/flags/*`, `/mock-tests/*`, `/leaderboard`, `/billing/*`, `/license/lease`, `/sync/push|pull`, `/contact`.
 - **Staff:** `/admin/*` (see roles below).
 
 ### 6.4 Roles
@@ -326,13 +326,15 @@ Database roles: `student`, `data_entry`, `co_owner`, `admin` (authorities `ROLE_
 | Topics, books, sign categories | everything | read only |
 | Releases, import, translations, settings, review queue | yes | no |
 | Billing, packages, payment methods, users, entitlements, system config | yes | no |
+| Issues (Tracking → Issues) | log, read, note, change anything, assign | log, read all, note; edit what they logged while it is open; change the status of issues assigned to them. Do not see learners' names, phones or emails. |
 
 | Co-owner also gets | Limits |
 |---|---|
 | Revenue totals (Revenue page) | read only, no CSV of payments |
 | Payments: list, approve, reject | only waiting ones. Cannot change the amount; cannot approve a payment that shows less than the price, another receiver's account, the wrong currency or an unfinished transfer; cannot approve or reject their own payment. No refunds. |
 | Payment methods and receiving accounts | read only |
-| Support messages and issue reports | read, reply, change status. No screen or app button for issue reports yet. |
+| Support messages | read, reply, change status |
+| Issues | the same as an admin |
 | Referrals | everything, including rates (discount up to 90 %) and marking commissions paid |
 
 A co-owner has no access to users, entitlements (free access), packages and prices, mock tests, system settings or releases.
@@ -364,6 +366,7 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V17 | role `co_owner` |
 | V18 | `system_config` `payment.help_video_url` = empty (no video) |
 | V19 | simpler CBE receipt labels, current Telebirr example number |
+| V20 | issue list: more columns on `report_issues`, `issue_notes` |
 
 Rules: **never edit an applied migration** (production has run them all); add a new `V20__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
@@ -667,6 +670,7 @@ Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-sta
 - **Grant access manually:** Users → user → Entitlements (no payment row is created).
 - **Referrals:** Billing → Referrals: approve, suspend or reject partners, set their discount and commission %, and mark commissions paid (§19.21).
 - **Support:** Support inbox for learner messages (replies go out by email).
+- **Issues:** Tracking → Issues, for all staff. *List* filters by status, severity, category, source, who logged it and who it is assigned to; *Summary* counts them by staff member, severity, category and source. Learners report problems from the website (`/report`, the footer, Help) and the app (Help & contact → Report a problem), and from the link under a question. The badge counts new ones (admins and co-owners). Learners are not sent an answer from here: to reply, use the phone or email on the issue.
 - **Settings:** lease and device settings (`system_config`).
 
 ---

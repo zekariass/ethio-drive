@@ -413,3 +413,12 @@ The look is modern, calm and confident, and it must be **fully legible in Amhari
 - **Mobile navigation:** bottom tabs **Home · Learn (book) · Practice · Mock test · Profile**.
   - Home has a greeting, a banner while a bank or Telebirr payment is being checked or after it failed, an exam-readiness ring with the three weakest topics to practise, "continue where you left off", a daily goal and streak, a sync and offline chip, and a licence-category switcher.
 - **States:** every list has skeleton, empty, error and offline states. Locked content shows a soft lock overlay and a single "Unlock" CTA that opens the paywall.
+
+## 10. Issues *(2026-12-28, V20)*
+
+One list for problems, in `report_issues` with `issue_notes`. It is separate from support messages (§ contact), which are conversations.
+
+- `POST /api/v1/issues` (no sign-in needed; 30 per hour per IP): `{category, description, source: "WEB"|"APP", questionId?, contact?, page?, appVersion?, platform?, language?}` → `{id}`. A token, when sent, sets the reporter. An unknown `questionId` is dropped, not refused. Severity starts as `MEDIUM`, status as `NEW`; the title is the start of the description.
+- Categories: `TECHNICAL_ERROR, INCORRECT_ANSWER, UNCLEAR_QUESTION, TRANSLATION_ERROR, CONTENT_ERROR, PAYMENT, ACCOUNT, SUGGESTION, OTHER`. Severity: `LOW, MEDIUM, HIGH, CRITICAL`. Status: `NEW, IN_PROGRESS, RESOLVED, CLOSED`. Source: `BACKOFFICE, WEB, APP`.
+- Staff (`admin`, `co_owner`, `data_entry`) under `/api/v1/admin/issues`: `GET` (filters `status` (comma-separated), `severity, category, source, reporterId, assigneeId, q, from, page, size`), `GET /stats?from=`, `GET /staff`, `GET /{id}`, `POST`, `PATCH /{id}` (`assigneeId: ""` unassigns), `POST /{id}/notes`.
+- Admins and co-owners change anything. Data entry edit issues they logged while open and set the status of issues assigned to them, and never receive learners' names, phones, emails or the contact field.

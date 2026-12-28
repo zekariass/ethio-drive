@@ -12,6 +12,7 @@ import type { AnswerState } from '@/components/learning/answer-option'
 import { QuestionBody } from '@/components/learning/question-body'
 import { ExplanationCard } from '@/components/learning/explanation-card'
 import { ImageLightbox } from '@/components/mock-test/image-lightbox'
+import { ReportQuestionButton } from '@/components/report/report-question-button'
 import { formatDuration } from '@/components/mock-test/utils'
 import { ProgressRing } from '@/components/common/progress-ring'
 import { ErrorState } from '@/components/common/state-views'
@@ -230,6 +231,9 @@ function MockTestResultsContent() {
                     zoomLabel={tt('enlargeImage')}
                     headingLevel="h3"
                   />
+                  <div className="mt-3 flex justify-end border-t border-border pt-2">
+                    <ReportQuestionButton questionId={item.questionId} />
+                  </div>
                 </article>
                 {(item.explanation || (item.sections?.length ?? 0) > 0) && (
                   <ExplanationCard explanation={item.explanation} sections={item.sections} />

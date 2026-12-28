@@ -22,6 +22,7 @@ public interface UserRepository extends JpaRepository<User, UUID> {
     boolean existsByEmailAndDeletedAtIsNull(String email);
     Optional<User> findByAuthProviderAndProviderIdAndDeletedAtIsNull(String authProvider, String providerId);
     Page<User> findByDeletedAtIsNull(Pageable pageable);
+    java.util.List<User> findByRoleInAndDeletedAtIsNull(java.util.Collection<String> roles);
 
     @Query("SELECT u FROM User u WHERE lower(u.email) = lower(:email) AND u.deletedAt IS NULL")
     Optional<User> findActiveByEmailIgnoreCase(@Param("email") String email);
