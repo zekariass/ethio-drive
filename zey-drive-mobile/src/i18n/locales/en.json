@@ -968,7 +968,7 @@
       "sections": [
         {
           "title": "Course content",
-          "body": "The reading material, questions and traffic sign explanations are based on the Ethiopian driver-training manual and the traffic rules and signs used in Ethiopia. Zey Drive is an independent study aid and is not affiliated with any government authority."
+          "body": "The reading material, questions and traffic sign explanations are based on the drivers' training book prepared by Ethiopia's Federal Transport Authority (2008 E.C.) and the traffic rules and signs used in Ethiopia, rewritten in our own words. We thank the Authority for its work. Zey Drive is an independent study aid. It is not affiliated with or endorsed by the Authority or any other government body."
         },
         {
           "title": "Fonts",
@@ -976,7 +976,7 @@
         },
         {
           "title": "Icons",
-          "body": "Lucide icons, licensed under the ISC License."
+          "body": "Lucide icons, licensed under the ISC License. Vehicle drawings from Material Design Icons by Pictogrammers, licensed under the Apache License 2.0."
         },
         {
           "title": "Open-source software",
@@ -1567,7 +1567,7 @@
   "sources": {
     "title": "Sources and disclaimer",
     "disclaimer": "Zey Drive is an independent, private study aid. It is not a government app or website, and it does not represent any government entity.",
-    "intro": "The lessons are based on the Ethiopian driver-training manual. The laws on traffic and driving licences are published by the Ministry of Justice. You can check them here. If something differs, the law applies.",
+    "intro": "The lessons are based on the drivers' training book prepared by Ethiopia's Federal Transport Authority (2008 E.C.), rewritten in our own words. The laws on traffic and driving licences are published by the Ministry of Justice. You can check them here. If something differs, the law applies.",
     "traffic": "Traffic control: Regulation No. 557/2024",
     "transport": "Road transport: Proclamation No. 1274/2022",
     "licence": "Driver's licence: Proclamation No. 1074/2018",

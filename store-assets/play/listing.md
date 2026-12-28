@@ -25,7 +25,7 @@ DISCLAIMER
 Zey Drive is an independent, private study aid. It is not a government app. It does not represent, and is not affiliated with or endorsed by, any government entity.
 
 SOURCES OF GOVERNMENT INFORMATION
-The lessons are based on the Ethiopian driver-training manual. The laws on traffic and driving licences are published by the Ministry of Justice of Ethiopia. You can read them here:
+The lessons are based on the drivers' training book prepared by Ethiopia's Federal Transport Authority (2008 E.C.), rewritten in our own words. The laws on traffic and driving licences are published by the Ministry of Justice of Ethiopia. You can read them here:
 - Traffic control, Regulation No. 557/2024: https://justice.gov.et/en/law/road-transport-traffic-control-council-of-ministers-regulation/
 - Road transport, Proclamation No. 1274/2022: https://justice.gov.et/en/law/road-transport-proclamation/
 - Driver's licence, Proclamation No. 1074/2018: https://justice.gov.et/en/law/drivers-qualification-certification-license-proclamation-2/
@@ -79,7 +79,7 @@ Written by Claude. Have a native speaker read it before you use it.
 ዜይ ድራይቭ ገለልተኛ የግል የጥናት መርጃ ነው። የመንግሥት መተግበሪያ አይደለም። ማንኛውንም የመንግሥት ተቋም አይወክልም፤ ከማንኛውም የመንግሥት ተቋም ጋር ግንኙነት ወይም የእነርሱ ድጋፍ የለውም።
 
 የመንግሥት መረጃ ምንጮች
-ትምህርቶቹ በኢትዮጵያ የአሽከርካሪ ማሰልጠኛ መጽሐፍ ላይ የተመሠረቱ ናቸው። የትራፊክና የመንጃ ፈቃድ ሕጎች በኢትዮጵያ የፍትሕ ሚኒስቴር ድረ-ገጽ ላይ ታትመዋል። እዚህ ማንበብ ይችላሉ፦
+ትምህርቶቹ የፌዴራል ትራንስፖርት ባለስልጣን በ2008 ዓ.ም ባዘጋጀው የአሽከርካሪዎች መማሪያ መጽሐፍ ላይ የተመሠረቱ ሲሆኑ፣ በራሳችን አገላለጽ የተጻፉ ናቸው። የትራፊክና የመንጃ ፈቃድ ሕጎች በኢትዮጵያ የፍትሕ ሚኒስቴር ድረ-ገጽ ላይ ታትመዋል። እዚህ ማንበብ ይችላሉ፦
 - የትራፊክ መቆጣጠሪያ፣ ደንብ ቁጥር 557/2016፦ https://justice.gov.et/en/law/road-transport-traffic-control-council-of-ministers-regulation/
 - የመንገድ ትራንስፖርት፣ አዋጅ ቁጥር 1274/2014፦ https://justice.gov.et/en/law/road-transport-proclamation/
 - የአሽከርካሪ ፈቃድ፣ አዋጅ ቁጥር 1074/2010፦ https://justice.gov.et/en/law/drivers-qualification-certification-license-proclamation-2/
