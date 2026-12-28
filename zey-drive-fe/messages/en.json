@@ -734,7 +734,7 @@
       "max": "Up to {max} characters"
     },
     "reasons": {
-      "amount_mismatch": "The amount on the receipt is not the package price. Send the exact amount.",
+      "amount_mismatch": "The amount on the receipt is less than the price. If you already sent money, do not pay again: ask us to check.",
       "wrong_receiver_account": "This receipt was not paid to our account. Check the account details above.",
       "receipt_not_found": "We could not find this receipt. Check the number and try again.",
       "invalid_reference": "The receipt number looks wrong. Check it and try again.",

@@ -313,7 +313,7 @@
       "max": "Hanga qubee {max}"
     },
     "reasons": {
-      "amount_mismatch": "Hanga maallaqaa nagahee irra jiru gatii paakeejii waliin wal hin simu. Hanga sirrii ta'e ergi.",
+      "amount_mismatch": "Hangi maallaqaa nagahee irra jiru gatii isaa gadi. Maallaqa yoo ergite, irra deebitee hin kaffalin; akka mirkaneessinu nu gaafadhu.",
       "wrong_receiver_account": "Kaffaltiin nagahee kanaa herrega keenyaatti hin ergamne. Odeeffannoo herregaa armaan olii mirkaneeffadhu.",
       "receipt_not_found": "Nagahee kana argachuu hin dandeenye. Lakkoofsa isaa mirkaneeffadhuutii irra deebi'ii yaali.",
       "invalid_reference": "Lakkoofsi nagahee sirrii hin fakkaatu. Mirkaneeffadhuutii irra deebi'ii yaali.",
