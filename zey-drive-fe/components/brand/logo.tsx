@@ -1,14 +1,10 @@
 import { cn } from '@/lib/utils';
 
-/** Zey Drive mark: an emerald tile with a road curving to an amber horizon. */
+/** Zey Drive mark: a steering wheel in the flag's colours with a road through it (store-assets/brand). */
 export function LogoMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 48 48" aria-hidden className={cn('size-9 shrink-0', className)}>
-      <rect width="48" height="48" rx="14" fill="#047857" />
-      <path d="M14 38 C 20 30, 28 26, 34 12" stroke="#ECFDF5" strokeWidth="5" strokeLinecap="round" fill="none" />
-      <path d="M14 38 C 20 30, 28 26, 34 12" stroke="#047857" strokeWidth="1.4" strokeDasharray="3 3.2" strokeLinecap="round" fill="none" />
-      <circle cx="35" cy="11" r="4" fill="#F59E0B" />
-    </svg>
+    // eslint-disable-next-line @next/next/no-img-element -- a small static SVG, nothing to optimise
+    <img src="/logo.svg" alt="" width={48} height={48} className={cn('size-9 shrink-0', className)} />
   );
 }
 

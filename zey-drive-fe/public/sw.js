@@ -1,5 +1,5 @@
 /* Zey Drive service worker: network-first pages with an offline fallback, cache-first static assets. */
-const CACHE_NAME = "zeydrive-v3";
+const CACHE_NAME = "zeydrive-v4";
 const OFFLINE_FALLBACK_PAGE = "/offline.html";
 const PRECACHE = [OFFLINE_FALLBACK_PAGE, "/icon-192.png", "/icon-512.png", "/apple-touch-icon.png", "/logo.svg"];
 
