@@ -326,7 +326,7 @@ Database roles: `student`, `data_entry`, `co_owner`, `admin` (authorities `ROLE_
 | Topics, books, sign categories | everything | read only |
 | Releases, import, translations, settings, review queue | yes | no |
 | Billing, packages, payment methods, users, entitlements, system config | yes | no |
-| Issues (Tracking → Issues) | log, read, note, change anything, assign | log, read all, note; edit what they logged while it is open; change the status of issues assigned to them. Do not see learners' names, phones or emails. |
+| Issues (Tracking → Issues) | log, read, note, edit any, assign, change any status | log, read all, note; edit what they logged while it is open; change the status of issues assigned to them. Cannot assign. Do not see learners' names, phones or emails. |
 
 | Co-owner also gets | Limits |
 |---|---|
@@ -334,7 +334,7 @@ Database roles: `student`, `data_entry`, `co_owner`, `admin` (authorities `ROLE_
 | Payments: list, approve, reject | only waiting ones. Cannot change the amount; cannot approve a payment that shows less than the price, another receiver's account, the wrong currency or an unfinished transfer; cannot approve or reject their own payment. No refunds. |
 | Payment methods and receiving accounts | read only |
 | Support messages | read, reply, change status |
-| Issues | the same as an admin |
+| Issues | log, read, note, edit any, see learners' details. Cannot assign; change the status of issues assigned to them only |
 | Referrals | everything, including rates (discount up to 90 %) and marking commissions paid |
 
 A co-owner has no access to users, entitlements (free access), packages and prices, mock tests, system settings or releases.

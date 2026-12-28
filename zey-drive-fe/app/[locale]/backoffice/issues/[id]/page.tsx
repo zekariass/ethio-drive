@@ -128,7 +128,7 @@ function Detail({ data, back, onSaved }: { data: IssueDetail; back: React.ReactN
                 </ASelect>
               </Field>
               <Field label="Assigned to" htmlFor="assignee">
-                <ASelect id="assignee" value={issue.assignee?.id ?? ''} disabled={busy || !data.canTriage} onChange={(e) => change({ assigneeId: e.target.value })}>
+                <ASelect id="assignee" value={issue.assignee?.id ?? ''} disabled={busy || !data.canAssign} onChange={(e) => change({ assigneeId: e.target.value })}>
                   <option value="">Nobody</option>
                   {issue.assignee && !staff.data?.some((p) => p.id === issue.assignee?.id) && <option value={issue.assignee.id}>{issue.assignee.name}</option>}
                   {staff.data?.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}

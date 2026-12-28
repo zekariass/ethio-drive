@@ -933,7 +933,7 @@ export interface IssueDetail {
   images: IssuePicture[]
   /** Pictures this person may not see. */
   hiddenImages: number
-  canTriage: boolean;
+  canAssign: boolean;
   canEdit: boolean;
   canChangeStatus: boolean;
 }

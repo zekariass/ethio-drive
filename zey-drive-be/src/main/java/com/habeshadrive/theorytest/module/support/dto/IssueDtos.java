@@ -82,7 +82,7 @@ public final class IssueDtos {
             String page, String appVersion, String platform, String language,
             String resolvedBy, Instant resolvedAt, List<Note> notes,
             List<Picture> images, int hiddenImages,
-            boolean canTriage, boolean canEdit, boolean canChangeStatus) {
+            boolean canAssign, boolean canEdit, boolean canChangeStatus) {
     }
 
     /** What one staff member logged and works on. {@code resolved}: issues they resolved or closed. */

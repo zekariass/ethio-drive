@@ -57,7 +57,7 @@ function Issues() {
   const search = useSearchParams()
   const params: Params = Object.fromEntries(search.entries())
   const summary = params.view === 'summary'
-  const { isAdmin, isCoOwner } = useStaffRole()
+  const { isAdmin } = useStaffRole()
   const staff = useLoad(() => adminApi.issueStaff(), [])
   const [creating, setCreating] = React.useState(false)
   const [version, setVersion] = React.useState(0)
@@ -87,7 +87,7 @@ function Issues() {
       <IssueDialog
         open={creating}
         onOpenChange={setCreating}
-        staff={isAdmin || isCoOwner ? staff.data : undefined}
+        staff={isAdmin ? staff.data : undefined}
         onSave={async (d, pictures) => {
           const saved = await adminApi.createIssue(d)
           toast.success(`Issue #${saved.issue.id} logged`)

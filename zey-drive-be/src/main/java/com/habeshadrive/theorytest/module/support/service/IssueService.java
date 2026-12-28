@@ -62,8 +62,10 @@ import java.util.stream.Stream;
  * The issue list. Who may do what, for the three staff roles:
  * <ul>
  *   <li>everyone logs issues, reads them all and adds notes;</li>
- *   <li>admins and co-owners triage: any field, the status and the assignee;</li>
- *   <li>data entry edit what they logged while it is open, and move the status of issues assigned to them.
+ *   <li>only an admin assigns;</li>
+ *   <li>only an admin and the person it is assigned to move the status;</li>
+ *   <li>admins and co-owners triage: title, description, category and severity of any issue;</li>
+ *   <li>data entry edit those of what they logged, while it is open.
  *       They don't see learners' names, phone numbers or email addresses, nor learners' pictures on payment and
  *       account issues, which may show the same.</li>
  * </ul>
@@ -209,8 +211,8 @@ public class IssueService {
     public IssueDetail create(UUID actorId, CreateIssueRequest request) {
         User actor = staff(actorId);
         if (request.assigneeId() != null) {
-            if (!triages(actor)) {
-                throw new ForbiddenException("Only an admin or a co-owner can assign an issue.");
+            if (!assigns(actor)) {
+                throw new ForbiddenException("Only an admin can assign an issue.");
             }
             assignee(request.assigneeId());
         }
@@ -236,17 +238,16 @@ public class IssueService {
     public IssueDetail update(UUID actorId, Long id, UpdateIssueRequest request) {
         User actor = staff(actorId);
         Issue issue = find(id);
-        boolean triage = triages(actor);
         boolean edits = request.title() != null || request.description() != null
                 || request.category() != null || request.severity() != null;
         if (edits && !canEdit(issue, actor)) {
             throw new ForbiddenException("You can change only issues you logged, while they are open.");
         }
         if (request.status() != null && !canChangeStatus(issue, actor)) {
-            throw new ForbiddenException("You can change the status of issues assigned to you only.");
+            throw new ForbiddenException("Only an admin or the person it is assigned to can change the status.");
         }
-        if (request.assigneeId() != null && !triage) {
-            throw new ForbiddenException("Only an admin or a co-owner can assign an issue.");
+        if (request.assigneeId() != null && !assigns(actor)) {
+            throw new ForbiddenException("Only an admin can assign an issue.");
         }
 
         List<String> changes = new ArrayList<>();
@@ -453,6 +454,10 @@ public class IssueService {
         }
     }
 
+    private static boolean assigns(User actor) {
+        return "admin".equals(actor.getRole());
+    }
+
     private static boolean triages(User actor) {
         return "admin".equals(actor.getRole()) || "co_owner".equals(actor.getRole());
     }
@@ -462,7 +467,7 @@ public class IssueService {
     }
 
     private static boolean canChangeStatus(Issue issue, User actor) {
-        return triages(actor) || actor.getId().equals(issue.getAssigneeId());
+        return assigns(actor) || actor.getId().equals(issue.getAssigneeId());
     }
 
     private Map<UUID, User> people(Stream<UUID> ids) {
@@ -530,7 +535,7 @@ public class IssueService {
                         i.isByStaff() ? name.apply(i.getUploadedBy()) : "Reporter", i.getCreatedAt(),
                         canDelete(i, actor))).toList(),
                 images.size() - visible.size(),
-                triages(actor), canEdit(issue, actor), canChangeStatus(issue, actor));
+                assigns(actor), canEdit(issue, actor), canChangeStatus(issue, actor));
     }
 
     private static String words(Enum<?> e) {

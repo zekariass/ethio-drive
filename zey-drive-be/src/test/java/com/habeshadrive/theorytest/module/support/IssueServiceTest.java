@@ -59,6 +59,7 @@ class IssueServiceTest {
     private final IssueService service = new IssueService(issues, notes, questions, users, images, storage);
 
     private final User admin = user("admin", "Admin");
+    private final User coOwner = user("co_owner", "Co Owner");
     private final User entry = user("data_entry", "Entry");
     private final User other = user("data_entry", "Other");
     private final User learner = user("student", "Learner Name");
@@ -66,7 +67,7 @@ class IssueServiceTest {
 
     @BeforeEach
     void stubs() {
-        List<User> all = List.of(admin, entry, other, learner);
+        List<User> all = List.of(admin, coOwner, entry, other, learner);
         for (User u : all) {
             when(users.findByIdAndDeletedAtIsNull(u.getId())).thenReturn(Optional.of(u));
         }
@@ -188,6 +189,38 @@ class IssueServiceTest {
         service.update(admin.getId(), 3L, change(null, IssueStatus.NEW, null));
         assertThat(issue.getResolvedBy()).isNull();
         assertThat(issue.getResolvedAt()).isNull();
+    }
+
+    @Test
+    @DisplayName("Only an admin assigns: a co-owner does not, when logging or later")
+    void onlyAdminAssigns() {
+        assertThatThrownBy(() -> service.create(coOwner.getId(),
+                new CreateIssueRequest("Broken", null, IssueCategory.OTHER, IssueSeverity.HIGH, null, other.getId())))
+                .isInstanceOf(ForbiddenException.class);
+        Issue issue = stored(coOwner, null, IssueStatus.NEW);
+        assertThatThrownBy(() -> service.update(coOwner.getId(), 3L, change(null, null, other.getId().toString())))
+                .isInstanceOf(ForbiddenException.class);
+        assertThat(issue.getAssigneeId()).isNull();
+        assertThat(service.get(coOwner.getId(), 3L).canAssign()).isFalse();
+        assertThat(service.get(admin.getId(), 3L).canAssign()).isTrue();
+    }
+
+    @Test
+    @DisplayName("Only an admin and the assigned person move the status, not the co-owner or whoever logged it")
+    void whoMovesTheStatus() {
+        Issue issue = stored(entry, other, IssueStatus.NEW);
+        for (User u : List.of(coOwner, entry)) {
+            assertThat(service.get(u.getId(), 3L).canChangeStatus()).isFalse();
+            assertThatThrownBy(() -> service.update(u.getId(), 3L, change(null, IssueStatus.IN_PROGRESS, null)))
+                    .isInstanceOf(ForbiddenException.class);
+        }
+        service.update(other.getId(), 3L, change(null, IssueStatus.IN_PROGRESS, null));
+        service.update(admin.getId(), 3L, change(null, IssueStatus.CLOSED, null));
+        assertThat(issue.getStatus()).isEqualTo(IssueStatus.CLOSED);
+
+        Issue theirs = stored(entry, coOwner, IssueStatus.NEW);
+        service.update(coOwner.getId(), 3L, change(null, IssueStatus.RESOLVED, null));
+        assertThat(theirs.getStatus()).isEqualTo(IssueStatus.RESOLVED);
     }
 
     @Test
