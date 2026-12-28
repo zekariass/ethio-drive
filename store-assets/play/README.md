@@ -13,7 +13,7 @@ The description text, with the disclaimer and source links that Google requires,
 | `screenshots/tablet-7/` | 1440 × 2560 | none | 7-inch tablet screenshots |
 | `screenshots/tablet-10/` | 1800 × 3200 | none | 10-inch tablet screenshots |
 
-The screens, in the order Play shows them: `01-learn`, `02-practice`, `03-mock-test`, `04-signs`, `05-reader`, `06-home`, `07-review`, `08-search`. Phone listings take 2 to 8 screenshots, and at least 4 make the app eligible for Google's larger placements. Each tablet size needs at least 4. Google advises against extra text on large screens, so the tablet images have none.
+The screens, in the order Play shows them: `01-learn`, `02-practice`, `03-mock-test`, `04-signs`, `05-reader`, `06-home`, `07-review`, `08-licence`. Phone listings take 2 to 8 screenshots, and at least 4 make the app eligible for Google's larger placements. Each tablet size needs at least 4. Google advises against extra text on large screens, so the tablet images have none.
 
 The Amharic captions in `captions.json` were written by Claude. Have a native speaker read them before you upload.
 
@@ -23,13 +23,15 @@ Two steps, from the repo root.
 
 ### 1. Draw the app screens
 
-`draw_screens.js` draws each screen in HTML from the app's real content pack (`zey-drive-mobile/assets/content/pack-am.zdpack`), with the app's colours, font, Amharic labels and icons, and photographs it with Chrome at the device's pixel size:
+`draw_screens.js` draws each screen in HTML from the app's real content pack (`zey-drive-mobile/assets/content/pack-am.zdpack`), with the app's dark theme (its default), layouts, font, Amharic labels, icons and licence vehicle drawings, and photographs it with Chrome at the device's pixel size:
 
-- phone: 360 × 808 dp at 3× (1080 × 2424, like a Pixel 9);
+- phone: 405 × 909 dp at about 2.67× (1080 × 2424, like a Pixel 9);
 - 7-inch tablet: 600 × 960 dp at 2× (the app keeps its phone layout);
 - 10-inch tablet: 800 × 1280 dp at 2× (the app scales text 1.3×).
 
 The person's name, scores and progress are examples. Every question, sign, section and label comes from the app.
+
+The layouts are copied from the app by hand, so they do not follow it by themselves. After a design change in the app, compare each screen with it, change the script and redraw.
 
 Needs Google Chrome, `npm install` done in `zey-drive-mobile` (for the font and icons), and `puppeteer-core` installed anywhere:
 
@@ -63,8 +65,7 @@ Play Console → your app → **Store presence → Main store listing** (and the
 
 ```bash
 ADB="$LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe"
-# light mode, and a clean status bar (9:00, full battery and Wi-Fi, no notifications)
-"$ADB" shell cmd uimode night no
+# a clean status bar (9:00, full battery and Wi-Fi, no notifications)
 "$ADB" shell settings put global sysui_demo_allowed 1
 "$ADB" shell am broadcast -a com.android.systemui.demo -e command enter
 "$ADB" shell am broadcast -a com.android.systemui.demo -e command clock -e hhmm 0900

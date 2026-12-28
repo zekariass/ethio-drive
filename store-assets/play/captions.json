@@ -16,19 +16,19 @@
     "en": { "headline": "All 116 traffic signs", "sub": "Every sign with its meaning" }
   },
   "05-reader": {
-    "am": { "headline": "መጽሐፉን ክፍል በክፍል ያንብቡ", "sub": "213 ክፍሎች ከሥዕሎችና ሰንጠረዦች ጋር" },
-    "en": { "headline": "Read the book section by section", "sub": "213 sections with pictures and tables" }
+    "am": { "headline": "መጽሐፉን ትምህርት በትምህርት ያንብቡ", "sub": "213 ትምህርቶች ከሥዕሎችና ሰንጠረዦች ጋር" },
+    "en": { "headline": "Read the book lesson by lesson", "sub": "213 lessons with pictures and tables" }
   },
   "06-home": {
-    "am": { "headline": "ምን ያህል ዝግጁ እንደሆኑ ይወቁ", "sub": "ዝግጁነት፣ የዕለቱ ግብና ተከታታይ ቀናት" },
-    "en": { "headline": "See how ready you are", "sub": "Readiness, daily goal and streak" }
+    "am": { "headline": "ካቆሙበት ይቀጥሉ", "sub": "ፈጣን ጅማሮ እና ለፈተና ያለዎት ዝግጁነት" },
+    "en": { "headline": "Pick up where you left off", "sub": "Quick start and your exam readiness" }
   },
   "07-review": {
     "am": { "headline": "ከስህተቶችዎ ይማሩ", "sub": "ትክክለኛውን መልስ ይዩ፣ ደንቡን በመጽሐፉ ያንብቡ" },
     "en": { "headline": "Learn from your mistakes", "sub": "See the right answer and read the rule" }
   },
-  "08-search": {
-    "am": { "headline": "መጽሐፉን በሙሉ ይፈልጉ", "sub": "ክፍሎች፣ ምልክቶችና ጥያቄዎች · ያለ ኢንተርኔትም" },
-    "en": { "headline": "Search the whole book", "sub": "Sections, signs and questions · even offline" }
+  "08-licence": {
+    "am": { "headline": "የመንጃ ፈቃድ ደረጃዎን ይምረጡ", "sub": "ሞተር ሳይክል፣ አውቶሞቢል፣ ታክሲ፣ ህዝብ እና ጭነት" },
+    "en": { "headline": "Choose your licence category", "sub": "Motorcycle, automobile, taxi, public transport and cargo" }
   }
 }
