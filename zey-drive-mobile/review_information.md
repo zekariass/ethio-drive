@@ -9,9 +9,9 @@
 
 ---
 
-**App name:** Zey Drive
+**App name:** ZEY Drive
 **Bundle ID / package name:** com.zeydrive.app
-**Version:** 1.0.3
+**Version:** 1.0.6
 
 ---
 
@@ -27,7 +27,7 @@ Zey Drive helps people in Ethiopia prepare for the driving **theory** test. It c
 
 The course text and questions are in **Amharic**. The app menus are available in English, Amharic, Afaan Oromoo and Tigrinya. Most content works **offline** after the first download.
 
-The app does not use the camera, location, contacts or microphone.
+The app does not use the camera, location, contacts or microphone. In **Report a problem** (under Help & contact) a user may attach up to three pictures, chosen with the system photo picker; the app sees only the pictures picked.
 
 Zey Drive is an independent, private study aid. It is **not a government app** and does not represent any government entity. The lessons are based on the Ethiopian driver-training manual. The laws are published by the Ministry of Justice, and the app links to them under **Profile → About → Sources and disclaimer** (version 1.0.2 or later).
 
