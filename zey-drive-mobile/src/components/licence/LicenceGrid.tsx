@@ -4,7 +4,9 @@ import { Text, cn } from "@/components/ui";
 import { shadows } from "@/config/theme";
 import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import { ALL_LICENCES_CODE, type LicenceCategoryRow } from "@/offline";
-import { licenceColor, licenceIcon } from "./licenceIcons";
+import { licenceColor } from "./licenceIcons";
+import { LicenceIcon } from "./LicenceIcon";
+import { ALL_VEHICLES } from "./vehiclePaths";
 
 export interface LicenceGridProps {
   categories: LicenceCategoryRow[];
@@ -13,7 +15,10 @@ export interface LicenceGridProps {
   onSelect: (category: LicenceCategoryRow) => void;
 }
 
-/** Licence categories as tiles: "All" across the full width, the others in two columns. */
+/**
+ * Licence categories as tiles: a large side view of the vehicle with the texts under it.
+ * "All" goes across the full width with several vehicles, the others are in two columns.
+ */
 export function LicenceGrid({ categories, selectedId, onSelect }: LicenceGridProps) {
   const { colors } = useResolvedTheme();
 
@@ -21,7 +26,6 @@ export function LicenceGrid({ categories, selectedId, onSelect }: LicenceGridPro
     <View className="flex-row flex-wrap justify-between gap-y-3" accessibilityRole="radiogroup">
       {categories.map((cat) => {
         const selected = cat.id === selectedId;
-        const Icon = licenceIcon(cat.code);
         const color = licenceColor(cat.code);
         return (
           <Pressable
@@ -31,20 +35,26 @@ export function LicenceGrid({ categories, selectedId, onSelect }: LicenceGridPro
             accessibilityLabel={cat.description ? `${cat.name}. ${cat.description}` : cat.name}
             onPress={() => onSelect(cat)}
             className={cn(
-              "min-h-[72px] rounded-card border-[3px] p-3 active:opacity-80",
+              "min-h-[136px] items-center rounded-card border-[3px] px-2 py-3 active:opacity-80",
               cat.code === ALL_LICENCES_CODE ? "w-full" : "w-[48.5%]",
               selected ? "border-ink dark:border-white" : "border-transparent",
             )}
             style={[shadows.md, { backgroundColor: color }]}
           >
-            <View className="flex-row items-center gap-2">
-              <Icon size={26} color="#FFFFFF" strokeWidth={2.2} />
-              <Text variant="bodyStrong" tone="inverse" className="flex-1" numberOfLines={2}>
-                {cat.name}
-              </Text>
-            </View>
+            {cat.code === ALL_LICENCES_CODE ? (
+              <View className="h-[60px] flex-row items-center justify-center gap-4">
+                {ALL_VEHICLES.map((code) => (
+                  <LicenceIcon key={code} code={code} size={60} />
+                ))}
+              </View>
+            ) : (
+              <LicenceIcon code={cat.code} size={80} />
+            )}
+            <Text variant="bodyStrong" tone="inverse" align="center" className="mt-1" numberOfLines={2}>
+              {cat.name}
+            </Text>
             {cat.description ? (
-              <Text variant="caption" tone="inverse" className="mt-1" numberOfLines={2}>
+              <Text variant="caption" tone="inverse" align="center" className="mt-1" numberOfLines={2}>
                 {cat.description}
               </Text>
             ) : null}

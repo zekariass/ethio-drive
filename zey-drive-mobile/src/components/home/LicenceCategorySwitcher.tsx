@@ -1,8 +1,8 @@
 import { View } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { useTranslation } from "react-i18next";
-import { ChevronRight, Layers } from "lucide-react-native";
-import { licenceColor, licenceIcon } from "@/components/licence";
+import { ChevronRight } from "lucide-react-native";
+import { LicenceIcon, licenceColor } from "@/components/licence";
 import { Card, Skeleton, Text } from "@/components/ui";
 import type { AppNavigation } from "@/navigation/types";
 import { useActiveLicenceCategory } from "@/offline";
@@ -20,7 +20,6 @@ export function LicenceCategorySwitcher() {
 
   if (loading && !current) return <Skeleton height={72} radius={16} />;
   if (!categories.length) return null;
-  const CurrentIcon = current ? licenceIcon(current.code) : Layers;
 
   return (
     <Card
@@ -31,8 +30,8 @@ export function LicenceCategorySwitcher() {
       accessibilityLabel={current ? `${t("home.licenceCategory")}: ${current.name}` : t("home.licenceCategory")}
     >
       <View className="flex-row items-center gap-3">
-        <View className="h-12 w-12 items-center justify-center rounded-control bg-white/15">
-          <CurrentIcon size={28} color="#FFFFFF" strokeWidth={2.2} />
+        <View className="h-12 w-16 items-center justify-center rounded-control bg-white/15">
+          <LicenceIcon code={current?.code ?? "ALL"} size={48} />
         </View>
         <View className="flex-1">
           <Text variant="caption" className="text-white/80">
