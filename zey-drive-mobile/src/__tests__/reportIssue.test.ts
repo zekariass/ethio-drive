@@ -27,6 +27,29 @@ it("sends without an account when there is none", async () => {
   expect(anonymous).toHaveBeenCalledWith("http://api.test/v1/issues", { ...report, source: "APP" }, { timeout: 15000 });
 });
 
+it("sends pictures as a form, the fields first", async () => {
+  const appended: [string, unknown][] = [];
+  const RealFormData = global.FormData;
+  global.FormData = class {
+    append(key: string, value: unknown) {
+      appended.push([key, value]);
+    }
+  } as unknown as typeof FormData;
+  anonymous.mockResolvedValueOnce(reply(8));
+
+  await expect(reportIssue({ ...report, questionId: 23 }, false, ["file:///a.jpg"])).resolves.toBe(8);
+  global.FormData = RealFormData;
+
+  expect(appended).toEqual([
+    ["category", "OTHER"],
+    ["description", "x"],
+    ["questionId", "23"],
+    ["source", "APP"],
+    ["images", { uri: "file:///a.jpg", name: "picture-1.jpg", type: "image/jpeg" }],
+  ]);
+  expect(anonymous.mock.calls[0]![2]).toMatchObject({ headers: { "Content-Type": "multipart/form-data" } });
+});
+
 it("falls back to anonymous when the session is refused, not on other errors", async () => {
   signedIn.mockRejectedValueOnce({ response: { status: 401 } });
   anonymous.mockResolvedValueOnce(reply(7));

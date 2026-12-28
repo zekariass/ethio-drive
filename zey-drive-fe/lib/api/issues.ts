@@ -19,10 +19,16 @@ export interface IssueReport {
 }
 
 /** "Report a problem". Signed in, the report carries the account; signed out, it is sent without one. */
-export async function reportIssue(report: IssueReport, signedIn: boolean): Promise<number> {
-  const body = { ...report, source: 'WEB', platform: 'web' };
+export async function reportIssue(report: IssueReport, signedIn: boolean, pictures: File[] = []): Promise<number> {
+  let body: object | FormData = { ...report, source: 'WEB', platform: 'web' };
+  if (pictures.length) {
+    const form = new FormData();
+    Object.entries(body).forEach(([key, value]) => { if (value !== undefined) form.append(key, String(value)); });
+    pictures.forEach((picture) => form.append('images', picture));
+    body = form;
+  }
   const response = signedIn
     ? await apiClient.getClient().post('/api/v1/issues', body)
-    : await axios.post(`${API_BASE_URL}/api/v1/issues`, body, { timeout: 30000 });
+    : await axios.post(`${API_BASE_URL}/api/v1/issues`, body, { timeout: pictures.length ? 5 * 60_000 : 30000 });
   return response.data.data.id as number;
 }

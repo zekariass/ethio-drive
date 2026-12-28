@@ -14,15 +14,19 @@ import com.habeshadrive.theorytest.module.support.dto.IssueDtos.IssueRow;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.Person;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.Stats;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.UpdateIssueRequest;
+import com.habeshadrive.theorytest.module.support.service.IssuePictures;
 import com.habeshadrive.theorytest.module.support.service.IssueService;
 import io.swagger.v3.oas.annotations.security.SecurityRequirement;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.format.annotation.DateTimeFormat;
+import org.springframework.http.CacheControl;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PatchMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -30,11 +34,14 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RequestPart;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.multipart.MultipartFile;
 
 import java.time.Instant;
 import java.util.List;
 import java.util.UUID;
+import java.util.concurrent.TimeUnit;
 
 /** The issue list, for all staff. What each role may change is decided in {@link IssueService}. */
 @RestController
@@ -93,6 +100,25 @@ public class AdminIssueController {
     @PostMapping("/{id}/notes")
     public ResponseEntity<ApiResponse<IssueDetail>> addNote(@PathVariable Long id, @Valid @RequestBody AddNoteRequest request) {
         return ok(issueService.addNote(CurrentUser.idOrNull(), id, request));
+    }
+
+    @PostMapping(value = "/{id}/images", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
+    public ResponseEntity<ApiResponse<IssueDetail>> addPictures(@PathVariable Long id,
+                                                                @RequestPart("images") List<MultipartFile> images) {
+        return ok(issueService.addPictures(CurrentUser.idOrNull(), id, IssuePictures.read(images)));
+    }
+
+    @GetMapping("/{id}/images/{imageId}")
+    public ResponseEntity<byte[]> picture(@PathVariable Long id, @PathVariable Long imageId) {
+        return ResponseEntity.ok()
+                .contentType(MediaType.IMAGE_JPEG)
+                .cacheControl(CacheControl.maxAge(1, TimeUnit.HOURS).cachePrivate())
+                .body(issueService.pictureBytes(CurrentUser.idOrNull(), id, imageId));
+    }
+
+    @DeleteMapping("/{id}/images/{imageId}")
+    public ResponseEntity<ApiResponse<IssueDetail>> removePicture(@PathVariable Long id, @PathVariable Long imageId) {
+        return ok(issueService.removePicture(CurrentUser.idOrNull(), id, imageId));
     }
 
     private static <T> ResponseEntity<ApiResponse<T>> ok(T data) {

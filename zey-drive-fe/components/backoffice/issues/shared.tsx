@@ -2,6 +2,8 @@
 
 /** Labels, pills and the form shared by the issue list and the issue page. */
 import * as React from 'react'
+import { PicturePicker } from '@/components/report/picture-picker'
+import { MAX_ISSUE_PICTURES, PICKER_TEXTS } from '@/components/backoffice/issues/pictures'
 import type { IssueCategory, IssueDraft, IssuePerson, IssueSeverity, IssueSource, IssueStatus } from '@/lib/admin/types'
 import { errorText } from '@/lib/admin/api'
 import { formatPhone } from '@/lib/admin/ops'
@@ -57,11 +59,11 @@ export function IssueDialog({ open, onOpenChange, initial, staff, onSave }: {
   onOpenChange: (v: boolean) => void
   initial?: IssueDraft
   staff?: IssuePerson[]
-  onSave: (d: IssueDraft) => Promise<void>
+  onSave: (d: IssueDraft, pictures: File[]) => Promise<void>
 }) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-xl">
+      <DialogContent className="max-h-[90vh] max-w-xl overflow-y-auto">
         {/* mounted with the dialog, so every opening starts from a fresh form */}
         <IssueForm initial={initial} staff={staff} onSave={onSave} onClose={() => onOpenChange(false)} />
       </DialogContent>
@@ -72,9 +74,10 @@ export function IssueDialog({ open, onOpenChange, initial, staff, onSave }: {
 function IssueForm({ initial, staff, onSave, onClose }: {
   initial?: IssueDraft
   staff?: IssuePerson[]
-  onSave: (d: IssueDraft) => Promise<void>
+  onSave: (d: IssueDraft, pictures: File[]) => Promise<void>
   onClose: () => void
 }) {
+  const [pictures, setPictures] = React.useState<File[]>([])
   const [draft, setDraft] = React.useState<IssueDraft>(initial ?? EMPTY)
   const [question, setQuestion] = React.useState('')
   const [busy, setBusy] = React.useState(false)
@@ -86,7 +89,7 @@ function IssueForm({ initial, staff, onSave, onClose }: {
     if (!draft.title.trim() || badQuestion) return
     setBusy(true)
     try {
-      await onSave({ ...draft, questionId: question.trim() ? Number(question.trim()) : undefined })
+      await onSave({ ...draft, questionId: question.trim() ? Number(question.trim()) : undefined }, pictures)
       onClose()
     } catch (err) {
       toast.error('Could not save', errorText(err))
@@ -132,6 +135,7 @@ function IssueForm({ initial, staff, onSave, onClose }: {
           </Field>
         )}
       </div>
+      {!initial && <PicturePicker files={pictures} onChange={setPictures} max={MAX_ISSUE_PICTURES} texts={PICKER_TEXTS} />}
       <DialogFooter>
         <Button type="button" variant="outline" onClick={onClose} disabled={busy}>Cancel</Button>
         <Button type="submit" disabled={busy || !draft.title.trim() || badQuestion}>{busy && <Spinner />} {initial ? 'Save' : 'Log issue'}</Button>

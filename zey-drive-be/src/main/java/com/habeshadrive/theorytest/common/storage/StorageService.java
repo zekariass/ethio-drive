@@ -18,6 +18,9 @@ public interface StorageService {
 
     boolean exists(String key);
 
+    /** Removes an object; nothing happens when it is not there. */
+    void delete(String key);
+
     /**
      * Public URL of a stored object when it is served directly (CDN / public bucket), otherwise null and the
      * caller falls back to the API (packs) or the local /media/** handler.

@@ -367,6 +367,7 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V18 | `system_config` `payment.help_video_url` = empty (no video) |
 | V19 | simpler CBE receipt labels, current Telebirr example number |
 | V20 | issue list: more columns on `report_issues`, `issue_notes` |
+| V21 | pictures on issues: `issue_images` |
 
 Rules: **never edit an applied migration** (production has run them all); add a new `V20__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
@@ -670,7 +671,7 @@ Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-sta
 - **Grant access manually:** Users → user → Entitlements (no payment row is created).
 - **Referrals:** Billing → Referrals: approve, suspend or reject partners, set their discount and commission %, and mark commissions paid (§19.21).
 - **Support:** Support inbox for learner messages (replies go out by email).
-- **Issues:** Tracking → Issues, for all staff. *List* filters by status, severity, category, source, who logged it and who it is assigned to; *Summary* counts them by staff member, severity, category and source. Learners report problems from the website (`/report`, the footer, Help) and the app (Help & contact → Report a problem), and from the link under a question. The badge counts new ones (admins and co-owners). Learners are not sent an answer from here: to reply, use the phone or email on the issue.
+- **Issues:** Tracking → Issues, for all staff. *List* filters by status, severity, category, source, who logged it and who it is assigned to; *Summary* counts them by staff member, severity, category and source. Learners report problems from the website (`/report`, the footer, Help) and the app (Help & contact → Report a problem), and from the link under a question. The badge counts new ones (admins and co-owners). Learners are not sent an answer from here: to reply, use the phone or email on the issue. Issues can carry pictures (screenshots; staff can also paste one). The files are in the media volume under `issues/`, **which the nightly backup does not include** (it dumps the database only), and they are not public.
 - **Settings:** lease and device settings (`system_config`).
 
 ---

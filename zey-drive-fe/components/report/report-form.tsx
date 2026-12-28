@@ -7,6 +7,7 @@ import { Link } from '@/i18n/routing'
 import { useAuthStore } from '@/lib/store'
 import { useMounted } from '@/lib/hooks/use-mounted'
 import { ISSUE_CATEGORIES, reportIssue, type IssueCategory } from '@/lib/api/issues'
+import { PicturePicker } from '@/components/report/picture-picker'
 import { Alert, AlertDescription } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -15,6 +16,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Textarea } from '@/components/ui/textarea'
 
 const MAX_DESCRIPTION = 4000
+const MAX_PICTURES = 3
 
 /** The "Report a problem" form, on its own page and in the dialog on question screens. */
 export function ReportForm({ questionId, page }: { questionId?: number; page: string }) {
@@ -28,9 +30,10 @@ export function ReportForm({ questionId, page }: { questionId?: number; page: st
   const [category, setCategory] = useState<IssueCategory | ''>('')
   const [description, setDescription] = useState('')
   const [contact, setContact] = useState('')
+  const [pictures, setPictures] = useState<File[]>([])
   const [tried, setTried] = useState(false)
   const [sending, setSending] = useState(false)
-  const [failure, setFailure] = useState<'failed' | 'tooMany' | null>(null)
+  const [failure, setFailure] = useState<'failed' | 'tooMany' | 'picturesRefused' | null>(null)
   const [sent, setSent] = useState<number | null>(null)
 
   // without an email on the account there is no sure way to answer, so offer a field for it
@@ -50,9 +53,10 @@ export function ReportForm({ questionId, page }: { questionId?: number; page: st
         contact: askContact && contact.trim() ? contact.trim() : undefined,
         page: page.slice(0, 300),
         language: locale,
-      }, signedIn))
+      }, signedIn, pictures))
     } catch (error) {
-      setFailure((error as { response?: { status?: number } })?.response?.status === 429 ? 'tooMany' : 'failed')
+      const status = (error as { response?: { status?: number } })?.response?.status
+      setFailure(status === 429 ? 'tooMany' : status === 400 && pictures.length ? 'picturesRefused' : 'failed')
     } finally {
       setSending(false)
     }
@@ -64,7 +68,7 @@ export function ReportForm({ questionId, page }: { questionId?: number; page: st
         <span className="flex size-14 items-center justify-center rounded-full bg-success-soft text-success-soft-foreground"><CheckCircle2 className="size-7" /></span>
         <p className="mt-4 text-xl font-bold">{t('successTitle')}</p>
         <p className="mt-1 max-w-sm text-muted-foreground">{t('successBody', { id: String(sent) })}</p>
-        <Button variant="outline" className="mt-5" onClick={() => { setSent(null); setCategory(''); setDescription(''); setTried(false) }}>{t('another')}</Button>
+        <Button variant="outline" className="mt-5" onClick={() => { setSent(null); setCategory(''); setDescription(''); setPictures([]); setTried(false) }}>{t('another')}</Button>
       </div>
     )
   }
@@ -99,6 +103,13 @@ export function ReportForm({ questionId, page }: { questionId?: number; page: st
           className={tried && !description.trim() ? 'border-destructive' : undefined}
         />
         {tried && !description.trim() && <p className="text-sm font-medium text-destructive">{t('descriptionRequired')}</p>}
+      </div>
+
+      <div className="space-y-2">
+        <Label>{t('picturesLabel')}</Label>
+        <PicturePicker files={pictures} onChange={setPictures} max={MAX_PICTURES}
+          texts={{ add: t('addPicture'), remove: t('removePicture'), rejected: t('pictureRejected') }} />
+        <p className="text-xs text-muted-foreground">{t('picturesHint')}</p>
       </div>
 
       {askContact && (

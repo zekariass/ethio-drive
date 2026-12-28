@@ -190,6 +190,15 @@ export const adminApi = {
   createIssue: (d: IssueDraft) => post<IssueDetail>('/api/v1/admin/issues', d),
   updateIssue: (id: number, d: IssueChange) => patch<IssueDetail>(`/api/v1/admin/issues/${id}`, d),
   addIssueNote: (id: number, body: string) => post<IssueDetail>(`/api/v1/admin/issues/${id}/notes`, { body }),
+  addIssuePictures: async (id: number, files: File[]) => {
+    const fd = new FormData();
+    files.forEach((f) => fd.append('images', f));
+    return unwrap<IssueDetail>((await api.post(`/api/v1/admin/issues/${id}/images`, fd)).data);
+  },
+  removeIssuePicture: async (id: number, pictureId: number) =>
+    unwrap<IssueDetail>((await api.delete(`/api/v1/admin/issues/${id}/images/${pictureId}`)).data),
+  issuePicture: async (id: number, pictureId: number) =>
+    (await api.get(`/api/v1/admin/issues/${id}/images/${pictureId}`, { responseType: 'blob' })).data as Blob,
 
   // ---------------------------------------------------------------- support inbox
   supportThreads: async (f: { status?: SupportStatus; page?: number; size?: number }) =>

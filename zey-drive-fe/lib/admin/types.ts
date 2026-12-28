@@ -907,6 +907,16 @@ export interface IssueRow {
   updatedAt: string;
 }
 
+export interface IssuePicture {
+  id: number
+  width: number
+  height: number
+  sizeBytes: number
+  uploadedBy: string
+  createdAt: string
+  canDelete: boolean
+}
+
 export interface IssueDetail {
   issue: IssueRow;
   description: string;
@@ -920,6 +930,9 @@ export interface IssueDetail {
   resolvedBy: string | null;
   resolvedAt: string | null;
   notes: { id: number; change: boolean; body: string; author: string; createdAt: string }[];
+  images: IssuePicture[]
+  /** Pictures this person may not see. */
+  hiddenImages: number
   canTriage: boolean;
   canEdit: boolean;
   canChangeStatus: boolean;

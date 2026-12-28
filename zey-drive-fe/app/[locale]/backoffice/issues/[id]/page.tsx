@@ -8,6 +8,7 @@ import { adminApi, errorText } from '@/lib/admin/api'
 import { formatPhone } from '@/lib/admin/ops'
 import type { IssueCategory, IssueChange, IssueDetail, IssueSeverity, IssueStatus } from '@/lib/admin/types'
 import { notifyIssuesChanged, roleLabel, useStaffRole } from '@/lib/admin/staff'
+import { PicturesPanel } from '@/components/backoffice/issues/pictures'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
 import { toast } from '@/components/ui/toaster'
@@ -81,6 +82,13 @@ function Detail({ data, back, onSaved }: { data: IssueDetail; back: React.ReactN
               </div>
             )}
           </Panel>
+
+          <PicturesPanel
+            data={data}
+            busy={busy}
+            onAdd={async (files) => { await run(() => adminApi.addIssuePictures(issue.id, files), 'Picture added') }}
+            onRemove={(pictureId) => void run(() => adminApi.removeIssuePicture(issue.id, pictureId), 'Picture removed')}
+          />
 
           <Panel title="Notes and history">
             {data.notes.length === 0 && <p className="mb-3 text-sm text-muted-foreground">Nothing yet.</p>}

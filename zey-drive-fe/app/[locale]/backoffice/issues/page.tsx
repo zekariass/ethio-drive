@@ -5,7 +5,7 @@ import { Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { Bug, Plus, Search, X } from 'lucide-react'
 import { Link, useRouter } from '@/i18n/routing'
-import { adminApi } from '@/lib/admin/api'
+import { adminApi, errorText } from '@/lib/admin/api'
 import type { IssueCategory, IssuePerson, IssueSeverity, IssueSource, IssueStats, IssueStatus } from '@/lib/admin/types'
 import { notifyIssuesChanged, roleLabel, useStaffRole } from '@/lib/admin/staff'
 import { cn } from '@/lib/utils'
@@ -88,9 +88,14 @@ function Issues() {
         open={creating}
         onOpenChange={setCreating}
         staff={isAdmin || isCoOwner ? staff.data : undefined}
-        onSave={async (d) => {
+        onSave={async (d, pictures) => {
           const saved = await adminApi.createIssue(d)
           toast.success(`Issue #${saved.issue.id} logged`)
+          if (pictures.length) {
+            // the issue exists now: a failed upload must not make the form log it again
+            await adminApi.addIssuePictures(saved.issue.id, pictures)
+              .catch((e) => toast.error(`Pictures were not added to #${saved.issue.id}`, errorText(e)))
+          }
           notifyIssuesChanged()
           setVersion((v) => v + 1)
         }}

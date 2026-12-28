@@ -2,9 +2,12 @@ package com.habeshadrive.theorytest.module.support;
 
 import com.habeshadrive.theorytest.common.exception.BadRequestException;
 import com.habeshadrive.theorytest.common.exception.ForbiddenException;
+import com.habeshadrive.theorytest.common.exception.ResourceNotFoundException;
+import com.habeshadrive.theorytest.common.storage.StorageService;
 import com.habeshadrive.theorytest.module.content.repository.QuestionRepository;
 import com.habeshadrive.theorytest.module.support.domain.Issue;
 import com.habeshadrive.theorytest.module.support.domain.IssueCategory;
+import com.habeshadrive.theorytest.module.support.domain.IssueImage;
 import com.habeshadrive.theorytest.module.support.domain.IssueNote;
 import com.habeshadrive.theorytest.module.support.domain.IssueSeverity;
 import com.habeshadrive.theorytest.module.support.domain.IssueSource;
@@ -14,6 +17,7 @@ import com.habeshadrive.theorytest.module.support.dto.IssueDtos.IssueDetail;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.Stats;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.SubmitIssueRequest;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.UpdateIssueRequest;
+import com.habeshadrive.theorytest.module.support.repository.IssueImageRepository;
 import com.habeshadrive.theorytest.module.support.repository.IssueNoteRepository;
 import com.habeshadrive.theorytest.module.support.repository.IssueRepository;
 import com.habeshadrive.theorytest.module.support.service.IssueService;
@@ -24,6 +28,11 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.mockito.ArgumentCaptor;
 
+import javax.imageio.ImageIO;
+import java.awt.image.BufferedImage;
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
@@ -32,7 +41,10 @@ import java.util.UUID;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyString;
+import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
@@ -42,7 +54,9 @@ class IssueServiceTest {
     private final IssueNoteRepository notes = mock(IssueNoteRepository.class);
     private final QuestionRepository questions = mock(QuestionRepository.class);
     private final UserRepository users = mock(UserRepository.class);
-    private final IssueService service = new IssueService(issues, notes, questions, users);
+    private final IssueImageRepository images = mock(IssueImageRepository.class);
+    private final StorageService storage = mock(StorageService.class);
+    private final IssueService service = new IssueService(issues, notes, questions, users, images, storage);
 
     private final User admin = user("admin", "Admin");
     private final User entry = user("data_entry", "Entry");
@@ -233,5 +247,136 @@ class IssueServiceTest {
         when(f.getAssigneeId()).thenReturn(assignee == null ? null : assignee.getId());
         when(f.getResolvedBy()).thenReturn(resolvedBy == null ? null : resolvedBy.getId());
         return f;
+    }
+
+    // ------------------------------------------------------------ pictures
+
+    private static byte[] picture(String format, int width, int height) throws IOException {
+        ByteArrayOutputStream out = new ByteArrayOutputStream();
+        ImageIO.write(new BufferedImage(width, height, BufferedImage.TYPE_INT_RGB), format, out);
+        return out.toByteArray();
+    }
+
+    /** A JPEG that says, the way a phone camera does, that it has to be turned. */
+    private static byte[] turned(int width, int height, int orientation) throws IOException {
+        byte[] jpeg = picture("jpg", width, height);
+        byte[] exif = {(byte) 0xFF, (byte) 0xE1, 0, 34, 'E', 'x', 'i', 'f', 0, 0,
+                'M', 'M', 0, 42, 0, 0, 0, 8, // big endian, first directory at 8
+                0, 1, 0x01, 0x12, 0, 3, 0, 0, 0, 1, 0, (byte) orientation, 0, 0, 0, 0, 0, 0};
+        ByteArrayOutputStream out = new ByteArrayOutputStream();
+        out.write(jpeg, 0, 2);
+        out.write(exif);
+        out.write(jpeg, 2, jpeg.length - 2);
+        return out.toByteArray();
+    }
+
+    private IssueImage kept(Issue issue, User uploader, boolean byStaff) {
+        IssueImage image = IssueImage.builder().id(9L).issueId(issue.getId()).storageKey("issues/3/a.jpg")
+                .width(10).height(10).sizeBytes(100).uploadedBy(uploader == null ? null : uploader.getId())
+                .byStaff(byStaff).build();
+        when(images.findByIssueIdOrderByIdAsc(issue.getId())).thenReturn(List.of(image));
+        when(images.findById(9L)).thenReturn(Optional.of(image));
+        return image;
+    }
+
+    private IssueImage capturedImage() {
+        ArgumentCaptor<IssueImage> captor = ArgumentCaptor.forClass(IssueImage.class);
+        verify(images).save(captor.capture());
+        return captor.getValue();
+    }
+
+    @Test
+    @DisplayName("an uploaded picture is kept as a smaller JPEG under issues/, which is not public")
+    void picturesAreRedrawn() throws IOException {
+        service.submit(null, report(IssueSource.WEB, null, "see picture"), List.of(picture("png", 4000, 1000)));
+
+        IssueImage image = capturedImage();
+        assertThat(image.getStorageKey()).startsWith("issues/7/").endsWith(".jpg");
+        assertThat(image.getWidth()).isEqualTo(2000);
+        assertThat(image.getHeight()).isEqualTo(500);
+        assertThat(image.isByStaff()).isFalse();
+        ArgumentCaptor<byte[]> bytes = ArgumentCaptor.forClass(byte[].class);
+        verify(storage).put(eq(image.getStorageKey()), bytes.capture(), eq("image/jpeg"));
+        assertThat(ImageIO.getImageReaders(ImageIO.createImageInputStream(new ByteArrayInputStream(bytes.getValue())))
+                .next().getFormatName()).isEqualToIgnoringCase("jpeg");
+    }
+
+    @Test
+    @DisplayName("a phone photo is turned the way the camera held it, and the camera's notes are dropped")
+    void pictureOrientation() throws IOException {
+        service.submit(null, report(IssueSource.APP, null, "photo"), List.of(turned(300, 100, 6)));
+
+        IssueImage image = capturedImage();
+        assertThat(image.getWidth()).isEqualTo(100);
+        assertThat(image.getHeight()).isEqualTo(300);
+        ArgumentCaptor<byte[]> bytes = ArgumentCaptor.forClass(byte[].class);
+        verify(storage).put(anyString(), bytes.capture(), anyString());
+        assertThat(new String(bytes.getValue(), java.nio.charset.StandardCharsets.ISO_8859_1)).doesNotContain("Exif");
+    }
+
+    @Test
+    @DisplayName("a file that is not a picture, or too many pictures, sends nothing")
+    void badPictures() throws IOException {
+        byte[] good = picture("png", 10, 10);
+        assertThatThrownBy(() -> service.submit(null, report(IssueSource.WEB, null, "x"), List.of("<svg/>".getBytes())))
+                .isInstanceOf(BadRequestException.class);
+        assertThatThrownBy(() -> service.submit(null, report(IssueSource.WEB, null, "x"), List.of(picture("gif", 10, 10))))
+                .isInstanceOf(BadRequestException.class);
+        assertThatThrownBy(() -> service.submit(null, report(IssueSource.WEB, null, "x"), List.of(good, good, good, good)))
+                .isInstanceOf(BadRequestException.class);
+        verify(issues, never()).save(any());
+        verify(storage, never()).put(anyString(), any(), anyString());
+    }
+
+    @Test
+    @DisplayName("learners together can send only so many pictures a day; a report without one still goes")
+    void dailyPictureLimit() throws IOException {
+        when(images.countByByStaffFalseAndCreatedAtGreaterThanEqual(any())).thenReturn(200L);
+
+        assertThatThrownBy(() -> service.submit(null, report(IssueSource.WEB, null, "x"), List.of(picture("png", 10, 10))))
+                .isInstanceOf(BadRequestException.class);
+        assertThat(service.submit(null, report(IssueSource.WEB, null, "x")).id()).isEqualTo(7L);
+    }
+
+    @Test
+    @DisplayName("data entry don't see a learner's picture on a payment issue")
+    void learnerPaymentPicturesAreHidden() {
+        Issue issue = stored(learner, null, IssueStatus.NEW);
+        issue.setCategory(IssueCategory.PAYMENT);
+        kept(issue, learner, false);
+
+        IssueDetail forEntry = service.get(entry.getId(), 3L);
+        assertThat(forEntry.images()).isEmpty();
+        assertThat(forEntry.hiddenImages()).isEqualTo(1);
+        assertThatThrownBy(() -> service.pictureBytes(entry.getId(), 3L, 9L)).isInstanceOf(ResourceNotFoundException.class);
+
+        when(storage.get("issues/3/a.jpg")).thenReturn(Optional.of(new byte[]{1}));
+        assertThat(service.get(admin.getId(), 3L).images()).hasSize(1);
+        assertThat(service.pictureBytes(admin.getId(), 3L, 9L)).containsExactly(1);
+
+        issue.setCategory(IssueCategory.INCORRECT_ANSWER);
+        assertThat(service.get(entry.getId(), 3L).images()).singleElement()
+                .satisfies(p -> assertThat(p.uploadedBy()).isEqualTo("Reporter"));
+    }
+
+    @Test
+    @DisplayName("staff add pictures, five at most; the uploader or an admin removes one")
+    void staffPictures() throws IOException {
+        Issue issue = stored(entry, null, IssueStatus.NEW);
+        service.addPictures(other.getId(), 3L, List.of(picture("png", 10, 10)));
+        assertThat(capturedImage().isByStaff()).isTrue();
+        assertThat(saved).extracting(IssueNote::getBody).containsExactly("Picture added");
+
+        when(images.countByIssueId(3L)).thenReturn(5L);
+        assertThatThrownBy(() -> service.addPictures(admin.getId(), 3L, List.of(picture("png", 10, 10))))
+                .isInstanceOf(BadRequestException.class);
+
+        IssueImage image = kept(issue, other, true);
+        assertThatThrownBy(() -> service.removePicture(entry.getId(), 3L, 9L)).isInstanceOf(ForbiddenException.class);
+        service.removePicture(other.getId(), 3L, 9L);
+        verify(images).delete(image);
+        verify(storage).delete("issues/3/a.jpg");
+        assertThatThrownBy(() -> service.addPictures(learner.getId(), 3L, List.of(picture("png", 10, 10))))
+                .isInstanceOf(ForbiddenException.class);
     }
 }

@@ -6,6 +6,8 @@ import Constants from "expo-constants";
 import { CircleCheck, Send } from "lucide-react-native";
 import { Button, Card, Chip, Header, Icon, Screen, Text } from "@/components/ui";
 import { ContactField } from "./HelpScreen";
+import { PictureAttachments } from "@/components/report/PictureAttachments";
+import { existingPictures } from "@/components/report/pictureFiles";
 import { ISSUE_CATEGORIES, reportIssue, type IssueCategory } from "@/api/issues";
 import { useAuthStore } from "@/store/auth";
 import { isLocalUserId } from "@/services/auth/offlineAuth";
@@ -28,6 +30,7 @@ export function ReportProblemScreen() {
   const [category, setCategory] = useState<IssueCategory | null>(null);
   const [description, setDescription] = useState("");
   const [contact, setContact] = useState("");
+  const [pictures, setPictures] = useState<string[]>([]);
   const [tried, setTried] = useState(false);
   const [sending, setSending] = useState(false);
   const [failure, setFailure] = useState<string | null>(null);
@@ -40,6 +43,14 @@ export function ReportProblemScreen() {
     if (!category || !description.trim() || sending) return;
     setSending(true);
     setFailure(null);
+    // a phone that is short of storage empties app caches, where the picture copies are
+    const kept = await existingPictures(pictures);
+    if (kept.length < pictures.length) {
+      setPictures(kept);
+      setFailure(t("report.picturesRefused"));
+      setSending(false);
+      return;
+    }
     try {
       const id = await reportIssue(
         {
@@ -53,12 +64,15 @@ export function ReportProblemScreen() {
           platform: Platform.OS,
         },
         hasServerSession,
+        pictures,
       );
       setSent(id);
     } catch (error) {
       const status = (error as { response?: { status?: number } })?.response?.status;
       // no response at all: the phone is offline. The text stays in the form for another try.
-      setFailure(status === 429 ? t("report.tooMany") : status ? t("report.failed") : t("common.noInternet"));
+      if (status === 429) setFailure(t("report.tooMany"));
+      else if (status === 400 && pictures.length) setFailure(t("report.picturesRefused"));
+      else setFailure(status ? t("report.failed") : t("common.noInternet"));
     } finally {
       setSending(false);
     }
@@ -123,6 +137,8 @@ export function ReportProblemScreen() {
             multiline
             textAlignVertical="top"
           />
+
+          <PictureAttachments uris={pictures} onChange={setPictures} />
 
           {askContact ? (
             <View>

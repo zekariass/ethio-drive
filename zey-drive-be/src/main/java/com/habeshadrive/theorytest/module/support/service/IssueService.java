@@ -5,10 +5,12 @@ import com.habeshadrive.theorytest.common.exception.BadRequestException;
 import com.habeshadrive.theorytest.common.exception.ForbiddenException;
 import com.habeshadrive.theorytest.common.exception.ResourceNotFoundException;
 import com.habeshadrive.theorytest.common.i18n.TextResolver;
+import com.habeshadrive.theorytest.common.storage.StorageService;
 import com.habeshadrive.theorytest.module.content.domain.QuestionTranslation;
 import com.habeshadrive.theorytest.module.content.repository.QuestionRepository;
 import com.habeshadrive.theorytest.module.support.domain.Issue;
 import com.habeshadrive.theorytest.module.support.domain.IssueCategory;
+import com.habeshadrive.theorytest.module.support.domain.IssueImage;
 import com.habeshadrive.theorytest.module.support.domain.IssueNote;
 import com.habeshadrive.theorytest.module.support.domain.IssueSeverity;
 import com.habeshadrive.theorytest.module.support.domain.IssueSource;
@@ -19,11 +21,13 @@ import com.habeshadrive.theorytest.module.support.dto.IssueDtos.IssueDetail;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.IssueRow;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.Note;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.Person;
+import com.habeshadrive.theorytest.module.support.dto.IssueDtos.Picture;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.StaffCount;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.Stats;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.SubmitIssueRequest;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.SubmittedIssue;
 import com.habeshadrive.theorytest.module.support.dto.IssueDtos.UpdateIssueRequest;
+import com.habeshadrive.theorytest.module.support.repository.IssueImageRepository;
 import com.habeshadrive.theorytest.module.support.repository.IssueNoteRepository;
 import com.habeshadrive.theorytest.module.support.repository.IssueRepository;
 import com.habeshadrive.theorytest.module.user.domain.User;
@@ -31,6 +35,7 @@ import com.habeshadrive.theorytest.module.user.repository.UserRepository;
 import jakarta.persistence.criteria.Predicate;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Sort;
@@ -38,6 +43,7 @@ import org.springframework.data.jpa.domain.Specification;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.time.Duration;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.EnumMap;
@@ -58,7 +64,8 @@ import java.util.stream.Stream;
  *   <li>everyone logs issues, reads them all and adds notes;</li>
  *   <li>admins and co-owners triage: any field, the status and the assignee;</li>
  *   <li>data entry edit what they logged while it is open, and move the status of issues assigned to them.
- *       They don't see learners' names, phone numbers or email addresses.</li>
+ *       They don't see learners' names, phone numbers or email addresses, nor learners' pictures on payment and
+ *       account issues, which may show the same.</li>
  * </ul>
  */
 @Slf4j
@@ -70,11 +77,19 @@ public class IssueService {
     static final List<String> STAFF_ROLES = List.of("admin", "co_owner", "data_entry");
     private static final int MAX_PAGE_SIZE = 100;
     private static final int TITLE_FROM_DESCRIPTION = 120;
+    static final int MAX_LEARNER_PICTURES = 3;
+    static final int MAX_PICTURES = 5;
 
     private final IssueRepository issueRepository;
     private final IssueNoteRepository noteRepository;
     private final QuestionRepository questionRepository;
     private final UserRepository userRepository;
+    private final IssueImageRepository imageRepository;
+    private final StorageService storage;
+
+    /** All learners together: a report needs no account, so this is what keeps the disk from being filled. */
+    @Value("${app.issues.max-learner-pictures-per-day:200}")
+    private int learnerPicturesPerDay = 200;
 
     /** The filters of the list; a null or empty one is not applied. */
     public record Filter(List<IssueStatus> status, IssueSeverity severity, IssueCategory category, IssueSource source,
@@ -86,6 +101,20 @@ public class IssueService {
     /** "Report a problem" from the website or the app; {@code userId} is null for a visitor. */
     @Transactional
     public SubmittedIssue submit(UUID userId, SubmitIssueRequest request) {
+        return submit(userId, request, List.of());
+    }
+
+    @Transactional
+    public SubmittedIssue submit(UUID userId, SubmitIssueRequest request, List<byte[]> uploads) {
+        if (uploads.size() > MAX_LEARNER_PICTURES) {
+            throw new BadRequestException("Attach at most " + MAX_LEARNER_PICTURES + " pictures.");
+        }
+        if (!uploads.isEmpty() && imageRepository.countByByStaffFalseAndCreatedAtGreaterThanEqual(
+                Instant.now().minus(Duration.ofDays(1))) + uploads.size() > learnerPicturesPerDay) {
+            throw new BadRequestException("Pictures cannot be received right now. Send the report without them.");
+        }
+        // checked before anything is saved, so a bad file sends nothing
+        List<IssuePictures.Picture> pictures = uploads.stream().map(IssuePictures::prepare).toList();
         User user = userId == null ? null : userRepository.findByIdAndDeletedAtIsNull(userId).orElse(null);
         String description = request.description().trim();
         Issue issue = issueRepository.save(Issue.builder()
@@ -104,6 +133,8 @@ public class IssueService {
                 .platform(blankToNull(request.platform()))
                 .language(blankToNull(request.language()))
                 .build());
+        keep(issue.getId(), pictures, user == null ? null : user.getId(),
+                user != null && STAFF_ROLES.contains(user.getRole()));
         log.info("Issue {} reported from {}", issue.getId(), issue.getSource());
         return new SubmittedIssue(issue.getId());
     }
@@ -257,8 +288,7 @@ public class IssueService {
 
         if (!changes.isEmpty()) {
             issueRepository.saveAndFlush(issue); // flushed so the reply carries the new updated time
-            noteRepository.save(IssueNote.builder().issueId(id).authorId(actorId).change(true)
-                    .body(String.join("\n", changes)).build());
+            record(id, actorId, String.join("\n", changes));
         }
         return detail(issue, actor);
     }
@@ -270,6 +300,43 @@ public class IssueService {
         noteRepository.save(IssueNote.builder().issueId(id).authorId(actorId).change(false)
                 .body(request.body().trim()).build());
         return detail(issue, actor);
+    }
+
+    @Transactional
+    public IssueDetail addPictures(UUID actorId, Long id, List<byte[]> uploads) {
+        User actor = staff(actorId);
+        Issue issue = find(id);
+        if (uploads.isEmpty()) {
+            throw new BadRequestException("Choose a picture.");
+        }
+        if (imageRepository.countByIssueId(id) + uploads.size() > MAX_PICTURES) {
+            throw new BadRequestException("An issue can have " + MAX_PICTURES + " pictures.");
+        }
+        keep(id, uploads.stream().map(IssuePictures::prepare).toList(), actorId, true);
+        record(id, actorId, uploads.size() == 1 ? "Picture added" : uploads.size() + " pictures added");
+        return detail(issue, actor);
+    }
+
+    @Transactional
+    public IssueDetail removePicture(UUID actorId, Long id, Long imageId) {
+        User actor = staff(actorId);
+        Issue issue = find(id);
+        IssueImage image = picture(issue, imageId, actor);
+        if (!canDelete(image, actor)) {
+            throw new ForbiddenException("Only an admin, a co-owner or the person who added it can remove a picture.");
+        }
+        imageRepository.delete(image);
+        storage.delete(image.getStorageKey());
+        record(id, actorId, "Picture removed");
+        return detail(issue, actor);
+    }
+
+    /** The JPEG itself. */
+    public byte[] pictureBytes(UUID actorId, Long id, Long imageId) {
+        User actor = staff(actorId);
+        IssueImage image = picture(find(id), imageId, actor);
+        return storage.get(image.getStorageKey())
+                .orElseThrow(() -> new ResourceNotFoundException("Picture", "id", imageId));
     }
 
     /** The staff accounts: who can be assigned, and the names in the filters. */
@@ -332,6 +399,35 @@ public class IssueService {
     }
 
     // ------------------------------------------------------------ helpers
+
+    private void keep(Long issueId, List<IssuePictures.Picture> pictures, UUID uploader, boolean byStaff) {
+        for (IssuePictures.Picture p : pictures) {
+            String key = "issues/" + issueId + "/" + UUID.randomUUID() + ".jpg";
+            storage.put(key, p.jpeg(), "image/jpeg");
+            imageRepository.save(IssueImage.builder().issueId(issueId).storageKey(key).sizeBytes(p.jpeg().length)
+                    .width(p.width()).height(p.height()).uploadedBy(uploader).byStaff(byStaff).build());
+        }
+    }
+
+    private void record(Long issueId, UUID actorId, String change) {
+        noteRepository.save(IssueNote.builder().issueId(issueId).authorId(actorId).change(true).body(change).build());
+    }
+
+    private IssueImage picture(Issue issue, Long imageId, User actor) {
+        return imageRepository.findById(imageId)
+                .filter(i -> i.getIssueId().equals(issue.getId()) && canSee(issue, i, actor))
+                .orElseThrow(() -> new ResourceNotFoundException("Picture", "id", imageId));
+    }
+
+    /** A learner's picture of a payment or an account can show their name and number. */
+    private static boolean canSee(Issue issue, IssueImage image, User actor) {
+        return triages(actor) || image.isByStaff()
+                || (issue.getCategory() != IssueCategory.PAYMENT && issue.getCategory() != IssueCategory.ACCOUNT);
+    }
+
+    private static boolean canDelete(IssueImage image, User actor) {
+        return triages(actor) || actor.getId().equals(image.getUploadedBy());
+    }
 
     private Issue find(Long id) {
         return issueRepository.findById(id).orElseThrow(() -> new ResourceNotFoundException("Issue", "id", id));
@@ -410,9 +506,12 @@ public class IssueService {
 
     private IssueDetail detail(Issue issue, User actor) {
         List<IssueNote> notes = noteRepository.findByIssueIdOrderByIdAsc(issue.getId());
-        Map<UUID, User> people = people(Stream.concat(
+        List<IssueImage> images = imageRepository.findByIssueIdOrderByIdAsc(issue.getId());
+        List<IssueImage> visible = images.stream().filter(i -> canSee(issue, i, actor)).toList();
+        Map<UUID, User> people = people(Stream.of(
                 Stream.of(issue.getReporterId(), issue.getAssigneeId(), issue.getResolvedBy()),
-                notes.stream().map(IssueNote::getAuthorId)));
+                notes.stream().map(IssueNote::getAuthorId),
+                visible.stream().map(IssueImage::getUploadedBy)).flatMap(Function.identity()));
         Function<UUID, String> name = id -> {
             User u = people.get(id);
             return u == null ? "Deleted account" : displayName(u);
@@ -427,6 +526,10 @@ public class IssueService {
                 issue.getPage(), issue.getAppVersion(), issue.getPlatform(), issue.getLanguage(),
                 issue.getResolvedBy() == null ? null : name.apply(issue.getResolvedBy()), issue.getResolvedAt(),
                 notes.stream().map(n -> new Note(n.getId(), n.isChange(), n.getBody(), name.apply(n.getAuthorId()), n.getCreatedAt())).toList(),
+                visible.stream().map(i -> new Picture(i.getId(), i.getWidth(), i.getHeight(), i.getSizeBytes(),
+                        i.isByStaff() ? name.apply(i.getUploadedBy()) : "Reporter", i.getCreatedAt(),
+                        canDelete(i, actor))).toList(),
+                images.size() - visible.size(),
                 triages(actor), canEdit(issue, actor), canChangeStatus(issue, actor));
     }
 

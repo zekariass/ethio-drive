@@ -71,11 +71,17 @@ public final class IssueDtos {
     public record Note(Long id, boolean change, String body, String author, Instant createdAt) {
     }
 
+    /** A picture on an issue; its bytes come from {@code /admin/issues/{issueId}/images/{id}}. */
+    public record Picture(Long id, int width, int height, int sizeBytes, String uploadedBy, Instant createdAt,
+                          boolean canDelete) {
+    }
+
     /** One issue with its history, and what the person asking may do with it. */
     public record IssueDetail(
             IssueRow issue, String description, String contact, Long questionId, String questionText,
             String page, String appVersion, String platform, String language,
             String resolvedBy, Instant resolvedAt, List<Note> notes,
+            List<Picture> images, int hiddenImages,
             boolean canTriage, boolean canEdit, boolean canChangeStatus) {
     }
 
