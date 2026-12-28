@@ -7,6 +7,8 @@ Turn Zey Drive app screenshots into Google Play store images.
   Tablet: each capture becomes a 9:16 (or 16:9) image on the brand background with no
           text (Google advises against extra text on large-screen screenshots):
           7-inch at 1440x2560, 10-inch at 1800x3200 (out/tablet-7, out/tablet-10).
+          The size goes into the file name (01-learn.png -> 01-7-learn.png), so the
+          two sets can be told apart once picked for upload.
 
 Output is 24-bit PNG with no transparency, under 8 MB, sides within 320-3840 px,
 which is what Play Console accepts.
@@ -165,6 +167,12 @@ def crop_top(img: Image.Image, px: int) -> Image.Image:
     return img.crop((0, px, img.width, img.height)) if px > 0 else img
 
 
+def tablet_name(stem: str, inches: int) -> str:
+    """01-learn -> 01-7-learn: the size follows the number, so the order stays."""
+    number, dash, rest = stem.partition("-")
+    return f"{number}-{inches}-{rest}" if dash and number.isdigit() else f"{inches}-{stem}"
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--phone", help="folder with phone captures (portrait)")
@@ -190,9 +198,10 @@ def main() -> None:
             if c:
                 save(phone_image(shot, c["headline"], c.get("sub")), out / f"phone-{lang}" / f"{f.stem}.png")
 
-    for folder, name, size in ((args.tablet7, "tablet-7", PORTRAIT), (args.tablet10, "tablet-10", TABLET_10)):
+    for folder, inches, size in ((args.tablet7, 7, PORTRAIT), (args.tablet10, 10, TABLET_10)):
         for f in captures(folder):
-            save(tablet_image(crop_top(Image.open(f), args.crop_top), size), out / name / f"{f.stem}.png")
+            image = tablet_image(crop_top(Image.open(f), args.crop_top), size)
+            save(image, out / f"tablet-{inches}" / f"{tablet_name(f.stem, inches)}.png")
 
 
 if __name__ == "__main__":
