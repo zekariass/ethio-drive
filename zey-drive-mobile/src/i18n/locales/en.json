@@ -1305,6 +1305,7 @@
     "chapterN": "Chapter {{number}}",
     "lessonN": "Lesson {{number}}",
     "lessonRef": "Chapter {{chapter}} · Lesson {{lesson}}",
+    "introduction": "Introduction",
     "sectionsProgress": "Lessons: {{done}} / {{total}}",
     "premium": "Premium",
     "partlyFree": "Partly free",

@@ -1305,6 +1305,7 @@
     "chapterN": "ምዕራፍ {{number}}",
     "lessonN": "ትምህርት {{number}}",
     "lessonRef": "ምዕራፍ {{chapter}} · ትምህርት {{lesson}}",
+    "introduction": "መግቢያ",
     "sectionsProgress": "ትምህርቶች፦ {{done}} / {{total}}",
     "premium": "ፕሪሚየም",
     "partlyFree": "በከፊል ነጻ",

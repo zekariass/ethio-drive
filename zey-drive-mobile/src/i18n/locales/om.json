@@ -1308,6 +1308,7 @@
     "chapterN": "Boqonnaa {{number}}",
     "lessonN": "Barnoota {{number}}",
     "lessonRef": "Boqonnaa {{chapter}} · Barnoota {{lesson}}",
+    "introduction": "Seensa",
     "sectionsProgress": "Barnootaalee: {{done}} / {{total}}",
     "premium": "Pireemiyeemii",
     "partlyFree": "Gartokkeen bilisa",
