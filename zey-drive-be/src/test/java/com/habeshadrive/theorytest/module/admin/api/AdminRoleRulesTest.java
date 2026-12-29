@@ -43,7 +43,7 @@ class AdminRoleRulesTest {
     /** Content endpoints that stay admin-only although the content controller admits DATA_ENTRY. */
     private static final Set<String> ADMIN_ONLY_CONTENT = Set.of(
             "createTopic", "updateTopic", "deleteTopic", "createBook", "updateBook", "deleteBook",
-            "createSection", "deleteSection", "createSignCategory", "updateSignCategory", "deleteSignCategory",
+            "deleteQuestion", "createSection", "deleteSection", "createSignCategory", "updateSignCategory", "deleteSignCategory",
             "createSign", "deleteSign", "updateSettings", "publish", "importZip",
             "reviewSummary", "changes", "markChecked");
 

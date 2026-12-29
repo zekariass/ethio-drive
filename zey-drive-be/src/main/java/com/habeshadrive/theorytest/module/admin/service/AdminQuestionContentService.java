@@ -114,6 +114,7 @@ public class AdminQuestionContentService {
                 throw AdminContentService.adminOnly("publish questions. Submit it for review instead");
             }
             d.setStatus(status);
+            d.setActive(null); // a new question is on; switching it off is admin work
         }
         Question q = writer.upsertQuestion(d, null, false);
         writer.flush();
@@ -127,6 +128,11 @@ public class AdminQuestionContentService {
         String before = existing.getStatus();
         boolean backToReview = false;
         if (!CurrentUser.isAdmin()) {
+            // Switching a question off removes it from learners, so only an admin may (a full form sends it unchanged).
+            if (d.getActive() != null && !d.getActive().equals(existing.getActive())) {
+                throw AdminContentService.adminOnly("switch a question on or off");
+            }
+            d.setActive(null);
             String wanted = d.getStatus() == null ? null : norm(d.getStatus());
             if (Question.STATUS_PUBLISHED.equals(before)) {
                 // A live question changed by content staff waits for an admin again.
@@ -192,8 +198,8 @@ public class AdminQuestionContentService {
     @Transactional
     public void deactivate(Long id) {
         Question q = find(id);
-        if (!CurrentUser.isAdmin() && Question.STATUS_PUBLISHED.equals(q.getStatus())) {
-            throw AdminContentService.adminOnly("switch off a published question");
+        if (!CurrentUser.isAdmin()) {
+            throw AdminContentService.adminOnly("delete or switch off a question");
         }
         q.setActive(false);
         review.record(ContentChange.QUESTION, q.getId(), q.getCode(), "deactivate", null);

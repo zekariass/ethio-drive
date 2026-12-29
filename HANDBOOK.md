@@ -320,7 +320,7 @@ Database roles: `student`, `data_entry`, `co_owner`, `admin` (authorities `ROLE_
 
 | | Admin | Data entry (content staff) |
 |---|---|---|
-| Questions | everything, including publish | create (starts as draft), edit, submit for review. Cannot publish or switch off a published question. Editing a published question sends it back to review. |
+| Questions | everything, including publish | create (starts as draft), edit, submit for review. Cannot publish, delete or switch any question on or off. Editing a published question sends it back to review. |
 | Book sections, signs | everything | edit text, pictures, order. Cannot change free access, active, numbering, section or licence categories. Edits go live but are flagged for an admin to check. |
 | Media | everything | upload new png/jpg/webp/gif. Cannot replace existing files or upload SVG. |
 | Topics, books, sign categories | everything | read only |

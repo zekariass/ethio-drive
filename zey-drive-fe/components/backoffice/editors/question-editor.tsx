@@ -326,7 +326,7 @@ export function QuestionEditor({ initial }: Props) {
         }
         actions={
           <>
-            {!isNew && !(form.active && liveForStaff) && (
+            {!isNew && isAdmin && (
               <Button variant="ghost" size="sm" onClick={() => (form.active ? setConfirmDeactivate(true) : void setActive(true))}>
                 {form.active ? <><Trash2 /> Deactivate</> : <><Undo2 /> Reactivate</>}
               </Button>

@@ -144,6 +144,25 @@ class ContentStaffRulesTest {
     }
 
     @Test
+    void staffCannotDeleteOrSwitchOffAQuestionInAnyStatus() {
+        as("DATA_ENTRY");
+        for (String status : List.of(Question.STATUS_DRAFT, Question.STATUS_IN_REVIEW, Question.STATUS_PUBLISHED)) {
+            question.setStatus(status);
+            assertThatThrownBy(() -> questions.deactivate(7L)).isInstanceOf(ForbiddenException.class);
+            QuestionDraft off = new QuestionDraft();
+            off.setActive(false);
+            assertThatThrownBy(() -> questions.update(7L, off)).isInstanceOf(ForbiddenException.class)
+                    .hasMessageContaining("switch a question on or off");
+        }
+        assertThat(question.getActive()).isTrue();
+
+        QuestionDraft unchanged = new QuestionDraft();
+        unchanged.setActive(true);
+        questions.update(7L, unchanged); // a full form sends the flag back as it was
+        assertThat(unchanged.getActive()).isNull();
+    }
+
+    @Test
     void adminApprovesAndReturnsWithANote() {
         as("ADMIN");
         question.setStatus(Question.STATUS_IN_REVIEW);

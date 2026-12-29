@@ -34,7 +34,8 @@ import java.util.Map;
  * <p>Who does what: ADMIN does everything. DATA_ENTRY writes questions (draft → in_review; an admin publishes),
  * edits the wording and pictures of existing book sections and signs (logged for an admin to check) and uploads new
  * pictures. Topics, books, sign categories, creating or switching off sections and signs, free access, replacing
- * pictures, settings, releases and import are ADMIN only (here and in the services' guards).
+ * pictures, deleting or switching off a question, settings, releases and import are ADMIN only (here and in the
+ * services' guards).
  */
 @RestController
 @RequestMapping("/api/v1/admin/content")
@@ -179,6 +180,7 @@ public class AdminContentController {
     }
 
     @DeleteMapping("/questions/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ApiResponse<Void> deleteQuestion(@PathVariable Long id) {
         questions.deactivate(id);
         return ApiResponse.success(null, "Question deactivated");
