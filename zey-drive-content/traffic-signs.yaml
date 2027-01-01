@@ -699,6 +699,83 @@ signs:
     media: signs/1.1.2.2/6.png
     section: "1.1.2.2"
     sort: 60
+  - code: m-07
+    category: mandatory
+    name: { am: "ቀጥታ ወደፊት ብቻ መሄድ" }
+    description: { am: "ቀስቱ እንደሚያሳየው ቀጥታ ወደፊት ብቻ መሄድ ግዴታ ነው።" }
+    media: signs/1.1.2.2/7.png
+    section: "1.1.2.2"
+    sort: 70
+  - code: m-08
+    category: mandatory
+    name: { am: "ወደ ቀኝ ብቻ መታጠፍ" }
+    description: { am: "ቀስቱ እንደሚያሳየው ወደ ቀኝ ብቻ መታጠፍ ግዴታ ነው።" }
+    media: signs/1.1.2.2/8.png
+    section: "1.1.2.2"
+    sort: 80
+  - code: m-09
+    category: mandatory
+    name: { am: "ወደ ግራ ብቻ መታጠፍ" }
+    description: { am: "ቀስቱ እንደሚያሳየው ወደ ግራ ብቻ መታጠፍ ግዴታ ነው።" }
+    media: signs/1.1.2.2/9.png
+    section: "1.1.2.2"
+    sort: 90
+  - code: m-10
+    category: mandatory
+    name: { am: "ወደ ቀኝ ወይም ቀጥታ ወደፊት ብቻ መሄድ" }
+    description: { am: "ቀስቶቹ እንደሚያሳዩት ወደ ቀኝ ወይም ቀጥታ ወደፊት ብቻ መሄድ ይቻላል።" }
+    media: signs/1.1.2.2/10.png
+    section: "1.1.2.2"
+    sort: 100
+  - code: m-11
+    category: mandatory
+    name: { am: "ወደ ግራ ወይም ቀጥታ ወደፊት ብቻ መሄድ" }
+    description: { am: "ቀስቶቹ እንደሚያሳዩት ወደ ግራ ወይም ቀጥታ ወደፊት ብቻ መሄድ ይቻላል።" }
+    media: signs/1.1.2.2/11.png
+    section: "1.1.2.2"
+    sort: 110
+  - code: m-12
+    category: mandatory
+    name: { am: "ወደ ግራ ወይም ወደ ቀኝ ብቻ መታጠፍ" }
+    description: { am: "ቀስቶቹ እንደሚያሳዩት ወደ ግራ ወይም ወደ ቀኝ ብቻ መታጠፍ ግዴታ ነው፤ ቀጥታ መሄድ አይቻልም።" }
+    media: signs/1.1.2.2/12.png
+    section: "1.1.2.2"
+    sort: 120
+  - code: m-13
+    category: mandatory
+    name: { am: "ወደ ቀኝ አቅጣጫ ብቻ መሄድ" }
+    description: { am: "ቀስቱ እንደሚያሳየው ወደ ቀኝ አቅጣጫ ብቻ መሄድ ግዴታ ነው።" }
+    media: signs/1.1.2.2/13.png
+    section: "1.1.2.2"
+    sort: 130
+  - code: m-14
+    category: mandatory
+    name: { am: "ለእግረኞች ብቻ የተፈቀደ መንገድ" }
+    description: { am: "ለእግረኞች ብቻ የተፈቀደ መንገድ ነው።" }
+    media: signs/1.1.2.2/14.png
+    section: "1.1.2.2"
+    sort: 140
+  - code: m-15
+    category: mandatory
+    name: { am: "ለብስክሌትና ለእግረኞች የተፈቀደ መንገድ" }
+    description: { am: "ለብስክሌቶችና ለእግረኞች የተፈቀደ መንገድ ነው።" }
+    media: signs/1.1.2.2/15.png
+    section: "1.1.2.2"
+    sort: 150
+  - code: m-16
+    category: mandatory
+    name: { am: "ለባቡር (ትራም) ብቻ የተፈቀደ መንገድ" }
+    description: { am: "ለባቡር (ትራም) ብቻ የተፈቀደ መንገድ ነው።" }
+    media: signs/1.1.2.2/16.png
+    section: "1.1.2.2"
+    sort: 160
+  - code: m-17
+    category: mandatory
+    name: { am: "ለመኪና ብቻ የተፈቀደ መንገድ" }
+    description: { am: "ለመኪናዎች ብቻ የተፈቀደ መንገድ ነው።" }
+    media: signs/1.1.2.2/17.png
+    section: "1.1.2.2"
+    sort: 170
   - code: p-01
     category: priority
     name: { am: "ቁም (ማቆም ግዴታ)" }
@@ -762,6 +839,13 @@ signs:
     media: signs/1.1.2.3/9.png
     section: "1.1.2.3"
     sort: 90
+  - code: p-10
+    category: priority
+    name: { am: "ከፊት ለፊት ከሚመጣ ተሽከርካሪ ቅድሚያ ማግኘት" }
+    description: { am: "በነጩ ቀስት አቅጣጫ የሚሄደው ተሽከርካሪ ከፊት ለፊት ከሚመጣው ተሽከርካሪ ቅድሚያ አለው።" }
+    media: signs/1.1.2.3/10.png
+    section: "1.1.2.3"
+    sort: 100
   - code: i-01
     category: informational
     name: { am: "የነዳጅ ማደያ" }
@@ -839,3 +923,262 @@ signs:
     media: signs/1.1.2.4/11.png
     section: "1.1.2.4"
     sort: 110
+  - code: i-12
+    category: informational
+    name: { am: "የመኪና ማቆሚያ ቦታ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ የመኪና ማቆሚያ ቦታ።" }
+    media: signs/1.1.2.4/12.png
+    section: "1.1.2.4"
+    sort: 120
+  - code: i-13
+    category: informational
+    name: { am: "አውቶቡስ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ የአውቶቡስ አገልግሎት የሚገኝበት ቦታ።" }
+    media: signs/1.1.2.4/13.png
+    section: "1.1.2.4"
+    sort: 130
+  - code: i-14
+    category: informational
+    name: { am: "መረጃ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ የመረጃ አገልግሎት የሚገኝበት ቦታ።" }
+    media: signs/1.1.2.4/14.png
+    section: "1.1.2.4"
+    sort: 140
+  - code: i-15
+    category: informational
+    name: { am: "ካምፕ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ የድንኳን ማረፊያ (ካምፕ) ቦታ።" }
+    media: signs/1.1.2.4/15.png
+    section: "1.1.2.4"
+    sort: 150
+  - code: i-16
+    category: informational
+    name: { am: "የእግር ጉዞ አካባቢ ከለላ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ በእግር ጉዞ አካባቢ የሚገኝ ከለላ (ማረፊያ)።" }
+    media: signs/1.1.2.4/16.png
+    section: "1.1.2.4"
+    sort: 160
+  - code: i-17
+    category: informational
+    name: { am: "የወጣቶች መኖሪያ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ የወጣቶች መኖሪያ።" }
+    media: signs/1.1.2.4/17.png
+    section: "1.1.2.4"
+    sort: 170
+  - code: i-18
+    category: informational
+    name: { am: "የብስክሌት ማቆሚያ ቦታ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ የብስክሌት ማቆሚያ ቦታ።" }
+    media: signs/1.1.2.4/18.png
+    section: "1.1.2.4"
+    sort: 180
+  - code: i-19
+    category: informational
+    name: { am: "የመጀመሪያ እርዳታ በ2 ኪ.ሜ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ በ2 ኪ.ሜ ርቀት ላይ የመጀመሪያ እርዳታ የሚሰጥበት ቦታ።" }
+    media: signs/1.1.2.4/19.png
+    section: "1.1.2.4"
+    sort: 190
+  - code: i-20
+    category: informational
+    name: { am: "ሆስፒታል በ2 ኪ.ሜ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ በ2 ኪ.ሜ ርቀት ላይ የሚገኝ ሆስፒታል።" }
+    media: signs/1.1.2.4/20.png
+    section: "1.1.2.4"
+    sort: 200
+  - code: i-21
+    category: informational
+    name: { am: "የነዳጅ ማደያ በ2 ኪ.ሜ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ በ2 ኪ.ሜ ርቀት ላይ የሚገኝ የነዳጅ ማደያ።" }
+    media: signs/1.1.2.4/21.png
+    section: "1.1.2.4"
+    sort: 210
+  - code: i-22
+    category: informational
+    name: { am: "ለአካል ጉዳተኞች የተዘጋጀ ቦታ" }
+    description: { am: "አገልግሎት አመልካች ምልክት፦ ለአካል ጉዳተኞች የተዘጋጀ ቦታ።" }
+    media: signs/1.1.2.4/22.png
+    section: "1.1.2.4"
+    sort: 220
+  - code: i-23
+    category: informational
+    name: { am: "የእግረኛ መንገድ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ እግረኞች የሚተላለፉበት መንገድ።" }
+    media: signs/1.1.2.4/23.png
+    section: "1.1.2.4"
+    sort: 230
+  - code: i-24
+    category: informational
+    name: { am: "የእግረኛ መንገድ ወደ ግራ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የእግረኛ መንገዱ ወደ ግራ መሆኑን የሚያሳይ ምልክት።" }
+    media: signs/1.1.2.4/24.png
+    section: "1.1.2.4"
+    sort: 240
+  - code: i-25
+    category: informational
+    name: { am: "የእግረኛ መሻገሪያ (ዜብራ)" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የእግረኛ መሻገሪያ (ዜብራ) ያለበት ቦታ።" }
+    media: signs/1.1.2.4/25.png
+    section: "1.1.2.4"
+    sort: 250
+  - code: i-26
+    category: informational
+    name: { am: "የእግረኛ መሻገሪያ ደረጃ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ እግረኞች የሚሻገሩበት ደረጃ።" }
+    media: signs/1.1.2.4/26.png
+    section: "1.1.2.4"
+    sort: 260
+  - code: i-27
+    category: informational
+    name: { am: "የብስክሌት መንገድ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የብስክሌት መንገድ።" }
+    media: signs/1.1.2.4/27.png
+    section: "1.1.2.4"
+    sort: 270
+  - code: i-28
+    category: informational
+    name: { am: "የብስክሌት መስመር መሻገሪያ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የብስክሌት መስመር መሻገሪያ።" }
+    media: signs/1.1.2.4/28.png
+    section: "1.1.2.4"
+    sort: 280
+  - code: i-29
+    category: informational
+    name: { am: "የብስክሌት አቅጣጫ ወደ ግራ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የብስክሌት መንገዱ ወደ ግራ መሆኑን የሚያሳይ ምልክት።" }
+    media: signs/1.1.2.4/29.png
+    section: "1.1.2.4"
+    sort: 290
+  - code: i-30
+    category: informational
+    name: { am: "የአውቶቡስ ረድፍ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ ለአውቶቡስ የተለየ ረድፍ ያለበት መንገድ።" }
+    media: signs/1.1.2.4/30.png
+    section: "1.1.2.4"
+    sort: 300
+  - code: i-31
+    category: informational
+    name: { am: "ባለአንድ አቅጣጫ መንገድ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ ባለአንድ አቅጣጫ መንገድ።" }
+    media: signs/1.1.2.4/31.png
+    section: "1.1.2.4"
+    sort: 310
+  - code: i-32
+    category: informational
+    name: { am: "ወደ ግራ ወይም ወደ ቀኝ መታጠፊያ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ ወደ ግራ ወይም ወደ ቀኝ የሚያስታጥፍ መንገድ።" }
+    media: signs/1.1.2.4/32.png
+    section: "1.1.2.4"
+    sort: 320
+  - code: i-33
+    category: informational
+    name: { am: "ከፊት ለፊት ያለው መንገድ ዝግ ነው" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ ከፊት ለፊት ያለው መንገድ ዝግ መሆኑን የሚያሳይ ምልክት።" }
+    media: signs/1.1.2.4/33.png
+    section: "1.1.2.4"
+    sort: 330
+  - code: i-34
+    category: informational
+    name: { am: "ወደ ግራ የሚያስኬደው መንገድ ዝግ ነው" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ ወደ ግራ የሚያስኬደው መንገድ ዝግ መሆኑን የሚያሳይ ምልክት።" }
+    media: signs/1.1.2.4/34.png
+    section: "1.1.2.4"
+    sort: 340
+  - code: i-35
+    category: informational
+    name: { am: "ወደ ቀኝ የሚያስኬደው መንገድ ዝግ ነው" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ ወደ ቀኝ የሚያስኬደው መንገድ ዝግ መሆኑን የሚያሳይ ምልክት።" }
+    media: signs/1.1.2.4/35.png
+    section: "1.1.2.4"
+    sort: 350
+  - code: i-36
+    category: informational
+    name: { am: "የከተማ መዳረሻ፦ አዲስ አበባ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የከተማ መዳረሻ (አዲስ አበባ)።" }
+    media: signs/1.1.2.4/36.png
+    section: "1.1.2.4"
+    sort: 360
+  - code: i-37
+    category: informational
+    name: { am: "የከተማ መጨረሻ፦ አዲስ አበባ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የከተማ መጨረሻ (አዲስ አበባ)።" }
+    media: signs/1.1.2.4/37.png
+    section: "1.1.2.4"
+    sort: 370
+  - code: i-38
+    category: informational
+    name: { am: "የመኖሪያ አካባቢ ቀጠና" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የመኖሪያ አካባቢ ቀጠና።" }
+    media: signs/1.1.2.4/38.png
+    section: "1.1.2.4"
+    sort: 380
+  - code: i-39
+    category: informational
+    name: { am: "የፍጥነት መንገድ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የፍጥነት መንገድ (ሀይዌይ)።" }
+    media: signs/1.1.2.4/39.png
+    section: "1.1.2.4"
+    sort: 390
+  - code: i-40
+    category: informational
+    name: { am: "የፍጥነት መንገድ መጨረሻ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የፍጥነት መንገድ (ሀይዌይ) መጨረሻ።" }
+    media: signs/1.1.2.4/40.png
+    section: "1.1.2.4"
+    sort: 400
+  - code: i-41
+    category: informational
+    name: { am: "ለተሽከርካሪዎች ብቻ የተፈቀደ መንገድ መጨረሻ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ ለተሽከርካሪዎች ብቻ የተፈቀደ መንገድ መጨረሻ።" }
+    media: signs/1.1.2.4/41.png
+    section: "1.1.2.4"
+    sort: 410
+  - code: i-42
+    category: informational
+    name: { am: "የመኪናና የብስክሌት መንገድ መጨረሻ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የመኪናና የብስክሌት መንገድ መጨረሻ።" }
+    media: signs/1.1.2.4/42.png
+    section: "1.1.2.4"
+    sort: 420
+  - code: i-43
+    category: informational
+    name: { am: "መሿለኪያ (ዋሻ)" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ መሿለኪያ (ዋሻ)።" }
+    media: signs/1.1.2.4/43.png
+    section: "1.1.2.4"
+    sort: 430
+  - code: i-44
+    category: informational
+    name: { am: "የፍጥነት መቀነሻ ጉብታ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የፍጥነት መቀነሻ ጉብታ (ባምፕ) ያለበት ቦታ።" }
+    media: signs/1.1.2.4/44.png
+    section: "1.1.2.4"
+    sort: 440
+  - code: i-45
+    category: informational
+    name: { am: "ተጨማሪ ረድፍ ከፍጥነት ጋር" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ ተጨማሪ ረድፍ መጀመሩን እና በረድፎቹ ላይ የተመለከተውን ፍጥነት (80 እና 50) የሚያሳይ ምልክት።" }
+    media: signs/1.1.2.4/45.png
+    section: "1.1.2.4"
+    sort: 450
+  - code: i-46
+    category: informational
+    name: { am: "የግራ ረድፍ ወደ ቀኝ መቀላቀል" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የግራው ረድፍ ስለሚያበቃ ወደ ቀኝ መቀላቀል እንደሚያስፈልግ የሚያሳይ ምልክት።" }
+    media: signs/1.1.2.4/46.png
+    section: "1.1.2.4"
+    sort: 460
+  - code: i-47
+    category: informational
+    name: { am: "የቀኝ ረድፍ ወደ መሃል መቀላቀል" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ የቀኙ ረድፍ ወደ መሃል እንደሚቀላቀል የሚያሳይ ምልክት።" }
+    media: signs/1.1.2.4/47.png
+    section: "1.1.2.4"
+    sort: 470
+  - code: i-48
+    category: informational
+    name: { am: "የድንገተኛ ጊዜ ማቆሚያ ረድፍ" }
+    description: { am: "መረጃ ሰጪ ምልክት፦ ለድንገተኛ ጊዜ ማቆሚያ የተዘጋጀ ረድፍ።" }
+    media: signs/1.1.2.4/48.png
+    section: "1.1.2.4"
+    sort: 480

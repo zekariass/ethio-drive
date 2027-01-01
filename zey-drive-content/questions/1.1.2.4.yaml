@@ -269,3 +269,1226 @@
     - { text: { am: "የሚከለክል ምልክት" } }
     - { text: { am: "ቅድሚያ የሚያሰጥ የትራፊክ ምልክት" } }
   explanation: { am: "አልጋ የሚታይበት ይህ አራት ማዕዘን ምልክት በአቅራቢያ ያለ አገልግሎትን (ሆቴል ወይም ሞቴል) ያሳያል፤ ስለዚህ አገልግሎት አመልካች ምልክት ነው። (📖 1.1.2.4)" }
+
+# Additional signs (from the owner's picture set, 2027-01-01). For each sign: its meaning, then "which sign".
+
+- code: q-1.1.2.4-017
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/12.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F15"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የመኪና ማቆሚያ ቦታ" }, correct: true }
+    - { text: { am: "የብስክሌት ማቆሚያ ቦታ" } }
+    - { text: { am: "መኪና ማቆም የተከለከለበት ቦታ" } }
+    - { text: { am: "የመረጃ አገልግሎት ያለበት ቦታ" } }
+  explanation: { am: "የ«P» ፊደል ያለበት ይህ አራት ማዕዘን ምልክት የመኪና ማቆሚያ ቦታ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-018
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F15"
+  text: { am: "የመኪና ማቆሚያ ቦታን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/12.png, correct: true }
+    - { media: signs/1.1.2.4/18.png }
+    - { media: signs/1.1.2/23.png }
+    - { media: signs/1.1.2.4/13.png }
+  explanation: { am: "ትክክለኛው የ«P» ፊደል ያለበት ምልክት ነው፤ የመኪና ማቆሚያ ቦታ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-019
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/13.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F16"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የአውቶቡስ አገልግሎት የሚገኝበት ቦታ" }, correct: true }
+    - { text: { am: "ተጎታች ቤቶች የሚያርፉበት ቦታ" } }
+    - { text: { am: "ለአውቶቡስ ብቻ የተለየ የመንገድ ረድፍ" } }
+    - { text: { am: "አውቶቡስ እንዳይገባ የተከለከለበት ቦታ" } }
+  explanation: { am: "በነጭ መደብ ላይ የአውቶቡስ ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የአውቶቡስ አገልግሎት የሚገኝበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-020
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F16"
+  text: { am: "የአውቶቡስ አገልግሎት የሚገኝበትን ቦታ የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/13.png, correct: true }
+    - { media: signs/1.1.2.4/7.png }
+    - { media: signs/1.1.2.4/30.png }
+    - { media: signs/1.1.2.4/12.png }
+  explanation: { am: "ትክክለኛው በነጭ መደብ ላይ የአውቶቡስ ስዕል ያለበት ምልክት ነው፤ የአውቶቡስ አገልግሎት የሚገኝበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-021
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/14.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F17"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የመረጃ አገልግሎት የሚገኝበት ቦታ" }, correct: true }
+    - { text: { am: "የስልክ አገልግሎት የሚገኝበት ቦታ" } }
+    - { text: { am: "የመጀመሪያ እርዳታ የሚሰጥበት ቦታ" } }
+    - { text: { am: "የጥገና አገልግሎት የሚሰጥበት ቦታ" } }
+  explanation: { am: "የ«i» ፊደል ያለበት ይህ አራት ማዕዘን ምልክት የመረጃ አገልግሎት የሚገኝበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-022
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F17"
+  text: { am: "የመረጃ አገልግሎት የሚገኝበትን ቦታ የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/14.png, correct: true }
+    - { media: signs/1.1.2.4/19.png }
+    - { media: signs/1.1.2.4/8.png }
+    - { media: signs/1.1.2.4/12.png }
+  explanation: { am: "ትክክለኛው የ«i» ፊደል ያለበት ምልክት ነው፤ የመረጃ አገልግሎት የሚገኝበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-023
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/15.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F18"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የድንኳን ማረፊያ (ካምፕ) ቦታ" }, correct: true }
+    - { text: { am: "ሆቴል ወይም ሞቴል ያለበት ቦታ" } }
+    - { text: { am: "የወጣቶች መኖሪያ ያለበት ቦታ" } }
+    - { text: { am: "ወደ መሿለኪያ የሚያስገባ መንገድ" } }
+  explanation: { am: "የድንኳን ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የድንኳን ማረፊያ (ካምፕ) ቦታን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-024
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F18"
+  text: { am: "የድንኳን ማረፊያ (ካምፕ) ቦታን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/15.png, correct: true }
+    - { media: signs/1.1.2.4/17.png }
+    - { media: signs/1.1.2.4/3.png }
+    - { media: signs/1.1.2.4/16.png }
+  explanation: { am: "ትክክለኛው የድንኳን ስዕል ያለበት ምልክት ነው፤ የድንኳን ማረፊያ (ካምፕ) ቦታን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-025
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/16.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F19"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "በእግር ጉዞ አካባቢ የሚገኝ ከለላ (ማረፊያ)" }, correct: true }
+    - { text: { am: "የእግር ጉዞ የሚጀመርበት ቦታ" } }
+    - { text: { am: "በዛፎች ምክንያት የተዘጋ የእግረኛ መንገድ" } }
+    - { text: { am: "ምግብ ቤቶች በብዛት የሚገኙበት አካባቢ" } }
+  explanation: { am: "የዛፍና የጠረጴዛ ስዕል ያለበት ይህ አራት ማዕዘን ምልክት በእግር ጉዞ አካባቢ የሚገኝ ከለላን (ማረፊያን) ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-026
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F19"
+  text: { am: "በእግር ጉዞ አካባቢ የሚገኝ ከለላን (ማረፊያን) የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/16.png, correct: true }
+    - { media: signs/1.1.2.4/17.png }
+    - { media: signs/1.1.2.4/2.png }
+    - { media: signs/1.1.2.4/15.png }
+  explanation: { am: "ትክክለኛው የዛፍና የጠረጴዛ ስዕል ያለበት ምልክት ነው፤ በእግር ጉዞ አካባቢ የሚገኝ ከለላን (ማረፊያን) ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-027
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/17.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F20"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የወጣቶች መኖሪያ" }, correct: true }
+    - { text: { am: "የመኖሪያ አካባቢ ቀጠና" } }
+    - { text: { am: "ሆቴል ወይም ሞቴል" } }
+    - { text: { am: "የድንኳን ማረፊያ (ካምፕ)" } }
+  explanation: { am: "የቤትና የዛፍ ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የወጣቶች መኖሪያን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-028
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F20"
+  text: { am: "የወጣቶች መኖሪያን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/17.png, correct: true }
+    - { media: signs/1.1.2.4/38.png }
+    - { media: signs/1.1.2.4/16.png }
+    - { media: signs/1.1.2.4/3.png }
+  explanation: { am: "ትክክለኛው የቤትና የዛፍ ስዕል ያለበት ምልክት ነው፤ የወጣቶች መኖሪያን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-029
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/18.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F21"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የብስክሌት ማቆሚያ ቦታ" }, correct: true }
+    - { text: { am: "ብስክሌት ማቆም የተከለከለበት ቦታ" } }
+    - { text: { am: "ለብስክሌት ብቻ የተፈቀደ መንገድ" } }
+    - { text: { am: "የመኪና ማቆሚያ ቦታ" } }
+  explanation: { am: "የ«P» ፊደልና የብስክሌት ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የብስክሌት ማቆሚያ ቦታን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-030
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F21"
+  text: { am: "የብስክሌት ማቆሚያ ቦታን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/18.png, correct: true }
+    - { media: signs/1.1.2.4/12.png }
+    - { media: signs/1.1.2.4/27.png }
+    - { media: signs/1.1.2.4/28.png }
+  explanation: { am: "ትክክለኛው የ«P» ፊደልና የብስክሌት ስዕል ያለበት ምልክት ነው፤ የብስክሌት ማቆሚያ ቦታን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-031
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/19.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F22"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የመጀመሪያ እርዳታ በ2 ኪ.ሜ ርቀት ላይ" }, correct: true }
+    - { text: { am: "ሆስፒታል በ2 ኪ.ሜ ርቀት ላይ" } }
+    - { text: { am: "የመጀመሪያ እርዳታ በ20 ኪ.ሜ ርቀት ላይ" } }
+    - { text: { am: "የተሽከርካሪ ጥገና በ2 ኪ.ሜ ርቀት ላይ" } }
+  explanation: { am: "የቀይ መስቀል ስዕልና «2 km» የሚል ጽሑፍ ያለበት ይህ አራት ማዕዘን ምልክት በ2 ኪ.ሜ ርቀት ላይ የመጀመሪያ እርዳታ የሚሰጥበት ቦታ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-032
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F22"
+  text: { am: "በ2 ኪ.ሜ ርቀት ላይ የመጀመሪያ እርዳታ የሚሰጥበት ቦታ መኖሩን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/19.png, correct: true }
+    - { media: signs/1.1.2.4/20.png }
+    - { media: signs/1.1.2.4/21.png }
+    - { media: signs/1.1.2.4/14.png }
+  explanation: { am: "ትክክለኛው የቀይ መስቀል ስዕልና «2 km» የሚል ጽሑፍ ያለበት ምልክት ነው፤ በ2 ኪ.ሜ ርቀት ላይ የመጀመሪያ እርዳታ የሚሰጥበት ቦታ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-033
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/20.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F23"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ሆስፒታል በ2 ኪ.ሜ ርቀት ላይ" }, correct: true }
+    - { text: { am: "ሆቴል በ2 ኪ.ሜ ርቀት ላይ" } }
+    - { text: { am: "ሆስፒታል በ200 ሜትር ርቀት ላይ" } }
+    - { text: { am: "ነዳጅ ማደያ በ2 ኪ.ሜ ርቀት ላይ" } }
+  explanation: { am: "የአልጋና የቀይ መስቀል ስዕል ከ«2 km» ጽሑፍ ጋር ያለበት ይህ አራት ማዕዘን ምልክት በ2 ኪ.ሜ ርቀት ላይ ሆስፒታል መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-034
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F23"
+  text: { am: "በ2 ኪ.ሜ ርቀት ላይ ሆስፒታል መኖሩን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/20.png, correct: true }
+    - { media: signs/1.1.2.4/19.png }
+    - { media: signs/1.1.2.4/3.png }
+    - { media: signs/1.1.2.4/21.png }
+  explanation: { am: "ትክክለኛው የአልጋና የቀይ መስቀል ስዕል ከ«2 km» ጽሑፍ ጋር ያለበት ምልክት ነው፤ በ2 ኪ.ሜ ርቀት ላይ ሆስፒታል መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-035
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/21.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F24"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የነዳጅ ማደያ በ2 ኪ.ሜ ርቀት ላይ" }, correct: true }
+    - { text: { am: "የነዳጅ ማደያ በ200 ሜትር ርቀት ላይ" } }
+    - { text: { am: "የጥገና አገልግሎት በ2 ኪ.ሜ ርቀት ላይ" } }
+    - { text: { am: "የመኪና ማቆሚያ በ2 ኪ.ሜ ርቀት ላይ" } }
+  explanation: { am: "የነዳጅ መቅጃ ማሽን ስዕልና «2 km» የሚል ጽሑፍ ያለበት ይህ አራት ማዕዘን ምልክት በ2 ኪ.ሜ ርቀት ላይ የነዳጅ ማደያ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-036
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F24"
+  text: { am: "በ2 ኪ.ሜ ርቀት ላይ የነዳጅ ማደያ መኖሩን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/21.png, correct: true }
+    - { media: signs/1.1.2.4/9.png }
+    - { media: signs/1.1.2.4/19.png }
+    - { media: signs/1.1.2.4/20.png }
+  explanation: { am: "ትክክለኛው የነዳጅ መቅጃ ማሽን ስዕልና «2 km» የሚል ጽሑፍ ያለበት ምልክት ነው፤ በ2 ኪ.ሜ ርቀት ላይ የነዳጅ ማደያ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-037
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/22.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F25"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ለአካል ጉዳተኞች የተዘጋጀ ቦታ" }, correct: true }
+    - { text: { am: "ለእግረኞች ብቻ የተፈቀደ መንገድ" } }
+    - { text: { am: "ለብስክሌቶች የተዘጋጀ ማቆሚያ" } }
+    - { text: { am: "የመጀመሪያ እርዳታ የሚሰጥበት ቦታ" } }
+  explanation: { am: "የተሽከርካሪ ወንበር ላይ የተቀመጠ ሰው ስዕል ያለበት ይህ አራት ማዕዘን ምልክት ለአካል ጉዳተኞች የተዘጋጀ ቦታን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-038
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F25"
+  text: { am: "ለአካል ጉዳተኞች የተዘጋጀ ቦታን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/22.png, correct: true }
+    - { media: signs/1.1.2.4/12.png }
+    - { media: signs/1.1.2.4/27.png }
+    - { media: signs/1.1.2.4/38.png }
+  explanation: { am: "ትክክለኛው የተሽከርካሪ ወንበር ላይ የተቀመጠ ሰው ስዕል ያለበት ምልክት ነው፤ ለአካል ጉዳተኞች የተዘጋጀ ቦታን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-039
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/23.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F26"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "እግረኞች የሚተላለፉበት መንገድ" }, correct: true }
+    - { text: { am: "እግረኞች እንዳይሄዱበት የተከለከለ መንገድ" } }
+    - { text: { am: "የብስክሌት መንገድ" } }
+    - { text: { am: "የእግር ጉዞ የሚጀመርበት ቦታ" } }
+  explanation: { am: "የአዋቂና የህጻን እግረኞች ስዕል ያለበት ይህ አራት ማዕዘን ምልክት እግረኞች የሚተላለፉበትን መንገድ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-040
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F26"
+  text: { am: "እግረኞች የሚተላለፉበትን መንገድ የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/23.png, correct: true }
+    - { media: signs/1.1.2.4/27.png }
+    - { media: signs/1.1.2/15.png }
+    - { media: signs/1.1.2.4/30.png }
+  explanation: { am: "ትክክለኛው የአዋቂና የህጻን እግረኞች ስዕል ያለበት ምልክት ነው፤ እግረኞች የሚተላለፉበትን መንገድ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-041
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/24.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F27"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የእግረኛ መንገዱ ወደ ግራ መሆኑን" }, correct: true }
+    - { text: { am: "የብስክሌት መንገዱ ወደ ግራ መሆኑን" } }
+    - { text: { am: "እግረኞች ወደ ግራ እንዳይሄዱ መከልከሉን" } }
+    - { text: { am: "ተሽከርካሪዎች ወደ ግራ መታጠፍ እንዳለባቸው" } }
+  explanation: { am: "የእግረኞች ስዕልና ወደ ግራ የሚያመለክት ቀስት ያለበት ይህ አራት ማዕዘን ምልክት የእግረኛ መንገዱ ወደ ግራ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-042
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F27"
+  text: { am: "የእግረኛ መንገዱ ወደ ግራ መሆኑን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/24.png, correct: true }
+    - { media: signs/1.1.2.4/29.png }
+    - { media: signs/1.1.2.4/23.png }
+    - { media: signs/1.1.2.4/26.png }
+  explanation: { am: "ትክክለኛው የእግረኞች ስዕልና ወደ ግራ የሚያመለክት ቀስት ያለበት ምልክት ነው፤ የእግረኛ መንገዱ ወደ ግራ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-043
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/25.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F28"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የእግረኛ መሻገሪያ (ዜብራ) ያለበት ቦታ" }, correct: true }
+    - { text: { am: "እግረኞች መሻገር የተከለከሉበት ቦታ" } }
+    - { text: { am: "በደረጃ የሚወጣ የእግረኛ መሻገሪያ" } }
+    - { text: { am: "የፍጥነት መቀነሻ ጉብታ ያለበት ቦታ" } }
+  explanation: { am: "በነጭ ሶስት ማዕዘን ውስጥ በዜብራ ላይ የሚሻገር እግረኛ ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የእግረኛ መሻገሪያ (ዜብራ) ያለበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-044
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F28"
+  text: { am: "የእግረኛ መሻገሪያ (ዜብራ) ያለበትን ቦታ የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/25.png, correct: true }
+    - { media: signs/1.1.2.4/44.png }
+    - { media: signs/1.1.2.4/26.png }
+    - { media: signs/1.1.2.4/24.png }
+  explanation: { am: "ትክክለኛው በነጭ ሶስት ማዕዘን ውስጥ በዜብራ ላይ የሚሻገር እግረኛ ስዕል ያለበት ምልክት ነው፤ የእግረኛ መሻገሪያ (ዜብራ) ያለበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-045
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/26.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F29"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "እግረኞች የሚሻገሩበት ደረጃ" }, correct: true }
+    - { text: { am: "የእግረኛ መሻገሪያ (ዜብራ)" } }
+    - { text: { am: "የእግር ጉዞ የሚጀመርበት ቦታ" } }
+    - { text: { am: "የእግረኛ መንገድ መጨረሻ" } }
+  explanation: { am: "በደረጃ ላይ የሚሄድ ሰው ስዕል ያለበት ይህ አራት ማዕዘን ምልክት እግረኞች የሚሻገሩበትን ደረጃ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-046
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F29"
+  text: { am: "እግረኞች የሚሻገሩበትን ደረጃ የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/26.png, correct: true }
+    - { media: signs/1.1.2.4/25.png }
+    - { media: signs/1.1.2.4/23.png }
+    - { media: signs/1.1.2.4/24.png }
+  explanation: { am: "ትክክለኛው በደረጃ ላይ የሚሄድ ሰው ስዕል ያለበት ምልክት ነው፤ እግረኞች የሚሻገሩበትን ደረጃ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-047
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/27.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F30"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የብስክሌት መንገድ" }, correct: true }
+    - { text: { am: "የብስክሌት ማቆሚያ ቦታ" } }
+    - { text: { am: "የብስክሌት መንገድ መጨረሻ" } }
+    - { text: { am: "ብስክሌት የተከለከለበት መንገድ" } }
+  explanation: { am: "በሰማያዊ አራት ማዕዘን ውስጥ ያለ የብስክሌት ነጭ ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የብስክሌት መንገድን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-048
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F30"
+  text: { am: "የብስክሌት መንገድን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/27.png, correct: true }
+    - { media: signs/1.1.2.4/18.png }
+    - { media: signs/1.1.2.4/42.png }
+    - { media: signs/1.1.2.4/23.png }
+  explanation: { am: "ትክክለኛው በሰማያዊ አራት ማዕዘን ውስጥ ያለ የብስክሌት ነጭ ስዕል ያለበት ምልክት ነው፤ የብስክሌት መንገድን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-049
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/28.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F31"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የብስክሌት መስመር መሻገሪያ" }, correct: true }
+    - { text: { am: "የብስክሌት ማቆሚያ ቦታ" } }
+    - { text: { am: "የብስክሌትና የመኪና መንገድ መጨረሻ" } }
+    - { text: { am: "የአውቶቡስ መስመር (ረድፍ)" } }
+  explanation: { am: "በሁለት የተቆራረጡ መስመሮች መካከል ያለ የብስክሌት ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የብስክሌት መስመር መሻገሪያን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-050
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F31"
+  text: { am: "የብስክሌት መስመር መሻገሪያን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/28.png, correct: true }
+    - { media: signs/1.1.2.4/18.png }
+    - { media: signs/1.1.2.4/29.png }
+    - { media: signs/1.1.2.4/30.png }
+  explanation: { am: "ትክክለኛው በሁለት የተቆራረጡ መስመሮች መካከል ያለ የብስክሌት ስዕል ያለበት ምልክት ነው፤ የብስክሌት መስመር መሻገሪያን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-051
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/29.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F32"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የብስክሌት መንገዱ ወደ ግራ መሆኑን" }, correct: true }
+    - { text: { am: "የእግረኛ መንገዱ ወደ ግራ መሆኑን" } }
+    - { text: { am: "ብስክሌት ወደ ግራ እንዳይታጠፍ መከልከሉን" } }
+    - { text: { am: "የብስክሌት መንገዱ እዚህ ቦታ ማብቃቱን" } }
+  explanation: { am: "የብስክሌት ስዕልና ወደ ግራ የሚያመለክት ቀስት ያለበት ይህ አራት ማዕዘን ምልክት የብስክሌት መንገዱ ወደ ግራ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-052
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F32"
+  text: { am: "የብስክሌት መንገዱ ወደ ግራ መሆኑን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/29.png, correct: true }
+    - { media: signs/1.1.2.4/24.png }
+    - { media: signs/1.1.2.4/27.png }
+    - { media: signs/1.1.2.4/28.png }
+  explanation: { am: "ትክክለኛው የብስክሌት ስዕልና ወደ ግራ የሚያመለክት ቀስት ያለበት ምልክት ነው፤ የብስክሌት መንገዱ ወደ ግራ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-053
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/30.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F33"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ለአውቶቡስ የተለየ ረድፍ" }, correct: true }
+    - { text: { am: "አውቶቡስ ማቆም የተከለከለበት ረድፍ" } }
+    - { text: { am: "ለብስክሌት የተለየ መስመር" } }
+    - { text: { am: "ለድንገተኛ ጊዜ ማቆሚያ የተለየ ረድፍ" } }
+  explanation: { am: "በአንዱ ረድፍ ላይ «BUS» የሚል ጽሑፍ ያለበት ይህ አራት ማዕዘን ምልክት ለአውቶቡስ የተለየ ረድፍ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-054
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F33"
+  text: { am: "ለአውቶቡስ የተለየ ረድፍን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/30.png, correct: true }
+    - { media: signs/1.1.2.4/13.png }
+    - { media: signs/1.1.2.4/28.png }
+    - { media: signs/1.1.2.3/9.png }
+  explanation: { am: "ትክክለኛው በአንዱ ረድፍ ላይ «BUS» የሚል ጽሑፍ ያለበት ምልክት ነው፤ ለአውቶቡስ የተለየ ረድፍ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-055
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/31.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F34"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ባለአንድ አቅጣጫ መንገድ" }, correct: true }
+    - { text: { am: "ባለሁለት አቅጣጫ መንገድ" } }
+    - { text: { am: "ከፊት ለፊት የተዘጋ መንገድ" } }
+    - { text: { am: "የፍጥነት መንገድ መጀመሪያ" } }
+  explanation: { am: "በሰማያዊ አራት ማዕዘን ውስጥ ወደ ላይ የሚያመለክት አንድ ነጭ ቀስት ያለበት ይህ አራት ማዕዘን ምልክት መንገዱ ባለአንድ አቅጣጫ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-056
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F34"
+  text: { am: "ባለአንድ አቅጣጫ መንገድን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/31.png, correct: true }
+    - { media: signs/1.1.2.4/32.png }
+    - { media: signs/1.1.2.3/10.png }
+    - { media: signs/1.1.2.4/33.png }
+  explanation: { am: "ትክክለኛው በሰማያዊ አራት ማዕዘን ውስጥ ወደ ላይ የሚያመለክት አንድ ነጭ ቀስት ያለበት ምልክት ነው፤ መንገዱ ባለአንድ አቅጣጫ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-057
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/32.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F35"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ወደ ግራ ወይም ወደ ቀኝ መታጠፊያ" }, correct: true }
+    - { text: { am: "ወደ ግራና ወደ ቀኝ መታጠፍ የተከለከለበት መንገድ" } }
+    - { text: { am: "ቀጥታ ወደፊት ብቻ የሚያስኬድ መንገድ" } }
+    - { text: { am: "ከፊት ለፊት የተዘጋ መንገድ" } }
+  explanation: { am: "ወደ ግራ እና ወደ ቀኝ የሚያመለክት የT ቅርጽ ቀስት ያለበት ይህ አራት ማዕዘን ምልክት ወደ ግራ ወይም ወደ ቀኝ መታጠፊያ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-058
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F35"
+  text: { am: "ወደ ግራ ወይም ወደ ቀኝ መታጠፊያ መኖሩን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/32.png, correct: true }
+    - { media: signs/1.1.2.4/33.png }
+    - { media: signs/1.1.2.4/31.png }
+    - { media: signs/1.1.2.3/10.png }
+  explanation: { am: "ትክክለኛው ወደ ግራ እና ወደ ቀኝ የሚያመለክት የT ቅርጽ ቀስት ያለበት ምልክት ነው፤ ወደ ግራ ወይም ወደ ቀኝ መታጠፊያ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-059
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/33.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F36"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ከፊት ለፊት ያለው መንገድ ዝግ መሆኑን" }, correct: true }
+    - { text: { am: "ወደ ግራ የሚያስኬደው መንገድ ዝግ መሆኑን" } }
+    - { text: { am: "ወደ ቀኝ የሚያስኬደው መንገድ ዝግ መሆኑን" } }
+    - { text: { am: "መንገዱ ወደ ግራና ወደ ቀኝ መታጠፉን" } }
+  explanation: { am: "በነጭ መስመር ጫፍ ላይ ያለ አግድም ቀይ መስመር ያለበት ይህ አራት ማዕዘን ምልክት ከፊት ለፊት ያለው መንገድ ዝግ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-060
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F36"
+  text: { am: "ከፊት ለፊት ያለው መንገድ ዝግ መሆኑን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/33.png, correct: true }
+    - { media: signs/1.1.2.4/34.png }
+    - { media: signs/1.1.2.4/35.png }
+    - { media: signs/1.1.2.4/32.png }
+  explanation: { am: "ትክክለኛው በነጭ መስመር ጫፍ ላይ ያለ አግድም ቀይ መስመር ያለበት ምልክት ነው፤ ከፊት ለፊት ያለው መንገድ ዝግ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-061
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/34.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F37"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ወደ ግራ የሚያስኬደው መንገድ ዝግ መሆኑን" }, correct: true }
+    - { text: { am: "ወደ ቀኝ የሚያስኬደው መንገድ ዝግ መሆኑን" } }
+    - { text: { am: "ከፊት ለፊት ያለው መንገድ ዝግ መሆኑን" } }
+    - { text: { am: "ወደ ግራ ብቻ መታጠፍ ግዴታ መሆኑን" } }
+  explanation: { am: "ወደ ግራ በሚገነጠለው መስመር ጫፍ ላይ ያለ ቀይ መስመር ያለበት ይህ አራት ማዕዘን ምልክት ወደ ግራ የሚያስኬደው መንገድ ዝግ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-062
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F37"
+  text: { am: "ወደ ግራ የሚያስኬደው መንገድ ዝግ መሆኑን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/34.png, correct: true }
+    - { media: signs/1.1.2.4/35.png }
+    - { media: signs/1.1.2.4/33.png }
+    - { media: signs/1.1.2.4/48.png }
+  explanation: { am: "ትክክለኛው ወደ ግራ በሚገነጠለው መስመር ጫፍ ላይ ያለ ቀይ መስመር ያለበት ምልክት ነው፤ ወደ ግራ የሚያስኬደው መንገድ ዝግ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-063
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/35.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F38"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ወደ ቀኝ የሚያስኬደው መንገድ ዝግ መሆኑን" }, correct: true }
+    - { text: { am: "ወደ ግራ የሚያስኬደው መንገድ ዝግ መሆኑን" } }
+    - { text: { am: "ወደ ቀኝ ብቻ መታጠፍ ግዴታ መሆኑን" } }
+    - { text: { am: "ከፊት ለፊት ያለው መንገድ ዝግ መሆኑን" } }
+  explanation: { am: "ወደ ቀኝ በሚገነጠለው መስመር ጫፍ ላይ ያለ ቀይ መስመር ያለበት ይህ አራት ማዕዘን ምልክት ወደ ቀኝ የሚያስኬደው መንገድ ዝግ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-064
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F38"
+  text: { am: "ወደ ቀኝ የሚያስኬደው መንገድ ዝግ መሆኑን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/35.png, correct: true }
+    - { media: signs/1.1.2.4/34.png }
+    - { media: signs/1.1.2.4/33.png }
+    - { media: signs/1.1.2.4/48.png }
+  explanation: { am: "ትክክለኛው ወደ ቀኝ በሚገነጠለው መስመር ጫፍ ላይ ያለ ቀይ መስመር ያለበት ምልክት ነው፤ ወደ ቀኝ የሚያስኬደው መንገድ ዝግ መሆኑን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-065
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/36.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F39"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ወደ ከተማው (አዲስ አበባ) መድረስን" }, correct: true }
+    - { text: { am: "የከተማው (አዲስ አበባ) መጨረሻን" } }
+    - { text: { am: "ወደ አዲስ አበባ የቀረውን ርቀት በኪ.ሜ" } }
+    - { text: { am: "ወደ አዲስ አበባ የሚወስደው መንገድ መዘጋቱን" } }
+  explanation: { am: "ያልተሰረዘ የከተማ ስም ያለበት ይህ አራት ማዕዘን ምልክት የከተማ መዳረሻን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-066
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F39"
+  text: { am: "የከተማ (አዲስ አበባ) መዳረሻን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/36.png, correct: true }
+    - { media: signs/1.1.2.4/37.png }
+    - { media: signs/1.1.2.4/10.png }
+    - { media: signs/1.1.2.4/11.png }
+  explanation: { am: "ትክክለኛው ያልተሰረዘ የከተማ ስም ያለበት ምልክት ነው፤ የከተማ መዳረሻን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-067
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/37.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F40"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የከተማው (አዲስ አበባ) መጨረሻን" }, correct: true }
+    - { text: { am: "ወደ ከተማው (አዲስ አበባ) መድረስን" } }
+    - { text: { am: "ወደ አዲስ አበባ መግባት መከልከሉን" } }
+    - { text: { am: "ወደ አዲስ አበባ የሚወስደውን አቅጣጫ" } }
+  explanation: { am: "በቀይ መስመር የተሰረዘ የከተማ ስም ያለበት ይህ አራት ማዕዘን ምልክት የከተማው ክልል የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-068
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F40"
+  text: { am: "የከተማ (አዲስ አበባ) መጨረሻን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/37.png, correct: true }
+    - { media: signs/1.1.2.4/36.png }
+    - { media: signs/1.1.2.4/40.png }
+    - { media: signs/1.1.2.4/11.png }
+  explanation: { am: "ትክክለኛው በቀይ መስመር የተሰረዘ የከተማ ስም ያለበት ምልክት ነው፤ የከተማው ክልል የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-069
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/38.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F41"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የመኖሪያ አካባቢ ቀጠና" }, correct: true }
+    - { text: { am: "የወጣቶች መኖሪያ" } }
+    - { text: { am: "ህጻናት እንዳይገቡ የተከለከለ ቦታ" } }
+    - { text: { am: "ለእግረኞች ብቻ የተፈቀደ መንገድ" } }
+  explanation: { am: "የቤት፣ የመኪና፣ የአዋቂና ኳስ የሚጫወት ህጻን ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የመኖሪያ አካባቢ ቀጠናን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-070
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F41"
+  text: { am: "የመኖሪያ አካባቢ ቀጠናን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/38.png, correct: true }
+    - { media: signs/1.1.2.4/17.png }
+    - { media: signs/1.1.2.4/42.png }
+    - { media: signs/1.1.2.4/24.png }
+  explanation: { am: "ትክክለኛው የቤት፣ የመኪና፣ የአዋቂና ኳስ የሚጫወት ህጻን ስዕል ያለበት ምልክት ነው፤ የመኖሪያ አካባቢ ቀጠናን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-071
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/39.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F42"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የፍጥነት መንገድ (ሀይዌይ)" }, correct: true }
+    - { text: { am: "የፍጥነት መንገድ መጨረሻ" } }
+    - { text: { am: "ወደ መሿለኪያ የሚያስገባ መንገድ" } }
+    - { text: { am: "የባቡር ሐዲድ ማቋረጫ" } }
+  explanation: { am: "በድልድይ ስር የሚያልፍ ባለሁለት መስመር ሰፊ መንገድ ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የፍጥነት መንገድን (ሀይዌይን) ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-072
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F42"
+  text: { am: "የፍጥነት መንገድን (ሀይዌይን) የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/39.png, correct: true }
+    - { media: signs/1.1.2.4/40.png }
+    - { media: signs/1.1.2.4/43.png }
+    - { media: signs/1.1.2.4/31.png }
+  explanation: { am: "ትክክለኛው በድልድይ ስር የሚያልፍ ባለሁለት መስመር ሰፊ መንገድ ስዕል ያለበት ምልክት ነው፤ የፍጥነት መንገድን (ሀይዌይን) ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-073
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/40.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F43"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የፍጥነት መንገድ (ሀይዌይ) መጨረሻ" }, correct: true }
+    - { text: { am: "የፍጥነት መንገድ (ሀይዌይ) መጀመሪያ" } }
+    - { text: { am: "የፍጥነት ገደብ የሚያበቃበት ቦታ" } }
+    - { text: { am: "የከተማ ክልል መጨረሻ" } }
+  explanation: { am: "በቀይ መስመር የተሰረዘ የፍጥነት መንገድ ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የፍጥነት መንገዱ (ሀይዌዩ) የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-074
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F43"
+  text: { am: "የፍጥነት መንገድ (ሀይዌይ) መጨረሻን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/40.png, correct: true }
+    - { media: signs/1.1.2.4/39.png }
+    - { media: signs/1.1.2.4/41.png }
+    - { media: signs/1.1.2.4/37.png }
+  explanation: { am: "ትክክለኛው በቀይ መስመር የተሰረዘ የፍጥነት መንገድ ስዕል ያለበት ምልክት ነው፤ የፍጥነት መንገዱ (ሀይዌዩ) የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-075
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/41.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F44"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ለተሽከርካሪዎች ብቻ የተፈቀደ መንገድ መጨረሻ" }, correct: true }
+    - { text: { am: "ለተሽከርካሪዎች ብቻ የተፈቀደ መንገድ መጀመሪያ" } }
+    - { text: { am: "የመኪናና የብስክሌት መንገድ መጨረሻ" } }
+    - { text: { am: "ተሽከርካሪ ማቆም የተከለከለበት ቦታ" } }
+  explanation: { am: "በቀይ መስመር የተሰረዘ የመኪና ስዕል ያለበት ይህ አራት ማዕዘን ምልክት ለተሽከርካሪዎች ብቻ የተፈቀደው መንገድ የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-076
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F44"
+  text: { am: "ለተሽከርካሪዎች ብቻ የተፈቀደ መንገድ መጨረሻን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/41.png, correct: true }
+    - { media: signs/1.1.2.4/42.png }
+    - { media: signs/1.1.2.2/17.png }
+    - { media: signs/1.1.2.4/40.png }
+  explanation: { am: "ትክክለኛው በቀይ መስመር የተሰረዘ የመኪና ስዕል ያለበት ምልክት ነው፤ ለተሽከርካሪዎች ብቻ የተፈቀደው መንገድ የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-077
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/42.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F45"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የመኪናና የብስክሌት መንገድ መጨረሻ" }, correct: true }
+    - { text: { am: "የመኪናና የብስክሌት ማቆሚያ ቦታ" } }
+    - { text: { am: "ለተሽከርካሪዎች ብቻ የተፈቀደ መንገድ መጨረሻ" } }
+    - { text: { am: "የመኪናና የብስክሌት መንገድ መጀመሪያ" } }
+  explanation: { am: "በቀይ መስመር የተሰረዘ የመኪናና የብስክሌት ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የመኪናና የብስክሌት መንገዱ የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-078
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F45"
+  text: { am: "የመኪናና የብስክሌት መንገድ መጨረሻን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/42.png, correct: true }
+    - { media: signs/1.1.2.4/41.png }
+    - { media: signs/1.1.2.4/40.png }
+    - { media: signs/1.1.2.4/27.png }
+  explanation: { am: "ትክክለኛው በቀይ መስመር የተሰረዘ የመኪናና የብስክሌት ስዕል ያለበት ምልክት ነው፤ የመኪናና የብስክሌት መንገዱ የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-079
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/43.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F46"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "መሿለኪያ (ዋሻ)" }, correct: true }
+    - { text: { am: "የፍጥነት መንገድ" } }
+    - { text: { am: "የድንኳን ማረፊያ (ካምፕ)" } }
+    - { text: { am: "በደረጃ የሚወጣ መሻገሪያ" } }
+  explanation: { am: "በቅስት ውስጥ የሚገባ መንገድ ስዕል ያለበት ይህ አራት ማዕዘን ምልክት መሿለኪያ (ዋሻ) መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-080
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F46"
+  text: { am: "መሿለኪያ (ዋሻ) መኖሩን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/43.png, correct: true }
+    - { media: signs/1.1.2.4/39.png }
+    - { media: signs/1.1.2.4/26.png }
+    - { media: signs/1.1.2.4/25.png }
+  explanation: { am: "ትክክለኛው በቅስት ውስጥ የሚገባ መንገድ ስዕል ያለበት ምልክት ነው፤ መሿለኪያ (ዋሻ) መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-081
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/44.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F47"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የፍጥነት መቀነሻ ጉብታ (ባምፕ)" }, correct: true }
+    - { text: { am: "የፍጥነት መንገድ (ሀይዌይ)" } }
+    - { text: { am: "የእግረኛ መሻገሪያ (ዜብራ)" } }
+    - { text: { am: "የፍጥነት ገደብ የሚያበቃበት ቦታ" } }
+  explanation: { am: "በነጭ ሶስት ማዕዘን ውስጥ ያለ የጉብታ ስዕል ያለበት ይህ አራት ማዕዘን ምልክት የፍጥነት መቀነሻ ጉብታ (ባምፕ) ያለበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-082
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F47"
+  text: { am: "የፍጥነት መቀነሻ ጉብታ (ባምፕ) ያለበትን ቦታ የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/44.png, correct: true }
+    - { media: signs/1.1.2.4/25.png }
+    - { media: signs/1.1.2.4/43.png }
+    - { media: signs/1.1.2.4/26.png }
+  explanation: { am: "ትክክለኛው በነጭ ሶስት ማዕዘን ውስጥ ያለ የጉብታ ስዕል ያለበት ምልክት ነው፤ የፍጥነት መቀነሻ ጉብታ (ባምፕ) ያለበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-083
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/45.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F48"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "በቀኝ በኩል ተጨማሪ ረድፍ መጀመሩን" }, correct: true }
+    - { text: { am: "የቀኙ ረድፍ ወደ መሃል መቀላቀሉን" } }
+    - { text: { am: "የግራው ረድፍ ወደ ቀኝ መቀላቀሉን" } }
+    - { text: { am: "ወደ ቀኝ የሚያስኬደው መንገድ ዝግ መሆኑን" } }
+  explanation: { am: "ከቀኙ ረድፍ የሚገነጠል ሶስተኛ ቀስትና «80» እና «50» ቁጥሮች ያለበት ይህ አራት ማዕዘን ምልክት ተጨማሪ ረድፍ መጀመሩን እና በረድፎቹ ላይ የተመለከተውን ፍጥነት ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-084
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F48"
+  text: { am: "ተጨማሪ ረድፍ መጀመሩን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/45.png, correct: true }
+    - { media: signs/1.1.2.4/46.png }
+    - { media: signs/1.1.2.4/47.png }
+    - { media: signs/1.1.2.3/9.png }
+  explanation: { am: "ትክክለኛው ከቀኙ ረድፍ የሚገነጠል ሶስተኛ ቀስትና «80» እና «50» ቁጥሮች ያለበት ምልክት ነው፤ ተጨማሪ ረድፍ መጀመሩን እና በረድፎቹ ላይ የተመለከተውን ፍጥነት ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-085
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/46.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F49"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የግራው ረድፍ አብቅቶ ወደ ቀኝ መቀላቀሉን" }, correct: true }
+    - { text: { am: "የቀኙ ረድፍ አብቅቶ ወደ መሃል መቀላቀሉን" } }
+    - { text: { am: "በግራ በኩል ተጨማሪ አዲስ ረድፍ መጀመሩን" } }
+    - { text: { am: "ወደ ቀኝ ብቻ መታጠፍ ግዴታ መሆኑን" } }
+  explanation: { am: "ወደ ቀኝ የሚታጠፍ የግራ ቀስት ያለበት ይህ አራት ማዕዘን ምልክት የግራው ረድፍ አብቅቶ ወደ ቀኝ እንደሚቀላቀል ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-086
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F49"
+  text: { am: "የግራው ረድፍ ወደ ቀኝ መቀላቀሉን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/46.png, correct: true }
+    - { media: signs/1.1.2.4/47.png }
+    - { media: signs/1.1.2.4/45.png }
+    - { media: signs/1.1.2.4/31.png }
+  explanation: { am: "ትክክለኛው ወደ ቀኝ የሚታጠፍ የግራ ቀስት ያለበት ምልክት ነው፤ የግራው ረድፍ አብቅቶ ወደ ቀኝ እንደሚቀላቀል ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-087
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/47.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F50"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "የቀኙ ረድፍ ወደ መሃል መቀላቀሉን" }, correct: true }
+    - { text: { am: "የግራው ረድፍ ወደ ቀኝ መቀላቀሉን" } }
+    - { text: { am: "በቀኝ በኩል ተጨማሪ ረድፍ መጀመሩን" } }
+    - { text: { am: "በቀኝ በኩል የሚገኘው መንገድ መዘጋቱን" } }
+  explanation: { am: "ወደ መሃለኛው ቀስት የሚገባ የቀኝ መስመር ያለበት ይህ አራት ማዕዘን ምልክት የቀኙ ረድፍ ወደ መሃል እንደሚቀላቀል ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-088
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F50"
+  text: { am: "የቀኙ ረድፍ ወደ መሃል መቀላቀሉን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/47.png, correct: true }
+    - { media: signs/1.1.2.4/46.png }
+    - { media: signs/1.1.2.4/45.png }
+    - { media: signs/1.1.2.3/9.png }
+  explanation: { am: "ትክክለኛው ወደ መሃለኛው ቀስት የሚገባ የቀኝ መስመር ያለበት ምልክት ነው፤ የቀኙ ረድፍ ወደ መሃል እንደሚቀላቀል ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-089
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.4/48.png
+  status: published
+  sourceRef: "fact:1.1.2.4-F51"
+  text: { am: "ይህ ምልክት ምን ያሳያል?" }
+  options:
+    - { text: { am: "ለድንገተኛ ጊዜ ማቆሚያ የተዘጋጀ ረድፍ" }, correct: true }
+    - { text: { am: "ለአውቶቡስ ብቻ የተዘጋጀ የተለየ ረድፍ" } }
+    - { text: { am: "ወደ ቀኝ የሚያስኬድ የተዘጋ መንገድ" } }
+    - { text: { am: "የመኪና ማቆሚያ ቦታ መጨረሻ" } }
+  explanation: { am: "በአንዱ መስመር ጫፍ ላይ ያሉ ቀይና ነጭ ካሬዎች ያለበት ይህ አራት ማዕዘን ምልክት ለድንገተኛ ጊዜ ማቆሚያ የተዘጋጀ ረድፍ መኖሩን ያሳያል። (📖 1.1.2.4)" }
+
+- code: q-1.1.2.4-090
+  type: SINGLE_CHOICE
+  topic: signs.informational
+  sections: ["1.1.2.4"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.4-F51"
+  text: { am: "ለድንገተኛ ጊዜ ማቆሚያ የተዘጋጀ ረድፍን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.4/48.png, correct: true }
+    - { media: signs/1.1.2.4/34.png }
+    - { media: signs/1.1.2.4/35.png }
+    - { media: signs/1.1.2.4/46.png }
+  explanation: { am: "ትክክለኛው በአንዱ መስመር ጫፍ ላይ ያሉ ቀይና ነጭ ካሬዎች ያለበት ምልክት ነው፤ ለድንገተኛ ጊዜ ማቆሚያ የተዘጋጀ ረድፍ መኖሩን ያሳያል። (📖 1.1.2.4)" }

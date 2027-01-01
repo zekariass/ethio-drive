@@ -45,7 +45,7 @@ Improve your understanding with more than 3,500 questions, including helpful exp
 Challenge yourself with timed mock tests and evaluate how well you are prepared.
 
 ✅ Master Traffic Signs 🚦
-Explore all 116 traffic signs and strengthen your ability to recognise and understand their meanings.
+Explore all 165 traffic signs and strengthen your ability to recognise and understand their meanings.
 
 ✅ Study Without Internet 📵
 Continue learning wherever you are. Your study materials remain accessible offline after the initial launch.
@@ -98,7 +98,7 @@ Written by Claude. Have a native speaker read it before you use it.
 በጊዜ በተገደቡ ሞዴል ፈተናዎች ራስዎን ይፈትኑ፤ ምን ያህል እንደተዘጋጁ ይመዝኑ።
 
 ✅ የትራፊክ ምልክቶችን ይወቁ 🚦
-116ቱንም የትራፊክ ምልክቶች ያጥኑ፤ ምልክቶችን የመለየትና ትርጉማቸውን የመረዳት ችሎታዎን ያጠናክሩ።
+165ቱንም የትራፊክ ምልክቶች ያጥኑ፤ ምልክቶችን የመለየትና ትርጉማቸውን የመረዳት ችሎታዎን ያጠናክሩ።
 
 ✅ ያለ ኢንተርኔት ያጥኑ 📵
 የትም ቢሆኑ መማርዎን ይቀጥሉ። ከመጀመሪያው አገልግሎት በኋላ የጥናት ይዘቱ ያለ ኢንተርኔት ይገኛል።

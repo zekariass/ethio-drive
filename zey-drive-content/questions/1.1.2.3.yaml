@@ -213,3 +213,38 @@
     - { text: { am: "እውነት" } }
     - { text: { am: "ሀሰት" }, correct: true }
   explanation: { am: "ሀሰት ነው። ምልክቱ ለእያንዳንዱ ረድፍ የተለየ የፍጥነት ወሰን ያሳያል፤ በየረድፉ ላይ የተጻፈውን ቁጥር መከተል ያስፈልጋል። (📖 1.1.2.3)" }
+
+# Additional signs (from the owner's picture set, 2027-01-01). For each sign: its meaning, then "which sign".
+
+- code: q-1.1.2.3-014
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 1
+  shuffleOptions: true
+  media: signs/1.1.2.3/10.png
+  status: published
+  sourceRef: "fact:1.1.2.3-F12"
+  text: { am: "ይህ ምልክት ምን ያመለክታል?" }
+  options:
+    - { text: { am: "ከፊት ለፊት ከሚመጣው ተሽከርካሪ ቅድሚያ ማግኘትን" }, correct: true }
+    - { text: { am: "ከፊት ለፊት ለሚመጣ ተሽከርካሪ ቅድሚያ መስጠትን" } }
+    - { text: { am: "መንገዱ ከዚህ በኋላ ባለአንድ አቅጣጫ መሆኑን" } }
+    - { text: { am: "ከመስቀለኛ መንገዱ በፊት ቆሞ የማለፍ ግዴታን" } }
+  explanation: { am: "ወደ ላይ የሚያመለክት ትልቅ ነጭ ቀስትና ወደ ታች የሚያመለክት ቀይ ቀስት ያለበት ይህ አራት ማዕዘን ምልክት በነጩ ቀስት አቅጣጫ የሚሄደው ተሽከርካሪ ከፊት ለፊት ከሚመጣው ቅድሚያ እንዳለው ያሳያል። (📖 1.1.2.3)" }
+
+- code: q-1.1.2.3-015
+  type: SINGLE_CHOICE
+  topic: signs.priority
+  sections: ["1.1.2.3"]
+  difficulty: 2
+  shuffleOptions: true
+  status: published
+  sourceRef: "fact:1.1.2.3-F12"
+  text: { am: "ከፊት ለፊት ከሚመጣው ተሽከርካሪ ቅድሚያ ማግኘትን የሚያሳየው የትኛው ምልክት ነው?" }
+  options:
+    - { media: signs/1.1.2.3/10.png, correct: true }
+    - { media: signs/1.1.2.3/4.png }
+    - { media: signs/1.1.2.3/5.png }
+    - { media: signs/1.1.2.3/3.png }
+  explanation: { am: "ትክክለኛው ወደ ላይ የሚያመለክት ትልቅ ነጭ ቀስትና ወደ ታች የሚያመለክት ቀይ ቀስት ያለበት ምልክት ነው፤ በነጩ ቀስት አቅጣጫ የሚሄደው ተሽከርካሪ ከፊት ለፊት ከሚመጣው ቅድሚያ እንዳለው ያሳያል። (📖 1.1.2.3)" }

@@ -44,7 +44,7 @@ Written 2026-12-23. Facts that change often (release numbers, counts, open items
 - **Offline first.** Most learners use low-end Android phones on poor connections. The app ships with the whole content pack inside it, works without internet, records activity locally and syncs later. Paid access works offline through a signed, time-limited **lease**.
 - **Business model:** a free tier plus paid packages (1 month, 6 months, 1 year, lifetime), priced in Ethiopian birr. Payment is either online through **ArifPay** (not switched on yet: no keys) or a **direct bank / Telebirr transfer** whose receipt is checked automatically by **Veritas** or reviewed by an admin. Google Play billing is not used (Play billing is not available in Ethiopia).
 - **Free tier (at the time of writing):** book sections 1.1 and 1.1.x, the warning-signs practice topic, the 53 warning signs, and one mock test. Everything else needs a paid package.
-- **Content size (at the time of writing):** 10 chapters, 213 book sections, about 3,594 published questions, 116 traffic signs, 52 practice topics, 7 licence categories (4 more switched off).
+- **Content size (at the time of writing):** 10 chapters, 213 book sections, about 3,692 published questions, 165 traffic signs, 52 practice topics, 7 licence categories (4 more switched off).
 - **Content rule:** the official book is the **only** source. Questions and text are written in our own words from the book; no outside regulations are added.
 
 **Status at the time of writing (2026-12-23):**
@@ -476,7 +476,7 @@ This folder is the source of truth for what learners read and practise. The bind
 | `settings.yaml` | max answer options (4, cap 5), free mock tests (1), lease days (14 / 60 lifetime), devices (2) |
 | `licence-categories.yaml` | 11 codes, 7 shown: `ALL` (default), MOTO, AUTO, TAXI1, PUBLIC2 (ህዝብ 1–2), DRY2 (ደረቅ 1–3), LIQUID2 (ፈሳሽ 1–2); TAXI2, PUBLIC1, DRY1 and LIQUID1 are merged into them and switched off |
 | `topics.yaml` | the practice topic tree (52 codes): free flag, icon, licence categories, linked sections |
-| `traffic-signs.yaml` | 6 categories, 116 signs |
+| `traffic-signs.yaml` | 6 categories, 165 signs |
 | `book/ch01..ch10/` | `_chapter.yaml` plus one Markdown file per section (`1.1.2.md` …) with YAML front matter (`number`, `title`, `sort`, `isFree`/`inheritFree`, `licenceCategories`, `targetQuestions`) |
 | `questions/<section>.yaml` | questions per section |
 | `facts/<section>.md` | checklist of testable facts per section (questions cite them in `sourceRef`; `[CONFIRM]` = needs the owner's confirmation). Not imported. |
