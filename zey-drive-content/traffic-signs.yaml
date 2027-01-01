@@ -703,77 +703,77 @@ signs:
     category: mandatory
     name: { am: "ቀጥታ ወደፊት ብቻ መሄድ" }
     description: { am: "ቀስቱ እንደሚያሳየው ቀጥታ ወደፊት ብቻ መሄድ ግዴታ ነው።" }
-    media: signs/1.1.2.2/7.png
+    media: signs/1.1.2.2/24.png
     section: "1.1.2.2"
     sort: 70
   - code: m-08
     category: mandatory
     name: { am: "ወደ ቀኝ ብቻ መታጠፍ" }
     description: { am: "ቀስቱ እንደሚያሳየው ወደ ቀኝ ብቻ መታጠፍ ግዴታ ነው።" }
-    media: signs/1.1.2.2/8.png
+    media: signs/1.1.2.2/25.png
     section: "1.1.2.2"
     sort: 80
   - code: m-09
     category: mandatory
     name: { am: "ወደ ግራ ብቻ መታጠፍ" }
     description: { am: "ቀስቱ እንደሚያሳየው ወደ ግራ ብቻ መታጠፍ ግዴታ ነው።" }
-    media: signs/1.1.2.2/9.png
+    media: signs/1.1.2.2/26.png
     section: "1.1.2.2"
     sort: 90
   - code: m-10
     category: mandatory
     name: { am: "ወደ ቀኝ ወይም ቀጥታ ወደፊት ብቻ መሄድ" }
     description: { am: "ቀስቶቹ እንደሚያሳዩት ወደ ቀኝ ወይም ቀጥታ ወደፊት ብቻ መሄድ ይቻላል።" }
-    media: signs/1.1.2.2/10.png
+    media: signs/1.1.2.2/27.png
     section: "1.1.2.2"
     sort: 100
   - code: m-11
     category: mandatory
     name: { am: "ወደ ግራ ወይም ቀጥታ ወደፊት ብቻ መሄድ" }
     description: { am: "ቀስቶቹ እንደሚያሳዩት ወደ ግራ ወይም ቀጥታ ወደፊት ብቻ መሄድ ይቻላል።" }
-    media: signs/1.1.2.2/11.png
+    media: signs/1.1.2.2/28.png
     section: "1.1.2.2"
     sort: 110
   - code: m-12
     category: mandatory
     name: { am: "ወደ ግራ ወይም ወደ ቀኝ ብቻ መታጠፍ" }
     description: { am: "ቀስቶቹ እንደሚያሳዩት ወደ ግራ ወይም ወደ ቀኝ ብቻ መታጠፍ ግዴታ ነው፤ ቀጥታ መሄድ አይቻልም።" }
-    media: signs/1.1.2.2/12.png
+    media: signs/1.1.2.2/29.png
     section: "1.1.2.2"
     sort: 120
   - code: m-13
     category: mandatory
     name: { am: "ወደ ቀኝ አቅጣጫ ብቻ መሄድ" }
     description: { am: "ቀስቱ እንደሚያሳየው ወደ ቀኝ አቅጣጫ ብቻ መሄድ ግዴታ ነው።" }
-    media: signs/1.1.2.2/13.png
+    media: signs/1.1.2.2/30.png
     section: "1.1.2.2"
     sort: 130
   - code: m-14
     category: mandatory
     name: { am: "ለእግረኞች ብቻ የተፈቀደ መንገድ" }
     description: { am: "ለእግረኞች ብቻ የተፈቀደ መንገድ ነው።" }
-    media: signs/1.1.2.2/14.png
+    media: signs/1.1.2.2/31.png
     section: "1.1.2.2"
     sort: 140
   - code: m-15
     category: mandatory
     name: { am: "ለብስክሌትና ለእግረኞች የተፈቀደ መንገድ" }
     description: { am: "ለብስክሌቶችና ለእግረኞች የተፈቀደ መንገድ ነው።" }
-    media: signs/1.1.2.2/15.png
+    media: signs/1.1.2.2/32.png
     section: "1.1.2.2"
     sort: 150
   - code: m-16
     category: mandatory
     name: { am: "ለባቡር (ትራም) ብቻ የተፈቀደ መንገድ" }
     description: { am: "ለባቡር (ትራም) ብቻ የተፈቀደ መንገድ ነው።" }
-    media: signs/1.1.2.2/16.png
+    media: signs/1.1.2.2/33.png
     section: "1.1.2.2"
     sort: 160
   - code: m-17
     category: mandatory
     name: { am: "ለመኪና ብቻ የተፈቀደ መንገድ" }
     description: { am: "ለመኪናዎች ብቻ የተፈቀደ መንገድ ነው።" }
-    media: signs/1.1.2.2/17.png
+    media: signs/1.1.2.2/34.png
     section: "1.1.2.2"
     sort: 170
   - code: p-01

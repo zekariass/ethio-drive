@@ -1258,7 +1258,7 @@
   options:
     - { media: signs/1.1.2.4/41.png, correct: true }
     - { media: signs/1.1.2.4/42.png }
-    - { media: signs/1.1.2.2/17.png }
+    - { media: signs/1.1.2.2/34.png }
     - { media: signs/1.1.2.4/40.png }
   explanation: { am: "ትክክለኛው በቀይ መስመር የተሰረዘ የመኪና ስዕል ያለበት ምልክት ነው፤ ለተሽከርካሪዎች ብቻ የተፈቀደው መንገድ የሚያበቃበትን ቦታ ያሳያል። (📖 1.1.2.4)" }
 

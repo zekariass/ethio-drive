@@ -176,7 +176,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/7.png
+  media: signs/1.1.2.2/24.png
   status: published
   sourceRef: "fact:1.1.2.2-F08"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -197,10 +197,10 @@
   sourceRef: "fact:1.1.2.2-F08"
   text: { am: "ቀጥታ ወደፊት ብቻ መሄድ ግዴታ መሆኑን የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/7.png, correct: true }
-    - { media: signs/1.1.2.2/8.png }
-    - { media: signs/1.1.2.2/10.png }
-    - { media: signs/1.1.2.2/11.png }
+    - { media: signs/1.1.2.2/24.png, correct: true }
+    - { media: signs/1.1.2.2/25.png }
+    - { media: signs/1.1.2.2/27.png }
+    - { media: signs/1.1.2.2/28.png }
   explanation: { am: "ትክክለኛው ወደ ላይ የሚያመለክት ነጭ ቀስት ያለበት ምልክት ነው፤ ቀጥታ ወደፊት ብቻ መሄድ ግዴታ መሆኑን ያሳያል። (📖 1.1.2.2)" }
 
 - code: q-1.1.2.2-013
@@ -209,7 +209,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/8.png
+  media: signs/1.1.2.2/25.png
   status: published
   sourceRef: "fact:1.1.2.2-F09"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -230,10 +230,10 @@
   sourceRef: "fact:1.1.2.2-F09"
   text: { am: "ወደ ቀኝ ብቻ መታጠፍ ግዴታ መሆኑን የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/8.png, correct: true }
-    - { media: signs/1.1.2.2/9.png }
-    - { media: signs/1.1.2.2/10.png }
-    - { media: signs/1.1.2.2/7.png }
+    - { media: signs/1.1.2.2/25.png, correct: true }
+    - { media: signs/1.1.2.2/26.png }
+    - { media: signs/1.1.2.2/27.png }
+    - { media: signs/1.1.2.2/24.png }
   explanation: { am: "ትክክለኛው ወደ ቀኝ የሚታጠፍ ነጭ ቀስት ያለበት ምልክት ነው፤ ወደ ቀኝ ብቻ መታጠፍ ግዴታ መሆኑን ያሳያል። (📖 1.1.2.2)" }
 
 - code: q-1.1.2.2-015
@@ -242,7 +242,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/9.png
+  media: signs/1.1.2.2/26.png
   status: published
   sourceRef: "fact:1.1.2.2-F10"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -263,10 +263,10 @@
   sourceRef: "fact:1.1.2.2-F10"
   text: { am: "ወደ ግራ ብቻ መታጠፍ ግዴታ መሆኑን የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/9.png, correct: true }
-    - { media: signs/1.1.2.2/8.png }
-    - { media: signs/1.1.2.2/11.png }
-    - { media: signs/1.1.2.2/7.png }
+    - { media: signs/1.1.2.2/26.png, correct: true }
+    - { media: signs/1.1.2.2/25.png }
+    - { media: signs/1.1.2.2/28.png }
+    - { media: signs/1.1.2.2/24.png }
   explanation: { am: "ትክክለኛው ወደ ግራ የሚታጠፍ ነጭ ቀስት ያለበት ምልክት ነው፤ ወደ ግራ ብቻ መታጠፍ ግዴታ መሆኑን ያሳያል። (📖 1.1.2.2)" }
 
 - code: q-1.1.2.2-017
@@ -275,7 +275,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/10.png
+  media: signs/1.1.2.2/27.png
   status: published
   sourceRef: "fact:1.1.2.2-F11"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -296,10 +296,10 @@
   sourceRef: "fact:1.1.2.2-F11"
   text: { am: "ወደ ቀኝ ወይም ቀጥታ ወደፊት ብቻ መሄድ እንደሚቻል የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/10.png, correct: true }
-    - { media: signs/1.1.2.2/11.png }
-    - { media: signs/1.1.2.2/8.png }
-    - { media: signs/1.1.2.2/12.png }
+    - { media: signs/1.1.2.2/27.png, correct: true }
+    - { media: signs/1.1.2.2/28.png }
+    - { media: signs/1.1.2.2/25.png }
+    - { media: signs/1.1.2.2/29.png }
   explanation: { am: "ትክክለኛው ወደፊት እና ወደ ቀኝ የሚያመለክቱ ሁለት ነጭ ቀስቶች ያለበት ምልክት ነው፤ ወደ ቀኝ ወይም ቀጥታ ወደፊት ብቻ መሄድ እንደሚቻል ያሳያል። (📖 1.1.2.2)" }
 
 - code: q-1.1.2.2-019
@@ -308,7 +308,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/11.png
+  media: signs/1.1.2.2/28.png
   status: published
   sourceRef: "fact:1.1.2.2-F12"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -329,10 +329,10 @@
   sourceRef: "fact:1.1.2.2-F12"
   text: { am: "ወደ ግራ ወይም ቀጥታ ወደፊት ብቻ መሄድ እንደሚቻል የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/11.png, correct: true }
-    - { media: signs/1.1.2.2/10.png }
-    - { media: signs/1.1.2.2/9.png }
-    - { media: signs/1.1.2.2/12.png }
+    - { media: signs/1.1.2.2/28.png, correct: true }
+    - { media: signs/1.1.2.2/27.png }
+    - { media: signs/1.1.2.2/26.png }
+    - { media: signs/1.1.2.2/29.png }
   explanation: { am: "ትክክለኛው ወደፊት እና ወደ ግራ የሚያመለክቱ ሁለት ነጭ ቀስቶች ያለበት ምልክት ነው፤ ወደ ግራ ወይም ቀጥታ ወደፊት ብቻ መሄድ እንደሚቻል ያሳያል። (📖 1.1.2.2)" }
 
 - code: q-1.1.2.2-021
@@ -341,7 +341,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/12.png
+  media: signs/1.1.2.2/29.png
   status: published
   sourceRef: "fact:1.1.2.2-F13"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -362,10 +362,10 @@
   sourceRef: "fact:1.1.2.2-F13"
   text: { am: "ወደ ግራ ወይም ወደ ቀኝ ብቻ መታጠፍ ግዴታ መሆኑን የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/12.png, correct: true }
-    - { media: signs/1.1.2.2/10.png }
-    - { media: signs/1.1.2.2/11.png }
-    - { media: signs/1.1.2.2/8.png }
+    - { media: signs/1.1.2.2/29.png, correct: true }
+    - { media: signs/1.1.2.2/27.png }
+    - { media: signs/1.1.2.2/28.png }
+    - { media: signs/1.1.2.2/25.png }
   explanation: { am: "ትክክለኛው ወደ ግራ እና ወደ ቀኝ የሚለያይ ነጭ ቀስት ያለበት ምልክት ነው፤ ወደ ግራ ወይም ወደ ቀኝ ብቻ መታጠፍ ግዴታ መሆኑን ያሳያል። (📖 1.1.2.2)" }
 
 - code: q-1.1.2.2-023
@@ -374,7 +374,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/13.png
+  media: signs/1.1.2.2/30.png
   status: published
   sourceRef: "fact:1.1.2.2-F14"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -395,10 +395,10 @@
   sourceRef: "fact:1.1.2.2-F14"
   text: { am: "ወደ ቀኝ አቅጣጫ ብቻ መሄድ ግዴታ መሆኑን የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/13.png, correct: true }
+    - { media: signs/1.1.2.2/30.png, correct: true }
     - { media: signs/1.1.2.2/3.png }
-    - { media: signs/1.1.2.2/7.png }
-    - { media: signs/1.1.2.2/11.png }
+    - { media: signs/1.1.2.2/24.png }
+    - { media: signs/1.1.2.2/28.png }
   explanation: { am: "ትክክለኛው ወደ ቀኝ የሚያመለክት አግድም ነጭ ቀስት ያለበት ምልክት ነው፤ ወደ ቀኝ አቅጣጫ ብቻ መሄድ ግዴታ መሆኑን ያሳያል። (📖 1.1.2.2)" }
 
 - code: q-1.1.2.2-025
@@ -407,7 +407,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/14.png
+  media: signs/1.1.2.2/31.png
   status: published
   sourceRef: "fact:1.1.2.2-F15"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -428,8 +428,8 @@
   sourceRef: "fact:1.1.2.2-F15"
   text: { am: "ለእግረኞች ብቻ የተፈቀደ መንገድን የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/14.png, correct: true }
-    - { media: signs/1.1.2.2/15.png }
+    - { media: signs/1.1.2.2/31.png, correct: true }
+    - { media: signs/1.1.2.2/32.png }
     - { media: signs/1.1.2/34.png }
     - { media: signs/1.1.2/15.png }
   explanation: { am: "ትክክለኛው የአዋቂና የህጻን እግረኞች ነጭ ስዕል ያለበት ምልክት ነው፤ መንገዱ ለእግረኞች ብቻ የተፈቀደ መሆኑን ያሳያል። (📖 1.1.2.2)" }
@@ -440,7 +440,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/15.png
+  media: signs/1.1.2.2/32.png
   status: published
   sourceRef: "fact:1.1.2.2-F16"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -461,10 +461,10 @@
   sourceRef: "fact:1.1.2.2-F16"
   text: { am: "ለብስክሌቶችና ለእግረኞች የተፈቀደ መንገድን የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/15.png, correct: true }
-    - { media: signs/1.1.2.2/14.png }
+    - { media: signs/1.1.2.2/32.png, correct: true }
+    - { media: signs/1.1.2.2/31.png }
     - { media: signs/1.1.2/34.png }
-    - { media: signs/1.1.2.2/17.png }
+    - { media: signs/1.1.2.2/34.png }
   explanation: { am: "ትክክለኛው የብስክሌትና የእግረኞች ነጭ ስዕል ያለበት ምልክት ነው፤ መንገዱ ለብስክሌቶችና ለእግረኞች የተፈቀደ መሆኑን ያሳያል። (📖 1.1.2.2)" }
 
 - code: q-1.1.2.2-029
@@ -473,7 +473,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/16.png
+  media: signs/1.1.2.2/33.png
   status: published
   sourceRef: "fact:1.1.2.2-F17"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -494,10 +494,10 @@
   sourceRef: "fact:1.1.2.2-F17"
   text: { am: "ለባቡር (ትራም) ብቻ የተፈቀደ መንገድን የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/16.png, correct: true }
-    - { media: signs/1.1.2.2/17.png }
+    - { media: signs/1.1.2.2/33.png, correct: true }
+    - { media: signs/1.1.2.2/34.png }
     - { media: signs/1.1.2/34.png }
-    - { media: signs/1.1.2.2/14.png }
+    - { media: signs/1.1.2.2/31.png }
   explanation: { am: "ትክክለኛው የባቡር (ትራም) ነጭ ስዕል ያለበት ምልክት ነው፤ መንገዱ ለባቡር (ትራም) ብቻ የተፈቀደ መሆኑን ያሳያል። (📖 1.1.2.2)" }
 
 - code: q-1.1.2.2-031
@@ -506,7 +506,7 @@
   sections: ["1.1.2.2"]
   difficulty: 1
   shuffleOptions: true
-  media: signs/1.1.2.2/17.png
+  media: signs/1.1.2.2/34.png
   status: published
   sourceRef: "fact:1.1.2.2-F18"
   text: { am: "ይህ ምልክት ምን ያመለክታል?" }
@@ -527,8 +527,8 @@
   sourceRef: "fact:1.1.2.2-F18"
   text: { am: "ለመኪናዎች ብቻ የተፈቀደ መንገድን የሚያሳየው የትኛው ምልክት ነው?" }
   options:
-    - { media: signs/1.1.2.2/17.png, correct: true }
-    - { media: signs/1.1.2.2/16.png }
+    - { media: signs/1.1.2.2/34.png, correct: true }
+    - { media: signs/1.1.2.2/33.png }
     - { media: signs/1.1.2/6.png }
-    - { media: signs/1.1.2.2/15.png }
+    - { media: signs/1.1.2.2/32.png }
   explanation: { am: "ትክክለኛው የመኪና ነጭ ስዕል ያለበት ምልክት ነው፤ መንገዱ ለመኪናዎች ብቻ የተፈቀደ መሆኑን ያሳያል። (📖 1.1.2.2)" }
