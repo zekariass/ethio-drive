@@ -87,7 +87,7 @@ Other languages go in sibling files named 1.1.1.om.md and so on, with the same f
 **Validation:** the importer and the server both enforce these rules.
 - Exactly one correct option.
 - Option count is between 2 and `maxOptions`; TRUE_FALSE has exactly 2.
-- Option text is unique within a question.
+- Option text is unique within a question. Options that are only a picture have no text: the database stores `—` for them, and every API and the pack give an empty text.
 - `topic` and `sections` exist.
 - A published question has an explanation.
 - Media files exist.

@@ -142,7 +142,7 @@ public class PackBuilder {
                     media.add(oMedia);
                 }
                 optionRows.add(ordered("id", o.getId(), "questionId", q.getId(), "position", o.getPosition(),
-                        "text", nn(pick(o, lang).get(OptionTranslation::getText)),
+                        "text", nn(o.shownText(pick(o, lang).get(OptionTranslation::getText))),
                         "isCorrect", Boolean.TRUE.equals(o.getIsCorrect()), "mediaKey", oMedia));
             }
         }

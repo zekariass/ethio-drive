@@ -218,7 +218,7 @@ public class AdminQuestionContentService {
         List<OptionAdmin> options = optionRepository.findByQuestionIdAndDeletedAtIsNullOrderByPosition(q.getId()).stream()
                 .map(o -> {
                     String key = o.getMediaAsset() == null ? null : o.getMediaAsset().getKey();
-                    return new OptionAdmin(o.getId(), o.getPosition(), AdminContentService.texts(o, OptionTranslation::getText),
+                    return new OptionAdmin(o.getId(), o.getPosition(), AdminContentService.texts(o, t -> o.shownText(t.getText())),
                             o.getIsCorrect(), key, mediaService.url(key));
                 }).toList();
         Explanation e = explanationRepository.findByQuestionIdInAndDeletedAtIsNull(List.of(q.getId())).stream()

@@ -708,7 +708,6 @@ Content settings reach the app with the next release. Offline and device setting
 | "Could not save" | Read the red message: it says what is wrong. Copy a long text before you reload the page |
 | "Too many requests" | Wait one minute and try again |
 | "I cannot publish a question" | The list on the right says what is missing. Often it is the explanation |
-| "Option ለ repeats option ሀ" on a question whose answers are pictures | This is a known problem in the system, not your mistake. Do not change the options. Tell the developer which question it is |
 | "Many payments stop in Needs review" | Check that the account name and number under **Payment methods** are the same as on the receipts. Then tell the developer: the checking service may be down |
 | The back office or the website does not open | Tell the developer. The steps are in [HANDBOOK.md §19.19](HANDBOOK.md#1919-server-health-logs-and-common-problems) |
 | No admin can sign in | Tell the developer: [HANDBOOK.md §19.23](HANDBOOK.md#1923-get-back-into-the-backoffice) |

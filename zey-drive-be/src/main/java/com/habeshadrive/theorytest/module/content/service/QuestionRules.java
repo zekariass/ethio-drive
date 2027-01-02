@@ -70,13 +70,14 @@ public final class QuestionRules {
         Map<String, Set<String>> seen = new HashMap<>();
         for (int i = 0; i < options.size(); i++) {
             OptionDraft o = options.get(i);
-            String am = ContentDrafts.am(o.getText());
+            Map<String, String> text = ContentDrafts.optionText(o);
+            String am = ContentDrafts.am(text);
             if (ContentDrafts.blank(am) && ContentDrafts.blank(o.getMedia())) {
                 errors.add("option " + (i + 1) + ": text.am (or media) is required");
             }
-            checkLanguages(errors, "option " + (i + 1) + " text", o.getText(), knownLanguages);
-            if (o.getText() != null) {
-                for (Map.Entry<String, String> e : o.getText().entrySet()) {
+            checkLanguages(errors, "option " + (i + 1) + " text", text, knownLanguages);
+            if (text != null) {
+                for (Map.Entry<String, String> e : text.entrySet()) {
                     if (ContentDrafts.blank(e.getValue())) {
                         continue;
                     }

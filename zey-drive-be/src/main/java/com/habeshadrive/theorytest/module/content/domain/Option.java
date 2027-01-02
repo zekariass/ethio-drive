@@ -25,6 +25,9 @@ import java.util.Set;
 @Builder
 public class Option implements Translatable<OptionTranslation> {
 
+    /** Stored as the Amharic text of an option that is only a picture (the column may not be empty). Never shown. */
+    public static final String PICTURE_ONLY = "—";
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -58,4 +61,13 @@ public class Option implements Translatable<OptionTranslation> {
     @UpdateTimestamp
     @Column(name = "updated_at", nullable = false)
     private Instant updatedAt;
+
+    /** The text to show for this option: empty instead of {@link #PICTURE_ONLY} when it has a picture. */
+    public String shownText(String stored) {
+        return mediaAsset != null && isPictureOnly(stored) ? "" : stored;
+    }
+
+    public static boolean isPictureOnly(String text) {
+        return text != null && PICTURE_ONLY.equals(text.trim());
+    }
 }

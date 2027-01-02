@@ -475,10 +475,16 @@ public class ContentWriter {
             o.setPosition(i + 1);
             o.setIsCorrect(Boolean.TRUE.equals(od.getCorrect()));
             o.setMediaAsset(blank(od.getMedia()) ? null : mediaService.require(od.getMedia()));
-            translations.applyMap(o, TranslationDescriptors.OPTIONS, ContentDrafts.byLanguage(fields("text", od.getText())), importMode);
-            if (o.findTranslation("am").isEmpty() && o.getMediaAsset() != null) {
-                translations.setSource(o, TranslationDescriptors.OPTIONS, "text", "—");
+            Map<String, String> text = ContentDrafts.optionText(od);
+            if (o.getMediaAsset() != null && blank(ContentDrafts.am(text))
+                    && (o.findTranslation("am").isEmpty() || (text != null && text.containsKey("am")))) {
+                translations.setSource(o, TranslationDescriptors.OPTIONS, "text", Option.PICTURE_ONLY);
+                if (text != null) {
+                    text = new LinkedHashMap<>(text);
+                    text.remove("am");
+                }
             }
+            translations.applyMap(o, TranslationDescriptors.OPTIONS, ContentDrafts.byLanguage(fields("text", text)), importMode);
             optionRepository.save(o);
         }
         optionRepository.flush();

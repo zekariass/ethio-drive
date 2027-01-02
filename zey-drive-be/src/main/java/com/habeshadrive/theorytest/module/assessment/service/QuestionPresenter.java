@@ -66,7 +66,7 @@ public class QuestionPresenter {
         }
         return list.stream().map(o -> {
             Localized<OptionTranslation> t = text.pick(o);
-            return OptionView.builder().id(o.getId()).text(t.get(OptionTranslation::getText))
+            return OptionView.builder().id(o.getId()).text(o.shownText(t.get(OptionTranslation::getText)))
                     .mediaKey(key(o.getMediaAsset())).mediaUrl(mediaService.url(o.getMediaAsset()))
                     .isCorrect(revealAnswer ? Boolean.TRUE.equals(o.getIsCorrect()) : null)
                     .fallback(t.fallbackFlag()).build();

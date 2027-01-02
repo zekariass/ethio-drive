@@ -2,6 +2,7 @@ package com.habeshadrive.theorytest.module.content.service;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonInclude;
+import com.habeshadrive.theorytest.module.content.domain.Option;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -194,6 +195,16 @@ public final class ContentDrafts {
                 perLang.forEach((lang, value) -> out.computeIfAbsent(lang, k -> new LinkedHashMap<>()).put(field, value));
             }
         });
+        return out;
+    }
+
+    /** The option's texts; for an option with a picture, {@link Option#PICTURE_ONLY} counts as empty. */
+    public static Map<String, String> optionText(OptionDraft o) {
+        if (o.getText() == null || blank(o.getMedia())) {
+            return o.getText();
+        }
+        Map<String, String> out = new LinkedHashMap<>(o.getText());
+        out.replaceAll((lang, text) -> Option.isPictureOnly(text) ? "" : text);
         return out;
     }
 

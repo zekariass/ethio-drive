@@ -75,8 +75,8 @@ export const AnswerOption = React.forwardRef<HTMLButtonElement, AnswerOptionProp
           {state === 'correct' ? <Check className="size-4" strokeWidth={3} /> : state === 'incorrect' ? <X className="size-4" strokeWidth={3} /> : answerLetter(index)}
         </span>
         <span className="min-w-0 flex-1">
-          <span className="block text-[15px] font-semibold leading-relaxed text-foreground sm:text-base">{label}</span>
-          {media && <span className="mt-2 block">{media}</span>}
+          {label && <span className="block text-[15px] font-semibold leading-relaxed text-foreground sm:text-base">{label}</span>}
+          {media && <span className={cn('block', label && 'mt-2')}>{media}</span>}
         </span>
       </button>
     )

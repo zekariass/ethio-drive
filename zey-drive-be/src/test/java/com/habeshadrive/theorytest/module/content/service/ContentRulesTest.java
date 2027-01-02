@@ -53,6 +53,21 @@ class ContentRulesTest {
     }
 
     @Test
+    void pictureOnlyOptionsMayShareTheStoredDash() {
+        OptionDraft a = opt("—", true);
+        a.setMedia("signs/a.png");
+        OptionDraft b = opt("—", false);
+        b.setMedia("signs/b.png");
+        OptionDraft empty = opt("", false);
+        empty.setMedia("signs/c.png");
+        assertThat(QuestionRules.validate(question(List.of(a, b, empty), "draft", null), 4, false, true, List.of(), m -> true, null))
+                .noneMatch(e -> e.startsWith("option"));
+        // without a picture the dash is ordinary text
+        assertThat(validate(question(List.of(opt("—", true), opt("—", false)), "draft", null)))
+                .anyMatch(e -> e.contains("duplicate option text"));
+    }
+
+    @Test
     void publishedNeedsExplanationAndUnknownLanguagesRejected() {
         assertThat(validate(question(List.of(opt("ሀ", true), opt("ለ", false)), "published", null)))
                 .anyMatch(e -> e.contains("explanation.am is required"));
