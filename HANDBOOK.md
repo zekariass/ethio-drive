@@ -50,7 +50,7 @@ Written 2026-12-23. Facts that change often (release numbers, counts, open items
 **Status at the time of writing (2026-12-23):**
 
 - Backend and website are **live** on one VPS since 2026-12-21.
-- Android app 1.0.0 (versionCode 3) is on the Google Play **internal testing** track (submitted 2026-12-22). Version 1.0.2 (versionCode 5) followed on 2026-12-25 1.0.3 (versionCode 6) on 2026-12-26 1.0.4 (versionCode 7), 1.0.5 (versionCode 8) and 1.0.6 (versionCode 9) on 2026-12-28.
+- Android app 1.0.0 (versionCode 3) is on the Google Play **internal testing** track (submitted 2026-12-22). Version 1.0.2 (versionCode 5) followed on 2026-12-25 1.0.3 (versionCode 6) on 2026-12-26 1.0.4 (versionCode 7), 1.0.5 (versionCode 8) and 1.0.6 (versionCode 9) on 2026-12-28, 1.0.7 (versionCode 10) on 2027-01-02.
 - Production content release is **v10** (2026-12-27).
 - Online payment (ArifPay) is off; manual transfer with Veritas is on.
 
@@ -447,7 +447,7 @@ Expo SDK 54, React Native 0.81.5 (New Architecture on), React 19.1, TypeScript, 
 ### 8.2 Identity and versions
 
 - Name **Zey Drive**, slug `zey-drive`, Android package and iOS bundle id `com.zeydrive.app`, link schemes `zeydrive://` and `ethiodrive://` (kept for old builds).
-- `app.json` `version` is the user-visible version (**1.0.6** at the time of writing). The rule agreed with the owner: raise it by 0.01 for each new store build (1.0.1 → 1.0.2 …).
+- `app.json` `version` is the user-visible version (**1.0.7** at the time of writing). The rule agreed with the owner: raise it by 0.01 for each new store build (1.0.1 → 1.0.2 …).
 - `versionCode` / `buildNumber` are **not** in `app.json`: `eas.json` uses `appVersionSource: remote` and `autoIncrement`, so EAS assigns them (versionCode 3 was the first successful build).
 
 ### 8.3 Code layout (`src/`)
