@@ -1,7 +1,8 @@
 'use client';
 
 import * as React from 'react';
-import { ExternalLink, Folder, FolderOpen, Grid3X3, ImageIcon, List, Search, Upload, X } from 'lucide-react';
+import { ExternalLink, Folder, FolderOpen, Grid3X3, ImageIcon, Info, List, Plus, Search, Upload, X } from 'lucide-react';
+import { Link } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
@@ -9,7 +10,7 @@ import { toast } from '@/components/ui/toaster';
 import { adminApi, errorText } from '@/lib/admin/api';
 import { useStaffRole } from '@/lib/admin/staff';
 import type { MediaAdmin } from '@/lib/admin/types';
-import { AInput, Empty, ErrorBox, Field, LoadingBlock, PageHeader, Panel, Spinner, fmtBytes, fmtDate, useLoad } from '@/components/backoffice/kit';
+import { AInput, Empty, ErrorBox, Field, LoadingBlock, PageHeader, Panel, Spinner, StatusPill, Toggle, fmtBytes, fmtDate, useLoad } from '@/components/backoffice/kit';
 import { CopyButton, MediaThumb } from '@/components/backoffice/pickers';
 
 const folderOf = (key: string) => (key.includes('/') ? key.slice(0, key.lastIndexOf('/')) : '');
@@ -29,9 +30,11 @@ export default function MediaPage() {
   const [drag, setDrag] = React.useState(false);
   const [detail, setDetail] = React.useState<MediaAdmin | null>(null);
   const fileRef = React.useRef<HTMLInputElement>(null);
-  const { isAdmin } = useStaffRole();
+  const [unusedOnly, setUnusedOnly] = React.useState(false);
+  const { isAdmin, isCoOwner } = useStaffRole();
 
   const items = React.useMemo(() => media.data ?? [], [media.data]);
+  const unusedCount = React.useMemo(() => items.filter((m) => m.used === false).length, [items]);
   const folders = React.useMemo(() => {
     const counts = new Map<string, number>();
     for (const m of items) {
@@ -50,9 +53,10 @@ export default function MediaPage() {
     const n = q.trim().toLowerCase();
     return items
       .filter((m) => !folder || m.key.startsWith(folder + '/'))
+      .filter((m) => !unusedOnly || m.used === false)
       .filter((m) => !n || m.key.toLowerCase().includes(n))
       .sort((a, b) => a.key.localeCompare(b.key, undefined, { numeric: true }));
-  }, [items, folder, q]);
+  }, [items, folder, q, unusedOnly]);
 
   const uploadFiles = async (files: File[]) => {
     if (!files.length) return;
@@ -196,14 +200,26 @@ export default function MediaPage() {
                 </li>
               </ul>
             )}
+            {uploads.some((u) => u.state === 'done' && items.some((m) => m.key === u.name && m.used === false)) && (
+              <p role="status" className="mt-3 flex items-start gap-2 rounded-xl border border-highlight/30 bg-highlight-soft px-3 py-2 text-sm text-highlight-soft-foreground">
+                <Info className="mt-0.5 size-4 shrink-0" />
+                <span>
+                  <b>Uploaded, but learners do not see it yet.</b> A picture appears only when a sign, question or book page uses it. Open the
+                  picture below to {isAdmin || isCoOwner ? 'make a sign with it, or ' : ''}copy its key for a question or book page.
+                </span>
+              </p>
+            )}
           </div>
 
           <Panel
             title={`${folder || 'All files'} · ${list.length}`}
             actions={
+              <div className="flex flex-wrap items-center justify-end gap-3">
+              <Toggle checked={unusedOnly} onChange={setUnusedOnly} label={<span className="text-xs">Not used yet · {unusedCount}</span>} />
               <div className="relative w-64">
                 <Search className="pointer-events-none absolute start-2.5 top-1/2 size-4 -translate-y-1/2 text-subtle-foreground" />
                 <AInput value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search keys" className="ps-8" />
+              </div>
               </div>
             }
           >
@@ -212,7 +228,7 @@ export default function MediaPage() {
             ) : media.loading && !media.data ? (
               <LoadingBlock rows={6} />
             ) : list.length === 0 ? (
-              <Empty icon={ImageIcon} title="No media" description={q ? 'Nothing matches the search.' : 'Upload images above.'} />
+              <Empty icon={ImageIcon} title="No media" description={q ? 'Nothing matches the search.' : unusedOnly ? 'Every picture here is used.' : 'Upload images above.'} />
             ) : view === 'grid' ? (
               <div className="grid grid-cols-3 gap-2 sm:grid-cols-4 xl:grid-cols-6 2xl:grid-cols-8">
                 {list.map((m) => (
@@ -229,6 +245,7 @@ export default function MediaPage() {
                       {m.width && m.height ? `${m.width}×${m.height} · ` : ''}
                       {fmtBytes(m.size)}
                     </span>
+                    {m.used === false && <StatusPill status="pending" label="Not used yet" className="self-start" />}
                   </button>
                 ))}
               </div>
@@ -256,6 +273,7 @@ export default function MediaPage() {
                           <button type="button" className="font-mono text-xs hover:text-primary" onClick={() => setDetail(m)}>
                             {m.key}
                           </button>
+                          {m.used === false && <StatusPill status="pending" label="Not used yet" className="ms-2" />}
                         </td>
                         <td className="py-1.5 pe-2 text-xs text-muted-foreground">{m.mime}</td>
                         <td className="py-1.5 pe-2 text-xs tabular-nums">{fmtBytes(m.size)}</td>
@@ -297,7 +315,20 @@ export default function MediaPage() {
                 <dt className="text-xs text-muted-foreground">SHA-256</dt>
                 <dd className="col-span-3 truncate font-mono text-xs" title={detail.sha256}>{detail.sha256}</dd>
               </dl>
+              {detail.used === false && (
+                <p role="note" className="flex items-start gap-2 rounded-xl border border-highlight/30 bg-highlight-soft px-3 py-2 text-sm text-highlight-soft-foreground">
+                  <Info className="mt-0.5 size-4 shrink-0" />
+                  Nothing uses this picture yet, so learners do not see it. Add it to a sign, a question or a book page.
+                </p>
+              )}
               <div className="flex flex-wrap gap-1.5">
+                {detail.used === false && (isAdmin || isCoOwner) && (
+                  <Button asChild size="sm">
+                    <Link href={`/backoffice/content/signs?new=${encodeURIComponent(detail.key)}`}>
+                      <Plus /> New sign with this picture
+                    </Link>
+                  </Button>
+                )}
                 <CopyButton text={detail.key} label="Copy key" />
                 <CopyButton text={`![${detail.key.split('/').pop()?.replace(/\.[a-z0-9]+$/i, '')}](media:${detail.key})`} label="Copy Markdown" />
                 <Button asChild size="sm" variant="ghost">

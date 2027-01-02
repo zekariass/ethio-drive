@@ -8,10 +8,10 @@ import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { toast } from '@/components/ui/toaster';
 import { adminApi, errorText } from '@/lib/admin/api';
-import { notifyReviewChanged, useStaffRole } from '@/lib/admin/staff';
-import type { LangMap, SignAdmin, SignCategoryAdmin, SignDraft } from '@/lib/admin/types';
+import { changeNote, notifyReviewChanged, useStaffRole } from '@/lib/admin/staff';
+import type { ContentChange, LangMap, SignAdmin, SignCategoryAdmin, SignDraft } from '@/lib/admin/types';
 import {
-  AInput, ASelect, ConfirmDialog, Empty, ErrorBox, Field, Kbd, LoadingBlock, PageHeader, Panel, Spinner, Toggle, am,
+  AInput, ASelect, ConfirmDialog, Empty, ErrorBox, Field, Kbd, LoadingBlock, PageHeader, Panel, Spinner, StatusPill, Toggle, am,
   useLoad, useSaveShortcut,
 } from '@/components/backoffice/kit';
 import { MediaField, MediaThumb, SectionPicker } from '@/components/backoffice/pickers';
@@ -36,15 +36,17 @@ function SignsWorkspace() {
   const [showInactive, setShowInactive] = React.useState(false);
   const [catEdit, setCatEdit] = React.useState<SignCategoryAdmin | 'new' | null>(null);
   const [signEditState, setSignEdit] = React.useState<SignAdmin | 'new' | null>(null);
-  // Content staff edit existing signs (wording, picture, category, order); creating, switching off,
-  // moving a sign to another book section and sign categories are admin work.
-  const { isAdmin } = useStaffRole();
+  // Content staff edit existing signs (wording, picture, category, order); switching off, moving a live sign to
+  // another book section and sign categories are admin work. A co-owner also adds signs, hidden until approved.
+  const { isAdmin, isCoOwner } = useStaffRole();
+  const canAdd = isAdmin || isCoOwner;
 
-  // ?sign=<id> (links from the review page) opens that sign once.
+  // ?sign=<id> (links from the review page) opens that sign once; ?new=<media key> starts a sign with that picture.
   const [urlDismissed, setUrlDismissed] = React.useState(false);
   const signParam = Number(params.get('sign')) || null;
   const fromUrl = !urlDismissed && signParam ? signs.data?.find((s) => s.id === signParam) : undefined;
-  const signEdit = signEditState ?? fromUrl ?? null;
+  const newMedia = params.get('new');
+  const signEdit = signEditState ?? fromUrl ?? (newMedia && canAdd && !urlDismissed && cats.data ? 'new' : null);
 
   const categories = React.useMemo(() => (cats.data ?? []).slice().sort((a, b) => (a.sort ?? 0) - (b.sort ?? 0)), [cats.data]);
   const selected = categories.find((c) => c.id === (catId ?? fromUrl?.categoryId)) ?? categories[0];
@@ -52,7 +54,7 @@ function SignsWorkspace() {
     const n = q.trim().toLowerCase();
     return (signs.data ?? [])
       .filter((s) => (n ? true : s.categoryId === selected?.id))
-      .filter((s) => showInactive || s.active !== false)
+      .filter((s) => showInactive || s.active !== false || !!s.approval)
       .filter(
         (s) =>
           !n ||
@@ -76,14 +78,17 @@ function SignsWorkspace() {
         description={
           isAdmin
             ? 'Sign categories and signs shown in the learner sign catalogue. Link each sign to the book section that explains it.'
-            : 'Signs shown in the learner sign catalogue. You can edit a sign’s name, meaning, picture, category and order; your changes go live at once and an admin checks them.'
+            : 'Signs shown in the learner sign catalogue. You can edit a sign’s name, meaning, picture, category and order; your changes go live at once and an admin checks them.' +
+              (isCoOwner ? ' You can also add a new sign; learners see it after an admin approves it.' : '')
         }
         actions={
-          isAdmin && (
+          canAdd && (
             <>
-              <Button size="sm" variant="outline" onClick={() => setCatEdit('new')}>
-                <Plus /> Category
-              </Button>
+              {isAdmin && (
+                <Button size="sm" variant="outline" onClick={() => setCatEdit('new')}>
+                  <Plus /> Category
+                </Button>
+              )}
               <Button size="sm" onClick={() => setSignEdit('new')} disabled={!categories.length}>
                 <Plus /> Sign
               </Button>
@@ -143,7 +148,7 @@ function SignsWorkspace() {
             ) : signs.loading && !signs.data ? (
               <LoadingBlock rows={6} />
             ) : list.length === 0 ? (
-              <Empty icon={OctagonAlert} title="No signs here" description={q ? 'Nothing matches the search.' : isAdmin ? 'Add the first sign of this category.' : 'This category has no signs yet.'} />
+              <Empty icon={OctagonAlert} title="No signs here" description={q ? 'Nothing matches the search.' : canAdd ? 'Add the first sign of this category.' : 'This category has no signs yet.'} />
             ) : (
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-5 2xl:grid-cols-6">
                 {list.map((s) => (
@@ -151,13 +156,14 @@ function SignsWorkspace() {
                     key={s.id}
                     type="button"
                     onClick={() => setSignEdit(s)}
-                    className={cn('flex flex-col gap-1.5 rounded-xl border border-border p-2 text-start transition-colors hover:border-primary hover:bg-primary-soft/30', s.active === false && 'opacity-55')}
+                    className={cn('flex flex-col gap-1.5 rounded-xl border border-border p-2 text-start transition-colors hover:border-primary hover:bg-primary-soft/30', s.active === false && !s.approval && 'opacity-55')}
                   >
                     <MediaThumb url={s.mediaUrl} className="aspect-square w-full p-1.5" />
                     <span className="flex items-center justify-between gap-1">
                       <span className="font-mono text-[11px] font-semibold">{s.code}</span>
                       {s.sectionNumber && <span className="rounded bg-muted px-1 text-[10px] tabular-nums text-muted-foreground">§{s.sectionNumber}</span>}
                     </span>
+                    {s.approval && <StatusPill status={s.approval === 'waiting' ? 'pending' : 'draft'} label={s.approval === 'waiting' ? 'Waiting' : 'Sent back'} className="self-start" />}
                     <span className="line-clamp-2 text-xs text-muted-foreground" lang="am">
                       {am(s.name) || am(s.description) || '—'}
                     </span>
@@ -170,12 +176,14 @@ function SignsWorkspace() {
       )}
 
       {catEdit && isAdmin && <CategoryDialog cat={catEdit === 'new' ? null : catEdit} onClose={() => setCatEdit(null)} onSaved={reloadAll} />}
-      {signEdit && (isAdmin || signEdit !== 'new') && (
+      {signEdit && (canAdd || signEdit !== 'new') && (
         <SignDialog
           key={signEdit === 'new' ? 'new' : signEdit.id}
           sign={signEdit === 'new' ? null : signEdit}
           categories={categories}
           defaultCategoryId={selected?.id}
+          signs={signs.data ?? []}
+          initialMedia={signEdit === 'new' && !signEditState ? newMedia : null}
           staff={!isAdmin}
           onClose={() => {
             setSignEdit(null);
@@ -295,6 +303,8 @@ function SignDialog({
   sign,
   categories,
   defaultCategoryId,
+  signs,
+  initialMedia,
   staff,
   onClose,
   onSaved,
@@ -302,7 +312,10 @@ function SignDialog({
   sign: SignAdmin | null;
   categories: SignCategoryAdmin[];
   defaultCategoryId?: number;
-  /** Content staff: no book section, active or switch off (admin work); those fields are not sent. */
+  signs: SignAdmin[];
+  /** Media key for a new sign, from the media page. */
+  initialMedia?: string | null;
+  /** Content staff: no active or switch off, and no book section once the sign is live (admin work); not sent. */
   staff?: boolean;
   onClose: () => void;
   onSaved: () => void;
@@ -311,7 +324,7 @@ function SignDialog({
   const [categoryId, setCategoryId] = React.useState<number | undefined>(sign?.categoryId ?? defaultCategoryId);
   const [name, setName] = React.useState<LangMap>({ ...(sign?.name ?? {}) });
   const [description, setDescription] = React.useState<LangMap>({ ...(sign?.description ?? {}) });
-  const [media, setMedia] = React.useState<{ key: string | null; url?: string | null }>({ key: sign?.media ?? null, url: sign?.mediaUrl });
+  const [media, setMedia] = React.useState<{ key: string | null; url?: string | null }>({ key: sign?.media ?? initialMedia ?? null, url: sign?.mediaUrl });
   const [sectionIds, setSectionIds] = React.useState<number[]>(sign?.sectionId ? [sign.sectionId] : []);
   const [sort, setSort] = React.useState(sign?.sort ?? 10);
   const [active, setActive] = React.useState(sign?.active !== false);
@@ -321,11 +334,50 @@ function SignDialog({
   const codeErr = !sign && (!code.trim() ? 'Required' : !CODE_RE.test(code.trim()) ? 'Letters, digits and . _ -' : undefined);
   const descErr = !description.am?.trim() ? 'Amharic description is required' : undefined;
   const catErr = !categoryId ? 'Pick a category' : undefined;
-  const invalid = !!codeErr || !!descErr || !!catErr;
+  const mediaErr = !sign && !media.key ? 'Choose a picture' : undefined;
+  const invalid = !!codeErr || !!descErr || !!catErr || !!mediaErr;
+
+  // A sign learners cannot see yet: a co-owner's new one, until an admin approves it.
+  const hidden = staff ? !sign || !!sign.approval : !!sign?.approval;
+  const lastCode = signs
+    .filter((s) => s.categoryId === categoryId)
+    .map((s) => s.code)
+    .sort((a, b) => b.localeCompare(a, undefined, { numeric: true }))[0];
+
+  // The picture of a key that came from the media page.
+  React.useEffect(() => {
+    if (!initialMedia) return;
+    let cancelled = false;
+    adminApi
+      .media(initialMedia)
+      .then((xs) => {
+        const m = xs.find((x) => x.key === initialMedia);
+        if (!cancelled) setMedia((cur) => (cur.key !== initialMedia ? cur : m ? { key: m.key, url: m.url } : { key: null }));
+      })
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, [initialMedia]);
+
+  // Why an admin sent it back.
+  const [returned, setReturned] = React.useState<ContentChange | null>(null);
+  const returnedId = sign?.approval === 'returned' ? sign.id : undefined;
+  React.useEffect(() => {
+    if (!returnedId) return;
+    let cancelled = false;
+    adminApi
+      .reviewHistory('sign', returnedId)
+      .then((h) => !cancelled && setReturned(h.find((c) => c.action === 'return') ?? null))
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, [returnedId]);
 
   const save = async () => {
     if (invalid || saving) {
-      if (invalid) toast.error('Fix the highlighted fields', codeErr || descErr || catErr || undefined);
+      if (invalid) toast.error('Fix the highlighted fields', codeErr || catErr || mediaErr || descErr || undefined);
       return;
     }
     setSaving(true);
@@ -335,12 +387,16 @@ function SignDialog({
       description: compactMap(description),
       media: media.key ?? '', // '' clears the image
       sort,
-      ...(staff ? {} : { sectionId: sectionIds[0] ?? null, active }),
+      ...(!staff || hidden ? { sectionId: sectionIds[0] ?? null } : {}),
+      ...(staff ? {} : { active }),
     };
     try {
       if (sign) await adminApi.updateSign(sign.id, body);
       else await adminApi.createSign({ ...body, code: code.trim() });
-      toast.success(sign ? 'Sign saved' : 'Sign created', staff ? 'Live now. An admin will check the change.' : undefined);
+      toast.success(
+        sign ? 'Sign saved' : 'Sign created',
+        !staff ? undefined : hidden ? 'It waits for an admin. Learners see it after it is approved.' : 'Live now. An admin will check the change.',
+      );
       notifyReviewChanged();
       onSaved();
       onClose();
@@ -362,11 +418,26 @@ function SignDialog({
           {staff && (
             <p role="note" className="flex items-start gap-2 rounded-xl border border-highlight/30 bg-highlight-soft px-3 py-2 text-sm text-highlight-soft-foreground">
               <Info className="mt-0.5 size-4 shrink-0" />
-              Your changes go live at once. An admin will check them.
+              {hidden ? 'Learners do not see this sign until an admin approves it.' : 'Your changes go live at once. An admin will check them.'}
+            </p>
+          )}
+          {!staff && sign?.approval && (
+            <p role="note" className="flex items-start gap-2 rounded-xl border border-highlight/30 bg-highlight-soft px-3 py-2 text-sm text-highlight-soft-foreground">
+              <Info className="mt-0.5 size-4 shrink-0" />
+              {sign.approval === 'waiting'
+                ? 'A co-owner added this sign. Learners do not see it yet. Approve it on the Review page, or switch Active on here.'
+                : 'This sign was sent back to the co-owner. Learners do not see it. Switch Active on to approve it after all.'}
+            </p>
+          )}
+          {returned && (
+            <p role="note" className="rounded-xl border border-border bg-muted/50 px-3 py-2 text-sm">
+              <b>Sent back by {returned.changedBy || 'an admin'}</b>
+              {changeNote(returned) ? <span className="whitespace-pre-wrap">: {changeNote(returned)}</span> : '.'}
+              {staff && <span className="mt-1 block text-xs text-muted-foreground">Fix it and save. It then goes to the admin again.</span>}
             </p>
           )}
           <div className="grid grid-cols-3 gap-3">
-            <Field label="Code" required={!sign} error={codeErr || undefined}>
+            <Field label="Code" required={!sign} error={codeErr || undefined} hint={!sign && lastCode ? `Last one in this category: ${lastCode}` : undefined}>
               <AInput value={code} disabled={!!sign} onChange={(e) => setCode(e.target.value)} className="font-mono" placeholder="w-54" autoFocus={!sign} />
             </Field>
             <Field label="Category" required error={catErr}>
@@ -383,7 +454,7 @@ function SignDialog({
               <AInput type="number" value={sort} onChange={(e) => setSort(Number(e.target.value) || 0)} />
             </Field>
           </div>
-          <Field label="Image">
+          <Field label="Image" required={!sign} error={mediaErr}>
             <MediaField value={media.key} url={media.url} prefix="signs/" onChange={(key, url) => setMedia({ key, url })} />
           </Field>
           <LangMapFields
@@ -395,16 +466,16 @@ function SignDialog({
             errors={{ description: descErr }}
             onChange={(f, l, v) => (f === 'name' ? setName((m) => ({ ...m, [l]: v })) : setDescription((m) => ({ ...m, [l]: v })))}
           />
-          {staff ? (
+          {staff && !hidden ? (
             <Field label="Book section" hint="Set by an admin: the section decides whether the sign is free.">
               <p className="text-sm">{sign?.sectionNumber ? `§${sign.sectionNumber}` : <span className="text-subtle-foreground">None</span>}</p>
             </Field>
           ) : (
             <>
-              <Field label="Book section" hint="The section that explains this sign (e.g. 1.1.1). The server cannot unlink a section yet; pick another one instead.">
+              <Field label="Book section" hint="The section that explains this sign (e.g. 1.1.1). It also decides who sees the sign: free section, free sign. Without a section the sign is free for all learners. A section can be changed later, but not removed.">
                 <SectionPicker single value={sectionIds} onChange={setSectionIds} />
               </Field>
-              <Toggle checked={active} onChange={setActive} label="Active" />
+              {!staff && <Toggle checked={active} onChange={setActive} label="Active" />}
             </>
           )}
         </div>

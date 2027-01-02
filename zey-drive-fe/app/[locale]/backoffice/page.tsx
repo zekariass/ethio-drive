@@ -39,20 +39,26 @@ export default function BackofficeDashboard() {
       {/* Content waiting for an admin */}
       <Panel
         title="Waiting for review"
-        description="Questions from content staff wait for your approval; their edits to book sections and signs are live and listed for you to check."
+        description="Questions from content staff and new signs from co-owners wait for your approval; staff edits to book sections and signs are live and listed for you to check."
         actions={<Button asChild size="sm" variant={review && review.total > 0 ? 'highlight' : 'outline'}><Link href="/backoffice/content/review"><ClipboardCheck /> Open review</Link></Button>}
       >
         {!review ? (
-          <div className="grid grid-cols-2 gap-3">
-            {Array.from({ length: 2 }).map((_, i) => <div key={i} className="h-[92px] animate-pulse rounded-2xl bg-muted" />)}
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+            {Array.from({ length: 3 }).map((_, i) => <div key={i} className="h-[92px] animate-pulse rounded-2xl bg-muted" />)}
           </div>
         ) : (
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
             <Stat
               label="Questions waiting for approval"
               value={review.questionsInReview.toLocaleString()}
               tone={review.questionsInReview > 0 ? 'warning' : undefined}
               hint={review.questionsInReview > 0 ? 'Learners do not see them until approved' : 'Nothing waiting'}
+            />
+            <Stat
+              label="New signs waiting for approval"
+              value={review.signsWaiting.toLocaleString()}
+              tone={review.signsWaiting > 0 ? 'warning' : undefined}
+              hint={review.signsWaiting > 0 ? 'Learners do not see them until approved' : 'Nothing waiting'}
             />
             <Stat
               label="Live edits to check"

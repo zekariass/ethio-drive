@@ -86,6 +86,7 @@ export const adminApi = {
   signs: (f: { categoryId?: number; sectionId?: number } = {}) => get<SignAdmin[]>(`${C}/traffic-signs`, clean(f)),
   createSign: (d: SignDraft) => post<SignAdmin>(`${C}/traffic-signs`, d),
   updateSign: (id: number, d: SignDraft) => put<SignAdmin>(`${C}/traffic-signs/${id}`, d),
+  decideSign: (id: number, approved: boolean, note?: string) => put<SignAdmin>(`${C}/traffic-signs/${id}/approval`, { approved, note }),
   deactivateSign: (id: number) => del(`${C}/traffic-signs/${id}`),
 
   media: (prefix?: string) => get<MediaAdmin[]>(`${C}/media`, clean({ prefix })),

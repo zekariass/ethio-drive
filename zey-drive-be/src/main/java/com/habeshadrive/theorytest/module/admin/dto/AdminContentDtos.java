@@ -70,15 +70,20 @@ public final class AdminContentDtos {
 
     @Builder
     @JsonInclude(JsonInclude.Include.NON_NULL)
+    /** free: learners without a package see it. approval: waiting | returned for a co-owner's new sign, else absent. */
     public record SignAdmin(Long id, String code, Long categoryId, String categoryCode, Map<String, String> name,
                             Map<String, String> description, String media, String mediaUrl, Long sectionId,
-                            String sectionNumber, Integer sort, Boolean active) {
+                            String sectionNumber, Integer sort, Boolean active, Boolean free, String approval) {
     }
 
     @Builder
     @JsonInclude(JsonInclude.Include.NON_NULL)
     public record MediaAdmin(Long id, String key, String mime, Integer width, Integer height, String sha256, Long size,
-                             String storage, String url, Instant updatedAt) {
+                             String storage, String url, Instant updatedAt, Boolean used) {
+    }
+
+    /** PUT /admin/content/traffic-signs/{id}/approval body. note: optional, kept in the change log. */
+    public record SignApprovalRequest(Boolean approved, String note) {
     }
 
     /** PUT /admin/content/questions/{id}/status body. note: optional, kept in the change log (e.g. why it was sent back). */
@@ -86,7 +91,7 @@ public final class AdminContentDtos {
     }
 
     /** GET /admin/content/review/summary: what an admin still has to look at. */
-    public record ReviewSummary(long questionsInReview, long changesToCheck, long total) {
+    public record ReviewSummary(long questionsInReview, long signsWaiting, long changesToCheck, long total) {
     }
 
     /** One row of the content change log. */

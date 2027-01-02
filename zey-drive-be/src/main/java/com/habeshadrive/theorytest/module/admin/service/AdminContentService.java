@@ -29,7 +29,7 @@ import java.util.stream.Collectors;
  * <p>Roles: topics, books, sign categories, creating and switching off sections and signs, free access and replacing
  * pictures are admin work (the controller and the guards below). Content staff (DATA_ENTRY) edit the wording and
  * pictures of existing sections and signs; those edits go live at once and are logged for an admin to check
- * ({@link ContentReviewService}).
+ * ({@link ContentReviewService}). A co-owner also adds new signs; they stay hidden until an admin approves them.
  */
 @Service
 @RequiredArgsConstructor
@@ -332,8 +332,44 @@ public class AdminContentService {
 
     @Transactional
     public SignAdmin createSign(SignDraft d) {
+        boolean admin = CurrentUser.isAdmin();
+        if (!admin) {
+            if (!CurrentUser.isCoOwner()) {
+                throw adminOnly("add a sign");
+            }
+            d.setActive(false); // whatever the form sent: learners see it after an admin approves it
+        }
         TrafficSign s = writer.upsertSign(d, null, false);
-        review.record(ContentChange.SIGN, s.getId(), s.getCode(), "create", null);
+        if (admin) {
+            review.record(ContentChange.SIGN, s.getId(), s.getCode(), "create", null);
+        } else {
+            s.setApproval(TrafficSign.APPROVAL_WAITING);
+            review.recordHidden(ContentChange.SIGN, s.getId(), s.getCode(), "create", "waits for an admin to approve it");
+        }
+        return sign(s);
+    }
+
+    /** An admin approves a co-owner's new sign (learners see it) or sends it back with a note (it stays hidden). */
+    @Transactional
+    public SignAdmin decideSign(Long id, SignApprovalRequest r) {
+        TrafficSign s = findSign(id);
+        if (!CurrentUser.isAdmin()) {
+            throw adminOnly("approve a sign");
+        }
+        if (r == null || r.approved() == null) {
+            throw new BadRequestException("approved is required");
+        }
+        if (!TrafficSign.APPROVAL_WAITING.equals(s.getApproval())) {
+            throw new BadRequestException("Sign " + s.getCode() + " is not waiting for approval");
+        }
+        if (r.approved() && s.getMediaAsset() == null) {
+            throw new BadRequestException("Sign " + s.getCode() + " has no picture yet");
+        }
+        String note = r.note() == null || r.note().isBlank() ? "" : " — " + r.note().trim();
+        s.setApproval(r.approved() ? null : TrafficSign.APPROVAL_RETURNED);
+        s.setIsActive(r.approved());
+        review.record(ContentChange.SIGN, s.getId(), s.getCode(), r.approved() ? "approve" : "return",
+                (r.approved() ? "waiting → live" : "waiting → sent back") + note);
         return sign(s);
     }
 
@@ -341,6 +377,7 @@ public class AdminContentService {
     public SignAdmin updateSign(Long id, SignDraft d) {
         TrafficSign s = findSign(id);
         guardStaffSignEdit(s, d);
+        String approvalBefore = s.getApproval();
         Map<String, String> nameBefore = texts(s, TrafficSignTranslation::getName);
         Map<String, String> descBefore = texts(s, TrafficSignTranslation::getDescription);
         String mediaBefore = s.getMediaAsset() == null ? null : s.getMediaAsset().getKey();
@@ -364,7 +401,18 @@ public class AdminContentService {
         if (!Objects.equals(sortBefore, s.getSortOrder())) {
             changed.add("order");
         }
-        if (!changed.isEmpty()) { // a save with nothing changed is not worth an admin's time
+        if (approvalBefore != null && s.getApproval() == null) { // an admin switched it on in the editor
+            review.record(ContentChange.SIGN, s.getId(), s.getCode(), "approve", changed.isEmpty() ? null : summary(changed));
+        } else if (approvalBefore != null) {
+            boolean again = TrafficSign.APPROVAL_RETURNED.equals(approvalBefore) && !CurrentUser.isAdmin();
+            if (again) {
+                s.setApproval(TrafficSign.APPROVAL_WAITING);
+            }
+            if (again || !changed.isEmpty()) {
+                review.recordHidden(ContentChange.SIGN, s.getId(), s.getCode(), again ? "submit" : "update",
+                        changed.isEmpty() ? null : summary(changed));
+            }
+        } else if (!changed.isEmpty()) { // a save with nothing changed is not worth an admin's time
             review.record(ContentChange.SIGN, s.getId(), s.getCode(), "update", summary(changed));
         }
         review.markItemChecked(ContentChange.SIGN, s.getId());
@@ -375,12 +423,14 @@ public class AdminContentService {
     public void deactivateSign(Long id) {
         TrafficSign s = findSign(id);
         s.setIsActive(false);
+        s.setApproval(null);
         review.record(ContentChange.SIGN, s.getId(), s.getCode(), "deactivate", null);
     }
 
     /**
      * Content staff edit a sign's name, meaning, picture, category and order. A sign is free when its book section is
-     * free, so moving it to another section is admin work, like switching it on or off.
+     * free, so moving it to another section is admin work, like switching it on or off. In a sign that still waits for
+     * approval the section may change: the admin sees it before learners do.
      */
     private void guardStaffSignEdit(TrafficSign s, SignDraft d) {
         if (CurrentUser.isAdmin()) {
@@ -388,15 +438,18 @@ public class AdminContentService {
         }
         Long current = s.getSection() == null ? null : s.getSection().getId();
         String currentNo = s.getSection() == null ? null : s.getSection().getNumber();
-        if ((d.getSectionId() != null && !d.getSectionId().equals(current))
-                || (d.getSection() != null && !d.getSection().isBlank() && !d.getSection().equals(currentNo))) {
+        boolean hidden = s.getApproval() != null;
+        if (!hidden && ((d.getSectionId() != null && !d.getSectionId().equals(current))
+                || (d.getSection() != null && !d.getSection().isBlank() && !d.getSection().equals(currentNo)))) {
             throw adminOnly("move a sign to another book section (it decides whether the sign is free)");
         }
         if (d.getActive() != null && !d.getActive().equals(s.getIsActive())) {
             throw adminOnly("switch a sign on or off");
         }
-        d.setSectionId(null);
-        d.setSection(null);
+        if (!hidden) {
+            d.setSectionId(null);
+            d.setSection(null);
+        }
         d.setActive(null);
     }
 
@@ -412,7 +465,8 @@ public class AdminContentService {
                 .description(texts(s, TrafficSignTranslation::getDescription)).media(key).mediaUrl(mediaService.url(key))
                 .sectionId(s.getSection() == null ? null : s.getSection().getId())
                 .sectionNumber(s.getSection() == null ? null : s.getSection().getNumber())
-                .sort(s.getSortOrder()).active(s.getIsActive()).build();
+                .sort(s.getSortOrder()).active(s.getIsActive())
+                .free(s.getSection() == null || s.getSection().isEffectivelyFree()).approval(s.getApproval()).build();
     }
 
     // ------------------------------------------------------------------ media
@@ -438,7 +492,7 @@ public class AdminContentService {
         try {
             MediaAsset m = mediaService.store(k, file.getBytes());
             review.record(ContentChange.MEDIA, m.getId(), m.getKey(), exists ? "replace" : "upload", null);
-            return media(m);
+            return media(m, exists ? mediaAssetRepository.findUsedKeys().contains(m.getKey()) : false);
         } catch (IOException e) {
             throw new BadRequestException("Could not read the upload: " + e.getMessage());
         }
@@ -446,15 +500,16 @@ public class AdminContentService {
 
     @Transactional(readOnly = true)
     public List<MediaAdmin> media(String prefix) {
+        Set<String> used = mediaAssetRepository.findUsedKeys();
         return mediaAssetRepository.findAll().stream()
                 .filter(m -> prefix == null || prefix.isBlank() || m.getKey().startsWith(prefix))
-                .sorted(Comparator.comparing(MediaAsset::getKey)).map(this::media).toList();
+                .sorted(Comparator.comparing(MediaAsset::getKey)).map(m -> media(m, used.contains(m.getKey()))).toList();
     }
 
-    private MediaAdmin media(MediaAsset m) {
+    private MediaAdmin media(MediaAsset m, boolean used) {
         return MediaAdmin.builder().id(m.getId()).key(m.getKey()).mime(m.getMime()).width(m.getWidth())
                 .height(m.getHeight()).sha256(m.getSha256()).size(m.getSizeBytes()).storage(m.getStorage())
-                .url(mediaService.url(m)).updatedAt(m.getUpdatedAt()).build();
+                .url(mediaService.url(m)).updatedAt(m.getUpdatedAt()).used(used).build();
     }
 
     // ------------------------------------------------------------------ settings and markdown

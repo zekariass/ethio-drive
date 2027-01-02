@@ -33,7 +33,8 @@ import java.util.Map;
  *
  * <p>Who does what: ADMIN does everything. DATA_ENTRY writes questions (draft → in_review; an admin publishes),
  * edits the wording and pictures of existing book sections and signs (logged for an admin to check) and uploads new
- * pictures. Topics, books, sign categories, creating or switching off sections and signs, free access, replacing
+ * pictures. CO_OWNER also adds new signs, hidden until an admin approves them. Topics, books, sign categories,
+ * creating or switching off sections, switching signs on or off, free access, replacing
  * pictures, deleting or switching off a question, settings, releases and import are ADMIN only (here and in the
  * services' guards).
  */
@@ -224,7 +225,8 @@ public class AdminContentController {
     }
 
     @PostMapping("/traffic-signs")
-    @PreAuthorize("hasRole('ADMIN')")
+    @PreAuthorize("hasAnyRole('ADMIN','CO_OWNER')")
+    @Operation(summary = "Add a sign. From a co-owner it stays hidden until an admin approves it")
     public ResponseEntity<ApiResponse<SignAdmin>> createSign(@RequestBody SignDraft d) {
         return ResponseEntity.status(HttpStatus.CREATED).body(ApiResponse.success(content.createSign(d)));
     }
@@ -232,6 +234,13 @@ public class AdminContentController {
     @PutMapping("/traffic-signs/{id}")
     public ApiResponse<SignAdmin> updateSign(@PathVariable Long id, @RequestBody SignDraft d) {
         return ApiResponse.success(content.updateSign(id, d));
+    }
+
+    @PutMapping("/traffic-signs/{id}/approval")
+    @PreAuthorize("hasRole('ADMIN')")
+    @Operation(summary = "Approve a co-owner's new sign, or send it back with a note")
+    public ApiResponse<SignAdmin> decideSign(@PathVariable Long id, @RequestBody SignApprovalRequest r) {
+        return ApiResponse.success(content.decideSign(id, r));
     }
 
     @DeleteMapping("/traffic-signs/{id}")

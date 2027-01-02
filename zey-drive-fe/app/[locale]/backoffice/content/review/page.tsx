@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { AlertTriangle, CheckCheck, CheckCircle2, ClipboardCheck, ExternalLink, FileQuestion, History, Undo2 } from 'lucide-react';
+import { AlertTriangle, CheckCheck, CheckCircle2, ClipboardCheck, ExternalLink, FileQuestion, History, OctagonAlert, Undo2 } from 'lucide-react';
 import { Link } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
@@ -11,16 +11,17 @@ import { flattenTopics, useTopics } from '@/lib/admin/ref-data';
 import {
   CHANGE_ENTITY_LABEL, actionLabel, changeHref, entityLabel, notifyReviewChanged, roleLabel, useStaffRole,
 } from '@/lib/admin/staff';
-import type { ContentChange, QuestionListItem } from '@/lib/admin/types';
+import type { ContentChange, QuestionListItem, SignAdmin } from '@/lib/admin/types';
 import {
-  ASelect, ATextarea, ConfirmDialog, Empty, ErrorBox, Field, LoadingBlock, PageHeader, Pager, Panel, Spinner, StatusPill, fmtDate,
+  ASelect, ATextarea, ConfirmDialog, Empty, ErrorBox, Field, LoadingBlock, PageHeader, Pager, Panel, Spinner, StatusPill, am, fmtDate,
   useLoad,
 } from '@/components/backoffice/kit';
+import { MediaThumb } from '@/components/backoffice/pickers';
 
 const PENDING_SIZE = 50;
 const HISTORY_SIZE = 20;
 
-/** Admin review queue: questions waiting for approval, live staff edits to check, and the content change log. */
+/** Admin review queue: questions and new signs waiting for approval, live staff edits to check, and the content change log. */
 export default function ReviewPage() {
   const { isAdmin } = useStaffRole();
   const [tick, setTick] = React.useState(0);
@@ -37,9 +38,10 @@ export default function ReviewPage() {
     <div className="space-y-6">
       <PageHeader
         title="Review"
-        description="Approve or send back questions written by content staff, and check their edits to book sections and signs (those are live already)."
+        description="Approve or send back questions from content staff and new signs from co-owners, and check staff edits to book sections and signs (those are live already)."
       />
       <QuestionsWaiting tick={tick} onChanged={refresh} />
+      <SignsWaiting tick={tick} onChanged={refresh} />
       <LiveEdits tick={tick} onChanged={refresh} />
       <ChangeHistory tick={tick} />
     </div>
@@ -168,6 +170,99 @@ function QuestionsWaiting({ tick, onChanged }: { tick: number; onChanged: () => 
         onConfirm={doSendBack}
       >
         <Field label="Note for the writer (optional)">
+          <ATextarea autoFocus rows={3} value={note} onChange={(e) => setNote(e.target.value)} placeholder="What should be fixed?" maxLength={800} />
+        </Field>
+      </ConfirmDialog>
+    </Panel>
+  );
+}
+
+// ------------------------------------------------------------------ new signs waiting for approval
+
+function SignsWaiting({ tick, onChanged }: { tick: number; onChanged: () => void }) {
+  const { data, error, loading, reload } = useLoad(() => adminApi.signs(), [tick]);
+  const cats = useLoad(() => adminApi.signCategories(), []);
+  const [busy, setBusy] = React.useState<number | null>(null);
+  const [sendBack, setSendBack] = React.useState<SignAdmin | null>(null);
+  const [note, setNote] = React.useState('');
+  const items = (data ?? []).filter((s) => s.approval === 'waiting');
+
+  const approve = async (s: SignAdmin) => {
+    setBusy(s.id);
+    try {
+      await adminApi.decideSign(s.id, true);
+      toast.success(`${s.code} approved`, 'Live on the website now; the app gets it with the next release.');
+      onChanged();
+    } catch (e) {
+      toast.error('Approve failed', errorText(e));
+    } finally {
+      setBusy(null);
+    }
+  };
+
+  const doSendBack = async () => {
+    if (!sendBack) return;
+    try {
+      await adminApi.decideSign(sendBack.id, false, note);
+      toast.success(`${sendBack.code} sent back`, note.trim() ? 'Your note is shown when the co-owner opens the sign.' : undefined);
+      onChanged();
+    } catch (e) {
+      toast.error('Could not send it back', errorText(e));
+    }
+  };
+
+  return (
+    <Panel
+      title={`New signs waiting for approval${data ? ` · ${items.length}` : ''}`}
+      description="Added by co-owners. Learners do not see a new sign until you approve it."
+      bodyClassName="p-0"
+    >
+      {error && !data ? (
+        <div className="p-4"><ErrorBox error={error} onRetry={reload} /></div>
+      ) : loading && !data ? (
+        <div className="p-4"><LoadingBlock rows={2} /></div>
+      ) : items.length === 0 ? (
+        <div className="p-4"><Empty icon={OctagonAlert} title="No new signs waiting" description="Signs added by co-owners appear here." /></div>
+      ) : (
+        <ul className={cn('divide-y divide-border transition-opacity', loading && 'opacity-60')}>
+          {items.map((s) => {
+            const cat = cats.data?.find((c) => c.id === s.categoryId);
+            return (
+              <li key={s.id} className="flex flex-wrap items-center gap-3 px-4 py-3">
+                <MediaThumb url={s.mediaUrl} className="size-16 shrink-0 p-1" />
+                <div className="min-w-[200px] flex-1 space-y-0.5">
+                  <p className="text-sm font-semibold"><span className="font-mono text-xs">{s.code}</span> <span lang="am">{am(s.name)}</span></p>
+                  <p className="line-clamp-3 text-xs text-muted-foreground" lang="am">{am(s.description) || '—'}</p>
+                  <p className="text-[11px] text-muted-foreground">
+                    <span lang="am">{am(cat?.name) || s.categoryCode}</span> · {s.sectionNumber ? `§${s.sectionNumber}` : 'no book section'} ·{' '}
+                    {s.free ? 'free for all learners' : 'premium'}
+                  </p>
+                </div>
+                <div className="flex gap-1.5">
+                  <Button asChild size="sm" variant="ghost">
+                    <Link href={`/backoffice/content/signs?sign=${s.id}`}><ExternalLink /> Open</Link>
+                  </Button>
+                  <Button size="sm" variant="outline" disabled={busy !== null} onClick={() => { setNote(''); setSendBack(s); }}>
+                    <Undo2 /> Send back
+                  </Button>
+                  <Button size="sm" disabled={busy !== null} onClick={() => void approve(s)}>
+                    {busy === s.id ? <Spinner /> : <CheckCircle2 />} Approve
+                  </Button>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      <ConfirmDialog
+        open={!!sendBack}
+        onOpenChange={(v) => !v && setSendBack(null)}
+        title={`Send sign ${sendBack?.code ?? ''} back?`}
+        description="The co-owner sees your note when they open the sign. It stays hidden from learners."
+        confirmLabel="Send back"
+        onConfirm={doSendBack}
+      >
+        <Field label="Note for the co-owner (optional)">
           <ATextarea autoFocus rows={3} value={note} onChange={(e) => setNote(e.target.value)} placeholder="What should be fixed?" maxLength={800} />
         </Field>
       </ConfirmDialog>

@@ -26,6 +26,9 @@ import java.util.UUID;
 @Builder
 public class TrafficSign implements Translatable<TrafficSignTranslation> {
 
+    public static final String APPROVAL_WAITING = "waiting";
+    public static final String APPROVAL_RETURNED = "returned";
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -53,6 +56,10 @@ public class TrafficSign implements Translatable<TrafficSignTranslation> {
     @Column(name = "is_active", nullable = false)
     @Builder.Default
     private Boolean isActive = true;
+
+    /** A new sign from a co-owner: waiting or returned, and never active meanwhile. Null: nothing to approve. */
+    @Column(length = 20)
+    private String approval;
 
     @Column(name = "deleted_at")
     private Instant deletedAt;

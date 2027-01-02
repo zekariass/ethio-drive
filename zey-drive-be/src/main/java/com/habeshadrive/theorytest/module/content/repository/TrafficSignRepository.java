@@ -22,6 +22,8 @@ public interface TrafficSignRepository extends JpaRepository<TrafficSign, Long> 
 
     List<TrafficSign> findBySectionIdAndDeletedAtIsNull(Long sectionId);
 
+    long countByApprovalAndDeletedAtIsNull(String approval);
+
     @org.springframework.data.jpa.repository.Query("SELECT s.section.id, count(s) FROM TrafficSign s WHERE s.deletedAt IS NULL AND s.isActive = TRUE AND s.section IS NOT NULL GROUP BY s.section.id")
     List<Object[]> countActiveBySection();
 }

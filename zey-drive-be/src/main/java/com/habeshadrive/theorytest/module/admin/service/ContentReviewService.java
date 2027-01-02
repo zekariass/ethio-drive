@@ -7,8 +7,10 @@ import com.habeshadrive.theorytest.module.admin.dto.AdminContentDtos.ContentChan
 import com.habeshadrive.theorytest.module.admin.dto.AdminContentDtos.ReviewSummary;
 import com.habeshadrive.theorytest.module.content.domain.ContentChange;
 import com.habeshadrive.theorytest.module.content.domain.Question;
+import com.habeshadrive.theorytest.module.content.domain.TrafficSign;
 import com.habeshadrive.theorytest.module.content.repository.ContentChangeRepository;
 import com.habeshadrive.theorytest.module.content.repository.QuestionRepository;
+import com.habeshadrive.theorytest.module.content.repository.TrafficSignRepository;
 import com.habeshadrive.theorytest.module.user.domain.User;
 import com.habeshadrive.theorytest.module.user.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
@@ -27,6 +29,7 @@ import java.util.stream.Collectors;
  * <ul>
  *   <li>Every back-office content write is recorded (who, what, when).</li>
  *   <li>Questions from content staff wait in status in_review until an admin approves or returns them.</li>
+ *   <li>New signs from a co-owner stay hidden until an admin approves them or sends them back.</li>
  *   <li>Edits by content staff that go live at once (book sections, signs) are flagged needs_review until an admin
  *       marks them checked.</li>
  * </ul>
@@ -40,17 +43,29 @@ public class ContentReviewService {
 
     private final ContentChangeRepository changeRepository;
     private final QuestionRepository questionRepository;
+    private final TrafficSignRepository signRepository;
     private final UserRepository userRepository;
 
     /** Records a change by the current user. Staff edits to live sections and signs are flagged for an admin. */
     @Transactional
     public ContentChange record(String entityType, Long entityId, String label, String action, String summary) {
-        boolean admin = CurrentUser.isAdmin();
+        return save(entityType, entityId, label, action, summary,
+                !CurrentUser.isAdmin() && CHECK_AFTER.contains(entityType));
+    }
+
+    /** Records a change to an item learners cannot see yet: an admin approves the item itself, not this change. */
+    @Transactional
+    public ContentChange recordHidden(String entityType, Long entityId, String label, String action, String summary) {
+        return save(entityType, entityId, label, action, summary, false);
+    }
+
+    private ContentChange save(String entityType, Long entityId, String label, String action, String summary,
+                               boolean needsReview) {
         ContentChange c = ContentChange.builder()
                 .entityType(entityType).entityId(entityId).entityLabel(cut(label, 200)).action(action)
                 .summary(cut(summary, 1000)).changedBy(CurrentUser.idOrNull()).changedByRole(CurrentUser.roleOrNull())
                 .changedAt(Instant.now())
-                .needsReview(!admin && CHECK_AFTER.contains(entityType))
+                .needsReview(needsReview)
                 .build();
         return changeRepository.save(c);
     }
@@ -101,7 +116,8 @@ public class ContentReviewService {
     public ReviewSummary summary() {
         long questions = questionRepository.countByStatusAndActiveTrueAndDeletedAtIsNull(Question.STATUS_IN_REVIEW);
         long changes = changeRepository.countByNeedsReviewTrueAndReviewedAtIsNull();
-        return new ReviewSummary(questions, changes, questions + changes);
+        long signs = signRepository.countByApprovalAndDeletedAtIsNull(TrafficSign.APPROVAL_WAITING);
+        return new ReviewSummary(questions, signs, changes, questions + signs + changes);
     }
 
     /** pending=true: staff edits still to check; otherwise the whole log, newest first (optionally one entity type). */

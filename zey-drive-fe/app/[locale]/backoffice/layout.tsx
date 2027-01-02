@@ -126,7 +126,7 @@ export default function BackofficeLayout({ children }: { children: React.ReactNo
                   {i.badge === 'review' && pendingReview > 0 && (
                     <span
                       className="ms-auto inline-flex min-w-5 items-center justify-center rounded-full bg-highlight px-1.5 text-[11px] font-bold tabular-nums text-highlight-foreground"
-                      title={`${review?.questionsInReview ?? 0} questions waiting for approval · ${review?.changesToCheck ?? 0} live edits to check`}
+                      title={`${review?.questionsInReview ?? 0} questions and ${review?.signsWaiting ?? 0} new signs waiting for approval · ${review?.changesToCheck ?? 0} live edits to check`}
                       aria-label={`${pendingReview} waiting for review`}
                     >
                       {pendingReview > 99 ? '99+' : pendingReview}

@@ -428,3 +428,10 @@ One list for problems, in `report_issues` with `issue_notes`. It is separate fro
 
 - `DELETE /api/v1/users/me` closes the account at once and erases its personal and learning data; the answer does not wait for a retry when erasing fails (a nightly job repeats it). Every token of the account gets 401 afterwards.
 - Payments, entitlements (`canceled`) and referral commissions stay, tied to a `users` row without personal details (`erased_at` set). Reports about content stay without the person. What is erased and kept: handbook §6.9.
+
+## 12. New signs from co-owners *(2027-01-02, V23)*
+
+- `POST /api/v1/admin/content/traffic-signs` is for ADMIN and CO_OWNER. From a co-owner the sign is always created with `active: false` and `approval: "waiting"`, whatever the body says; learners, packs and the public API never get it.
+- `PUT /api/v1/admin/content/traffic-signs/{id}/approval` `{approved, note?}` (ADMIN, only while `waiting`): `true` switches the sign on and clears `approval`; `false` sets `returned`. A staff save of a returned sign sets `waiting` again. An admin or an import that switches the sign on also approves it.
+- `SignAdmin` has `approval` (absent when there is nothing to approve) and `free`. `ReviewSummary` has `signsWaiting`, counted in `total`.
+- `MediaAdmin.used` is false when no question, answer, sign, sign category, book text or explanation points at the picture.

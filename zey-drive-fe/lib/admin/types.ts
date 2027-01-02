@@ -208,6 +208,10 @@ export interface SignAdmin {
   sectionNumber?: string | null;
   sort?: number;
   active?: boolean;
+  /** Learners without a package see it (its book section is free, or it has none). */
+  free?: boolean;
+  /** A co-owner's new sign, hidden from learners: waiting for an admin, or returned by one. */
+  approval?: 'waiting' | 'returned' | null;
 }
 
 export interface SignCategoryDraft {
@@ -241,6 +245,8 @@ export interface MediaAdmin {
   storage?: string;
   url?: string;
   updatedAt?: string;
+  /** False: no question, sign or text uses it, so learners never see it. */
+  used?: boolean;
 }
 
 export interface ContentSettings {
@@ -354,6 +360,8 @@ export interface ContentChange {
 /** What waits for an admin (ADMIN only). */
 export interface ReviewSummary {
   questionsInReview: number;
+  /** New signs from co-owners; hidden until approved. */
+  signsWaiting: number;
   changesToCheck: number;
   total: number;
 }

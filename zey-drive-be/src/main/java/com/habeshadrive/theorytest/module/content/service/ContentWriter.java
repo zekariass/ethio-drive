@@ -618,6 +618,9 @@ public class ContentWriter {
         }
         if (d.getActive() != null) {
             s.setIsActive(d.getActive());
+            if (d.getActive()) {
+                s.setApproval(null); // only an admin or an import can switch a sign on: that approves it
+            }
         }
         translations.applyMap(s, TranslationDescriptors.TRAFFIC_SIGNS,
                 ContentDrafts.byLanguage(fields("name", d.getName(), "description", d.getDescription())), importMode);

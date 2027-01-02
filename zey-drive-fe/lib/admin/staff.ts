@@ -7,7 +7,7 @@
  * - All three log issues; ADMIN and CO_OWNER triage them.
  * - DATA_ENTRY writes questions (draft → in review; an admin approves), edits the wording and pictures of existing
  *   book sections and signs (live at once, an admin checks them afterwards) and uploads new pictures.
- * - CO_OWNER is DATA_ENTRY plus: revenue totals, approve or reject waiting payments (not their own, never another
+ * - CO_OWNER is DATA_ENTRY plus: new signs (hidden until an admin approves them), revenue totals, approve or reject waiting payments (not their own, never another
  *   amount), payment methods (read only), support messages and referrals.
  * The backend enforces these rules (403 with a readable message); the UI only hides what would be refused.
  */

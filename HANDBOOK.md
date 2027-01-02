@@ -330,6 +330,7 @@ Database roles: `student`, `data_entry`, `co_owner`, `admin` (authorities `ROLE_
 
 | Co-owner also gets | Limits |
 |---|---|
+| New signs | hidden from learners until an admin approves them (Content → Review). An admin can send one back with a note; saving it sends it in again. The book section can be changed until the sign is live. |
 | Revenue totals (Revenue page) | read only, no CSV of payments |
 | Payments: list, approve, reject | only waiting ones. Cannot change the amount; cannot approve a payment that shows less than the price, another receiver's account, the wrong currency or an unfinished transfer; cannot approve or reject their own payment. No refunds. |
 | Payment methods and receiving accounts | read only |
@@ -339,7 +340,7 @@ Database roles: `student`, `data_entry`, `co_owner`, `admin` (authorities `ROLE_
 
 A co-owner has no access to users, entitlements (free access), packages and prices, mock tests, system settings or releases.
 
-Every content write is recorded in the `content_changes` table. Admins see a **Review** page with a count badge (questions waiting for approval plus staff edits to check).
+Every content write is recorded in the `content_changes` table. Admins see a **Review** page with a count badge (questions and new signs waiting for approval plus staff edits to check).
 
 ### 6.5 Database and migrations
 
@@ -369,6 +370,7 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V20 | issue list: more columns on `report_issues`, `issue_notes` |
 | V21 | pictures on issues: `issue_images` |
 | V22 | `users.erased_at`: when a deleted account's data was erased |
+| V23 | `traffic_signs.approval`: a co-owner's new sign, `waiting` or `returned` (hidden from learners) |
 
 Rules: **never edit an applied migration** (production has run them all); add a new `V20__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
@@ -899,6 +901,9 @@ When: `GOOGLE_CLIENT_ID`, the domain, the iOS app link or the default jurisdicti
 1. Sign in at `https://www.zeydrive.com/en/backoffice`.
 2. Content → **Questions**, **Book** or **Traffic signs** → find the item → edit → save.
    - Content staff: a new or changed question goes to *in review*; an admin approves it in Content → **Review**. Section and sign edits go live in the database at once and appear in Review for an admin to check.
+   - A co-owner's new sign stays hidden until an admin approves it in Review.
+   - A picture uploaded in Content → **Media library** is not shown to learners by itself: a sign, question or book page has to use it. The library marks pictures *Not used yet* and can filter on them; open one to start a sign with it.
+   - Nobody's change reaches the phones before step 3.
 3. Publish a release (§19.11).
 
 ### 19.9 Import content files from the backoffice (the "Import" page)

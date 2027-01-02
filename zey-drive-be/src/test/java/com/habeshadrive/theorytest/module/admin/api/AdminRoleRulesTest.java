@@ -34,7 +34,8 @@ class AdminRoleRulesTest {
             "AdminContactThreadController.replyToThread", "AdminContactThreadController.updateStatus",
             "AdminReferralController.partners", "AdminReferralController.partner", "AdminReferralController.create",
             "AdminReferralController.update", "AdminReferralController.status", "AdminReferralController.commissions",
-            "AdminReferralController.markPaid", "AdminReferralController.cancel");
+            "AdminReferralController.markPaid", "AdminReferralController.cancel",
+            "AdminContentController.createSign"); // hidden until an admin approves it
 
     /** Only these controllers let DATA_ENTRY in, and only where listed below. */
     private static final Set<String> CONTENT_STAFF_CONTROLLERS = Set.of(
@@ -44,7 +45,7 @@ class AdminRoleRulesTest {
     private static final Set<String> ADMIN_ONLY_CONTENT = Set.of(
             "createTopic", "updateTopic", "deleteTopic", "createBook", "updateBook", "deleteBook",
             "deleteQuestion", "createSection", "deleteSection", "createSignCategory", "updateSignCategory", "deleteSignCategory",
-            "createSign", "deleteSign", "updateSettings", "publish", "importZip",
+            "decideSign", "deleteSign", "updateSettings", "publish", "importZip",
             "reviewSummary", "changes", "markChecked");
 
     private static List<Class<?>> adminControllers() throws ClassNotFoundException {
