@@ -252,12 +252,12 @@ export function MockTestRunScreen() {
         icon={Flag}
         variant="secondary"
         onPress={toggleMark}
-        className={cn("flex-1", isMarked && "border-accent dark:border-accent-dark")}
+        className={cn("flex-[3] !px-2", isMarked && "border-accent dark:border-accent-dark")}
       />
       {isLast ? (
-        <Button title={t("mockOffline.run.finish")} icon={ClipboardList} onPress={openReview} className="flex-1" />
+        <Button title={t("mockOffline.run.finish")} icon={ClipboardList} onPress={openReview} className="flex-[2] !px-2" />
       ) : (
-        <Button title={t("mockOffline.run.next")} iconRight={ChevronRight} onPress={() => goTo(index + 1)} className="flex-1" />
+        <Button title={t("mockOffline.run.next")} iconRight={ChevronRight} onPress={() => goTo(index + 1)} className="flex-[2] !px-2" />
       )}
     </View>
   );

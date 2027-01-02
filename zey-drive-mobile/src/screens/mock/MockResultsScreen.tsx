@@ -100,10 +100,10 @@ export function MockResultsScreen() {
               title={t("mockOffline.result.newTest")}
               icon={RotateCcw}
               variant="secondary"
-              className="flex-1"
+              className="flex-[3] !px-2"
               onPress={() => navigation.dispatch(resetToMockTab())}
             />
-            <Button title={t("mockOffline.result.home")} icon={House} variant="ghost" className="flex-1" onPress={() => resetToHome(navigation)} />
+            <Button title={t("mockOffline.result.home")} icon={House} variant="ghost" className="flex-[2] !px-2" onPress={() => resetToHome(navigation)} />
           </View>
         </View>
       }

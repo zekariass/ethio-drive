@@ -67,12 +67,12 @@ public class UserProfileController {
     }
     
     @DeleteMapping
-    @Operation(summary = "Deactivate account")
-    public ResponseEntity<ApiResponse<Void>> deactivateAccount(
+    @Operation(summary = "Delete the account and erase its data")
+    public ResponseEntity<ApiResponse<Void>> deleteAccount(
             @AuthenticationPrincipal UserDetails userDetails) {
         UUID userId = securityUtils.getUserIdFromUserDetails(userDetails);
-        userProfileService.deactivateAccount(userId);
-        return ResponseEntity.ok(ApiResponse.success(null, "Account successfully deactivated"));
+        userProfileService.deleteAccount(userId);
+        return ResponseEntity.ok(ApiResponse.success(null, "Account deleted"));
     }
     
     @GetMapping("/jurisdictions")

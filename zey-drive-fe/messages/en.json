@@ -852,7 +852,7 @@
     "step2Title": "Practise",
     "step2Body": "Answer questions by topic. Every answer comes with an explanation so mistakes turn into knowledge.",
     "step3Title": "Test yourself",
-    "step3Body": "Take timed mock exams drawn like the real one. When your readiness is high, book your exam.",
+    "step3Body": "Take timed mock tests drawn like the real one. When your readiness is high, book your exam.",
     "featuresEyebrow": "Everything you need",
     "featuresTitle": "Built for how Ethiopians really learn to drive",
     "featuresSubtitle": "Clear Amharic first, every major language, and an app that keeps working without data.",
@@ -1017,19 +1017,18 @@
     "title": "Delete your ZEY Drive account",
     "intro": "How to delete your ZEY Drive account and the data linked to it.",
     "registeredTitle": "Registered users",
-    "registeredBody": "You can delete your account yourself from the Profile screen in the ZEY Drive app or the Profile page on the website.",
-    "step1": "Open the ZEY Drive app or website and sign in.",
+    "registeredBody": "You can delete your account yourself in the ZEY Drive app. If you only use the website, email us from the address on your account and we will delete it for you.",
+    "step1": "Open the ZEY Drive app and sign in.",
     "step2": "Go to your Profile.",
     "step3": "Select the account deletion option.",
     "step4": "Confirm that you want to delete your account.",
-    "openProfile": "Go to my profile",
     "whatDeletedTitle": "What gets deleted",
-    "deletedAccount": "Your account details, such as your name and email address",
+    "deletedAccount": "Your account details, such as your name, phone number and email address",
     "deletedProgress": "Your learning progress, practice history and mock test results",
     "deletedPreferences": "Your saved settings, such as language and licence category",
     "retentionNote": "Deleting your account can't be undone. Records we must keep by law, such as payment records, are kept only as long as the law requires.",
     "helpTitle": "Need help?",
-    "helpBody": "If you run into a problem, or can't open the app or website, email us from the address linked to your account and we'll help you delete it.",
+    "helpBody": "If you run into a problem or can't open the app, email us from the address linked to your account, or tell us the phone number you signed up with, and we'll delete it for you.",
     "contactForm": "Use the contact form",
     "emailSubject": "Account deletion request",
     "privacyNote": "To learn how we handle your data, read our <link>Privacy Policy</link>."
@@ -1165,7 +1164,7 @@
   "legal": {
     "eyebrow": "Legal",
     "lastUpdated": "Last updated: {date}",
-    "updatedDate": "21 December 2026",
+    "updatedDate": "2 January 2027",
     "contents": "Contents",
     "questionsTitle": "Questions about this document?",
     "questionsBody": "Write to us at {email} and our team will reply as soon as possible. You can also use our [contact page](/contact).",
@@ -1355,7 +1354,7 @@
           "Payment information: the pass you bought, the amount, date, transaction reference and payment status. For online payments we receive this from ArifPay. For direct transfers we keep the receipt details you enter (such as the transaction number and, for some banks, the last digits of the account you paid from) and the transfer details that the bank or mobile-money provider confirms, such as the amount, the date and the names and account numbers of the sender and the receiver. We never see your full card number or your mobile-wallet credentials.",
           "Device information: device identifier and model, operating system and app version, used to manage offline licence leases and device limits.",
           "Technical and diagnostic data: IP address, browser type, the screens you use, crash reports and error logs.",
-          "Communications: messages you send to our support team and our replies."
+          "Communications: messages and problem reports you send us, the contact details and pictures you add to them, and our replies."
         ]
       },
       {
@@ -1391,6 +1390,7 @@
         "items": [
           "cloud hosting providers that store and run the Service on our behalf;",
           "ArifPay and the payment providers connected to it, such as Telebirr, CBE Birr, banks and card networks, to process your payments;",
+          "SMS and email providers, which deliver your sign-in codes and our messages to you;",
           "Veritas, our receipt-verification provider, which receives the receipt details you enter for a direct transfer and checks them with your bank or mobile-money provider;",
           "analytics and error-monitoring services, including Sentry, which receive crash diagnostics and technical data;",
           "notification services provided by mobile platforms, such as Google and Apple, to deliver push notifications; and",
@@ -1419,7 +1419,7 @@
         "title": "How long we keep your data",
         "items": [
           "Account and learning data are kept for as long as your account is active.",
-          "When you request deletion of your account, your personal data is deleted within 30 days of the request, except as described below.",
+          "When you delete your account, your personal data is erased from our live systems and leaves our backups within 30 days, except as described below. A report about a mistake in the content may stay, without your contact details or pictures.",
           "Payment records are kept for the period required by Ethiopian tax law.",
           "Diagnostic data and error logs are kept only for a limited period and are then deleted or anonymised."
         ]

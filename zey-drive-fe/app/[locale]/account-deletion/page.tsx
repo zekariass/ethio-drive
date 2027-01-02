@@ -43,9 +43,6 @@ export default async function AccountDeletionPage({ params }: { params: Promise<
               </li>
             ))}
           </ol>
-          <Button asChild size="lg" className="mt-6 w-full sm:w-auto">
-            <Link href="/profile">{t('openProfile')}</Link>
-          </Button>
         </section>
 
         <section className="animate-fade-up delay-2 rounded-3xl border border-border bg-card p-6 text-card-foreground shadow-card sm:p-8">

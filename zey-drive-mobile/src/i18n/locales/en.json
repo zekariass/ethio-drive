@@ -239,9 +239,9 @@
     "legal": {
       "prefix": "By creating an account, you agree to our",
       "terms": "Terms & Conditions",
-      "and": "and",
-      "acknowledge": "acknowledge that you have read our",
-      "privacy": "Privacy Policy"
+      "privacy": "Privacy Policy",
+      "middle": "and confirm that you have read our",
+      "suffix": "."
     },
     "phoneOtp": {
       "continueWithPhone": "Continue with phone",
@@ -639,7 +639,7 @@
       "title": "Delete Account",
       "button": "Delete Account",
       "confirmTitle": "Delete Account?",
-      "confirmBody": "This action cannot be undone. All your data will be permanently deleted, including your profile, progress, and subscription history.",
+      "confirmBody": "This action cannot be undone. Your profile, progress and test results will be permanently deleted, and any active package ends. Payment records are kept only as long as the law requires.",
       "confirmBody2": "Are you sure you want to delete your account?",
       "cancel": "Cancel",
       "delete": "Delete",
@@ -690,7 +690,7 @@
     "about": "About ZEY Drive"
   },
   "share": {
-    "message": "Check out {{appName}} — the best app to prepare for your driving theory exam!",
+    "message": "Prepare for your driving theory exam with {{appName}}!",
     "dialogTitle": "Share {{appName}}"
   },
   "help": {
@@ -831,7 +831,7 @@
   },
   "language": {
     "title": "Language",
-    "subtitle": "The app and its content will use this language."
+    "subtitle": "The menus will use this language. The study content is in Amharic."
   },
   "learn": {
     "title": "Learn",
@@ -845,7 +845,7 @@
     "topicsTitle": "Topics"
   },
   "legal": {
-    "updated": "Last updated: December 2026",
+    "updated": "Last updated: January 2027",
     "privacy": {
       "title": "Privacy Policy",
       "intro": "This policy explains what information ZEY Drive collects, why we collect it, and the choices you have. ZEY Drive is operated in Ethiopia.",
@@ -856,7 +856,8 @@
             "Account details you give us: name, phone number, and email address if you sign in with email, Google or Apple.",
             "Learning data: your answers, practice and mock test results, reading progress, flagged questions and bookmarks.",
             "Device data: a device identifier, model, app version and language. We use it to keep offline access secure and to limit how many devices share one subscription.",
-            "Payment records: the package, amount, payment reference and status. Your card, Telebirr or bank details are handled by ArifPay; we never see or store your PIN or card number."
+            "Payment records: the package, amount, payment reference and status. If you pay directly to our account, we also keep the receipt details you enter (the transaction number and, for some CBE receipts, the last 8 digits of the account you paid from) and the transfer details the bank or Telebirr confirms, such as the sender’s name. Online payments are handled by ArifPay. We never see or store your PIN or card number.",
+            "Messages and problem reports: what you write, the phone number or email you leave, and any pictures you attach."
           ]
         },
         {
@@ -875,7 +876,7 @@
         },
         {
           "title": "Sharing",
-          "body": "We do not sell your data. We share it only with service providers that help us run ZEY Drive (SMS providers for verification codes, ArifPay for payments, cloud hosting, and crash reporting) and only as much as each service needs, or when Ethiopian law requires it."
+          "body": "We do not sell your data. We share it only with service providers that help us run ZEY Drive (SMS and email providers for verification codes, ArifPay for payments, Veritas to check the receipts of direct payments, cloud hosting, and crash reporting) and only as much as each service needs, or when Ethiopian law requires it."
         },
         {
           "title": "Offline use and storage",
@@ -883,7 +884,7 @@
         },
         {
           "title": "How long we keep data",
-          "body": "We keep your account data while your account is active. Payment records are kept as long as Ethiopian tax and accounting law requires. When you delete your account, your learning data is deleted."
+          "body": "We keep your account data while your account is active. When you delete your account, your personal and learning data is erased; it leaves our backups within 30 days. Payment records are kept as long as Ethiopian tax and accounting law requires. A report about a mistake in the content may stay, without your contact details or pictures."
         },
         {
           "title": "Your choices",
@@ -929,7 +930,7 @@
             "Payments are processed by ArifPay, including Telebirr. Manual bank transfers are activated after we verify the reference.",
             "Packages do not renew automatically; you decide when to buy again.",
             "If you paid but did not get access, contact us with your payment reference and we will fix it or refund you.",
-            "Other refund requests are handled under Ethiopian consumer protection law."
+            "You can ask for a refund within 7 days of paying, if you have not used much of the premium content. After that, money is returned only where the law requires it."
           ]
         },
         {
@@ -996,11 +997,11 @@
             "Tap “Delete account”.",
             "Confirm."
           ],
-          "after": "Your profile, progress, flagged questions and devices are deleted. Payment records are kept only as long as Ethiopian law requires."
+          "after": "Your profile, progress, test results, flagged questions and devices are deleted, and any active package ends. Payment records are kept only as long as Ethiopian law requires."
         },
         {
           "title": "Need help?",
-          "body": "If you cannot open the app, email support@zeydrive.com from the phone number or email address on your account, or use the contact form under Profile → Help & contact."
+          "body": "If you cannot open the app, email support@zeydrive.com from the email address on your account, or tell us the phone number you signed up with. You can also use the contact form under Profile → Help & contact."
         }
       ]
     }
@@ -1318,8 +1319,8 @@
     "sectionMissingTitle": "Section not found",
     "sectionMissing": "This section isn't on this device. Try again after the content updates.",
     "lockedTitle": "Read the rest with Premium",
-    "lockedMessage": "Unlock the full handbook, every question and the mock exams.",
-    "practiceSection": "Practice this section",
+    "lockedMessage": "Unlock the full handbook, every question and the mock tests.",
+    "practiceSection": "Practise this section",
     "practiceSectionCount": "Related questions: {{count}}",
     "previous": "Previous",
     "next": "Next"

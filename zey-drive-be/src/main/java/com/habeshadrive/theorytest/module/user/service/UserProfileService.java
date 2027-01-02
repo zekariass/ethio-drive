@@ -29,6 +29,7 @@ import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Propagation;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.Instant;
@@ -53,6 +54,7 @@ public class UserProfileService {
     private final PasswordEncoder passwordEncoder;
     private final UserMapper mapper;
     private final com.habeshadrive.theorytest.module.auth.service.RefreshSessionService refreshSessions;
+    private final AccountErasureService accountErasure;
     
     public UserProfileResponse getUserProfile(UUID userId) {
         User user = userRepository.findByIdAndDeletedAtIsNull(userId)
@@ -166,15 +168,23 @@ public class UserProfileService {
         log.info("Password changed for user: {}", userId);
     }
     
-    @Transactional
-    public void deactivateAccount(UUID userId) {
+    /**
+     * Deletes the account: it is closed first, then its data is erased. If erasing fails the account is still
+     * closed, and the nightly job of {@link AccountErasureService} erases it.
+     */
+    @Transactional(propagation = Propagation.NOT_SUPPORTED)
+    public void deleteAccount(UUID userId) {
         User user = userRepository.findByIdAndDeletedAtIsNull(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User", "id", userId));
         
         user.setDeletedAt(Instant.now());
         userRepository.save(user);
-        
-        log.info("Deactivated account for user: {}", userId);
+        log.info("Closed account of user: {}", userId);
+        try {
+            accountErasure.erase(userId);
+        } catch (RuntimeException e) {
+            log.error("Could not erase deleted account {}; the nightly job tries again", userId, e);
+        }
     }
     
     public List<UserJurisdictionResponse> getUserJurisdictions(UUID userId) {

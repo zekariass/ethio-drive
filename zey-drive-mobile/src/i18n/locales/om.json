@@ -240,11 +240,11 @@
       "apple": "Apple'n Itti Fufi"
     },
     "legal": {
-      "prefix": "Herrega uumuudhaan, kan keenya",
+      "prefix": "Herrega uumuudhaan",
       "terms": "Haalawwanii fi Dambii",
-      "and": "fi",
-      "acknowledge": "akka dubbiste ni mirkaneessita:",
-      "privacy": "Imaammata Dhuunfaa"
+      "privacy": "Imaammata Dhuunfaa",
+      "middle": "keenya akka fudhattuu fi",
+      "suffix": " keenya akka dubbifte ni mirkaneessita."
     },
     "phoneOtp": {
       "continueWithPhone": "Bilbilaan itti fufi",
@@ -642,7 +642,7 @@
       "title": "Herrega Haqi",
       "button": "Herrega Haqi",
       "confirmTitle": "Herrega haquu?",
-      "confirmBody": "Gochi kun duubatti hin deebi'u. Piroofaayilii, guddinaa fi seenaa miseensummaa kee dabalatee odeeffannoon kee hundi bara baraan ni haqama.",
+      "confirmBody": "Gochi kun duubatti hin deebi'u. Piroofaayiliin, guddinnii fi bu'aan qormaataa kee bara baraan ni haqamu; paakeejiin hojii irra jiru yoo jiraates ni xumurama. Galmeen kaffaltii hamma seerri barbaadutti qofa kuufama.",
       "confirmBody2": "Dhugumaan herrega kee haquu barbaaddaa?",
       "cancel": "Dhiisi",
       "delete": "Haqi",
@@ -693,7 +693,7 @@
     "about": "Waa'ee ZEY Drive"
   },
   "share": {
-    "message": "{{appName}} ilaali — appii qormaata tiyoorii konkolaachisummaaf qophaa'uuf caalu!",
+    "message": "Qormaata tiyoorii konkolaachisummaaf {{appName}} waliin qophaa'i!",
     "dialogTitle": "{{appName}} qoodi"
   },
   "help": {
@@ -834,7 +834,7 @@
   },
   "language": {
     "title": "Afaan",
-    "subtitle": "Appichii fi qabiyyeen isaa afaan kana fayyadamu."
+    "subtitle": "Baafanni (menu) afaan kana fayyadama. Qabiyyeen barnootaa Afaan Amaaraatiin."
   },
   "learn": {
     "title": "Baradhu",
@@ -848,7 +848,7 @@
     "topicsTitle": "Mata-dureewwan"
   },
   "legal": {
-    "updated": "Yeroo dhumaaf kan haaromfame: Muddee 2026",
+    "updated": "Yeroo dhumaaf kan haaromfame: Amajjii 2027",
     "privacy": {
       "title": "Imaammata Dhuunfaa",
       "intro": "Imaammanni kun odeeffannoo ZEY Drive walitti qabu, maaliif akka walitti qabnuu fi filannoowwan qabdu ibsa. ZEY Drive Itoophiyaa keessatti hojjeta.",
@@ -859,7 +859,8 @@
             "Odeeffannoo herregaa nuuf kennitu: maqaa, lakkoofsa bilbilaa, akkasumas yoo imeelii, Google ykn Apple'n seente teessoo imeelii.",
             "Odeeffannoo barnootaa: deebii kee, bu'aa shaakalaa fi qormaata fakkeenyaa, guddina dubbisaa, gaaffiiwwan mallatteeffamanii fi mallattoo kitaabaa.",
             "Odeeffannoo meeshaa: eenyummeessaa meeshaa, moodeela, veerjinii appii fi afaan. Fayyadama interneetii malee nageenyaan eeguu fi baay'ina meeshaalee miseensummaa tokko qooddatanii daangessuuf itti fayyadamna.",
-            "Galmee kaffaltii: paakeejii, hanga, lakkoofsa ragaa kaffaltii fi haala isaa. Odeeffannoon kaardii, Telebirr ykn baankii keetii ArifPay'n qabama; PIN ykn lakkoofsa kaardii kee gonkumaa hin arginu, hin kuufnus."
+            "Galmee kaffaltii: paakeejii, hanga, lakkoofsa ragaa kaffaltii fi haala isaa. Yoo kallattiin gara herrega keenyaatti kaffalte, odeeffannoo nagahee ati galchitu (lakkoofsa daldalaa, nagahee CBE tokko tokkoof immoo lakkoofsa 8 dhumaa herrega irraa kaffaltee) fi odeeffannoo dabarsaa baankiin ykn Telebirr mirkaneessu, kan akka maqaa nama ergee, ni kuufna. Kaffaltiin onlaayinii ArifPay'n qabama. PIN ykn lakkoofsa kaardii kee gonkumaa hin arginu, hin kuufnus.",
+            "Ergaawwanii fi gabaasa rakkoo: waan ati barreessitu, lakkoofsa bilbilaa ykn imeelii ati dhiiftu, akkasumas suuraalee ati maxxansitu."
           ]
         },
         {
@@ -878,7 +879,7 @@
         },
         {
           "title": "Qooduu",
-          "body": "Odeeffannoo kee hin gurgurru. Dhiyeessitoota tajaajilaa ZEY Drive hojjechiisuuf nu gargaaran qofaaf (dhiyeessitoota SMS koodii mirkaneessaaf, ArifPay kaffaltiif, kuusaa duumessaa fi gabaasa kufaatii) hanga tajaajilli tokko tokkoon barbaachisu qofa, ykn yeroo seerri Itoophiyaa dirqisiisu qoodna."
+          "body": "Odeeffannoo kee hin gurgurru. Dhiyeessitoota tajaajilaa ZEY Drive hojjechiisuuf nu gargaaran qofaaf (dhiyeessitoota SMS fi imeelii koodii mirkaneessaaf, ArifPay kaffaltiif, Veritas nagahee kaffaltii kallattii mirkaneessuuf, kuusaa duumessaa fi gabaasa kufaatii) hanga tajaajilli tokko tokkoon barbaachisu qofa, ykn yeroo seerri Itoophiyaa dirqisiisu qoodna."
         },
         {
           "title": "Fayyadama interneetii malee fi kuusaa",
@@ -886,7 +887,7 @@
         },
         {
           "title": "Hanga yeroo odeeffannoo itti kuufnu",
-          "body": "Hamma herregni kee hojii irra jirutti odeeffannoo herrega keetii ni kuufna. Galmeen kaffaltii hamma seerri gibiraa fi herregaa Itoophiyaa barbaadutti kuufama. Yeroo herrega kee haqxu, odeeffannoon barnoota keetii ni haqama."
+          "body": "Hamma herregni kee hojii irra jirutti odeeffannoo herrega keetii ni kuufna. Yeroo herrega kee haqxu, odeeffannoon dhuunfaa fi barnootaa kee ni haqama; garagalcha kuusaa keenya irraas guyyoota 30 keessatti ni bada. Galmeen kaffaltii hamma seerri gibiraa fi herregaa Itoophiyaa barbaadutti kuufama. Gabaasni dogoggora qabiyyee irratti ergite, teessoo fi suuraa kee malee turuu danda'a."
         },
         {
           "title": "Filannoowwan kee",
@@ -932,7 +933,7 @@
             "Kaffaltiin ArifPay'n raawwatama, Telebirr dabalatee. Daddabarsi baankii harkaa erga lakkoofsa ragaa mirkaneessinee booda hojii irra oola.",
             "Paakeejiin ofumaan hin haaromfamu; yeroo irra deebi'ii bittu ati murteessita.",
             "Yoo kaffaltee garuu tajaajila argachuu baatte, lakkoofsa ragaa kaffaltii keetiin nu quunnami; ni sirreessina ykn maallaqa kee siif deebisna.",
-            "Gaaffiin deebisa maallaqaa biroo seera eegumsa fayyadamtootaa Itoophiyaatiin ilaalama."
+            "Qabiyyee Premium baay'ee yoo hin fayyadamne, guyyoota 7 kaffaltii booda keessatti maallaqni akka siif deebi'u gaafachuu dandeessa. Sana booda maallaqni kan deebi'u yoo seerri dirqisiise qofa."
           ]
         },
         {
@@ -999,11 +1000,11 @@
             "“Herrega haqi” tuqi.",
             "Mirkaneessi."
           ],
-          "after": "Piroofaayiliin, guddinni, gaaffiiwwan mallatteeffamanii fi meeshaaleen kee ni haqamu. Galmeen kaffaltii hamma seerri Itoophiyaa barbaadutti qofa kuufama."
+          "after": "Piroofaayiliin, guddinni, bu'aan qormaataa, gaaffiiwwan mallatteeffamanii fi meeshaaleen kee ni haqamu; paakeejiin hojii irra jirus ni xumurama. Galmeen kaffaltii hamma seerri Itoophiyaa barbaadutti qofa kuufama."
         },
         {
           "title": "Gargaarsa barbaaddaa?",
-          "body": "Yoo appicha banuu dadhabde, lakkoofsa bilbilaa ykn teessoo imeelii herrega kee irra jiruun support@zeydrive.com irratti imeelii ergi, ykn Piroofaayilii → Gargaarsa & quunnamtii jala jiru unka quunnamtii fayyadami."
+          "body": "Yoo appicha banuu dadhabde, teessoo imeelii herrega kee irra jiruun gara support@zeydrive.com barreessi, ykn lakkoofsa bilbilaa ittiin galmoofte nutti himi. Piroofaayilii → Gargaarsa & quunnamtii jala unka quunnamtiis fayyadamuu dandeessa."
         }
       ]
     }
@@ -1033,7 +1034,7 @@
     "benefits": {
       "chapters": "Boqonnaalee kitaaba barnootaa hunda",
       "questions": "Gaaffilee shaakalaa hunda, ibsa waliin",
-      "mockTests": "Qormaata yaalii daangaa malee",
+      "mockTests": "Qormaata fakkeenyaa daangaa malee",
       "offline": "Interneetii malee hojjeta"
     },
     "plansTitle": "Karoora kee filadhu",
@@ -1321,7 +1322,7 @@
     "sectionMissingTitle": "Kutaan hin argamne",
     "sectionMissing": "Kutaan kun meeshaa kana irra hin jiru. Erga qabiyyeen haaromee booda irra deebi'ii yaali.",
     "lockedTitle": "Kan hafe Pireemiyeemiidhaan dubbisi",
-    "lockedMessage": "Kitaaba guutuu, gaaffilee hunda fi qormaata yaalii bani.",
+    "lockedMessage": "Kitaaba guutuu, gaaffilee hunda fi qormaata fakkeenyaa bani.",
     "practiceSection": "Kutaa kana shaakali",
     "practiceSectionCount": "Gaaffilee walqabatan: {{count}}",
     "previous": "Kan duraa",

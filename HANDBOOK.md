@@ -368,6 +368,7 @@ Flyway migrations in `src/main/resources/db/migration`:
 | V19 | simpler CBE receipt labels, current Telebirr example number |
 | V20 | issue list: more columns on `report_issues`, `issue_notes` |
 | V21 | pictures on issues: `issue_images` |
+| V22 | `users.erased_at`: when a deleted account's data was erased |
 
 Rules: **never edit an applied migration** (production has run them all); add a new `V20__...sql`. Back up the database before deploying a new migration (§19.1). Prices are stored in santim (`amount_minor`, 100 santim = 1 birr). Text lives in `<entity>_translations` tables keyed by `(entity_id, language_id)` with a status and a source hash.
 
@@ -387,11 +388,24 @@ All configuration is in `src/main/resources/application.yml`, read from environm
 
 ### 6.7 Background jobs
 
-ArifPay and verify.et reconciliation schedulers (every 2 minutes for pending payments) and the daily 03:30 purge of expired sign-in sessions. The nightly backup is a server cron job, not part of the backend.
+ArifPay and verify.et reconciliation schedulers (every 2 minutes for pending payments), the daily 03:30 purge of expired sign-in sessions, and the daily 03:45 erasing of deleted accounts (`account.erasure-cron`, §6.9). The nightly backup is a server cron job, not part of the backend.
 
 ### 6.8 Operational endpoints
 
 `/actuator/health` is public (used by Docker's health check). Every other actuator endpoint needs an admin token; Prometheus is not exposed. Swagger UI is turned off in production by `deploy/docker-compose.yml`. Error responses carry a message but never a stack trace.
+
+### 6.9 Deleting an account
+
+A learner deletes the account in the app (Profile → Delete Account), which calls `DELETE /users/me`. Website-only users ask by email; the website has no delete button.
+
+1. The account is closed at once (`users.deleted_at`): sign-in and refresh stop working and the phone number or email can sign up again as a new, free account.
+2. `AccountErasureService` then erases the data. If that fails, the account stays closed and the 03:45 job tries again every night until `users.erased_at` is set.
+
+| Erased | Kept |
+|---|---|
+| name, email, phone number, password and provider id; practice, mock tests, flags, bookmarks, reading progress, leaderboard; devices, leases and sessions; settings; messages to support; payment and account reports; the person's pictures; sign-in codes | payments, entitlements (set to `canceled`) and referral commissions, tied to a `users` row without personal details; reports about the content, without the person |
+
+Erasing cannot be undone. Backups made before it still hold the data until they expire (14 days on the server, 30 days off the server). A new table with learner data needs a line in `PERSONAL_TABLES`.
 
 ---
 

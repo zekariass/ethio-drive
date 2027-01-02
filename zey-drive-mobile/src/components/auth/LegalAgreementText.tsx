@@ -26,7 +26,7 @@ export function LegalAgreementText({ className }: { className?: string }) {
       >
         {t("auth.legal.terms")}
       </Text>{" "}
-      {t("auth.legal.and")} {t("auth.legal.acknowledge")}{" "}
+      {t("auth.legal.middle")}{" "}
       <Text
         variant="captionStrong"
         tone="primary"
@@ -36,7 +36,7 @@ export function LegalAgreementText({ className }: { className?: string }) {
       >
         {t("auth.legal.privacy")}
       </Text>
-      .
+      {t("auth.legal.suffix")}
     </Text>
   );
 }

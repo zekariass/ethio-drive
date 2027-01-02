@@ -1017,19 +1017,18 @@
     "title": "Herrega ZEY Drive kee haquu",
     "intro": "Herrega ZEY Drive kee fi odeeffannoo isaa waliin walqabate akkamitti haquu akka dandeessu.",
     "registeredTitle": "Fayyadamtoota galmaa'an",
-    "registeredBody": "Herrega kee appii ZEY Drive keessatti iskiriinii Piroofaayilii irraa, ykn weebsaayitii irratti fuula Piroofaayilii irraa ofuma keetiin haquu dandeessa.",
-    "step1": "Appii ykn weebsaayitii ZEY Drive banii seeni.",
+    "registeredBody": "Herrega kee appii ZEY Drive keessatti ofuma keetiin haquu dandeessa. Weebsaayitii qofa yoo fayyadamta ta'e, imeelii herrega kee irra jiruun nuuf barreessi; nuti siif haqna.",
+    "step1": "Appii ZEY Drive banii seeni.",
     "step2": "Gara Piroofaayilii keetti deemi.",
     "step3": "Filannoo herrega haquu filadhu.",
     "step4": "Herrega kee haquu akka barbaaddu mirkaneessi.",
-    "openProfile": "Gara piroofaayilii keetti deemi",
     "whatDeletedTitle": "Maaltu haqama?",
-    "deletedAccount": "Odeeffannoo herrega keetii, kan akka maqaa fi teessoo imeelii keetii",
+    "deletedAccount": "Odeeffannoo herrega keetii, kan akka maqaa, lakkoofsa bilbilaa fi teessoo imeelii keetii",
     "deletedProgress": "Guddina barumsaa kee, seenaa shaakalaa fi bu'aa qormaata fakkeenyaa kee",
     "deletedPreferences": "Filannoowwan olkaa'atte, kan akka afaanii fi gosa hayyamaa",
     "retentionNote": "Herrega haquun booda deebisuun hin danda'amu. Galmeewwan seeraan qabachuu qabnu (fkn. galmee kaffaltii) hanga seerri barbaadutti qofa olkaa'amu.",
     "helpTitle": "Gargaarsa barbaaddaa?",
-    "helpBody": "Rakkoon yoo si mudate, ykn appii ykn weebsaayitii banuu yoo dadhabde, imeelii herrega kee waliin walqabateen nuuf barreessi; herrega kee haquuf si gargaarra.",
+    "helpBody": "Rakkoon yoo si mudate, ykn appii banuu yoo dadhabde, imeelii herrega kee waliin walqabateen nuuf barreessi, ykn lakkoofsa bilbilaa ittiin galmoofte nutti himi; herrega kee siif haqna.",
     "contactForm": "Unka quunnamtii fayyadami",
     "emailSubject": "Gaaffii herrega haquu",
     "privacyNote": "Odeeffannoo kee akkamitti akka qabannu beekuuf, <link>Imaammata dhuunfaa</link> keenya dubbisi."
@@ -1165,7 +1164,7 @@
   "legal": {
     "eyebrow": "Seeraa",
     "lastUpdated": "Yeroo dhumaaf kan fooyya'e: {date}",
-    "updatedDate": "21 Mudde 2026",
+    "updatedDate": "2 Amajjii 2027",
     "contents": "Qabiyyee",
     "questionsTitle": "Waa'ee sanada kanaa gaaffii qabduu?",
     "questionsBody": "Karaa {email} nuuf barreessaa; gareen keenya hamma danda'ametti dafee deebii ni kenna. Akkasumas [fuula quunnamtii keenyaa](/contact) fayyadamuu ni dandeessu.",
@@ -1355,7 +1354,7 @@
           "Odeeffannoo kaffaltii: karoora bittan, hanga, guyyaa, lakkoofsa wabii daldalaa fi haala kaffaltii. Yeroo toora interneetiin kaffaltan, odeeffannoo kana ArifPay irraa argina. Yeroo kallattiin ergitan immoo, odeeffannoo nagahee isin galchitan (fakkeenyaaf lakkoofsa daldalaa, baankota tokko tokkoof immoo lakkoofsota dhumaa herrega irraa kaffaltanii) fi bal'ina kaffaltii baankiin ykn dhiyeessaan maallaqa mobaayilaa mirkaneessu, kanneen akka hanga, guyyaa fi maqaa fi lakkoofsa herregaa ergaa fi fudhataa, ni qabanna. Lakkoofsa kaardii keessan guutuu ykn ragaa seensa waalleetii mobaayilaa keessan gonkumaa hin arginu.",
           "Odeeffannoo meeshaa: eenyummeessaa (identifier) fi moodeela meeshaa, sirna hojii (operating system) fi gulaallii appii; kunis hayyama meeshaa interneetii malee fi daangaa meeshaalee bulchuuf oola.",
           "Daataa teeknikaa fi qorannoo rakkoo: teessoo IP, gosa brawuzarii, iskiriinota fayyadamtan, gabaasa kufaatii appii fi galmee dogoggoraa.",
-          "Walqunnamtii: ergaawwan isin garee deeggarsa keenyaaf ergitan fi deebii keenya."
+          "Walqunnamtii: ergaawwanii fi gabaasa rakkoo nuuf ergitan, teessoo fi suuraalee itti dabaltan, akkasumas deebii keenya."
         ]
       },
       {
@@ -1391,6 +1390,7 @@
         "items": [
           "dhiyeessitoota tajaajila kuusaa duumessaa (cloud hosting) bakka keenya bu'anii Tajaajila kuusanii fi hojjechiisan;",
           "kaffaltii keessan adeemsisuuf, ArifPay fi dhiyeessitoota kaffaltii isa waliin walqabatan kanneen akka Telebirr, CBE Birr, baankota fi networkii kaardii;",
+          "dhiyeessitoota SMS fi imeelii, kanneen koodii seensaa fi ergaa keenya isin biraan ga'an;",
           "Veritas, dhiyeessaa mirkaneessaa nagahee keenya, kan odeeffannoo nagahee kaffaltii kallattiin ergamaniif isin galchitan fudhatee baankii ykn dhiyeessaa maallaqa mobaayilaa keessan waliin mirkaneessu;",
           "tajaajiloota xiinxalaa fi hordoffii dogoggoraa, Sentry dabalatee, kanneen odeeffannoo qorannoo kufaatii appii fi daataa teeknikaa fudhatan;",
           "beeksisa appii geessisuuf, tajaajiloota beeksisaa waltajjiiwwan mobaayilaa kanneen akka Google fi Apple'n kennaman; akkasumas",
@@ -1419,7 +1419,7 @@
         "title": "Daataa keessan hammam kuufna",
         "items": [
           "Daataan herregaa fi barnootaa hamma herregni keessan hojiirra jirutti kuufama.",
-          "Yeroo herregni keessan akka haqamu gaafattan, waan armaan gaditti ibsame yoo ta'e malee, daataan dhuunfaa keessan gaaffiin erga dhiyaatee guyyoota 30 keessatti ni haqama.",
+          "Yeroo herrega keessan haqxan, waan armaan gaditti ibsame yoo ta'e malee, daataan dhuunfaa keessan sirna keenya irraa ni haqama; garagalcha kuusaa keenya irraas guyyoota 30 keessatti ni bada. Gabaasni dogoggora qabiyyee irratti ergitan, teessoo fi suuraa keessan malee turuu danda'a.",
           "Galmeen kaffaltii hamma yeroo seerri gibiraa Itoophiyaa barbaachisuutti kuufama.",
           "Daataan qorannoo rakkoo fi galmeen dogoggoraa yeroo murtaa'eef qofa kuufamanii, booda ni haqamu ykn eenyummaa namaa akka hin agarsiifne ni taasifamu."
         ]
