@@ -20,7 +20,7 @@
 Zey Drive helps people in Ethiopia prepare for the driving **theory** test. It contains:
 
 - A reading course in 10 chapters (traffic rules, signs, vehicle care, safe driving, and more).
-- About 3,600 practice questions, with explanations.
+- About 3,700 practice questions, with explanations.
 - Timed mock tests.
 - A traffic-sign library with pictures (in the Learn tab).
 - Flagged questions and a "my mistakes" list for revision.
