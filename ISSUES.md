@@ -176,3 +176,4 @@ Started 2026-12-11. Add new items at the end of each list. Mark fixed items `[x]
 - [x] **Code review 2026-12-23, website.** Fixed 2026-12-23 (second pass, see WORKLOG):
   - Token expiry is judged on server time: the offset from the token's `iat` is remembered at sign-in (ignored under 60 s).
   - Content staff no longer see a page they may not open: the back office renders nothing while it redirects them to Questions.
+- [ ] **Questions with picture answers cannot be saved in the back office (found 2027-01-02).** An option with only a picture is stored with the text `—` (`ContentWriter`), and on the next save `QuestionRules` and the editor refuse it: "Option ለ repeats option ሀ". 54 published questions are affected (for example `q-1.1.2.4-088`), and emptying the text is refused too. Importing from files works. Learners also see the dash above the picture. Fix: treat `—` with a picture as empty text when reading and checking options.

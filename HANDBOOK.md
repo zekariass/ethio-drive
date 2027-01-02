@@ -65,6 +65,7 @@ One Git monorepo, branch `main`, remote `https://github.com/zekariass/ethio-driv
 ```
 ZEY DRIVE/
 ├── HANDBOOK.md            ← this file
+├── ADMIN_MANUAL.md        every backoffice page step by step, for admins and staff (pictures in docs/admin-manual/)
 ├── CONTRACT.md            the technical contract shared by backend, web and app (formats, APIs, algorithms)
 ├── IMPLEMENTATION_PLAN.md the original plan (2026-12-11) and its phases
 ├── WORKLOG.md             dated log of everything done and decided: read the last entries
@@ -421,7 +422,7 @@ Next.js 16.1 (App Router, `output: 'standalone'`), React 19, next-intl 4, Tailwi
 
 - `app/[locale]/...`: every page sits under a locale (`/am`, `/om`, `/ti`, `/en`; default `am`). Use the locale-aware `Link`/`useRouter` from `i18n/routing.ts`, not `next/link`.
 - Learner pages: landing, `login`, `register`, `practice` (home), practice topics and runner, `practice/book/...` (reader), `practice/traffic-signs`, `practice/mock-test/...`, `practice/flags`, `leaderboard`, `pricing`, `payment/return`, `profile`, `contact`, legal pages.
-- `app/[locale]/backoffice/...` (English only): dashboard, content (review, topics, book, questions, signs, media, coverage, import, releases, translations), mock tests, billing (packages, payments, payment methods, revenue), users, support, settings.
+- `app/[locale]/backoffice/...` (English only): dashboard, issues, content (review, topics, book, questions, signs, media, coverage, import, releases, translations), mock tests, billing (packages, payments, payment methods, referrals, revenue), users, support, settings. What each page does: [ADMIN_MANUAL.md](ADMIN_MANUAL.md).
 - `messages/{am,om,ti,en}.json`: interface text. Amharic is the source; missing keys in other languages silently fall back to Amharic.
 - `lib/api/client.ts`: axios client (token refresh, `Accept-Language`, retry of GET on 429, paywall redirect). `lib/admin/api.ts` + `lib/admin/types.ts`: backoffice API. `lib/admin/staff.ts`: role helpers and the review-count badge.
 - `middleware.ts`: next-intl routing plus a fix for redirect headers behind a proxy.
@@ -678,10 +679,12 @@ Values never go in git or in chat. Keep all of these in a password manager the o
 
 ## 13. Running the business: backoffice tasks
 
-Sign in at `https://www.zeydrive.com/en/backoffice` with an admin or content-staff account. Step-by-step versions of these tasks are in [§19](#19-step-by-step-procedures-runbooks) (§19.8–19.12, 19.15, 19.16, 19.18, 19.21, 19.22).
+**[ADMIN_MANUAL.md](ADMIN_MANUAL.md) explains every backoffice page step by step, with pictures, for people who are not developers.** This section is the short technical version.
 
-- **Staff accounts:** Users → open a user → set the role (`admin`, `data_entry`). Deactivating a user takes effect immediately.
-- **Review queue** (admins): Content → Review. Approve or send back questions, mark staff edits as checked. The badge shows the count.
+Sign in at `https://www.zeydrive.com/en/backoffice` with a staff account (admin, co-owner or data entry). Step-by-step versions of these tasks are in [§19](#19-step-by-step-procedures-runbooks) (§19.8–19.12, 19.15, 19.16, 19.18, 19.21, 19.22).
+
+- **Staff accounts:** Users → open a user → set the role (`admin`, `co_owner`, `data_entry`; who can do what: §6.4). Deactivating a user takes effect immediately.
+- **Review queue** (admins): Content → Review. Approve or send back questions and new signs, mark staff edits as checked. The badge shows the count.
 - **Publish content:** Content → Releases → publish. Required for any content change to reach the app.
 - **Payments:** Billing → Payments: approve or reject transfers that Veritas could not confirm; record refunds (§19.22). Billing → Payment methods: switch channels on/off and maintain the **receiving accounts** (the bank/Telebirr accounts learners pay into; replace any placeholder accounts before launch). Billing → Packages: prices (placeholder prices were seeded) and lengths: months, years, lifetime or days (*Period* → 1 day, 7 days, or *Custom…* `N_DAY`, for example `14_DAY`). An active package is shown to every learner: for a private test keep it inactive, or switch it off right after. Billing → Revenue: totals and CSV. Settings → Payments: *Transfer valid for (hours)* (`payment.max_transfer_age_hours`, 48): how old a transfer may be when its receipt is checked, and how long a started payment stays open. *How-to-pay video (YouTube link)* (`payment.help_video_url`): the video shown above the payment steps in the app (from the first build after 1.0.3) and on the website; empty = no video. Use a public or unlisted video that allows embedding. No app update or content release is needed to change it. **One receipt gives access once:** approving a payment whose receipt another payment already used (or is still waiting with) is refused with that payment's reference; reject one of them first. Rejecting a payment frees its receipt for the person who really paid.
 - **Grant access manually:** Users → user → Entitlements (no payment row is created).
@@ -738,7 +741,7 @@ At the time of writing. The full backlog is `ISSUES.md`; the latest state is at 
 
 | Trust (current) | Use with care (partly stale) |
 |---|---|
-| `HANDBOOK.md` (this file) | `IMPLEMENTATION_PLAN.md` (plan, not current state) |
+| `HANDBOOK.md` (this file), `ADMIN_MANUAL.md` (backoffice pages, for staff) | `IMPLEMENTATION_PLAN.md` (plan, not current state) |
 | `WORKLOG.md` (what was done), `ISSUES.md` (what is still open, see §14) | `_handoff/HANDOVER.md` (content-work recipe; machine-specific details) |
 | `CONTRACT.md` (formats, algorithms, API rules) | `_handoff/BE-*.md`, `M-*.md`, `W-*.md` (build-phase reports) |
 | `deploy/README.md`, `zey-drive-content/README.md`, `store-assets/play/README.md` | `zey-drive-be/docs/legacy-migrations/` (old SQL, kept for reference only) |
@@ -793,7 +796,8 @@ The new owner of operations needs access to each of these. The current owner sho
 | Entitlement | the server record that a user has premium access until a date (or lifetime) |
 | Outbox / sync | queue of learner events stored on the phone and pushed to the server later |
 | Data entry | the content-staff role; can edit content but not publish or touch billing |
-| Review queue | admin page listing questions waiting for approval and staff edits to check |
+| Co-owner | data entry plus new signs (an admin approves them), payments (approve or reject waiting ones), payment methods (read only), referrals, revenue totals and support (§6.4) |
+| Review queue | admin page listing questions and new signs waiting for approval and staff edits to check |
 | Licence category | the type of driving licence (motorcycle, automobile, taxi, public transport, dry/liquid cargo); filters chapters and topics. `ALL` = no filter |
 | Topic | a practice group of questions linked to book sections |
 | Fact checklist | per-section list of testable facts used to make sure questions cover the book |
@@ -900,7 +904,7 @@ When: `GOOGLE_CLIENT_ID`, the domain, the iOS app link or the default jurisdicti
 
 1. Sign in at `https://www.zeydrive.com/en/backoffice`.
 2. Content → **Questions**, **Book** or **Traffic signs** → find the item → edit → save.
-   - Content staff: a new or changed question goes to *in review*; an admin approves it in Content → **Review**. Section and sign edits go live in the database at once and appear in Review for an admin to check.
+   - Content staff: a new or changed question goes to *in review*; an admin approves it in Content → **Review**. A new sign added by a co-owner also waits there for approval. Section and sign edits go live in the database at once and appear in Review for an admin to check.
    - A co-owner's new sign stays hidden until an admin approves it in Review.
    - A picture uploaded in Content → **Media library** is not shown to learners by itself: a sign, question or book page has to use it. The library marks pictures *Not used yet* and can filter on them; open one to start a sign with it.
    - Nobody's change reaches the phones before step 3.
@@ -948,12 +952,12 @@ When: you work from the repository and the server, or the browser upload fails (
 
 ### 19.12 Make someone content staff or admin
 
-Not yet tried end to end in production (at the time of writing). There is no separate admin registration: a person creates a normal account and an existing admin changes its role. Staff sign in like everyone else: Google, phone, or email and a 6-digit code. Locked out of the admin account: §19.23.
+There is no separate admin registration: a person creates a normal account and an existing admin changes its role. Staff sign in like everyone else: Google, phone, or email and a 6-digit code. Locked out of the admin account: §19.23.
 
 1. The person signs in once at `https://www.zeydrive.com/en/login`. This creates a normal account.
-2. An admin opens Backoffice → **Users**, finds the account, opens it, **Role** → `data_entry` (content staff), `co_owner` (content staff who also see revenue totals) or `admin` → **Change role**.
+2. An admin opens Backoffice → **Users**, finds the account, opens it, **Role** → `data_entry` (content staff), `co_owner` (content staff who also add signs, handle payments, referrals and support, and see revenue totals) or `admin` (exact limits: §6.4) → **Change role**.
 3. The person signs out and signs in again the same way. The backoffice is at `/en/backoffice`.
-4. Check: content staff see only the Content menu; they cannot publish releases or open billing.
+4. Check the menu. Data entry sees **Issues** and **Content** (without Review, Import and Translations). A co-owner also sees **Payments**, **Payment methods**, **Referrals**, **Revenue** and **Support**. Neither can publish a release or open Users or Settings.
 5. To remove access: set the role back to `student`, or **Deactivate** the account (takes effect immediately).
 
 ### 19.13 Check last night's backup, prove it can be restored
