@@ -11,7 +11,7 @@
 
 **App name:** ZEY Drive
 **Bundle ID / package name:** com.zeydrive.app
-**Version:** 1.0.6
+**Version:** 1.0.7
 
 ---
 
